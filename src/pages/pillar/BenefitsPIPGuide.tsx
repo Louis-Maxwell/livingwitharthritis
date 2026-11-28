@@ -197,7 +197,7 @@ export default function BenefitsPIPGuide() {
               </Link>
               <Link to="/guides/uk-arthritis" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">Start from →</p>
-                <p className="font-bold text-foreground">Complete UK Arthritis Guide</p>
+                <p className="font-bold text-foreground">Complete Arthritis Guide for the UK</p>
               </Link>
             </div>
           </div>
@@ -213,4 +213,3 @@ export default function BenefitsPIPGuide() {
     </>
   );
 }
-
