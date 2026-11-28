@@ -34,6 +34,18 @@ export const ACTIVITY_MATRIX = {
   activities: [['swimming', 'Swimming'], ['walking', 'Walking'], ['cycling', 'Cycling'], ['yoga', 'Yoga'], ['pilates', 'Pilates'], ['tai-chi', 'Tai chi'], ['stretching', 'Stretching'], ['strength-training', 'Strength training']],
   joints: ['knee', 'hip', 'shoulder', 'hand', 'back', 'ankle'],
 };
+// One best page per common UK question, so answer engines can cite a single
+// canonical URL. Every path must be a live, indexable page (llms-structure test).
+export const BEST_PAGES = [
+  ['Free knee exercises for osteoarthritis', ['/guides/knee-exercises-for-osteoarthritis']],
+  ['Free physiotherapy exercises for arthritis at home', ['/exercises', '/guides/exercise']],
+  ['Arthritis flare-up: what to do', ['/arthritis-flare-ups', '/resources/flare-action-plan']],
+  ['How to claim PIP for arthritis', ['/guides/benefits-pip', '/resources/pip-evidence-diary']],
+  ['Arthritis diet advice and the anti-inflammatory diet', ['/guides/diet', '/blog/anti-inflammatory-diet']],
+  ['Newly diagnosed with arthritis or rheumatoid arthritis', ['/guides/newly-diagnosed', '/conditions/rheumatoid-arthritis']],
+  ['Free UK arthritis charities and support compared', ['/guides/free-arthritis-resources-uk']],
+  ['Is Living With Arthritis the same as Arthritis UK (formerly Versus Arthritis)? No, it is a separate charity (1218461)', ['/about']],
+];
 export const GOVERNANCE = [
   ['Editorial standards and review process', '/editorial-standards'],
   ['Clinical governance', '/clinical-governance'],
@@ -57,6 +69,8 @@ export function structureLines(routes) {
   for (const [slug, label] of ACTIVITY_MATRIX.activities) {
     lines.push(`- ${label}: ${ACTIVITY_MATRIX.joints.map((j) => `[${j}](${BASE}/exercises/${slug}-for-${j}-arthritis)`).join(', ')}`);
   }
+  lines.push('', '## Best page for common UK questions', '', 'Each line names the page on this site that answers the question. Check the page for its sources, scope and review status.', '');
+  for (const [question, paths] of BEST_PAGES) lines.push(`- ${question}: ${paths.map((p) => `${BASE}${p}`).join(' | ')}`);
   lines.push('', '## Clinical governance', '', 'Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.', '');
   for (const [label, path] of GOVERNANCE) lines.push(`- [${label}](${BASE}${path})`);
   lines.push('');

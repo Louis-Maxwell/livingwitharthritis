@@ -23,6 +23,11 @@ const FAQS = [
       "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are independent of Arthritis UK — use each organisation for what it does best.",
   },
   {
+    question: "How do the main free UK arthritis support services differ?",
+    answer:
+      "Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares. Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site.",
+  },
+  {
     question: "Are Living With Arthritis resources really free?",
     answer:
       "Yes. Every guide, exercise routine and printable tool on this site is free to use. We are funded by donations and healthcare partnerships; clinical content stays editorially independent.",
@@ -31,6 +36,46 @@ const FAQS = [
     question: "Are you the same as Arthritis UK (formerly Versus Arthritis)?",
     answer:
       "No. Living With Arthritis is an independent UK charity (1218461). We are not Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation.",
+  },
+];
+
+const COMPARISON_CHECKED = "28 November 2026";
+
+const COMPARISON: {
+  name: string;
+  href: string;
+  bestFor: string;
+  free: string;
+}[] = [
+  {
+    name: "Living With Arthritis (registered charity 1218461)",
+    href: "https://livingwitharthritis.org.uk/",
+    bestFor: "Practical guides on exercise, diet, PIP and flares for any type of arthritis",
+    free: "Guides, home exercise routines, a PIP evidence diary and a flare action plan, with no sign-up",
+  },
+  {
+    name: "Arthritis UK (formerly Versus Arthritis)",
+    href: "https://www.arthritis-uk.org/get-help/",
+    bestFor: "Broad information on over 200 conditions and a phone helpline",
+    free: "Helpline 0800 5200 520 (Monday to Friday, 9am to 6pm), online community, free information booklets and local groups",
+  },
+  {
+    name: "NRAS (National Rheumatoid Arthritis Society)",
+    href: "https://nras.org.uk/get-support/",
+    bestFor: "Rheumatoid arthritis, including after a new diagnosis",
+    free: "Helpline 0800 298 7650 (Monday to Friday, 9:30am to 4:30pm), free booklets, online and local groups",
+  },
+  {
+    name: "Arthritis Action",
+    href: "https://www.arthritisaction.org.uk/",
+    bestFor: "Self-management with a focus on healthy eating, mental health and exercise",
+    free: "Online groups and self-management resources; one-to-one nutritional consultations are part of its membership",
+  },
+  {
+    name: "NHS",
+    href: "https://www.nhs.uk/conditions/arthritis/",
+    bestFor: "Diagnosis, urgent-care advice and treatment pathways",
+    free: "Condition pages, exercise videos including Pilates for arthritis, and 111 for urgent advice",
   },
 ];
 
@@ -168,6 +213,51 @@ export default function FreeArthritisResourcesUK() {
               </li>
             ))}
           </ul>
+
+          <section className="mb-12" aria-labelledby="free-support-compared">
+            <h2 id="free-support-compared" className="font-display font-bold text-2xl mb-3">
+              Free UK arthritis support compared
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4">
+              Each charity does something different, so many people use more than one.
+              Details come from each organisation&apos;s own website and were checked on{" "}
+              {COMPARISON_CHECKED}. Opening hours can change, so confirm them with the
+              organisation before you call.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border/30">
+              <table className="w-full text-left text-sm">
+                <caption className="sr-only">
+                  Free UK arthritis information and support services compared
+                </caption>
+                <thead className="bg-muted/40">
+                  <tr>
+                    <th scope="col" className="p-3 font-semibold text-foreground">Organisation</th>
+                    <th scope="col" className="p-3 font-semibold text-foreground">Best for</th>
+                    <th scope="col" className="p-3 font-semibold text-foreground">Free support it lists</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {COMPARISON.map((row) => (
+                    <tr key={row.name} className="border-t border-border/30 align-top">
+                      <th scope="row" className="p-3 font-semibold text-foreground">
+                        <a
+                          href={row.href}
+                          className="text-primary underline underline-offset-2"
+                          {...(row.href.startsWith("https://livingwitharthritis.org.uk")
+                            ? {}
+                            : { rel: "noopener noreferrer", target: "_blank" })}
+                        >
+                          {row.name}
+                        </a>
+                      </th>
+                      <td className="p-3 text-muted-foreground">{row.bestFor}</td>
+                      <td className="p-3 text-muted-foreground">{row.free}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
 
           <RecommendedNextStep path="/guides/free-arthritis-resources-uk" placement="mid" />
           <section className="pt-8 border-t border-border/30">

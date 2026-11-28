@@ -268,7 +268,7 @@ question: "What is knee arthritis?",
     ],
 question: "I've just been diagnosed with arthritis — what should I do?",
     answer:
-      "Book a rheumatology follow-up if not already arranged, start gentle daily movement, and read up on your specific type. NICE recommends beginning exercise and joint protection within weeks of diagnosis for best long-term outcomes. Track symptoms, ask your GP about pain relief options, and consider our free virtual physiotherapy triage.",
+      "Get a copy of your diagnosis letter, confirm which type of arthritis you have, and ask how soon you will see rheumatology and who to contact between appointments. Keep up gentle daily movement. If it is rheumatoid arthritis, NICE NG100 says disease-modifying treatment such as methotrexate should start as soon as possible, ideally within 3 months of persistent symptoms. Do not stop prescribed medicines without advice.",
     faqs: [
       { q: "What should I ask at my first rheumatology appointment?", a: "Ask about your arthritis type, medicines, flare plan, work adjustments, and when to seek urgent help. Bring a written symptom diary and medication list." },
       { q: "Should I rest completely after diagnosis?", a: "No — short rests during flares help, but daily gentle movement usually protects joints better than bed rest. Check specific advice with your clinical team." },

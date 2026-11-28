@@ -19,6 +19,20 @@ describe("llms.txt structure for answer engines", () => {
     expect(llms).not.toMatch(/Living With Arthritis UK/);
   });
 
+  it("maps each common UK question to one best page", () => {
+    expect(llms).toContain("## Best page for common UK questions");
+    for (const path of [
+      "/guides/knee-exercises-for-osteoarthritis",
+      "/guides/benefits-pip",
+      "/guides/diet",
+      "/guides/newly-diagnosed",
+      "/guides/free-arthritis-resources-uk",
+      "/arthritis-flare-ups",
+    ]) {
+      expect(llms).toContain(`${BASE}${path}`);
+    }
+  });
+
   it("links only to live, indexable pages in those sections", () => {
     const start = llms.indexOf("## Mission");
     const end = llms.indexOf("## Source-based priority answers");
