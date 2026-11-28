@@ -72,7 +72,7 @@ export default function HealthTools() {
                   <TabsTrigger
                     key={tool.id}
                     value={tool.id}
-                    className="flex flex-col items-center gap-1 py-3 px-2 rounded-lg data-[state=active]:bg-background data-[state=active]:shadow-sm text-xs sm:text-sm"
+                    className="flex flex-col min-w-0 whitespace-normal break-words text-center items-center gap-1 py-3 px-2 rounded-lg data-[state=active]:bg-background data-[state=active]:shadow-sm text-xs sm:text-sm"
                   >
                     <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                     <span className="font-semibold leading-tight">{tool.label}</span>
