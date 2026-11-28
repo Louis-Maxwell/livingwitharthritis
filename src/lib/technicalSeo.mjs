@@ -24,6 +24,7 @@ const NON_HEALTH_GUIDE_PATHS = new Set([
   '/guides/work-with-arthritis',
   '/guides/disability-support',
   '/guides/free-arthritis-resources-uk',
+  '/guides/caring-for-someone-with-arthritis',
   '/guides/health-services',
   '/guides/nhs-vs-private-rheumatology',
   '/guides/physio-self-referral-vs-gp-referral',

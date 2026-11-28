@@ -1,3 +1,4 @@
+import PublisherLine from "@/components/seo/PublisherLine";
 import { useEffect } from "react";
 import TECHNICAL from "@/data/priorityPageTechnical.json";
 import { Link } from "react-router-dom";
@@ -93,6 +94,7 @@ export default function PipEvidenceDiary() {
 
         <p className="mb-3 text-sm text-foreground">Published by <Link to="/about" className="underline">Living With Arthritis</Link>. Contact <a href="mailto:info@livingwitharthritis.org.uk" className="underline">info@livingwitharthritis.org.uk</a> about corrections. A named original author and specialist welfare-rights review are not recorded for this resource.</p>
         <p className="mb-4 text-sm text-muted-foreground">{TECHNICAL[PATH].note}</p>
+        <div className="mb-4"><PublisherLine /></div>
         <EducationalDisclaimerBox reviewStatus="pending" pendingText="A historical clinical self-review label was shown for 23 October 2026. It does not establish a specialist benefits review or approval of this technical update." />
         <TopicClusterNav path="/guides/benefits-pip" />
 

@@ -98,63 +98,6 @@ export const FindSpecialistStub = () => (
 
 // â”€â”€â”€â”€â”€ Community & Support â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-const CONNECT_GROUPS_FAQS: StubPageFAQ[] = [
-  { q: "What are connect groups?", a: "Connect groups are small, peer-led communities of people living with arthritis who meet regularly — online or in person — to share experiences, swap tips, and support each other through flares, treatment changes and life events." },
-  { q: "Are the groups moderated?", a: "Yes — every group has a trained volunteer facilitator who follows our community guidelines. Medical advice is never given peer-to-peer; the facilitator signposts to appropriate clinical resources where needed." },
-  { q: "Do I need to book?", a: "Most groups ask you to register once so they can send the meeting link and a welcome note. Drop-in spaces are also available for people who prefer to attend anonymously." },
-  { q: "Can I join more than one?", a: "Yes. Many members join a condition-specific group (e.g., rheumatoid arthritis) and a life-stage group (e.g., parents with arthritis, young adults, retirees) to cover different aspects of their experience." },
-  { q: "Is it free?", a: "Yes — all groups are free to join. Donations are welcomed but never required, and no one is turned away on cost grounds." },
-  { q: "Can I start my own group?", a: "Yes. We provide a facilitator training pack, group resources and ongoing support. Get in touch through our contact form to express interest." },
-];
-
-export const ConnectGroupsStub = () => (
-  <StubPage
-    slug="community/connect-groups"
-    title="Connect Groups: UK Arthritis Peer Support Communities"
-    description="Free, volunteer-led peer support groups for people with arthritis across the UK — meet online or in person, by condition, life stage or location."
-    answer="Connect groups are free, facilitated peer communities for people living with arthritis. They meet online or in person, organised by condition (OA, RA, gout, lupus) or life stage (young adults, parents, retirees). Every group is moderated, and joining is free. The former buddy programme now points here."
-    breadcrumbs={[home, communityCrumb, { label: "Connect Groups", href: "/community/connect-groups" }]}
-    faqs={CONNECT_GROUPS_FAQS}
-    intro={
-      <>
-        <section aria-labelledby="connect-enquiry-heading" className="mb-8 rounded-xl border border-primary/20 bg-primary/5 p-5 sm:p-6">
-          <h2 id="connect-enquiry-heading" className="text-xl font-semibold text-foreground">Ask about a group</h2>
-          <p className="mt-3">Tell us whether you are looking for online or in-person peer support, and your area if relevant. You do not need to share your medical history to ask.</p>
-          <a href="/contact" className="mt-4 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-5 py-3 font-semibold text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Ask about Connect Groups</a>
-          <p className="mt-3 text-sm text-muted-foreground">This is an enquiry, not a group booking or confirmation of a place. The contact form opens a draft in your email app. Check it and press Send there.</p>
-        </section>
-        <p>
-          Peer support helps when medical appointments are short and friends or family do not fully understand flares, pacing or treatment side effects.
-          Our connect groups give you a regular, moderated space to share what is working, ask practical questions and feel less isolated — online or in person.
-        </p>
-        <p>
-          Groups are organised by condition and by life stage, so you can join an osteoarthritis or rheumatoid arthritis circle and also a young-adult or carer group if that fits.
-          Facilitators are trained volunteers; they do not give medical advice, and they will signpost to clinical or helpline support when needed.
-        </p>
-        <h2 className="text-xl font-semibold text-foreground mt-8 mb-3">Looking for a buddy?</h2>
-        <p>
-          One-to-one buddy matching has moved into connect groups so support stays moderated and sustainable.
-          Bookmarks to <code>/buddy</code> redirect here. Join a small group first; facilitators can help you find a regular peer contact within that community.
-        </p>
-        <p className="mt-4">
-          Alongside groups, explore <a href="/guides/exercise" className="text-primary underline">exercise guides</a>,{" "}
-          <a href="/guides/diet" className="text-primary underline">diet guidance</a>,{" "}
-          <a href="/advocacy" className="text-primary underline">patient advocacy</a>, and the{" "}
-          <a href="/helpline" className="text-primary underline">helpline</a> if you need a quieter conversation.
-        </p>
-      </>
-    }
-    relatedLinks={[
-      { label: "Community hub", href: "/community" },
-      { label: "Patient advocacy", href: "/advocacy" },
-      { label: "Patient stories", href: "/stories" },
-      { label: "Helpline & support", href: "/helpline" },
-      { label: "Exercise hub", href: "/guides/exercise" },
-      { label: "Diet hub", href: "/guides/diet" },
-    ]}
-  />
-);
-
 const EVENTS_FAQS: StubPageFAQ[] = [
   { q: "What kinds of events do you run?", a: "Monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise demonstrations, family workshops, and occasional in-person community days across the UK." },
   { q: "Are events free?", a: "Yes — all our educational events are free. Some specialist workshops invite a voluntary donation to cover speaker costs, but this is never a condition of attendance." },
@@ -207,31 +150,6 @@ export const PodcastsStub = () => (
   />
 );
 
-const HELPLINE_FAQS: StubPageFAQ[] = [
-  { q: "How do I contact the helpline?", a: "Call 07760 512 084 (weekdays) and you'll speak to a real person, not a chatbot." },
-  { q: "What can the helpline help with?", a: "Individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines — your GP or pharmacist is the right contact — and we don't replace your clinical team." },
-  { q: "Is the helpline confidential?", a: "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties." },
-  { q: "Can you give me medical advice?", a: "We can't diagnose, prescribe or advise on medicines. We can talk through what your diagnosis means and your benefits options, and help you find evidence-based information on this website." },
-  { q: "When can I call?", a: "The helpline is staffed on weekdays." },
-  { q: "Is there a cost?", a: "No — all our support is free. We're funded by donations and grants, never by selling your data or by advertising." },
-];
-
-export const HelplineStub = () => (
-  <StubPage
-    slug="helpline"
-    title="Support & Helpline: Talk to a Real Person"
-    description="UK arthritis helpline — call 07760 512 084 (weekdays). Individual advice about your diagnosis and benefits, and help finding information on this website."
-    answer="Call 07760 512 084 on weekdays to reach our helpline: a real person, not a chatbot. We offer individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines."
-    breadcrumbs={[home, communityCrumb, { label: "Helpline", href: "/helpline" }]}
-    faqs={HELPLINE_FAQS}
-    relatedLinks={[
-      { label: "Contact us", href: "/contact" },
-      { label: "Connect groups", href: "/community/connect-groups" },
-      { label: "Newly diagnosed", href: "/guides/newly-diagnosed" },
-      { label: "Mental health support", href: "/arthritis-mental-health" },
-    ]}
-  />
-);
 
 // â”€â”€â”€â”€â”€ Get Involved â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 

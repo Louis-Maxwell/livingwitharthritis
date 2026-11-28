@@ -109,9 +109,7 @@ const STATIC_EXCLUDE = new Set([
   // service claims and editorial content have been approved.
   "/guides/insurance-coverage",
   "/tools/find-specialist",
-  "/community/connect-groups",
   "/events",
-  "/helpline",
   "/volunteer",
   "/advocacy",
   "/research",

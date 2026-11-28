@@ -1,3 +1,4 @@
+import PublisherLine from "@/components/seo/PublisherLine";
 import { Helmet } from "react-helmet-async";
 import { enforceTitle } from "@/lib/seoMeta";
 import TECHNICAL from "@/data/priorityPageTechnical.json";
@@ -157,6 +158,7 @@ export default function ExerciseGuide() {
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">For osteoarthritis, NICE recommends therapeutic exercise tailored to your needs, including local muscle strengthening and general aerobic fitness. General adult activity guidance aims towards 150 minutes of moderate activity a week and strengthening on at least two days, but some activity is better than none. These are population goals, not a starting prescription or a requirement to exercise through a flare. Start with what is manageable and agree adaptations if you have other conditions, falls, surgery or significant symptoms.</p>
           <p className="text-sm text-muted-foreground">{meta.note}</p>
           <p className="text-sm text-foreground">Historical review attribution: <Link to="/authors/maxwell" className="underline">Louis Maxwell, HCPC PH128483</Link>. The previous page records 10 November 2026. This wording update is not a new or independent clinical review.</p>
+          <PublisherLine />
           <AeoEnhancement route="/guides/exercise" injectSchema={false} hideReviewBadge updatedAt={meta.updatedAt} />
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/exercise" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-foreground" />

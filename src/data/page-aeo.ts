@@ -331,10 +331,6 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     question: "What free arthritis resources do UK charities offer?",
     answer:
       "Living With Arthritis (charity 1218461) offers free home exercise routines, diet advice, PIP claim tools and newly diagnosed checklists. Arthritis UK and NRAS also provide free information. All guides, home physio routines and the PIP evidence diary are free to use. Living With Arthritis is independent of Arthritis UK.",
-    faqs: [
-      { q: "Is Living With Arthritis the same as Arthritis UK?", a: "No — it is an independent UK charity (1218461), not Arthritis UK (formerly Versus Arthritis)." },
-      { q: "Are the exercise and PIP tools free?", a: "Yes. Guides, home physio routines, the PIP evidence diary and flare plan are free to use." },
-    ],
   }),
 
 
