@@ -5,6 +5,65 @@ export function cleanBrand(value) {
     'Living With Arthritis');
 }
 
+/** Search-result limits. Every <title> and meta description is held to these. */
+export const SEO_TITLE_MAX = 60;
+export const SEO_DESCRIPTION_MAX = 155;
+export const BRAND_SUFFIX = ' | Living With Arthritis';
+
+/** Last-resort cut at a word boundary, with an ellipsis. */
+export function truncateOnWord(text, max) {
+  const value = String(text ?? '');
+  if (value.length <= max) return value;
+  const slice = value.slice(0, max - 1);
+  const space = slice.lastIndexOf(' ');
+  const base = space > max * 0.6 ? slice.slice(0, space) : slice;
+  return base.replace(/[\s\-–—,;:.&]+$/, '') + '…';
+}
+
+const DANGLING_END = /\s(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&)$/i;
+
+/**
+ * Shorten a long title without an ellipsis where possible: drop a trailing
+ * "(UK)" / "in the UK" / year, then cut at the last clause break (":", "—",
+ * "–", ",", "?") that leaves a complete phrase of at least 24 characters.
+ * Falls back to a word-boundary cut with an ellipsis.
+ */
+export function shortenTitle(value, max = SEO_TITLE_MAX) {
+  let title = cleanBrand(value).replace(/\s+/g, ' ').trim();
+  if (title.length <= max) return title;
+  for (const pattern of [/\s*\(UK\)$/i, /\s+in the UK$/i, /,?\s+UK$/i, /\s+(?:19|20)\d{2}$/]) {
+    title = title.replace(pattern, '').trim();
+    if (title.length <= max) return title;
+  }
+  let best = '';
+  for (const match of title.matchAll(/\s*(?::|—|–|,|\?|\|)\s/g)) {
+    const cut = title.slice(0, match.index + (match[0].trim() === '?' ? 1 : 0)).replace(/[\s,:;—–|]+$/, '');
+    if (cut.length >= 24 && cut.length <= max && !DANGLING_END.test(cut)) best = cut;
+  }
+  return best || truncateOnWord(title, max);
+}
+
+/**
+ * Final <title>: "Headline | Living With Arthritis" when it fits in 60
+ * characters, otherwise the headline alone (never a second or clipped brand),
+ * shortened at a clause break if it is still too long.
+ */
+export function fitSeoTitle(value, { brand = true } = {}) {
+  const raw = cleanBrand(value).replace(/\s+/g, ' ').trim();
+  const headline = raw.endsWith(BRAND_SUFFIX) ? raw.slice(0, -BRAND_SUFFIX.length).trim() : raw;
+  if (!headline) return brand ? BRAND_SUFFIX.slice(3) : '';
+  if (brand || raw.endsWith(BRAND_SUFFIX)) {
+    const branded = `${headline}${BRAND_SUFFIX}`;
+    if (branded.length <= SEO_TITLE_MAX) return branded;
+  }
+  return shortenTitle(headline, SEO_TITLE_MAX);
+}
+
+/** Meta description held to 155 characters at a word boundary. */
+export function fitSeoDescription(value) {
+  return truncateOnWord(cleanBrand(value).trim().replace(/\s+/g, ' '), SEO_DESCRIPTION_MAX);
+}
+
 export function canonicalPath(value) {
   const path = String(value || '/').split(/[?#]/)[0];
   return ('/' + path.replace(/^\/+/, '')).replace(/\/{2,}/g, '/')

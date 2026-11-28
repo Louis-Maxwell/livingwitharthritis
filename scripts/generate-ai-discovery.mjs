@@ -107,11 +107,15 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
       ...(entry.sources || []).map((s) => `Reference: ${text(s.label)}: ${s.url}`), '');
   }
   lines.push('## Topic and service directory', '', 'Titles below are navigation labels, not clinical recommendations. Check the destination page before using its information.', '');
+  // Only list pages the sitemap publishes (indexable, real content). Glossary
+  // stubs without a written definition and noindex utilities stay out.
+  const sitemapPaths = new Set([...readFileSync(resolve('public/sitemap.xml'), 'utf8')
+    .matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/'));
   const seen = new Set();
   for (const path of Object.keys(routes).sort()) {
     const canonical = resolveInternalHref(path);
     const entry = routes[canonical];
-    if (seen.has(canonical) || !entry || entry.noindex || isRedirectedPath(canonical) || /^\/(blog\/|arthritis-support\/|pets(?:\/|$))/.test(canonical)) continue;
+    if (seen.has(canonical) || !entry || entry.noindex || isRedirectedPath(canonical) || !sitemapPaths.has(canonical) || /^\/(blog\/|arthritis-support\/|pets(?:\/|$))/.test(canonical)) continue;
     seen.add(canonical);
     lines.push(`- [${text(entry.title || entry.about || canonical)}](${BASE}${canonical})`);
   }

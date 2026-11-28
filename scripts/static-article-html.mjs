@@ -167,7 +167,17 @@ export function labelArticleSections(html) {
 export function buildStaticArticleInner(data) {
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
-  const bodyHtml = labelArticleSections(composeArticleBody(data));
+  let bodyHtml = labelArticleSections(composeArticleBody(data));
+  // The direct answer belongs right after the H1. When the captured body
+  // already holds it as its own paragraph, move it up instead of repeating it.
+  if (data?.answer) {
+    const own = `<p>${data.answer}</p>`;
+    if (bodyHtml.includes(own)) {
+      bodyHtml = bodyHtml.replace(own, "")
+        // Drop a passage section left holding only its heading.
+        .replace(/<section aria-labelledby="passage-[^"]*"><h2 id="[^"]*">[^<]*<\/h2>\s*<\/section>/, "");
+    }
+  }
   const answer = data?.answer && !bodyHtml.includes(data.answer)
     ? `<aside role="region" aria-label="Quick Answer" class="direct-answer-capsule answer-box"><blockquote data-callout="note"><p><strong>Note</strong></p>${readableParagraphs(data.answer).map(paragraph => `<p><strong>${escText(paragraph)}</strong></p>`).join("")}</blockquote></aside>`
     : "";

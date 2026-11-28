@@ -318,7 +318,7 @@ question: "How do I relieve arthritis pain?",
     ],
 question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
-      "The most effective knee osteoarthritis exercises strengthen the quadriceps and hamstrings to offload the joint. NICE guideline NG226 recommends therapeutic exercise as core treatment. Start with straight-leg raises, seated knee extensions, and shallow sit-to-stands. Aim for two to three sets of ten repetitions daily, stopping if sharp pain or sudden swelling occurs.",
+      "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.",
     takeaways: [
       "NICE NG226 lists therapeutic exercise, and weight management if appropriate, as core treatments for osteoarthritis.",
       "Long-term, regular exercise increases the benefits, reducing pain and improving function and quality of life (NICE NG226).",
@@ -337,7 +337,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/can-exercise-make-osteoarthritis-worse": withDefaults({
     question: "Can exercise make osteoarthritis worse?",
     answer:
-      "No — done correctly, exercise reduces OA pain and slows progression. Some soreness during and up to 2 hours after exercise is normal. Sharp, sudden or persistent pain lasting more than 24 hours means you've done too much; scale back but don't stop.",
+      "Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.",
   }),
   "/guides/fall-prevention-older-adults": withDefaults({
     question: "How can older adults prevent falls?",
@@ -384,7 +384,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
     answer:
-      "Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.",
+      "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",

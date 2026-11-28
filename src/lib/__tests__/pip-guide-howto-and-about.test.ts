@@ -14,10 +14,10 @@ const words = (s: string) => s.trim().split(/\s+/).length;
 const data = headData as Record<string, Record<string, unknown>>;
 
 describe("/guides/benefits-pip claim answer", () => {
-  it("has a 45-65 word answer with the verified claim facts", () => {
+  it("has a 40-52 word answer with the claim facts verified against GOV.UK", () => {
     expect(words(PIP_GUIDE_ANSWER)).toBeGreaterThanOrEqual(40);
     expect(words(PIP_GUIDE_ANSWER)).toBeLessThanOrEqual(52);
-    for (const fact of ["Personal Independence Payment (PIP)", "PIP2 questionnaire", "medical evidence", "daily living or mobility"]) {
+    for (const fact of ["Personal Independence Payment (PIP)", "How your disability affects you", "supporting documents", "daily living or mobility"]) {
       expect(PIP_GUIDE_ANSWER).toContain(fact);
     }
     expect(PAGE_AEO["/guides/benefits-pip"].answer).toBe(PIP_GUIDE_ANSWER);
