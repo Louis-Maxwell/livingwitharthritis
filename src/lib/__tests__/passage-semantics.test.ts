@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import flagship from "@/data/arthritisFlagshipApproved.json";
 import approvedKeywordCopy from "@/data/libraryKeyword25.json";
 import { describe, it, expect } from "vitest";

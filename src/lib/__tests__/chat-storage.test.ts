@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { beforeEach, describe, expect, it } from "vitest";
 import { clearChatProfile, loadChatProfile, saveChatProfile } from "@/lib/chatProfile";
 import { clearAnonChatHistory, loadAnonChatHistory, saveAnonChatHistory } from "@/lib/chatHistory";
