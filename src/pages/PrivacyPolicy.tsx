@@ -65,7 +65,7 @@ const PrivacyPolicy = () => (
             <p>We may collect the following types of personal information:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
               <li><strong>Contact details:</strong> Your name, email address and phone number when you email us (many site forms currently open your email client via mailto) or contact us by phone.</li>
-              <li><strong>Health-related information:</strong> Details you voluntarily share about your arthritis condition when using our self-help tools or chatbot.</li>
+              <li><strong>Health-related information:</strong> Details you voluntarily share about your arthritis condition when using our self-help tools or help chat.</li>
               <li><strong>Usage data:</strong> Information about how you navigate our website, including pages visited, time spent and device information, collected through cookies and similar technologies.</li>
               <li><strong>Donation data:</strong> Payment information processed securely through our payment provider when you make a donation. We do not store full card details.</li>
               <li><strong>Communication records:</strong> Content of messages you send us by email, phone, or (if enabled) chat feedback tools. We do not currently operate a server-side form database on this website.</li>

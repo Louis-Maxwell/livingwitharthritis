@@ -83,7 +83,7 @@ const AITransparency = () => {
             Our review process
           </h2>
           <ul className="space-y-3 text-foreground/85 list-disc list-inside">
-            <li>Pages carrying a clinical-review badge have been reviewed by Maxwell. All published guides have been reviewed by Maxwell.</li>
+            <li>Only pages carrying a clinical-review badge, with a review date, have a recorded review by Maxwell. Other pages show that they are awaiting review.</li>
             <li>
               Content is evidence-based, drawing on NICE guidelines, Cochrane
               reviews, and peer-reviewed research.
