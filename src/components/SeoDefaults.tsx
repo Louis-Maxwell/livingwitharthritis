@@ -73,7 +73,7 @@ const MANAGED_META = [
  * Anything else came from the static index.html template and may be pruned.
  */
 function isAppManaged(el: Element): boolean {
-  if (el.hasAttribute("data-rh")) return true;
+  if (el.hasAttribute("data-rh") || el.id === "priority-technical-page") return true;
   return Object.keys(el).some((key) => key.startsWith("__react"));
 }
 
