@@ -1,5 +1,5 @@
 import { beforeAll, describe, it, expect, vi } from "vitest";
-import { render, screen, waitFor } from "@testing-library/react";
+import { act, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
@@ -63,19 +63,25 @@ beforeAll(async () => {
   await loadMarkdownParser();
 });
 
-function renderBlogPost(slug: string) {
+async function renderBlogPost(slug: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
-  return render(
-    <HelmetProvider>
-      <QueryClientProvider client={qc}>
-        <MemoryRouter initialEntries={[`/blog/${slug}`]}>
-          <Routes>
-            <Route path="/blog/:slug" element={<BlogPostPage />} />
-          </Routes>
-        </MemoryRouter>
-      </QueryClientProvider>
-    </HelmetProvider>
-  );
+  let result!: ReturnType<typeof render>;
+  // Lazy sections resolve inside act() so React does not warn about
+  // suspended resources finishing outside a test boundary.
+  await act(async () => {
+    result = render(
+      <HelmetProvider>
+        <QueryClientProvider client={qc}>
+          <MemoryRouter initialEntries={[`/blog/${slug}`]}>
+            <Routes>
+              <Route path="/blog/:slug" element={<BlogPostPage />} />
+            </Routes>
+          </MemoryRouter>
+        </QueryClientProvider>
+      </HelmetProvider>
+    );
+  });
+  return result;
 }
 
 // Lazy import to let mocks register first
@@ -86,7 +92,7 @@ beforeAll(async () => {
 });
 
 describe("BlogPost Page", () => {
-  it("shows loading skeleton when data is loading", () => {
+  it("shows loading skeleton when data is loading", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: undefined,
       isLoading: true,
@@ -94,13 +100,13 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     // Skeleton elements should render (no article title visible)
     expect(screen.queryByText("Managing Arthritis Pain")).not.toBeInTheDocument();
     expect(screen.getByTestId("header")).toBeInTheDocument();
   });
 
-  it("shows the noindex 404 experience for a missing article", () => {
+  it("shows the noindex 404 experience for a missing article", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: null,
       isLoading: false,
@@ -108,14 +114,14 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("nonexistent");
+    await renderBlogPost("nonexistent");
     expect(
       screen.getByRole("heading", { level: 1, name: /could not find that page/i }),
     ).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Article library" })).toBeInTheDocument();
   });
 
-  it("renders article title, author, and reviewer", () => {
+  it("renders article title, author, and reviewer", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: mockArticle,
       isLoading: false,
@@ -123,7 +129,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getByRole("heading", { level: 1, name: "Managing Arthritis Pain" })).toBeInTheDocument();
     expect(screen.getByText("Dr. Sarah Johnson")).toBeInTheDocument();
     expect(screen.getByText("MSc Physiotherapy")).toBeInTheDocument();
@@ -133,7 +139,7 @@ describe("BlogPost Page", () => {
     expect(screen.getAllByText(/Reviewed by Maxwell/).length).toBeGreaterThan(0);
   });
 
-  it("renders publish date in en-GB format", () => {
+  it("renders publish date in en-GB format", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: mockArticle,
       isLoading: false,
@@ -141,11 +147,11 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getByText("15 June 2025")).toBeInTheDocument();
   });
 
-  it("does not display visitor or view counts (no fake engagement metrics)", () => {
+  it("does not display visitor or view counts (no fake engagement metrics)", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: mockArticle,
       isLoading: false,
@@ -153,7 +159,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     // Listing/post UI refuses fabricated or orphan view metrics.
     expect(screen.queryByText("42")).not.toBeInTheDocument();
     expect(screen.queryByText(/views/i)).not.toBeInTheDocument();
@@ -161,7 +167,7 @@ describe("BlogPost Page", () => {
     expect(screen.getAllByRole("button", { name: /bookmark/i }).length).toBeGreaterThan(0);
   });
 
-  it("renders breadcrumb navigation", () => {
+  it("renders breadcrumb navigation", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: mockArticle,
       isLoading: false,
@@ -169,12 +175,12 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getByText("Home")).toBeInTheDocument();
     expect(screen.getAllByText("Guides")[0]).toBeInTheDocument();
   });
 
-  it("provides an article PDF download button on every blog article", () => {
+  it("provides an article PDF download button on every blog article", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: mockArticle,
       isLoading: false,
@@ -182,7 +188,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getByRole("button", { name: /download article pdf/i })).toBeInTheDocument();
   });
 
@@ -194,7 +200,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getAllByTestId("share").length).toBeGreaterThan(0);
     await waitFor(() => {
       expect(screen.getByTestId("related")).toBeInTheDocument();
@@ -203,7 +209,7 @@ describe("BlogPost Page", () => {
     });
   });
 
-  it("uses default author when article has no author", () => {
+  it("uses default author when article has no author", async () => {
     const noAuthor = { ...mockArticle, author: null, author_credentials: null };
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: noAuthor,
@@ -212,19 +218,19 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.getByText("Living With Arthritis Editorial Team")).toBeInTheDocument();
     expect(screen.getByText("Editorial content")).toBeInTheDocument();
   });
 
-  it("keeps hooks above early returns when loading then 404ing", () => {
+  it("keeps hooks above early returns when loading then 404ing", async () => {
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
       data: undefined,
       isLoading: true,
       isSuccess: false,
       isError: false,
     });
-    const first = renderBlogPost("missing-article");
+    const first = await renderBlogPost("missing-article");
     expect(screen.queryByText("Managing Arthritis Pain")).not.toBeInTheDocument();
 
     (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
@@ -234,7 +240,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
     first.unmount();
-    renderBlogPost("missing-article");
+    await renderBlogPost("missing-article");
     expect(
       screen.getByRole("heading", { level: 1, name: /could not find that page/i }),
     ).toBeInTheDocument();
@@ -253,7 +259,7 @@ describe("BlogPost Page", () => {
       isError: false,
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     expect(screen.queryByText(/Reviewed by Clinical Advisory Panel/)).not.toBeInTheDocument();
     expect(
       screen.queryByRole("heading", { name: "Sources & References" }),
