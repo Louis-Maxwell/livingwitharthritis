@@ -53,7 +53,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
     ],
   },
   amitriptyline: {
-    title: "Amitriptyline for pain: UK arthritis and fibro guide",
+    title: "Amitriptyline for pain: arthritis and fibro guide for the UK",
     description:
       "How amitriptyline is used in the UK for nerve pain, fibromyalgia and sleep — typical doses, side effects, and what to ask your GP or pharmacist.",
     related: [
