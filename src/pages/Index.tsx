@@ -10,11 +10,10 @@
  */
 
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { lazy, Suspense, useEffect } from "react";
-import { Helmet } from "react-helmet-async";
+import { lazy, Suspense } from "react";
 
 import Header from "@/components/Header";
-import { HOMEPAGE_INTRODUCTION, CHARITY_MISSION } from "@/data/reviewedPublicCopy";
+import HomeHead from "@/components/landing/HomeHead";
 import MotivationMarquee from "@/components/landing/MotivationMarquee";
 import ScrollProgress from "@/components/ScrollProgress";
 import ErrorBoundary from "@/components/ErrorBoundary";
@@ -27,13 +26,12 @@ import OAHero from "@/components/landing/OAHero";
 import HomeTrustStrip from "@/components/landing/HomeTrustStrip";
 import HomeJobRouter from "@/components/landing/HomeJobRouter";
 import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
-import InteractiveStartPath from "@/components/landing/InteractiveStartPath";
 const HomeGuidesShowcase = lazy(() => import("@/components/blog/HomeGuidesShowcase"));
+const InteractiveStartPath = lazyWithRetry(() => import("@/components/landing/InteractiveStartPath"));
+const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeAnswerSummary"));
 
 // Everything below the router mounts only when scrolled near, so it never
 // competes with the hero for bandwidth or main-thread time on first load.
-// Below the fold; its page-aeo dataset (~47 KB) stays out of the entry bundle.
-const AeoEnhancement = lazyWithRetry(() => import("@/components/seo/AeoEnhancement"));
 const JointExerciseSection = lazyWithRetry(() => import("@/components/JointExerciseSection"));
 const HomeToolsBand = lazyWithRetry(() => import("@/components/landing/HomeToolsBand"));
 const HomeZakatLink = lazyWithRetry(() => import("@/components/landing/HomeZakatLink"));
@@ -46,85 +44,12 @@ const NextReadStrip = lazyWithRetry(() => import("@/components/NextReadStrip"));
 const BackToTopButton = lazyWithRetry(() => import("@/components/landing/BackToTopButton"));
 const MobileBottomCTA = lazyWithRetry(() => import("@/components/landing/MobileBottomCTA"));
 
-const SITE_URL = "https://livingwitharthritis.org.uk";
-
 const SectionFallback = () => <div className="h-32" aria-hidden="true" />;
 
 function HomePage() {
-  useEffect(() => {
-    // Organization / WebSite JSON-LD is emitted once by
-    // <RootOrganizationSchema /> (and the matching static scripts in
-    // index.html). A second MedicalOrganization here split the entity
-    // and omitted the charity number.
-    const breadcrumbId = "ld-home-breadcrumb";
-    document.getElementById(breadcrumbId)?.remove();
-    const breadcrumbScript = document.createElement("script");
-    breadcrumbScript.type = "application/ld+json";
-    breadcrumbScript.id = breadcrumbId;
-    breadcrumbScript.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: SITE_URL + "/",
-        },
-      ],
-    });
-    document.head.appendChild(breadcrumbScript);
-
-    return () => {
-      document.getElementById(breadcrumbId)?.remove();
-    };
-  }, []);
-
   return (
     <>
-      <Helmet>
-        <title>Living With Arthritis: Pain Relief & Flare-Up Help</title>
-        <meta
-          name="description"
-          content="Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461."
-        />
-        <meta
-          name="robots"
-          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={SITE_URL + "/"} />
-        <meta
-          property="og:title"
-          content="Living With Arthritis: Pain Relief & Flare-Up Help"
-        />
-        <meta
-          name="twitter:title"
-          content="Living With Arthritis: Pain Relief & Flare-Up Help"
-        />
-        <meta
-          property="og:description"
-          content="Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461."
-        />
-        <meta
-          name="twitter:description"
-          content="Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461."
-        />
-        <meta property="og:image" content={`${SITE_URL}/og/landing-share.png`} />
-        <meta property="og:image:secure_url" content={`${SITE_URL}/og/landing-share.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta
-          property="og:image:alt"
-          content="People walking together — Living With Arthritis free joint-pain support"
-        />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content={`${SITE_URL}/og/landing-share.png`} />
-        <meta
-          name="twitter:image:alt"
-          content="People walking together — Living With Arthritis free joint-pain support"
-        />
-      </Helmet>
+      <HomeHead />
 
       <div className="min-h-dvh bg-background text-foreground">
         <Header />
@@ -149,8 +74,11 @@ function HomePage() {
           {/* Topic links stay rendered without waiting for a scroll event. */}
           <HomeTopicGuides />
 
-          {/* Symptoms navigator: pick a joint and a need, routed to real guides */}
-          <InteractiveStartPath />
+          {/* Symptoms navigator: pick a joint and a need, routed to real guides.
+              Below the fold on every viewport; height reserved so nothing shifts. */}
+          <ViewportSection fallback={<div className="min-h-[46.5rem] md:min-h-[37rem]" aria-hidden="true" />}>
+            <InteractiveStartPath />
+          </ViewportSection>
 
           {/* 04 — Motion is Lotion: pick a joint for a home exercise plan */}
           <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
@@ -159,13 +87,9 @@ function HomePage() {
           </ViewportSection>
 
           {/* 05 — Answer-first summary + FAQ (single FAQPage JSON-LD) */}
-          <div className="container mx-auto px-5 md:px-10 max-w-3xl py-6">
-            <p className="text-base leading-relaxed text-foreground">{HOMEPAGE_INTRODUCTION}</p>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground">{CHARITY_MISSION}</p>
-            <Suspense fallback={null}>
-              <AeoEnhancement route="/" />
-            </Suspense>
-          </div>
+          <ViewportSection fallback={<div className="min-h-[150rem] md:min-h-[108rem]" aria-hidden="true" />}>
+            <HomeAnswerSummary />
+          </ViewportSection>
 
           {/* 06 — Conditions (target of "/#conditions" breadcrumbs) + latest */}
           <div id="conditions" className="scroll-mt-28">

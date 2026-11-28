@@ -20,7 +20,8 @@ const wellKnownAi = readFileSync(resolve("public/.well-known/ai.txt"), "utf8");
 const llms = readFileSync(resolve("public/llms.txt"), "utf8");
 const answerEngine = readFileSync(resolve("public/answer-engine.json"), "utf8");
 const aboutUs = readFileSync(resolve("src/pages/AboutUs.tsx"), "utf8");
-const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8");
+// The homepage <head> lives in landing/HomeHead.tsx since Index.tsx was split.
+const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8") + readFileSync(resolve("src/components/landing/HomeHead.tsx"), "utf8");
 const trustStrip = readFileSync(
   resolve("src/components/landing/HomeTrustStrip.tsx"),
   "utf8",
