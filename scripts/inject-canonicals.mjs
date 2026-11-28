@@ -385,6 +385,7 @@ const RENDERED_BODIES = {
     ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.json'), 'utf8')) : {}),
   ...(existsSync(resolve('scripts/data/rendered-bodies.overrides.json'))
     ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.overrides.json'), 'utf8')) : {}),
+  ...JSON.parse(readFileSync(resolve('scripts/data/priority-rendered-bodies.json'), 'utf8')),
 };
 // These independently rewritten articles must use their current authored bodies,
 // never the longer historical rendered snapshot.
@@ -1154,4 +1155,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-                           }
+}
