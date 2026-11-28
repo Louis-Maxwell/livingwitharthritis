@@ -1881,7 +1881,7 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/guides/dmards-vs-biologics
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
-## Joint Supplements vs Prescription Meds for Dogs with Arthritis
+## Dog Arthritis: Joint Supplements vs Prescription Medicines
 URL: https://livingwitharthritis.org.uk/guides/dog-arthritis-supplements-vs-prescription
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
@@ -1922,7 +1922,7 @@ A: Frailty and arthritis together respond to comprehensive geriatric assessment:
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
-## Free Arthritis Resources UK | Living With Arthritis Charity Guides & Tools
+## Free Arthritis Resources: Charity Guides and Tools
 URL: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
 Last updated: 2026-09-23
 Clinical review: check the status displayed on the source page.

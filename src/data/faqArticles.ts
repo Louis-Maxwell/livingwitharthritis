@@ -550,6 +550,7 @@ export const faqArticles: FaqArticle[] = [
     id: 28,
     slug: 'osteoarthritis-vs-rheumatoid-arthritis',
     title: 'Osteoarthritis vs Rheumatoid Arthritis',
+    seoTitle: 'Osteoarthritis vs Rheumatoid Arthritis: Key Differences',
     question: 'What is the difference between osteoarthritis and rheumatoid arthritis?',
     quickAnswer:
       'OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and can affect any age.',
