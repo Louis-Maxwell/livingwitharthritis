@@ -168,7 +168,7 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   },
   {
     path: "/guides/uk-arthritis",
-    title: "UK arthritis guide",
+    title: "Arthritis guide for the UK",
     description: "Pathways, services and the realities of UK care.",
     cluster: "support",
   },
