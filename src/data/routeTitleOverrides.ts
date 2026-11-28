@@ -1,8 +1,8 @@
 // Specific editorial titles shared by the crawler head and client head.
 // No automatic word padding or changes to the charity name.
 export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
-  "/conditions/elbow-arthritis": "Elbow Arthritis in the UK | Causes, Treatment & Exercises",
-  "/arthritis-support": "Arthritis Support Directory in the UK | Living With Arthritis",
+  "/conditions/elbow-arthritis": "Elbow Arthritis in the UK: Causes, Treatment & Exercises",
+  "/arthritis-support": "Arthritis Support Directory: Local Help Across the UK",
   "/guides/exercise": "Arthritis Exercises at Home: Free Knee, Hip & Hand Routines",
   "/conditions/juvenile-arthritis": "Juvenile Arthritis (JIA): Symptoms & Treatment in the UK",
   "/conditions/fibromyalgia": "Fibromyalgia: Symptoms, Diagnosis & Management (UK)",
