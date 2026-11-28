@@ -150,7 +150,7 @@ export default function HealthServicesGuide() {
   return (
     <>
       <Helmet>
-        <title>UK Arthritis Health Services Guide | Living With Arthritis</title>
+        <title>Arthritis Health Services Guide in the UK | Living With Arthritis</title>
         <meta name="description" content="Guide to UK arthritis services: GP referral, first contact physio, rheumatology clinics, pain management, joint replacement and mental health." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
@@ -204,7 +204,7 @@ export default function HealthServicesGuide() {
             <div className="grid sm:grid-cols-2 gap-4">
               <Link to="/guides/uk-arthritis" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">← Previous Guide</p>
-                <p className="font-bold text-foreground">Complete UK Arthritis Guide</p>
+                <p className="font-bold text-foreground">Complete Arthritis Guide for the UK</p>
               </Link>
               <Link to="/guides/benefits-pip" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">Next Guide →</p>
@@ -224,5 +224,4 @@ export default function HealthServicesGuide() {
     </>
   );
 }
-
 
