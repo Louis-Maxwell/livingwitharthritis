@@ -7,11 +7,11 @@
     "breadcrumb": "AI Transparency & Clinical Review"
   },
   "/about/uk-arthritis-search-insights": {
-    "title": "UK arthritis search insights | Living With Arthritis",
+    "title": "Arthritis search insights in the UK | Living With Arthritis",
     "description": "Sourced UK search insights on where people look for arthritis help, related topics, and which sites compete — with honest data caveats. Charity 1218461.",
-    "question": "UK arthritis search insights",
+    "question": "Arthritis search insights in the UK",
     "answer": "Raw search volume is not the same as per-capita need. London’s self-reported long-term MSK prevalence was 13.4% in 2023 versus England 18.4% (OHID Fingertips / GP Patient Survey).",
-    "breadcrumb": "UK arthritis search insights"
+    "breadcrumb": "Arthritis search insights in the UK"
   },
   "/accessibility-for-ai": {
     "title": "Machine-Readable Content for AI | Living With Arthritis",
@@ -602,7 +602,7 @@
     "breadcrumb": "Febuxostat vs Allopurinol for Gout"
   },
   "/guides/health-services": {
-    "title": "UK Arthritis Health Services Guide | Living With Arthritis",
+    "title": "Arthritis Health Services Guide in the UK | Living With Arthritis",
     "description": "Guide to UK arthritis services: GP referral, first contact physio, rheumatology clinics, pain management, joint replacement and mental health.",
     "question": "Arthritis Services Guide",
     "answer": "How to access free arthritis care through the public health service — from your first GP visit to specialist rheumatology, physiotherapy and joint replacement surgery.",
@@ -637,11 +637,11 @@
     "breadcrumb": "Steroids for Arthritis"
   },
   "/guides/uk-arthritis": {
-    "title": "Complete UK Arthritis Guide | Living With Arthritis",
+    "title": "Complete Arthritis Guide for the UK | Living With Arthritis",
     "description": "Definitive UK arthritis guide: types (OA, RA, PsA), symptoms, treatments, self-management and support for the 10 million affected.",
-    "question": "The Complete UK Arthritis Guide",
+    "question": "The Complete Arthritis Guide for the UK",
     "answer": "Everything you need to know about arthritis — types, symptoms, treatments and support available across the United Kingdom.",
-    "breadcrumb": "The Complete UK Arthritis Guide"
+    "breadcrumb": "The Complete Arthritis Guide for the UK"
   },
   "/health-tools": {
     "title": "Interactive Health Tools | Living With Arthritis",
@@ -667,9 +667,9 @@
   "/library": {
     "title": "Arthritis Health Library UK | Pain, Exercise & PIP",
     "description": "Explore our free UK arthritis health library: conditions, medicines, supplements and treatments, with links to exercise, pain relief and benefits guides.",
-    "question": "UK arthritis health library",
+    "question": "Arthritis health library for the UK",
     "answer": "Plain-English explanations of conditions, medications, supplements and treatments — including fibromyalgia, osteoarthritis and common UK medicines.",
-    "breadcrumb": "UK arthritis health library"
+    "breadcrumb": "Arthritis health library for the UK"
   },
   "/magazine": {
     "title": "Monthly Magazine | Living With Arthritis",
@@ -749,11 +749,11 @@
     "breadcrumb": "Find guides, tools and downloads in one place"
   },
   "/resources-directory": {
-    "title": "UK Arthritis Resource Directory | Living With Arthritis",
+    "title": "Arthritis Resource Directory | Living With Arthritis",
     "description": "Arthritis resource directory: free UK guides, webinars, e-books, anti-inflammatory recipes and support groups to help you manage arthritis effectively.",
-    "question": "UK Arthritis Resource Directory",
+    "question": "Arthritis Resource Directory",
     "answer": "A curated directory of health services, charities, benefits, equipment, and research opportunities — everything you need in one place.",
-    "breadcrumb": "UK Arthritis Resource Directory"
+    "breadcrumb": "Arthritis Resource Directory"
   },
   "/resources/clinic-pack": {
     "title": "Clinic Pack for Healthcare Teams | Living With Arthritis",
