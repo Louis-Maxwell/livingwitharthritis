@@ -1,4 +1,7 @@
+import PRIORITY_FAQS from "@/data/priorityPageFaqs.json";
+import TECHNICAL from "@/data/priorityPageTechnical.json";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
+import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -106,32 +109,14 @@ const Tip = ({ children }: { children: React.ReactNode }) => (
 
 /* ========== PAGE ========== */
 export default function ArthritisFlareUps() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    name: "How to Manage Arthritis Flare-Ups — A Complete UK Guide",
-    description:
-      "Comprehensive UK guide to managing arthritis flare-ups: triggers, symptoms, immediate relief, diet, exercise, mental health, medications, and prevention strategies.",
-    url: "https://livingwitharthritis.org.uk/arthritis-flare-ups",
-    inLanguage: "en-GB",
-    areaServed: { "@type": "Country", name: "United Kingdom" },
-    datePublished: "2026-03-11",
-    dateModified: "2026-03-11",
-    publisher: {
-      "@type": "Organization",
-      name: "Living With Arthritis",
-      url: "https://livingwitharthritis.org.uk",
-    },
-    mainEntity: {
-      "@type": "FAQPage",
-      mainEntity: faqs.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    },
-  };
-
+  useEffect(() => {
+    const script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.id = "flare-combined-faq";
+    script.text = JSON.stringify({"@context":"https://schema.org", "@type":"FAQPage", "@id":"https://livingwitharthritis.org.uk/arthritis-flare-ups#faq", mainEntity:PRIORITY_FAQS["/arthritis-flare-ups"].map(f => ({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))});
+    document.head.appendChild(script);
+    return () => script.remove();
+  }, []);
   return (
     <>
       <Helmet>
@@ -155,28 +140,7 @@ export default function ArthritisFlareUps() {
         <meta name="twitter:description" content="Expert UK guide on managing arthritis flare-ups: triggers, relief strategies, diet, exercise and prevention." />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "HowTo",
-          "name": "How to manage an arthritis flare-up",
-          "description": "Five evidence-based steps to reduce pain and inflammation during an arthritis flare-up.",
-          "totalTime": "PT20M",
-          "step": [
-            { "@type": "HowToStep", "position": 1, "name": "Apply ice or heat", "text": "Apply an ice pack wrapped in a towel for 15–20 minutes to swollen joints. Use a warm compress for stiffness without swelling." },
-            { "@type": "HowToStep", "position": 2, "name": "Rest the joint", "text": "Reduce load on the affected joint but avoid complete immobility — perform gentle range-of-motion movements every few hours." },
-            { "@type": "HowToStep", "position": 3, "name": "Take over-the-counter pain relief", "text": "Apply topical ibuprofen gel directly to the joint as a first-line option. Oral paracetamol or ibuprofen may also help — follow dosage guidance." },
-            { "@type": "HowToStep", "position": 4, "name": "Elevate and support", "text": "Elevate swollen joints above heart level where possible. Use compression garments or splints recommended by your physiotherapist." },
-            { "@type": "HowToStep", "position": 5, "name": "Pace your activities", "text": "Break tasks into smaller chunks with rest periods. Use assistive devices to reduce joint stress and avoid the boom-and-bust cycle." }
-          ]
-        })}</script>
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "url": "https://livingwitharthritis.org.uk/arthritis-flare-ups",
-          "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".speakable-intro"] }
-        })}</script>
-      </Helmet>
+</Helmet>
 
       <Header />
       <PageBreadcrumb segments={[{ label: "Arthritis Flare-Ups" }]} />
@@ -209,7 +173,7 @@ export default function ArthritisFlareUps() {
           ))}
         </nav>
       </PageHero>
-      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><AeoEnhancement route="/arthritis-flare-ups" /></div>
+      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><p className="mt-4 text-sm text-muted-foreground">{TECHNICAL["/arthritis-flare-ups"].note}</p><AeoEnhancement route="/arthritis-flare-ups" updatedAt={TECHNICAL["/arthritis-flare-ups"].updatedAt} injectSchema={false} hideReviewBadge /></div>
 
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-8">
         <p className="speakable-intro text-muted-foreground text-base leading-relaxed mb-6">
@@ -243,6 +207,8 @@ export default function ArthritisFlareUps() {
           </p>
         </AnswerBox>
       </section>
+
+      <UrgentHelpAndSources path="/arthritis-flare-ups" />
 
       {/* ─── Main content ─── */}
       <article className="container mx-auto px-6 md:px-10 max-w-4xl py-12 lg:py-16">
@@ -597,8 +563,8 @@ export default function ArthritisFlareUps() {
           <strong>Medical disclaimer:</strong> This guide is for educational purposes only and does not replace professional medical advice. Content is aligned with publicly available national clinical and NICE guidance as of March 2026. Always consult your GP, rheumatologist, or physiotherapist before making changes to your treatment plan. In an emergency, call 999.
         </p>
         
-      <UrgentHelpAndSources path="/arthritis-flare-ups" />
-      <EducationalDisclaimerBox lastReviewed="2026-09-17" />
+
+      <EducationalDisclaimerBox reviewStatus="pending" pendingText="This page previously showed a 17 September 2026 review label. The existing medical wording is awaiting a separate safety revision and fresh clinical review. The technical update is not clinical approval." />
       <TopicClusterNav path="/arthritis-flare-ups" />
 <CrossLinkBanner preset="flareup" exclude="/arthritis-flare-ups" title="More arthritis resources" />
         <ContextualLinks
