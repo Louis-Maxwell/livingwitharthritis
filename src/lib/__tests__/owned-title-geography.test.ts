@@ -10,8 +10,8 @@ describe('owned titles keep UK separate from arthritis', () => {
     expect(read('src/pages/ResourceDirectory.tsx')).not.toContain('UK Arthritis Resource Directory');
   });
   it('protects final support and elbow titles from older head-data layers', () => {
-    expect(ROUTE_TITLE_OVERRIDES['/arthritis-support']).toBe('Arthritis Support Directory in the UK | Living With Arthritis');
-    expect(ROUTE_TITLE_OVERRIDES['/conditions/elbow-arthritis']).toBe('Elbow Arthritis in the UK | Causes, Treatment & Exercises');
+    expect(ROUTE_TITLE_OVERRIDES['/arthritis-support']).toBe('Arthritis Support Directory: Local Help Across the UK');
+    expect(ROUTE_TITLE_OVERRIDES['/conditions/elbow-arthritis']).toBe('Elbow Arthritis in the UK: Causes, Treatment & Exercises');
   });
   it('keeps generic geography out of owned navigation titles', () => {
     for (const path of ['src/components/Footer.tsx', 'src/components/InternalLinks.tsx', 'src/lib/guideRegistry.ts']) {
