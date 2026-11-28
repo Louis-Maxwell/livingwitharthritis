@@ -37,6 +37,10 @@ describe("live schema parity", () => {
     const afterStaticRemoval = normaliseRouteSchemaEntries([first[1]], "/conditions/osteoarthritis", [true]);
     expect(afterStaticRemoval[0]).toEqual(first[1]);
   });
+  it("recognizes the imperative priority page emitter as app-owned", () => {
+    const defaults = readFileSync("src/components/SeoDefaults.tsx", "utf8");
+    expect(defaults).toContain('el.id === "priority-technical-page"');
+  });
   it("does not carry an unsupported clinical date onto PIP", () => {
     expect(recordedRouteReview("/guides/benefits-pip")).toBeUndefined();
     const [page] = normaliseRouteSchemaEntries([{ "@type": "MedicalWebPage", reviewedBy: { name: "Louis Maxwell" }, lastReviewed: "2026-11-11" }], "/guides/benefits-pip");
