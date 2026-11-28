@@ -150,7 +150,7 @@ export default function HealthServicesGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Health Services Guide in the UK | Living With Arthritis</title>
+        <title>Arthritis Health Services Guide in the UK</title>
         <meta name="description" content="Guide to UK arthritis services: GP referral, first contact physio, rheumatology clinics, pain management, joint replacement and mental health." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
