@@ -14,7 +14,7 @@ export const PIP_GUIDE_DESCRIPTION = "Yes, you can claim PIP with arthritis, wor
 export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
 export const PIP_GUIDE_ANSWER =
-  "Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.";
+  "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.";
 export const PIP_GUIDE_CHECKED = ""; // No historical source-check record retained.
 
 /** Numbered claim steps: rendered as the visible <ol> and as HowTo JSON-LD. */

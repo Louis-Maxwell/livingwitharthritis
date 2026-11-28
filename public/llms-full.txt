@@ -118,7 +118,7 @@ Sources: [NHS: Arthritis](https://www.nhs.uk/conditions/arthritis/); [NICE NG226
 ### Knee osteoarthritis exercises
 Canonical: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 
-The most effective knee osteoarthritis exercises strengthen the quadriceps and hamstrings to offload the joint. NICE guideline NG226 recommends therapeutic exercise as core treatment. Start with straight-leg raises, seated knee extensions, and shallow sit-to-stands. Aim for two to three sets of ten repetitions daily, stopping if sharp pain or sudden swelling occurs.
+NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.
 
 > [!TIP]
 > - NICE NG226 lists therapeutic exercise, and weight management if appropriate, as core treatments for osteoarthritis.
@@ -144,7 +144,7 @@ Sources: [NHS: Arthritis](https://www.nhs.uk/conditions/arthritis/); [NICE NG226
 ### Claiming PIP with arthritis
 Canonical: https://livingwitharthritis.org.uk/guides/benefits-pip
 
-Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.
+You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.
 
 > [!TIP]
 > - PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.
@@ -1129,7 +1129,7 @@ URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
 Q: Can you claim PIP for arthritis?
-A: Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.
+A: You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.
 Q: Can I get PIP for arthritis?
 A: Yes, if arthritis makes everyday tasks or getting around difficult on most days and you expect this to last at least 12 months from when it started. PIP is based on how your condition affects you, not the diagnosis itself. Check the current rules on GOV.UK.
 Q: What is the PIP new claims phone number?
@@ -1219,7 +1219,7 @@ URL: https://livingwitharthritis.org.uk/guides/can-exercise-make-osteoarthritis-
 Last updated: 2026-07-01
 Clinical review: check the status displayed on the source page.
 Q: Can exercise make osteoarthritis worse?
-A: No — done correctly, exercise reduces OA pain and slows progression. Some soreness during and up to 2 hours after exercise is normal. Sharp, sudden or persistent pain lasting more than 24 hours means you've done too much; scale back but don't stop.
+A: Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
@@ -1403,7 +1403,7 @@ URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
 Q: What are the best free knee exercises for osteoarthritis in the UK?
-A: The most effective knee osteoarthritis exercises strengthen the quadriceps and hamstrings to offload the joint. NICE guideline NG226 recommends therapeutic exercise as core treatment. Start with straight-leg raises, seated knee extensions, and shallow sit-to-stands. Aim for two to three sets of ten repetitions daily, stopping if sharp pain or sudden swelling occurs.
+A: NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.
 Q: How many reps of knee exercises for osteoarthritis should I do?
 A: Aim for 2 to 3 sets of 8 to 12 repetitions of each strength exercise, two or three times a week on non-consecutive days. For quad sets, hold for 5 to 10 seconds and build up to 10 holds. If you are new to exercise, start with one set and build up over a few weeks. Regular practice over 6 to 12 weeks matters more than doing a lot in one session.
 Q: When should I stop knee exercises?
@@ -7437,7 +7437,7 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was source-checked on 25 November 2026. It has not had a fresh independent benefits or legal review. It has not yet had a fresh clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: PIP for Osteoarthritis in Both Knees: Evidence Guide
-A: Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the specific daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own walking and everyday difficulties, help or aids you need, and how your ability varies. Do not copy another person's distances or describe every day as your worst day.
+A: Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own difficulties, the help or aids you need, and how your ability varies.
 Reference: GOV.UK: PIP eligibility — https://www.gov.uk/pip/eligibility
 Reference: GOV.UK: PIP claim process — https://www.gov.uk/pip/how-to-claim
 Reference: DWP: assessment criteria and reliability — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria

@@ -6173,11 +6173,11 @@
     ]
   },
   "/blog/arthritis-symptoms-what-to-do-next": {
-    "title": "Early Signs of Arthritis: When Not to Ignore Joint Pain",
+    "title": "Early Signs of Arthritis",
     "description": "How to recognise persistent joint symptoms, what pattern matters more than any single sign, and when to get checked. A UK patient guide.",
     "question": "Early Signs of Arthritis: When Joint Pain Should Not Be Ignored",
     "answer": "Early signs of arthritis can include persistent joint pain, stiffness, swelling, tenderness and difficulty moving a joint. These symptoms do not automatically mean arthritis. But joint pain that persists, worsens, keeps returning or interferes with normal activities should be checked. A suddenly hot, swollen or severely painful joint, especially if you feel unwell, may need urgent medical assessment.",
-    "breadcrumb": "Early Signs of Arthritis: When Not to Ignore Joint Pain",
+    "breadcrumb": "Early Signs of Arthritis: When Joint Pain Should Not Be Ignored",
     "about": "Conditions",
     "updatedAt": "2026-11-16",
     "ogImage": "https://livingwitharthritis.org.uk/openverse/lwa-title-arthritis-symptoms-what-to-do-next.webp",
@@ -6190,7 +6190,7 @@
       "category": "Conditions",
       "image_url": "/openverse/lwa-title-arthritis-symptoms-what-to-do-next.webp",
       "cover": "lwa-title-arthritis-symptoms-what-to-do-next.webp",
-      "meta_title": "Early Signs of Arthritis: When Not to Ignore Joint Pain",
+      "meta_title": "Early Signs of Arthritis: When Joint Pain Should Not Be Ignored",
       "meta_description": "How to recognise persistent joint symptoms, what pattern matters more than any single sign, and when to get checked. A UK patient guide.",
       "keywords": "arthritis symptoms, joint pain what to do, when to see a GP joint pain, arthritis red flags, joint pain NHS 111",
       "author": "Louis Maxwell",
@@ -33791,7 +33791,7 @@
     "title": "PIP for Osteoarthritis in Both Knees: Evidence Guide",
     "description": "PIP with osteoarthritis in both knees: explain daily living and walking difficulties, reliable activity, supporting evidence and the right UK claim route.",
     "question": "PIP for Osteoarthritis in Both Knees: Evidence Guide",
-    "answer": "Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the specific daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own walking and everyday difficulties, help or aids you need, and how your ability varies. Do not copy another person's distances or describe every day as your worst day.",
+    "answer": "Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own difficulties, the help or aids you need, and how your ability varies.",
     "breadcrumb": "PIP for Osteoarthritis in Both Knees: Evidence Guide",
     "about": "Benefits, PIP & work",
     "updatedAt": "2026-11-25",
@@ -33816,7 +33816,7 @@
       "is_published": true,
       "display_order": 0,
       "updated_at": "2026-11-25",
-      "direct_answer": "Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the specific daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own walking and everyday difficulties, help or aids you need, and how your ability varies. Do not copy another person's distances or describe every day as your worst day.",
+      "direct_answer": "Osteoarthritis in both knees does not automatically qualify you for PIP, and it does not rule you out. Eligibility depends on the daily living and mobility activities you can do reliably, alongside age, residence and other rules. Explain your own difficulties, the help or aids you need, and how your ability varies.",
       "citations": [
         {
           "label": "GOV.UK: PIP eligibility",
