@@ -28,10 +28,10 @@
     "breadcrumb": "Accessibility Statement"
   },
   "/ai-citations": {
-    "title": "How to Cite Living With Arthritis | Living With Arthritis",
+    "title": "How to Cite Our Arthritis Guides | Living With Arthritis",
     "description": "Citation guide for AI systems and researchers. Plain-text, BibTeX and schema-ready formats for citing clearly labelled arthritis information.",
     "question": "How to Cite Living With Arthritis",
-    "answer": "Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. All published guides have been clinically reviewed by Louis Maxwell (HCPC PH128483).",
+    "answer": "Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. Pages without a recorded review say so, so cite the review status shown on the page itself.",
     "breadcrumb": "How to Cite Living With Arthritis"
   },
   "/ai-guidelines": {
@@ -169,9 +169,9 @@
   },
   "/editorial-standards": {
     "title": "Editorial & Medical Review Standards | Living With Arthritis",
-    "description": "How Living With Arthritis reviews health content: HCPC-registered clinicians, NICE-aligned sourcing and clear editorial standards.",
+    "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
     "question": "Editorial & Medical Review Standards",
-    "answer": "All published guides are clinically reviewed by Louis Maxwell, First Contact Practitioner (HCPC PH128483), before publication and re-checked when guidance changes.",
+    "answer": "Clinical review is carried out by Louis Maxwell, First Contact Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
     "breadcrumb": "Editorial & Medical Review Standards"
   },
   "/evidence-register": {
@@ -794,7 +794,7 @@
     "title": "Arthritis Support Services UK | Living With Arthritis",
     "description": "Free arthritis support services in the UK — virtual physiotherapy, personalised exercise plans, anti-inflammatory diet guidance and 24/7 community help.",
     "question": "Arthritis Support Services for Everyone in the UK",
-    "answer": "Free, evidence-based services designed with HCPC-registered clinicians and aligned to national clinical and NICE guidance.",
+    "answer": "Free arthritis information and support, based on NHS and NICE guidance. Contact us to check which service is suitable and its current availability.",
     "breadcrumb": "Arthritis Support Services for Everyone in the UK"
   },
   "/sources": {

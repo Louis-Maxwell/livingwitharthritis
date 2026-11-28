@@ -227,7 +227,10 @@ async function main() {
   let glance = "";
   try {
     const llms = readFileSync(resolve("public/llms.txt"), "utf8");
-    const m = llms.match(/## At a glance[\s\S]*?(?=\n## (?!#))/);
+    // Through mission, condition index, exercise programmes and clinical
+    // governance, up to the priority answers (repeated below in full).
+    const m = llms.match(/## At a glance[\s\S]*?(?=\n## Source-based priority answers)/)
+      || llms.match(/## At a glance[\s\S]*?(?=\n## (?!#))/);
     if (m) glance = m[0].trim();
   } catch {
     glance = "";

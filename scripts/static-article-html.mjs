@@ -171,12 +171,16 @@ export function buildStaticArticleInner(data) {
   const answer = data?.answer && !bodyHtml.includes(data.answer)
     ? `<aside role="region" aria-label="Quick Answer" class="direct-answer-capsule answer-box"><blockquote data-callout="note"><p><strong>Note</strong></p>${readableParagraphs(data.answer).map(paragraph => `<p><strong>${escText(paragraph)}</strong></p>`).join("")}</blockquote></aside>`
     : "";
-  const takeawaySource = Array.isArray(data?.article?.key_takeaways) ? data.article.key_takeaways
+  // Blog articles carry key_takeaways; guide/condition head data carries
+  // keyTakeaways (same visible "Key clinical takeaways" box in React).
+  const rawTakeaways = Array.isArray(data?.article?.key_takeaways) ? data.article.key_takeaways
     : Array.isArray(data?.keyTakeaways) ? data.keyTakeaways : [];
-  const takeawayItems = takeawaySource.filter((t) => typeof t === "string" && t.trim());
-  const takeawayHeading = data?.article?.editorial_review_note ? 'Key takeaways' : 'Key clinical takeaways';
+  const takeawayItems = rawTakeaways.filter((t) => typeof t === "string" && t.trim());
+  const takeawayHeading = data?.article
+    ? (data.article.editorial_review_note ? "Key takeaways" : "Key clinical takeaways")
+    : data?.takeawaysHeading || "Key clinical takeaways";
   const takeaways = takeawayItems.length >= 3
-    ? `<section class="key-takeaways" aria-label="${takeawayHeading}"><h2>${takeawayHeading}</h2><ul>${takeawayItems.map((t) => `<li>${escText(t)}</li>`).join("")}</ul></section>`
+    ? `<section class="key-takeaways" aria-labelledby="static-key-takeaways"><h2 id="static-key-takeaways">${escText(takeawayHeading)}</h2><ul>${takeawayItems.map((t) => `<li>${escText(t)}</li>`).join("")}</ul></section>`
     : "";
   const nextStep = data?.article?.slug
     ? recommendedNextStepsHtml(`/blog/${data.article.slug}`, `${data.article.title || ""} ${data.article.keywords || ""}`)

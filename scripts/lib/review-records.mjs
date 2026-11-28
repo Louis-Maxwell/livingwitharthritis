@@ -14,6 +14,16 @@ const FAQ_SLUGS = new Set([...read("src/data/faqArticles.ts").matchAll(/^\s+slug
 const SUBPAGE_CONDITIONS = new Set([...read("src/data/conditionSubpages.ts")
   .matchAll(/^ {2}"?([a-z-]+)"?: \{/gm)].map((m) => m[1]));
 const SUBPAGES = new Set(["symptoms", "treatment", "exercises", "diet"]);
+const REVISED_SINCE = JSON.parse(read("src/data/revisedSinceReview.json"));
+
+/** Date of an unreviewed revision made after the page's review record, if any. */
+export function revisedSinceReview(route) {
+  for (const [key, date] of Object.entries(REVISED_SINCE)) {
+    if (key.startsWith("_")) continue;
+    if (key.endsWith("/*") ? route.startsWith(key.slice(0, -1)) : route === key) return date;
+  }
+  return undefined;
+}
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
   "August", "September", "October", "November", "December"];
@@ -34,6 +44,7 @@ export function formatReviewDate(iso) {
 /** @returns {{reviewer:string,lastReviewed:string}|null} */
 export function reviewRecordFor(route) {
   const path = String(route || "").replace(/\/$/, "") || "/";
+  if (revisedSinceReview(path)) return null;
   let date = RECORDS.pages[path] || null;
   let m;
   if (!date && (m = /^\/conditions\/([^/]+)\/([^/]+)$/.exec(path))) {

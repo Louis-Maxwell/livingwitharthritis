@@ -53,7 +53,7 @@ const publicBenefitEvidence = [
   {
     title: "How They Benefit",
     points: [
-      "Free access to clinically reviewed exercise and diet guides",
+      "Free access to exercise and diet guides based on NHS and NICE advice",
       "Plain-English help you can read while you wait for a health service appointment",
       "Community pages without a claimed membership total",
     ],
