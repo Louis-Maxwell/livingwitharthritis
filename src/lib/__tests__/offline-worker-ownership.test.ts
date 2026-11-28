@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { removeStaleServiceWorkers } from '@/lib/chunkRecovery';
 import { OFFLINE_WORKER, removeOfflineBlankRecords } from '@/lib/offlinePrintables';

@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { readFileSync } from "node:fs";
 import { ROUTE_TITLE_OVERRIDES } from "../../data/routeTitleOverrides";
 import { describe, expect, it } from "vitest";
