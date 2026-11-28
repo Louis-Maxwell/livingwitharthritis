@@ -155,6 +155,12 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/caring-for-someone-with-arthritis",
+    title: "Caring for someone with arthritis",
+    description: "Who to contact as a carer in the UK: benefits, carer's assessments, medical questions and peer support.",
+    cluster: "support",
+  },
+  {
     path: "/guides/free-arthritis-resources-uk",
     title: "Free arthritis resources UK",
     description: "Free Living With Arthritis guides, home physio routines, PIP diary and flare tools — charity 1218461.",

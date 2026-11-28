@@ -83,9 +83,10 @@ export const VISITOR_JOBS: VisitorJob[] = [
     id: "carers",
     title: "I care for someone with arthritis",
     desc: "Practical ways to help without taking over — and looking after yourself too.",
-    href: "/blog/caring-for-parent-with-arthritis",
+    href: "/guides/caring-for-someone-with-arthritis",
     icon: HandHeart,
     more: [
+      { label: "Caring for a parent with arthritis", href: "/blog/caring-for-parent-with-arthritis" },
       { label: "Helping without taking over", href: "/blog/carers-how-to-help-without-taking-over-uk" },
       { label: "Carer's assessments", href: "/blog/carers-assessment-arthritis-frailty-uk" },
     ],

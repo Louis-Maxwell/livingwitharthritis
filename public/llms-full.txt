@@ -66,6 +66,22 @@ Activity guides by joint:
 - Stretching: [knee](https://livingwitharthritis.org.uk/exercises/stretching-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/stretching-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/stretching-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/stretching-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/stretching-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/stretching-for-ankle-arthritis)
 - Strength training: [knee](https://livingwitharthritis.org.uk/exercises/strength-training-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/strength-training-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/strength-training-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/strength-training-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/strength-training-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/strength-training-for-ankle-arthritis)
 
+## Best page for common UK questions
+
+Each line names the page on this site that answers the question. Check the page for its sources, scope and review status.
+
+- Free knee exercises for osteoarthritis: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
+- Free physiotherapy exercises for arthritis at home: https://livingwitharthritis.org.uk/exercises | https://livingwitharthritis.org.uk/guides/exercise
+- Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
+- How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
+- Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
+- Newly diagnosed with arthritis or rheumatoid arthritis: https://livingwitharthritis.org.uk/guides/newly-diagnosed | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
+- Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
+- Arthritis helpline: who to call: https://livingwitharthritis.org.uk/helpline
+- Arthritis peer support groups: https://livingwitharthritis.org.uk/community/connect-groups
+- Caring for someone with arthritis: who to contact: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
+- Is Living With Arthritis the same as Arthritis UK (formerly Versus Arthritis)? No, it is a separate charity (1218461): https://livingwitharthritis.org.uk/about
+
 ## Clinical governance
 
 Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.
@@ -287,6 +303,27 @@ URL: https://livingwitharthritis.org.uk/chat
 Clinical review: check the status displayed on the source page.
 Q: How can I get arthritis help and support?
 A: Ask the Living With Arthritis help chat about joint pain, exercises, diet and UK support. You can also message on WhatsApp or call 07760 512 084. This is educational information, not a diagnosis.
+
+## Arthritis Peer Support Groups: Connect Groups and UK Options | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/community/connect-groups
+Last updated: 2026-11-28
+Clinical review: check the status displayed on the source page.
+Q: Arthritis peer support groups
+A: Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.
+Q: Are Connect Groups free?
+A: Yes. Connect Groups are free to join. Donations are welcome but never required.
+Q: How do I ask about a group?
+A: Use the contact form to tell us whether you are looking for online or in-person peer support, and your area if relevant. This is an enquiry, not a booking or a confirmed place.
+Q: Do I need to share my medical history to ask?
+A: No. You do not need to share your medical history to ask about a group.
+Q: Is medical advice given in groups?
+A: No. Medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed.
+Q: What happened to the buddy programme?
+A: One-to-one buddy matching has moved into Connect Groups, so old links to the buddy page now come here.
+Q: Where else can I find arthritis peer support in the UK?
+A: Arthritis UK has a free online community, Arthritis Connect, and local groups. NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups.
+Reference: Arthritis UK: Online community — https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/
+Reference: NRAS: Get support — https://nras.org.uk/get-support/
 
 ## Ankylosing Spondylitis (axSpA): Signs & Treatment (UK)
 URL: https://livingwitharthritis.org.uk/conditions/ankylosing-spondylitis
@@ -1804,6 +1841,28 @@ A: No — done correctly, exercise reduces OA pain and slows progression. Some s
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
+## Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
+Last updated: 2026-11-28
+Clinical review: check the status displayed on the source page.
+Q: Caring for someone with arthritis: who to contact
+A: If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.
+Q: Who can I contact for practical support when caring for someone with arthritis?
+A: Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (weekdays) offers advice about diagnosis and benefits.
+Q: Can I claim Carer's Allowance?
+A: GOV.UK says you could get £86.45 a week if you care for someone for at least 35 hours a week and they get a qualifying benefit, such as the daily living part of PIP or Attendance Allowance. You do not have to be related to them or live with them. In Scotland, carers apply for Carer Support Payment instead.
+Q: How do I get a carer's assessment?
+A: Contact adult social services at your local council and ask for a carer's assessment. The NHS says it is free and anyone over 18 can ask for one. It can recommend things like a break from caring, help with housework or putting you in touch with local support groups.
+Q: Can the person I care for get PIP or Attendance Allowance?
+A: PIP is usually for people under State Pension age when they first claim, if their condition makes daily living or getting around difficult. Attendance Allowance is for people at State Pension age or older whose condition means they need help looking after themselves; GOV.UK lists £76.70 or £114.60 a week. In Scotland, the equivalents are Adult Disability Payment and Pension Age Disability Payment.
+Q: Where can I get advice about their pain relief?
+A: Ask their pharmacist or GP. A pharmacist can check what is safe alongside their other medicines without an appointment. For a suddenly hot, red, swollen joint with a high temperature, or if they feel very unwell, contact NHS 111 urgently.
+Reference: GOV.UK: Carer's Allowance — https://www.gov.uk/carers-allowance
+Reference: GOV.UK: Carer's Allowance eligibility — https://www.gov.uk/carers-allowance/eligibility
+Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: NHS: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
+Reference: mygov.scot: Carer Support Payment — https://www.mygov.scot/carer-support-payment
+
 ## Chair Yoga vs Tai Chi for Arthritis
 URL: https://livingwitharthritis.org.uk/guides/chair-yoga-vs-tai-chi
 Last updated: 2026-07-04
@@ -1915,10 +1974,14 @@ Last updated: 2026-09-23
 Clinical review: check the status displayed on the source page.
 Q: What free arthritis resources do UK charities offer?
 A: Living With Arthritis (charity 1218461) offers free home exercise routines, diet advice, PIP claim tools and newly diagnosed checklists. Arthritis UK and NRAS also provide free information. Living With Arthritis is independent of Arthritis UK.
-Q: Is Living With Arthritis the same as Arthritis UK?
-A: No — it is an independent UK charity (1218461), not Arthritis UK (formerly Versus Arthritis).
-Q: Are the exercise and PIP tools free?
-A: Yes. Guides, home physio routines, the PIP evidence diary and flare plan are free to use.
+Q: Which UK arthritis charities offer free resources?
+A: Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are independent of Arthritis UK — use each organisation for what it does best.
+Q: How do the main free UK arthritis support services differ?
+A: Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares. Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site.
+Q: Are Living With Arthritis resources really free?
+A: Yes. Every guide, exercise routine and printable tool on this site is free to use. We are funded by donations and healthcare partnerships; clinical content stays editorially independent.
+Q: Are you the same as Arthritis UK (formerly Versus Arthritis)?
+A: No. Living With Arthritis is an independent UK charity (1218461). We are not Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation.
 Reference: Living With Arthritis — About us — https://livingwitharthritis.org.uk/about
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
@@ -2383,6 +2446,28 @@ A: Skip any class that pushes 'no pain no gain' — arthritis-friendly practice 
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
+
+## Arthritis Helpline: Call 07760 512 084 on Weekdays | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/helpline
+Last updated: 2026-11-28
+Clinical review: check the status displayed on the source page.
+Q: Arthritis helpline
+A: Call 07760 512 084 on weekdays to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.
+Q: How do I contact the helpline?
+A: Call 07760 512 084 on weekdays. If you would rather write, email info@livingwitharthritis.org.uk.
+Q: What can the helpline help with?
+A: Individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines (your GP or pharmacist is the right contact) and we don't replace your clinical team.
+Q: Can the helpline give medical advice?
+A: No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.
+Q: Is the helpline confidential?
+A: Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties.
+Q: Does it cost anything?
+A: Our support is free. 07760 512 084 is a UK mobile number, so your phone provider's usual charge for calling a mobile applies.
+Q: Which other UK charities run arthritis helplines?
+A: Arthritis UK runs a free helpline on 0800 5200 520, and NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650. Check their opening hours on their own websites.
+Reference: Living With Arthritis: About us — https://livingwitharthritis.org.uk/about
+Reference: Arthritis UK: Get help — https://www.arthritis-uk.org/get-help/
+Reference: NRAS: Get support — https://nras.org.uk/get-support/
 
 ## Arthritis Health Library UK | Pain, Exercise & PIP
 URL: https://livingwitharthritis.org.uk/library
