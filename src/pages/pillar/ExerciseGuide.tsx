@@ -1,5 +1,7 @@
 ﻿import { Helmet } from "react-helmet-async";
 import { enforceTitle } from "@/lib/seoMeta";
+import TECHNICAL from "@/data/priorityPageTechnical.json";
+import PRIORITY_FAQS from "@/data/priorityPageFaqs.json";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import Header from "@/components/Header";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
@@ -196,20 +198,22 @@ const CONTENT = `
 </ul>
 
 <h2 id="sources-exercise">Sources &amp; Disclaimer</h2>
-<p>This guide is based on NICE guidelines NG226 (osteoarthritis) and NG100 (rheumatoid arthritis), NHS advice and the UK Chief Medical Officers' physical activity guidelines. Reviewed by Louis Maxwell, First Contact Practitioner (HCPC PH128483), November 2026. This information is educational, not a diagnosis or personal medical advice. Speak to a physiotherapist or GP before starting a new exercise programme, particularly after surgery or if you have heart or lung problems.</p>
+<p>This guide is based on NICE guidelines NG226 (osteoarthritis) and NG100 (rheumatoid arthritis), NHS advice and the UK Chief Medical Officers' physical activity guidelines. Self-reviewed by Louis Maxwell, First Contact Practitioner (HCPC PH128483), 10 November 2026, not an independent review. This information is educational, not a diagnosis or personal medical advice. Speak to a physiotherapist or GP before starting a new exercise programme, particularly after surgery or if you have heart or lung problems.</p>
 `;
 
 export default function ExerciseGuide() {
   const html = addHeadingIds(CONTENT);
+  const meta = TECHNICAL["/guides/exercise"];
+  const combinedFaqs = PRIORITY_FAQS["/guides/exercise"].map(f => ({question:f.q,answer:f.a}));
 
   return (
     <>
       <Helmet>
-        <title>{enforceTitle("Arthritis exercises at home", { includeSiteName: true, route: "/exercises" })}</title>
+        <title>{enforceTitle(meta.title, { includeSiteName: false, route: "/guides/exercise" })}</title>
         <meta name="description" content="Free physio-written arthritis exercises at home: knee, hip, hand and chair routines with safe progression tips and clear advice on when to stop." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
-      <meta property="og:title" content="Free physiotherapy exercises for arthritis at home UK – Knee, Hip, Hand &amp; Chair" />
+      <meta property="og:title" content={meta.title} />
       <meta property="og:description" content="Evidence-based exercise guide for arthritis: low-impact aerobic, strength training, flexibility, water-based and chair exercises. Progressive programmes for knee, hip, hand and shoulder joints." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/exercise" />
@@ -219,7 +223,7 @@ export default function ExerciseGuide() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Free physiotherapy exercises for arthritis at home UK – Knee, Hip, Hand &amp; Chair" />
+      <meta name="twitter:title" content={meta.title} />
       <meta name="twitter:description" content="Evidence-based exercise guide for arthritis: low-impact aerobic, strength training, flexibility, water-based and chair exercises. Progressive programmes for knee, hip, hand and shoulder joints." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
@@ -234,7 +238,7 @@ export default function ExerciseGuide() {
           { name: "Guides", item: "/guides" },
           { name: "Exercise Guide" },
         ]}
-        faqs={EXERCISE_GUIDE_FAQS}
+        faqs={combinedFaqs}
         lastReviewed="2026-11-10"
         idPrefix="exercise-guide"
       />
@@ -253,7 +257,9 @@ export default function ExerciseGuide() {
             with strengthening on at least two days and gentle flexibility or balance work.
             Start short, build gradually, and pick activities you enjoy.
           </p>
-          <AeoEnhancement route="/guides/exercise" />
+          <p className="text-sm text-muted-foreground">{meta.note}</p>
+          <p className="text-sm text-foreground">Historical review attribution: <Link to="/authors/maxwell" className="underline">Louis Maxwell, HCPC PH128483</Link>. The previous page records 10 November 2026. This technical update is not a new or independent clinical review.</p>
+          <AeoEnhancement route="/guides/exercise" injectSchema={false} updatedAt={meta.updatedAt} />
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/exercise" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <section id="exercise-guide-faq" className="mt-16 pt-8 border-t border-border/30">
@@ -293,5 +299,4 @@ export default function ExerciseGuide() {
     </>
   );
 }
-
 
