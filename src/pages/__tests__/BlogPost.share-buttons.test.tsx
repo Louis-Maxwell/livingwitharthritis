@@ -62,21 +62,17 @@ beforeAll(async () => {
 async function renderBlogPost(slug: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   let result!: ReturnType<typeof render>;
-  // Lazy sections resolve inside act() so React does not warn about
-  // suspended resources finishing outside a test boundary.
-  await act(async () => {
-    result = render(
-      <HelmetProvider>
-        <QueryClientProvider client={qc}>
-          <MemoryRouter initialEntries={[`/blog/${slug}`]}>
-            <Routes>
-              <Route path="/blog/:slug" element={<BlogPostPage />} />
-            </Routes>
-          </MemoryRouter>
-        </QueryClientProvider>
-      </HelmetProvider>,
-    );
-  });
+  await act(async () => { result = render(
+    <HelmetProvider>
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={[`/blog/${slug}`]}>
+          <Routes>
+            <Route path="/blog/:slug" element={<BlogPostPage />} />
+          </Routes>
+        </MemoryRouter>
+      </QueryClientProvider>
+    </HelmetProvider>,
+  ); });
   return result;
 }
 
@@ -186,9 +182,7 @@ describe("BlogPost SocialShareButtons regression", () => {
     expect(copyButtons).toHaveLength(2);
 
     for (const [index, id] of [HEADER_ID, FOOTER_ID].entries()) {
-      await act(async () => {
-        fireEvent.click(copyButtons[index]);
-      });
+      await act(async () => { fireEvent.click(copyButtons[index]); });
       await vi.waitFor(() => {
         expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
       });
@@ -210,9 +204,7 @@ describe("BlogPost SocialShareButtons regression", () => {
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
     expect(copyButtons).toHaveLength(2);
 
-    await act(async () => {
-      fireEvent.click(copyButtons[0]);
-    });
+    await act(async () => { fireEvent.click(copyButtons[0]); });
     await vi.waitFor(() => {
       expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
     });

@@ -66,21 +66,17 @@ beforeAll(async () => {
 async function renderBlogPost(slug: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   let result!: ReturnType<typeof render>;
-  // Lazy sections resolve inside act() so React does not warn about
-  // suspended resources finishing outside a test boundary.
-  await act(async () => {
-    result = render(
-      <HelmetProvider>
-        <QueryClientProvider client={qc}>
-          <MemoryRouter initialEntries={[`/blog/${slug}`]}>
-            <Routes>
-              <Route path="/blog/:slug" element={<BlogPostPage />} />
-            </Routes>
-          </MemoryRouter>
-        </QueryClientProvider>
-      </HelmetProvider>
-    );
-  });
+  await act(async () => { result = render(
+    <HelmetProvider>
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={[`/blog/${slug}`]}>
+          <Routes>
+            <Route path="/blog/:slug" element={<BlogPostPage />} />
+          </Routes>
+        </MemoryRouter>
+      </QueryClientProvider>
+    </HelmetProvider>,
+  ); });
   return result;
 }
 

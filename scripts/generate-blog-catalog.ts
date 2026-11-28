@@ -39,6 +39,11 @@ import {
 
 /** Smallest plausible real cover image; anything below is a blank placeholder. */
 export const MIN_COVER_BYTES = 2048;
+
+export function hasWebpContainerHeader(bytes: Uint8Array): boolean {
+  const data = Buffer.from(bytes);
+  return data.length >= 12 && data.subarray(0, 4).toString() === "RIFF" && data.subarray(8, 12).toString() === "WEBP";
+}
 export const COVER_MAP_PATH = "src/data/blog-cover-map.generated.json";
 export const CONTENT_STATS_PATH = "src/data/contentStats.generated.json";
 export const MOST_READ_PATH = "src/data/blogMostRead.generated.json";
@@ -102,6 +107,12 @@ export function buildBlogCatalogArtifacts(root = process.cwd()): BlogCatalogArti
       // 1x1 placeholder webps load "successfully" so the card's onError fallback never fires
       // and the card renders blank. Every published cover must be a real picture.
       errors.push(`${p.slug}: cover file public/openverse/${p.cover} is a placeholder (< ${MIN_COVER_BYTES} bytes)`);
+    }
+    if (existsSync(resolve(root, "public/openverse", p.cover)) && p.cover.endsWith(".webp")) {
+      const bytes = readFileSync(resolve(root, "public/openverse", p.cover));
+      if (!hasWebpContainerHeader(bytes)) {
+        errors.push(`${p.slug}: cover is not a valid WebP container`);
+      }
     }
     for (const issue of checkGuideImages(p.slug, p.cover, p.content ?? "", (pp) => existsSync(resolve(root, "public", `.${pp}`)))) {
       errors.push(`${p.slug}: image ${issue.problem} ${issue.src}`);
