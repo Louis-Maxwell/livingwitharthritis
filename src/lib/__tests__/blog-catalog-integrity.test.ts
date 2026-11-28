@@ -101,13 +101,15 @@ describe("blog source of truth: src/content/blog/posts/*.json", () => {
     expect(bad, bad.slice(0, 15).join("\n")).toEqual([]);
   });
 
+  // Rebuilds the catalogue and reads every committed cover. After the cover
+  // files were committed this regularly took just over the 5s default in CI.
   it("keeps the committed listing index, cover map and content stats in sync (run bun scripts/generate-blog-catalog.ts)", () => {
     const artifacts = buildBlogCatalogArtifacts(root);
     expect(artifacts.errors).toEqual([]);
     for (const [rel, body] of Object.entries(serializeArtifacts(artifacts))) {
       expect(read(rel) === body, `${rel} is stale — run bun scripts/generate-blog-catalog.ts`).toBe(true);
     }
-  });
+  }, 20_000);
 
   it("ships a metadata-only listing index (no article bodies) with valid rows", () => {
     const catalog = getBlogCatalog();
