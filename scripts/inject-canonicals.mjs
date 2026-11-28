@@ -59,6 +59,8 @@ const LIBRARY_DATA_PATH = resolve("scripts/library-head-data.json");
 const HUB_GUIDE_DATA_PATH = resolve("scripts/hub-guide-head-data.json");
 const INTERNATIONAL_LEXICON = JSON.parse(readFileSync(resolve("src/data/international-lexicon.json"), "utf8"));
 const PRIORITY_ANSWERS = JSON.parse(readFileSync(resolve("src/data/priority-direct-answers.json"), "utf8"));
+// Priority-page entity data (about codes / sameAs, reviewedBy, citations).
+const GEO_PAGE_SCHEMA_PATH = resolve("src/data/geo-page-schema.json");
 
 const template = existsSync(SRC) ? readFileSync(SRC, "utf8") : "";
 
@@ -765,11 +767,18 @@ export const MEDICAL_GUIDE_ROUTES = new Set([
   "/guides/cold-plunge-vs-warm-bath-arthritis",
   "/guides/collagen-vs-glucosamine",
 ]);
+const GEO_PAGE_SCHEMA = (() => {
+  const raw = existsSync(GEO_PAGE_SCHEMA_PATH) ? JSON.parse(readFileSync(GEO_PAGE_SCHEMA_PATH, "utf8")) : {};
+  delete raw._comment;
+  return raw;
+})();
+export { GEO_PAGE_SCHEMA };
 
 export function buildJsonLd(route, url, d) {
   const graphs = [];
   const article = d.article;
-  const medical = Boolean(article) || Boolean(d.condition) || Boolean(d.reviewedBy)
+  const geo = GEO_PAGE_SCHEMA[route] || {};
+  const medical = Boolean(article) || geo.medical === true || Boolean(d.condition) || Boolean(d.reviewedBy)
     || isHealthAdviceGuide(route)
     || /^\/(conditions|library|exercises|diet|supplements|faq)(\/|$)/.test(route)
     || MEDICAL_GUIDE_ROUTES.has(route);
@@ -792,14 +801,15 @@ export function buildJsonLd(route, url, d) {
   const reviewer = article?.editorial_review_note ? undefined : person(article?.reviewed_by);
   const citations = (article?.citations || []).filter((c) => /^https?:\/\//i.test(c.url) && c.label)
     .map((c) => ({ "@type": "CreativeWork", name: c.label, url: c.url }));
-  // Non-article guides: reviewer only when the page itself states the review
-  // (d.reviewedBy), condition entity with verified ICD-10 codes and sameAs
-  // (d.condition), and the page's verified sources as citations.
-  const pageReviewer = !article ? person(d.reviewedBy) : undefined;
-  const pageCitations = !article && Array.isArray(d.sources)
-    ? d.sources.filter((c) => /^https?:\/\//i.test(c.url) && (c.name || c.label))
-      .map((c) => ({ "@type": "CreativeWork", name: c.name || c.label, url: c.url }))
-    : [];
+  // Non-article guides: reviewer only when the page itself states the review.
+  // src/data/geo-page-schema.json (priority pages) wins; otherwise the head
+  // data's own reviewedBy / condition (verified ICD-10 + sameAs) / sources.
+  const pageReviewer = article ? undefined
+    : geo.reviewedBy === "maxwell" ? person("Louis Maxwell") : person(d.reviewedBy);
+  const pageCitations = (article ? (geo.about ? citations : [])
+    : (Array.isArray(geo.citations) ? geo.citations : Array.isArray(d.sources) ? d.sources : []))
+    .filter((c) => /^https?:\/\//i.test(c.url) && (c.name || c.label))
+    .map((c) => ({ "@type": "CreativeWork", name: c.name || c.label, url: c.url }));
   const conditionNode = d.condition ? {
     "@type": "MedicalCondition",
     name: d.condition.name,
@@ -821,15 +831,16 @@ export function buildJsonLd(route, url, d) {
     description: d.description,
     inLanguage: "en-GB",
     isPartOf: { "@id": `${BASE}/#website` },
-    about: medicalEntityForRoute(route, d.condition?.name || d.about || d.question || d.title) || (article ? { "@type": "MedicalCondition", name: "Arthritis" }
+    about: geo.about ? geo.about
+      : medicalEntityForRoute(route, d.condition?.name || d.about || d.question || d.title) || (article ? { "@type": "MedicalCondition", name: "Arthritis" }
       : conditionNode ? conditionNode
       : d.about ? { "@type": "Thing", name: d.about } : undefined),
-    dateModified: d.updatedAt,
+    dateModified: geo.dateModified || d.updatedAt,
     publisher: { "@id": `${BASE}/#organization` },
     ...(medical ? { audience: { "@type": "MedicalAudience", audienceType: "Patient" } } : {}),
     ...(article ? { mainEntity: { "@id": `${url}#article` }, author, reviewedBy: reviewer,
       ...(reviewer && article.last_reviewed ? { lastReviewed: article.last_reviewed } : {}) } : {}),
-    ...(pageReviewer ? { reviewedBy: pageReviewer, ...(d.lastReviewed ? { lastReviewed: d.lastReviewed } : {}) } : {}),
+    ...(pageReviewer ? { reviewedBy: pageReviewer, ...((geo.lastReviewed || d.lastReviewed) ? { lastReviewed: geo.lastReviewed || d.lastReviewed } : {}) } : {}),
     ...(pageCitations.length ? { citation: pageCitations } : {}),
     ...(d.organization ? { mainEntity: { "@id": d.organization["@id"] } } : {}),
     ...((d.pageType === "AboutPage" || canonicalPath(route) === "/about") ? (() => {

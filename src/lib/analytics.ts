@@ -225,8 +225,17 @@ export const trackContactSubmit = (opts: { topic?: string } = {}): void => {
   });
 };
 
-export const trackNewsletterSignup = (): void => {
-  trackEvent("sign_up", { method: "newsletter" });
+export const trackNewsletterSignup = (context: { sequence_id?: string } = {}): void => {
+  trackEvent("sign_up", { method: "newsletter", ...context });
+};
+
+/**
+ * Lead-magnet signup from a guide's resource card. Call only after the form
+ * service has accepted the request (never on a submit attempt or a mailto
+ * draft), so the count is not inflated.
+ */
+export const trackLeadMagnetConversion = (sequence_id: string, page_path: string): void => {
+  trackEvent("lead_magnet_conversion", { sequence_id, page_path });
 };
 
 export const trackBuddySchemeSignup = (): void => {

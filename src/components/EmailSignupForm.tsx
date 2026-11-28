@@ -11,7 +11,8 @@ interface EmailSignupFormProps {
   label?: string;
   buttonText?: string;
   sequence?: string;
-  onSuccess?: () => void;
+  /** Called after a signup. `via` is "formsubmit" (confirmed by the form service) or "mailto" (mail app opened; not confirmed). */
+  onSuccess?: (via: "formsubmit" | "mailto") => void;
   compact?: boolean;
   className?: string;
 }
@@ -63,7 +64,7 @@ const EmailSignupForm = memo(({
         setSuccess(true);
         setEmail("");
         toast.message(result.message);
-        onSuccess?.();
+        onSuccess?.("formsubmit");
         setTimeout(() => setSuccess(false), 10000);
       } else if (result.via === "mailto") {
         trackEvent("newsletter_mailto_open", { sequence, via: "mailto" });
@@ -73,7 +74,7 @@ const EmailSignupForm = memo(({
         setSuccess(true);
         setEmail("");
         toast.message(result.message);
-        onSuccess?.();
+        onSuccess?.("mailto");
         setTimeout(() => setSuccess(false), 8000);
       } else if (result.via === "throttled") {
         setError(null);

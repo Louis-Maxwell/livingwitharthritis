@@ -31,7 +31,23 @@ export function medicalEntityForRoute(route: string, fallback = "Arthritis infor
   };
 }
 
+/**
+ * Pages whose visible copy was revised after their review record. The older
+ * review does not attest to the new edition, so no reviewer or review date is
+ * claimed until Louis Maxwell records a fresh review in reviewRecords.json.
+ * Value = date of the unreviewed revision (shown to readers).
+ */
+export const REVISED_SINCE_REVIEW: Readonly<Record<string, string>> = {
+  "/conditions/polymyalgia-rheumatica/symptoms": "10 November 2026",
+};
+
+export function revisedSinceReview(route: string): string | undefined {
+  if (route.startsWith("/conditions/juvenile-arthritis/")) return "24 November 2026";
+  return REVISED_SINCE_REVIEW[route];
+}
+
 export function recordedRouteReview(route: string): string | undefined {
+  if (revisedSinceReview(route)) return undefined;
   const direct = (records.pages as Record<string, string>)[route];
   if (direct) return direct;
   const m = /^\/conditions\/([^/]+)\/(symptoms|treatment|exercises|diet)$/.exec(route);
