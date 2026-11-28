@@ -78,8 +78,16 @@ describe("llms.txt and llms-full.txt cover the published catalogue", () => {
 
     it(`${file} only links to article URLs that exist`, () => {
       const body = read(file);
-      const blogUrls = [...new Set([...body.matchAll(/https:\/\/livingwitharthritis\.org\.uk\/blog\/[a-z0-9-]+(?:\/[a-z0-9-]+)?/g)].map((m) => m[0]))];
+      const blogUrls = [
+        ...new Set(
+          [...body.matchAll(/https:\/\/[^\s)>\]"'<]+/g)]
+            .map((m) => new URL(m[0].replace(/[.,;:]+$/, "")))
+            .filter((u) => u.hostname === "livingwitharthritis.org.uk" && u.pathname.startsWith("/blog/"))
+            .map((u) => `${u.origin}${u.pathname}`),
+        ),
+      ];
       const dead = blogUrls.filter((url) => !sitemapUrls.has(url));
+      expect(blogUrls.length).toBeGreaterThan(500);
       expect(dead).toEqual([]);
     });
   }
