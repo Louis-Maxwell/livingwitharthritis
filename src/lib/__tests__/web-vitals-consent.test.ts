@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const callbacks = vi.hoisted(() => new Map<string, (metric: { value: number }) => void>());

@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { trackSearch as trackAnalyticsSearch } from "@/lib/analytics";
 import { trackSearch as trackLegacySearch } from "@/lib/ga-events";
