@@ -53,6 +53,12 @@ export interface BlogCatalogArtifacts {
   errors: string[];
 }
 
+/** RIFF....WEBP header check, so a truncated or renamed file fails the build. */
+function isWebp(path: string): boolean {
+  const head = readFileSync(path).subarray(0, 12);
+  return head.subarray(0, 4).toString() === "RIFF" && head.subarray(8, 12).toString() === "WEBP";
+}
+
 export function toBlogMeta(post: BlogPost): BlogMeta {
   const meta = {} as Record<string, unknown>;
   for (const key of BLOG_META_FIELDS) meta[key] = post[key];
@@ -90,6 +96,8 @@ export function buildBlogCatalogArtifacts(root = process.cwd()): BlogCatalogArti
     else seenTitle.set(t, p.slug);
     if (!existsSync(resolve(root, "public/openverse", p.cover))) {
       errors.push(`${p.slug}: cover file public/openverse/${p.cover} does not exist`);
+    } else if (/\.webp$/i.test(p.cover) && !isWebp(resolve(root, "public/openverse", p.cover))) {
+      errors.push(`${p.slug}: cover file public/openverse/${p.cover} is not a valid WebP image`);
     } else if (statSync(resolve(root, "public/openverse", p.cover)).size < MIN_COVER_BYTES) {
       // 1x1 placeholder webps load "successfully" so the card's onError fallback never fires
       // and the card renders blank. Every published cover must be a real picture.

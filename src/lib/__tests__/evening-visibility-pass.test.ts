@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /**
  * Evening visibility pass (20 Sep 2026): high-intent pages must ship unique
  * static head data (not the homepage title), cross-link customer jobs, and
