@@ -1,5 +1,5 @@
 /// <reference types="node" />
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
@@ -46,4 +46,41 @@ describe("llms.txt structure for answer engines", () => {
     expect(read("public/.well-known/llms.txt")).toBe(llms);
     expect(read("public/ai.txt")).toBe(llms);
   });
+});
+
+describe("llms.txt and llms-full.txt cover the published catalogue", () => {
+  const catalog = JSON.parse(read("src/content/blog/catalog.generated.json")) as Array<{ slug: string }>;
+  const redirects = new Map(
+    [...read("public/_redirects").matchAll(/^(\/blog\/[a-z0-9-]+)\s+(\/\S*)\s+30[18]/gm)].map((m) => [m[1], m[2]]),
+  );
+  const sitemapUrls = new Set(
+    ["public/sitemap.xml", "public/sitemap-articles.xml"].flatMap((f) => [...read(f).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])),
+  );
+
+  for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
+    it(`${file} lists every published guide at its canonical URL`, () => {
+      const body = read(file);
+      const missing = catalog
+        .map(({ slug }) => redirects.get(`/blog/${slug}`) ?? `/blog/${slug}`)
+        .filter((path) => !body.includes(`${BASE}${path}`));
+      expect(missing).toEqual([]);
+      expect(catalog.length).toBeGreaterThan(500);
+    });
+
+    it(`${file} only cites published pages or real files`, () => {
+      const body = read(file);
+      const urls = [...new Set([...body.matchAll(/https:\/\/livingwitharthritis\.org\.uk(\/[^\s)\]>"',]*)?/g)]
+        .map((m) => (m[1] || "/").replace(/[.;:]+$/, "")))];
+      const dead = urls.filter((path) => path !== "/" && !sitemapUrls.has(`${BASE}${path}`) && !existsSync(resolve("public", `.${path}`)));
+      expect(dead).toEqual([]);
+      expect(urls.length).toBeGreaterThan(600);
+    });
+
+    it(`${file} only links to article URLs that exist`, () => {
+      const body = read(file);
+      const blogUrls = [...new Set([...body.matchAll(/https:\/\/livingwitharthritis\.org\.uk\/blog\/[a-z0-9-]+(?:\/[a-z0-9-]+)?/g)].map((m) => m[0]))];
+      const dead = blogUrls.filter((url) => !sitemapUrls.has(url));
+      expect(dead).toEqual([]);
+    });
+  }
 });

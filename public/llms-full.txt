@@ -697,57 +697,12 @@ Clinical review: check the status displayed on the source page.
 Q: What arthritis and rheumatology terms should I know?
 A: Living With Arthritis's plain-English glossary covers 110+ terms across rheumatology, musculoskeletal medicine, treatment, imaging, benefits and self-management — from DMARDs and biologics through DAS28, HLA-B27, sarcopenia and frailty. Every term is medically reviewed and linked to related conditions and guides so you can quickly understand your diagnosis, appointment letters or research articles.
 
-## ACR20/50/70: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/acr-response
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is acr20/50/70?
-A: ACR20/50/70: ACR response criteria (American College of Rheumatology) measure whether patients improve 20%, 50% or 70% in RA trials. Used to compare drugs but rarely quoted directly in NHS clinics.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## ACT: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/act-therapy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is act?
-A: ACT: Acceptance and Commitment Therapy (ACT) is a psychological approach for chronic pain that focuses on living well with pain rather than eliminating it. Growing NICE endorsement for chronic primary pain. Available via NHS Talking Therapies.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Acupuncture: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/acupuncture
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is acupuncture?
-A: Acupuncture: Acupuncture uses thin needles at specific body points. NICE no longer recommends it for OA (evidence downgraded), but some people find it helpful for chronic pain as part of a broader plan. Rarely available on NHS for arthritis.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Adalimumab: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/adalimumab
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is adalimumab?
 A: Adalimumab: Adalimumab is a biologic that blocks TNF-alpha, used for RA, PsA, AS and other inflammatory conditions. Self-injected every 1-2 weeks. Biosimilars are widely used in the NHS. Screening for TB, hepatitis and current infections is essential before starting.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Allopurinol: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/allopurinol
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is allopurinol?
-A: Allopurinol: Allopurinol lowers uric acid production and prevents future gout attacks. Started at low dose after the acute attack settles, titrated up over months. Target: uric acid <360 μmol/L, or <300 with tophi.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Amitriptyline: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/amitriptyline
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is amitriptyline?
-A: Amitriptyline: Low-dose amitriptyline (10-25 mg at night) is a common NHS prescription for chronic pain including fibromyalgia and neuropathic pain. Improves sleep and reduces pain sensitivity. Not addictive but takes weeks to work.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -769,33 +724,6 @@ A: Anti-CCP: Anti-CCP (anti-cyclic citrullinated peptide) antibodies are more sp
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Arthrodesis: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/arthrodesis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is arthrodesis?
-A: Arthrodesis: Arthrodesis fuses bones in a joint together, eliminating movement to eliminate pain. Sometimes done in ankles, wrists, spine and small joints when replacement isn't suitable. Trades movement for pain relief.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Arthroscopy: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/arthroscopy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is arthroscopy?
-A: Arthroscopy: Arthroscopy is keyhole surgery to diagnose or treat problems inside a joint. Small incisions, thin camera. NICE no longer recommends 'clean-out' arthroscopy for OA — evidence showed no benefit — but it remains useful for specific mechanical problems.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Attendance Allowance | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/attendance-allowance
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is attendance allowance?
-A: Attendance Allowance: Attendance Allowance is a non-means-tested benefit for people over State Pension age who need help with personal care because of illness or disability. £68.10-£101.75/week (2025 rates). Doesn't require an assessment of ability to walk.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Biologic: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/biologic
 Last updated: 2026-07-04
@@ -814,24 +742,6 @@ A: Bisphosphonates: Bisphosphonates (alendronic acid, risedronate, zoledronic ac
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Blue Badge: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/blue-badge
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is blue badge?
-A: Blue Badge: The Blue Badge is a UK-wide parking scheme giving concessions to people with severe walking difficulty. Automatic eligibility with higher-rate PIP mobility; discretionary applications also possible. Fee £10 in England, free in Wales/Scotland.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## BMI: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/bmi
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is bmi?
-A: BMI: BMI is weight (kg) divided by height (m) squared. Rough guide only — doesn't distinguish muscle from fat. NHS categories: <18.5 underweight, 18.5-24.9 healthy, 25-29.9 overweight, 30+ obese.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Bone density (BMD) | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/bone-density
 Last updated: 2026-07-04
@@ -841,39 +751,12 @@ A: Bone density (BMD): Bone mineral density is measured by DEXA scan, expressed 
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Bone scan: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/bone-scan
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is bone scan?
-A: Bone scan: A bone (bone scintigraphy) scan uses a small dose of radioactive tracer taken up by active bone. Used for detecting metastases, hidden fractures, complex regional pain syndrome and bone infections.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Capsaicin: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/capsaicin
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is capsaicin?
-A: Capsaicin: Capsaicin cream (from chilli peppers) desensitises pain nerves over 2-4 weeks of regular application. NICE-recommended for OA hand and knee. Available on NHS prescription. Wash hands after use.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Cartilage: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/cartilage
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is cartilage?
 A: Cartilage: Cartilage is the smooth, tough connective tissue capping the ends of bones where they meet in joints. It cushions impact and allows friction-free movement. In osteoarthritis, cartilage gradually thins and roughens; it has no direct blood supply so heals slowly.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## CBD: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/cbd
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is cbd?
-A: CBD: CBD is a non-psychoactive cannabis compound sold in the UK as an over-the-counter supplement. Evidence for arthritis pain relief is preliminary. Legally sold if <0.2% THC. Not the same as prescribed medical cannabis.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -892,15 +775,6 @@ Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is codeine?
 A: Codeine: Codeine is a weak opioid, often combined with paracetamol (co-codamol). Constipation is universal; addiction risk with regular use. NICE increasingly cautions against long-term opioid use in chronic non-cancer pain.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Colchicine: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/colchicine
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is colchicine?
-A: Colchicine: Colchicine is used for acute gout when NSAIDs aren't suitable. Effective if started early in the attack. Dose reduced from historical high doses because of side effects.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -931,15 +805,6 @@ A: CRP: CRP is a protein made by the liver in response to inflammation. Rises fa
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## CT scan: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/ct-scan
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is ct scan?
-A: CT scan: CT scans use X-rays to build detailed cross-sectional bone images. Better than plain X-ray for complex fractures and bony detail; poorer than MRI for soft tissue. Uses ionising radiation.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Dactylitis: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/dactylitis
 Last updated: 2026-07-04
@@ -949,39 +814,12 @@ A: Dactylitis: Dactylitis is swelling of a whole digit ('sausage finger' or 'sau
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## DAS28: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/das28
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is das28?
-A: DAS28: The Disease Activity Score in 28 joints (DAS28) is used by UK rheumatology to decide treatment escalation. Combines tender joints, swollen joints, ESR/CRP and patient global rating. NICE thresholds determine biologic eligibility.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## DAS28 remission: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/das28-remission
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is das28 remission?
-A: DAS28 remission: DAS28 < 2.6 is the standard definition of RA remission. Achievable in around half of people on early aggressive treatment. Goal of modern RA management.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## DASS: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/dass-score
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is dass?
 A: DASS: DASS is a self-report questionnaire measuring depression, anxiety and stress. Used to identify mental health impact of chronic conditions like arthritis. NHS Talking Therapies uses similar tools to guide treatment.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## DEXA scan: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/dexa-scan
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is dexa scan?
-A: DEXA scan: Dual-energy X-ray absorptiometry (DEXA) measures bone mineral density at hip and spine. Standard test for osteoporosis diagnosis. Low radiation dose. NHS available on GP or specialist referral.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1000,24 +838,6 @@ Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is enthesitis?
 A: Enthesitis: Enthesitis is inflammation at the entheses — where tendons or ligaments attach to bone. Characteristic of spondyloarthropathies (AS, PsA) and often the first symptom (e.g. Achilles tendon pain, plantar fasciitis).
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Epidural: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/epidural
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is epidural?
-A: Epidural: Epidural steroid injections deliver anti-inflammatory drugs to the spine for radiculopathy (nerve root pain). NICE recommends caution — some benefit for acute severe sciatica, limited role in chronic back pain.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Erythema migrans: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/erythema-migrans
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is erythema migrans?
-A: Erythema migrans: Erythema migrans is the classic expanding 'bulls-eye' rash of early Lyme disease. Antibiotics started early prevent Lyme arthritis and other complications. If you develop joint pain after a tick bite and rash, see your GP promptly.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1048,75 +868,12 @@ A: Facet joint injection: Facet joint injections deliver local anaesthetic and s
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Falls risk: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/falls-risk
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is falls risk?
-A: Falls risk: Falls risk in older adults with arthritis is doubled by pain, weakness, poor balance, medications and vision. Assessed via history (previous falls, near-falls), timed-up-and-go test, and medication review. Halveable with structured intervention.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Flare: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/flare
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is flare?
 A: Flare: A flare is a sudden or gradual worsening of arthritis symptoms — more pain, stiffness, swelling and fatigue — lasting days to weeks. Common triggers: stress, illness, over-exertion, weather changes, missed medication. Have a written flare plan agreed with your rheumatology team.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Frailty: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/frailty
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is frailty?
-A: Frailty: Frailty is not the same as ageing — it's reduced physiological reserve making people vulnerable to setbacks. Assessed with tools like the Clinical Frailty Scale. Reversible early: strength training, protein, treating cataracts, medication review.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## FRAX score: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/frax
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is frax score?
-A: FRAX score: FRAX is an online tool from Sheffield University that estimates your 10-year risk of hip and major fracture based on age, sex, BMI, family and clinical factors. Used by NHS GPs to decide who needs bone-density scanning or treatment.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Gabapentin: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/gabapentin
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is gabapentin?
-A: Gabapentin: Gabapentin has similar uses to pregabalin (nerve pain, fibromyalgia). Also a controlled drug in the UK. Cheaper than pregabalin. Titrated up over weeks; withdrawal must be gradual.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Gout attack: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/gout-attack
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is gout attack?
-A: Gout attack: A gout attack is sudden severe joint pain, swelling and redness, most often in the big toe. Peaks within 24 hours. Treated with NSAIDs, colchicine or short steroid course. Recurrent attacks need urate-lowering therapy (allopurinol).
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## GP referral: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/gp-referral
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is gp referral?
-A: GP referral: GP referral is the standard NHS route to see a specialist (rheumatologist, orthopaedic surgeon). For MSK physio, many areas now allow self-referral without GP. Waiting times for rheumatology first appointment: 4-30 weeks depending on area.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Hip replacement: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/hip-replacement
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is hip replacement?
-A: Hip replacement: Hip replacement (arthroplasty) replaces the worn-out hip with metal, ceramic and plastic components. Around 100,000 done in the UK yearly. Excellent outcomes for pain and function; modern implants last 20+ years for most.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1129,15 +886,6 @@ A: HLA-B27: HLA-B27 is a genetic marker present in ~90% of people with ankylosin
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Hydrotherapy: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/hydrotherapy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is hydrotherapy?
-A: Hydrotherapy: Hydrotherapy is supervised exercise in a warm pool (33-36°C). Water reduces joint load and warmth eases pain, allowing movement that isn't possible on land. NHS access varies; some rheumatology units offer courses.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Hydroxychloroquine | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/hydroxychloroquine
 Last updated: 2026-07-04
@@ -1147,84 +895,12 @@ A: Hydroxychloroquine: Hydroxychloroquine is a well-tolerated DMARD used in lupu
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## NHS Talking Therapies | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/iapt
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is nhs talking therapies?
-A: NHS Talking Therapies: NHS Talking Therapies (formerly IAPT) provides free CBT, counselling and mindfulness-based therapy for adults with anxiety, depression and chronic pain. Self-referral online in most areas. Waiting times variable.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Infliximab: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/infliximab
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is infliximab?
-A: Infliximab: Infliximab is a biologic given by hospital infusion every 6-8 weeks. Used in RA, PsA, AS, Crohn's and other conditions. Requires ongoing hospital appointments but effective and predictable.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## JAK inhibitor: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/jak-inhibitor
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is jak inhibitor?
-A: JAK inhibitor: JAK inhibitors (baricitinib, tofacitinib, upadacitinib) are oral drugs that block the JAK-STAT immune signalling pathway. Highly effective in RA and PsA. UK regulators have restricted use in some groups because of cardiovascular and cancer safety data.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Joint effusion: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/joint-effusion
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is joint effusion?
 A: Joint effusion: A joint effusion is abnormal accumulation of fluid inside the joint capsule, causing visible swelling, tightness and reduced movement. Common in OA, RA, gout, trauma or infection. May be drained (aspirated) to relieve symptoms and analyse the cause.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Kinesiology tape: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/kinesiology-tape
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is kinesiology tape?
-A: Kinesiology tape: Kinesiology tape is elastic tape applied by physiotherapists to support joints without restricting movement. Evidence for specific pain relief is limited, but many people report benefit as part of a broader rehab plan.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Knee replacement: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/knee-replacement
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is knee replacement?
-A: Knee replacement: Knee replacement replaces the worn joint surfaces. Total knee replacement is more common than partial. Recovery: hospital stay 1-3 days, walking with aid within weeks, full recovery 6-12 months. Physio before and after is critical.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Labrum: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/labrum
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is labrum?
-A: Labrum: The labrum is the ring of cartilage around the hip and shoulder sockets, deepening the joint and helping stability. Tears can cause pain and clicking. Some are surgically treated but many respond to physiotherapy.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Leflunomide: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/leflunomide
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is leflunomide?
-A: Leflunomide: Leflunomide is an oral DMARD for RA and PsA when methotrexate isn't tolerated or effective. Requires regular blood monitoring and effective contraception in men and women (long half-life).
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Medical cannabis: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/medical-cannabis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is medical cannabis?
-A: Medical cannabis: Medical cannabis has been legal on prescription in the UK since 2018 but is very rarely prescribed for arthritis — usually reserved for specific licensed conditions (severe epilepsy, chemotherapy nausea, MS spasticity).
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1255,24 +931,6 @@ A: Morning stiffness: Morning stiffness lasting under 30 minutes is typical of o
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Morphine: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/morphine
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is morphine?
-A: Morphine: Strong opioids like morphine are rarely used in chronic arthritis because evidence for long-term benefit is poor and risks (dependence, falls, respiratory depression) are high. Occasionally used short-term for severe flares or post-op.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## MRI: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/mri
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is mri?
-A: MRI: MRI uses magnetic fields to image soft tissue and bone marrow in detail. Best for cartilage, ligaments, tendons and early inflammatory changes not visible on X-ray. No radiation. NHS waiting times vary.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Musculoskeletal (MSK) | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/musculoskeletal
 Last updated: 2026-07-04
@@ -1300,66 +958,12 @@ A: NSAID: NSAIDs reduce pain and inflammation but carry stomach, kidney and hear
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Topical NSAID: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/nsaid-topical
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is topical nsaid?
-A: Topical NSAID: Topical NSAIDs (ibuprofen gel, diclofenac gel) are applied to the skin over a painful joint. NICE first-line for hand and knee OA — comparable pain relief to oral NSAIDs but far lower systemic risk.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Occupational therapy | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/occupational-therapy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is occupational therapy?
-A: Occupational therapy: Occupational therapists (OTs) help with practical daily activities — dressing, cooking, work, hobbies — using adapted techniques, aids and equipment. NHS OTs assess your home and provide equipment such as grab rails free of charge.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Orthotics: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/orthotics
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is orthotics?
-A: Orthotics: Orthotics are custom or off-the-shelf shoe inserts that change how weight passes through the foot, ankle, knee and hip. Helpful for hallux valgus, flat feet, plantar fasciitis and some knee OA. NHS podiatry can prescribe them.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Osteophyte: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/osteophyte
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is osteophyte?
 A: Osteophyte: Osteophytes ('bone spurs') are bony outgrowths at the edges of joints damaged by osteoarthritis. Show clearly on X-rays. They can restrict movement and, in the spine, sometimes press on nerves — but many are painless.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Osteoporosis: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/osteoporosis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is osteoporosis?
-A: Osteoporosis: Osteoporosis is silently reduced bone density until a fragility fracture happens. Screening after menopause or long-term steroid use. Managed with lifestyle, calcium, vitamin D and bisphosphonates (alendronic acid) if high risk.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Osteotomy: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/osteotomy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is osteotomy?
-A: Osteotomy: Osteotomy cuts and realigns bone to shift load onto a healthier part of the joint. Sometimes used in younger patients with unilateral knee OA to delay replacement. Now less common with modern replacement techniques.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Otago exercise programme | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/otago
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is otago exercise programme?
-A: Otago exercise programme: The Otago Exercise Programme is a physiotherapy-designed home programme of leg strength and balance exercises. Randomised trial evidence shows ~35% fewer falls in older adults. Available through NHS falls services.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1399,69 +1003,6 @@ A: Physiotherapy triage: Physiotherapy triage is an initial assessment (often by
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## PIP: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/pip
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is pip?
-A: PIP: PIP is a non-means-tested benefit for people aged 16 to State Pension age with a long-term condition affecting daily life or mobility. Assessed on functional impact, not diagnosis. Arthritis frequently qualifies; Citizens Advice offers free application help.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Pregabalin: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/pregabalin
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is pregabalin?
-A: Pregabalin: Pregabalin (Lyrica) is used for neuropathic pain and fibromyalgia. Controlled drug in UK — slow to increase, slow to reduce. Side effects: drowsiness, weight gain, dependence risk.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Prolotherapy: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/prolotherapy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is prolotherapy?
-A: Prolotherapy: Prolotherapy injects irritant solutions (often dextrose) around tendons or joints to stimulate healing. Evidence is preliminary and mixed. Not routinely available on NHS. Sometimes offered privately for chronic joint pain.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Proprioception: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/proprioception
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is proprioception?
-A: Proprioception: Proprioception is your brain's awareness of joint position without looking. Arthritis and joint injury impair proprioception, worsening balance and falls risk. Specific balance and coordination exercises restore it.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## PRP: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/prp
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is prp?
-A: PRP: PRP (platelet-rich plasma) injections use concentrated platelets from your own blood to promote tissue healing. Evidence for arthritis is emerging but not strong enough for routine NHS use. Common in private sports medicine.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Radiofrequency denervation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/radiofrequency-denervation
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is radiofrequency denervation?
-A: Radiofrequency denervation: Radiofrequency denervation heats specific nerves to disrupt pain signals from spinal facet joints. Considered by NICE for carefully selected patients with confirmed facet-joint pain who haven't responded to other treatments.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Range of motion (ROM) | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/range-of-motion
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is range of motion (rom)?
-A: Range of motion (ROM): ROM is the measurable extent of movement at a joint — flexion, extension, rotation. Physiotherapists compare your ROM to normal ranges and track improvement. Regular gentle movement preserves ROM even in painful joints.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Raynaud's phenomenon | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/raynauds
 Last updated: 2026-07-04
@@ -1489,33 +1030,6 @@ A: Rheumatoid factor: Rheumatoid factor (RF) is an antibody detected in roughly 
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## RICE: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/rice-protocol
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is rice?
-A: RICE: RICE is the classic first-aid protocol for acute joint injury: Rest, Ice, Compression, Elevation. Recent evidence (PEACE and LOVE) suggests early gentle movement may be preferable to prolonged rest, but RICE remains a useful starting point.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Rituximab: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/rituximab
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is rituximab?
-A: Rituximab: Rituximab depletes B lymphocytes, given as hospital infusions typically every 6 months. Used when TNF-blockers fail or aren't suitable. Requires screening for hepatitis B and monitoring for infection risk.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Sarcopenia: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/sarcopenia
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is sarcopenia?
-A: Sarcopenia: Sarcopenia is accelerated muscle loss with age, worsened by inactivity and low protein intake. Reversible with resistance training and adequate protein (~1.0-1.2 g/kg/day). Contributes to falls and frailty.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Self-referral: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/self-referral
 Last updated: 2026-07-04
@@ -1525,57 +1039,12 @@ A: Self-referral: Self-referral means going directly to an NHS service without a
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Septic arthritis: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/septic-arthritis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is septic arthritis?
-A: Septic arthritis: Septic arthritis is bacterial infection of a joint, causing severe pain, swelling, redness, warmth and fever. Requires emergency hospital treatment: joint drainage and IV antibiotics. Delay can destroy the joint within days.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Seronegative: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/seronegative
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is seronegative?
 A: Seronegative: Seronegative arthritis means inflammatory joint disease without positive RF or anti-CCP tests. Includes AS, PsA, reactive arthritis. Diagnosis relies on clinical picture and imaging; management is similar to seropositive disease.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Shared decision-making | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/shared-decision-making
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is shared decision-making?
-A: Shared decision-making: Shared decision-making is a formal NHS approach where clinicians present options and patients contribute values and preferences to reach a treatment plan. Especially important in arthritis where multiple options fit different lifestyles.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Sjögren's syndrome | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/sjogrens
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is sjögren's syndrome?
-A: Sjögren's syndrome: Sjögren's syndrome is an autoimmune condition where the immune system attacks moisture-producing glands, causing dry eyes and mouth. Often coexists with RA and lupus. Managed with tear substitutes, saliva stimulants and immunosuppression when needed.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Spinal fusion: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/spinal-fusion
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is spinal fusion?
-A: Spinal fusion: Spinal fusion joins two or more vertebrae together to stop movement causing pain. Considered for specific structural problems (severe instability, deformity). Not a routine treatment for chronic non-specific back pain.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Stem cell therapy | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/stem-cell
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is stem cell therapy?
-A: Stem cell therapy: Stem cell therapy for arthritis remains experimental. Regulatory framework is tight. Beware of overseas clinics making strong claims. UK approved treatments are limited to specific research settings.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -1606,24 +1075,6 @@ A: Synovium: The synovium is the thin membrane lining the inside of a joint caps
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## TENS: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/tens
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is tens?
-A: TENS: TENS units deliver small electrical pulses through skin electrodes to block pain signals. Available from pharmacies for £20-50. Evidence in chronic arthritis pain is modest but many people find them helpful, with no side effects.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Tocilizumab: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/tocilizumab
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is tocilizumab?
-A: Tocilizumab: Tocilizumab blocks interleukin-6, used in RA, giant cell arteritis and juvenile arthritis. Available as subcutaneous injection or IV infusion. Requires regular blood monitoring.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Tophi: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/tophi
 Last updated: 2026-07-04
@@ -1633,57 +1084,12 @@ A: Tophi: Tophi are visible or palpable lumps of urate crystals in the skin, ear
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Tramadol: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/tramadol
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is tramadol?
-A: Tramadol: Tramadol is a controlled painkiller for moderate pain. Interacts with many antidepressants and can lower seizure threshold. Long-term use in chronic pain is discouraged by current NHS guidance.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Triple therapy: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/triple-therapy
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is triple therapy?
-A: Triple therapy: Triple therapy typically means methotrexate + sulfasalazine + hydroxychloroquine, an evidence-based combination for people with RA whose disease isn't controlled on methotrexate alone. Cheaper alternative to biologics with comparable outcomes for some patients.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Ultrasound: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/ultrasound
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is ultrasound?
-A: Ultrasound: Musculoskeletal ultrasound uses sound waves to image joints, tendons and inflammation in real time. Increasingly used by rheumatologists for early RA detection and injection guidance.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
 ## Uric acid: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/uric-acid
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: What is uric acid?
 A: Uric acid: Uric acid is a natural waste product of purine breakdown. High blood levels ('hyperuricaemia') can crystallise in joints, causing gout attacks. Managed by lowering intake (alcohol, offal, seafood) and, when attacks recur, urate-lowering drugs (allopurinol).
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Uveitis: Meaning & Explanation | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/uveitis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is uveitis?
-A: Uveitis: Uveitis is inflammation of the eye's uveal tract, causing pain, redness and blurred vision. Strongly associated with ankylosing spondylitis and other spondyloarthropathies. Any red painful eye with AS needs same-day ophthalmology assessment.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
-
-## Weight loss for arthritis | Arthritis Glossary
-URL: https://livingwitharthritis.org.uk/glossary/weight-loss-arthritis
-Last updated: 2026-07-04
-Clinical review: check the status displayed on the source page.
-Q: What is weight loss for arthritis?
-A: Weight loss for arthritis: Weight loss of 5-10% substantially reduces knee OA pain. Every 1 kg lost cuts knee load by about 4 kg during walking. Combine with strength work to protect muscle mass.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -2442,12 +1848,6 @@ Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
 A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a First Contact Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
-
-## Search Arthritis Guides & Articles | Living With Arthritis
-URL: https://livingwitharthritis.org.uk/search
-Clinical review: check the status displayed on the source page.
-Q: How do I search Living With Arthritis?
-A: Use the site search page to filter blogs and hub pages by keyword, topic and approximate word count. Results update in your browser without needing an account.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -6405,7 +5805,7 @@ Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Best Exercises for Knee Arthritis: A Complete UK Physiotherapy Guide
-URL: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-uk
+URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-09-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
