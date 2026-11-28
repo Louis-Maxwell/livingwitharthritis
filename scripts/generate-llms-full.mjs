@@ -57,8 +57,18 @@ function isExcludedRoute(route) {
   return false;
 }
 
-export function buildHeadDataSections(data = headData) {
-  const routes = Object.keys(data).filter((r) => !isExcludedRoute(r)).sort();
+function sitemapPathSet() {
+  try {
+    return new Set([...readFileSync(resolve("public/sitemap.xml"), "utf8")
+      .matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => m[1] || "/"));
+  } catch {
+    return null;
+  }
+}
+
+export function buildHeadDataSections(data = headData, published = sitemapPathSet()) {
+  // Only pages the sitemap publishes: no thin stubs or noindex utilities.
+  const routes = Object.keys(data).filter((r) => !isExcludedRoute(r) && (!published || published.has(r))).sort();
   return routes.map((route) => {
     const entry = data[route];
     if (SOURCE_PERMISSION_REVIEW_ROUTES.has(route)) return [
@@ -153,6 +163,14 @@ export function buildBlogSections(rows) {
     [...redirectSrc.matchAll(/"([^"]+)"\s*:\s*"[^"]+"/g)].map((m) => m[1]),
   );
 
+  // Host-level 301s (public/_redirects) send some published slugs to a guide.
+  // Cite that canonical destination instead of a URL that redirects.
+  const hostRedirects = new Map(
+    [...readFileSync(resolve("public/_redirects"), "utf8").matchAll(/^\/blog\/([a-z0-9-]+)\s+(\/\S*)\s+30[18]/gm)]
+      .map((m) => [m[1], m[2]]),
+  );
+  const urlFor = (slug) => `${BASE}${hostRedirects.get(slug) ?? `/blog/${slug}`}`;
+
   return rows
     .filter((r) => r.slug && !REDIRECT_SLUGS.has(r.slug))
     .map((r) => {
@@ -163,14 +181,14 @@ export function buildBlogSections(rows) {
         /(?:cks\.nice\.org\.uk|clinical knowledge summar)/i.test(JSON.stringify(source)));
       if (cksDependent) return [
         `## ${r.title ?? r.slug}`,
-        `URL: ${BASE}/blog/${r.slug}`,
+        `URL: ${urlFor(r.slug)}`,
         'Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.',
       ].join('\n');
       const answer = r.direct_answer || r.excerpt;
       if (!answer) return null;
       const lines = [
         `## ${r.title ?? r.slug}`,
-        `URL: ${BASE}/blog/${r.slug}`,
+        `URL: ${urlFor(r.slug)}`,
         ...((r.updated_at || r.date) ? [`Last updated: ${(r.updated_at || r.date).slice(0, 10)}`] : []),
         ...(r.author ? [`Author: ${r.author}${r.author_credentials ? ` (${r.author_credentials})` : ''}`] : []),
         ...(r.editorial_review_note ? [`Review note: ${r.editorial_review_note}`] : []),

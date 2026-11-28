@@ -34,6 +34,7 @@ import { stripTags } from './lib/strip-tags.mjs';
 import { htmlToPlainText } from '../src/lib/plainText.mjs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fitSeoTitle } from '../src/lib/technicalSeo.mjs';
 
 export function extractBlogFaqs(content) {
     if (!content) return [];
@@ -108,17 +109,17 @@ export function looksTruncatedMeta(meta, title) {
   // A meta_title carrying the full brand suffix is intentionally complete,
   // never a mid-phrase clip.
   if (m.endsWith(` | ${BRAND}`)) return false;
+  // A complete meta_title that already fits the 60-character limit is the
+  // search title, even when it is a shorter form of a long headline.
+  if (m.length <= 60 && t.length > 60 && !m.endsWith('…')
+    && !/\s(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&)$/i.test(m)) return false;
   // meta is a strict shorter prefix of the full title (common DB / CMS clip)
   if (t.startsWith(m) && t.length > m.length + 3) return true;
   // Suspiciously short vs title, no terminal punctuation
   if (m.length < 40 && t.length > m.length + 10 && !/[.?!):]$/.test(m)) return true;
   // ~60-char hard clip mid-word / mid-phrase
-  if (
-    m.length >= 50 &&
-    m.length <= 65 &&
-    t.length > m.length &&
-    !/[.?!)"'\u2019\u201d]$/.test(m)
-  ) {
+  // A clip that stops on a function word ("… for", "… with the").
+  if (t.length > m.length && /\s(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&)$/i.test(m)) {
     return true;
   }
   return false;
@@ -137,16 +138,9 @@ export function pickHeadline(row) {
  * "Supporting a Partner With | …".
  */
 export function buildPageTitle(headline) {
-  const h = String(headline ?? '').replace(/\s+/g, ' ').trim();
-  if (!h) return BRAND;
-  const withBrand = `${h} | ${BRAND}`;
-  // Soft SERP-friendly target ~60–70 when we can keep a complete branded phrase.
-  if (withBrand.length <= 70) return withBrand;
-  // Prefer dropping the brand over shipping 90–110 char titles. Never chop
-  // mid-phrase like "Supporting a Partner With | …".
-  if (h.length <= 72) return h;
-  // Longer headlines: word-boundary clip under ~70 (no brand after a clip).
-  return clipText(h, 70);
+  // "Headline | Living With Arthritis" when it fits in 60 characters, else the
+  // headline alone, shortened at a clause break (see technicalSeo.mjs).
+  return fitSeoTitle(headline);
 }
 
 export function loadCoverMap(path = COVER_MAP_PATH) {

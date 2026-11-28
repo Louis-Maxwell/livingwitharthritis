@@ -1,3 +1,4 @@
+import { fitSeoTitle } from '../src/lib/technicalSeo.mjs';
 // Derives a unique, honest <title>, meta description and H1 for any public
 // route that has no curated entry in scripts/ai-head-data.json and no blog
 // row in scripts/blog-head-data.json.
@@ -110,7 +111,7 @@ export function deriveHeadData(route) {
       title: `Living With Arthritis — ${meta.label}`,
       description: trimDescription(`Guías sobre la artritis / arthrite / Arthritis ${meta.suffix} de Living With Arthritis, una organización benéfica registrada (nº 1218461).`),
       question: `Living With Arthritis — ${meta.label}`,
-      answer: `This is the ${meta.label} entry point for Living With Arthritis. Our clinically reviewed arthritis guides are published ${meta.suffix}.`,
+      answer: `This is the ${meta.label} entry point for Living With Arthritis. Our educational arthritis guides are published ${meta.suffix}.`,
       breadcrumb: meta.label,
     };
   }
@@ -144,7 +145,7 @@ export function deriveHeadData(route) {
   ].join(' ');
 
   return {
-    title: heading.length > 115 ? `${subject.slice(0, 90)} | Living With Arthritis` : heading,
+    title: fitSeoTitle(heading),
     description: trimDescription(description),
     question: subject,
     answer,
