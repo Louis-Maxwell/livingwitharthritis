@@ -1,3 +1,4 @@
+import { RESEARCH_TOPIC_ITEMS } from "@/lib/researchTopicDiscovery";
 import keywordAliases from "@/data/keywordSearchAliases.generated.json";
 import keywordPages from "@/data/keywordSearchPages.generated.json";
 import contentStats from "@/data/contentStats.generated.json";
@@ -114,10 +115,10 @@ const GUIDE_ITEMS: SearchCatalogItem[] = GUIDE_REGISTRY.map((g) => ({
 export function getSiteSearchCatalog(): SearchCatalogItem[] {
   const seen = new Set<string>();
   const out: SearchCatalogItem[] = [];
-  for (const item of [...HUB_PAGES, ...GUIDE_ITEMS, ...BLOG_ITEMS, ...(keywordPages as SearchCatalogItem[])]) {
+  for (const item of [...HUB_PAGES, ...GUIDE_ITEMS, ...BLOG_ITEMS, ...(keywordPages as SearchCatalogItem[]), ...RESEARCH_TOPIC_ITEMS]) {
     if (seen.has(item.href)) continue;
     seen.add(item.href);
-    out.push({ ...item, keywords: [...(item.keywords || []), ...((keywordAliases as Record<string, string[]>)[item.href] || [])] });
+    out.push({ ...item, keywords: [...(item.keywords || []), ...((keywordAliases as Record<string, string[]>)[item.href] || []), ...(RESEARCH_TOPIC_ITEMS.find((entry) => entry.href === item.href)?.keywords || [])] });
   }
   return out;
 }

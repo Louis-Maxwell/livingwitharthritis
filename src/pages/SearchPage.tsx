@@ -1,3 +1,4 @@
+import { RESEARCH_TOPIC_LINKS } from "@/lib/researchTopicDiscovery";
 import { useMemo, useState, useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -125,6 +126,18 @@ const SearchPage = () => {
             Search covers UK guides on exercise, anti-inflammatory diet, PIP and benefits,
             flare-ups and condition explainers — filter by topic and length when you already know the angle.
           </p>
+          <nav aria-label="Browse arthritis topics" className="space-y-3">
+            <h2 className="font-semibold text-foreground">Browse by topic</h2>
+            <ul className="flex flex-wrap gap-2">
+              {RESEARCH_TOPIC_LINKS.map(({ label, href }) => (
+                <li key={href}>
+                  <Link to={href} className="inline-flex rounded-full border border-border px-3 py-2 text-sm text-foreground hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <div className="relative">
             <Search
               className="absolute start-4 top-1/2 -translate-y-1/2 text-muted-foreground"
