@@ -24,6 +24,69 @@ Crawler access is set by https://livingwitharthritis.org.uk/robots.txt. These di
 - PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip
 - Printable evidence diary: https://livingwitharthritis.org.uk/resources/pip-evidence-diary
 
+## Mission
+
+Living With Arthritis is a UK registered charity (1218461). Its aim is free, plain-English information for people living with arthritis in the UK and the people who care for them: understanding a diagnosis, moving more safely, eating well, managing pain and flares, and getting money, work and care support.
+
+Information is educational and based on NHS, NICE and GOV.UK sources. It does not replace a GP, rheumatology team, physiotherapist or pharmacist.
+
+## Condition index
+
+- [Ankylosing Spondylitis (axSpA): Signs & Treatment (UK)](https://livingwitharthritis.org.uk/conditions/ankylosing-spondylitis)
+- [Is My Back Pain Arthritis? Signs, Types & When to See a GP](https://livingwitharthritis.org.uk/conditions/back-pain)
+- [Early Signs of Arthritis: 7 Symptoms & When to See a GP (UK)](https://livingwitharthritis.org.uk/conditions/early-arthritis-symptoms)
+- [Elbow Arthritis UK | Causes, Treatment & Exercises](https://livingwitharthritis.org.uk/conditions/elbow-arthritis)
+- [Fibromyalgia: Symptoms & Management | UK Guide](https://livingwitharthritis.org.uk/conditions/fibromyalgia)
+- [Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)](https://livingwitharthritis.org.uk/conditions/foot-and-ankle-arthritis)
+- [Gout: Symptoms, Triggers, Diet & Treatment (UK Guide)](https://livingwitharthritis.org.uk/conditions/gout)
+- [Hand Arthritis: Symptoms, Exercises & Daily Tips (UK)](https://livingwitharthritis.org.uk/conditions/hand-arthritis)
+- [Hip Arthritis: Symptoms, Exercises & Treatment (UK)](https://livingwitharthritis.org.uk/conditions/hip-arthritis)
+- [Juvenile Arthritis (JIA) in Children | UK Guide](https://livingwitharthritis.org.uk/conditions/juvenile-arthritis)
+- [Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)](https://livingwitharthritis.org.uk/conditions/knee-arthritis)
+- [Lupus (SLE): Symptoms & Treatment | UK Guide](https://livingwitharthritis.org.uk/conditions/lupus)
+- [Osteoarthritis: Symptoms, Treatment & Exercises (UK)](https://livingwitharthritis.org.uk/conditions/osteoarthritis)
+- [Polymyalgia Rheumatica: Symptoms & Treatment](https://livingwitharthritis.org.uk/conditions/polymyalgia-rheumatica)
+- [Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)](https://livingwitharthritis.org.uk/conditions/psoriatic-arthritis)
+- [Reactive Arthritis: Causes & Recovery | UK Guide](https://livingwitharthritis.org.uk/conditions/reactive-arthritis)
+- [Rheumatoid Arthritis: Symptoms, Treatment & Flares (UK)](https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis)
+- [Shoulder Arthritis UK | Symptoms & Exercises](https://livingwitharthritis.org.uk/conditions/shoulder-arthritis)
+
+## Exercise programmes
+
+Check the safety advice on each page before you start. A physiotherapist can tailor exercise to you.
+
+- [Exercise hub: home exercises by joint](https://livingwitharthritis.org.uk/exercises)
+- [Exercise and arthritis: how to start safely](https://livingwitharthritis.org.uk/guides/exercise)
+- [Knee exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis)
+- [Hip exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis)
+- [Tai chi for arthritis](https://livingwitharthritis.org.uk/exercises/tai-chi-for-arthritis)
+- [Seated tai chi for arthritis](https://livingwitharthritis.org.uk/exercises/seated-tai-chi-for-arthritis)
+- [Tai chi for beginners](https://livingwitharthritis.org.uk/exercises/tai-chi-for-beginners)
+- [Ankle arthritis exercises](https://livingwitharthritis.org.uk/exercises/ankle-arthritis-exercises)
+- [Neck arthritis exercises](https://livingwitharthritis.org.uk/exercises/neck-arthritis-exercises)
+
+Activity guides by joint:
+- Swimming: [knee](https://livingwitharthritis.org.uk/exercises/swimming-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/swimming-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/swimming-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/swimming-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/swimming-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/swimming-for-ankle-arthritis)
+- Walking: [knee](https://livingwitharthritis.org.uk/exercises/walking-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/walking-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/walking-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/walking-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/walking-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/walking-for-ankle-arthritis)
+- Cycling: [knee](https://livingwitharthritis.org.uk/exercises/cycling-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/cycling-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/cycling-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/cycling-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/cycling-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/cycling-for-ankle-arthritis)
+- Yoga: [knee](https://livingwitharthritis.org.uk/exercises/yoga-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/yoga-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/yoga-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/yoga-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/yoga-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/yoga-for-ankle-arthritis)
+- Pilates: [knee](https://livingwitharthritis.org.uk/exercises/pilates-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/pilates-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/pilates-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/pilates-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/pilates-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/pilates-for-ankle-arthritis)
+- Tai chi: [knee](https://livingwitharthritis.org.uk/exercises/tai-chi-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/tai-chi-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/tai-chi-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/tai-chi-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/tai-chi-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/tai-chi-for-ankle-arthritis)
+- Stretching: [knee](https://livingwitharthritis.org.uk/exercises/stretching-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/stretching-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/stretching-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/stretching-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/stretching-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/stretching-for-ankle-arthritis)
+- Strength training: [knee](https://livingwitharthritis.org.uk/exercises/strength-training-for-knee-arthritis), [hip](https://livingwitharthritis.org.uk/exercises/strength-training-for-hip-arthritis), [shoulder](https://livingwitharthritis.org.uk/exercises/strength-training-for-shoulder-arthritis), [hand](https://livingwitharthritis.org.uk/exercises/strength-training-for-hand-arthritis), [back](https://livingwitharthritis.org.uk/exercises/strength-training-for-back-arthritis), [ankle](https://livingwitharthritis.org.uk/exercises/strength-training-for-ankle-arthritis)
+
+## Clinical governance
+
+Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.
+
+- [Editorial standards and review process](https://livingwitharthritis.org.uk/editorial-standards)
+- [Clinical governance](https://livingwitharthritis.org.uk/clinical-governance)
+- [Editorial claims policy](https://livingwitharthritis.org.uk/about/editorial-claims-policy)
+- [Corrections policy](https://livingwitharthritis.org.uk/corrections-policy)
+- [Evidence register (NHS, NICE and research sources)](https://livingwitharthritis.org.uk/evidence-register)
+- [Clinical reviewer: Louis Maxwell, HCPC PH128483](https://livingwitharthritis.org.uk/authors/maxwell)
+- [Can I trust this information?](https://livingwitharthritis.org.uk/trust)
+
 ## Source-based priority answers
 
 ### What helps knee osteoarthritis?
@@ -338,7 +401,7 @@ Summary: Weight loss may help osteoarthritis when someone has overweight or obes
 - [Arthritis-Friendly Gym Guide: How to Use a Gym Safely With Arthritis (UK)](https://livingwitharthritis.org.uk/blog/arthritis-friendly-gym-guide)
 - [Anti-Inflammatory Recipes: Easy UK Meals for Joint Health](https://livingwitharthritis.org.uk/blog/arthritis-friendly-recipes-uk)
 - [Arthritis Health Guides: Where to Start](https://livingwitharthritis.org.uk/blog/arthritis-health-guides)
-- [Arthritis - How's Life Living With Arthritis?](https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis)
+- [Living with arthritis: making everyday life easier](https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis)
 - [Arthritis in Older Adults: What Changes & What Helps](https://livingwitharthritis.org.uk/blog/arthritis-in-older-adults)
 - [Arthritis in Young Adults: Recognising It Early (UK Guide)](https://livingwitharthritis.org.uk/blog/arthritis-in-young-adults)
 - [Meal Plans for Arthritis: A Practical 7-Day UK Plan, Shopping List and Batch-Cooking Guide](https://livingwitharthritis.org.uk/blog/arthritis-meal-planning-uk)
@@ -376,7 +439,7 @@ Summary: Weight loss may help osteoarthritis when someone has overweight or obes
 - [Best Anti-Inflammatory Foods for Arthritis: What Should You Eat?](https://livingwitharthritis.org.uk/blog/best-foods-to-eat-for-arthritis)
 - [Best Low-Impact Exercises for Arthritis in the UK](https://livingwitharthritis.org.uk/blog/best-low-impact-exercises)
 - [Best Mattress for Arthritis? An Honest UK Buying Guide](https://livingwitharthritis.org.uk/blog/best-mattress-for-arthritis-uk)
-- [Plantar Fasciitis Shoes for Women: A UK Fit Checklist](https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk)
+- [Shoes for plantar fasciitis: a practical fit guide](https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk)
 - [The Best Sleeping Positions for Every Joint with Arthritis (UK)](https://livingwitharthritis.org.uk/blog/best-sleep-positions-joint-pain)
 - [Best Supplement for Knee Joints? Evidence and Safety](https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint)
 - [Best Supplements for Arthritis in the UK](https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk)
@@ -507,7 +570,7 @@ Summary: Choose footwear that fits the length, width and depth of your feet and 
 - [Gene therapy and arthritis: where are we in 2026? (UK)](https://livingwitharthritis.org.uk/blog/gene-therapy-and-arthritis-where-are-we-in-2026)
 - [Generalised osteoarthritis and frailty: planning a whole-body day (UK)](https://livingwitharthritis.org.uk/blog/generalised-oa-frailty-whole-body-day-uk)
 - [How to Exercise With Arthritis Without Making Pain Worse](https://livingwitharthritis.org.uk/blog/gentle-exercises-for-arthritis)
-- [Giant Cell Arteritis: The Headache You Must Not Ignore](https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs)
+- [Giant cell arteritis: urgent symptoms and assessment](https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs)
 ### Ginger for Arthritis: Evidence and Safety
 URL: https://livingwitharthritis.org.uk/blog/ginger-root-natural-anti-inflammatory
 Updated: 2026-11-26
@@ -517,7 +580,7 @@ Clinical review: no completed review of this edition is asserted by this index. 
 Summary: Ginger supplements have been studied for knee osteoarthritis, but the results do not establish a reliable benefit for every person or product. Research on extracts cannot tell us that ginger tea or a ginger shot treats arthritis. Do not replace prescribed treatment with ginger.
 
 - [Ginger vs Turmeric for Arthritis: Evidence and Safety](https://livingwitharthritis.org.uk/blog/ginger-vs-turmeric-for-arthritis)
-- [Glucosamine vs Collagen: Which Is Better for Joints?](https://livingwitharthritis.org.uk/blog/glucosamine-vs-collagen)
+- [Glucosamine vs Collagen for Arthritis: Evidence and Safety](https://livingwitharthritis.org.uk/blog/glucosamine-vs-collagen)
 - [Glute Bridges for Hip Osteoarthritis: Complete Guide](https://livingwitharthritis.org.uk/blog/glute-bridges-hip-osteoarthritis-guide)
 - [Gout Flare Up Diet: What Foods to Avoid](https://livingwitharthritis.org.uk/blog/gout-flare-up-diet-foods-avoid)
 - [Gout Medication UK: A Complete Guide to Drugs for Gout](https://livingwitharthritis.org.uk/blog/gout-medication-uk)
@@ -744,7 +807,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [SAD and Arthritis: A Hidden UK Connection](https://livingwitharthritis.org.uk/blog/seasonal-affective-disorder-arthritis)
 - [Seasonal Arthritis Guide: Managing Symptoms Through the UK Year](https://livingwitharthritis.org.uk/blog/seasonal-arthritis-guide-uk)
 - [Seated strength exercises for osteoarthritis: how to make chair exercise build strength (UK guide)](https://livingwitharthritis.org.uk/blog/seated-strength-frail-osteoarthritis-uk)
-- [Septic Arthritis: Get Urgent Help for a Hot, Swollen Joint](https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency)
+- [A suddenly painful, swollen joint: urgent help](https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency)
 - [Sex and Intimacy With Arthritis: Pain-Free Positions and Techniques](https://livingwitharthritis.org.uk/blog/sex-and-intimacy-with-arthritis)
 - [Sheltered housing, arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/sheltered-housing-arthritis-frailty-uk)
 - [Shingles vaccine and arthritis: who is eligible and is it safe with your medicines? (UK guide)](https://livingwitharthritis.org.uk/blog/shingles-vaccine-arthritis-frailty-uk)
@@ -757,7 +820,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Shoulder osteoarthritis and frailty: washing and dressing (UK)](https://livingwitharthritis.org.uk/blog/shoulder-osteoarthritis-frailty-washing-dressing-uk)
 - [Shoulder Pain When Reaching: RA vs OA Differences](https://livingwitharthritis.org.uk/blog/shoulder-pain-reaching-ra-vs-oa)
 - [Arthritis Sick Notes Explained: Fit Notes, Sick Pay and Time Off Work (UK)](https://livingwitharthritis.org.uk/blog/sick-pay-fit-notes-time-off-work-arthritis)
-- [Signs of Rheumatoid Arthritis in Early Stages](https://livingwitharthritis.org.uk/blog/signs-rheumatoid-arthritis-early-stages)
+- [Early rheumatoid arthritis: signs and getting assessed](https://livingwitharthritis.org.uk/blog/signs-rheumatoid-arthritis-early-stages)
 - [Sit-to-stand practice with arthritis: getting up from a chair more easily (UK guide)](https://livingwitharthritis.org.uk/blog/sit-to-stand-practice-frail-arthritis-uk)
 - [Skin and pressure care with arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/skin-pressure-care-arthritis-frailty-uk)
 - [Night pain management for arthritis: settle pain so you can sleep (UK)](https://livingwitharthritis.org.uk/blog/sleep-and-pain-management-arthritis)

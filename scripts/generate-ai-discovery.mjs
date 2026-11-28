@@ -10,6 +10,58 @@ import { htmlToPlainText } from '../src/lib/plainText.mjs';
 const BASE = 'https://livingwitharthritis.org.uk';
 const ANSWER_SLUGS = new Set(['vitamin-d-arthritis-uk', 'best-walking-shoes-arthritis-uk', 'ginger-root-natural-anti-inflammatory', 'arthritis-and-diet-myths-uk', 'gut-health-arthritis-connection', 'arthritis-and-omega-3-fish-oil', 'arthritis-and-weight-loss-uk', 'turmeric-curcumin-arthritis-evidence']);
 const MIRRORS = ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt'];
+
+// Stable structure for answer engines: who we are, what we cover, how the
+// exercise programmes are organised and how clinical review is governed.
+// Every path here must be a live, indexable page (checked by
+// src/lib/__tests__/llms-structure.test.ts against the sitemap).
+export const MISSION_LINES = [
+  'Living With Arthritis is a UK registered charity (1218461). Its aim is free, plain-English information for people living with arthritis in the UK and the people who care for them: understanding a diagnosis, moving more safely, eating well, managing pain and flares, and getting money, work and care support.',
+  'Information is educational and based on NHS, NICE and GOV.UK sources. It does not replace a GP, rheumatology team, physiotherapist or pharmacist.',
+];
+export const EXERCISE_PROGRAMMES = [
+  ['Exercise hub: home exercises by joint', '/exercises'],
+  ['Exercise and arthritis: how to start safely', '/guides/exercise'],
+  ['Knee exercises for osteoarthritis', '/guides/knee-exercises-for-osteoarthritis'],
+  ['Hip exercises for osteoarthritis', '/guides/hip-exercises-for-osteoarthritis'],
+  ['Tai chi for arthritis', '/exercises/tai-chi-for-arthritis'],
+  ['Seated tai chi for arthritis', '/exercises/seated-tai-chi-for-arthritis'],
+  ['Tai chi for beginners', '/exercises/tai-chi-for-beginners'],
+  ['Ankle arthritis exercises', '/exercises/ankle-arthritis-exercises'],
+  ['Neck arthritis exercises', '/exercises/neck-arthritis-exercises'],
+];
+export const ACTIVITY_MATRIX = {
+  activities: [['swimming', 'Swimming'], ['walking', 'Walking'], ['cycling', 'Cycling'], ['yoga', 'Yoga'], ['pilates', 'Pilates'], ['tai-chi', 'Tai chi'], ['stretching', 'Stretching'], ['strength-training', 'Strength training']],
+  joints: ['knee', 'hip', 'shoulder', 'hand', 'back', 'ankle'],
+};
+export const GOVERNANCE = [
+  ['Editorial standards and review process', '/editorial-standards'],
+  ['Clinical governance', '/clinical-governance'],
+  ['Editorial claims policy', '/about/editorial-claims-policy'],
+  ['Corrections policy', '/corrections-policy'],
+  ['Evidence register (NHS, NICE and research sources)', '/evidence-register'],
+  ['Clinical reviewer: Louis Maxwell, HCPC PH128483', '/authors/maxwell'],
+  ['Can I trust this information?', '/trust'],
+];
+const pageTitle = (entry, fallback) => text(entry?.title || fallback).replace(/\s*\|\s*Living With Arthritis$/i, '');
+export function structureLines(routes) {
+  const lines = ['## Mission', '', ...MISSION_LINES.flatMap((l) => [l, '']), '## Condition index', ''];
+  for (const path of Object.keys(routes).filter((p) => /^\/conditions\/[^/]+$/.test(p)).sort()) {
+    const entry = routes[path];
+    if (!entry || entry.noindex || isRedirectedPath(path)) continue;
+    lines.push(`- [${pageTitle(entry, path)}](${BASE}${path})`);
+  }
+  lines.push('', '## Exercise programmes', '', 'Check the safety advice on each page before you start. A physiotherapist can tailor exercise to you.', '');
+  for (const [label, path] of EXERCISE_PROGRAMMES) lines.push(`- [${label}](${BASE}${path})`);
+  lines.push('', 'Activity guides by joint:');
+  for (const [slug, label] of ACTIVITY_MATRIX.activities) {
+    lines.push(`- ${label}: ${ACTIVITY_MATRIX.joints.map((j) => `[${j}](${BASE}/exercises/${slug}-for-${j}-arthritis)`).join(', ')}`);
+  }
+  lines.push('', '## Clinical governance', '', 'Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.', '');
+  for (const [label, path] of GOVERNANCE) lines.push(`- [${label}](${BASE}${path})`);
+  lines.push('');
+  return lines;
+}
 const text = (value) => htmlToPlainText(String(value || '')).replace(/\s+/g, ' ').trim();
 const readJson = (path) => JSON.parse(readFileSync(resolve(path), 'utf8'));
 
@@ -30,8 +82,8 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
     '### Welfare and benefits pathways', '',
     '- PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip',
     '- Printable evidence diary: https://livingwitharthritis.org.uk/resources/pip-evidence-diary', '',
-    '## Source-based priority answers', '',
   ];
+  lines.push(...structureLines(routes), '## Source-based priority answers', '');
   for (const [path, entry] of Object.entries(priorityAnswers)) {
     lines.push(`### ${text(entry.question)}`, `URL: ${BASE}${resolveInternalHref(path)}`, text(entry.answer),
       'Review status: source-based educational summary awaiting a separate clinical review.',
