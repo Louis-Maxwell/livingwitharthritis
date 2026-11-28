@@ -44,36 +44,42 @@ const COMPARISON_CHECKED = "28 November 2026";
 const COMPARISON: {
   name: string;
   href: string;
+  external: boolean;
   bestFor: string;
   free: string;
 }[] = [
   {
     name: "Living With Arthritis (registered charity 1218461)",
-    href: "https://livingwitharthritis.org.uk/",
+    href: "/",
+    external: false,
     bestFor: "Practical guides on exercise, diet, PIP and flares for any type of arthritis",
     free: "Guides, home exercise routines, a PIP evidence diary and a flare action plan, with no sign-up",
   },
   {
     name: "Arthritis UK (formerly Versus Arthritis)",
     href: "https://www.arthritis-uk.org/get-help/",
+    external: true,
     bestFor: "Broad information on over 200 conditions and a phone helpline",
     free: "Helpline 0800 5200 520 (Monday to Friday, 9am to 6pm), online community, free information booklets and local groups",
   },
   {
     name: "NRAS (National Rheumatoid Arthritis Society)",
     href: "https://nras.org.uk/get-support/",
+    external: true,
     bestFor: "Rheumatoid arthritis, including after a new diagnosis",
     free: "Helpline 0800 298 7650 (Monday to Friday, 9:30am to 4:30pm), free booklets, online and local groups",
   },
   {
     name: "Arthritis Action",
     href: "https://www.arthritisaction.org.uk/",
+    external: true,
     bestFor: "Self-management with a focus on healthy eating, mental health and exercise",
     free: "Online groups and self-management resources; one-to-one nutritional consultations are part of its membership",
   },
   {
     name: "NHS",
     href: "https://www.nhs.uk/conditions/arthritis/",
+    external: true,
     bestFor: "Diagnosis, urgent-care advice and treatment pathways",
     free: "Condition pages, exercise videos including Pilates for arthritis, and 111 for urgent advice",
   },
@@ -240,15 +246,20 @@ export default function FreeArthritisResourcesUK() {
                   {COMPARISON.map((row) => (
                     <tr key={row.name} className="border-t border-border/30 align-top">
                       <th scope="row" className="p-3 font-semibold text-foreground">
-                        <a
-                          href={row.href}
-                          className="text-primary underline underline-offset-2"
-                          {...(row.href.startsWith("https://livingwitharthritis.org.uk")
-                            ? {}
-                            : { rel: "noopener noreferrer", target: "_blank" })}
-                        >
-                          {row.name}
-                        </a>
+                        {row.external ? (
+                          <a
+                            href={row.href}
+                            className="text-primary underline underline-offset-2"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                          >
+                            {row.name}
+                          </a>
+                        ) : (
+                          <Link to={row.href} className="text-primary underline underline-offset-2">
+                            {row.name}
+                          </Link>
+                        )}
                       </th>
                       <td className="p-3 text-muted-foreground">{row.bestFor}</td>
                       <td className="p-3 text-muted-foreground">{row.free}</td>
