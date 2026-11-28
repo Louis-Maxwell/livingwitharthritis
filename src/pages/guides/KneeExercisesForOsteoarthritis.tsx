@@ -19,6 +19,7 @@ import { CITATIONS_KNEE_EXERCISES } from "@/data/clinical/ukCitations";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
 
@@ -363,6 +364,7 @@ export default function KneeExercisesForOsteoarthritis() {
             <p className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-5 text-sm">{kneeEditorialEnhancement.note}</p>
             <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(kneeEditorialEnhancement.html) }} />
           </section>
+          <GeoPageActions path="/guides/knee-exercises-for-osteoarthritis" title="Free knee exercises for osteoarthritis" />
 
           <div className="mt-12 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">

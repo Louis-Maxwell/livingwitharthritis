@@ -47,6 +47,7 @@ import type { Citation } from "@/components/blog/ArticleCitations";
 import AnswerBox from "@/components/seo/AnswerBox";
 import { PIP_ANSWER_HEADING } from "@/data/reviewedPublicCopy";
 import KeyTakeaways from "@/components/article/KeyTakeaways";
+import GeoPageActions from "@/components/geo/GeoPageActions";
 import ArticleVoiceover from "@/components/article/ArticleVoiceover";
 import { renderCallouts } from "@/components/article/Callouts";
 import { markVisited } from "@/lib/visitedArticles";
@@ -726,6 +727,7 @@ const BlogPost = () => {
               <ArticleVideo key={slug} video={BLOG_VIDEOS[slug]} />
             </ViewportSection>
           )}
+          {slug && <GeoPageActions path={`/blog/${slug}`} title={article.title} />}
           <ArticleFaqSection faqs={faqs} />
           {slug && (
             <RecommendedNextStep path={`/blog/${slug}`} context={`${article.title} ${article.keywords ?? ""}`} placement="end" />

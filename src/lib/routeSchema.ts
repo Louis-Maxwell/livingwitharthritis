@@ -1,6 +1,7 @@
 import technical from "../data/priorityPageTechnical.json" with { type: "json" };
 import records from "../data/reviewRecords.json" with { type: "json" };
 import libraryStatus from "../data/libraryReviewStatus.json" with { type: "json" };
+import revisedSince from "../data/revisedSinceReview.json" with { type: "json" };
 import { conditionSubpages } from "../data/conditionSubpages.ts";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -32,7 +33,17 @@ export function medicalEntityForRoute(route: string, fallback = "Arthritis infor
   };
 }
 
+/** Revision date when a page changed after its review record (see revisedSinceReview.json). */
+export function revisedSinceReview(route: string): string | undefined {
+  for (const [key, date] of Object.entries(revisedSince as Record<string, string>)) {
+    if (key.startsWith("_")) continue;
+    if (key.endsWith("/*") ? route.startsWith(key.slice(0, -1)) : route === key) return date;
+  }
+  return undefined;
+}
+
 export function recordedRouteReview(route: string): string | undefined {
+  if (revisedSinceReview(route)) return undefined;
   const direct = (records.pages as Record<string, string>)[route];
   if (direct) return direct;
   const m = /^\/conditions\/([^/]+)\/(symptoms|treatment|exercises|diet)$/.exec(route);

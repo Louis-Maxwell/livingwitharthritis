@@ -36,7 +36,7 @@ const CorrectionsPolicy = () => (
     <section>
       <h2>Regular reviews</h2>
       <p>
-        Separately from corrections, every guide is reviewed at least every {REVIEW_CYCLE_MONTHS} months. See our{" "}
+        Separately from corrections, we aim to revisit each guide at least every {REVIEW_CYCLE_MONTHS} months. See our{" "}
         <Link to="/clinical-governance">clinical governance</Link> page for details.
       </p>
     </section>

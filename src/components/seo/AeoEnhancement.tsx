@@ -84,7 +84,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
         </AnswerBox>
       )}
       {!hasPriorityAnswer && question && answer && takeaways.length >= 3 && (
-        <KeyTakeaways html="" title={question} items={takeaways} heading="Key clinical takeaways" />
+        <KeyTakeaways html="" title={question} items={takeaways} heading={configured?.takeawaysHeading ?? "Key clinical takeaways"} />
       )}
 
       {synonyms.length > 0 && (
