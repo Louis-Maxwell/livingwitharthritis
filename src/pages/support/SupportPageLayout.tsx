@@ -38,6 +38,9 @@ export default function SupportPageLayout({ page, badge, breadcrumbs, children, 
         <meta property="og:description" content={page.description} />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Living With Arthritis" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content={page.title} />
+        <meta name="twitter:description" content={page.description} />
       </Helmet>
       <PageSchema url={page.path} faqs={page.faqs} idPrefix={page.path.replace(/\//g, "-").replace(/^-/, "")} />
       <Header />
