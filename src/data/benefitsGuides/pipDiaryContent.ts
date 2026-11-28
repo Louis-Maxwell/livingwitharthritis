@@ -21,7 +21,7 @@ export const PIP_DIARY_HTML_BEFORE = `<p>This diary is an optional record, not a
 <h2 id="why-a-diary-helps">How can a diary support my PIP form?</h2>
 <p>PIP is not awarded for a diagnosis. It is based on how your condition affects 12 everyday activities. Three rules make a diary especially useful for arthritis:</p>
 <ul>
-<li><strong>"Most of the time".</strong> GOV.UK says you must have difficulty with tasks on more than half of the days over a 12-month period. A short diary gives examples, not proof of the pattern over the full12 months.</li>
+<li><strong>"Most of the time".</strong> GOV.UK says you must have difficulty with tasks on more than half of the days over a 12-month period. A short diary gives examples, not proof of the pattern over the full 12 months.</li>
 <li><strong>The "reliably" test.</strong> The DWP assessment guide says you should only count as able to do something if you can do it safely, to an acceptable standard, repeatedly and in a reasonable time (no more than twice as long as someone without your condition would take). A diary captures the time, pain, rests and near misses that show this.</li>
 <li><strong>Fluctuation.</strong> PIP regulations look at which descriptor applies on more than 50% of days. A diary can give examples of better and worse days, but does not establish the full assessment period.</li>
 </ul>
