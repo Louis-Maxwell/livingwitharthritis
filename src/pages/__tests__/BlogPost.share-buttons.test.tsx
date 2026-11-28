@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
@@ -59,9 +59,10 @@ beforeAll(async () => {
   await loadMarkdownParser();
 });
 
-function renderBlogPost(slug: string) {
+async function renderBlogPost(slug: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
-  return render(
+  let result!: ReturnType<typeof render>;
+  await act(async () => { result = render(
     <HelmetProvider>
       <QueryClientProvider client={qc}>
         <MemoryRouter initialEntries={[`/blog/${slug}`]}>
@@ -71,7 +72,8 @@ function renderBlogPost(slug: string) {
         </MemoryRouter>
       </QueryClientProvider>
     </HelmetProvider>,
-  );
+  ); });
+  return result;
 }
 
 let BlogPostPage: React.ComponentType;
@@ -98,8 +100,8 @@ describe("BlogPost SocialShareButtons regression", () => {
     });
   });
 
-  it("renders SocialShareButtons twice with unique input ids for header and footer", () => {
-    renderBlogPost("test-article");
+  it("renders SocialShareButtons twice with unique input ids for header and footer", async () => {
+    await renderBlogPost("test-article");
 
     const blocks = shareBlocks();
     expect(blocks).toHaveLength(2);
@@ -119,8 +121,8 @@ describe("BlogPost SocialShareButtons regression", () => {
     expect(footerInput).toHaveValue(EXPECTED_URL);
   });
 
-  it("points each Copy link label htmlFor at the matching share URL input", () => {
-    renderBlogPost("test-article");
+  it("points each Copy link label htmlFor at the matching share URL input", async () => {
+    await renderBlogPost("test-article");
 
     for (const id of [HEADER_ID, FOOTER_ID]) {
       const label = document.querySelector<HTMLLabelElement>(`label[for="${id}"]`);
@@ -133,8 +135,8 @@ describe("BlogPost SocialShareButtons regression", () => {
     }
   });
 
-  it("keeps share buttons and copy inputs keyboard-navigable with aria-labels in both locations", () => {
-    renderBlogPost("test-article");
+  it("keeps share buttons and copy inputs keyboard-navigable with aria-labels in both locations", async () => {
+    await renderBlogPost("test-article");
     const blocks = shareBlocks();
     expect(blocks).toHaveLength(2);
 
@@ -175,12 +177,12 @@ describe("BlogPost SocialShareButtons regression", () => {
       value: { writeText },
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
     expect(copyButtons).toHaveLength(2);
 
     for (const [index, id] of [HEADER_ID, FOOTER_ID].entries()) {
-      fireEvent.click(copyButtons[index]);
+      await act(async () => { fireEvent.click(copyButtons[index]); });
       await vi.waitFor(() => {
         expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
       });
@@ -198,11 +200,11 @@ describe("BlogPost SocialShareButtons regression", () => {
       value: { writeText },
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
     expect(copyButtons).toHaveLength(2);
 
-    fireEvent.click(copyButtons[0]);
+    await act(async () => { fireEvent.click(copyButtons[0]); });
     await vi.waitFor(() => {
       expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
     });
