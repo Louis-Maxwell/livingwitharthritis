@@ -46,6 +46,9 @@ for (const file of walk(ROOT)) {
     // CorporatePartnerships delegates its whole page and path-specific head.
     (src.includes('import CorporateGiving from "@/pages/CorporateGiving"') &&
       src.includes('return <CorporateGiving path="/corporate-partnerships" />')) ||
+    // The homepage head lives in a landing component.
+    (src.includes('from "@/components/landing/HomeHead"') &&
+      readFileSync("src/components/landing/HomeHead.tsx", "utf8").includes('property="og:title"')) ||
     src.includes("og:title")
   ) continue;
   missing.push(file);
