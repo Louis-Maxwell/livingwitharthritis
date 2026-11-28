@@ -4,7 +4,7 @@ import SeoHead from '@/components/SeoHead';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisFlagshipApproved.json';
 const links = [
-  ['/guides/uk-arthritis', 'UK arthritis guide'],
+  ['/guides/uk-arthritis', 'Arthritis guide for the UK'],
   ['/conditions/osteoarthritis', 'Osteoarthritis'],
   ['/conditions/rheumatoid-arthritis', 'Rheumatoid arthritis'],
   ['/conditions/psoriatic-arthritis', 'Psoriatic arthritis'],
