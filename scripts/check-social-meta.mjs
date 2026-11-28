@@ -40,6 +40,9 @@ for (const file of walk(ROOT)) {
     src.includes("StubPage") || // StubPage itself emits og:title internally
     src.includes("GovernancePolicyPage") || // wraps SeoHead
     src.includes("ClusterLandingPage") || // wraps SeoHead
+    // Indexable support pages share a layout that writes OG/Twitter tags itself.
+    (src.includes('from "./SupportPageLayout"') &&
+      readFileSync("src/pages/support/SupportPageLayout.tsx", "utf8").includes('property="og:title"')) ||
     // CorporatePartnerships delegates its whole page and path-specific head.
     (src.includes('import CorporateGiving from "@/pages/CorporateGiving"') &&
       src.includes('return <CorporateGiving path="/corporate-partnerships" />')) ||

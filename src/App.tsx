@@ -134,6 +134,7 @@ const CanExerciseMakeOsteoarthritisWorse = lazyWithRetry(() => import("./pages/g
 const HipExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides/HipExercisesForOsteoarthritis"));
 const KneeExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides/KneeExercisesForOsteoarthritis"));
 const FreeArthritisResourcesUK = lazyWithRetry(() => import("./pages/guides/FreeArthritisResourcesUK"));
+const CaringForSomeoneWithArthritis = lazyWithRetry(() => import("./pages/support/CaringForSomeoneWithArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -225,15 +226,11 @@ const TravelStub = lazyWithRetry(() =>
 const FindSpecialistStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.FindSpecialistStub })),
 );
-const ConnectGroupsStub = lazyWithRetry(() =>
-  import("./pages/stubs").then((m) => ({ default: m.ConnectGroupsStub })),
-);
+const ConnectGroups = lazyWithRetry(() => import("./pages/support/ConnectGroups"));
 const EventsStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.EventsStub })),
 );
-const HelplineStub = lazyWithRetry(() =>
-  import("./pages/stubs").then((m) => ({ default: m.HelplineStub })),
-);
+const Helpline = lazyWithRetry(() => import("./pages/support/Helpline"));
 const VolunteerStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.VolunteerStub })),
 );
@@ -435,6 +432,7 @@ function AnimatedRoutes() {
         <Route path="/guides/hip-exercises-for-osteoarthritis" element={<HipExercisesForOsteoarthritis />} />
         <Route path="/guides/knee-exercises-for-osteoarthritis" element={<KneeExercisesForOsteoarthritis />} />
         <Route path="/guides/free-arthritis-resources-uk" element={<FreeArthritisResourcesUK />} />
+        <Route path="/guides/caring-for-someone-with-arthritis" element={<CaringForSomeoneWithArthritis />} />
         <Route path="/guides/shoulder-pain-relief" element={<ShoulderPainRelief />} />
         <Route path="/guides/benefits-pip" element={<BenefitsPIPGuide />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
@@ -473,9 +471,9 @@ function AnimatedRoutes() {
         <Route path="/guides/work-with-arthritis" element={<WorkStub />} />
         <Route path="/guides/travel-with-arthritis" element={<TravelStub />} />
         <Route path="/tools/find-specialist" element={<FindSpecialistStub />} />
-        <Route path="/community/connect-groups" element={<ConnectGroupsStub />} />
+        <Route path="/community/connect-groups" element={<ConnectGroups />} />
         <Route path="/events" element={<EventsStub />} />
-        <Route path="/helpline" element={<HelplineStub />} />
+        <Route path="/helpline" element={<Helpline />} />
         <Route path="/volunteer" element={<VolunteerStub />} />
         <Route path="/advocacy" element={<AdvocacyStub />} />
         <Route path="/research" element={<ResearchStub />} />
