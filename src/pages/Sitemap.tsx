@@ -102,7 +102,7 @@ const ALL_LINKS: SitemapLink[] = [
   // Main pages
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "UK Arthritis Search Insights", href: "/about/uk-arthritis-search-insights" },
+  { label: "Arthritis Search Insights in the UK", href: "/about/uk-arthritis-search-insights" },
   { label: "Accessibility", href: "/accessibility" },
   { label: "Blog", href: "/blog" },
   { label: "Blog Hub", href: "/blog-hub" },
@@ -160,7 +160,7 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Calcific Periarthritis", href: "/conditions/calcific-periarthritis" },
 
   // Pillar guides
-  { label: "UK Arthritis Guide", href: "/guides/uk-arthritis" },
+  { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
   { label: "Exercise Guide", href: "/guides/exercise" },
   { label: "Knee Exercises for Osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis" },
   { label: "Hip Exercises for Osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis" },
@@ -193,7 +193,7 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Midlands Region", href: "/regions/midlands" },
   { label: "Scotland Region", href: "/regions/scotland" },
   { label: "Wales Region", href: "/regions/wales" },
-  { label: "UK Arthritis Support – All Cities", href: "/arthritis-support" },
+  { label: "Arthritis Support – All UK Cities", href: "/arthritis-support" },
 
   // Blog – Diet & nutrition articles
   { label: "Best Diet for Joint Pain UK", href: "/blog/best-diet-for-joint-pain-uk" },

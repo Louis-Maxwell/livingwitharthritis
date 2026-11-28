@@ -49,7 +49,7 @@ const INSURANCE_FAQS: StubPageFAQ[] = [
 export const InsuranceStub = () => (
   <StubPage
     slug="guides/insurance-coverage"
-    title="Treatment Access & Costs: UK Arthritis Care Guide"
+    title="Treatment Access & Costs: Arthritis Care Guide for the UK"
     description="What arthritis care costs in the UK, typical healthcare waiting times, when private insurance helps (and when it doesn't), PIP claims and charity grants for equipment."
     answer="Most arthritis care in the UK is provided free at the point of use, including specialist appointments, medication, surgery and physiotherapy. Private insurance has limited value for established arthritis as pre-existing conditions are usually excluded. PIP and equipment grants can help with daily living costs."
     breadcrumbs={[home, guidesCrumb, { label: "Treatment Access", href: "/guides/insurance-coverage" }]}
@@ -82,7 +82,7 @@ const FIND_SPECIALIST_FAQS: StubPageFAQ[] = [
 export const FindSpecialistStub = () => (
   <StubPage
     slug="tools/find-specialist"
-    title="Find a UK Arthritis Specialist"
+    title="Find an Arthritis Specialist in the UK"
     description="How to find a rheumatologist, physiotherapist or occupational therapist in the UK — official registers, GP referrals, self-referral routes and what to expect from each."
     answer="UK arthritis specialists work through both UK healthcare and private routes. Rheumatology and complex care usually require a GP referral. Physiotherapists can be seen privately without referral. Always check professional registers (GMC, HCPC) before paying, and verify UK healthcare specialists through your local trust."
     breadcrumbs={[home, guidesCrumb, { label: "Find a Specialist", href: "/tools/find-specialist" }]}
@@ -274,7 +274,7 @@ const TRIALS_FAQS: StubPageFAQ[] = [
 export const ClinicalTrialsStub = () => (
   <StubPage
     slug="research/clinical-trials"
-    title="UK Arthritis Clinical Trials: How to Find & Join"
+    title="Arthritis Clinical Trials in the UK: How to Find & Join"
     description="Plain-English guide to UK arthritis clinical trials — how they work, how to find one near you, what to expect, your rights, and how trials are kept safe."
     answer="UK arthritis clinical trials test new treatments under strict ethical oversight by the MHRA and research ethics committees. The Be Part of Research portal (NIHR) lists active studies you can search by condition and location. You can withdraw at any time without affecting your care."
     breadcrumbs={[home, researchCrumb, { label: "Clinical Trials", href: "/research/clinical-trials" }]}

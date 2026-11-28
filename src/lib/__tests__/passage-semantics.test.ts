@@ -54,7 +54,7 @@ describe("crawler passage semantics", () => {
     expect(count).toBe(64);
   });
   it("uses the same specific editorial title in the build data", () => {
-    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(106);
+    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(108);
     for (const [route, title] of Object.entries(ROUTE_TITLE_OVERRIDES)) {
       const approved = approvedKeywordCopy[route.split("/").pop() as keyof typeof approvedKeywordCopy];
       if (approved) expect(title).toBe(approved.title);

@@ -83,9 +83,9 @@ export default function ResourceDirectory() {
   return (
     <>
       <Helmet>
-        <title>UK Arthritis Resource Directory | Living With Arthritis</title>
+        <title>Arthritis Resource Directory | Living With Arthritis</title>
         <meta name="description" content="Arthritis resource directory: free UK guides, webinars, e-books, anti-inflammatory recipes and support groups to help you manage arthritis effectively." />
-      <meta property="og:title" content="UK Arthritis Resource Directory – Public Health, Charities, Benefits | Living With Arthritis" />
+      <meta property="og:title" content="Arthritis Resource Directory – Public Health, Charities, Benefits | Living With Arthritis" />
       <meta property="og:description" content="Arthritis resources: Guides, webinars, e-books, recipes & support groups. Free tools to manage arthritis effectively." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/resources-directory" />
@@ -96,7 +96,7 @@ export default function ResourceDirectory() {
       <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Resource Directory | Living With Arthritis" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="UK Arthritis Resource Directory – Public Health, Charities, Benefits | Living With Arthritis" />
+      <meta name="twitter:title" content="Arthritis Resource Directory – Public Health, Charities, Benefits | Living With Arthritis" />
       <meta name="twitter:description" content="Arthritis resources: Guides, webinars, e-books, recipes & support groups. Free tools to manage arthritis effectively." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
@@ -104,7 +104,7 @@ export default function ResourceDirectory() {
         <Header />
         <main id="main-content">
           <PageHero
-            title="UK Arthritis Resource Directory"
+            title="Arthritis Resource Directory"
             subtitle="A curated directory of health services, charities, benefits, equipment, and research opportunities — everything you need in one place."
           />
 

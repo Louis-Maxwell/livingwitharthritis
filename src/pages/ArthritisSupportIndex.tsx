@@ -23,7 +23,7 @@ const ArthritisSupportIndex = () => {
   return (
     <>
       <Helmet>
-        <title>UK Arthritis Support Directory | Living With Arthritis</title>
+        <title>Arthritis Support Directory: Local Help Across the UK</title>
         <meta name="description" content="Find arthritis support, rheumatology services, and local help in 50 UK cities. Free directory of clinics, groups and physiotherapy." />
         <meta property="og:title" content="Arthritis Support Across the UK" />
         <meta property="og:description" content="Find rheumatology services and arthritis support groups in your UK city." />
