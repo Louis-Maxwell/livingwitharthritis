@@ -1,0 +1,135 @@
+/**
+ * Copy for the helpline, Connect Groups and carers pages.
+ *
+ * One source drives the visible answer box, the visible FAQ accordion, the
+ * runtime FAQPage JSON-LD and (via scripts/ai-head-data.json, checked by
+ * src/lib/__tests__/support-pages.test.ts) the static crawler head, so the
+ * schema can never say something the page does not.
+ *
+ * Fact rules: our phone number, "weekdays", free, confidential and "no
+ * medical advice" are existing service statements on this site. Other
+ * organisations' numbers and hours were read from their own sites or from
+ * NHS / GOV.UK pages on 28 November 2026. Do not add opening hours, group
+ * names, places or staff credentials until they are confirmed.
+ */
+import { CONTACT_EMAILS, CONTACT_PHONE } from "@/config/contact";
+
+export interface SupportFaq {
+  question: string;
+  answer: string;
+}
+
+export interface SupportPageCopy {
+  path: string;
+  title: string;
+  h1: string;
+  description: string;
+  answer: string;
+  faqs: SupportFaq[];
+  updatedAt: string;
+}
+
+const UPDATED = "2026-11-28";
+
+export const HELPLINE_PAGE: SupportPageCopy = {
+  path: "/helpline",
+  title: `Arthritis Helpline: Call ${CONTACT_PHONE} on Weekdays`,
+  h1: "Arthritis helpline",
+  description: `UK arthritis helpline from registered charity 1218461: call ${CONTACT_PHONE} on weekdays for free, confidential advice about your diagnosis and benefits, such as PIP.`,
+  answer: `Call ${CONTACT_PHONE} on weekdays to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.`,
+  updatedAt: UPDATED,
+  faqs: [
+    {
+      question: "How do I contact the helpline?",
+      answer: `Call ${CONTACT_PHONE} on weekdays. If you would rather write, email ${CONTACT_EMAILS.info}.`,
+    },
+    {
+      question: "What can the helpline help with?",
+      answer: "Individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines (your GP or pharmacist is the right contact) and we don't replace your clinical team.",
+    },
+    {
+      question: "Can the helpline give medical advice?",
+      answer: "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.",
+    },
+    {
+      question: "Is the helpline confidential?",
+      answer: "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties.",
+    },
+    {
+      question: "Does it cost anything?",
+      answer: `Our support is free. ${CONTACT_PHONE} is a UK mobile number, so your phone provider's usual charge for calling a mobile applies.`,
+    },
+    {
+      question: "Which other UK charities run arthritis helplines?",
+      answer: "Arthritis UK runs a free helpline on 0800 5200 520, and NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650. Check their opening hours on their own websites.",
+    },
+  ],
+};
+
+export const CONNECT_GROUPS_PAGE: SupportPageCopy = {
+  path: "/community/connect-groups",
+  title: "Arthritis Peer Support Groups: Connect Groups and UK Options",
+  h1: "Arthritis peer support groups",
+  description: "Ask about Connect Groups, free peer support from Living With Arthritis (charity 1218461), online or in person, and find other UK arthritis peer support.",
+  answer: "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
+  updatedAt: UPDATED,
+  faqs: [
+    {
+      question: "Are Connect Groups free?",
+      answer: "Yes. Connect Groups are free to join. Donations are welcome but never required.",
+    },
+    {
+      question: "How do I ask about a group?",
+      answer: "Use the contact form to tell us whether you are looking for online or in-person peer support, and your area if relevant. This is an enquiry, not a booking or a confirmed place.",
+    },
+    {
+      question: "Do I need to share my medical history to ask?",
+      answer: "No. You do not need to share your medical history to ask about a group.",
+    },
+    {
+      question: "Is medical advice given in groups?",
+      answer: "No. Medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed.",
+    },
+    {
+      question: "What happened to the buddy programme?",
+      answer: "One-to-one buddy matching has moved into Connect Groups, so old links to the buddy page now come here.",
+    },
+    {
+      question: "Where else can I find arthritis peer support in the UK?",
+      answer: "Arthritis UK has a free online community, Arthritis Connect, and local groups. NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups.",
+    },
+  ],
+};
+
+export const CARERS_PAGE: SupportPageCopy = {
+  path: "/guides/caring-for-someone-with-arthritis",
+  title: "Caring for Someone With Arthritis: Who to Contact in the UK",
+  h1: "Caring for someone with arthritis: who to contact",
+  description: "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS links.",
+  answer: "If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.",
+  updatedAt: UPDATED,
+  faqs: [
+    {
+      question: "Who can I contact for practical support when caring for someone with arthritis?",
+      answer: "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (weekdays) offers advice about diagnosis and benefits.",
+    },
+    {
+      question: "Can I claim Carer's Allowance?",
+      answer: "GOV.UK says you could get £86.45 a week if you care for someone for at least 35 hours a week and they get a qualifying benefit, such as the daily living part of PIP or Attendance Allowance. You do not have to be related to them or live with them. In Scotland, carers apply for Carer Support Payment instead.",
+    },
+    {
+      question: "How do I get a carer's assessment?",
+      answer: "Contact adult social services at your local council and ask for a carer's assessment. The NHS says it is free and anyone over 18 can ask for one. It can recommend things like a break from caring, help with housework or putting you in touch with local support groups.",
+    },
+    {
+      question: "Can the person I care for get PIP or Attendance Allowance?",
+      answer: "PIP is usually for people under State Pension age when they first claim, if their condition makes daily living or getting around difficult. Attendance Allowance is for people at State Pension age or older whose condition means they need help looking after themselves; GOV.UK lists £76.70 or £114.60 a week. In Scotland, the equivalents are Adult Disability Payment and Pension Age Disability Payment.",
+    },
+    {
+      question: "Where can I get advice about their pain relief?",
+      answer: "Ask their pharmacist or GP. A pharmacist can check what is safe alongside their other medicines without an appointment. For a suddenly hot, red, swollen joint with a high temperature, or if they feel very unwell, contact NHS 111 urgently.",
+    },
+  ],
+};
+
+export const SUPPORT_PAGES = [HELPLINE_PAGE, CONNECT_GROUPS_PAGE, CARERS_PAGE];

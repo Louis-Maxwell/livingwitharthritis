@@ -1,3 +1,4 @@
+import PublisherLine from "@/components/seo/PublisherLine";
 import PRIORITY_FAQS from "@/data/priorityPageFaqs.json";
 import TECHNICAL from "@/data/priorityPageTechnical.json";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
@@ -152,7 +153,7 @@ export default function ArthritisFlareUps() {
           ))}
         </nav>
       </PageHero>
-      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><p className="mt-4 text-sm text-muted-foreground">{TECHNICAL["/arthritis-flare-ups"].note}</p><AeoEnhancement route="/arthritis-flare-ups" updatedAt={TECHNICAL["/arthritis-flare-ups"].updatedAt} injectSchema={false} hideReviewBadge /></div>
+      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><p className="mt-4 text-sm text-muted-foreground">{TECHNICAL["/arthritis-flare-ups"].note}</p><div className="mt-2"><PublisherLine /></div><AeoEnhancement route="/arthritis-flare-ups" updatedAt={TECHNICAL["/arthritis-flare-ups"].updatedAt} injectSchema={false} hideReviewBadge /></div>
 
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-8">
         <p className="speakable-intro text-muted-foreground text-base leading-relaxed mb-6">Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.</p>

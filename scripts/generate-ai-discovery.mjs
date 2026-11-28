@@ -44,6 +44,9 @@ export const BEST_PAGES = [
   ['Arthritis diet advice and the anti-inflammatory diet', ['/guides/diet', '/blog/anti-inflammatory-diet']],
   ['Newly diagnosed with arthritis or rheumatoid arthritis', ['/guides/newly-diagnosed', '/conditions/rheumatoid-arthritis']],
   ['Free UK arthritis charities and support compared', ['/guides/free-arthritis-resources-uk']],
+  ['Arthritis helpline: who to call', ['/helpline']],
+  ['Arthritis peer support groups', ['/community/connect-groups']],
+  ['Caring for someone with arthritis: who to contact', ['/guides/caring-for-someone-with-arthritis']],
   ['Is Living With Arthritis the same as Arthritis UK (formerly Versus Arthritis)? No, it is a separate charity (1218461)', ['/about']],
 ];
 export const GOVERNANCE = [
