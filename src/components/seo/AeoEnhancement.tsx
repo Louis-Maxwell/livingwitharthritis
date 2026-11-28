@@ -11,6 +11,9 @@ import KeyTakeaways from "@/components/article/KeyTakeaways";
 interface AeoEnhancementProps {
   /** Route path used to look up AEO data, e.g. "/conditions/osteoarthritis". */
   route: string;
+  /** Host emits the combined FAQ graph when false. Visible copy is unchanged. */
+  injectSchema?: boolean;
+  hideReviewBadge?: boolean;
   /** Optional inline overrides. */
   question?: string;
   answer?: string;
@@ -45,7 +48,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
 
   // Inject FAQPage JSON-LD when FAQs are present
   useEffect(() => {
-    if (!faqs.length) return;
+    if (props.injectSchema === false || !faqs.length) return;
     const pageUrl = `https://livingwitharthritis.org.uk${props.route.startsWith("/") ? props.route : `/${props.route}`}`;
     const script = document.createElement("script");
     script.type = "application/ld+json";
@@ -69,7 +72,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
     return () => {
       script.remove();
     };
-  }, [props.route, faqs]);
+  }, [props.route, props.injectSchema, faqs]);
 
   if (!question && !answer && !faqs.length && !synonyms.length) return null;
 
@@ -99,7 +102,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
       )}
 
       {!hasPriorityAnswer && <div className="flex flex-wrap items-center gap-2 text-xs">
-        {reviewer && !/clinical team/i.test(reviewer) && (
+        {!props.hideReviewBadge && reviewer && !/clinical team/i.test(reviewer) && (
           <Badge variant="outline" className="gap-1.5 border-primary/30 text-foreground">
             <ShieldCheck className="h-3 w-3 text-primary" />
             Medically reviewed · {reviewer}
