@@ -15,6 +15,7 @@ import {
 } from "../src/data/conditionSubpages";
 import { conditionBySlug } from "../src/data/exerciseConditionRecommendations";
 import { buildSubpageFaqs } from "../src/data/conditionSubpageFaqs";
+import { revisedSinceReview } from "../src/lib/routeSchema.ts";
 import {
   conditionSubpageTitle,
   conditionSubpageDescription,
@@ -154,7 +155,9 @@ for (const [slug, pages] of Object.entries(conditionSubpages)) {
       breadcrumb: sub.headline,
       about: cond.name,
       bodyHtml: (slug === "juvenile-arthritis" ? childSafetyBodyHtml() : "") + bodyHtml(cond.name, subpage, sub),
-      ...(slug === "juvenile-arthritis" ? {reviewStatus: "pending", summaryReviewNote: childSafety.pending, sources: childSafety.sources.map(s => ({name: s.label, url: s.url}))} : {}),
+      ...(slug === "juvenile-arthritis" ? {reviewStatus: "pending", summaryReviewNote: childSafety.pending, sources: childSafety.sources.map(s => ({name: s.label, url: s.url}))}
+        : revisedSinceReview(route) ? {reviewStatus: "pending", summaryReviewNote: `Editorial safety update: ${revisedSinceReview(route)}. Awaiting separate clinical review. Earlier review dates do not attest to this revision.`}
+        : {}),
       faqs: faqs.map((f) => ({ q: f.question, a: f.answer })),
       ...("keyTakeaways" in sub && (sub.keyTakeaways?.length ?? 0) >= 3
         ? { keyTakeaways: sub.keyTakeaways }

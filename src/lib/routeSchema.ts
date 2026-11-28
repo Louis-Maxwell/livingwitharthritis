@@ -1,5 +1,6 @@
 import records from "../data/reviewRecords.json" with { type: "json" };
 import libraryStatus from "../data/libraryReviewStatus.json" with { type: "json" };
+import revisedSince from "../data/revisedSinceReview.json" with { type: "json" };
 import { conditionSubpages } from "../data/conditionSubpages.ts";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -31,19 +32,13 @@ export function medicalEntityForRoute(route: string, fallback = "Arthritis infor
   };
 }
 
-/**
- * Pages whose visible copy was revised after their review record. The older
- * review does not attest to the new edition, so no reviewer or review date is
- * claimed until Louis Maxwell records a fresh review in reviewRecords.json.
- * Value = date of the unreviewed revision (shown to readers).
- */
-export const REVISED_SINCE_REVIEW: Readonly<Record<string, string>> = {
-  "/conditions/polymyalgia-rheumatica/symptoms": "10 November 2026",
-};
-
+/** Revision date when a page changed after its review record (see revisedSinceReview.json). */
 export function revisedSinceReview(route: string): string | undefined {
-  if (route.startsWith("/conditions/juvenile-arthritis/")) return "24 November 2026";
-  return REVISED_SINCE_REVIEW[route];
+  for (const [key, date] of Object.entries(revisedSince as Record<string, string>)) {
+    if (key.startsWith("_")) continue;
+    if (key.endsWith("/*") ? route.startsWith(key.slice(0, -1)) : route === key) return date;
+  }
+  return undefined;
 }
 
 export function recordedRouteReview(route: string): string | undefined {
