@@ -380,20 +380,8 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   // â”€â”€ Hubs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   "/arthritis-flare-ups": withDefaults({
     question: "What should I do during an arthritis flare-up?",
-    answer:
-      "During a flare, pace activity and keep gently moving within comfort, use heat or cold, take only medicines advised by your GP or pharmacist, and note possible triggers. Seek urgent care for a single hot, swollen joint with fever or sudden inability to weight-bear. This is educational guidance, not personal medical advice.",
-    takeaways: [
-      "Pace activity and avoid boom-and-bust; keep gentle range-of-motion movement unless advised otherwise.",
-      "Use heat or cold for comfort and take only medicines your GP or pharmacist has advised.",
-      "Many osteoarthritis flares settle over days to a couple of weeks; inflammatory flares vary, so follow your rheumatology care plan.",
-      "A single hot, swollen joint with fever, or sudden inability to bear weight, needs urgent care."
-    ],
-    faqs: [
-      { q: "How long do arthritis flares last?", a: "Many OA flares settle over days to a couple of weeks with pacing and usual treatments. Inflammatory disease flares vary — contact your rheumatology team if your care plan says to." },
-      { q: "Should I stop all exercise in a flare?", a: "Avoid boom-and-bust. Keep gentle range-of-motion unless advised otherwise; rebuild load gradually as pain settles." },
-      { q: "Where is the printable flare plan?", a: "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail." },
-      { q: "When is a flare an emergency?", a: "Seek urgent care for a single hot, swollen joint with fever or a sudden inability to bear weight." },
-    ],
+    answer: "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.",
+    faqs: [{"q": "How long do arthritis flares last?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}, {"q": "Should I stop all exercise in a flare?", "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."}, {"q": "Where is the printable flare plan?", "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."}, {"q": "When is a flare an emergency?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}],
   }),
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
@@ -483,13 +471,9 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     ],
   }),
   "/guides/exercise": withDefaults({
-    question: "What exercise is best for arthritis?",
-    answer:
-      "NICE places exercise first-line for osteoarthritis: combine low-impact aerobic activity (walking, cycling, swimming) with strengthening two or more days a week and flexibility work. Moderate discomfort that settles within 24 hours is expected; reduce intensity if pain stays high overnight or joints swell.",
-    faqs: [
-      { q: "Should I exercise if my joints hurt?", a: "Yes — start gently. Stop and scale back if pain stays high overnight or swelling increases." },
-      { q: "How much each week?", a: "Around 150 minutes of moderate low-impact activity plus two strengthening sessions, split into short blocks if needed." },
-    ],
+    question: "What should I know before choosing activity?",
+    answer: "For osteoarthritis, NICE recommends therapeutic exercise tailored to your needs, including local muscle strengthening and general aerobic fitness. General adult activity guidance aims towards 150 minutes of moderate activity a week and strengthening on at least two days, but some activity is better than none. These are population goals, not a starting prescription or a requirement to exercise through a flare. Start with what is manageable and agree adaptations if you have other conditions, falls, surgery or significant symptoms.",
+    faqs: [],
   }),
   "/arthritis-waiting-list-help": withDefaults({
     question: "What can I do while waiting for a rheumatology appointment?",
