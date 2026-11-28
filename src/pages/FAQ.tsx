@@ -34,7 +34,7 @@ const FAQ = () => {
   const itemListLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "UK arthritis frequently asked questions",
+    name: "Arthritis frequently asked questions for the UK",
     url: `${SITE}/faq`,
     numberOfItems: faqArticles.length,
     itemListElement: faqArticles.map((article, index) => ({
