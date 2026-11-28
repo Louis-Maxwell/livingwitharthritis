@@ -49,6 +49,9 @@ import {
 import { isRedirectedPath, rewriteRedirectedHrefs } from "./lib/internal-href.mjs";
 import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.mjs";
 
+import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
+const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
+const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
 const BASE = "https://livingwitharthritis.org.uk";
 const DIST = resolve("dist");
 const SRC = join(DIST, "index.html");
@@ -384,6 +387,7 @@ const RENDERED_BODIES = {
     ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.json'), 'utf8')) : {}),
   ...(existsSync(resolve('scripts/data/rendered-bodies.overrides.json'))
     ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.overrides.json'), 'utf8')) : {}),
+  ...JSON.parse(readFileSync(resolve('scripts/data/priority-rendered-bodies.json'), 'utf8')),
 };
 // These independently rewritten articles must use their current authored bodies,
 // never the longer historical rendered snapshot.
@@ -502,6 +506,11 @@ function withBlogPeers(route, data) {
 }
 function headDataFor(route, override) {
   let data = withReviewRecord(route, headDataForInner(route, override));
+  if (data && TECHNICAL_PAGES[route]) {
+    const technical = TECHNICAL_PAGES[route];
+    data = {...data, title:technical.title, updatedAt:technical.updatedAt, ...(route === "/resources/pip-evidence-diary" ? {faqs:PIP_DIARY_FAQS.map(f=>({q:f.question,a:f.answer}))} : PRIORITY_PAGE_FAQS[route] ? {faqs:PRIORITY_PAGE_FAQS[route]} : {})};
+    if (route !== "/guides/exercise") { delete data.reviewedBy; delete data.lastReviewed; delete data.reviewLine; }
+  }
   const priority = PRIORITY_ANSWERS[route];
   if (priority && data) {
     const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;

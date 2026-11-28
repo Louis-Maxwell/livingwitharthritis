@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import TECHNICAL from "@/data/priorityPageTechnical.json";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -50,6 +51,7 @@ export default function PipEvidenceDiary() {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@id": `https://livingwitharthritis.org.uk${PATH}#faq`,
       mainEntity: PIP_DIARY_FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,
@@ -89,7 +91,9 @@ export default function PipEvidenceDiary() {
           <strong>Quick answer:</strong> {PIP_DIARY_QUICK_ANSWER}
         </p>
 
-        <EducationalDisclaimerBox lastReviewed="2026-10-23" />
+        <p className="mb-3 text-sm text-foreground">Published by <Link to="/about" className="underline">Living With Arthritis</Link>. Contact <a href="mailto:info@livingwitharthritis.org.uk" className="underline">info@livingwitharthritis.org.uk</a> about corrections. A named original author and specialist welfare-rights review are not recorded for this resource.</p>
+        <p className="mb-4 text-sm text-muted-foreground">{TECHNICAL[PATH].note}</p>
+        <EducationalDisclaimerBox reviewStatus="pending" pendingText="A historical clinical self-review label was shown for 23 October 2026. It does not establish a specialist benefits review or approval of this technical update." />
         <TopicClusterNav path="/guides/benefits-pip" />
 
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(PIP_DIARY_HTML_BEFORE) }} />

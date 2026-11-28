@@ -1,7 +1,7 @@
 /**
  * PIP evidence diary for arthritis: free templates to print and fill in
  * Content for /resources/pip-evidence-diary (Benefits & UK Support batch 3, Oct 2026).
- * Facts checked on GOV.UK / official sources on 10 October 2026. Clinically reviewed by Louis Maxwell (HCPC PH128483).
+ * Facts checked on GOV.UK / official sources on 10 October 2026. Publisher: Living With Arthritis. No new clinical or specialist benefits review is claimed.
  */
 
 export const PIP_DIARY_TITLE = "PIP evidence diary for arthritis: free templates to print and fill in";
@@ -10,27 +10,27 @@ export const PIP_DIARY_META_TITLE = "PIP Evidence Diary for Arthritis: Free Prin
 
 export const PIP_DIARY_DESCRIPTION = "Free printable PIP evidence diary for arthritis: daily and weekly templates, a flare log, supporter statement and how to turn notes into form answers.";
 
-export const PIP_DIARY_QUICK_ANSWER = "A PIP evidence diary is a day-by-day record of how arthritis affects everyday tasks and getting around. Keep it for at least 2 to 4 weeks, including bad days. Note what you tried, how long it took, any pain, aids or help you needed, and what happened afterwards. Use it to write your PIP form answers.";
+export const PIP_DIARY_QUICK_ANSWER = "A diary can help you describe how your condition affects you. Keep notes for as long as is practical, including better and worse days. Two to four weeks is an optional example, not a DWP requirement and not a reason to delay a claim. Return your form by the deadline on the letter or online instructions, usually within one month. If you need more time, contact the PIP enquiry line promptly. Send the form on time even if you are waiting for evidence, and tell DWP what is still to follow.";
 
 export const PIP_DIARY_CHECKED = "10 October 2026";
 
-export const PIP_DIARY_HTML_BEFORE = `<p class="checked-note"><strong>Checked on 10 October 2026</strong> against <a href="https://www.gov.uk/pip" rel="noopener">GOV.UK: Personal Independence Payment</a> and the DWP PIP assessment guide. This diary is not a DWP form. It is a tool to help you remember and explain how arthritis affects you.</p>
+export const PIP_DIARY_HTML_BEFORE = `<p>This diary is an optional record, not a DWP form, an assessment or a guarantee of an award. Write what happens in your own words, including help you need but do not receive, time taken, safety, repetition and what happens later. A short diary does not replace the assessment rules or establish a pattern over the full period considered by DWP. Published by Living With Arthritis. A named original author and specialist welfare-rights review are not currently recorded for this resource.</p>
 
-<p>When you fill in the PIP form, it is easy to forget the bad mornings, the extra time things take, the help you quietly rely on and how you feel the day after a busy one. A diary solves this. It gives you real, specific examples in your own words, and shows how often difficulties happen, which is exactly what the assessment looks at. The templates below can be printed (use the print button above) or copied into a notebook or notes app.</p>
+<p>When you fill in the PIP form, it is easy to forget the bad mornings, the extra time things take, the help you quietly rely on and how you feel the day after a busy one. A diary can help you recall specific examples. A short diary does not establish the pattern across the full period considered by DWP. The templates below can be printed (use the print button above) or copied into a notebook or notes app.</p>
 
-<h2 id="why-a-diary-helps">Why a diary helps a PIP claim</h2>
+<h2 id="why-a-diary-helps">How can a diary support my PIP form?</h2>
 <p>PIP is not awarded for a diagnosis. It is based on how your condition affects 12 everyday activities. Three rules make a diary especially useful for arthritis:</p>
 <ul>
-<li><strong>"Most of the time".</strong> GOV.UK says you must have difficulty with tasks on more than half of the days over a 12-month period. A diary shows how many days are affected, not just how bad the worst day is.</li>
+<li><strong>"Most of the time".</strong> GOV.UK says you must have difficulty with tasks on more than half of the days over a 12-month period. A short diary gives examples, not proof of the pattern over the full 12 months.</li>
 <li><strong>The "reliably" test.</strong> The DWP assessment guide says you should only count as able to do something if you can do it safely, to an acceptable standard, repeatedly and in a reasonable time (no more than twice as long as someone without your condition would take). A diary captures the time, pain, rests and near misses that show this.</li>
-<li><strong>Fluctuation.</strong> PIP regulations look at which descriptor applies on more than 50% of days. A diary covering several weeks shows the real pattern of good and bad days and flares.</li>
+<li><strong>Fluctuation.</strong> PIP regulations look at which descriptor applies on more than 50% of days. A diary can give examples of better and worse days, but does not establish the full assessment period.</li>
 </ul>
 
-<h2 id="how-to-use">How to use the templates</h2>
+<h2 id="how-to-use">How do I keep notes without missing my deadline?</h2>
 <ol>
-<li><strong>Keep it for at least 2 to 4 weeks</strong>, ideally including a flare. If your claim form has already arrived, start straight away; GOV.UK says you should usually return it within 1 month, and you can ask the PIP enquiry line for more time.</li>
+<li>A diary can help you describe how your condition affects you. Keep notes for as long as is practical, including better and worse days. Two to four weeks is an optional example, not a DWP requirement and not a reason to delay a claim. Return your form by the deadline on the letter or online instructions, usually within one month. If you need more time, contact the PIP enquiry line promptly. Send the form on time even if you are waiting for evidence, and tell DWP what is still to follow.</li>
 <li><strong>Fill it in at the end of each day</strong>, or ask someone to help if writing is painful. Voice notes on a phone are fine too.</li>
-<li><strong>Be honest and specific.</strong> Record good days as well as bad. A diary that only shows bad days is less believable.</li>
+<li><strong>Be honest and specific.</strong> Record good days as well as bad. Do not manufacture a flare or change your usual activity to produce evidence.</li>
 <li><strong>Record what happens, not just what you do.</strong> Note time taken, pain before and after, rests, help needed, aids used, accidents and how you felt later or the next day.</li>
 <li><strong>Use the weekly grid</strong> below for a quick overview, and the daily page for detail.</li>
 <li><strong>Keep a copy</strong> and send a summary (not necessarily every page) with your form, along with clinic letters and prescription lists.</li>
@@ -39,7 +39,7 @@ export const PIP_DIARY_HTML_BEFORE = `<p class="checked-note"><strong>Checked on
 <h2 id="weekly-grid">Template 1: weekly overview grid</h2>
 <p>Put a short note or code in each box. For example: <strong>OK</strong> (managed without difficulty), <strong>S</strong> (slow, more than twice as long), <strong>P</strong> (painful), <strong>A</strong> (used an aid), <strong>H</strong> (needed help or prompting), <strong>X</strong> (could not do it). Use the pain row for a 0 to 10 score.</p>`;
 
-export const PIP_DIARY_HTML_AFTER = `<h2 id="daily-page">Template 2: daily diary page</h2>
+export const PIP_DIARY_HTML_AFTER = `<h2 id="daily-page">What should I record each day?</h2>
 <p>Copy this page for each day. Short notes are enough.</p>
 <table>
 <thead><tr><th>Question</th><th>Your notes</th></tr></thead>
@@ -183,7 +183,7 @@ export const PIP_DIARY_HTML_AFTER = `<h2 id="daily-page">Template 2: daily diary
 </ul>`;
 
 export const PIP_DIARY_FAQS: { question: string; answer: string }[] = [
-  { question: "How long should I keep a PIP diary?", answer: "Aim for at least 2 to 4 weeks, ideally including a flare and some better days. If your claim form has already arrived, start straight away and keep going while you fill it in." },
+  { question: "How long should I keep a PIP diary?", answer: "A diary can help you describe how your condition affects you. Keep notes for as long as is practical, including better and worse days. Two to four weeks is an optional example, not a DWP requirement and not a reason to delay a claim. Return your form by the deadline on the letter or online instructions, usually within one month. If you need more time, contact the PIP enquiry line promptly. Send the form on time even if you are waiting for evidence, and tell DWP what is still to follow." },
   { question: "Do I have to send my diary to DWP?", answer: "No, it is optional. Many people send a summary or a few representative weeks with their form, plus clinic letters and prescription lists. Keep the original and a copy of anything you send." },
   { question: "Is this diary an official DWP form?", answer: "No. It is a free template to help you record and explain how arthritis affects you. The official form is called 'How your disability affects you'." },
   { question: "What if writing is painful?", answer: "Ask someone to write for you, use voice notes or a notes app, or use short codes in the weekly grid. The detail matters more than the format." },

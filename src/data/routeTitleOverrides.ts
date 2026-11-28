@@ -1,6 +1,7 @@
 // Specific editorial titles shared by the crawler head and client head.
 // No automatic word padding or changes to the charity name.
 export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
+  "/guides/exercise": "Arthritis Exercises at Home: Free Knee, Hip & Hand Routines",
   "/conditions/juvenile-arthritis": "Juvenile Arthritis (JIA): Symptoms & Treatment in the UK",
   "/conditions/fibromyalgia": "Fibromyalgia: Symptoms, Diagnosis & Management (UK)",
   "/conditions/lupus": "Lupus (SLE): Symptoms, Diagnosis & Treatment (UK Guide)",

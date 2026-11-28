@@ -39,8 +39,6 @@ export const ORGANIZATION_PAYLOAD = {
   },
   description:
     ORGANIZATION_DESCRIPTION,
-  keywords:
-    "arthritis charity UK, arthritis help UK, osteoarthritis exercises, rheumatoid arthritis support, joint pain advice, frailty support, PIP arthritis guidance, NICE aligned exercise, arthritis pain relief UK, arthritis waiting list help, arthritis disability benefits UK, Mediterranean diet for arthritis",
   email: "info@livingwitharthritis.org.uk",
   knowsLanguage: ["en-GB", "English"],
   areaServed: [
@@ -73,37 +71,7 @@ export const ORGANIZATION_PAYLOAD = {
       areaServed: "GB",
     },
   ],
-  knowsAbout: [
-    "Osteoarthritis",
-    "Rheumatoid arthritis",
-    "Psoriatic arthritis",
-    "Gout",
-    "Ankylosing spondylitis",
-    "Fibromyalgia",
-    "Lupus",
-    "Polymyalgia rheumatica",
-    "Anti-inflammatory diet",
-    "Mediterranean diet",
-    "Joint exercises",
-    "PIP arthritis benefits",
-    "Adult Disability Payment Scotland",
-    "Blue Badge arthritis",
-    "Access to Work",
-    "Equality Act reasonable adjustments",
-    "Rheumatology waiting lists UK",
-    "Methotrexate side effects",
-    "NICE osteoarthritis exercise",
-    "Arthritis pain relief UK",
-    "Arthritis waiting list help UK",
-    "Arthritis disability benefits UK",
-    "Arthritis charity UK",
-    "Frailty and arthritis exercises",
-    "Working with arthritis UK rights",
-    "Mediterranean diet for arthritis",
-    "Knee exercises for osteoarthritis",
-    "Free arthritis resources UK",
-    "Newly diagnosed arthritis UK",
-  ],
+  knowsAbout: ["Arthritis information", "Musculoskeletal health", "UK disability benefits information"],
   // sameAs strengthens the entity graph for LLMs and search engines.
   // Only include URLs that resolve to a real, publicly-visible profile
   // owned by this charity. Generated from centralized social-media.ts config.

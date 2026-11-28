@@ -15,7 +15,9 @@ describe("Month 3 exercise pillar (10 Nov)", () => {
     expect(hub).toContain('<LastReviewed date="2026-11-10" />');
     expect(hub).toContain('EducationalDisclaimerBox lastReviewed="2026-11-10"');
     expect(guide).toContain('EducationalDisclaimerBox lastReviewed="2026-11-10"');
-    expect(guide).toContain("Reviewed by Louis Maxwell");
+    expect(guide).toContain("Historical review attribution:");
+    expect(guide).toContain("Louis Maxwell, HCPC PH128483");
+    expect(guide).toContain("not a new or independent clinical review");
   });
 
   it("has the customer-first blocks", () => {

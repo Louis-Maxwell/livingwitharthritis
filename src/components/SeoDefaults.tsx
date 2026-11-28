@@ -1,3 +1,4 @@
+import PriorityTechnicalSchema from "@/components/seo/PriorityTechnicalSchema";
 import { normaliseRouteSchemaEntries } from "@/lib/routeSchema";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
@@ -173,6 +174,8 @@ export default function SeoDefaults() {
   const bingVerify = bingSiteVerification();
 
   return (
+    <>
+    <PriorityTechnicalSchema />
     <Helmet>
       {untranslatedLangPath && <meta name="robots" content="noindex,follow" />}
       {bingVerify && (
@@ -207,5 +210,6 @@ export default function SeoDefaults() {
       ))}
       <html lang={HREFLANG_CODES[currentLang]} />
     </Helmet>
+    </>
   );
-    }
+}
