@@ -98,8 +98,8 @@ export default function EditorialStandards() {
 
           <Section icon={UserCheck} title="Medical review process">
             <p>
-              Clinical review is carried out by Louis Maxwell, First Contact
-              Practitioner (HCPC PH128483). A page only shows a reviewer and
+              Guides are clinically reviewed by Louis Maxwell, First Contact
+              Practitioner (HCPC PH128483), page by page. A page only shows a reviewer and
               review date when that review has been completed and recorded, and
               we revisit pages when NHS or NICE guidance changes.
             </p>
