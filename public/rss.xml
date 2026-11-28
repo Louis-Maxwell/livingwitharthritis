@@ -6,14 +6,46 @@
     <atom:link href="https://livingwitharthritis.org.uk/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free, clinically reviewed arthritis guides from Living With Arthritis, registered charity 1218461.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 09 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 09:00:00 GMT</lastBuildDate>
     <item>
-      <title>Arthritis Pain Management: What Actually Helps Day by Day?</title>
+      <title>Best Low-Impact Exercises for Arthritis in the UK</title>
+      <link>https://livingwitharthritis.org.uk/blog/best-low-impact-exercises</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-low-impact-exercises</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Exercise</category>
+      <description>Walking, swimming, cycling, strengthening, mobility work, tai chi and more: a menu of joint-friendly options, and how to pick the ones that suit you.</description>
+    </item>
+    <item>
+      <title>Morning Stiffness With Arthritis: Why It Happens and What Helps</title>
+      <link>https://livingwitharthritis.org.uk/blog/morning-stiffness-with-arthritis</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/morning-stiffness-with-arthritis</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Pain &amp; flares</category>
+      <description>Why joints seize up overnight, what the length of your stiffness can tell a GP, and a gentler sequence for getting from bed to breakfast.</description>
+    </item>
+    <item>
+      <title>Walking With Arthritis: Is It Good or Bad for Joint Pain?</title>
+      <link>https://livingwitharthritis.org.uk/blog/walking-with-arthritis</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/walking-with-arthritis</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Exercise</category>
+      <description>Why walking suits many people with arthritis, how to find your manageable distance, and the signals that say a walk needs adjusting.</description>
+    </item>
+    <item>
+      <title>What Causes Arthritis Pain to Get Worse?</title>
+      <link>https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Pain &amp; flares</category>
+      <description>Flares, overdoing it, underdoing it, stress, poor sleep, illness and injury: why pain fluctuates, and why a worse day does not automatically mean more damage.</description>
+    </item>
+    <item>
+      <title>Arthritis Pain Management: What Actually Helps Day to Day?</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-pain-management-day-by-day</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-pain-management-day-by-day</guid>
       <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>Practical, day-by-day arthritis pain management: how gentle movement, pacing, rest, heat or cold, everyday adaptations and healthcare support can fit together.</description>
+      <description>No single fix, but a toolkit of pacing, rest, movement, heat or cold and practical adaptations that you mix to fit the day in front of you.</description>
     </item>
     <item>
       <title>Arthritis Exercise for Beginners: Safe First Steps</title>
@@ -40,23 +72,23 @@
       <description>A plain-English starting point for arthritis symptoms, movement, treatment questions and practical UK support, with links to trusted NHS advice.</description>
     </item>
     <item>
-      <title>Gentle Exercises for Arthritis: Movement Without Overdoing It</title>
+      <title>How to Exercise With Arthritis Without Making Pain Worse</title>
       <link>https://livingwitharthritis.org.uk/blog/gentle-exercises-for-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/gentle-exercises-for-arthritis</guid>
       <pubDate>Sun, 25 Oct 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>Gentle exercises for arthritis, including walking, water exercise, mobility and light strength work, with tips on pacing so you do not overdo it.</description>
+      <description>The how-to guide: starting gently, reading your body's response, knowing what pain means stop, and building a routine that works with your joints rather than against them.</description>
     </item>
     <item>
       <title>What Is Arthritis? Symptoms, Types and Next Steps</title>
       <link>https://livingwitharthritis.org.uk/blog/what-is-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/what-is-arthritis</guid>
       <pubDate>Sun, 25 Oct 2026 09:00:00 GMT</pubDate>
-      <category>Exercise &amp; movement</category>
+      <category>Conditions</category>
       <description>What arthritis means, the main types such as osteoarthritis and rheumatoid arthritis, common symptoms and when to see a GP or call NHS 111.</description>
     </item>
     <item>
-      <title>Arthritis - How's Life Living With Arthritis?</title>
+      <title>Living with arthritis: making everyday life easier</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis</guid>
       <pubDate>Thu, 15 Oct 2026 09:00:00 GMT</pubDate>
@@ -160,12 +192,12 @@
       <description>Gout explained: sudden painful joints, what causes uric acid build-up, treating attacks, long-term urate-lowering treatment, diet and when to get help.</description>
     </item>
     <item>
-      <title>Hand Osteoarthritis</title>
+      <title>Arthritis in the Hands: Symptoms, Exercises and Daily Tips</title>
       <link>https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis</guid>
       <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Hand osteoarthritis explained: knobbly finger joints, thumb base pain, exercises, splints, gels, gadgets, NHS treatment and when to see your GP.</description>
+      <description>From opening jars to holding a pen: gentle exercises, joint protection tricks and practical adaptations for painful, stiff hands.</description>
     </item>
     <item>
       <title>Inflammation and Arthritis</title>
@@ -192,12 +224,12 @@
       <description>Is your joint pain arthritis? Common causes, signs it may be inflammatory, self-care that helps, when to see a GP and when joint pain is an emergency.</description>
     </item>
     <item>
-      <title>Knee Osteoarthritis</title>
+      <title>Arthritis in the Knees: Symptoms, Treatment and Self-Care</title>
       <link>https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis</guid>
       <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Knee osteoarthritis explained: symptoms, diagnosis, the exercises NICE recommends, weight, pain relief, aids, injections and when knee replacement helps.</description>
+      <description>What knee arthritis feels like, how it is diagnosed and treated, and the everyday adaptations that make walking, stairs and chairs easier.</description>
     </item>
     <item>
       <title>Long-Term Outlook for Rheumatoid Arthritis</title>
@@ -400,12 +432,12 @@
       <description>Four step-by-step arthritis roadmaps for different stages of life: newly diagnosed, working with arthritis, caring for someone, and retired. Each one guides you through the most useful pages on condition, treatment, exercise, rights, benefits, equipment and support.</description>
     </item>
     <item>
-      <title>Arthritis Symptoms: What Could It Be and What to Do Next (UK)</title>
+      <title>Early Signs of Arthritis: When Joint Pain Should Not Be Ignored</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-symptoms-what-to-do-next</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-symptoms-what-to-do-next</guid>
       <pubDate>Sun, 11 Oct 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>A plain-English UK guide to joint and back symptoms: NHS red flags, a printable decision table that signposts to self-care, a pharmacist, your GP, NHS 111 or 999, common patterns to discuss with a professional, and how to prepare for an appointment.</description>
+      <description>How to recognise persistent joint symptoms, what pattern matters more than any single sign, and when to get checked.</description>
     </item>
     <item>
       <title>Ask the Physio: Your Arthritis Exercise and Physiotherapy Questions</title>
@@ -688,12 +720,12 @@
       <description>A practical UK guide to planning retirement when you have arthritis: checking your State Pension age and forecast, protecting your National Insurance record if you work less, taking a workplace or personal pension early because of ill health, what happens to PIP after State Pension age, Attendance Allowance, Pension Credit, a lasting power of attorney and planning a home and routine that work for your joints.</description>
     </item>
     <item>
-      <title>What Happens at a Rheumatology Appointment? A UK Guide to Your First Visit</title>
+      <title>First Rheumatology Appointment: What to Ask and Expect</title>
       <link>https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-expect-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-expect-uk</guid>
       <pubDate>Sat, 10 Oct 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>A practical UK guide to your first rheumatology appointment: what to bring, what the doctor will ask and examine, common tests, possible outcomes and how follow-up works.</description>
+      <description>Prepare for your first rheumatology appointment: symptoms, medicines, possible tests, results and questions. Clinics vary; a diagnosis may take more than one visit.</description>
     </item>
     <item>
       <title>Safe Daily Stretching Routine for Arthritis: 12 Gentle Stretches (UK)</title>
@@ -768,12 +800,12 @@
       <description>What you eat and drink can change how some arthritis medicines work or how well you tolerate them. A practical guide to alcohol, grapefruit, dairy, supplements and taking tablets with or without food.</description>
     </item>
     <item>
-      <title>Giant Cell Arteritis: The Headache You Must Not Ignore</title>
+      <title>Giant cell arteritis: urgent symptoms and assessment</title>
       <link>https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>Giant cell arteritis is an inflammation of arteries in the head that can threaten your sight. Learn the warning signs, why same-day help matters, and what treatment involves.</description>
+      <description>Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&amp;E or call 999. Do not drive yourself.</description>
     </item>
     <item>
       <title>How Arthritis Is Diagnosed: Blood Tests, Scans and Results</title>
@@ -792,12 +824,12 @@
       <description>Joint protection means doing everyday tasks in ways that put less strain on painful joints. Practical ideas for the kitchen, housework, shopping, work and gardening, plus gadgets that genuinely help. Now with techniques by joint, safe lifting steps, posture, splints and walking aids, and what to change during a flare.</description>
     </item>
     <item>
-      <title>Leflunomide for Arthritis: Blood Tests, Side Effects and Tips</title>
+      <title>Leflunomide for Arthritis: Blood Tests and Warning Signs</title>
       <link>https://livingwitharthritis.org.uk/blog/leflunomide-for-arthritis-blood-tests-side-effects</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/leflunomide-for-arthritis-blood-tests-side-effects</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>A practical guide to leflunomide for rheumatoid and psoriatic arthritis: how it works, what monitoring involves, common side effects, alcohol, pregnancy planning and when to seek help.</description>
+      <description>A practical guide to leflunomide monitoring and warning signs, with clear pregnancy advice and an honest explanation of conflicting paternal-exposure guidance.</description>
     </item>
     <item>
       <title>Menopause, HRT and Joint Pain: What Women Should Know</title>
@@ -805,7 +837,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/menopause-hrt-and-joint-pain</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>Aching, stiff joints are a common but often overlooked symptom of perimenopause and menopause. Learn why it happens, how to tell it apart from arthritis, whether HRT might help, and how menopause affects existing arthritis.</description>
+      <description>Joint and muscle aches can occur during perimenopause and menopause, but new pain is not automatically caused by hormones. HRT is used for menopause symptoms after an individual discussion of benefits and risks. It is not an established treatment for arthritis, and research does not show a reliable joint-pain benefit for everyone.</description>
     </item>
     <item>
       <title>Palindromic Rheumatism: Joint Attacks That Come and Go</title>
@@ -832,12 +864,12 @@
       <description>Many people with arthritis want to keep running or take it up, perhaps for a charity event. A physio-written guide to what the evidence suggests, how to adapt training, run-walk plans, strength work and when to back off.</description>
     </item>
     <item>
-      <title>Septic Arthritis: A Hot, Swollen Joint That Needs A&amp;E</title>
+      <title>A suddenly painful, swollen joint: urgent help</title>
       <link>https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>Septic arthritis is an infection inside a joint that can damage it within days. Learn the warning signs, who is most at risk and what to expect in hospital and afterwards.</description>
+      <description>Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection needing prompt treatment. Fever is not always present, so do not wait for it.</description>
     </item>
     <item>
       <title>Arthritis Sick Notes Explained: Fit Notes, Sick Pay and Time Off Work (UK)</title>
@@ -856,12 +888,12 @@
       <description>Starting a DMARD, biologic, JAK inhibitor or new painkiller? These 10 questions help you get the information you need from your rheumatology team, GP or pharmacist, so you feel confident about your treatment.</description>
     </item>
     <item>
-      <title>Sulfasalazine for Arthritis: What to Expect When Starting</title>
+      <title>Starting Sulfasalazine: Blood Tests, Side Effects and Warning Signs</title>
       <link>https://livingwitharthritis.org.uk/blog/sulfasalazine-for-arthritis-what-to-expect</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/sulfasalazine-for-arthritis-what-to-expect</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Starting sulfasalazine for rheumatoid or psoriatic arthritis? A plain-English guide to how it works, how long it takes, blood monitoring, common side effects and when to call your team.</description>
+      <description>A practical starting guide to sulfasalazine for inflammatory arthritis, with clear rash and infection warning signs, individual blood-test plans and medicine checks.</description>
     </item>
     <item>
       <title>Vaccines When You Take DMARDs or Biologics: A UK Guide</title>
@@ -869,7 +901,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/vaccines-on-dmards-and-biologics-uk-guide</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Arthritis medicines that calm the immune system make vaccines more important. This guide explains which vaccines are recommended, which live vaccines to avoid, timing and how to book in the UK.</description>
+      <description>How to discuss vaccines with your team while taking arthritis medicines, including eligibility, live-vaccine precautions, timing and household vaccination.</description>
     </item>
     <item>
       <title>Walking With Arthritis: A Beginner's 8-Week Walking Programme (UK)</title>
@@ -925,7 +957,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-fatigue-explained</guid>
       <pubDate>Sat, 05 Sep 2026 09:00:00 GMT</pubDate>
       <category>Mental health &amp; fatigue</category>
-      <description>Why arthritis causes fatigue, how it differs from ordinary tiredness, common contributing factors and practical, evidence-based ways to manage it.</description>
+      <description>Fatigue can have several causes, including inflammatory disease, pain, poor sleep, medicines and other illnesses. New or worsening fatigue needs an individual review. Tailored activity and structured support can help fatigue in inflammatory rheumatic conditions, but a generic exercise plan is not suitable for everyone.</description>
     </item>
     <item>
       <title>How Arthritis Medications Affect Sexual Function: DMARDs, Biologics and NSAIDs</title>
@@ -968,12 +1000,12 @@
       <description>Experiencing grief after an arthritis diagnosis is a completely normal reaction to a life-altering event. You are mourning the loss of your previous health, daily routines, and expectations for the…</description>
     </item>
     <item>
-      <title>Medication and Supplement Interactions: DMARD, Biologic and NSAID Safety</title>
+      <title>Arthritis Medicines and Supplements: Interaction Checks</title>
       <link>https://livingwitharthritis.org.uk/blog/medication-supplement-interactions-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/medication-supplement-interactions-arthritis</guid>
       <pubDate>Sat, 05 Sep 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Mixing arthritis medication supplements can alter how your prescribed drugs work, sometimes increasing side effects or lowering their effectiveness. Before combining over-the-counter remedies with…</description>
+      <description>Check supplements with arthritis medicines: methotrexate, folic acid, biologics and bought painkillers. What to show your pharmacist and when to get help.</description>
     </item>
     <item>
       <title>Psoriatic Arthritis vs Rheumatoid Arthritis: Tests, Treatments and Prognosis</title>
@@ -1024,12 +1056,12 @@
       <description>When telling a partner about arthritis, pick a calm moment and use clear, honest language to explain your symptoms and needs. Establishing a practical communication framework helps you both handle…</description>
     </item>
     <item>
-      <title>Turmeric and Methotrexate: Interaction Risks, Evidence and Safe Use</title>
+      <title>Turmeric and Methotrexate: Evidence and Safety Questions</title>
       <link>https://livingwitharthritis.org.uk/blog/turmeric-and-methotrexate-interaction</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/turmeric-and-methotrexate-interaction</guid>
       <pubDate>Sat, 05 Sep 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>The potential turmeric methotrexate interaction involves the liver. Both substances are processed by the same liver pathways, meaning high-dose turmeric supplements could theoretically increase…</description>
+      <description>Taking turmeric with methotrexate? Separate uncertain interaction claims from liver-injury warnings, food spices and supplements, and ask your pharmacist.</description>
     </item>
     <item>
       <title>A simple activity diary for arthritis and frailty (UK)</title>
@@ -1037,7 +1069,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/activity-diary-arthritis-frailty-uk</guid>
       <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>How to keep a simple activity diary with arthritis and frailty, spot boom-and-bust patterns, pace your day and set small goals that build up over time.</description>
+      <description>An optional activity diary for arthritis and frailty: record symptoms and energy, discuss patterns with your care team and use a safe, individual pacing plan.</description>
     </item>
     <item>
       <title>Advance care planning when you live with arthritis and frailty (UK)</title>
@@ -1048,12 +1080,12 @@
       <description>What advance care planning is, why it matters with arthritis and frailty, and how to record your wishes, appoint someone to decide for you and talk to family.</description>
     </item>
     <item>
-      <title>Anticholinergic load, arthritis medicines and frailty (UK)</title>
+      <title>Anticholinergic Burden, Arthritis and Frailty: A Safer Medicines Review</title>
       <link>https://livingwitharthritis.org.uk/blog/anticholinergic-load-arthritis-frailty-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/anticholinergic-load-arthritis-frailty-uk</guid>
       <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>What anticholinergic burden means, which common medicines may add to it, why it matters in frailty, and how to ask for a medicines review safely.</description>
+      <description>Check the whole medicine list, not just a burden score. Practical review questions, evidence limits and the urgent route for sudden confusion.</description>
     </item>
     <item>
       <title>Appetite loss, arthritis pain and frailty (UK)</title>
@@ -1608,12 +1640,12 @@
       <description>How families can talk about using a hoist for someone with arthritis and frailty: assessment, training, dignity, and getting equipment from the council.</description>
     </item>
     <item>
-      <title>Hospital appointments with arthritis: transport, parking, waiting rooms and asking for help (UK guide)</title>
+      <title>Hospital Appointments With Arthritis: A Practical UK Checklist</title>
       <link>https://livingwitharthritis.org.uk/blog/hospital-appointments-frailty-arthritis-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/hospital-appointments-frailty-arthritis-uk</guid>
       <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Making hospital appointments easier with arthritis: free patient transport, parking, travel costs, adjustments to ask for and what to take (UK).</description>
+      <description>Plan hospital visits with arthritis: access support, transport assessment, UK travel-cost schemes, parking and a practical appointment-day checklist.</description>
     </item>
     <item>
       <title>Avoiding deconditioning in hospital when you have arthritis (UK)</title>
@@ -2133,7 +2165,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/skin-pressure-care-arthritis-frailty-uk</guid>
       <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Protecting skin from pressure ulcers when arthritis limits movement: changing position, daily skin checks, cushions and mattresses, and what to report.</description>
+      <description>A practical guide to pressure care when arthritis and frailty make moving difficult, with skin changes to report, equipment questions and urgent-help routes.</description>
     </item>
     <item>
       <title>Sleep apnoea and arthritis: signs, referral and why tired days hurt more (UK guide)</title>
@@ -2365,7 +2397,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/wound-care-reaching-arthritis-frailty-uk</guid>
       <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Looking after cuts and wounds when arthritis makes reaching hard: basic care, getting help from community nurses, and signs of infection to report.</description>
+      <description>When arthritis makes a wound hard to see or reach, get a workable dressing plan. Learn minor-cut care, what to ask the practice and when to seek urgent help.</description>
     </item>
     <item>
       <title>Wrist osteoarthritis and frailty: choosing a walking aid that does not hurt (UK)</title>
@@ -2381,7 +2413,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-in-older-adults</guid>
       <pubDate>Tue, 28 Jul 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Arthritis becomes more common with age, but it is not inevitable and it is not untreatable. Here is what genuinely changes in later life — from medication.</description>
+      <description>Arthritis care in later life: getting the cause checked, medicine safety, tailored exercise, falls assessment and when to seek urgent help.</description>
     </item>
     <item>
       <title>Arthritis in Young Adults: Recognising It Early (UK Guide)</title>
@@ -2397,7 +2429,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/inflammatory-arthritis-guide</guid>
       <pubDate>Tue, 28 Jul 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Inflammatory arthritis covers conditions like rheumatoid, psoriatic and reactive arthritis, where the immune system — not wear and tear — drives joint damage.</description>
+      <description>How inflammatory arthritis types differ, what symptoms need assessment, why normal tests do not rule them out, and how treatment and support depend on the diagnosis.</description>
     </item>
     <item>
       <title>Rheumatoid Arthritis Diet: Foods, Meal Ideas and Limits</title>
@@ -2461,15 +2493,15 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>The evidence-based at-home exercise programme for knee osteoarthritis — exactly which exercises to do, how many repetitions and how to progress safely.</description>
+      <description>Home exercises for knee osteoarthritis, with NHS examples, ways to adapt the amount you do, and advice on pain, progression and when to seek help.</description>
     </item>
     <item>
-      <title>Best Supplements for Joint Pain (UK): What Works</title>
+      <title>Supplements for Joint Pain: Evidence and Safety (UK)</title>
       <link>https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Supplements with the most research for joint pain: omega-3 fish oil (high doses were used in rheumatoid arthritis trials), vitamin D (especially UK autumn/winter), curcumin.</description>
+      <description>Explore omega-3, vitamin D, turmeric and glucosamine research, limits of the evidence and supplement safety questions to discuss with a pharmacist.</description>
     </item>
     <item>
       <title>How to Get a Blue Badge for Arthritis in Scotland</title>
@@ -2584,12 +2616,12 @@
       <description>A practical guide to finding and accessing NHS rheumatology services in Northern Ireland — referral routes, waiting times and what to expect.</description>
     </item>
     <item>
-      <title>How to Get PIP for Fibromyalgia Denied on First Application</title>
+      <title>PIP Refused for Fibromyalgia? Reconsideration and Appeal</title>
       <link>https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-denied-reapply</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-denied-reapply</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Benefits, PIP &amp; work</category>
-      <description>What to do when PIP is denied for fibromyalgia — reapplication strategy, mandatory reconsideration and tribunal success tips.</description>
+      <description>PIP refusal for fibromyalgia: check reconsideration and appeal deadlines, explain reliable activities and get help without promises of an award.</description>
     </item>
     <item>
       <title>How to Apply for PIP With Fibromyalgia UK</title>
@@ -2600,20 +2632,20 @@
       <description>Fibromyalgia qualifies for PIP based on functional impact, not diagnosis. Call 0800 917 2222 to start a claim. Describe your worst typical days in detail.</description>
     </item>
     <item>
-      <title>How to Claim PIP for Osteoarthritis in Both Knees</title>
+      <title>PIP for Osteoarthritis in Both Knees: Evidence Guide</title>
       <link>https://livingwitharthritis.org.uk/blog/pip-osteoarthritis-both-knees</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/pip-osteoarthritis-both-knees</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Benefits, PIP &amp; work</category>
-      <description>A practical guide to claiming PIP when you have osteoarthritis in both knees — how to describe functional impact and maximise your application.</description>
+      <description>PIP with osteoarthritis in both knees: explain daily living and walking difficulties, reliable activity, supporting evidence and the right UK claim route.</description>
     </item>
     <item>
-      <title>Signs of Rheumatoid Arthritis in Early Stages</title>
+      <title>Early rheumatoid arthritis: signs and getting assessed</title>
       <link>https://livingwitharthritis.org.uk/blog/signs-rheumatoid-arthritis-early-stages</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/signs-rheumatoid-arthritis-early-stages</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Early signs of RA include: symmetrical swelling in small hand/foot joints, morning stiffness lasting over 30-60 minutes, profound fatigue and flu-like malaise.</description>
+      <description>Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but symptoms differ. Persistent unexplained joint swelling needs prompt assessment. A GP can arrange tests and refer to rheumatology; blood tests should not hold up an urgent referral.</description>
     </item>
     <item>
       <title>How to Support a Friend Newly Diagnosed With Lupus</title>
@@ -2629,7 +2661,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/swimming-exercises-hip-osteoarthritis</guid>
       <pubDate>Fri, 24 Jul 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>Low-impact swimming strokes for hip arthritis: backstroke, front crawl, and a shorter breaststroke kick. Go at your own pace and stop if pain increases.</description>
+      <description>No one swimming stroke suits everyone with hip arthritis. Plan pool access, adapt painful movements and learn how swimming differs from aquatic physiotherapy.</description>
     </item>
     <item>
       <title>Tai Chi for Arthritis Joint Pain: Benefits and Evidence</title>
@@ -2656,12 +2688,12 @@
       <description>Best yoga poses for AS stiffness: cat-cow for spinal mobility, sphinx pose for gentle extension, supine spinal twist for rotation, child's pose for thoracic.</description>
     </item>
     <item>
-      <title>Ginger vs Turmeric for Arthritis: Which Actually Works?</title>
+      <title>Ginger vs Turmeric for Arthritis: Evidence and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/ginger-vs-turmeric-for-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/ginger-vs-turmeric-for-arthritis</guid>
       <pubDate>Thu, 09 Jul 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Ginger vs turmeric for arthritis: a UK clinician compares the evidence, doses, safety, and which one actually helps joint pain. UK educational guide.</description>
+      <description>Compare ginger and turmeric research for arthritis, the limits of supplement evidence, possible interactions and questions for your pharmacist.</description>
     </item>
     <item>
       <title>Expert Q&amp;A: Should I Apply for PIP If My Arthritis Is Mild?</title>
@@ -2952,12 +2984,12 @@
       <description>What gene therapy is, why it is being researched for arthritis, why it is not a standard UK treatment, and how to find genuine clinical trials.</description>
     </item>
     <item>
-      <title>JAK Inhibitors: The Next Wave of RA Treatment</title>
+      <title>JAK Inhibitors for Rheumatoid Arthritis: Benefits, Risks and Checks</title>
       <link>https://livingwitharthritis.org.uk/blog/jak-inhibitors-the-next-wave-of-ra-treatment</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/jak-inhibitors-the-next-wave-of-ra-treatment</guid>
       <pubDate>Fri, 19 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>JAK inhibitors reduce rheumatoid arthritis symptoms like pain, swelling, and stiffness by blocking specific immune system pathways that cause inflammation.</description>
+      <description>JAK inhibitors can help control RA, but tablet treatment still needs a careful risk discussion, blood monitoring and a clear plan for infection and urgent symptoms.</description>
     </item>
     <item>
       <title>Expert Q&amp;A: Is It Worth Paying for a Second Opinion?</title>
@@ -3029,15 +3061,15 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>There is no single 'anti-inflammatory diet' proven to treat arthritis, but a Mediterranean-style pattern built on the NHS Eatwell Guide is the best-supported approach. This guide explains the evidence honestly, what to eat more and less of, a sample day of UK meals, and how to stay safe with supplements and medicines.</description>
+      <description>A practical UK food guide that separates healthy eating from arthritis treatment claims, with NHS fish advice, NICE scope, meal ideas and medicine safety.</description>
     </item>
     <item>
-      <title>Arthritis Medication — What Works, What to Expect</title>
+      <title>Arthritis Medication: What Works and What to Expect</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-medication-guide</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-medication-guide</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>A clear, plain-English guide to arthritis medications: painkillers, NSAIDs, DMARDs, biologics, corticosteroids, and how to get them on the NHS.</description>
+      <description>How medicines for osteoarthritis and inflammatory arthritis differ, what NICE recommends, and what to ask about safety, monitoring and NHS costs.</description>
     </item>
     <item>
       <title>Arthritis Pain Management — A Kind, Practical Guide</title>
@@ -3072,20 +3104,20 @@
       <description>Everything you need to know about knee and hip replacement surgery on the NHS: when it's right, what to expect, and how to prepare and recover.</description>
     </item>
     <item>
-      <title>Osteoarthritis vs Rheumatoid Arthritis — Understanding the Differences</title>
+      <title>Osteoarthritis vs Rheumatoid Arthritis: What Is the Difference?</title>
       <link>https://livingwitharthritis.org.uk/blog/oa-vs-ra-comparison</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/oa-vs-ra-comparison</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Confused about OA and RA? Learn the key differences between osteoarthritis and rheumatoid arthritis in symptoms, causes, treatments, and diagnosis.</description>
+      <description>Two conditions that can feel similar but work very differently, and why the difference matters for treatment.</description>
     </item>
     <item>
-      <title>Physiotherapy for Arthritis — How It Helps and How to Access It</title>
+      <title>Can Physiotherapy Help Arthritis? A UK Patient Guide</title>
       <link>https://livingwitharthritis.org.uk/blog/physiotherapy-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/physiotherapy-arthritis</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Everything you need to know about physiotherapy for arthritis: what it involves, NHS self-referral, private costs, hydrotherapy, and exercises you can do at home.</description>
+      <description>What a physiotherapist actually does for arthritis, what happens at an appointment, how to access NHS physiotherapy, and how to get the most from it.</description>
     </item>
     <item>
       <title>Stopping Arthritis Medication Safely: A Step-By-Step Guide</title>
@@ -3096,12 +3128,12 @@
       <description>Stopping arthritis medication should always be a joint decision with your rheumatologist, even if you feel well. Abruptly stopping or significantly reducing.</description>
     </item>
     <item>
-      <title>Tapering Biologics: What the Latest Trials Show</title>
+      <title>Tapering Biologics for RA: Reduction, Withdrawal and Flare Risk</title>
       <link>https://livingwitharthritis.org.uk/blog/tapering-biologics-what-the-latest-trials-show</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/tapering-biologics-what-the-latest-trials-show</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>For people with well-controlled inflammatory arthritis, reviews of randomised trials show that a gradual reduction in biologic medication dosage can be considered.</description>
+      <description>Reducing a biologic is different from stopping it. Compare the RA evidence and agree monitoring and a flare plan before changing treatment.</description>
     </item>
     <item>
       <title>What Sustained Remission Means in RA</title>
@@ -3112,12 +3144,12 @@
       <description>Quick answer: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. The article says it is a key treatment.</description>
     </item>
     <item>
-      <title>Biologic Side Effects: Infections, Injections and Monitoring</title>
+      <title>Biologic Side Effects: Infection, Reactions and Monitoring</title>
       <link>https://livingwitharthritis.org.uk/blog/biologic-side-effects-infections-injections-and-monitoring</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/biologic-side-effects-infections-injections-and-monitoring</guid>
       <pubDate>Mon, 15 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>If you have a fever, chills, or signs of significant infection like a persistent cough, call your GP or rheumatology nurse. Also seek advice for severe.</description>
+      <description>Know when to get urgent help, why biologic precautions differ, and what to agree with your rheumatology team about infections and monitoring.</description>
     </item>
     <item>
       <title>Expert Q&amp;A: How to Talk to Your GP About Medication Worries</title>
@@ -3128,12 +3160,12 @@
       <description>Open communication with your GP about medication is vital for long-term conditions like arthritis. Patients who feel heard about their concerns are more.</description>
     </item>
     <item>
-      <title>Managing Methotrexate Side Effects: Practical Tips</title>
+      <title>Methotrexate Side Effects: Nausea, Folic Acid and When to Get Help</title>
       <link>https://livingwitharthritis.org.uk/blog/managing-methotrexate-side-effects-practical-tips</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/managing-methotrexate-side-effects-practical-tips</guid>
       <pubDate>Mon, 15 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Common methotrexate side effects like nausea, fatigue, and mouth ulcers are often manageable. Taking prescribed folic acid significantly reduces these.</description>
+      <description>Practical help for weekly methotrexate side effects, with clear urgent warning signs and an honest look at what folic acid can and cannot prevent.</description>
     </item>
     <item>
       <title>NSAID Stomach Protection: When You Need a PPI</title>
@@ -3144,12 +3176,12 @@
       <description>Quick answer: Combining a proton pump inhibitor (PPI) like omeprazole with non-steroidal anti-inflammatory drugs (NSAIDs) significantly reduces the risk.</description>
     </item>
     <item>
-      <title>Expert Q&amp;A: Are Steroid Tapers Always Necessary?</title>
+      <title>Stopping Steroids for Arthritis: When a Taper Is Needed</title>
       <link>https://livingwitharthritis.org.uk/blog/expert-qa-are-steroid-tapers-always-necessary</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/expert-qa-are-steroid-tapers-always-necessary</guid>
       <pubDate>Sun, 14 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Stopping steroids abruptly, especially after long-term use, can cause withdrawal symptoms or a flare-up. Your body may not produce enough natural steroids.</description>
+      <description>Some short steroid courses stop without a taper. Longer or repeated treatment needs an individual plan, clear illness precautions and review of new symptoms.</description>
     </item>
     <item>
       <title>NSAIDs and Arthritis: Benefits, Risks and Safer Use</title>
@@ -3165,7 +3197,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/paracetamol-for-arthritis-pain-what-the-evidence-says</guid>
       <pubDate>Sun, 14 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Current evidence suggests paracetamol alone provides limited benefit for many with arthritis pain, especially for long-term conditions like osteoarthritis.</description>
+      <description>Paracetamol is not a routine osteoarthritis treatment under NICE guidance. Understand the evidence, avoid doubling up on medicines, and prepare a safer medicines review.</description>
     </item>
     <item>
       <title>Topical NSAIDs: Often Overlooked, Often Effective</title>
@@ -3200,12 +3232,12 @@
       <description>Starting disease-modifying anti-rheumatic drugs (DMARDs) early in inflammatory arthritis can slow disease progression, reduce joint damage, and improve.</description>
     </item>
     <item>
-      <title>Steroid Injections vs Oral Steroids: When Each Makes Sense</title>
+      <title>Steroid Injections vs Tablets for Arthritis: Benefits and Risks</title>
       <link>https://livingwitharthritis.org.uk/blog/steroid-injections-vs-oral-steroids-when-each-makes-sense</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/steroid-injections-vs-oral-steroids-when-each-makes-sense</guid>
       <pubDate>Sat, 13 Jun 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Steroid injections typically alleviate pain and inflammation in specific joints for several weeks to months, often taking a few days to a week to become effective.</description>
+      <description>Local joint injections and steroid tablets do different jobs. Compare realistic benefits, systemic risks, urgent warning signs and the questions to ask your team.</description>
     </item>
     <item>
       <title>Why Early Intervention Beats Late Treatment in Arthritis</title>
@@ -3272,12 +3304,12 @@
       <description>Heat patches, compression gloves, walking poles, TENS units: what experienced patients always pack (The Ultimate Packing List for an Arthritis Traveller).</description>
     </item>
     <item>
-      <title>Alcohol and Arthritis: What the UK Evidence Says</title>
+      <title>Alcohol and Arthritis: Evidence, Medicines and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/alcohol-arthritis-uk-guidance</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/alcohol-arthritis-uk-guidance</guid>
       <pubDate>Wed, 10 Jun 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Quick answer: Some types of arthritis improve with moderate alcohol; others worsen. NHS guidance interpreted for What the evidence says Alcohol and Arthritis.</description>
+      <description>Alcohol and arthritis: mixed research, UK units, medicine-specific cautions and help to cut down safely. No reason to start drinking for joint health.</description>
     </item>
     <item>
       <title>Dating With Arthritis: Telling Someone, Easier Dates and Staying Safe</title>
@@ -3328,12 +3360,12 @@
       <description>SAD and Arthritis: A Hidden UK Connection. Practical educational UK guidance for people living with arthritis. Information only — not a personal diagnosis.</description>
     </item>
     <item>
-      <title>Vitamin D and Arthritis: What You Need, Who Should Supplement and What the Evidence Shows (UK)</title>
+      <title>Vitamin D and arthritis: dose, safety and evidence</title>
       <link>https://livingwitharthritis.org.uk/blog/vitamin-d-arthritis-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/vitamin-d-arthritis-uk</guid>
       <pubDate>Tue, 09 Jun 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Vitamin D matters for bones and muscles, and people with arthritis are often in groups who need it most. This guide explains NHS advice (10 micrograms a day), who should take it all year, what the research shows for osteoarthritis and rheumatoid arthritis, safe limits, testing, and when to speak to your GP or pharmacist.</description>
+      <description>Vitamin D supports bones and muscles, but it is not an established arthritis treatment. Read the NHS adult advice, knee osteoarthritis evidence and supplement safety checks.</description>
     </item>
     <item>
       <title>The Perfect Desk Setup for UK Workers with Arthritis</title>
@@ -3568,12 +3600,12 @@
       <description>Splints, joint-protection techniques and adaptive kitchen tools cut daily hand-pain scores significantly. What occupational therapy actually involves.</description>
     </item>
     <item>
-      <title>Ginger for Arthritis: An Honest Evidence Guide (UK)</title>
+      <title>Ginger for Arthritis: Evidence and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/ginger-root-natural-anti-inflammatory</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/ginger-root-natural-anti-inflammatory</guid>
       <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Ginger is a popular kitchen remedy for joint pain. Trials in osteoarthritis suggest a small benefit at best, and the evidence is of moderate to poor quality. This guide explains what the research shows, real safety points including blood thinners, ginger for medicine-related nausea, and simple ways to enjoy ginger as food.</description>
+      <description>Ginger research does not establish a reliable arthritis benefit for every person or product. Understand the evidence limits, medicine checks and safety questions before trying supplements.</description>
     </item>
     <item>
       <title>Grip Strength Exercises: A Gentle Progression for Hand OA</title>
@@ -3653,15 +3685,15 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/turmeric-curcumin-arthritis-evidence</guid>
       <pubDate>Sat, 30 May 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Turmeric and its active compound curcumin are among the most popular supplements for arthritis. Small trials suggest some pain relief in knee osteoarthritis, but the evidence is limited and products vary widely. This guide covers what the research shows, real safety concerns including liver injury and blood thinners, and how to talk to your pharmacist before trying it.</description>
+      <description>An updated, cautious turmeric evidence summary using Cochrane, NICE, NHS and NCCIH rather than older encouraging supplement claims.</description>
     </item>
     <item>
-      <title>Foods Supported by Research for Arthritis: What the Evidence Actually Shows (UK Guide)</title>
+      <title>Best Anti-Inflammatory Foods for Arthritis: What Should You Eat?</title>
       <link>https://livingwitharthritis.org.uk/blog/best-foods-to-eat-for-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-foods-to-eat-for-arthritis</guid>
       <pubDate>Wed, 27 May 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>No single food treats arthritis, but some foods and eating patterns have better research support than others. This guide grades the evidence honestly, from oily fish and the Mediterranean pattern to fibre, calcium-rich foods, broccoli and spices, and shows how to fit them into everyday UK meals.</description>
+      <description>No miracle ingredients, but a Mediterranean-style pattern built on vegetables, pulses, wholegrains, oily fish and unsaturated fats.</description>
     </item>
     <item>
       <title>Best Supplement for Knee Joints? Evidence and Safety</title>
@@ -3669,15 +3701,15 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint</guid>
       <pubDate>Wed, 27 May 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Is there a best supplement for knee joints? Understand glucosamine, collagen and fish oil claims, NICE guidance and questions to ask a pharmacist.</description>
+      <description>Knee-joint supplements explained: NICE guidance on glucosamine, evidence limits, interaction checks and questions to ask a pharmacist before buying.</description>
     </item>
     <item>
-      <title>Foods That May Trigger Arthritis Symptoms: What the Evidence Says (UK)</title>
+      <title>Foods to Avoid With Arthritis: A Practical UK Guide</title>
       <link>https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis</guid>
       <pubDate>Wed, 27 May 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>A balanced, evidence-based UK guide to foods and drinks that may trigger arthritis symptoms: clear triggers for gout, alcohol and medicine interactions, foods worth limiting for overall health, popular myths, and how to test a suspected trigger safely.</description>
+      <description>Why there is no universal forbidden-foods list, what is genuinely worth eating less often, and how to investigate your own triggers safely.</description>
     </item>
     <item>
       <title>Gout Medication UK: A Complete Guide to Drugs for Gout</title>
@@ -3688,12 +3720,12 @@
       <description>From managing a gout attack to long-term uric acid control — everything you need to know about gout treatment in the UK.</description>
     </item>
     <item>
-      <title>Best Plantar Fasciitis Shoes for Women (UK Guide, 2026)</title>
+      <title>Shoes for plantar fasciitis: a practical fit guide</title>
       <link>https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk</guid>
       <pubDate>Sat, 16 May 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Choose the right plantar fasciitis shoes: 8 features to look for, indicative UK prices, insoles, stretches and when to see a GP or physio. UK educational guide.</description>
+      <description>For plantar-fasciitis heel or arch pain, NHS advice favours cushioned heels and good arch support. A shoe should fit comfortably rather than squeeze the toes or rub the heel. There is no verified best brand in this guide. A pharmacist or podiatrist can help if you need advice about insoles, pads or suitable footwear.</description>
     </item>
     <item>
       <title>Poor sleep and arthritis pain: how to break the cycle (UK)</title>
@@ -3709,7 +3741,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/mediterranean-diet-arthritis-14-day-plan</guid>
       <pubDate>Tue, 07 Apr 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>A practical fortnight meal plan using affordable UK supermarket ingredients, designed to reduce inflammation and support joint health.</description>
+      <description>A flexible 14-day UK Mediterranean-style meal plan, with honest NICE evidence limits, vegetarian swaps, fish guidance, food safety and small-appetite advice.</description>
     </item>
     <item>
       <title>Strength Training With Arthritis: A Safe Beginner's Programme (UK)</title>
@@ -3765,7 +3797,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk</guid>
       <pubDate>Fri, 13 Mar 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Evidence-based UK guide to arthritis supplements. Compare glucosamine, chondroitin, turmeric, omega-3, collagen and more. What works, what doesn't, and where.</description>
+      <description>A UK guide to supplement evidence in osteoarthritis and rheumatoid arthritis, with medicine interactions, turmeric safety and questions for your pharmacist.</description>
     </item>
     <item>
       <title>Arthritis and Mental Health: Signs, Self-Help and NHS Support in the UK</title>
@@ -3792,20 +3824,20 @@
       <description>UK guide to sleeping with arthritis: settle pain before bed, pillows by joint, daytime habits, waking at 3am, and when to see your GP.</description>
     </item>
     <item>
-      <title>Anti-Inflammatory Smoothie Recipes for Joint Pain</title>
+      <title>Smoothie Recipes for Arthritis: Ingredients and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/anti-inflammatory-smoothie-recipes</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/anti-inflammatory-smoothie-recipes</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Try these delicious anti-inflammatory smoothie recipes packed with ingredients that help reduce joint pain and inflammation.</description>
+      <description>Smoothie ideas with fruit, vegetables and everyday ingredients. Check food and medicine cautions, and use recipes alongside your arthritis care.</description>
     </item>
     <item>
-      <title>Clinically recommended Arthritis Exercises</title>
+      <title>Best Exercises for Arthritis: Safe Movements for Painful Joints</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-exercises-uk-clinical</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-exercises-uk-clinical</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>Discover NHS-recommended exercises for arthritis. UK physiotherapist-approved low-impact workouts to ease joint pain.</description>
+      <description>Walking, swimming, cycling, mobility work and strengthening: what each type does, and how to start without forcing painful joints.</description>
     </item>
     <item>
       <title>Arthritis Flare-Up: What to Do When Symptoms Get Worse</title>
@@ -3848,12 +3880,12 @@
       <description>A UK buying guide for arthritis gadgets and daily living aids, with no brand rankings or affiliate links: start with the task, get free council and OT help, practical criteria, red flags, VAT relief on GOV.UK, and how to try before you buy.</description>
     </item>
     <item>
-      <title>Glucosamine vs Collagen: Which Is Better for Joints?</title>
+      <title>Glucosamine vs Collagen for Arthritis: Evidence and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/glucosamine-vs-collagen</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/glucosamine-vs-collagen</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Compare glucosamine and collagen supplements for joint health. Evidence-based analysis of benefits, dosage and effectiveness.</description>
+      <description>Neither glucosamine nor collagen is an established first-choice treatment for arthritis. NICE advises against offering glucosamine for osteoarthritis. Collagen studies do not establish that it is a better choice for every person or that it rebuilds damaged cartilage. Ask a pharmacist or your treating team about evidence, medicines and ingredients before buying.</description>
     </item>
     <item>
       <title>Hand Exercises for Arthritis: 10 Moves for Fingers, Thumbs and Wrists (UK)</title>
@@ -3901,15 +3933,15 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/swimming-for-arthritis</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>Swimming is beneficial for arthritis as water's buoyancy supports up to 90% of body weight, reducing joint load and pain. Warm water, ideally.</description>
+      <description>Water-based exercise can make movement more comfortable for some people with arthritis. For hip or knee osteoarthritis, research suggests small, short-term improvements in pain and function. Swimming, exercise classes and physiotherapist-led hydrotherapy are different activities; suitability needs an individual check.</description>
     </item>
     <item>
-      <title>Tai Chi for Arthritis: Why the Recommends It</title>
+      <title>Tai Chi for Arthritis: Evidence and Getting Started</title>
       <link>https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>This ancient Chinese practice is now one of the most evidence-backed exercises for arthritis. Discover how to get started in the UK.</description>
+      <description>What tai chi research shows for osteoarthritis and rheumatoid arthritis, plus UK class questions, adaptations and when to get medical advice.</description>
     </item>
     <item>
       <title>Arthritis-Friendly Holidays: How to Plan a Trip That Suits Your Joints</title>
@@ -3925,7 +3957,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/turmeric-for-arthritis</guid>
       <pubDate>Sun, 08 Mar 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Does turmeric help arthritis? What curcumin trials show, why absorption matters, safety with medicines, and how it fits UK diet and pain-care plans.</description>
+      <description>Turmeric for arthritis: the November 2026 Cochrane findings, NICE scope, liver injury, medicine interactions and why no universal dose is recommended.</description>
     </item>
     <item>
       <title>Yoga for Arthritis: Gentle Poses That Help</title>
@@ -3949,7 +3981,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk</guid>
       <pubDate>Tue, 03 Mar 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>A criteria-based UK guide to choosing shoes for arthritis, with no brand rankings: the key features, getting a good fit, advice for osteoarthritis, rheumatoid arthritis, gout and bunions, red flags, when to see a podiatrist and what the NHS can offer.</description>
+      <description>How to check shoe fit with arthritis, when to ask about podiatry or insoles, what NICE covers and which new foot symptoms need urgent help.</description>
     </item>
     <item>
       <title>Can You Get PIP for Arthritis? UK Points &amp; Evidence</title>
@@ -3960,12 +3992,12 @@
       <description>Can you claim PIP for arthritis while working? Learn how daily living, mobility and fluctuating symptoms are assessed, and what evidence to prepare.</description>
     </item>
     <item>
-      <title>Popular Arthritis Diet Myths: 16 Claims Checked Against the Evidence (UK)</title>
+      <title>Arthritis and Diet: Claims, Medicines and NICE Advice</title>
       <link>https://livingwitharthritis.org.uk/blog/arthritis-and-diet-myths-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-and-diet-myths-uk</guid>
       <pubDate>Sat, 28 Feb 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>From cutting out tomatoes to drinking apple cider vinegar, arthritis diet advice is full of myths. This guide checks 16 popular claims against NHS, NICE, Arthritis UK and research evidence, explains what is true, and shows what actually helps.</description>
+      <description>A guide to arthritis diet claims, food exclusions, gout, supplements and medicine checks, using NICE and NHS advice rather than the charity summaries in the earlier version.</description>
     </item>
     <item>
       <title>Hydrotherapy Pools Near You – UK Guide</title>
@@ -3973,7 +4005,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/hydrotherapy-pools-uk</guid>
       <pubDate>Wed, 25 Feb 2026 09:00:00 GMT</pubDate>
       <category>Exercise &amp; movement</category>
-      <description>Find NHS and community hydrotherapy pools across the UK. Learn the benefits of warm water therapy for arthritis and how to get a referral from your GP.</description>
+      <description>How to ask about NHS hydrotherapy, compare local warm-water sessions and check access, costs and safety. Availability and referral rules vary across the UK.</description>
     </item>
     <item>
       <title>Arthritis and Alcohol – What You Need to Know</title>
@@ -4045,7 +4077,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-and-omega-3-fish-oil</guid>
       <pubDate>Wed, 11 Feb 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Omega-3 fats from oily fish have the strongest evidence of any food supplement for inflammatory arthritis, but the benefits are modest and the evidence for osteoarthritis is weak. This review explains what the trials show, food versus supplements, doses used in research, the difference between fish oil and fish liver oil, and important safety checks if you take anticoagulants or NSAIDs.</description>
+      <description>A source-based guide to fish-oil claims, the limits of arthritis evidence, vitamin A and questions for your pharmacist.</description>
     </item>
     <item>
       <title>Healthy Weight and Arthritis: A Practical UK Guide to Losing Weight Safely When Your Joints Hurt</title>
@@ -4053,7 +4085,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-and-weight-loss-uk</guid>
       <pubDate>Mon, 09 Feb 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>Weight is one of the few things that has strong evidence for easing osteoarthritis pain, and it matters for inflammatory arthritis too. This guide explains what NICE says, how to check your weight, free NHS support, realistic steps that work with painful joints, weight-loss medicines, and why being underweight is also a concern.</description>
+      <description>NICE and NHS advice on weight management with arthritis, without knee-load promises, crash diets or a one-size-fits-all target.</description>
     </item>
     <item>
       <title>Managing Arthritis at Work in the UK: Your Rights, Adjustments</title>
@@ -4061,7 +4093,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-and-work-uk</guid>
       <pubDate>Sun, 08 Feb 2026 09:00:00 GMT</pubDate>
       <category>Benefits, PIP &amp; work</category>
-      <description>In the UK, arthritis is considered a disability under the Equality Act 2010 if it significantly affects daily activities for at least 12 months.</description>
+      <description>Arthritis can affect work through pain, fatigue and changes in movement. Help may include changes to tasks, hours or equipment, an occupational health assessment and Access to Work support. Disability and flexible-working law differ between Great Britain and Northern Ireland. A diagnosis alone does not settle every legal entitlement.</description>
     </item>
     <item>
       <title>Best Diet for Rheumatoid Arthritis: Evidence-Based UK Guide</title>
@@ -4085,23 +4117,23 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/arthritis-pain-relief-natural</guid>
       <pubDate>Thu, 05 Feb 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>Evidence-based natural pain relief methods for arthritis. From heat therapy and turmeric to TENS machines and essential oils — what the research says about.</description>
+      <description>Non-drug arthritis pain relief: tailored exercise, safe heat and cold, supplement risks, and why NICE advice on TENS and acupuncture depends on the condition.</description>
     </item>
     <item>
-      <title>Assistive Devices for Arthritis – UK Buyer's Guide</title>
+      <title>Assistive Devices for Arthritis: A UK Equipment Guide</title>
       <link>https://livingwitharthritis.org.uk/blog/assistive-devices-arthritis-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/assistive-devices-arthritis-uk</guid>
       <pubDate>Wed, 04 Feb 2026 09:00:00 GMT</pubDate>
       <category>Conditions</category>
-      <description>Assistive devices can help manage arthritis by making daily tasks easier and reducing joint strain. Examples include kitchen aids like electric tin openers.</description>
+      <description>A practical guide to daily-living and mobility aids, with assessment routes, fitting questions and clear limits on free equipment and grants.</description>
     </item>
     <item>
-      <title>Hip Arthritis Symptoms UK: Signs, Diagnosis and Treatment Options</title>
+      <title>Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips</title>
       <link>https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk</guid>
       <pubDate>Tue, 03 Feb 2026 09:00:00 GMT</pubDate>
       <category>Treatments &amp; medicines</category>
-      <description>Hip arthritis symptoms typically develop gradually, often including groin pain that may radiate down the front of the thigh, stiffness, and reduced range of motion.</description>
+      <description>Why hip pain is not always felt where you expect, the exercises and adaptations that protect mobility, and how treatment decisions are made.</description>
     </item>
     <item>
       <title>Knee Replacement for Arthritis – UK Guide</title>
@@ -4152,20 +4184,20 @@
       <description>Considering a hip replacement for arthritis? UK guide to NHS eligibility, types of hip replacement, recovery timeline, and physiotherapy after surgery.</description>
     </item>
     <item>
-      <title>Anti-Inflammatory Herbs and Spices for Arthritis: A Complete Guide</title>
+      <title>Herbs and Spices for Arthritis: Evidence and Safety</title>
       <link>https://livingwitharthritis.org.uk/blog/anti-inflammatory-herbs-spices-arthritis</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/anti-inflammatory-herbs-spices-arthritis</guid>
       <pubDate>Fri, 16 Jan 2026 09:00:00 GMT</pubDate>
-      <category>Conditions</category>
-      <description>Evidence-based guide to anti-inflammatory herbs and spices for arthritis. Learn about ginger, cinnamon, garlic, rosemary and other natural remedies available.</description>
+      <category>Diet &amp; lifestyle</category>
+      <description>Enjoy food flavours without mistaking supplement claims for proven arthritis treatment. Read the evidence limits, safety cautions and pharmacist checklist.</description>
     </item>
     <item>
-      <title>What To Do In The First 24 Hours Of An Arthritis Flare (UK)</title>
+      <title>How to Manage Arthritis Flare-Ups at Home</title>
       <link>https://livingwitharthritis.org.uk/blog/managing-arthritis-flare-ups-at-home</link>
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/managing-arthritis-flare-ups-at-home</guid>
       <pubDate>Thu, 15 Jan 2026 09:00:00 GMT</pubDate>
       <category>Pain &amp; flares</category>
-      <description>A calm, hour-by-hour plan for the first day of an arthritis flare at home: check for red flags, settle the joint, keep gently moving, pace the day, protect your sleep and know when to call for help.</description>
+      <description>A flare-up day does not need to look like a normal day. How to scale back, stay gently moving, and know when a flare needs medical attention.</description>
     </item>
     <item>
       <title>Staying Active with Arthritis in Winter: A UK Guide</title>
@@ -4205,7 +4237,7 @@
       <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/gut-health-arthritis-connection</guid>
       <pubDate>Thu, 08 Jan 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
-      <description>The gut microbiome is one of the most exciting areas of arthritis research, but it is also full of overblown claims. This guide explains what is known, why probiotics are not proven to help arthritis, how fibre and a varied diet support gut health, how arthritis medicines affect your gut, and which gut symptoms to report.</description>
+      <description>What probiotic claims mean for arthritis care, what NICE and NHS guidance support, and when digestive or joint symptoms need assessment.</description>
     </item>
     <item>
       <title>Hydrotherapy for Arthritis: Benefits, Access and What to Expect (UK)</title>
