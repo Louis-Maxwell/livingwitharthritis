@@ -2061,3 +2061,7 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/causes-of-joint-pain-over-50 /guides/causes-of-joint-pain-over-50 301
 /blog/frailty-and-arthritis /guides/frailty-and-arthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/uk-arthritis-helplines-and-support /guides/uk-arthritis-helplines-and-support 301
+/blog/carer-support-arthritis-uk /guides/carer-support-arthritis-uk 301

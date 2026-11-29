@@ -48,6 +48,8 @@ export const BEST_PAGES = [
   ['What causes joint pain?', ['/guides/what-causes-joint-pain']],
   ['What causes joint pain over 50?', ['/guides/causes-of-joint-pain-over-50']],
   ['Frailty and arthritis', ['/guides/frailty-and-arthritis', '/guides/frailty-management-hub']],
+  ['UK arthritis helplines compared', ['/guides/uk-arthritis-helplines-and-support', '/helpline']],
+  ['Support for carers of someone with arthritis', ['/guides/carer-support-arthritis-uk', '/guides/caring-for-someone-with-arthritis']],
   ['Can arthritis be prevented?', ['/guides/can-arthritis-be-prevented']],
   ['Hand exercises for arthritis', ['/blog/hand-exercises-for-arthritis']],
   ['Free UK arthritis charities and support compared', ['/guides/free-arthritis-resources-uk']],

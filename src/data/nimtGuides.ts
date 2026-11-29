@@ -146,4 +146,90 @@ export const FRAILTY_ARTHRITIS_PAGE: AnswerGuideCopy = {
   ],
 };
 
-export const NIMT_GUIDES: AnswerGuideCopy[] = [PIP_ASSESSMENT_PAGE, JOINT_PAIN_OVER_50_PAGE, FRAILTY_ARTHRITIS_PAGE];
+export const SRC_ARTHRITIS_UK = { name: "Arthritis UK: Get help", url: "https://www.arthritis-uk.org/get-help/" };
+export const SRC_NRAS = { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" };
+export const SRC_CARERS_UK = { name: "Carers UK: Helpline and other support", url: "https://www.carersuk.org/help-and-advice/helpline-and-other-support/" };
+export const SRC_AGE_UK = { name: "Age UK Advice Line", url: "https://www.ageuk.org.uk/services/age-uk-advice-line/" };
+export const SRC_CITIZENS_ADVICE = { name: "Citizens Advice: Contact us", url: "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" };
+export const SRC_CITIZENS_ADVICE_WALES = { name: "Citizens Advice Cymru: Contact us", url: "https://www.citizensadvice.org.uk/wales/about-us/contact-us/contact-us/contact-us/" };
+
+export const HELPLINES_COMPARED_PAGE: AnswerGuideCopy = {
+  path: "/guides/uk-arthritis-helplines-and-support",
+  title: "UK Arthritis Helplines Compared: Who to Call (UK guide)",
+  h1: "UK arthritis helplines and support: who to call",
+  breadcrumb: "UK arthritis helplines compared",
+  description: "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
+  answer: "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
+  updatedAt: CHECKED,
+  sourceLabel: "organisations' own websites",
+  sources: [SRC_ARTHRITIS_UK, SRC_NRAS, SRC_CARERS_UK, SRC_AGE_UK, SRC_CITIZENS_ADVICE, SRC_CITIZENS_ADVICE_WALES],
+  faqs: [
+    {
+      question: "Which arthritis helpline should I call?",
+      answer: "It depends on what you need. Arthritis UK (0800 5200 520) gives information on over 200 conditions. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice.",
+    },
+    {
+      question: "Are arthritis helplines free to call?",
+      answer: "Arthritis UK says calls to its 0800 number are free from within the UK. Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies.",
+    },
+    {
+      question: "What are the helpline opening hours?",
+      answer: "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 9am to 5pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.",
+    },
+    {
+      question: "Is there an arthritis helpline open at weekends?",
+      answer: "Of the helplines on this page, the Age UK Advice Line (0800 678 1602) is open 8am to 7pm every day of the year, for older people and their families, friends and carers. Citizens Advice's Advicelink in Wales (0800 702 2020) is also open 9am to 1pm on Saturdays. For urgent medical advice at any time, contact NHS 111.",
+    },
+    {
+      question: "Can a helpline give me medical advice?",
+      answer: "No. Arthritis UK says its advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency.",
+    },
+  ],
+};
+
+export const GOV_CARERS_ALLOWANCE = { name: "GOV.UK: Carer's Allowance", url: "https://www.gov.uk/carers-allowance" };
+export const GOV_CARERS_CREDIT = { name: "GOV.UK: Carer's Credit", url: "https://www.gov.uk/carers-credit" };
+export const GOV_CARERS_LEAVE = { name: "GOV.UK: Carer's leave", url: "https://www.gov.uk/carers-leave" };
+export const SCOT_CSP = { name: "mygov.scot: Carer Support Payment", url: "https://www.mygov.scot/carer-support-payment" };
+export const NI_CA = { name: "nidirect: Carer's Allowance", url: "https://www.nidirect.gov.uk/articles/carers-allowance" };
+export const NHS_CARER_ASSESSMENT = { name: "NHS: Carer's assessments", url: "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/" };
+
+export const CARER_SUPPORT_PAGE: AnswerGuideCopy = {
+  path: "/guides/carer-support-arthritis-uk",
+  title: "Support for Carers of Someone With Arthritis (UK guide)",
+  h1: "Support for you as a carer of someone with arthritis",
+  breadcrumb: "Support for carers",
+  description: "Help for you as a carer of someone with arthritis: Carer's Allowance (Carer Support Payment in Scotland), Carer's Credit, assessments, leave and helplines.",
+  answer: "If you care for someone with arthritis for at least 35 hours a week, you may get Carer's Allowance (Carer Support Payment in Scotland), up to £86.45 a week. Carer's Credit can protect your State Pension if you care for 20 hours or more. A free carer's assessment from your council can lead to breaks and practical help.",
+  updatedAt: CHECKED,
+  sourceLabel: "GOV.UK, mygov.scot, nidirect and NHS pages",
+  sources: [GOV_CARERS_ALLOWANCE, SCOT_CSP, NI_CA, GOV_CARERS_CREDIT, GOV_CARERS_LEAVE, NHS_CARER_ASSESSMENT],
+  faqs: [
+    {
+      question: "Can I get paid for caring for someone with arthritis?",
+      answer: "You may get Carer's Allowance if you are 16 or over, care for someone for at least 35 hours a week, are not in full-time education and earn £204 or less a week after tax, National Insurance and expenses. The person you care for must get a qualifying benefit. GOV.UK lists £86.45 a week.",
+    },
+    {
+      question: "Is it different in Scotland, Wales or Northern Ireland?",
+      answer: "In Scotland, you apply for Carer Support Payment from Social Security Scotland instead of Carer's Allowance; mygov.scot lists up to £86.45 a week plus the Scottish Carer Supplement. In England and Wales you apply on GOV.UK. In Northern Ireland, nidirect explains how to claim Carer's Allowance there.",
+    },
+    {
+      question: "What is Carer's Credit?",
+      answer: "GOV.UK says Carer's Credit is a National Insurance credit that helps fill gaps in your National Insurance record, which your State Pension is based on, if you care for someone for at least 20 hours a week. Your income and savings do not affect whether you can get it.",
+    },
+    {
+      question: "How do I get a carer's assessment?",
+      answer: "Contact adult social services at your local council and ask for one. The NHS says a carer's assessment is free and anyone over 18 can ask for one. It looks at how caring affects your health, work, free time and relationships, and can recommend help such as breaks from caring.",
+    },
+    {
+      question: "Can I take time off work to care?",
+      answer: "GOV.UK says employees are entitled to up to one week of unpaid carer's leave every 12 months to give or arrange care for a dependant, from their first day with an employer. You can take it as a whole week or as individual days or half days.",
+    },
+    {
+      question: "Who can I talk to as a carer?",
+      answer: "Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for arthritis and benefits questions.",
+    },
+  ],
+};
+
+export const NIMT_GUIDES: AnswerGuideCopy[] = [PIP_ASSESSMENT_PAGE, JOINT_PAIN_OVER_50_PAGE, FRAILTY_ARTHRITIS_PAGE, HELPLINES_COMPARED_PAGE, CARER_SUPPORT_PAGE];
