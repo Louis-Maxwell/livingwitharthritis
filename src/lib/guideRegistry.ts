@@ -58,6 +58,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     description: "Pain types explained — inflammatory, mechanical, neuropathic and more — plus questions for your GP.",
     cluster: "condition",
   },
+  {
+    path: "/guides/what-causes-joint-pain",
+    title: "What causes joint pain?",
+    description: "Common causes of joint pain, how to ease it at home and when to see a GP or get urgent help, based on NHS advice.",
+    cluster: "condition",
+  },
+  {
+    path: "/guides/can-arthritis-be-prevented",
+    title: "Can arthritis be prevented?",
+    description: "What lowers your risk of osteoarthritis, rheumatoid arthritis and gout, and how to stop arthritis getting worse.",
+    cluster: "condition",
+  },
 
   // MSK / movement
   {
@@ -134,6 +146,12 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     path: "/guides/newly-diagnosed",
     title: "Newly diagnosed",
     description: "The first 90 days — what to ask, expect and prioritise.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/newly-diagnosed-rheumatoid-arthritis",
+    title: "Newly diagnosed with rheumatoid arthritis",
+    description: "First steps, the treatment NICE recommends and who can help after a rheumatoid arthritis diagnosis.",
     cluster: "support",
   },
   {

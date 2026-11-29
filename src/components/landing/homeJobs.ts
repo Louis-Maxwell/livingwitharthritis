@@ -50,6 +50,8 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: BookOpen,
     more: [
       { label: "Condition guides", href: "/conditions/arthritis" },
+      { label: "Newly diagnosed with rheumatoid arthritis", href: "/guides/newly-diagnosed-rheumatoid-arthritis" },
+      { label: "What causes joint pain?", href: "/guides/what-causes-joint-pain" },
       { label: "Symptom checker", href: "/symptom-checker" },
     ],
   },
@@ -64,6 +66,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
       { label: "Swimming exercises for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },
       { label: "Knee joint supplements", href: "/blog/best-supplement-for-knee-joint" },
       { label: "Seated tai chi", href: "/exercises/seated-tai-chi-for-arthritis" },
+      { label: "Hand exercises for arthritis", href: "/blog/hand-exercises-for-arthritis" },
     ],
   },
   {

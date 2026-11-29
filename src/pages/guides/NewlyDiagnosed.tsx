@@ -21,6 +21,7 @@ import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import { NEWLY_DIAGNOSED_SUPPORT_FAQ } from "@/data/answerGuides";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const SLUG = "guides/newly-diagnosed";
@@ -131,6 +132,7 @@ const SECTIONS: Section[] = [
 ];
 
 const FAQS: { q: string; a: string }[] = [
+  { q: NEWLY_DIAGNOSED_SUPPORT_FAQ.question, a: NEWLY_DIAGNOSED_SUPPORT_FAQ.answer },
   { q: "I've just been newly diagnosed with rheumatoid arthritis in the UK — what are the first steps?", a: "Confirm the diagnosis letter and blood results, ask how urgently you will see rheumatology, start any prescribed DMARD monitoring (blood tests matter), keep a short symptom diary, and use trusted UK sources such as NHS rheumatoid arthritis pages and NRAS (nras.org.uk) for RA-specific support. Living With Arthritis (charity 1218461) is independent of Arthritis UK and publishes free checklists like this one." },
   { q: "Should I contact NRAS or Arthritis UK after an RA diagnosis?", a: "NRAS (National Rheumatoid Arthritis Society) specialises in rheumatoid arthritis and is a strong partner for RA-specific information and support. Arthritis UK (formerly Versus Arthritis) covers many arthritis types. Living With Arthritis is a separate UK charity — we link to NRAS and NHS as trusted partners, not as the same organisation." },
   { q: "How soon should treatment start after a new RA diagnosis?", a: "NICE guidance emphasises early treatment for rheumatoid arthritis. Ask your rheumatology team about DMARDs, bridging steroids if used, blood-test monitoring, and what to do if you flare before your next appointment. Do not stop prescribed medicines without clinical advice." },
@@ -144,7 +146,7 @@ const FAQS: { q: string; a: string }[] = [
   { q: "What about supplements?", a: "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications." },
   { q: "When should I call my team between appointments?", a: "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong." },
   { q: "Can I claim any benefits?", a: "If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process." },
-  { q: "How do I find other people with arthritis?", a: "Our free Connect Groups are facilitated peer communities — online and in-person, by condition or life stage. Sharing the experience with people who get it makes a real difference to wellbeing and outcomes." },
+  { q: "How do I find other people with arthritis?", a: "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis." },
 ];
 
 export default function NewlyDiagnosed() {
@@ -515,6 +517,24 @@ export default function NewlyDiagnosed() {
               </section>
             );
           })}
+
+          <section id="support-available" aria-labelledby="support-available-heading" className="my-12 scroll-mt-20">
+            <h2 id="support-available-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              {NEWLY_DIAGNOSED_SUPPORT_FAQ.question}
+            </h2>
+            <p className="text-base md:text-lg text-foreground/90 leading-relaxed mb-4">{NEWLY_DIAGNOSED_SUPPORT_FAQ.answer}</p>
+            <ul className="list-disc pl-5 space-y-2 text-foreground">
+              <li>Rheumatoid arthritis: read <Link to="/guides/newly-diagnosed-rheumatoid-arthritis" className="text-primary underline underline-offset-2">what to do after a rheumatoid arthritis diagnosis</Link>, based on NICE NG100.</li>
+              <li>Talk to someone: our <Link to="/helpline" className="text-primary underline underline-offset-2">helpline</Link>, or compare <Link to="/guides/free-arthritis-resources-uk" className="text-primary underline underline-offset-2">free UK arthritis charities and helplines</Link>.</li>
+              <li>Meet others: <Link to="/community/connect-groups" className="text-primary underline underline-offset-2">Connect Groups</Link> peer support.</li>
+              <li>Money: our <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">PIP guide</Link> and free <Link to="/resources/pip-evidence-diary" className="text-primary underline underline-offset-2">PIP evidence diary</Link>.</li>
+              <li>Family and carers: <Link to="/guides/caring-for-someone-with-arthritis" className="text-primary underline underline-offset-2">caring for someone with arthritis</Link>.</li>
+              <li>Not sure what is causing your pain? Read <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">what causes joint pain</Link>.</li>
+            </ul>
+            <p className="text-sm text-muted-foreground mt-4">
+              Sources: <a href="https://www.nhs.uk/conditions/arthritis/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">NHS: Arthritis</a> (MSK self-referral). Charity helpline numbers as published on each charity&apos;s own website, checked 28 November 2026.
+            </p>
+          </section>
 
           <RecommendedNextStep path="/guides/newly-diagnosed" placement="mid" />
           {/* FAQ */}
