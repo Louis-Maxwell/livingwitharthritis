@@ -31,6 +31,7 @@ const EmailSignupForm = memo(({
   const inputId = useId();
   const errorId = `${inputId}-error`;
   const [email, setEmail] = useState("");
+  const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -41,6 +42,7 @@ const EmailSignupForm = memo(({
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (loading || success) return;
+    if (!consent) { setError("Please choose whether you want these emails before sending."); return; }
 
     const addr = email.trim().toLowerCase();
     if (!EMAIL_RE.test(addr)) {
@@ -55,7 +57,7 @@ const EmailSignupForm = memo(({
     trackEvent("newsletter_attempt", { sequence });
 
     try {
-      const result = await subscribeNewsletter({ email: addr, source: sequence });
+      const result = await subscribeNewsletter({ email: addr, source: sequence, consent: true });
       if (result.ok && result.via === "formsubmit") {
         trackEvent("newsletter_request_accepted", { sequence, via: "formsubmit" });
         setSuccessCopy(
@@ -99,9 +101,20 @@ const EmailSignupForm = memo(({
     }
   };
 
+  const consentControl = (
+    <label className="flex items-start gap-2 text-xs text-foreground leading-relaxed">
+      <input type="checkbox" checked={consent} onChange={e => setConsent(e.target.checked)}
+        className="mt-1 h-4 w-4 shrink-0 accent-primary" />
+      <span>I want educational emails and campaign updates from Living With Arthritis.
+        I can unsubscribe by emailing {CONTACT_EMAILS.info}. My email address and request go through FormSubmit to the charity inbox.
+        Do not enter another person's email. <a href="/privacy" className="underline text-foreground">Privacy policy</a>.</span>
+    </label>
+  );
+
   if (compact) {
     return (
-      <form onSubmit={handleSubmit} className={`flex gap-2 items-stretch ${className}`} noValidate>
+      <form onSubmit={handleSubmit} className={`flex flex-col gap-2 ${className}`} noValidate>
+        <div className="flex gap-2 items-stretch">
         <input
           type="email"
           value={email}
@@ -120,13 +133,15 @@ const EmailSignupForm = memo(({
         />
         <button
           type="submit"
-          disabled={loading || success || !email.trim()}
+          disabled={loading || success || !email.trim() || !consent}
           className="min-h-11 min-w-11 px-5 rounded-full bg-primary text-primary-foreground font-semibold text-sm hover:bg-primary/90 transition-colors disabled:opacity-50 inline-flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
           aria-label={loading ? "Sending request" : success ? successCopy : "Join newsletter"}
         >
           {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : null}
           {success ? "Check email" : loading ? "Sending…" : "Join"}
         </button>
+        </div>
+        {consentControl}
         {success ? <span role="status" className="sr-only">{successCopy}</span> : null}
         {error ? (
           <span id={errorId} className="sr-only" role="alert">
@@ -161,6 +176,7 @@ const EmailSignupForm = memo(({
           </div>
         ) : (
           <>
+            {consentControl}
             <div className="flex flex-col sm:flex-row gap-2">
               <input
                 id={inputId}
@@ -181,7 +197,7 @@ const EmailSignupForm = memo(({
               />
               <button
                 type="submit"
-                disabled={loading || !email.trim()}
+                disabled={loading || !email.trim() || !consent}
                 className="min-h-11 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold text-sm hover:bg-primary/90 transition-colors disabled:opacity-50 shadow-lg shadow-primary/20 inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 {loading ? (
