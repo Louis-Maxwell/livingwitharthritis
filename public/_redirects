@@ -2057,3 +2057,7 @@
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/pip-assessment-arthritis /guides/pip-assessment-arthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/causes-of-joint-pain-over-50 /guides/causes-of-joint-pain-over-50 301
+/blog/frailty-and-arthritis /guides/frailty-and-arthritis 301

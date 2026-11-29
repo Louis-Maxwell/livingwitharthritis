@@ -7,7 +7,7 @@ import { NIMT_GUIDES } from "@/data/nimtGuides";
 const read = (p: string) => readFileSync(resolve(process.cwd(), p), "utf8");
 const head = JSON.parse(read("scripts/ai-head-data.json")) as Record<string, Record<string, unknown>>;
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
-const OFFICIAL = /^https:\/\/www\.(nhs\.uk|nice\.org\.uk|gov\.uk|mygov\.scot|nidirect\.gov\.uk)\//;
+const OFFICIAL = /^https:\/\/www\.(nhs\.uk|england\.nhs\.uk|nice\.org\.uk|gov\.uk|mygov\.scot|nidirect\.gov\.uk)\//;
 
 describe("AI-search plan guides (29 Nov 2026)", () => {
   it("static head matches the visible answer and FAQ, with the recorded review", () => {

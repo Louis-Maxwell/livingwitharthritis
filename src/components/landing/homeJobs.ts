@@ -67,6 +67,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
       { label: "Knee joint supplements", href: "/blog/best-supplement-for-knee-joint" },
       { label: "Seated tai chi", href: "/exercises/seated-tai-chi-for-arthritis" },
       { label: "Hand exercises for arthritis", href: "/blog/hand-exercises-for-arthritis" },
+      { label: "Protect your joints", href: "/guides/can-arthritis-be-prevented" },
     ],
   },
   {

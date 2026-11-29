@@ -23,7 +23,7 @@ export default function WhatCausesJointPain() {
         </tbody>
       </table>
       <p>
-        Perimenopause and menopause can also cause aching, painful joints because of lower oestrogen levels. Read more in our article on <Link to="/blog/menopause-hrt-and-joint-pain">menopause and joint pain</Link>.
+        Perimenopause and menopause can also cause aching, painful joints because of lower oestrogen levels. Read more in our article on <Link to="/blog/menopause-hrt-and-joint-pain">menopause and joint pain</Link>. If you are over 50, see <Link to="/guides/causes-of-joint-pain-over-50">causes of joint pain over 50</Link>.
       </p>
 
       <h2>How do I know if my joint pain is arthritis?</h2>

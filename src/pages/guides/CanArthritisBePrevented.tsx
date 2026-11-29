@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import AnswerGuideShell from "./AnswerGuideShell";
-import { EXTERNAL_LINK as ext, PREVENT_ARTHRITIS_PAGE, NHS_OA, NHS_RA, NHS_GOUT, NHS_ARTHRITIS, NICE_NG100 } from "@/data/answerGuides";
+import { EXTERNAL_LINK as ext, NHS_ACTIVITY_ADULTS, PREVENT_ARTHRITIS_PAGE, NHS_OA, NHS_RA, NHS_GOUT, NHS_ARTHRITIS, NICE_NG100 } from "@/data/answerGuides";
 
 export default function CanArthritisBePrevented() {
   return (
@@ -59,6 +59,26 @@ export default function CanArthritisBePrevented() {
       <p>
         For rheumatoid arthritis, <a href={NICE_NG100.url} {...ext}>NICE</a> recommends starting a disease-modifying medicine as soon as possible, ideally within 3 months of persistent symptoms. The <a href={NHS_ARTHRITIS.url} {...ext}>NHS</a> also advises regular low-impact exercise, a healthy, balanced diet, keeping to a healthy weight, not smoking and not drinking too much alcohol.
       </p>
+      <h2 id="protect-your-joints">Protect your joints if you sit at a desk</h2>
+      <p>
+        The <a href={NHS_OA.url} {...ext}>NHS</a> advice on lowering the risk of osteoarthritis includes keeping good posture, not staying in the same position for too long, and, if you work at a desk, making sure your chair is at the correct height and taking regular breaks to move around.
+        The <a href={NHS_ACTIVITY_ADULTS.url} {...ext}>NHS physical activity guidelines</a> also advise reducing time spent sitting or lying down and breaking up long periods of not moving with some activity.
+      </p>
+
+      <h2>A simple weekly plan for joint health</h2>
+      <p>This plan puts the NHS guidelines for adults into a week. Speak to a GP first if you have not exercised for some time or have a health condition.</p>
+      <table>
+        <thead>
+          <tr><th scope="col">What</th><th scope="col">How much (NHS guidelines)</th><th scope="col">Ideas</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Moderate aerobic activity</th><td>At least 150 minutes a week, or 75 minutes of vigorous activity</td><td>Brisk walking, cycling or swimming, spread over 4 to 5 days a week or every day</td></tr>
+          <tr><th scope="row">Strength exercises</th><td>At least 2 days a week, working all the major muscle groups</td><td><Link to="/exercises">Home exercises</Link>, resistance bands, carrying heavy shopping bags</td></tr>
+          <tr><th scope="row">Balance and flexibility (65 and over)</th><td>Activities that improve strength, balance and flexibility on at least 2 days a week</td><td><Link to="/exercises/tai-chi-for-arthritis">Tai chi</Link>, NHS balance exercises</td></tr>
+          <tr><th scope="row">Less sitting</th><td>Break up long periods of not moving</td><td>Get up and move around regularly, especially if you work at a desk</td></tr>
+        </tbody>
+      </table>
+
       <p>
         Practical next steps: <Link to="/exercises">free arthritis exercises for home</Link>, our <Link to="/guides/diet">arthritis diet guide</Link> and <Link to="/guides/what-causes-joint-pain">what causes joint pain</Link>.
       </p>
