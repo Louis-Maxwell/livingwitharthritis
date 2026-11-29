@@ -31,6 +31,7 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 // shipping it in the main bundle removes a Suspense round-trip on first paint.
 import Index from "./pages/Index";
 import GuideLayout from "./components/layouts/GuideLayout";
+const ApprovedArthritisHub = lazyWithRetry(() => import("./pages/ApprovedArthritisHub"));
 const LocalizedHome = lazyWithRetry(() => import("./pages/LocalizedHome"));
 const LocalizedOsteoarthritis = lazyWithRetry(() => import("./pages/LocalizedOsteoarthritis"));
 
@@ -370,6 +371,7 @@ function AnimatedRoutes() {
           path="/supplements/collagen-alternatives"
           element={<CollagenAlternatives />}
         />
+        <Route path="/guides/free-arthritis-advice-websites-compared" element={<ApprovedArthritisHub path="/guides/free-arthritis-advice-websites-compared" />} />
         <Route path="/living-with-arthritis" element={<LivingWithArthritis />} />
         <Route path="/arthritis-mental-health" element={<ArthritisMentalHealth />} />
         <Route path="/guides/frailty-management-hub" element={<GuideLayout currentPath="/guides/frailty-management-hub"><FrailtyManagementHub /></GuideLayout>} />
