@@ -12,11 +12,13 @@ export const BRAND_SUFFIX = ' | Living With Arthritis';
 
 /** Last-resort cut at a word boundary, with an ellipsis. */
 export function truncateOnWord(text, max) {
-  const value = String(text ?? '');
+  const value = String(text ?? '').replace(/\s+/g, ' ').trim();
   if (value.length <= max) return value;
-  const slice = value.slice(0, max - 1);
+  const slice = value.slice(0, Math.max(1, max - 1));
   const space = slice.lastIndexOf(' ');
-  const base = space > max * 0.6 ? slice.slice(0, space) : slice;
+  // Always cut at a word boundary when one exists. A mid-word fallback is
+  // only used when the first word itself is longer than the limit.
+  const base = space >= 1 ? slice.slice(0, space) : slice;
   return base.replace(/[\s\-–—,;:.&]+$/, '') + '…';
 }
 

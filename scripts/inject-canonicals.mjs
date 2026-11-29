@@ -504,7 +504,21 @@ function withBlogPeers(route, data) {
   const generated = BLOG_PEER_HEADS[route]?.relatedLinks || [];
   return { ...data, relatedLinks: [...new Map([...(data.relatedLinks || []), ...generated].map(link => [link.path, link])).values()] };
 }
-function headDataFor(route, override) {
+
+function routeOgFile(route) {
+  const slug = String(route || "").replace(/^\/+|\/+$/g, "").replace(/\//g, "-");
+  if (!slug) return null;
+  const file = resolve(`public/og/${slug}.png`);
+  return existsSync(file) ? `${BASE}/og/${slug}.png` : null;
+}
+
+function withRouteOgImage(route, data) {
+  if (!data || data.ogImage) return data;
+  const ogImage = routeOgFile(route);
+  return ogImage ? { ...data, ogImage } : data;
+}
+
+function headDataForRaw(route, override) {
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (data && TECHNICAL_PAGES[route]) {
     const technical = TECHNICAL_PAGES[route];
@@ -547,7 +561,11 @@ function headDataFor(route, override) {
   }
   return withBlogPeers(route, data);
 }
+function headDataFor(route, override) {
+  return withRouteOgImage(route, headDataForRaw(route, override));
+}
 function headDataForInner(route, override) {
+
   const data = withRenderedBody(route, baseHeadDataFor(route, override));
   if (override || !data || data.noindex || route.startsWith('/blog/')) return data;
   const children = SITEMAP_PATHS.filter((path) =>

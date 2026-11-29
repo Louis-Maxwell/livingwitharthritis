@@ -12,6 +12,7 @@ import EducationalDisclaimerBox from '@/components/seo/EducationalDisclaimerBox'
 import TopicClusterNav from '@/components/seo/TopicClusterNav';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import { getClusterForPath } from '@/data/topicClusters';
+import { fitSeoDescription } from '@/lib/technicalSeo.mjs';
 
 const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   'what-is-osteoarthritis': [
@@ -109,7 +110,7 @@ export default function FaqArticle() {
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={article.seoTitle ?? article.question}
-        description={(article.metaDescription ?? article.quickAnswer).slice(0, 160)}
+        description={fitSeoDescription(article.metaDescription ?? article.quickAnswer)}
         path={`/faq/${article.slug}`}
         type="article"
         keywords={`${article.title}, arthritis, ${article.category}`}

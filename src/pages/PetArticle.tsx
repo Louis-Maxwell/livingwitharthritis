@@ -6,6 +6,7 @@ import { AlertTriangle, ChevronLeft } from "lucide-react";
 import PET_ARTICLES from "@/data/pets-arthritis.generated";
 import SeoHead from "@/components/SeoHead";
 import FaqAccordion from "@/components/faq/FaqAccordion";
+import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 
 /** Data-driven pet guides with one source-checked animal illustration each. */
 export default function PetArticle() {
@@ -23,7 +24,7 @@ export default function PetArticle() {
     <>
       <SeoHead
         title={article.title}
-        description={article.summary.slice(0, 158)}
+        description={fitSeoDescription(article.summary)}
         path={`/pets/${article.slug}`}
       />
 

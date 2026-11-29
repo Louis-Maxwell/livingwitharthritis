@@ -49,3 +49,28 @@ describe("search title and description limits", () => {
     expect(readdirSync(resolve("src/content/blog/posts")).length).toBeGreaterThan(500);
   });
 });
+
+  it("never cuts a description mid-word, including the osteoarthritis stub", () => {
+    const long = "Osteoarthritis affects the tissues of a joint and can cause pain, stiffness and difficulty with movement. It commonly affects knees, hips and hands. Treatment focuses on exercise, information and support.";
+    const out = fitSeoDescription(long);
+    expect(out.length).toBeLessThanOrEqual(SEO_DESCRIPTION_MAX);
+    expect(out).not.toMatch(/Treatm$/);
+    expect(out).not.toMatch(/Treatm…$/);
+    expect(out.includes("Treatm")).toBe(false);
+    const override = JSON.parse(readFileSync(resolve("scripts/clinical-head-overrides.json"), "utf8")) as Record<string, { description?: string }>;
+    const oa = override["/conditions/osteoarthritis"]?.description || "";
+    expect(oa.endsWith("Treatm")).toBe(false);
+    expect(normalizeStaticMeta({ title: "Osteoarthritis", description: oa }).description).not.toMatch(/Treatm/);
+    expect((normalizeStaticMeta({ title: "Osteoarthritis", description: oa }).description || "").length).toBeLessThanOrEqual(SEO_DESCRIPTION_MAX);
+  });
+
+  it("normalised head descriptions do not end mid-word at the 155-character cap", () => {
+    const stubs = /\b(Treatm|Diagnos|Sympt|Exercis|Osteoarthr|offeri)$/;
+    const mid: string[] = [];
+    for (const { route, data } of entries) {
+      const desc = normalizeStaticMeta(data).description || "";
+      if (desc.endsWith("Treatm") || stubs.test(desc.trim())) mid.push(`${route}: ${desc.slice(-40)}`);
+    }
+    expect(mid).toEqual([]);
+  });
+
