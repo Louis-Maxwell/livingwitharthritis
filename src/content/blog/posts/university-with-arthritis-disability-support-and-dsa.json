@@ -23,6 +23,32 @@
       "label": "NHS: Arthritis",
       "url": "https://www.nhs.uk/conditions/arthritis/",
       "publisher": "NHS"
+    },
+    {
+      "publisher": "GOV.UK",
+      "label": "GOV.UK: Disabled Students' Allowance",
+      "url": "https://www.gov.uk/disabled-students-allowance-dsa"
+    },
+    {
+      "publisher": "GOV.UK",
+      "label": "GOV.UK: Disabled Students' Allowance eligibility",
+      "url": "https://www.gov.uk/disabled-students-allowance-dsa/eligibility"
+    },
+    {
+      "publisher": "SAAS",
+      "label": "Student Awards Agency Scotland: Disabled Students' Allowance",
+      "url": "https://www.saas.gov.uk/guides/disabled-students-allowance"
+    },
+    {
+      "publisher": "GOV.UK",
+      "label": "GOV.UK: definition of disability under the Equality Act 2010",
+      "url": "https://www.gov.uk/definition-of-disability-under-equality-act-2010"
     }
+  ],
+  "key_takeaways": [
+    "Disabled Students' Allowance can help with study-related costs linked to arthritis or another disability, including specialist equipment and non-medical helpers.",
+    "What you get depends on an individual needs assessment, not household income, and you do not pay DSA back.",
+    "Contact your university disability service early, and apply through Student Finance or SAAS if you study in Scotland.",
+    "DSA does not replace reasonable adjustments the university may need to make under the Equality Act."
   ]
 }
