@@ -47,50 +47,6 @@ function getRateLimitUserId(): string {
 }
 
 /**
- * Prefer the robust local UK-safe engine.
- * If anything still attempts /api/chat, fail soft into the same engine immediately.
- */
-async function tryRemoteThenLocal(
-  input: string,
-  onStatus: (s: string) => void,
-  signal: AbortSignal,
-): Promise<{ mode: "local" | "remote"; text: string }> {
-  const remoteEnabled = Boolean(import.meta.env.VITE_CHAT_API);
-
-  if (remoteEnabled) {
-    onStatus("Searching guidance…");
-    try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 2500);
-      const cancel = () => controller.abort();
-      signal.addEventListener("abort", cancel, { once: true });
-      try {
-        const res = await fetch("/api/chat", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: input }),
-          signal: controller.signal,
-        });
-        if (res.ok) {
-          const data = (await res.json().catch(() => null)) as { reply?: string; content?: string } | null;
-          const text = data?.reply || data?.content;
-          if (text && text.trim()) {
-            return { mode: "remote", text: text.trim() };
-          }
-        }
-      } finally {
-        clearTimeout(timer);
-        signal.removeEventListener("abort", cancel);
-      }
-    } catch {
-      // fall through to local immediately
-    }
-  }
-
-  return { mode: "local", text: "" };
-}
-
-/**
  * Local UK-safe chat with streaming UX — Cloudflare Worker not required.
  */
 export function useStreamingChat() {
@@ -170,20 +126,6 @@ export function useStreamingChat() {
     };
 
     try {
-      const remote = await tryRemoteThenLocal(userMsg.content, updateStatus, controller.signal);
-      if (!isCurrent()) return;
-
-      if (remote.mode === "remote" && remote.text) {
-        replaceAssistant("");
-        updateStatus(null);
-        const parts = remote.text.match(/[^\n]+(?:\n+|$)/g) || [remote.text];
-        for (const p of parts) {
-          if (!isCurrent()) return;
-          appendToAssistant(p);
-          await new Promise((r) => setTimeout(r, 10));
-        }
-        appendToAssistant(EMAIL_NOTE);
-      } else {
         replaceAssistant("");
         await chatService.sendMessage(
           userMsg.content,
@@ -196,7 +138,6 @@ export function useStreamingChat() {
           (status) => updateStatus(status),
         );
         appendToAssistant(EMAIL_NOTE);
-      }
     } catch {
       const fallback = getFallbackAnswer(userMsg.content) + EMAIL_NOTE;
       replaceAssistant(fallback);
