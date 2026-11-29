@@ -3,10 +3,10 @@
   "title": "How to Sleep Better with Arthritis – A UK Guide",
   "meta_title": "How to Sleep with Arthritis: Night Pain & Better Rest (UK)",
   "meta_description": "Can't sleep with arthritis pain? UK tips on positions and pillows, easing night pain, daytime habits, and when to ask your GP about insomnia or apnoea.",
-  "excerpt": "UK guide to sleeping with arthritis: settle pain before bed, pillows by joint, daytime habits, waking at 3am, and when to see your GP.",
-  "direct_answer": "To sleep better with arthritis, ease pain and stiffness before bed (a warm shower or wheat bag for stiffness, a cool pack earlier if a joint is hot), support painful joints with pillows, keep regular bed and wake times, and keep gentle movement in the day. Ask your GP about medicine timing, and get checked if you snore loudly, gasp at night or your mood is dropping.",
+  "excerpt": "Pain and stiffness can make it harder to get to sleep and stay asleep. A regular wind-down, a comfortable position with supportive pillows, and daytime movement may help. Speak to your GP if poor sleep continues, or if you have symptoms of a sleep condition such as sleep apnoea.",
+  "direct_answer": "Pain and stiffness can make it harder to get to sleep and stay asleep. A regular wind-down, a comfortable position with supportive pillows, and daytime movement may help. Speak to your GP if poor sleep continues, or if you have symptoms of a sleep condition such as sleep apnoea.",
   "date": "2026-03-09",
-  "updated_at": "2026-10-05T09:00:00.000Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-how-to-sleep-with-arthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -25,7 +25,7 @@
     },
     {
       "label": "NHS: How to get to sleep",
-      "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/",
+      "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/",
       "publisher": "NHS"
     },
     {
@@ -37,7 +37,18 @@
       "label": "NICE NG226 – Osteoarthritis in over 16s",
       "url": "https://www.nice.org.uk/guidance/ng226",
       "publisher": "NICE"
+    },
+    {
+      "label": "Arthritis UK: How can I sleep better with arthritis?",
+      "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/ask-the-experts/ask-the-sleep-expert-how-can-i-sleep-better-with-arthritis/",
+      "publisher": "Arthritis UK"
     }
   ],
-  "last_reviewed": "2026-10-23"
+  "last_reviewed": "2026-10-23",
+  "key_takeaways": [
+    "Pain and sleep affect each other, so night-time comfort and daytime habits both matter.",
+    "A regular bedtime routine and a comfortable supported position are a sensible first step.",
+    "Daytime exercise may help sleep, but vigorous exercise close to bedtime can make it harder to drop off.",
+    "See your GP if poor sleep continues, or if you have symptoms such as very loud snoring and daytime sleepiness."
+  ]
 }

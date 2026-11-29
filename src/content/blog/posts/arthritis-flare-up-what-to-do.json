@@ -6,7 +6,7 @@
   "excerpt": "Practical UK steps for an arthritis flare-up: first 72 hours, heat versus cold, pacing, medication plans, and when to contact your GP, rheumatology team or NHS 111.",
   "direct_answer": "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.",
   "date": "2026-03-08",
-  "updated_at": "2026-10-02T09:00:00.000Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Pain & flares",
   "cover": "lwa-title-arthritis-flare-up-what-to-do.webp",
   "author": "Louis Maxwell",
@@ -44,5 +44,11 @@
       "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/",
       "publisher": "NHS"
     }
+  ],
+  "key_takeaways": [
+    "Pace activity, rest short periods, and keep moving gently if you can during a flare.",
+    "Use your usual prescribed or pharmacist-advised pain relief unless your clinician has said otherwise.",
+    "A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.",
+    "Sleep, stress and over-activity can all make a flare harder to manage."
   ]
 }

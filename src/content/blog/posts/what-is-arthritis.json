@@ -6,9 +6,9 @@
   "excerpt": "What arthritis means, the main types such as osteoarthritis and rheumatoid arthritis, common symptoms and when to see a GP or call NHS 111.",
   "direct_answer": "Arthritis causes joint pain, swelling or stiffness, but it is not one diagnosis. Osteoarthritis, rheumatoid arthritis and gout differ in cause and treatment. See a GP for unexplained symptoms lasting more than a few days. A suddenly very painful, hot or swollen joint needs urgent GP or NHS 111 advice.",
   "date": "2026-10-25",
-  "updated_at": "2026-11-20T13:53:00.000Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Conditions",
-  "cover": "commons-is-arthritis-hereditary-364ae6.webp",
+  "cover": "lwa-title-what-is-arthritis.webp",
   "author": "Louis Maxwell",
   "reviewed_by": null,
   "keywords": "what is arthritis, arthritis symptoms, types of arthritis",
@@ -54,5 +54,11 @@
       "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations",
       "publisher": "NICE"
     }
+  ],
+  "key_takeaways": [
+    "Arthritis is a term for conditions that cause joint pain, swelling or stiffness, not a single disease.",
+    "Osteoarthritis and rheumatoid arthritis are among the most common types, and they are managed differently.",
+    "Persistent joint swelling, especially with stiffness after rest, is a reason to see a GP.",
+    "A suddenly hot, swollen joint with illness needs urgent assessment in case of infection."
   ]
 }

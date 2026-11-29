@@ -2,11 +2,11 @@
   "slug": "septic-arthritis-hot-swollen-joint-emergency",
   "title": "A suddenly painful, swollen joint: urgent help",
   "meta_title": "A suddenly painful, swollen joint: urgent help",
-  "meta_description": "Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain wi",
-  "excerpt": "Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection needing prompt treatment. Fever is not always present, so do not wait for it.",
-  "direct_answer": "Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection needing prompt treatment. Fever is not always present, so do not wait for it.",
+  "meta_description": "Ask for an urgent GP appointment or NHS 111 for a suddenly very painful, swollen joint. Fever is not always present in septic arthritis.",
+  "excerpt": "Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection that needs prompt treatment. Fever is not always present, so do not wait for it.",
+  "direct_answer": "Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection that needs prompt treatment. Fever is not always present, so do not wait for it.",
   "date": "2026-09-25",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Pain & flares",
   "cover": "lwa-septic-arthritis-hot-swollen-joint-emergency.webp",
   "author": "Louis Maxwell",
@@ -26,8 +26,34 @@
       "label": "NHS: Sepsis",
       "url": "https://www.nhs.uk/conditions/sepsis/",
       "publisher": "NHS"
+    },
+    {
+      "label": "NICE CKS: Gout — differential diagnosis, including septic arthritis",
+      "url": "https://cks.nice.org.uk/topics/gout/diagnosis/differential-diagnosis/",
+      "publisher": "NICE"
+    },
+    {
+      "label": "NICE NG219: Gout recommendations, including urgent referral if septic arthritis is suspected",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations",
+      "publisher": "NICE"
+    },
+    {
+      "label": "NHS: Gout — when sudden joint swelling may be an infection",
+      "url": "https://www.nhs.uk/conditions/gout/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Complications of a hip replacement, including deep joint infection",
+      "url": "https://www.nhs.uk/tests-and-treatments/hip-replacement/complications-of-a-hip-replacement/",
+      "publisher": "NHS"
     }
   ],
-  "content": "<section><h2>Get urgent help</h2><p>Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection needing prompt treatment. Fever is not always present, so do not wait for it.</p></section><section><h2>When to call 999</h2><p>Call 999 or go to A&amp;E if you think someone has sepsis with signs such as confusion or slurred speech, severe breathlessness or very fast breathing, or blue, grey, pale or blotchy skin. A rash that does not fade under a glass is another emergency sign. Do not wait for every symptom, and do not drive yourself to A&amp;E.</p></section><section><h2>Why prompt assessment matters</h2><p>Symptoms can develop quickly. Gout, injury and other illnesses may also cause a hot or swollen joint, but you cannot reliably distinguish them at home. Explain when symptoms started and whether you have a joint replacement, recent surgery, diabetes, rheumatoid arthritis or medicines that affect immunity.</p></section><section><h2>What treatment may involve</h2><p>People with septic arthritis are usually treated in hospital. Treatment may include antibiotics into a vein and drainage of fluid from the joint, followed by antibiotic tablets. The team decides which tests and procedures are needed. Finish prescribed antibiotics for the duration you are told, even if symptoms improve.</p></section><section><h2>After hospital treatment</h2><p>Follow the discharge and follow-up plan. Physiotherapy may help movement return as recovery allows. A joint replacement infection can need a different surgical plan. Seek advice promptly if you worsen or symptoms return rather than relying on an expected recovery timetable.</p></section>",
-  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed."
+  "content": "<section>\n<h2>When should I get urgent help for a suddenly painful, swollen joint?</h2>\n<p>Ask for an urgent GP appointment or contact NHS 111 if you have severe joint pain, usually in just one joint, that started suddenly; swelling around a joint; skin colour change over a joint; difficulty moving a joint; or pain in a joint with feeling generally unwell and a high temperature, or feeling hot, cold or shivery. NHS guidance treats septic arthritis as a serious joint infection that should be checked straight away. Fever is not always present, so do not wait for it.</p>\n</section>\n<section>\n<h2>When should I call 999?</h2>\n<p>Call 999 or go to A&amp;E if you think someone has sepsis, with signs such as confusion or slurred speech, severe breathlessness or very fast breathing, or blue, grey, pale or blotchy skin. A rash that does not fade under a glass is another emergency sign. Do not wait for every symptom, and do not drive yourself to A&amp;E.</p>\n</section>\n<section>\n<h2>Why does prompt assessment matter?</h2>\n<p>Symptoms can develop quickly over a few days. Gout, injury and other illnesses may also cause a hot or swollen joint, but you cannot reliably distinguish them at home. NICE guidance on gout says clinicians should assess the possibility of septic arthritis in a painful, red, swollen joint and refer immediately if it is suspected. NICE CKS also notes that septic arthritis must be considered in anyone who is systemically unwell — with or without a temperature — and has an acutely painful, hot, swollen joint, because late recognition can be fatal.</p>\n<p>Explain when symptoms started and whether you have a joint replacement, recent surgery, diabetes, rheumatoid arthritis, or medicines that affect immunity.</p>\n</section>\n<section>\n<h2>What treatment may involve?</h2>\n<p>People with septic arthritis are usually admitted to hospital. Treatment may include antibiotics given into a vein, a procedure to drain fluid from the joint, and antibiotic tablets to take for several weeks after leaving hospital. The NHS notes that the average hospital stay is about two weeks, and that most people start feeling better quickly once antibiotics are started. Finish prescribed antibiotics for as long as you are told, even if you feel better, because stopping too soon could allow the infection to come back. The team decides which tests and procedures you need.</p>\n</section>\n<section>\n<h2>What if the infection is in a joint replacement?</h2>\n<p>If the infection is in an artificial joint, such as a hip or knee replacement, the NHS says the joint may need to be removed. It may be possible to replace it with a new artificial joint once the infection has been treated. Follow the discharge and follow-up plan, including physiotherapy if you are referred, to help movement return and reduce long-term stiffness. Seek advice promptly if you worsen or symptoms return.</p>\n</section>\n<section>\n<h2>Frequently asked questions</h2>\n<h3>Can septic arthritis happen without a fever?</h3>\n<p>Yes. The NHS lists a high temperature as a possible symptom, but it also says not everyone has one. NICE CKS likewise says septic arthritis must be considered in a person who is unwell with a hot, swollen joint even without a temperature. Do not wait for a fever before seeking urgent help.</p>\n<h3>Could this be gout instead of an infection?</h3>\n<p>It might be, but you cannot safely tell the difference at home. The NHS gout page says sudden joint pain and swelling with a very high temperature, feeling shivery, or feeling sick could mean an infection inside the joint, and you should ask for an urgent GP appointment or contact NHS 111. Leave the distinction to a clinician.</p>\n<h3>What should I mention when I seek help?</h3>\n<p>Say how quickly symptoms started, which joint is affected, and whether you have a joint replacement, recent surgery, diabetes, rheumatoid arthritis, or medicines that affect immunity. These details help the clinician assess risk, but they do not replace an examination and tests.</p>\n</section>\n<section class=\"internal-links\" aria-labelledby=\"continue-reading\">\n<h2 id=\"continue-reading\">Continue with related help</h2>\n<ul>\n<li><a href=\"/blog/arthritis-flare-up-what-to-do\">What to do in an arthritis flare-up</a></li>\n<li><a href=\"/blog/giant-cell-arteritis-headache-warning-signs\">Giant cell arteritis: urgent symptoms</a></li>\n<li><a href=\"/blog/signs-rheumatoid-arthritis-early-stages\">Early rheumatoid arthritis signs</a></li>\n</ul>\n</section>\n",
+  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.",
+  "key_takeaways": [
+    "A suddenly very painful, hot or swollen joint needs urgent GP or NHS 111 assessment, even without a fever.",
+    "Call 999 or go to A&E for suspected sepsis; do not drive yourself.",
+    "Gout and infection can look similar at home — leave that distinction to a clinician.",
+    "Finish prescribed antibiotics for the full course, even if you feel better."
+  ]
 }
