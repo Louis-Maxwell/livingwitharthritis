@@ -14,7 +14,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFileAtomicSync } from './lib/atomic-write.mjs';
 import { resolve } from 'node:path';
-import { routePatterns, injectFallbackNoindex } from './lib/fallback-noindex.mjs';
+import { knownPathPatterns, injectFallbackNoindex } from './lib/fallback-noindex.mjs';
 
 const DIST = resolve('dist');
 const indexPath = resolve(DIST, 'index.html');
@@ -111,11 +111,27 @@ for (const p of SPA_PREFIXES) {
 // files on disk; only missing slugs hit 404.html.
 const HARD_404_PREFIXES = new Set([
   '/blog',
-  '/arthritis-support',
-  '/uk',
+  '/guides',
+  '/conditions',
+  '/exercises',
+  '/library',
+  '/faq',
+  '/glossary',
+  '/supplements',
+  '/diet',
+  '/pets',
+  '/daily-tips',
   '/authors',
   '/reviewers',
+  '/arthritis-support',
+  '/uk',
+  '/regions',
+  '/stories',
+  '/expert',
 ]);
+
+const isHard404Prefix = (prefix) =>
+  [...HARD_404_PREFIXES].some((root) => prefix === root || prefix.startsWith(`${root}/`));
 
 for (const p of routePaths) {
   if (p === '*' || p === '/') continue;
@@ -125,7 +141,7 @@ for (const p of routePaths) {
     // Real prerendered files still win over rewrite rules.
     const prefix = p.slice(0, p.indexOf('/:'));
     if (!prefix) continue;
-    if (HARD_404_PREFIXES.has(prefix)) {
+    if (isHard404Prefix(prefix)) {
       spaRules.add(`${prefix}/* /404.html 404`);
     } else {
       spaRules.add(`${prefix}/* /index.html 200`);
@@ -154,5 +170,10 @@ console.log(`[404] appended ${spaRules.size} SPA rules + catch-all 404 to dist/_
 // Soft-404 guard on the fallback shell: Lovable ignores _redirects and serves
 // dist/index.html (200) for unknown URLs. Mark those noindex before hydration;
 // "/" and every known route keep "index".
-writeFileAtomicSync(indexPath, injectFallbackNoindex(readFileSync(indexPath, 'utf8'), routePatterns(routePaths)), 'utf8');
-console.log('[404] fallback-noindex guard injected into dist/index.html');
+const prerenderRoutesPath = resolve('src/data/prerender-routes.generated.json');
+const prerenderRoutes = existsSync(prerenderRoutesPath)
+  ? JSON.parse(readFileSync(prerenderRoutesPath, 'utf8')).filter((path) => typeof path === 'string')
+  : [];
+const shellPatterns = knownPathPatterns(prerenderRoutes, SPA_PREFIXES);
+writeFileAtomicSync(indexPath, injectFallbackNoindex(readFileSync(indexPath, 'utf8'), shellPatterns), 'utf8');
+console.log(`[404] fallback-noindex guard injected into dist/index.html (${prerenderRoutes.length} exact routes, ${SPA_PREFIXES.length} app prefixes)`);

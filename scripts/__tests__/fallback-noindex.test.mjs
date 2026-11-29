@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { JSDOM } from 'jsdom';
 import { createHash } from 'node:crypto';
-import { routePatterns, injectFallbackNoindex, buildFallbackScript } from '../lib/fallback-noindex.mjs';
+import { routePatterns, knownPathPatterns, injectFallbackNoindex, buildFallbackScript } from '../lib/fallback-noindex.mjs';
 
 const SHELL = `<!DOCTYPE html><html><head><title>Home</title><meta name="robots" content="index, follow" /><link rel="canonical" href="https://livingwitharthritis.org.uk/" /></head><body></body></html>`;
 const patterns = routePatterns(['/', '*', '/conditions/arthritis', '/blog/:slug', '/admin/*', '/arthritis']);
@@ -55,3 +55,29 @@ describe('fallback shell noindex guard', () => {
     expect(injectFallbackNoindex(once, patterns)).toBe(once);
   });
 });
+
+describe('exact-path fallback guard', () => {
+  const exact = knownPathPatterns(
+    ['/conditions/arthritis', '/blog/pip-for-arthritis-uk', '/guides/can-exercise-make-osteoarthritis-worse'],
+    ['/admin', '/auth'],
+  );
+
+  function robotsAt(path) {
+    const dom = new JSDOM(injectFallbackNoindex(SHELL, exact), { url: `https://livingwitharthritis.org.uk${path}`, runScripts: 'dangerously' });
+    const d = dom.window.document;
+    return { robots: [...d.querySelectorAll('meta[name="robots"]')].map((m) => m.content), canonical: !!d.querySelector('link[rel="canonical"]') };
+  }
+
+  it('keeps prerendered pages and the homepage indexable', () => {
+    expect(robotsAt('/')).toEqual({ robots: ['index, follow'], canonical: true });
+    expect(robotsAt('/conditions/arthritis').robots).toEqual(['index, follow']);
+    expect(robotsAt('/blog/pip-for-arthritis-uk').robots).toEqual(['index, follow']);
+    expect(robotsAt('/admin/users').robots).toEqual(['index, follow']);
+  });
+
+  it('noindexes unknown blog slugs instead of treating /blog/:slug as known', () => {
+    expect(robotsAt('/blog/this-slug-does-not-exist')).toEqual({ robots: ['noindex, follow'], canonical: false });
+    expect(robotsAt('/blog/can-exercise-make-osteoarthritis-worse')).toEqual({ robots: ['noindex, follow'], canonical: false });
+  });
+});
+

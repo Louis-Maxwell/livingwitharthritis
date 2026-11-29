@@ -109,7 +109,7 @@ export default function FaqArticle() {
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={article.seoTitle ?? article.question}
-        description={(article.metaDescription ?? article.quickAnswer).slice(0, 160)}
+        description={fitSeoDescription(article.metaDescription ?? article.quickAnswer)}
         path={`/faq/${article.slug}`}
         type="article"
         keywords={`${article.title}, arthritis, ${article.category}`}

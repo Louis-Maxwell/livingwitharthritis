@@ -135,7 +135,7 @@ const RegionHub = () => {
     <>
       <Helmet>
         <title>{`${r.name} Arthritis Support | Living With Arthritis`}</title>
-        <meta name="description" content={`${r.intro.slice(0, 155)}`} />
+        <meta name="description" content={`${fitSeoDescription(r.intro)}`} />
         <meta name="keywords" content={r.keywords} />
         <meta property="og:title" content={`Arthritis Support in ${r.name}`} />
         <meta property="og:description" content={r.intro} />

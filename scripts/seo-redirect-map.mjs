@@ -78,6 +78,64 @@ const EXERCISE_JOINTS = new Set(
   ),
 );
 
+
+const CANONICAL_PREFIX_ORDER = ["guides", "conditions", "exercises", "faq", "library", "supplements"];
+
+/**
+ * /blog/{slug} typo prefixes: when the slug is not a published blog post but
+ * exists as a /guides, /conditions, /exercises (or similar) page, 301 to that
+ * canonical URL so Lovable cannot serve the homepage shell.
+ */
+export function wrongPrefixBlogRedirects() {
+  const live = new Set();
+  try {
+    const routes = JSON.parse(read("src/data/prerender-routes.generated.json"));
+    if (Array.isArray(routes)) {
+      for (const path of routes) {
+        if (typeof path === "string") live.add(normalizePath(path));
+      }
+    }
+  } catch {
+    /* prerender list may be absent on first bootstrap */
+  }
+  try {
+    const blogSlugs = JSON.parse(read("src/data/blog-slugs.generated.json"));
+    if (Array.isArray(blogSlugs)) {
+      for (const slug of blogSlugs) {
+        if (typeof slug === "string" && slug.length > 2) live.add(`/blog/${slug}`);
+      }
+    }
+  } catch {
+    /* generated list may be absent on first bootstrap */
+  }
+  const redirectSources = new Set(Object.keys(EXACT_SEO_REDIRECTS).map((path) => normalizePath(path)));
+  const resolveTo = (path) => {
+    const seen = new Set();
+    let current = normalizePath(path);
+    while (EXACT_SEO_REDIRECTS[current] && !seen.has(current)) {
+      seen.add(current);
+      current = normalizePath(EXACT_SEO_REDIRECTS[current]);
+    }
+    return current;
+  };
+  const bySlug = new Map();
+  for (const path of live) {
+    const match = path.match(/^\/(guides|conditions|exercises|faq|library|supplements)\/([^/]+)$/);
+    if (!match) continue;
+    if (redirectSources.has(path)) continue;
+    const rank = CANONICAL_PREFIX_ORDER.indexOf(match[1]);
+    const prev = bySlug.get(match[2]);
+    if (prev == null || rank < prev.rank) bySlug.set(match[2], { to: path, rank });
+  }
+  const pairs = [];
+  for (const [slug, { to }] of bySlug) {
+    const from = `/blog/${slug}`;
+    const dest = resolveTo(to);
+    if (!live.has(from) && from !== dest && !redirectSources.has(from)) pairs.push({ from, to: dest });
+  }
+  return pairs;
+}
+
 /** Finite exact-path redirects. First `from` wins. */
 export function exactRedirects() {
   const pairs = [];
@@ -133,6 +191,8 @@ export function exactRedirects() {
 
   // App.tsx alias that is not in EXACT_SEO_REDIRECTS.
   add("/zakat", "/zakat-appeal");
+
+  for (const { from, to } of wrongPrefixBlogRedirects()) add(from, to);
 
   return pairs;
 }

@@ -23,7 +23,7 @@ export default function PetArticle() {
     <>
       <SeoHead
         title={article.title}
-        description={article.summary.slice(0, 158)}
+        description={fitSeoDescription(article.summary)}
         path={`/pets/${article.slug}`}
       />
 

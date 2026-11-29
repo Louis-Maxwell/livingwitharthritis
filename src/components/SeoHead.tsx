@@ -7,6 +7,17 @@ const SITE_URL = "https://livingwitharthritis.org.uk";
 const SITE_NAME = "Living With Arthritis";
 const DEFAULT_IMAGE = `${SITE_URL}${DEFAULT_OG_PATH}`;
 
+/** Unique share image for condition, guide and exercise routes when one exists. */
+function routeShareImage(path: string): string | undefined {
+  const clean = path.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
+  if (!/^\/(guides|conditions|exercises)(\/|$)/.test(clean) || clean === "/guides" || clean === "/exercises" || clean === "/conditions") {
+    return undefined;
+  }
+  const slug = clean.replace(/^\//, "").replace(/\//g, "-");
+  return `${SITE_URL}/og/${slug}.png`;
+}
+
+
 interface SeoHeadProps {
   /** Page title (will be appended with site name unless includeSiteName=false) */
   title: string;
@@ -35,19 +46,20 @@ export default function SeoHead({
   title,
   description,
   path,
-  image = DEFAULT_IMAGE,
+  image,
   type = "website",
   noindex = false,
   includeSiteName = true,
   keywords,
 }: SeoHeadProps) {
+  const resolvedImage = image || routeShareImage(path) || DEFAULT_IMAGE;
   const fullTitle = enforceTitle(title, { includeSiteName, route: path });
   const safeDescription = enforceDescription(description, path);
   const canonical = `${SITE_URL}${canonicalPath(path)}`;
   // Social crawlers require absolute image URLs.
-  const absoluteImage = /^https?:\/\//i.test(image)
-    ? image
-    : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+  const absoluteImage = /^https?:\/\//i.test(resolvedImage)
+    ? resolvedImage
+    : `${SITE_URL}${resolvedImage.startsWith("/") ? resolvedImage : `/${resolvedImage}`}`;
   const imageAlt = `${title} — ${SITE_NAME}`;
   // Silence unused-var lint when suffix is dropped for over-long titles.
   void SITE_NAME;

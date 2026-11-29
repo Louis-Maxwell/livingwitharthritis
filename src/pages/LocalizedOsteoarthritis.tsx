@@ -19,14 +19,14 @@ export default function LocalizedOsteoarthritis() {
         {/* Machine translation, not reviewed: keep out of search until native review. */}
         <meta name="robots" content="noindex, follow" />
         <title>{oa.title}</title>
-        <meta name="description" content={oa.intro.slice(0, 155)} />
+        <meta name="description" content={fitSeoDescription(oa.intro)} />
         <meta property="og:title" content={oa.title} />
-        <meta property="og:description" content={oa.intro.slice(0, 155)} />
+        <meta property="og:description" content={fitSeoDescription(oa.intro)} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={`https://livingwitharthritis.org.uk${buildLangUrl(lang, "/conditions/osteoarthritis")}`} />
         <meta property="og:locale" content={lang} />
         <meta name="twitter:title" content={oa.title} />
-        <meta name="twitter:description" content={oa.intro.slice(0, 155)} />
+        <meta name="twitter:description" content={fitSeoDescription(oa.intro)} />
         <html lang={lang} />
       </Helmet>
 

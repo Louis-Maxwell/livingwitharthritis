@@ -1,0 +1,57 @@
+{
+  "updated_on": "2026-11-29",
+  "upgraded_slugs": [],
+  "flagged_below_5_citations": [],
+  "image_sources": {
+    "branded_title_cards_existing": 423,
+    "photographic_or_custom_covers": 110,
+    "denylisted_mid_article_images_removed_in_foundations": 78,
+    "denylisted_covers_replaced_in_foundations": [
+      "adult-children-as-caregivers-arthritis",
+      "back-arthritis-exercises-uk",
+      "psoriatic-arthritis-later-life-frailty-uk"
+    ]
+  },
+  "batches": [
+    {
+      "id": 0,
+      "name": "foundations",
+      "status": "in_progress",
+      "guides": [],
+      "notes": "Plan and audit; citation validator; image denylist and graphic mid-image removal; three cover replacements; soft-404 and wrong-prefix redirects; word-boundary meta trim; unique OG images for guides, conditions and exercises."
+    },
+    {
+      "id": 1,
+      "name": "p0-core-guides",
+      "status": "planned",
+      "guides": [
+        "hip-replacement-recovery-week-by-week",
+        "pip-for-arthritis-uk",
+        "best-supplements-arthritis-uk",
+        "pip-for-arthritis-how-to-build-a-strong-application",
+        "hip-replacement-arthritis-uk",
+        "knee-exercises-for-arthritis",
+        "best-plantar-fasciitis-shoes-women-uk",
+        "swimming-exercises-hip-osteoarthritis",
+        "arthritis-flare-up-what-to-do",
+        "managing-arthritis-flare-ups-at-home",
+        "septic-arthritis-hot-swollen-joint-emergency",
+        "giant-cell-arteritis-headache-warning-signs",
+        "signs-rheumatoid-arthritis-early-stages",
+        "how-to-sleep-with-arthritis-uk",
+        "best-sleep-positions-joint-pain",
+        "walking-with-arthritis-start-build-up-keep-going",
+        "arthritis-fatigue-management-uk",
+        "foods-to-avoid-with-arthritis",
+        "knee-replacement-arthritis-uk",
+        "best-walking-shoes-arthritis-uk",
+        "turmeric-for-arthritis",
+        "what-is-arthritis",
+        "hydration-gout-frailty-older-adults-uk",
+        "community-alarm-arthritis-frailty-uk",
+        "bereavement-arthritis-frailty-living-alone-uk"
+      ],
+      "notes": "First content batch: curated P0 traffic, PIP, exercise, symptom, surgery and safety guides."
+    }
+  ]
+}

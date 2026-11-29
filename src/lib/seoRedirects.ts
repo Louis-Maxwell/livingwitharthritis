@@ -7,6 +7,7 @@
  * source of truth when the host honours it.
  */
 import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
+import prerenderRoutes from "@/data/prerender-routes.generated.json";
 import blogSlugsGenerated from "@/data/blog-slugs.generated.json";
 import { ukCities } from "@/data/ukCities";
 import {
@@ -61,6 +62,34 @@ const JOINT_EXERCISE_HUB: Record<string, string> = {
   hand: "/conditions/hand-arthritis",
   back: "/exercises",
 };
+
+const LIVE_PATHS = new Set(
+  (prerenderRoutes as string[])
+    .filter((path): path is string => typeof path === "string")
+    .map((path) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path)),
+);
+
+const CANONICAL_PREFIX_ORDER = [
+  "guides",
+  "conditions",
+  "exercises",
+  "faq",
+  "library",
+  "supplements",
+] as const;
+
+function canonicalPathForKnownSlug(slug: string): string | null {
+  for (const prefix of CANONICAL_PREFIX_ORDER) {
+    const candidate = `/${prefix}/${slug}`;
+    if (!LIVE_PATHS.has(candidate)) continue;
+    if (EXACT_SEO_REDIRECTS[candidate]) {
+      // Never treat a redirect stub as the canonical home.
+      continue;
+    }
+    return candidate;
+  }
+  return null;
+}
 
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/tracker": "/resources/symptom-flare-tracker",
@@ -234,6 +263,10 @@ function resolveOnce(path: string): string | null {
   if (blogMatch) {
     const dest = BLOG_SLUG_REDIRECTS[blogMatch[1]];
     if (dest) return `/blog/${dest}`;
+    if (!PUBLISHED_BLOG_SLUGS.has(blogMatch[1])) {
+      const canonical = canonicalPathForKnownSlug(blogMatch[1]);
+      if (canonical) return canonical;
+    }
   }
 
   const cityCondition = path.match(/^\/arthritis-support\/([^/]+)\/([^/]+)$/);
