@@ -1,0 +1,11 @@
+import { readFileSync } from 'node:fs';
+const pages = JSON.parse(readFileSync('src/data/approvedHubPages.json', 'utf8'));
+const esc = text => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export const APPROVED_HUB_HEADS = Object.fromEntries(Object.entries(pages).map(([route, page]) => [route, {
+  title: `${page.title} | Living With Arthritis`, description: page.description, question: page.title,
+  answer: page.description, about: page.title, breadcrumb: page.title,
+  summaryReviewNote: page.note, updatedAt: '2026-11-29', faqs: page.faqs,
+  bodyHtml: page.sections.map((s,i) => `<section aria-labelledby="hub-section-${i}"><h2 id="hub-section-${i}">${esc(s.heading)}</h2>${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}${s.sources.length ? `<p>Sources</p><ul>${s.sources.map(x => `<li><a href="${esc(x.url)}">${esc(x.name)}</a></li>`).join('')}</ul>` : ''}</section>`).join(''),
+  sources: [...new Map(page.sections.flatMap(s => s.sources).map(s => [s.url,s])).values()],
+  relatedLinks: Object.entries(pages).filter(([r]) => r !== route).map(([href,p]) => ({href,label:p.title})),
+}]));
