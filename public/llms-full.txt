@@ -133,7 +133,7 @@ NICE guideline NG226 recommends therapeutic exercise tailored to you, such as lo
 > - Stop that session if pain is sharp or catching, the knee locks or gives way, or new swelling lasts overnight.
 > - Get urgent help for a hot, red, swollen knee with fever, or a painful, swollen calf.
 
-Sources: [NHS: Osteoarthritis](https://www.nhs.uk/conditions/osteoarthritis/); [NICE NG226: Osteoarthritis in over 16s](https://www.nice.org.uk/guidance/ng226)
+Sources: [NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)](https://www.nice.org.uk/guidance/ng226); [Arthritis UK: Exercise and arthritis](https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/); [GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report](https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report); [NHS: Osteoarthritis](https://www.nhs.uk/conditions/osteoarthritis/); [NHS: Osteoarthritis treatment](https://www.nhs.uk/conditions/osteoarthritis/treatment/); [NHS: Knee pain](https://www.nhs.uk/symptoms/knee-pain/)
 
 ### What to do in an arthritis flare-up
 Canonical: https://livingwitharthritis.org.uk/arthritis-flare-ups
@@ -159,7 +159,7 @@ You can claim Personal Independence Payment (PIP) for arthritis if it affects yo
 > - PIP is not means-tested and you can claim while working.
 > - Return the PIP2 form within 1 month; challenge a decision with mandatory reconsideration within 1 month, then a tribunal appeal.
 
-Sources: [GOV.UK: Personal Independence Payment (PIP)](https://www.gov.uk/pip); [GOV.UK: How to claim PIP](https://www.gov.uk/pip/how-to-claim); [Department for Work and Pensions: PIP assessment guide part 1: the assessment process](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process); [Department for Work and Pensions: PIP assessment guide part 2: the assessment criteria](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria); [GOV.UK: Challenge a benefit decision (mandatory reconsideration)](https://www.gov.uk/mandatory-reconsideration); [GOV.UK: Appeal a benefit decision](https://www.gov.uk/appeal-benefit-decision); [Citizens Advice: Check how to fill in your PIP claim form](https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/); [Citizens Advice: Getting evidence to support your PIP claim](https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/)
+Sources: [GOV.UK: Personal Independence Payment (PIP)](https://www.gov.uk/pip); [GOV.UK: PIP eligibility](https://www.gov.uk/pip/eligibility); [GOV.UK: How to claim PIP](https://www.gov.uk/pip/how-to-claim); [Department for Work and Pensions: Benefit and pension rates 2026 to 2027](https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027); [Department for Work and Pensions: PIP assessment guide part 1: the assessment process](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process); [Department for Work and Pensions: PIP assessment guide part 2: the assessment criteria](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria); [GOV.UK: Challenge a benefit decision (mandatory reconsideration)](https://www.gov.uk/mandatory-reconsideration); [GOV.UK: Appeal a benefit decision](https://www.gov.uk/appeal-benefit-decision)
 
 ## Living With Arthritis | Evidence-Based Health Guides
 URL: https://livingwitharthritis.org.uk/
@@ -493,9 +493,12 @@ Q: When is a hip replacement needed?
 A: Hip replacement is usually considered when pain disturbs sleep, severely limits walking or daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months. UK outcomes are excellent — over 95% of hip replacements still function well at 10 years.
 Q: Does losing weight help hip arthritis?
 A: Yes. The hip carries roughly three times body weight when walking and up to five times when climbing stairs, so even small weight loss meaningfully reduces joint load and pain.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Arthritis UK: Osteoarthritis information — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/
+Reference: NICE CKS: Osteoarthritis — https://cks.nice.org.uk/topics/osteoarthritis/
 
 ## Juvenile Arthritis (JIA) in Children | UK Guide
 URL: https://livingwitharthritis.org.uk/conditions/juvenile-arthritis
@@ -527,8 +530,12 @@ Q: What's the best exercise for knee arthritis?
 A: Quadriceps strengthening (straight-leg raises, wall sits) plus low-impact aerobic (cycling, swimming). 3-5 sessions a week for 8+ weeks shows meaningful pain reduction.
 Q: Should I use a walking stick?
 A: Use it in the opposite hand to the painful knee — this reduces load by up to 25%.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
+Reference: Arthritis UK: Osteoarthritis information — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/
+Reference: NICE CKS: Osteoarthritis — https://cks.nice.org.uk/topics/osteoarthritis/
 Reference: NICE NG226: exercise and weight management — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 
 ## Lupus (SLE): Symptoms & Treatment | UK Guide
@@ -629,8 +636,12 @@ Q: Can rheumatoid arthritis be cured?
 A: There is currently no cure. NICE NG100 sets treatment to aim for remission or low disease activity, and starting a DMARD early gives the best chance of reaching that target.
 Q: Does diet affect rheumatoid arthritis?
 A: NICE NG100 says there is no strong evidence that diet changes will improve RA, but you could follow the principles of a Mediterranean diet: more bread, fruit, vegetables and fish, less meat, and plant oils instead of butter and cheese.
+Reference: NICE: Rheumatoid arthritis in adults: management (NG100) — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: Arthritis UK: Rheumatoid arthritis information — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
+Reference: NICE CKS: Rheumatoid arthritis — https://cks.nice.org.uk/topics/rheumatoid-arthritis/
 
 ## Shoulder Arthritis UK | Symptoms & Exercises
 URL: https://livingwitharthritis.org.uk/conditions/shoulder-arthritis
@@ -1167,7 +1178,7 @@ A: PIP2 is the "How your disability affects you" form. DWP sends it after you st
 Q: How many points do I need for PIP?
 A: Daily living and mobility are scored separately. In each part, 8 to 11 points gives the standard rate and 12 or more gives the enhanced rate, according to the DWP PIP assessment guide.
 Q: How much PIP could I get in 2026/27?
-A: The daily living part is £76.70 a week (standard) or £114.60 (enhanced). The mobility part is £30.30 (standard) or £80 (enhanced). These figures were checked on GOV.UK on 11 November 2026.
+A: The daily living part is £76.70 a week (standard) or £114.60 (enhanced). The mobility part is £30.30 (standard) or £80 (enhanced). Check the linked GOV.UK sources for current figures.
 Q: Will I need a PIP assessment?
 A: Not always. GOV.UK says you might be invited to an assessment if DWP needs more information. It can be at an assessment centre, at home, by phone or by video call, usually takes about 1 hour, and you can bring someone with you.
 Q: Can I work and claim PIP?
@@ -1193,13 +1204,13 @@ A: It can. For example, Carer's Allowance can affect the benefits of the person 
 Q: Where can I get free help with forms?
 A: Citizens Advice, local welfare rights services, Turn2us, Scope and Disability Rights UK provide free information. You should not need to pay for help with benefit forms.
 Reference: GOV.UK: Personal Independence Payment (PIP) — https://www.gov.uk/pip
+Reference: GOV.UK: PIP eligibility — https://www.gov.uk/pip/eligibility
 Reference: GOV.UK: How to claim PIP — https://www.gov.uk/pip/how-to-claim
+Reference: Department for Work and Pensions: Benefit and pension rates 2026 to 2027 — https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027
 Reference: Department for Work and Pensions: PIP assessment guide part 1: the assessment process — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process
 Reference: Department for Work and Pensions: PIP assessment guide part 2: the assessment criteria — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria
 Reference: GOV.UK: Challenge a benefit decision (mandatory reconsideration) — https://www.gov.uk/mandatory-reconsideration
 Reference: GOV.UK: Appeal a benefit decision — https://www.gov.uk/appeal-benefit-decision
-Reference: Citizens Advice: Check how to fill in your PIP claim form — https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/
-Reference: Citizens Advice: Getting evidence to support your PIP claim — https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/
 
 ## Blue Badge vs Disability Parking Concessions
 URL: https://livingwitharthritis.org.uk/guides/blue-badge-vs-disability-parking
@@ -1270,8 +1281,12 @@ Last updated: 2026-07-01
 Clinical review: check the status displayed on the source page.
 Q: Can exercise make osteoarthritis worse?
 A: Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: Exercise and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
 
 ## Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
@@ -1471,8 +1486,12 @@ Last updated: 2026-07-01
 Clinical review: check the status displayed on the source page.
 Q: What are the best hip exercises for osteoarthritis?
 A: Evidence-based hip OA exercises include glute bridges, clamshells, standing hip abduction, wall squats and stationary cycling. Aim for 3 sessions per week of 30 minutes; expect meaningful pain reduction after 8-12 weeks. NICE guideline NG226 recommends supervised programmes.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: Exercise and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
 ## Knee Exercises for Osteoarthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
@@ -1492,8 +1511,12 @@ Q: Does walking help knee osteoarthritis?
 A: Yes, for most people. Regular walking is a good way to build general fitness, which NICE recommends alongside strengthening for osteoarthritis. Start with short walks on flat ground at a comfortable pace, wear supportive shoes, and add a few minutes each week. Cycling and swimming are good alternatives if walking is painful.
 Q: Should I use a knee brace or support for exercise?
 A: Braces and insoles are not needed by everyone with osteoarthritis, but they can help some people, particularly if the knee feels unstable. A physiotherapist can advise whether a support is likely to help you. A brace should not replace strengthening exercises.
+Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: Exercise and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
 
 ## Magnesium vs Vitamin D for Arthritis
 URL: https://livingwitharthritis.org.uk/guides/magnesium-vs-vitamin-d
