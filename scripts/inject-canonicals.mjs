@@ -225,6 +225,7 @@ const AI_DATA = mergeHeadLayers(
   authorHeadData(),
   readJson(resolve("scripts/route-head-curated.json")),
   readJson(AI_DATA_PATH),
+  readJson(resolve("scripts/transparency-head-overrides.json")),
   PAGE_AEO_LAYER,
   EXERCISE_ANSWER_LAYER,
   CONDITION_ANSWER_LAYER,
@@ -388,6 +389,7 @@ const RENDERED_BODIES = {
   ...(existsSync(resolve('scripts/data/rendered-bodies.overrides.json'))
     ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.overrides.json'), 'utf8')) : {}),
   ...JSON.parse(readFileSync(resolve('scripts/data/priority-rendered-bodies.json'), 'utf8')),
+  ...readJson(resolve("scripts/data/transparency-rendered-bodies.json")),
 };
 // These independently rewritten articles must use their current authored bodies,
 // never the longer historical rendered snapshot.
