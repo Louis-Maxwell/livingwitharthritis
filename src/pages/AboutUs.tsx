@@ -395,7 +395,7 @@ const AboutUs = () => {
         <section aria-labelledby="free-paid-heading" className="container mx-auto max-w-3xl px-4 mb-10">
           <div className="rounded-xl border border-border/40 bg-card p-5 md:p-6">
             <h2 id="free-paid-heading" className="text-xl font-bold text-foreground mb-3">Free information, paid products and donations</h2>
-            <p className="text-sm text-foreground leading-relaxed">Reading our guides and using our downloadable tools does not require a payment or donation. Products linked from our <a href="https://shop.brandangels.co.uk/living-with-arthritis" className="underline">Brand Angels shop</a> are paid purchases. Check the seller's price, delivery and returns terms before buying. Donations are optional.</p>
+            <p className="text-sm text-foreground leading-relaxed">Reading our guides and using our downloadable tools does not require a payment or donation. Products linked from our <a href="https://shop.brandangels.co.uk/living-with-arthritis" className="underline">Brand Angels shop</a> are paid purchases. Check the seller's price, delivery and returns terms before buying. Donations are optional. Gift Aid is not currently offered through this website.</p>
             <p className="text-sm text-foreground leading-relaxed mt-3">Our website provides general educational information, not a diagnosis or a personal treatment plan. For details of support and any service arrangements, see our <Link to="/helpline" className="underline">helpline page</Link> or <Link to="/contact" className="underline">contact us</Link>.</p>
           </div>
         </section>
