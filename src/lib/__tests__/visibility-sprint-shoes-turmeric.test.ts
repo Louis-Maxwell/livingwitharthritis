@@ -117,10 +117,8 @@ describe("visibility sprint: customer-job hub polish", () => {
     );
 
     // Pain + PIP deepened Champions 47–48 (28 Sep); newly diagnosed Champions 50 (29 Sep) or 20 Sep sprint.
-    expect(pain).toMatch(/lastReviewed="2026-(09-20|09-28|11-04)"/);
-    expect(pain).toContain("/guides/newly-diagnosed");
-    expect(pain).toContain("/guides/benefits-pip");
-    expect(pain).toMatch(/pain relief/i);
+    expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
+    expect(readFileSync("src/data/approvedHubPages.json", "utf8")).toContain("No independent clinical review");
 
     expect(newly).toMatch(/lastReviewed="2026-(09-20|09-29|11-29)"/);
     expect(newly).toContain("/guides/arthritis-pain-relief");

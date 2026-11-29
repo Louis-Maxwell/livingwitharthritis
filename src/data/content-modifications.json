@@ -142,5 +142,21 @@
   "/blog/turmeric-and-methotrexate-interaction": {
     "modified": "2026-11-17",
     "change": "Source-checked medicines/supplement revision: uncertain interaction evidence, renal methotrexate clearance, practical product checks and urgent advice; no inherited clinical-review attestation."
+  },
+  "/exercises": {
+    "modified": "2026-11-29",
+    "change": "Approved question-led hub replacement; no independent clinical review claimed."
+  },
+  "/living-with-arthritis": {
+    "modified": "2026-11-29",
+    "change": "Approved question-led hub replacement; no independent clinical review claimed."
+  },
+  "/guides/arthritis-pain-relief": {
+    "modified": "2026-11-29",
+    "change": "Approved question-led hub replacement; no independent clinical review claimed."
+  },
+  "/guides/free-arthritis-advice-websites-compared": {
+    "modified": "2026-11-29",
+    "change": "Approved question-led hub replacement; no independent clinical review claimed."
   }
 }

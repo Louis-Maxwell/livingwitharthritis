@@ -1,0 +1,551 @@
+{
+  "/exercises": {
+    "title": "Exercise and gentle movement",
+    "description": "Find a starting point for movement that suits your joints, your health and how you feel. You do not need to follow the same routine as someone else.",
+    "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
+    "sections": [
+      {
+        "heading": "When self-care is not enough",
+        "paragraphs": [
+          "Seek urgent medical advice if joint pain comes with hot, swollen skin, or you feel unwell, feverish or shivery. In England, contact your GP urgently or NHS 111. In Scotland, contact your GP during opening hours or NHS 24 on 111 for urgent care. In Wales, NHS 111 Wales provides urgent advice. In Northern Ireland, contact your GP, or GP out-of-hours when the practice is closed.",
+          "Go to A&E or call 999 for very bad joint pain after an injury, inability to walk or bear weight, a joint out of place, or tingling or loss of feeling around a joint after injury.",
+          "Arrange a GP appointment if pain affects sleep or everyday activities, is worsening or keeps returning, or has not improved after two weeks of home care.",
+          "Emergency routing above follows NHS joint-pain guidance. In Northern Ireland, use the local Phone First service, where available in your Trust area, for urgent or emergency care that is not immediately life-threatening; call 999 for a life-threatening emergency."
+        ],
+        "sources": [
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "Scotland urgent care",
+            "url": "https://www.nhsinform.scot/campaigns/right-care-right-place/"
+          },
+          {
+            "name": "NHS 111 Wales",
+            "url": "https://www.111.wales.nhs.uk/Calling111.aspx"
+          },
+          {
+            "name": "Northern Ireland GP out-of-hours",
+            "url": "https://www.nidirect.gov.uk/articles/gp-out-hours-service"
+          },
+          {
+            "name": "Northern Ireland urgent care",
+            "url": "https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services"
+          }
+        ]
+      },
+      {
+        "heading": "Where should I start if I am new to exercise?",
+        "paragraphs": [
+          "Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "Can chair exercises be a useful starting point?",
+        "paragraphs": [
+          "Seated movement can be an option if standing is difficult. Use a solid, stable chair without wheels, with your feet supported on the floor. The NHS sitting-exercise guide shows individual movements and how to set up. Check with a healthcare professional if you are unsure whether they suit you, particularly after an operation or if your health has changed."
+        ],
+        "sources": [
+          {
+            "name": "NHS: sitting exercises",
+            "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"
+          }
+        ]
+      },
+      {
+        "heading": "What if exercise makes my pain worse?",
+        "paragraphs": [
+          "Some extra discomfort can happen when you first start exercise for osteoarthritis. That does not mean every painful movement is suitable. Do less or change the activity if symptoms are difficult to manage, and ask your physiotherapist or healthcare team for a tailored plan. With rheumatoid arthritis, stop and rest if activity causes severe pain or makes a joint warm and swollen. Do not use a single pain-score cut-off as permission to keep going."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "Should I exercise during a flare?",
+        "paragraphs": [
+          "Follow the flare plan agreed with your healthcare team. You may need more rest and less demanding activity, while keeping some gentle movement if you can. Do not push through severe pain or assume a new hot, swollen joint is your usual flare. Get medical advice for symptoms that are new, unusual or not settling."
+        ],
+        "sources": [
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          },
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "Kingston and Richmond NHS: managing an RA flare",
+            "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management"
+          }
+        ]
+      },
+      {
+        "heading": "Can I trust online advice about arthritis exercises?",
+        "paragraphs": [
+          "Use online exercise advice as a starting point, not a personal prescription: look for named sources, a clear review process and advice about when to stop or get help. Check that it applies to your type of arthritis, and ask a physiotherapist if you are unsure. Living With Arthritis explains its sources, but this page has not had independent clinical review."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          },
+          {
+            "name": "NHS: sitting exercises",
+            "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where should I start if I am new to exercise?",
+        "a": "Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you."
+      },
+      {
+        "q": "Can chair exercises be a useful starting point?",
+        "a": "Seated movement can be an option if standing is difficult. Use a solid, stable chair without wheels, with your feet supported on the floor. The NHS sitting-exercise guide shows individual movements and how to set up. Check with a healthcare professional if you are unsure whether they suit you, particularly after an operation or if your health has changed."
+      },
+      {
+        "q": "What if exercise makes my pain worse?",
+        "a": "Some extra discomfort can happen when you first start exercise for osteoarthritis. That does not mean every painful movement is suitable. Do less or change the activity if symptoms are difficult to manage, and ask your physiotherapist or healthcare team for a tailored plan. With rheumatoid arthritis, stop and rest if activity causes severe pain or makes a joint warm and swollen. Do not use a single pain-score cut-off as permission to keep going."
+      },
+      {
+        "q": "Should I exercise during a flare?",
+        "a": "Follow the flare plan agreed with your healthcare team. You may need more rest and less demanding activity, while keeping some gentle movement if you can. Do not push through severe pain or assume a new hot, swollen joint is your usual flare. Get medical advice for symptoms that are new, unusual or not settling."
+      },
+      {
+        "q": "Can I trust online advice about arthritis exercises?",
+        "a": "Use online exercise advice as a starting point, not a personal prescription: look for named sources, a clear review process and advice about when to stop or get help. Check that it applies to your type of arthritis, and ask a physiotherapist if you are unsure. Living With Arthritis explains its sources, but this page has not had independent clinical review."
+      }
+    ]
+  },
+  "/living-with-arthritis": {
+    "title": "Daily living support",
+    "description": "Practical ways to make daily tasks more manageable, with support for pacing, fatigue, sleep, equipment and work.",
+    "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
+    "sections": [
+      {
+        "heading": "When self-care is not enough",
+        "paragraphs": [
+          "Seek urgent medical advice if joint pain comes with hot, swollen skin, or you feel unwell, feverish or shivery. In England, contact your GP urgently or NHS 111. In Scotland, contact your GP during opening hours or NHS 24 on 111 for urgent care. In Wales, NHS 111 Wales provides urgent advice. In Northern Ireland, contact your GP, or GP out-of-hours when the practice is closed.",
+          "Go to A&E or call 999 for very bad joint pain after an injury, inability to walk or bear weight, a joint out of place, or tingling or loss of feeling around a joint after injury.",
+          "Arrange a GP appointment if pain affects sleep or everyday activities, is worsening or keeps returning, or has not improved after two weeks of home care.",
+          "Emergency routing above follows NHS joint-pain guidance. In Northern Ireland, use the local Phone First service, where available in your Trust area, for urgent or emergency care that is not immediately life-threatening; call 999 for a life-threatening emergency."
+        ],
+        "sources": [
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "Scotland urgent care",
+            "url": "https://www.nhsinform.scot/campaigns/right-care-right-place/"
+          },
+          {
+            "name": "NHS 111 Wales",
+            "url": "https://www.111.wales.nhs.uk/Calling111.aspx"
+          },
+          {
+            "name": "Northern Ireland GP out-of-hours",
+            "url": "https://www.nidirect.gov.uk/articles/gp-out-hours-service"
+          },
+          {
+            "name": "Northern Ireland urgent care",
+            "url": "https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services"
+          }
+        ]
+      },
+      {
+        "heading": "How can I pace everyday tasks?",
+        "paragraphs": [
+          "Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy."
+        ],
+        "sources": [
+          {
+            "name": "NHS Bristol rheumatology: fatigue",
+            "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/"
+          }
+        ]
+      },
+      {
+        "heading": "What can help when fatigue changes my plans?",
+        "paragraphs": [
+          "Arthritis fatigue can feel different from ordinary tiredness and may not improve with rest alone. Adjust your plans to the energy you have rather than trying to catch up on everything at once. Tell your healthcare team if fatigue is worsening or limiting daily life, so they can consider what may be contributing to it."
+        ],
+        "sources": [
+          {
+            "name": "NHS Bristol rheumatology: fatigue",
+            "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "Would an aid or change at home help?",
+        "paragraphs": [
+          "Aids such as tap turners, or changes to how you carry out a task, may make daily activities easier. An occupational therapist can assess the activities you find difficult at home or work. Ask your GP or healthcare team about local occupational therapy or physiotherapy support before buying equipment that needs fitting or assessment."
+        ],
+        "sources": [
+          {
+            "name": "NHS: osteoarthritis treatment and support",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+          }
+        ]
+      },
+      {
+        "heading": "What if pain keeps waking me?",
+        "paragraphs": [
+          "Pain can disturb sleep. A regular bedtime and waking time, a comfortable sleeping space and avoiding caffeine near bedtime may help with sleep habits. If joint pain is affecting your sleep, arrange a GP review rather than relying only on sleep tips. Ask about pain and medicine timing rather than changing doses yourself."
+        ],
+        "sources": [
+          {
+            "name": "NHS Bristol rheumatology: fatigue",
+            "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/"
+          },
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "How can I make work more manageable?",
+        "paragraphs": [
+          "Start with the tasks that are difficult: gripping, sitting, standing, lifting or travelling. Discuss whether a different way of doing a task, equipment or planned breaks would help. An occupational therapist can advise on activities at work. For workplace rights or benefits, use a dedicated guide for your nation."
+        ],
+        "sources": [
+          {
+            "name": "NHS: osteoarthritis treatment and support",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+          },
+          {
+            "name": "NHS Bristol rheumatology: fatigue",
+            "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can I pace everyday tasks?",
+        "a": "Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy."
+      },
+      {
+        "q": "What can help when fatigue changes my plans?",
+        "a": "Arthritis fatigue can feel different from ordinary tiredness and may not improve with rest alone. Adjust your plans to the energy you have rather than trying to catch up on everything at once. Tell your healthcare team if fatigue is worsening or limiting daily life, so they can consider what may be contributing to it."
+      },
+      {
+        "q": "Would an aid or change at home help?",
+        "a": "Aids such as tap turners, or changes to how you carry out a task, may make daily activities easier. An occupational therapist can assess the activities you find difficult at home or work. Ask your GP or healthcare team about local occupational therapy or physiotherapy support before buying equipment that needs fitting or assessment."
+      },
+      {
+        "q": "What if pain keeps waking me?",
+        "a": "Pain can disturb sleep. A regular bedtime and waking time, a comfortable sleeping space and avoiding caffeine near bedtime may help with sleep habits. If joint pain is affecting your sleep, arrange a GP review rather than relying only on sleep tips. Ask about pain and medicine timing rather than changing doses yourself."
+      },
+      {
+        "q": "How can I make work more manageable?",
+        "a": "Start with the tasks that are difficult: gripping, sitting, standing, lifting or travelling. Discuss whether a different way of doing a task, equipment or planned breaks would help. An occupational therapist can advise on activities at work. For workplace rights or benefits, use a dedicated guide for your nation."
+      }
+    ]
+  },
+  "/guides/arthritis-pain-relief": {
+    "title": "Pain management",
+    "description": "Understand your options for symptom relief, plan for flares and know when pain needs medical attention. The right plan depends on your type of arthritis and other health conditions.",
+    "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
+    "sections": [
+      {
+        "heading": "When self-care is not enough",
+        "paragraphs": [
+          "Seek urgent medical advice if joint pain comes with hot, swollen skin, or you feel unwell, feverish or shivery. In England, contact your GP urgently or NHS 111. In Scotland, contact your GP during opening hours or NHS 24 on 111 for urgent care. In Wales, NHS 111 Wales provides urgent advice. In Northern Ireland, contact your GP, or GP out-of-hours when the practice is closed.",
+          "Go to A&E or call 999 for very bad joint pain after an injury, inability to walk or bear weight, a joint out of place, or tingling or loss of feeling around a joint after injury.",
+          "Arrange a GP appointment if pain affects sleep or everyday activities, is worsening or keeps returning, or has not improved after two weeks of home care.",
+          "Emergency routing above follows NHS joint-pain guidance. In Northern Ireland, use the local Phone First service, where available in your Trust area, for urgent or emergency care that is not immediately life-threatening; call 999 for a life-threatening emergency."
+        ],
+        "sources": [
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "Scotland urgent care",
+            "url": "https://www.nhsinform.scot/campaigns/right-care-right-place/"
+          },
+          {
+            "name": "NHS 111 Wales",
+            "url": "https://www.111.wales.nhs.uk/Calling111.aspx"
+          },
+          {
+            "name": "Northern Ireland GP out-of-hours",
+            "url": "https://www.nidirect.gov.uk/articles/gp-out-hours-service"
+          },
+          {
+            "name": "Northern Ireland urgent care",
+            "url": "https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services"
+          }
+        ]
+      },
+      {
+        "heading": "What should I do when pain flares?",
+        "paragraphs": [
+          "First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis."
+        ],
+        "sources": [
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          },
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "Kingston and Richmond NHS: managing an RA flare",
+            "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management"
+          }
+        ]
+      },
+      {
+        "heading": "Can heat or cold help?",
+        "paragraphs": [
+          "Heat or cold may ease symptoms for some people. Protect your skin with a towel between it and the pack, and follow the product instructions and your healthcare team’s advice. Do not put heat or cold on psoriasis patches. Cold therapy may be unsuitable if you have Raynaud’s. Do not delay medical help for a newly hot, swollen joint by treating it only with a pack."
+        ],
+        "sources": [
+          {
+            "name": "NHS: osteoarthritis treatment and support",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+          },
+          {
+            "name": "Kingston and Richmond NHS: managing an RA flare",
+            "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management"
+          },
+          {
+            "name": "Wye Valley NHS: managing a flare",
+            "url": "https://www.wyevalley.nhs.uk/visitors-and-patients/county-hospital-acute/a-z-departments/rheumatology/managing-a-flare-up.aspx"
+          },
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          }
+        ]
+      },
+      {
+        "heading": "Which medicines are used for osteoarthritis?",
+        "paragraphs": [
+          "For knee osteoarthritis, NICE recommends a topical anti-inflammatory medicine (an NSAID gel). It may also be considered for other joints. If it is unsuitable or does not help, a clinician may consider an oral NSAID after checking risks, other medicines and health conditions, with stomach protection. Medicines should support other treatment, including suitable exercise, at the lowest effective dose for the shortest time."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          }
+        ]
+      },
+      {
+        "heading": "What about paracetamol, opioids or supplements?",
+        "paragraphs": [
+          "NICE does not recommend routine paracetamol or weak opioids for osteoarthritis, except infrequent short-term use when other drug treatments are unsuitable or ineffective. It advises against strong opioids and glucosamine for osteoarthritis. This does not mean you should suddenly stop a prescribed medicine: ask your prescriber or pharmacist for a review."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "Is the advice the same for rheumatoid arthritis?",
+        "paragraphs": [
+          "No. Rheumatoid arthritis needs treatment to control the disease as well as help with symptoms. Keep taking prescribed treatment as instructed, even when you feel better, unless your healthcare team tells you otherwise. Check with them before adding over-the-counter painkillers or supplements because these can interfere with your medicines."
+        ],
+        "sources": [
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          },
+          {
+            "name": "NICE: rheumatoid arthritis information for the public",
+            "url": "https://www.nice.org.uk/guidance/ng100/informationforpublic"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What should I do when pain flares?",
+        "a": "First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis."
+      },
+      {
+        "q": "Can heat or cold help?",
+        "a": "Heat or cold may ease symptoms for some people. Protect your skin with a towel between it and the pack, and follow the product instructions and your healthcare team’s advice. Do not put heat or cold on psoriasis patches. Cold therapy may be unsuitable if you have Raynaud’s. Do not delay medical help for a newly hot, swollen joint by treating it only with a pack."
+      },
+      {
+        "q": "Which medicines are used for osteoarthritis?",
+        "a": "For knee osteoarthritis, NICE recommends a topical anti-inflammatory medicine (an NSAID gel). It may also be considered for other joints. If it is unsuitable or does not help, a clinician may consider an oral NSAID after checking risks, other medicines and health conditions, with stomach protection. Medicines should support other treatment, including suitable exercise, at the lowest effective dose for the shortest time."
+      },
+      {
+        "q": "What about paracetamol, opioids or supplements?",
+        "a": "NICE does not recommend routine paracetamol or weak opioids for osteoarthritis, except infrequent short-term use when other drug treatments are unsuitable or ineffective. It advises against strong opioids and glucosamine for osteoarthritis. This does not mean you should suddenly stop a prescribed medicine: ask your prescriber or pharmacist for a review."
+      },
+      {
+        "q": "Is the advice the same for rheumatoid arthritis?",
+        "a": "No. Rheumatoid arthritis needs treatment to control the disease as well as help with symptoms. Keep taking prescribed treatment as instructed, even when you feel better, unless your healthcare team tells you otherwise. Check with them before adding over-the-counter painkillers or supplements because these can interfere with your medicines."
+      }
+    ]
+  },
+  "/guides/free-arthritis-advice-websites-compared": {
+    "title": "Free arthritis advice websites compared",
+    "description": "Different websites answer different questions. Use this guide to choose a starting point, not to decide which organisation is best. The public pages linked here are free to read; some organisations also offer membership services.",
+    "note": "Written for Living With Arthritis. This is its own comparison, not an independent assessment, and no endorsement by another organisation is implied. Pages checked 29 November 2026. Service details can change. No ranking, sponsorship claim or promise about response times is made.",
+    "sections": [
+      {
+        "heading": "NHS",
+        "paragraphs": [
+          "A starting point for symptoms, treatment overviews and when to seek medical help.",
+          "General information is not a diagnosis. NHS.uk guidance and service routes may refer to England; check the health service for your nation."
+        ],
+        "sources": [
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "NHS: osteoarthritis treatment and support",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          }
+        ]
+      },
+      {
+        "heading": "NICE public summaries",
+        "paragraphs": [
+          "Plain-language explanations of recommended care, including osteoarthritis and rheumatoid arthritis.",
+          "A care-guideline summary, not an urgent advice service or a personal prescription. Check the condition and jurisdiction covered."
+        ],
+        "sources": [
+          {
+            "name": "NICE: osteoarthritis information for the public",
+            "url": "https://www.nice.org.uk/guidance/ng226/informationforpublic"
+          },
+          {
+            "name": "NICE: rheumatoid arthritis information for the public",
+            "url": "https://www.nice.org.uk/guidance/ng100/informationforpublic"
+          }
+        ]
+      },
+      {
+        "heading": "Arthritis UK, formerly Versus Arthritis",
+        "paragraphs": [
+          "Information about arthritis and treatments, free booklets, community support and a UK freephone helpline.",
+          "Versus Arthritis is the former name of the same organisation, not a separate website provider to rank. Helpline advisers are not medically trained and cannot give individual medical advice."
+        ],
+        "sources": [
+          {
+            "name": "Arthritis UK: helpline",
+            "url": "https://www.arthritis-uk.org/information-and-support/support-and-resources/arthritis-uk-helpline/"
+          },
+          {
+            "name": "Arthritis UK: former name explained",
+            "url": "https://www.arthritis-uk.org/news/2025/october/a-new-era-as-versus-arthritis-becomes-arthritis-uk/"
+          }
+        ]
+      },
+      {
+        "heading": "Arthritis Action",
+        "paragraphs": [
+          "Practical self-management information covering areas such as activity, food, pain and work.",
+          "Public website information can be read without joining, but one-to-one nutrition consultations and its personalised pathway are membership benefits. Do not assume every service is free."
+        ],
+        "sources": [
+          {
+            "name": "Arthritis Action: information and support",
+            "url": "https://www.arthritisaction.org.uk/"
+          },
+          {
+            "name": "Arthritis Action: membership benefits",
+            "url": "https://www.arthritisaction.org.uk/benefits-of-membership/"
+          }
+        ]
+      },
+      {
+        "heading": "National Rheumatoid Arthritis Society (NRAS)",
+        "paragraphs": [
+          "Support focused on rheumatoid arthritis, with a freephone helpline also welcoming people affected by juvenile idiopathic arthritis.",
+          "You do not need membership to call. Helpline staff are not medically trained and cannot choose treatment for you. It is not a general osteoarthritis service."
+        ],
+        "sources": [
+          {
+            "name": "NRAS: helpline and eligibility",
+            "url": "https://nras.org.uk/helpline/"
+          }
+        ]
+      },
+      {
+        "heading": "Living With Arthritis",
+        "paragraphs": [
+          "UK-focused guides on living with arthritis, exercise, everyday tasks and pain.",
+          "This comparison is published by Living With Arthritis, so it is not an independent rating. Information supports, rather than replaces, professional care. The Exercise, Daily Living and Pain pages have not had independent clinical review."
+        ],
+        "sources": []
+      },
+      {
+        "heading": "How to use online information",
+        "paragraphs": [
+          "Match the advice to your diagnosis, check the sources and review process, and be wary of guarantees or products presented as cures. Ask your pharmacist, GP or specialist team before changing treatment. For urgent symptoms, use medical services rather than waiting for a charity or website reply."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+          },
+          {
+            "name": "NHS: joint pain and when to get help",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          }
+        ]
+      }
+    ],
+    "faqs": []
+  }
+}

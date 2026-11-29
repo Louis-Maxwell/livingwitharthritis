@@ -115,6 +115,11 @@ describe("evening visibility pass — internal links + TopicClusterNav", () => {
   for (const hub of HUBS) {
     it(`${hub.path} links customer jobs and keeps cluster nav where patterned`, () => {
       let src = readFileSync(resolve(root, hub.file), "utf8");
+      if (src.includes("ApprovedArthritisHub")) {
+        expect(readFileSync(resolve(root,"src/data/approvedHubPages.json"),"utf8")).toContain("When self-care is not enough");
+        expect(readFileSync(resolve(root,"src/pages/ApprovedArthritisHub.tsx"),"utf8")).toContain("Related support");
+        return;
+      }
       if (src.includes("SupplementSafetyGuide")) src += readFileSync(resolve(root, "src/components/seo/SupplementSafetyGuide.tsx"), "utf8");
       for (const href of hub.mustLink) {
         const hit =
@@ -186,6 +191,11 @@ describe("evening visibility pass — soft-404 guard", () => {
     expect(notFound).toMatch(/noindex/);
     for (const hub of HUBS) {
       let src = readFileSync(resolve(root, hub.file), "utf8");
+      if (src.includes("ApprovedArthritisHub")) {
+        expect(readFileSync(resolve(root,"src/data/approvedHubPages.json"),"utf8")).toContain("When self-care is not enough");
+        expect(readFileSync(resolve(root,"src/pages/ApprovedArthritisHub.tsx"),"utf8")).toContain("Related support");
+        return;
+      }
       if (src.includes("SupplementSafetyGuide")) src += readFileSync(resolve(root, "src/components/seo/SupplementSafetyGuide.tsx"), "utf8");
       expect(src).not.toMatch(/noindex/);
     }

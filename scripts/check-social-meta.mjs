@@ -32,6 +32,7 @@ for (const file of walk(ROOT)) {
       !/<(?:main|article|h[1-6])\b/.test(src)) continue;
   if (
     src.includes("SeoHead") ||
+    (src.includes('from "@/pages/ApprovedArthritisHub"') && readFileSync("src/pages/ApprovedArthritisHub.tsx", "utf8").includes("<SeoHead")) ||
     // Supplement detail wrappers delegate their metadata to this shared page.
     (src.includes('from "@/components/seo/SupplementSafetyGuide"') &&
       readFileSync("src/components/seo/SupplementSafetyGuide.tsx", "utf8").includes('property="og:title"')) ||

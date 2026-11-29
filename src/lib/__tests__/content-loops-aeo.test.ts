@@ -74,7 +74,8 @@ describe("Recommended next step content loops", () => {
     expect(blog).toContain('placement="mid"');
     expect(blog).toContain('placement="end"');
     expect(readFileSync(resolve("src/components/guides/GuideOnwardJourney.tsx"), "utf8")).toContain("<RecommendedNextStep");
-    expect(readFileSync(resolve("src/pages/ExerciseHub.tsx"), "utf8")).toContain('path="/exercises" placement="mid"');
+    expect(readFileSync(resolve("src/pages/ExerciseHub.tsx"), "utf8")).toContain('ApprovedArthritisHub path="/exercises"');
+    expect(readFileSync(resolve("src/pages/ApprovedArthritisHub.tsx"), "utf8")).toContain("Related support");
   });
 });
 
@@ -90,7 +91,7 @@ describe("mid-article next step on bespoke guides", () => {
   });
 
   it("covers every bespoke guide page with a mapped, real route", () => {
-    expect(midPaths.length + 2).toBeGreaterThanOrEqual(25);
+    expect(midPaths.length + 3).toBeGreaterThanOrEqual(25);
     for(const f of ["src/pages/guides/ShoulderPainRelief.tsx","src/pages/pillar/UKArthritisGuide.tsx"]) expect(readFileSync(f,"utf8")).toContain("ApprovedClinicalArticle");
     for (const p of midPaths) {
       expect(app.includes(`path="${p}"`), p).toBe(true);

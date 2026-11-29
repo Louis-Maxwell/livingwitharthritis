@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /** Build small, source-aligned discovery files. robots.txt remains authoritative. */
+import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -20,7 +21,7 @@ export const MISSION_LINES = [
   'Information is educational and based on NHS, NICE and GOV.UK sources. It does not replace a GP, rheumatology team, physiotherapist or pharmacist.',
 ];
 export const EXERCISE_PROGRAMMES = [
-  ['Exercise hub: home exercises by joint', '/exercises'],
+  ['Exercise and gentle movement', '/exercises'],
   ['Exercise and arthritis: how to start safely', '/guides/exercise'],
   ['Knee exercises for osteoarthritis', '/guides/knee-exercises-for-osteoarthritis'],
   ['Hip exercises for osteoarthritis', '/guides/hip-exercises-for-osteoarthritis'],
@@ -92,6 +93,7 @@ const text = (value) => htmlToPlainText(String(value || '')).replace(/\s+/g, ' '
 const readJson = (path) => JSON.parse(readFileSync(resolve(path), 'utf8'));
 
 export function buildDiscovery({ posts, routes, priorityAnswers }) {
+  routes = {...routes, ...APPROVED_HUB_HEADS};
   const lines = [
     '# Living With Arthritis', '',
     'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.', '',

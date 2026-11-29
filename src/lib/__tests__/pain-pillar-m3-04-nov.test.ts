@@ -1,22 +1,21 @@
-import { describe, it, expect } from "vitest";
-import { readFileSync } from "fs";
-import { resolve } from "path";
-
-const pain = readFileSync(resolve(__dirname, "../../pages/guides/ArthritisPainRelief.tsx"), "utf8");
-
-describe("Month 3 pain pillar (4 Nov)", () => {
-  it("is reviewed and dated", () => {
-    expect(pain).toContain('credential="HCPC PH128483"');
-    expect(pain).toContain('"dateModified": "2026-11-04"');
-    expect(pain).toContain('<LastReviewed date="2026-11-04" />');
+import { describe, it, expect } from 'vitest';
+import pages from '@/data/approvedHubPages.json';
+import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
+const route = '/guides/arthritis-pain-relief';
+const page = pages[route];
+describe('Approved 29 November hub edition', () => {
+  it('has five sourced questions and honest review status', () => {
+    expect(page.faqs).toHaveLength(5);
+    expect(page.note).toContain('No independent clinical review');
+    expect(page.sections.every(s => s.sources.length > 0)).toBe(true);
+    const head = headDataFor(route);
+    expect(head.reviewedBy).toBeUndefined();
+    expect(head.lastReviewed).toBeUndefined();
+    expect(head.faqs).toEqual(page.faqs);
   });
-  it("has the customer-first blocks", () => {
-    for (const s of ["Pain right now", "Red flags: get help now", "Have a flare plan ready", "Pain relief options: what NHS and NICE advise", "Use heat and cold safely", "When to see your GP", "NHS 111", "999"]) expect(pain).toContain(s);
-  });
-  it("links to the cluster and hub", () => {
-    for (const p of ["/conditions/arthritis", "/conditions/back-pain", "/conditions/early-arthritis-symptoms", "/arthritis-flare-ups", "/guides/painkillers-and-nsaids"]) expect(pain).toContain(`to="${p}"`);
-  });
-  it("drops unsafe or outdated lines", () => {
-    for (const s of ["3× a day", "slow-release", "Alternate heat and cold", "single most", "Living With Arthritis UK"]) expect(pain).not.toContain(s);
+  it('puts urgent care before self care', () => {
+    expect(page.sections[0].heading).toBe('When self-care is not enough');
+    expect(page.sections[0].paragraphs.join(' ')).toContain('Go to A&E or call 999');
+    expect(page.sections[0].paragraphs.join(' ')).toContain('inability to walk or bear weight');
   });
 });
