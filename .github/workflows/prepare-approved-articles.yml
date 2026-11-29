@@ -1,0 +1,59 @@
+name: Prepare approved article generated files
+on:
+  push:
+    branches: [Louis-Maxwell-patch-2]
+    paths: [.github/workflows/prepare-approved-articles.yml]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Louis-Maxwell-patch-2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      - run: npm ci --no-audit --no-fund
+      - name: Normalise article upload filenames
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if re.match(r'^\d+-', p.stem) and p.stem.endswith('-' + d['slug']):
+                  p.rename(p.with_name(d['slug'] + '.json'))
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if 'lwa-pdf29-' in d.get('cover', ''):
+                  d['editorial_review_note'] = 'Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.'
+                  p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
+          descriptions = {'toe-arthritis-symptoms-causes-and-daily-management': 'Toe arthritis symptoms, possible causes, footwear and daily management. Learn when persistent toe pain, swelling or sudden changes need medical advice.', 'jaw-arthritis-symptoms-eating-tips-and-treatment-options': 'Jaw pain, stiffness and eating difficulties: possible causes, practical tips and when to seek assessment. Jaw symptoms need an individual diagnosis.', 'elbow-arthritis-exercises-and-pain-relief-guide': 'Elbow arthritis symptoms, gentle movement and practical ways to manage daily tasks. Read about treatment discussions and when to seek medical advice.', 'arthritis-in-both-knees-daily-movement': 'Practical ways to manage arthritis symptoms in both knees, including daily movement, pacing and support, plus when to seek medical assessment.', 'arthritis-in-multiple-joints-what-it-could-mean': 'Pain and swelling in several joints can have different causes. Learn what to discuss with your GP and which symptoms need urgent assessment.', 'chair-exercises-for-arthritis-at-home': 'Gentle chair exercises for people with arthritis, with preparation tips, comfortable movement options and guidance on when to stop and seek advice.', 'swollen-joints-arthritis-or-something-else': 'Swollen joints can have several causes, including arthritis. Learn what changes to notice, when to contact your GP and when urgent help is needed.', 'morning-exercises-for-arthritis-stiffness': 'Gentle morning movement for arthritis stiffness, with practical pacing tips and advice on adapting activity to your symptoms and seeking help.', 'bed-exercises-for-arthritis-pain-and-limited-mobility': 'Gentle bed exercises for arthritis pain and limited mobility, with preparation tips, ways to adapt movements and signs that need medical advice.', 'hand-exercises-for-arthritis-simple-daily-routine': 'A gentle hand exercise routine for arthritis, with comfortable movement options, pacing tips and advice on when symptoms need professional assessment.', 'knee-strengthening-exercises-for-arthritis': 'Knee strengthening exercises for arthritis, with gentle starting options, practical safety tips and advice on adapting movement to your symptoms.', 'hip-mobility-exercises-for-arthritis': 'Hip mobility exercises for arthritis, with gentle starting options, pacing advice and guidance on when pain or symptoms need medical assessment.', 'shoulder-mobility-exercises-for-arthritis': 'Gentle shoulder mobility exercises for arthritis, with preparation tips, comfortable movement advice and symptoms that need professional assessment.', 'balance-exercises-older-adults-arthritis': 'Balance exercise advice for older adults with arthritis, including when to seek a falls assessment, supported exercise and urgent help after a fall.', 'stretching-with-arthritis-safe-beginner-routine': 'Gentle stretching with arthritis for beginners, alongside strengthening and aerobic activity. Learn how to adapt movement and when to seek advice.', 'strength-training-with-arthritis-is-it-safe': 'Strength training with arthritis: gentle starting points, ways to adapt activity, safety advice and when joint symptoms need professional assessment.'}
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if d.get('slug') in descriptions:
+                  d['meta_description'] = descriptions[d['slug']]
+                  p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
+          articles = []
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if 'lwa-pdf29-' in d.get('cover', ''):
+                  articles.append(d)
+          for name in ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt', 'public/llms-full.txt']:
+              p = pathlib.Path(name)
+              text = p.read_text()
+              entries = ['- [' + d['title'] + '](https://livingwitharthritis.org.uk/blog/' + d['slug'] + ')' for d in sorted(articles, key=lambda d:d['slug']) if 'https://livingwitharthritis.org.uk/blog/' + d['slug'] not in text]
+              if entries:
+                  p.write_text(text.rstrip() + '\n\n## New arthritis articles, 29 November 2026\n\n' + '\n'.join(entries) + '\n')
+          PY
+      - run: npm run content:generate
+      - run: node scripts/sync-host-redirects.mjs
+      - name: Commit generated content surfaces
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/content/blog src/data scripts/blog-head-data.json public/sitemap.xml public/sitemap-index.xml public/rss.xml public/_redirects public/llms.txt public/llms-full.txt public/ai.txt public/.well-known/llms.txt
+          git diff --cached --quiet || git commit -m 'Generate approved article catalogue, metadata and sitemaps'
+          git push origin HEAD:Louis-Maxwell-patch-2
