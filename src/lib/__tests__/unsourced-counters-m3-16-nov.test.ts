@@ -63,6 +63,6 @@ describe("M3 trust sweep: no unsourced counters (16 Nov)", () => {
     expect(press).toContain("1218461");
     expect(press).toContain("David Williams");
     expect(press).toContain("PH128483");
-    expect(press).toContain("independent of Versus Arthritis");
+    expect(press).toContain("not part of any other arthritis organisation");
   });
 });
