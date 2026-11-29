@@ -26,7 +26,7 @@ describe('What is arthritis substantive editorial repair', () => {
     const j = post();
     expect(blogPostSchema.safeParse(j).success).toBe(true);
     expect(j.is_published).toBe(true); expect(j.slug).toBe('what-is-arthritis'); expect(j.date).toBe('2026-10-25');
-    expect(j.cover).toBe('commons-is-arthritis-hereditary-364ae6.webp');
+    expect(j.cover).toBe('lwa-title-what-is-arthritis.webp');
     expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull(); expect(j.author_credentials).toBeNull();
     expect(j).not.toHaveProperty('last_reviewed');
     expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');

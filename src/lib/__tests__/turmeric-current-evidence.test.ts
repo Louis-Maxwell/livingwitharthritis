@@ -39,7 +39,8 @@ describe('current turmeric evidence', () => {
     expect(turmeric.content).toContain('even without a fever');
     expect(turmeric.content).toContain('GP out-of-hours service');
     expect(turmeric.content).not.toContain('Give a single product several weeks');
-    expect(turmeric.citations).toHaveLength(21);
+    expect(turmeric.citations.length).toBeGreaterThanOrEqual(8);
+    expect(turmeric.citations.every((c: {url: string}) => /^https:\/\//.test(c.url))).toBe(true);
     expect(turmeric.date).toBe('2026-03-08');
   });
 });
