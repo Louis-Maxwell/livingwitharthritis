@@ -14,9 +14,9 @@ const PrivacyPolicy = () => (
   <>
     <Helmet>
       <title>Privacy Policy | {CHARITY.shortName}</title>
-      <meta name="description" content="Privacy policy & data protection: How we protect your data. GDPR compliant, no third-party selling. Your privacy matters to us." />
+      <meta name="description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta property="og:title" content={`Privacy Policy | ${CHARITY.shortName}`} />
-      <meta property="og:description" content="Privacy policy & data protection: How we protect your data. GDPR compliant, no third-party selling. Your privacy matters to us." />
+      <meta property="og:description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={`${CHARITY.siteUrl}/privacy`} />
       <meta property="og:locale" content="en_GB" />
@@ -25,14 +25,14 @@ const PrivacyPolicy = () => (
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Privacy Policy",
-        "description": `Privacy Policy for ${CHARITY.shortName} — UK GDPR compliant data protection.`,
+        "description": `Privacy Policy for ${CHARITY.shortName} — website data handling.`,
         "url": `${CHARITY.siteUrl}/privacy`,
         "inLanguage": "en-GB",
         "isPartOf": { "@type": "WebSite", "name": CHARITY.shortName, "url": CHARITY.siteUrl }
       })}</script>
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={`Privacy Policy – UK GDPR Data Protection | ${CHARITY.shortName}`} />
-      <meta name="twitter:description" content="Privacy policy & data protection: How we protect your data. GDPR compliant, no third-party selling. Your privacy matters to us." />
+      <meta name="twitter:description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
         <meta property="og:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
         <meta property="og:image:width" content="1200" />
@@ -47,11 +47,11 @@ const PrivacyPolicy = () => (
         pattern="grid"
         badge={
           <Badge className="bg-muted text-muted-foreground border-0 text-xs font-bold px-3 py-1.5">
-            <Shield className="w-3 h-3 mr-1.5" /> Last updated: September 2026
+            <Shield className="w-3 h-3 mr-1.5" /> Last updated: 29 November 2026
           </Badge>
         }
         title="Privacy Policy"
-        subtitle="How we collect, use and protect your personal data in accordance with UK GDPR."
+        subtitle="How this website handles enquiries, newsletter requests, local help chat and optional cookies."
       />
       <main id="main-content" className="w-full px-6 md:px-10 lg:px-20 py-10 md:py-16 max-w-5xl mx-auto">
         <div className="prose prose-lg max-w-none space-y-8 text-foreground/80 leading-relaxed">
@@ -64,10 +64,10 @@ const PrivacyPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">2. Information We Collect</h2>
             <p>We may collect the following types of personal information:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li><strong>Contact details:</strong> Your name, email address and phone number when you email us (many site forms currently open your email client via mailto) or contact us by phone.</li>
-              <li><strong>Health-related information:</strong> Details you voluntarily share about your arthritis condition when using our self-help tools or help chat.</li>
+              <li><strong>Contact details:</strong> Your name, email address and phone number when you choose to contact us. Most forms open a draft in your email app, which you must send yourself. Newsletter requests instead send your email address, opt-in statement and source to FormSubmit.co for delivery to our inbox, with an email-draft fallback.</li>
+              <li><strong>Health-related information:</strong> Information you choose to enter in self-help tools or the help chat is processed locally in your browser. Chat messages and optional profile details are held in session storage for that tab, not a website account or server history. Use New chat or Clear to remove chat messages; avoid names, contact details and identifiable health information.</li>
               <li><strong>Usage data:</strong> Information about how you navigate our website, including pages visited, time spent and device information, collected through cookies and similar technologies.</li>
-              <li><strong>Donation data:</strong> Payment information processed securely through our payment provider when you make a donation. We do not store full card details.</li>
+              <li><strong>Donation data:</strong> Donation buttons link to our external GoFundMe campaign. GoFundMe handles the donation and payment details under its own privacy terms. This website does not take card payments.</li>
               <li><strong>Communication records:</strong> Content of messages you send us by email, phone, or (if enabled) chat feedback tools. We do not currently operate a server-side form database on this website.</li>
             </ul>
           </section>
@@ -76,10 +76,10 @@ const PrivacyPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">3. How We Use Your Information</h2>
             <p>We use your personal data to:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li>Provide our services, including virtual physiotherapy guidance, self-help tools and online assistance.</li>
+              <li>Provide educational guides, self-help tools and local help-chat answers.</li>
               <li>Respond to enquiries you send us.</li>
               <li>Process and acknowledge donations. Gift Aid reclaim will only apply after HMRC Gift Aid registration is live; we will update this policy when that happens.</li>
-              <li>Improve our website, services and user experience through anonymised analytics.</li>
+              <li>Understand website use through optional Google Analytics and Evarist analytics after analytics consent. These providers may process device and usage information; analytics should not be described as guaranteed anonymous.</li>
               <li>Comply with legal obligations and protect against fraud.</li>
             </ul>
           </section>
@@ -99,7 +99,7 @@ const PrivacyPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">5. Sharing Your Information</h2>
             <p>We do not sell your personal information to third parties. We may share data with:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li>Service providers who help us deliver our website and services (e.g. hosting, payment processing, email delivery), under strict data protection agreements.</li>
+              <li>Service providers involved in the choices you make on this website, including hosting, FormSubmit email delivery, optional analytics and external GoFundMe donations. Each provider also has its own privacy terms.</li>
               <li>Regulatory or law enforcement bodies where required by law.</li>
               <li>HMRC for Gift Aid processing only once Gift Aid registration is live and a valid declaration exists.</li>
             </ul>
@@ -121,7 +121,7 @@ const PrivacyPolicy = () => (
               <li>Data portability — receive your data in a structured, machine-readable format.</li>
               <li>Withdraw consent at any time where processing is based on consent.</li>
             </ul>
-            <p className="mt-3">To exercise any of these rights, please contact us at <a href={`mailto:${CONTACT_EMAILS.info}`} className="text-primary hover:underline">{CONTACT_EMAILS.info}</a>.</p>
+            <p className="mt-3">To exercise any of these rights, please contact us at <a href={`mailto:${CONTACT_EMAILS.info}`} className="text-foreground hover:underline">{CONTACT_EMAILS.info}</a>.</p>
           </section>
 
           <section>
@@ -131,7 +131,7 @@ const PrivacyPolicy = () => (
 
           <section>
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">9. Children's Privacy</h2>
-            <p>Our services are not directed at children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided us with personal data, please contact us and we will take steps to delete it.</p>
+            <p>Children can read our educational pages without signing up. Do not submit a child's name, contact information, photos or identifiable health details through the website or help chat. If you are under 18, ask a parent, carer or trusted adult for help with an enquiry. We do not offer child accounts, parental-consent verification, face recognition or biometric identity checks. If you believe a child's personal information has been sent to us, contact us about removal.</p>
           </section>
 
           <section>
@@ -142,11 +142,10 @@ const PrivacyPolicy = () => (
           <section>
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">11. Current website processing model</h2>
             <p>
-              As of September 2026 this website is primarily a static educational site. Many forms
+              As of 29 November 2026 this website is a static educational site with no member accounts or website database. Many forms
               hand off to email (mailto) rather than posting personal data to our servers. Analytics
-              (for example Google Analytics) load only with cookie consent where required. Donation
-              card details, if you use a payment link, are handled by the payment provider — we do
-              not store full card numbers. This summary is not a substitute for solicitor-reviewed
+              (Google Analytics and Evarist) load only with cookie consent where required. Donation
+              payments are handled on GoFundMe, outside this website. The local help chat uses prepared answers, not a generative AI service, and cannot confirm organisational policies or make commitments. This summary is not a substitute for solicitor-reviewed
               privacy wording; trustees should commission a formal review as processing expands.
             </p>
           </section>
@@ -156,10 +155,10 @@ const PrivacyPolicy = () => (
             <p>If you have any questions about this Privacy Policy or our data practices, please contact:</p>
             <p className="mt-2">
               <strong>Living With Arthritis</strong><br />
-              Email: <a href={`mailto:${CONTACT_EMAILS.info}`} className="text-primary hover:underline">{CONTACT_EMAILS.info}</a><br />
+              Email: <a href={`mailto:${CONTACT_EMAILS.info}`} className="text-foreground hover:underline">{CONTACT_EMAILS.info}</a><br />
               Phone: 07760 512 084
             </p>
-            <p className="mt-3">You also have the right to lodge a complaint with the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">ico.org.uk</a>.</p>
+            <p className="mt-3">You also have the right to lodge a complaint with the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-foreground hover:underline">ico.org.uk</a>.</p>
           </section>
         </div>
       </main>

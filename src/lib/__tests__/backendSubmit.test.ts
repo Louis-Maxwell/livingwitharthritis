@@ -37,8 +37,15 @@ describe("backendSubmit newsletter + mailto", () => {
     vi.unstubAllGlobals();
   });
 
+  it("does not transmit newsletter details without opt-in", async () => {
+    const result = await subscribeNewsletter({ email: "jane@example.com" });
+    expect(result.ok).toBe(false);
+    expect(fetch).not.toHaveBeenCalled();
+    expect(hrefs).toHaveLength(0);
+  });
+
   it("posts newsletter signup to FormSubmit inbox endpoint", async () => {
-    const result = await subscribeNewsletter({
+    const result = await subscribeNewsletter({ consent: true,
       email: "jane@example.com",
       source: "welcome-sequence",
     });
@@ -58,7 +65,7 @@ describe("backendSubmit newsletter + mailto", () => {
 
   it("rejects header injection and overlong addresses before submitting", async () => {
     for (const email of ["jane@example.com\\r\\nBcc: attacker@example.com", "a".repeat(243) + "@example.com"]) {
-      const result = await subscribeNewsletter({ email });
+      const result = await subscribeNewsletter({ consent: true, email });
       expect(result.ok).toBe(false);
       expect(result.via).toBe("none");
     }
@@ -67,8 +74,8 @@ describe("backendSubmit newsletter + mailto", () => {
   });
 
   it("throttles repeated successful newsletter submissions for 60 seconds", async () => {
-    await subscribeNewsletter({ email: "jane@example.com" });
-    const result = await subscribeNewsletter({ email: "other@example.com" });
+    await subscribeNewsletter({ consent: true, email: "jane@example.com" });
+    const result = await subscribeNewsletter({ consent: true, email: "other@example.com" });
     expect(result.via).toBe("throttled");
     expect(fetch).toHaveBeenCalledTimes(1);
     expect(hrefs).toHaveLength(0);
@@ -79,7 +86,7 @@ describe("backendSubmit newsletter + mailto", () => {
       "fetch",
       vi.fn(async () => new Response("error", { status: 500 })),
     );
-    const result = await subscribeNewsletter({ email: "jane@example.com" });
+    const result = await subscribeNewsletter({ consent: true, email: "jane@example.com" });
     expect(result.ok).toBe(false);
     expect(result.via).toBe("mailto");
     expect(hrefs.some((h) => h.startsWith("mailto:"))).toBe(true);
@@ -87,14 +94,14 @@ describe("backendSubmit newsletter + mailto", () => {
 
   it.each([{ success: false }, { success: "false" }, { message: "Activation required" }])("does not claim signup success for a rejected 200 response: %j", async (payload) => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(payload), { status: 200 })));
-    const result = await subscribeNewsletter({ email: "jane@example.com" });
+    const result = await subscribeNewsletter({ consent: true, email: "jane@example.com" });
     expect(result.ok).toBe(false);
     expect(result.via).toBe("mailto");
   });
 
   it("accepts the provider's string success response", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ success: "true" }), { status: 200 })));
-    expect((await subscribeNewsletter({ email: "jane@example.com" })).ok).toBe(true);
+    expect((await subscribeNewsletter({ consent: true, email: "jane@example.com" })).ok).toBe(true);
   });
 
   it("opens mailto for contact inquiry", async () => {

@@ -9,6 +9,7 @@ vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
 vi.mock("sonner", () => ({ toast: { message: vi.fn(), error: vi.fn() } }));
 vi.mock("@/lib/errorReporting", () => ({ reportFormFailure: vi.fn() }));
 const submit = () => {
+  fireEvent.click(screen.getByRole("checkbox"));
   fireEvent.change(screen.getByRole("textbox", { name: "Email address" }), { target: { value: "reader@example.test" } });
   fireEvent.click(screen.getByRole("button", { name: "Request emails" }));
 };
@@ -16,6 +17,13 @@ const events = () => vi.mocked(trackEvent).mock.calls.map(([name]) => name);
 
 beforeEach(() => { vi.clearAllMocks(); });
 describe("newsletter outcome evidence", () => {
+  it("does not transmit an email without explicit opt-in", () => {
+    render(<EmailSignupForm compact />);
+    fireEvent.change(screen.getByRole("textbox"), { target: { value: "reader@example.test" } });
+    expect(screen.getByRole("checkbox")).not.toBeChecked();
+    expect(screen.getByRole("button")).toBeDisabled();
+    expect(subscribeNewsletter).not.toHaveBeenCalled();
+  });
   it("records service acceptance, never confirmed subscription or legacy lead success", async () => {
     vi.mocked(subscribeNewsletter).mockResolvedValue({ ok: true, via: "formsubmit", message: "Accepted" });
     render(<EmailSignupForm />); submit();

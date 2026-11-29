@@ -36,20 +36,13 @@ describe('chat reset lifecycle',()=>{
   expect(result.current.statusLabel).toBeNull();
   expect(result.current.isLoading).toBe(false);
  });
- it('unmount aborts an explicitly enabled remote request without starting local fallback',async()=>{
+ it('stays local even if a legacy remote environment flag is set',async()=>{
   vi.stubEnv('VITE_CHAT_API','enabled');
-  let signal:AbortSignal|undefined;
-  vi.stubGlobal('fetch',vi.fn((_url,options)=>new Promise((_resolve,reject)=>{
-    signal=options.signal;
-    signal!.addEventListener('abort',()=>reject(new DOMException('Cancelled','AbortError')),{once:true});
-  })));
-  vi.mocked(chatService.sendMessage).mockClear();
-  const {result,unmount}=renderHook(()=>useStreamingChat());let pending:Promise<void>;
-  await act(async()=>{pending=result.current.sendMessage('test');await Promise.resolve()});
-  expect(signal?.aborted).toBe(false);
-  unmount();
-  await act(async()=>{await pending!});
-  expect(signal?.aborted).toBe(true);
-  expect(chatService.sendMessage).not.toHaveBeenCalled();
+  vi.stubGlobal('fetch',vi.fn());
+  vi.mocked(chatService.sendMessage).mockResolvedValue({topicId:'x',score:1,response:'reply',related:[]});
+  const {result}=renderHook(()=>useStreamingChat());
+  await act(async()=>{await result.current.sendMessage('test')});
+  expect(fetch).not.toHaveBeenCalled();
+  expect(chatService.sendMessage).toHaveBeenCalled();
  });
 });

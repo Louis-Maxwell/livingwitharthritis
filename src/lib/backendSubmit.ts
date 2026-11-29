@@ -66,7 +66,9 @@ function mailtoFallback(opts: { formId: string; subject: string; body: string })
 export async function subscribeNewsletter(opts: {
   email: string;
   source?: string;
+  consent?: boolean;
 }): Promise<BackendSubmitResult> {
+  if (opts.consent !== true) return { ok: false, via: "none", message: "Please opt in to the newsletter before sending your email address." };
   const email = sanitizeEmail(opts.email);
   if (!email) {
     return { ok: false, via: "none", message: "Please enter a valid email address." };
@@ -87,6 +89,8 @@ export async function subscribeNewsletter(opts: {
         },
         body: JSON.stringify({
           email,
+          consent: "Explicit opt-in: visitor requested educational emails and campaign updates",
+          consent_version: "2026-11-29",
           _replyto: email,
           _subject: `Newsletter signup (${source})`,
           message: `Please add this address to the newsletter list.\nEmail: ${email}\nSource: ${source}`,
