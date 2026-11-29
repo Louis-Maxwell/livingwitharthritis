@@ -5,6 +5,7 @@
  * review dates or clinical claims are authored by this generator.
  * Run: node scripts/generate-llms-full.mjs (also runs during prebuild).
  */
+import { reviewRecordFor } from "./lib/review-records.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -26,7 +27,12 @@ export function currentFeedEntries(paths = Object.keys(routeInventory)) {
       const priority = priorityAnswers[route];
       // Do not infer clinical review from older metadata. The five checked
       // summaries carry the same explicit pending-review note as the page.
+      // Exception: a review recorded in src/data/reviewRecords.json that the
+      // route's head data states with the same date (the static page shows it).
+      const recorded = reviewRecordFor(route);
+      const confirmed = recorded && existing.reviewedBy && existing.lastReviewed === recorded.lastReviewed;
       const aligned = { ...existing, reviewedBy: undefined, lastReviewed: undefined,
+        ...(confirmed && !priority ? { reviewedBy: existing.reviewedBy, lastReviewed: existing.lastReviewed } : {}),
         ...(priority ? {
           question: priority.question,
           answer: priority.answer,

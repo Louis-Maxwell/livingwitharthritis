@@ -1256,7 +1256,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 ## Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: Can arthritis be prevented?
 A: Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.
 Q: Can you prevent osteoarthritis?
@@ -1610,7 +1610,7 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 ## Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: Newly diagnosed with rheumatoid arthritis: what to do
 A: If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.
 Q: What should I do first after a rheumatoid arthritis diagnosis?
@@ -1914,7 +1914,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 ## What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: What causes joint pain?
 A: Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.
 Q: What are the most common causes of joint pain?
@@ -2409,7 +2409,15 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: PIP Appeal Guide for Arthritis: Mandatory Reconsideration, Tribunal and How to Build a Strong Case
-A: If you disagree with a PIP decision, first ask DWP for a mandatory reconsideration, usually within one month of the date on your decision letter. If the decision is not changed, appeal to the independent Social Security and Child Support Tribunal within one month of your mandatory reconsideration notice. Both steps are free. Focus on the activities where you think points were missed.
+A: If your PIP decision is wrong, you can usually ask the Department for Work and Pensions for a mandatory reconsideration first. If you still disagree, you can appeal to a tribunal. Deadlines are short, so read the decision letter carefully and keep copies of your evidence.
+> [!NOTE]
+> A PIP award depends on how your condition affects daily living and mobility, not the diagnosis alone.
+> [!NOTE]
+> If you disagree with a decision, the first step in most cases is a mandatory reconsideration.
+> [!NOTE]
+> You can usually appeal to a tribunal if you still disagree after the reconsideration.
+> [!NOTE]
+> Scotland and Northern Ireland have their own official pages for challenging a disability benefits decision.
 Reference: GOV.UK: Challenge a benefit decision (mandatory reconsideration) — https://www.gov.uk/mandatory-reconsideration
 Reference: GOV.UK: Appeal a benefit decision — https://www.gov.uk/appeal-benefit-decision
 Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
@@ -2658,6 +2666,14 @@ Review note: Editorial evidence update: 24 November 2026. This revision has not 
 Clinical review: no named reviewer recorded.
 Q: Arthritis Blood Tests Explained: CRP, ESR, Rheumatoid Factor, Anti-CCP and More
 A: Blood tests support, but rarely prove, a diagnosis of inflammatory arthritis. CRP and ESR measure inflammation; rheumatoid factor and anti-CCP antibodies point towards rheumatoid arthritis; HLA-B27 helps assess axial spondyloarthritis; urate helps diagnose and treat gout. Osteoarthritis has no blood test. Medicines such as methotrexate need regular blood count, liver and kidney checks.
+> [!NOTE]
+> No single blood test confirms every type of arthritis; results are interpreted with your symptoms and examination.
+> [!NOTE]
+> A negative rheumatoid factor or anti-CCP test does not rule out rheumatoid arthritis.
+> [!NOTE]
+> If you take methotrexate or another immune-suppressing medicine and feel unwell with infection symptoms, ask what to do about your next dose rather than waiting for a later test.
+> [!NOTE]
+> Do not change a medicine from a blood-test result yourself; ask your GP or rheumatology team.
 Reference: NHS: Blood tests — https://www.nhs.uk/tests-and-treatments/blood-tests/
 Reference: NHS: Rheumatoid arthritis – diagnosis — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
 Reference: NHS: Ankylosing spondylitis – diagnosis — https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/
@@ -2674,7 +2690,7 @@ Reference: Oxford University Hospitals: rheumatology medicines and blood monitor
 Reference: Combe Down Surgery: overdue monitoring and prescription review — https://combedownsurgery.nhs.uk/services/prescriptions/medication-monitoring
 Reference: CHCP: understanding blood test results — https://www.chcppractice.nhs.uk/your-healthcare/understanding-your-blood-test-results
 Reference: NHS Devon: interpreting ANA tests — https://southwest.devonformularyguidance.nhs.uk/referral-guidance/western-locality/rheumatology/blood-tests-for-rheumatology-conditions
-Reference: NHS Grampian: biologic pre-treatment screening — https://www.nhsgrampian.org/service-hub/rheumatology/our-services/biologics/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS ICB: leflunomide monitoring and warning signs — https://www.centraleast.icb.nhs.uk/wp-content/uploads/2026/09/Rheumatology-SCG-Leflunomide-Information-sheet-post-covid-update-april-22-1-1.pdf
 Reference: Kent Community Health: preparing for a blood test — https://www.kentcht.nhs.uk/service/blood-test-service-phlebotomy/
 Reference: NHS: sulfasalazine side effects — https://www.nhs.uk/medicines/sulfasalazine/side-effects-of-sulfasalazine/
@@ -2702,7 +2718,22 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-29
 Q: Arthritis Exercise Programme: A Gentle 4-Week Plan
-A: A practical arthritis exercise programme with gentle movement, strength and pacing ideas for beginners.
+A: Exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness. NICE recommends therapeutic exercise tailored to you, such as muscle strengthening and general aerobic activity. Start with a short, comfortable session, build gradually, and ask a GP or physiotherapist if you are unsure or a joint is hot and swollen.
+> [!NOTE]
+> The NHS describes exercise as one of the most important treatments for osteoarthritis, at any age or fitness level.
+> [!NOTE]
+> NICE recommends therapeutic exercise tailored to your needs, including strengthening and aerobic activity.
+> [!NOTE]
+> Start with a short, comfortable session and build up rather than pushing through severe pain.
+> [!NOTE]
+> Stop and get advice if a joint becomes hot, red or very swollen, or if you feel unwell with a fever.
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG226 recommendations on exercise — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: Arthritis UK: exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
+Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
+Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 
 ## Best Exercises for Arthritis: Safe Movements for Painful Joints
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercises-uk-clinical
@@ -2783,10 +2814,18 @@ Review note: Editorial source update. This revised article awaits Louis Maxwell'
 Clinical review: no named reviewer recorded.
 Q: Spot a Flare Coming: Early Warning Signs, Triggers and a Printable Tracker
 A: Possible flare triggers include doing more than usual, stress, infections, poor sleep, missed or changed medicines and joint injury. Triggers vary by person and arthritis type, and a flare may have no clear cause. Weather-related pain does not prove an inflammatory flare. Track useful patterns without delaying assessment of new or severe symptoms.
-Reference: NRAS: Managing flares — https://nras.org.uk/resource/managing-flares/
-Reference: NASS: Coping with flares — https://nass.co.uk/about-as/your-space/flares/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+> [!NOTE]
+> A flare is a period when symptoms worsen. The pattern can differ between osteoarthritis, rheumatoid arthritis and gout.
+> [!NOTE]
+> A suddenly hot, swollen joint, especially with fever or feeling very unwell, needs urgent assessment in case of infection.
+> [!NOTE]
+> New headache, scalp tenderness or jaw pain with polymyalgia symptoms needs urgent medical advice because of giant cell arteritis.
+> [!NOTE]
+> If you already have a flare plan from your team, follow it, and do not change prescribed medicines on your own.
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: Arthritis UK: rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Living with rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: Dixon WG et al. How the weather affects the pain of citizen scientists using a smartphone app. npj Digital Medicine 2019 — https://pubmed.ncbi.nlm.nih.gov/31667359/
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
@@ -3459,10 +3498,21 @@ Review note: This article was revised on 17 November 2026 after a source check. 
 Clinical review: no named reviewer recorded.
 Q: Best Supplement for Knee Joints? Evidence and Safety
 A: There is no established best supplement for knee joints. NICE says not to offer glucosamine for osteoarthritis. There is no reliable evidence that supplements restore damaged cartilage and should not replace an agreed care plan. Discuss any product with a pharmacist or clinician, especially if you take other medicines.
+> [!NOTE]
+> NICE recommends not offering glucosamine to manage osteoarthritis.
+> [!NOTE]
+> The NHS no longer prescribes glucosamine or chondroitin because there is no strong evidence they work.
+> [!NOTE]
+> Exercise and, if needed, weight management are core treatments, not a supplement ranking.
+> [!NOTE]
+> Ask a pharmacist or clinician before buying a supplement, especially if you take other medicines.
 Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS: osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS: knee pain — https://www.nhs.uk/conditions/knee-pain/
+Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
 Reference: NHS SPS: complementary products and conventional medicines — https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/
+Reference: NICE NG226: osteoarthritis overview — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: osteoarthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
 ## Best Supplements for Arthritis in the UK
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk
@@ -4341,12 +4391,22 @@ Review note: The sudden-confusion emergency advice was corrected on 20 November 
 Clinical review: no named reviewer recorded.
 Q: Disabled Facilities Grants for arthritis and frailty (UK)
 A: A Disabled Facilities Grant (DFG) can help pay for home adaptations such as stairlifts, level-access showers and ramps. You can get up to £30,000 in England, £36,000 in Wales and £25,000 in Northern Ireland, depending on income and savings. Scotland does not have DFGs but has its own adaptation support.
+> [!NOTE]
+> A disabled facilities grant can help pay for essential home adaptations, such as a stairlift or a level-access shower.
+> [!NOTE]
+> In England the GOV.UK page explains how to apply, usually through your local council.
+> [!NOTE]
+> Northern Ireland and Scotland have their own official schemes and pages.
+> [!NOTE]
+> A care needs assessment or occupational therapy advice often comes first, so the work matches what you need.
 Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: nidirect: Disabled Facilities Grant — https://www.nidirect.gov.uk/articles/disabled-facilities-grants
 Reference: mygov.scot: Equipment and adaptations — https://www.mygov.scot/care-equipment-adapt-home/what-you-can-get
 Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 
 ## Discharge planning when arthritis and frailty delayed recovery (UK)
 URL: https://livingwitharthritis.org.uk/blog/discharge-planning-arthritis-frailty-uk
@@ -4369,9 +4429,23 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: DMARDs Explained: How Methotrexate Slows Rheumatoid Arthritis
-A: Methotrexate, a disease-modifying anti-rheumatic drug (DMARD), can slow or halt joint damage in rheumatoid arthritis (RA). It typically begins to improve symptoms after 4 to 6 weeks, with full benefits potentially seen within 3 months. Common side effects include nausea, fatigue, and mouth sores. Folic acid is often prescribed to help manage these.
+A: Methotrexate is usually the first disease-modifying medicine given for rheumatoid arthritis, often with another DMARD. The NHS says it can take a few months to notice a DMARD working, so it is important to keep taking it as prescribed. Folic acid is often given to reduce side effects. Regular blood tests are needed.
+> [!NOTE]
+> Methotrexate is usually the first DMARD offered for rheumatoid arthritis, often in combination with another medicine.
+> [!NOTE]
+> It can take a few months to notice a DMARD working; keep taking it unless your team advises otherwise.
+> [!NOTE]
+> You usually take methotrexate once a week, and folic acid is often prescribed on a different day to reduce side effects.
+> [!NOTE]
+> Regular blood tests are needed because methotrexate can affect the blood cells and liver.
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
+Reference: NHS: Methotrexate side effects — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
+Reference: Arthritis UK: methotrexate — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
+Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
+Reference: MHRA: methotrexate once-weekly dosing — https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing
 
 ## Dosette boxes, blister packs and tablets when arthritis affects your hands (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/dosette-boxes-arthritis-frailty-hands-uk
@@ -4824,8 +4898,21 @@ Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CS
 Last clinically reviewed: 2026-11-02
 Q: Community falls response if you live with arthritis (UK)
 A: If you fall and cannot get up, ambulance crews or local falls response teams may help you up and check you over. A personal alarm helps you call for help. After any fall, tell your GP, as you may benefit from a falls assessment.
+> [!NOTE]
+> If you fall and cannot get up, or you may be seriously injured, call 999.
+> [!NOTE]
+> A personal alarm or telecare system can help you call for help if you cannot reach a phone.
+> [!NOTE]
+> Tell your GP after a fall. You may be offered a falls assessment and help to reduce the chance of falling again.
+> [!NOTE]
+> Strength and balance exercise is a core part of preventing further falls, alongside checking home hazards.
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NICE NG249: Falls — assessment and prevention in older people — https://www.nice.org.uk/guidance/ng249
+Reference: NICE NG249: Falls assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: When to call 999 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+Reference: NHS: Care services, equipment and telecare — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
+Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
+Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 
 ## Fatty Fish and Omega-3s: The Evidence for Arthritis Pain
 URL: https://livingwitharthritis.org.uk/blog/fatty-fish-omega-3-arthritis-evidence
@@ -5182,14 +5269,7 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Gout Flare Up Diet: What Foods to Avoid
 URL: https://livingwitharthritis.org.uk/blog/gout-flare-up-diet-foods-avoid
-Last updated: 2026-09-05
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-10-23
-Q: Gout Flare Up Diet: What Foods to Avoid
-A: Avoid for gout: organ meats, red meat (limit), sardines/anchovies, beer and spirits, and high-fructose drinks. Eat: cherries (reduces attacks by ~35%), drink 2-3 litres water daily, include low-fat dairy. Diet alone rarely controls established gout — discuss allopurinol with your GP.
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Gout Medication UK: A Complete Guide to Drugs for Gout
 URL: https://livingwitharthritis.org.uk/blog/gout-medication-uk
@@ -5500,9 +5580,21 @@ Review note: The sudden-confusion emergency advice was corrected on 20 November 
 Clinical review: no named reviewer recorded.
 Q: Hip osteoarthritis and frailty: getting into a car without a jolt (UK)
 A: Getting into a car can be painful with hip osteoarthritis. Sitting down first and then swinging your legs in together, a higher seat, a swivel cushion or a plastic bag on the seat, and a portable handle can help. An OT can advise on aids.
+> [!NOTE]
+> Backing up to the seat, sitting down first and swinging both legs in together can reduce twisting through a painful hip.
+> [!NOTE]
+> An occupational therapist can advise on aids such as a higher seat, a swivel cushion or a portable handle.
+> [!NOTE]
+> After a hip replacement, follow the advice from your surgical team about car travel, as it may differ.
+> [!NOTE]
+> You must be able to control the car safely. Ask your GP if you are unsure about driving.
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Hip replacement — https://www.nhs.uk/conditions/hip-replacement/
-Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
+Reference: NHS: Hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Reference: NHS: Care services and equipment — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Hip osteoarthritis and frailty: getting out of a chair more safely (UK)
@@ -5694,16 +5786,7 @@ Reference: GOV.UK: Council housing — https://www.gov.uk/council-housing
 
 ## How Arthritis Is Diagnosed: Blood Tests, Scans and Results
 URL: https://livingwitharthritis.org.uk/blog/how-arthritis-is-diagnosed-tests-scans-results
-Last updated: 2026-09-25
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-10-23
-Q: How Arthritis Is Diagnosed: Blood Tests, Scans and Results
-A: Arthritis is diagnosed by putting together your symptoms, an examination of your joints and, when needed, blood tests and scans. Osteoarthritis can often be diagnosed without any tests if you are over 45 with typical symptoms. Inflammatory types, such as rheumatoid arthritis, usually need blood tests like CRP, ESR, rheumatoid factor and anti-CCP, plus a specialist assessment. No single test confirms most types of arthritis.
-Reference: NHS: Rheumatoid arthritis diagnosis — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: Blood tests — https://www.nhs.uk/tests-and-treatments/blood-tests/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## How NHS Referrals Work for Arthritis: From GP to Specialist
 URL: https://livingwitharthritis.org.uk/blog/how-nhs-referrals-work-arthritis
@@ -6014,11 +6097,23 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Kitchen adaptations for arthritis and frailty (UK)
-A: Small changes in the kitchen can reduce pain, effort and risk. Keep items at waist height, use lightweight equipment, sit for tasks and consider a trolley. An occupational therapist can assess you and suggest equipment.
+A: Kitchen tasks can be harder with painful or stiff joints. An occupational therapist can suggest techniques, equipment or layout changes after seeing how you manage. Ask your council for a care needs assessment. Small aids are often provided after assessment, and larger adaptations may involve a disabled facilities grant.
+> [!NOTE]
+> An occupational therapist can watch how you use the kitchen and suggest safer, easier ways to do tasks.
+> [!NOTE]
+> Ask your council for a care needs assessment if you need equipment or adaptations.
+> [!NOTE]
+> Small aids are often provided after assessment; larger work may involve a disabled facilities grant.
+> [!NOTE]
+> You can buy simple aids yourself, but advice helps you choose something suitable and safe.
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: GOV.UK: Disabled facilities grants — https://www.gov.uk/disabled-facilities-grants
+Reference: nidirect: Disabled facilities grants — https://www.nidirect.gov.uk/articles/disabled-facilities-grants
+Reference: mygov.scot: Care equipment and adapting your home — https://www.mygov.scot/care-equipment-adapt-home/what-you-can-get
 
 ## Best Exercises for Knee Arthritis: A Complete UK Physiotherapy Guide
 URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
@@ -6084,7 +6179,15 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Knee osteoarthritis: staying steady at home and avoiding falls (UK guide)
-A: If knee osteoarthritis makes you feel wobbly at home, the most useful things are usually stronger thigh muscles, a clutter-free and well-lit route between the rooms you use most, supportive shoes rather than loose slippers, and a walking aid that has been checked for your height. NICE recommends exercise for everyone with osteoarthritis and says walking aids such as a stick are worth considering for knee and hip osteoarthritis. Practise getting up from a chair and simple balance exercises on at least 2 days a week. If your knee keeps giving way, or you have had a fall, see a GP or ask about NHS physiotherapy or a falls service.
+A: Painful knee osteoarthritis can make you less steady at home. Strength and balance exercise, treating the knee, and simple changes such as better lighting or a walking aid all help. If you fall and cannot get up, or may be seriously injured, call 999. Tell your GP after any fall, because you may be offered a falls assessment.
+> [!NOTE]
+> Sore, stiff knees can make you less steady; treating the joint and reducing fall hazards both matter.
+> [!NOTE]
+> NICE recommends therapeutic exercise for osteoarthritis, and strength and balance work helps reduce falls.
+> [!NOTE]
+> A walking aid, better lighting and a safer route to the toilet at night can lower risk at home.
+> [!NOTE]
+> If you fall and cannot get up, or may be seriously injured, call 999, and tell your GP after any fall.
 Reference: NHS: Falls (what to do if you fall, getting up safely) — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Preventing falls — https://www.nhs.uk/conditions/falls/prevention/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
@@ -6093,7 +6196,7 @@ Reference: NICE NG249: Falls — assessment and prevention in older people — h
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
 Reference: NHS: Walking aids, wheelchairs and mobility scooters — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/
-Reference: Age UK: Falls prevention exercises — https://www.ageuk.org.uk/information-advice/health-wellbeing/exercise/falls-prevention/
+Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 
 ## Knee Replacement for Arthritis – UK Guide
 URL: https://livingwitharthritis.org.uk/blog/knee-replacement-arthritis-uk
@@ -6138,7 +6241,15 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Diagnosed with rheumatoid arthritis later in life: the first months (UK guide)
-A: Rheumatoid arthritis can start at any age, including in your 60s, 70s or later, and it is treated in the same way as at a younger age. In the first months you can expect blood tests and X-rays, a disease-modifying medicine (DMARD) such as methotrexate started as soon as possible, sometimes with a short course of steroids to help while it starts working, and regular checks — NICE recommends monthly checks of inflammation and disease activity until the arthritis is under control. DMARDs can take up to 12 weeks to work, so keep taking them. Keep moving gently every day, ask for a named contact and advice line number, and bring a full list of your other medicines to every appointment.
+A: Rheumatoid arthritis can start later in life. Early assessment matters because treatment can reduce inflammation and protect joints. NICE recommends specialist referral for suspected persistent synovitis. Your team will explain medicines, blood tests and support, including help with daily tasks if you feel less steady.
+> [!NOTE]
+> New joint swelling that lasts, especially in the hands or feet, is a reason to see a GP promptly.
+> [!NOTE]
+> NICE recommends urgent specialist referral when persistent synovitis is suspected.
+> [!NOTE]
+> Methotrexate and other DMARDs can take a few months to show their effect; keep taking them as prescribed unless your team advises otherwise.
+> [!NOTE]
+> Ask about support at home, including occupational therapy, if daily tasks or steadiness have changed.
 Reference: NICE NG100: Rheumatoid arthritis in adults — recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Rheumatoid arthritis — diagnosis — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
@@ -6146,8 +6257,8 @@ Reference: NHS: Rheumatoid arthritis — treatment — https://www.nhs.uk/condit
 Reference: NHS: Living with rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: Arthritis UK (formerly Versus Arthritis): Rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
-Reference: NRAS: What is RA? — https://nras.org.uk/resource/what-is-ra/
-Reference: NRAS: Exercise and RA — https://nras.org.uk/resource/exercise/
+Reference: NICE NG100: rheumatoid arthritis management — https://www.nice.org.uk/guidance/ng100
+Reference: Arthritis UK: exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
@@ -6886,7 +6997,7 @@ Reference: NHS common methotrexate questions — https://www.nhs.uk/medicines/me
 Reference: SPS folic acid guidance — https://sps.nhs.uk/articles/using-folic-acid-with-methotrexate-in-rheumatoid-arthritis/
 Reference: Cochrane folate review,2013 — https://www.cochrane.org/evidence/CD000951_folic-acid-or-folinic-acid-reducing-side-effects-methotrexate-people-rheumatoid-arthritis
 Reference: SPS methotrexate interactions — https://sps.nhs.uk/articles/managing-interactions-with-methotrexate/
-Reference: NRAS methotrexate guide — https://nras.org.uk/resource/methotrexate/
+Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 Reference: Arthritis UK methotrexate guide — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
 Reference: NHS shortness of breath emergency advice — https://www.nhs.uk/conditions/shortness-of-breath/
 Reference: Northern Ireland poisoning advice — https://www.nidirect.gov.uk/conditions/poisoning
@@ -7000,7 +7111,15 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Methotrexate in later life: blood tests, infections, vaccines and safety (UK guide)
-A: Methotrexate is a common and usually well-tolerated medicine for rheumatoid arthritis and other inflammatory arthritis, and age alone is not a reason to avoid it. In later life the main safety habits are: take it once a week on the same day (never daily), keep every blood test appointment, because the tests check your blood count, liver and kidneys, tell your team straight away about signs of infection such as a high temperature or sore throat, have the vaccines you are invited for and say you take methotrexate, and check with a pharmacist before taking any new medicine. Never change your dose or stop it yourself; your rheumatology team or GP will tell you what to do.
+A: Methotrexate is usually taken once a week for rheumatoid arthritis, with regular blood tests to check the blood and liver. The MHRA has warned about the risk of taking it daily by mistake. Keep to the agreed day, take folic acid as prescribed, and ask your team before any change, especially if you have other long-term conditions.
+> [!NOTE]
+> Methotrexate is usually taken once a week on the same day; taking it daily by mistake can be dangerous.
+> [!NOTE]
+> Regular blood tests are used to watch for effects on blood cells and the liver.
+> [!NOTE]
+> Folic acid is often prescribed on a different day to reduce side effects.
+> [!NOTE]
+> Do not drink alcohol unless your own team has given you specific advice; the NHS default advice is not to drink alcohol with methotrexate.
 Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
 Reference: NHS: How and when to take methotrexate — https://www.nhs.uk/medicines/methotrexate/how-and-when-to-take-methotrexate/
 Reference: NHS: Side effects of methotrexate — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
@@ -7008,7 +7127,7 @@ Reference: NHS: Common questions about methotrexate — https://www.nhs.uk/medic
 Reference: MHRA Drug Safety Update: methotrexate once-weekly — reducing the risk of daily dosing errors — https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing
 Reference: NICE NG100: Rheumatoid arthritis in adults — management — https://www.nice.org.uk/guidance/ng100
 Reference: Arthritis UK (formerly Versus Arthritis): Methotrexate — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
-Reference: NRAS: Methotrexate — https://nras.org.uk/resource/methotrexate/
+Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 Reference: NHS: Flu vaccine — https://www.nhs.uk/vaccinations/flu-vaccine/
 Reference: NHS: Shingles vaccine — https://www.nhs.uk/vaccinations/shingles-vaccine/
 Reference: NHS: Pneumococcal vaccine — https://www.nhs.uk/vaccinations/pneumococcal-vaccine/
@@ -7264,12 +7383,7 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## NSAID Stomach Protection: When You Need a PPI
 URL: https://livingwitharthritis.org.uk/blog/nsaid-stomach-protection-when-you-need-a-ppi
-Last updated: 2026-09-05
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-10-23
-Q: NSAID Stomach Protection: When You Need a PPI
-A: Combining a proton pump inhibitor (PPI) like omeprazole with non-steroidal anti-inflammatory drugs (NSAIDs) significantly reduces the risk of gastrointestinal side effects including stomach ulcers and bleeding. This co-prescription is recommended for individuals at increased risk, such as those with a history of stomach problems, older adults, and those taking blood-thinning medications. PPIs offer vital protection when taking NSAIDs long-term or at higher doses.
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## NSAIDs and Arthritis: Benefits, Risks and Safer Use
 URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks-and-safer-use
@@ -7311,8 +7425,23 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Occupational Therapy for Arthritis in the UK
-A: Occupational therapists (OTs) help people with arthritis maintain independence in daily activities. They teach techniques for joint protection, make custom splints, and recommend home adaptations such as grab rails and kitchen aids. OTs also assist with energy management, helping to balance activity and rest. You can access OT services through your GP, rheumatology department, or local council in the UK.
+A: Occupational therapy helps you find another way to do everyday tasks you find difficult at home, at work or when you go out. You can ask a GP about an NHS referral, or contact your local council about occupational therapy through social services. An OT may suggest techniques, equipment or home adaptations after seeing how you manage.
+> [!NOTE]
+> Occupational therapy aims to improve your ability to do everyday tasks if you are having difficulties.
+> [!NOTE]
+> You can ask a GP about a referral, or contact your local council about occupational therapy through social services.
+> [!NOTE]
+> An OT may look at activities you find hard and suggest another way to do them, including equipment or adaptations.
+> [!NOTE]
+> Larger home adaptations may involve a care needs assessment and, in some cases, a disabled facilities grant.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Reference: NHS: Care services and equipment — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: GOV.UK: Apply for a care needs assessment — https://www.gov.uk/apply-needs-assessment-social-services
+Reference: GOV.UK: Disabled facilities grants — https://www.gov.uk/disabled-facilities-grants
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
 
 ## Olive Oil Polyphenols: A Natural Pain Management Tool
 URL: https://livingwitharthritis.org.uk/blog/olive-oil-polyphenols-pain-management
@@ -7330,11 +7459,22 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Omega-3 Foods for Joint Health (UK Guide)
-A: Long-chain omega-3s (EPA and DHA) from oily fish — or algae oils if you avoid fish — are the food sources most discussed for inflammatory joint health in the UK. Keep a food-first habit (at least one oily-fish portion weekly for many people); higher research-style intakes need a clinician or pharmacist check. Plant ALA helps diet quality but converts poorly to EPA/DHA. Omega-3 foods support an anti-inflammatory pattern; they do not rebuild cartilage or replace NHS care.
-Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/fish-and-shellfish-nutrition/
+A: The NHS advises eating at least two portions of fish a week, including one portion of oily fish, as part of a healthy diet. Oily fish is a source of long-chain omega-3 fats. This is food advice, not a treatment that rebuilds cartilage or replaces agreed NHS care. Ask a clinician before using high-dose supplements.
+> [!NOTE]
+> The NHS recommends at least two portions of fish a week, including one portion of oily fish.
+> [!NOTE]
+> Oily fish such as salmon or sardines is a source of long-chain omega-3 fats as part of a balanced diet.
+> [!NOTE]
+> Omega-3 foods do not rebuild cartilage and should not replace agreed NHS treatment.
+> [!NOTE]
+> Ask a GP or pharmacist before taking fish-oil or high-dose supplements, especially if you are pregnant or take other medicines.
+Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: Diet and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Rheumatoid arthritis in adults: management (NG100) — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 
 ## Orthotics and insoles for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/orthotics-insoles-arthritis-frailty-uk
@@ -7725,14 +7865,7 @@ Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk
 
 ## Polymyalgia rheumatica, frailty and morning stiffness (UK)
 URL: https://livingwitharthritis.org.uk/blog/pmr-frailty-morning-stiffness-uk
-Last updated: 2026-11-02
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
-Q: Polymyalgia rheumatica, frailty and morning stiffness (UK)
-A: Polymyalgia rheumatica (PMR) causes pain and stiffness in the shoulders, neck and hips, usually in people over 50. It is often worse in the morning. It is usually treated with steroids, which need careful monitoring. New headache or vision changes need urgent assessment.
-Reference: NHS: Polymyalgia rheumatica — https://www.nhs.uk/conditions/polymyalgia-rheumatica/
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## PMR steroid tapering, frailty and muscle weakness (UK)
 URL: https://livingwitharthritis.org.uk/blog/pmr-steroid-taper-frailty-weakness-uk
@@ -8022,14 +8155,22 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Rheumatoid arthritis monitoring in later life: blood tests, reviews and what to report (UK guide)
-A: Monitoring rheumatoid arthritis (RA) in later life has two jobs: checking the arthritis is controlled, and checking your medicines are safe. Disease checks usually combine a count of tender and swollen joints, a blood test for inflammation (CRP or ESR) and how you feel; NICE recommends these monthly until RA is controlled, a review 6 months after that, then a review at least once a year. Medicine safety blood tests check your blood count, liver and kidneys at intervals set by your team. Between appointments, report new swollen joints, a flare that will not settle, infection signs, new breathlessness or cough, eye pain, or numbness or weakness in the hands — and never miss a safety blood test without telling your team.
+A: Rheumatoid arthritis care includes regular reviews and blood tests, especially if you take a DMARD such as methotrexate. Tests help watch for medicine effects on the blood and liver, and for disease activity. If you feel unwell with infection symptoms, contact your team and ask what to do about your next dose.
+> [!NOTE]
+> Regular blood tests are part of safe DMARD treatment, not an optional extra.
+> [!NOTE]
+> If you feel unwell with infection symptoms, ask what to do about your next dose rather than waiting for the next routine test.
+> [!NOTE]
+> Keep a list of your medicines and test dates, and tell the team about new symptoms, falls or confusion.
+> [!NOTE]
+> You can report suspected side effects through the MHRA Yellow Card scheme, as well as telling your own team.
 Reference: NICE NG100: Rheumatoid arthritis in adults — recommendations (monitoring and annual review) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: Living with rheumatoid arthritis — regular reviews — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS: Rheumatoid arthritis — treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Rheumatoid arthritis — complications — https://www.nhs.uk/conditions/rheumatoid-arthritis/complications/
 Reference: NHS: Blood tests — https://www.nhs.uk/tests-and-treatments/blood-tests/
 Reference: NHS: How and when to take methotrexate (tests during treatment) — https://www.nhs.uk/medicines/methotrexate/how-and-when-to-take-methotrexate/
-Reference: NRAS: Monitoring RA — https://nras.org.uk/resource/monitoring-ra/
+Reference: NHS: Methotrexate side effects and monitoring — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
 Reference: Arthritis UK (formerly Versus Arthritis): Rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 Reference: MHRA Yellow Card: report a side effect — https://yellowcard.mhra.gov.uk/
@@ -8774,11 +8915,23 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Starting a New Arthritis Medicine: 10 Questions to Ask
-A: Before starting a new arthritis medicine, ask what it is for, how and when to take it, how long it takes to work, what side effects to watch for, what monitoring you need, and what to do if you become ill. Ask about alcohol, other medicines, vaccines and pregnancy plans too. Write the answers down, and always follow your own team's advice rather than changing doses yourself.
+A: Before starting a new arthritis medicine, ask what it is for, how to take it, how long it takes to work, which side effects matter, and what monitoring you need. Ask about other medicines, vaccines, alcohol and pregnancy plans. Write the answers down and follow your own team's advice.
+> [!NOTE]
+> Ask what the medicine is for, how to take it, and how long it usually takes to work.
+> [!NOTE]
+> Ask which side effects are common, which are serious, and who to contact out of hours.
+> [!NOTE]
+> Check what blood tests or other monitoring you will need, and what to do if you become unwell.
+> [!NOTE]
+> Tell the team about other medicines, supplements, vaccines, alcohol and any pregnancy plans.
 Reference: NHS: Medicines A to Z — https://www.nhs.uk/medicines/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
 Reference: BNF: British National Formulary — https://bnf.nice.org.uk/
+Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
+Reference: NHS: Sulfasalazine — https://www.nhs.uk/medicines/sulfasalazine/
+Reference: MHRA Yellow Card scheme — https://yellowcard.mhra.gov.uk/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 
 ## Static exercise bikes for frailty and osteoarthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/static-bike-frail-osteoarthritis-uk
@@ -8831,7 +8984,7 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Steroid Injections vs Tablets for Arthritis: Benefits and Risks
-A: A local steroid injection targets a joint or nearby tissue; tablets and muscle injections act more widely. The right choice depends on the diagnosis, treatment goal and your risks. For osteoarthritis, NICE describes injection relief of 2 to 10 weeks. A suddenly hot, swollen or very painful joint needs urgent assessment. Do not change or stop steroid tablets without your prescriber's plan.
+A: A steroid joint injection acts mainly in that joint, while steroid tablets have a whole-body effect. An intramuscular injection can also have a wider effect. A suddenly hot, swollen joint needs urgent assessment, not a routine flare appointment. Follow your own team's plan for any taper.
 > [!NOTE]
 > A joint injection is targeted, but a muscle injection can act throughout the body. Neither route is risk-free.
 > [!NOTE]
@@ -8846,8 +8999,8 @@ Reference: NHS prednisolone — https://www.nhs.uk/medicines/prednisolone-tablet
 Reference: NHS steroids — https://www.nhs.uk/medicines/steroids/
 Reference: NHS hydrocortisone injection side effects — https://www.nhs.uk/medicines/hydrocortisone-injections/side-effects-of-hydrocortisone-injections/
 Reference: Arthritis UK steroid injections — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/steroid-injections/
-Reference: NRAS steroids — https://nras.org.uk/resource/steroids/
-Reference: Prednisolone 5mg SmPC, withdrawal exceptions — https://www.medicines.org.uk/emc/product/2427/smpc
+Reference: BNF: Prednisolone — https://bnf.nice.org.uk/drugs/prednisolone/
+Reference: NHS: Hydrocortisone injections — https://www.nhs.uk/medicines/hydrocortisone-injections/
 Reference: NHS sepsis emergency advice — https://www.nhs.uk/conditions/sepsis/
 Reference: NHS Addison disease, adrenal crisis — https://www.nhs.uk/conditions/addisons-disease/
 Reference: NHS urgent mental health help — https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/
@@ -8860,8 +9013,23 @@ Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Stopping Arthritis Medication Safely: A Step-By-Step Guide
-A: Stopping arthritis medication should always be a joint decision with your rheumatologist, even if you feel well. Abruptly stopping or significantly reducing effective treatments for inflammatory arthritis can increase flare-up risk and potential joint damage. It is a gradual process, often taking months, with consistent symptom monitoring throughout. If symptoms return, contact your care team promptly.
+A: Do not stop or change an arthritis medicine on your own, even if you feel well. Any change should be agreed with your GP or rheumatology team, because a flare or withdrawal problem can follow a sudden stop. If symptoms return after a planned change, contact your team promptly.
+> [!NOTE]
+> Do not stop a prescribed arthritis medicine suddenly unless your team has told you to.
+> [!NOTE]
+> Steroids in particular often need a planned reduction rather than an abrupt stop.
+> [!NOTE]
+> Feeling well is not, on its own, a reason to stop a disease-modifying medicine without advice.
+> [!NOTE]
+> If symptoms return after a planned change, contact your rheumatology team or GP promptly.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
+Reference: NHS: Prednisolone tablets — https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
+Reference: NHS: Steroids — https://www.nhs.uk/medicines/steroids/
+Reference: NICE NG100: rheumatoid arthritis management — https://www.nice.org.uk/guidance/ng100
+Reference: Arthritis UK: rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
+Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 
 ## Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis
 URL: https://livingwitharthritis.org.uk/blog/straight-leg-raises-knee-osteoarthritis
@@ -8919,7 +9087,7 @@ Reference: NHS pregnancy, breastfeeding and fertility — https://www.nhs.uk/med
 Reference: NHS medicine and herbal checks — https://www.nhs.uk/medicines/sulfasalazine/taking-sulfasalazine-with-other-medicines-and-herbal-supplements/
 Reference: NHS suitability and allergy checks — https://www.nhs.uk/medicines/sulfasalazine/who-can-and-cannot-take-sulfasalazine/
 Reference: Specialist Pharmacy Service monitoring guidance — https://sps.nhs.uk/monitorings/sulfasalazine-monitoring/
-Reference: NRAS sulfasalazine guide — https://nras.org.uk/resource/sulfasalazine/
+Reference: BNF: Sulfasalazine — https://bnf.nice.org.uk/drugs/sulfasalazine/
 Reference: Arthritis UK sulfasalazine guide — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/sulfasalazine/
 Reference: Northern Ireland GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
