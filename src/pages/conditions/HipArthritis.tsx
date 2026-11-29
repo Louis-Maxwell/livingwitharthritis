@@ -5,9 +5,9 @@ import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Users, TrendingUp, Timer, Scale, Moon } from "lucide-react";
+import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Moon } from "lucide-react";
 import { motion } from "framer-motion";
-import { StatCounter, HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
+import { HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
 import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import ConditionBlogStrip from "@/components/ConditionBlogStrip";
@@ -60,8 +60,8 @@ const faqLd = {
     { "@type": "Question", "name": "What does hip arthritis feel like?", "acceptedAnswer": { "@type": "Answer", "text": "Most people feel a deep ache in the groin or front of the hip that worsens with walking, standing up from a chair, or putting on socks. Stiffness is common after sitting and first thing in the morning, usually easing within 30 minutes of moving." } },
     { "@type": "Question", "name": "How do I relieve hip pain while sleeping?", "acceptedAnswer": { "@type": "Answer", "text": "Sleep on your back or on the unaffected side with a firm pillow between your knees to keep the hips aligned. A medium-firm mattress, a warm bath before bed, and a topical NSAID gel applied to the hip help reduce night pain. Avoid sleeping on the painful side and don't tuck your top knee in front of the bottom one — it twists the joint." } },
     { "@type": "Question", "name": "What is the best exercise for hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Glute and hip-abductor strengthening (bridges, clams, side-lying leg raises) combined with low-impact cardio such as cycling, swimming or pool walking is the most evidence-based approach. NICE recommends exercise as a core treatment for everyone with hip OA." } },
-    { "@type": "Question", "name": "Should I keep walking with hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that support the hip and reduces pain over time. Build up gradually, wear cushioned shoes, and use a walking pole in the hand opposite to the painful hip to offload the joint by up to 25%." } },
-    { "@type": "Question", "name": "When is a hip replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Hip replacement is usually considered when pain disturbs sleep, severely limits walking or daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months. UK outcomes are excellent — over 95% of hip replacements still function well at 10 years." } },
+    { "@type": "Question", "name": "Should I keep walking with hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that support the hip and reduces pain over time. Build up gradually, wear cushioned shoes, and use a walking pole in the hand opposite to the painful hip if it feels more comfortable." } },
+    { "@type": "Question", "name": "When is a hip replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Hip replacement is usually considered when pain disturbs sleep, severely limits walking or daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months. A hip replacement is a major operation, and your orthopaedic team can explain likely benefits, risks and recovery for your situation." } },
     { "@type": "Question", "name": "Does losing weight help hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The hip carries roughly three times body weight when walking and up to five times when climbing stairs, so even small weight loss meaningfully reduces joint load and pain." } },
     /* Added 2026-07-28; covered by Louis Maxwell's clinical review of all site content (recorded 23 and 26 Oct 2026, HCPC PH128483). */
     { "@type": "Question", "name": "Can hip arthritis cause pain down the leg?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — this is a well-recognised pattern called referred pain. Hip arthritis pain often radiates to the groin, the front or side of the thigh, and sometimes as far as the knee, because the hip joint shares nerve pathways with these areas. This can make it feel like the problem is in your leg or knee rather than your hip, which is one reason hip arthritis is sometimes initially misdiagnosed. Pain that's worse with weight-bearing or walking, combined with stiffness after rest, points more toward the hip as the true source." } }
@@ -100,14 +100,14 @@ const HipArthritis = () => (
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
       <meta property="og:site_name" content="Living With Arthritis" />
-      <meta property="og:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta property="og:image" content={`${BASE}/og/conditions-hip-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Hip arthritis – symptoms, exercises and treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Hip Arthritis – Symptoms, Exercises & Pain Relief" />
       <meta name="twitter:description" content="Groin or hip pain and stiffness? Learn the signs of hip arthritis, exercises that help, treatment options and when to see a GP." />
-      <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta name="twitter:image" content={`${BASE}/og/conditions-hip-arthritis.png`} />
       <meta name="geo.region" content="GB" />
       <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -143,11 +143,11 @@ const HipArthritis = () => (
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Hip arthritis at a glance</p>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="3.2" suffix="M" label="UK adults with hip OA" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="45" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3" suffix="Ã—" label="Body weight through hip when walking" icon={<Scale className="w-6 h-6" />} color="amber" />
-            <StatCounter value="95" suffix="%" label="Hip replacements lasting 10+ yrs" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <HighlightCard title="Common site" description="Osteoarthritis often affects the hips, knees and small joints of the hands." />
+            <HighlightCard title="Age" description="It becomes more common as people get older." />
+            <HighlightCard title="Core care" description="NICE recommends exercise, and weight management if you are overweight." />
+            <HighlightCard title="Surgery" description="Hip replacement may be considered when other treatments have not helped enough." />
           </div>
         </div>
       </section>
@@ -158,7 +158,7 @@ const HipArthritis = () => (
         <Section icon={Activity} title="What is hip arthritis?">
           <p>Hip arthritis is the gradual wearing down of the cartilage lining the ball-and-socket hip joint (the femoral head and acetabulum). As cartilage thins, the bones underneath thicken, small bony spurs (osteophytes) form, and the joint capsule can become inflamed — producing the familiar mix of groin pain, stiffness and reduced range of motion.</p>
           <h3>How common is it in the UK?</h3>
-          <p>Around <strong>3.2 million</strong> people in the UK live with hip osteoarthritis. Roughly 100,000 hip replacements are performed each year through the UK healthcare system and private sector combined.</p>
+          <p>The NHS notes that osteoarthritis most often causes problems in the knees, hips and small joints of the hands. Hip replacement may be considered when other treatments have not helped enough; discuss options with your clinician.</p>
         </Section>
 
         <Section icon={ThermometerSun} title="What are the symptoms of hip arthritis?">
@@ -206,7 +206,7 @@ const HipArthritis = () => (
           <h3>Low-impact cardio</h3>
           <ul>
             <li><strong>Stationary cycling</strong> — raise the saddle so the hip never bends past 90°</li>
-            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy removes 70–90% of body weight from the joint; avoid breaststroke kick if it provokes groin pain</li>
+            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy reduces the load on the joint; avoid a breaststroke kick if it provokes groin pain</li>
             <li><strong>Walking</strong> — start with 10-minute blocks, build to 30; cushioned shoes and a pole in the opposite hand</li>
           </ul>
           <p>For a step-by-step home routine, follow our <Link to="/guides/hip-exercises-for-osteoarthritis" className="text-primary underline">8-move hip osteoarthritis exercise guide</Link>, or pair this page with our <Link to="/exercises" className="text-primary underline">exercise library</Link> for video-guided sessions.</p>
@@ -226,7 +226,7 @@ const HipArthritis = () => (
         </Section>
 
         <Section icon={Apple} title="What diet helps hip arthritis?">
-          <p>Weight loss is the single most powerful non-surgical treatment for hip arthritis. A 5% reduction in body weight typically delivers a 20–30% drop in hip pain. Pair calorie control with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
+          <p>If you are overweight, NICE recommends weight management as a core treatment for osteoarthritis, alongside exercise. It advises that any amount of weight loss is likely to be beneficial, and that losing 10% of body weight is likely to be better than 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
           <ul>
             <li>Oily fish twice a week (salmon, mackerel, sardines)</li>
             <li>Plenty of vegetables, berries, nuts, olive oil and whole grains</li>
@@ -250,7 +250,7 @@ const HipArthritis = () => (
             <li>Daily glute and hip-abductor programme</li>
             <li>Weight management</li>
             <li>Heat before activity, ice after</li>
-            <li>Walking pole in the hand opposite the painful hip — offloads the joint by ~25%</li>
+            <li>A walking pole in the hand opposite the painful hip may feel more comfortable when walking</li>
           </ul>
           <h3>Medical treatments</h3>
           <ul>
@@ -260,7 +260,7 @@ const HipArthritis = () => (
             <li><strong>Physiotherapy</strong> — supervised exercise plus manual therapy</li>
           </ul>
           <h3>Surgery</h3>
-          <p><strong>Total hip replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. UK outcomes are excellent — over 95% of hip replacements are still functioning well at 10 years and around 85% at 20 years.</p>
+          <p><strong>Total hip replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. A hip replacement is a major operation. The NHS explains what to expect from the procedure and recovery; your orthopaedic team can discuss likely benefits, risks and timescales for you.</p>
         </Section>
 
         <ArticleFaqSection

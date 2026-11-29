@@ -55,8 +55,56 @@ export const NHS_SHOULDER_PAIN: Citation = {
 
 export const NHS_HIP_PAIN: Citation = {
   label: "Hip pain",
-  url: "https://www.nhs.uk/conditions/hip-pain/",
+  url: "https://www.nhs.uk/symptoms/hip-pain/",
   publisher: "NHS",
+};
+
+export const NHS_OA_TREATMENT: Citation = {
+  label: "Osteoarthritis treatment",
+  url: "https://www.nhs.uk/conditions/osteoarthritis/treatment/",
+  publisher: "NHS",
+};
+
+export const NHS_OA_SYMPTOMS: Citation = {
+  label: "Osteoarthritis symptoms",
+  url: "https://www.nhs.uk/conditions/osteoarthritis/symptoms/",
+  publisher: "NHS",
+};
+
+export const NHS_KNEE_PAIN: Citation = {
+  label: "Knee pain",
+  url: "https://www.nhs.uk/symptoms/knee-pain/",
+  publisher: "NHS",
+};
+
+export const NHS_EXERCISE: Citation = {
+  label: "Exercise",
+  url: "https://www.nhs.uk/live-well/exercise/",
+  publisher: "NHS",
+};
+
+export const NHS_RA_SYMPTOMS: Citation = {
+  label: "Rheumatoid arthritis symptoms",
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/",
+  publisher: "NHS",
+};
+
+export const NHS_RA_TREATMENT: Citation = {
+  label: "Rheumatoid arthritis treatment",
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
+  publisher: "NHS",
+};
+
+export const NICE_CKS_OA: Citation = {
+  label: "Clinical Knowledge Summaries: Osteoarthritis",
+  url: "https://cks.nice.org.uk/topics/osteoarthritis/",
+  publisher: "NICE CKS",
+};
+
+export const NICE_CKS_RA: Citation = {
+  label: "Clinical Knowledge Summaries: Rheumatoid arthritis",
+  url: "https://cks.nice.org.uk/topics/rheumatoid-arthritis/",
+  publisher: "NICE CKS",
 };
 
 export const VERSUS_ARTHRITIS_OA: Citation = {
@@ -109,7 +157,10 @@ export const CITATIONS_STEROIDS: Citation[] = [
 export const CITATIONS_RA: Citation[] = [
   NICE_RA_NG100,
   NHS_RHEUMATOID,
+  NHS_RA_SYMPTOMS,
+  NHS_RA_TREATMENT,
   VERSUS_ARTHRITIS_RA,
+  NICE_CKS_RA,
 ];
 
 /** Hip arthritis condition hub */
@@ -117,7 +168,9 @@ export const CITATIONS_HIP: Citation[] = [
   NICE_OA_NG226,
   NHS_HIP_PAIN,
   NHS_OSTEOARTHRITIS,
+  NHS_OA_TREATMENT,
   VERSUS_ARTHRITIS_OA,
+  NICE_CKS_OA,
 ];
 
 /** Shoulder pain relief guide */
@@ -133,6 +186,8 @@ export const CITATIONS_EXERCISE_OA_SAFETY: Citation[] = [
   VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_OSTEOARTHRITIS,
+  NHS_OA_TREATMENT,
+  NHS_EXERCISE,
 ];
 
 /** Hip exercises for osteoarthritis */
@@ -141,6 +196,8 @@ export const CITATIONS_HIP_EXERCISES: Citation[] = [
   VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_HIP_PAIN,
+  NHS_OSTEOARTHRITIS,
+  NHS_OA_TREATMENT,
 ];
 
 /** Knee exercises for osteoarthritis */
@@ -149,6 +206,8 @@ export const CITATIONS_KNEE_EXERCISES: Citation[] = [
   VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_OSTEOARTHRITIS,
+  NHS_OA_TREATMENT,
+  NHS_KNEE_PAIN,
 ];
 
 
@@ -234,7 +293,7 @@ export const NHS_REFERRALS: Citation = {
 
 export const NHS_KNEE_REPLACEMENT: Citation = {
   label: "Knee replacement",
-  url: "https://www.nhs.uk/conditions/knee-replacement/",
+  url: "https://www.nhs.uk/tests-and-treatments/knee-replacement/",
   publisher: "NHS",
 };
 
@@ -271,16 +330,16 @@ export const CITATIONS_DISABILITY_PIP: Citation[] = [
   VERSUS_ARTHRITIS_OA,
 ];
 
-/** /guides/benefits-pip: the claim itself (GOV.UK + Citizens Advice, checked 11 Nov 2026) */
+/** /guides/benefits-pip: the claim itself (GOV.UK / DWP, checked 29 Nov 2026) */
 export const CITATIONS_PIP_CLAIM: Citation[] = [
   GOV_UK_PIP,
+  { label: "PIP eligibility", url: "https://www.gov.uk/pip/eligibility", publisher: "GOV.UK" },
   { label: "How to claim PIP", url: "https://www.gov.uk/pip/how-to-claim", publisher: "GOV.UK" },
+  { label: "Benefit and pension rates 2026 to 2027", url: "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027", publisher: "Department for Work and Pensions" },
   { label: "PIP assessment guide part 1: the assessment process", url: "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process", publisher: "Department for Work and Pensions" },
   { label: "PIP assessment guide part 2: the assessment criteria", url: "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria", publisher: "Department for Work and Pensions" },
   { label: "Challenge a benefit decision (mandatory reconsideration)", url: "https://www.gov.uk/mandatory-reconsideration", publisher: "GOV.UK" },
   { label: "Appeal a benefit decision", url: "https://www.gov.uk/appeal-benefit-decision", publisher: "GOV.UK" },
-  { label: "Check how to fill in your PIP claim form", url: "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/", publisher: "Citizens Advice" },
-  { label: "Getting evidence to support your PIP claim", url: "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/", publisher: "Citizens Advice" },
 ];
 
 /** Waiting-list help */
@@ -321,8 +380,21 @@ export const CITATIONS_KNEE_REPLACEMENT: Citation[] = [
 export const CITATIONS_OA: Citation[] = [
   NICE_OA_NG226,
   NHS_OSTEOARTHRITIS,
+  NHS_OA_SYMPTOMS,
+  NHS_OA_TREATMENT,
   VERSUS_ARTHRITIS_OA,
 ];
+
+/** Knee arthritis condition hub */
+export const CITATIONS_KNEE_ARTHRITIS: Citation[] = [
+  NICE_OA_NG226,
+  NHS_OSTEOARTHRITIS,
+  NHS_OA_TREATMENT,
+  NHS_KNEE_PAIN,
+  VERSUS_ARTHRITIS_OA,
+  NICE_CKS_OA,
+];
+
 
 /** Supplements caution (hub + glucosamine spoke) */
 export const CITATIONS_SUPPLEMENTS: Citation[] = [

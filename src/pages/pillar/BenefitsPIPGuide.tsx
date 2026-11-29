@@ -95,13 +95,13 @@ export default function BenefitsPIPGuide() {
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/benefits-pip" />
       <meta property="og:site_name" content="Living With Arthritis" />
       <meta property="og:locale" content="en_GB" />
-      <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+      <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-benefits-pip.png" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={PIP_GUIDE_META_TITLE} />
       <meta name="twitter:description" content={PIP_GUIDE_DESCRIPTION} />
-      <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+      <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-benefits-pip.png" />
       <script type="application/ld+json">{JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebPage",

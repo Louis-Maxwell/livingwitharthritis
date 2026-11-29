@@ -223,13 +223,13 @@ export default function HipExercisesForOsteoarthritis() {
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Living With Arthritis" />
-        <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-hip-exercises-for-osteoarthritis.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-hip-exercises-for-osteoarthritis.png" />
       </Helmet>
       <PageSchema
         url="/guides/hip-exercises-for-osteoarthritis"
