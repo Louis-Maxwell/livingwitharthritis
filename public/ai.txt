@@ -55,7 +55,7 @@ Information is educational and based on NHS, NICE and GOV.UK sources. It does no
 
 Check the safety advice on each page before you start. A physiotherapist can tailor exercise to you.
 
-- [Exercise hub: home exercises by joint](https://livingwitharthritis.org.uk/exercises)
+- [Exercise and gentle movement](https://livingwitharthritis.org.uk/exercises)
 - [Exercise and arthritis: how to start safely](https://livingwitharthritis.org.uk/guides/exercise)
 - [Knee exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis)
 - [Hip exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis)
@@ -183,7 +183,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Mediterranean Diet for Arthritis: Evidence & UK Plan](https://livingwitharthritis.org.uk/diet/mediterranean-diet-for-arthritis)
 - [Medical Disclaimer | Living With Arthritis](https://livingwitharthritis.org.uk/disclaimer)
 - [Donate to Living With Arthritis | Gift Aid](https://livingwitharthritis.org.uk/donate)
-- [Free Physiotherapy Exercises for Arthritis at Home UK](https://livingwitharthritis.org.uk/exercises)
+- [Exercise and gentle movement | Living With Arthritis](https://livingwitharthritis.org.uk/exercises)
 - [Arthritis FAQs: Symptoms, Treatment, Diet and PIP Help](https://livingwitharthritis.org.uk/faq)
 - [Best Exercises for Arthritis | UK FAQ](https://livingwitharthritis.org.uk/faq/best-exercises-arthritis)
 - [Arthritis Glossary: 110+ UK Terms Explained](https://livingwitharthritis.org.uk/glossary)
@@ -232,7 +232,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Tophi: Meaning & Explanation | Arthritis Glossary](https://livingwitharthritis.org.uk/glossary/tophi)
 - [Uric acid: Meaning & Explanation | Arthritis Glossary](https://livingwitharthritis.org.uk/glossary/uric-acid)
 - [Arthritis Guides Hub | Living With Arthritis](https://livingwitharthritis.org.uk/guides)
-- [Arthritis Pain Relief UK: Movement, Heat & Medicines](https://livingwitharthritis.org.uk/guides/arthritis-pain-relief)
+- [Pain management | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-pain-relief)
 - [Arthritis vs Fibromyalgia | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/arthritis-vs-fibromyalgia)
 - [Can You Claim PIP for Arthritis? | Living With Arthritis](https://livingwitharthritis.org.uk/guides/benefits-pip)
 - [Blue Badge vs Disability Parking Concessions](https://livingwitharthritis.org.uk/guides/blue-badge-vs-disability-parking)
@@ -252,6 +252,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Fall Prevention with Arthritis | UK Strength & Balance](https://livingwitharthritis.org.uk/guides/fall-prevention-older-adults)
 - [Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/frailty-and-arthritis)
 - [Frailty Management With Arthritis | UK Guide](https://livingwitharthritis.org.uk/guides/frailty-management-hub)
+- [Free arthritis advice websites compared | Living With Arthritis](https://livingwitharthritis.org.uk/guides/free-arthritis-advice-websites-compared)
 - [Free Arthritis Resources: Charity Guides and Tools](https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk)
 - [Glucosamine vs Turmeric for Arthritis](https://livingwitharthritis.org.uk/guides/glucosamine-vs-turmeric-arthritis)
 - [Gout vs Pseudogout: What's the Difference?](https://livingwitharthritis.org.uk/guides/gout-vs-pseudogout)
@@ -289,7 +290,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Yoga vs Pilates for Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/yoga-vs-pilates-arthritis)
 - [Arthritis Helpline: Call 07760 512 084, Mon–Fri 9am–5pm | Living With Arthritis](https://livingwitharthritis.org.uk/helpline)
 - [Arthritis Health Library UK | Pain, Exercise & PIP](https://livingwitharthritis.org.uk/library)
-- [Living with arthritis: a daily guide | Living With Arthritis](https://livingwitharthritis.org.uk/living-with-arthritis)
+- [Daily living support | Living With Arthritis](https://livingwitharthritis.org.uk/living-with-arthritis)
 - [Arthritis Flare-Up Action Plan: What to Do (Free Printable)](https://livingwitharthritis.org.uk/resources/flare-action-plan)
 - [PIP Evidence Diary for Arthritis: Free Printable Template](https://livingwitharthritis.org.uk/resources/pip-evidence-diary)
 - [Medical reviewers | Living With Arthritis](https://livingwitharthritis.org.uk/reviewers)
