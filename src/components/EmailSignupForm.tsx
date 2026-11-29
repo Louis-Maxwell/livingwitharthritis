@@ -106,7 +106,7 @@ const EmailSignupForm = memo(({
       <input type="checkbox" checked={consent} onChange={e => setConsent(e.target.checked)}
         className="mt-1 h-4 w-4 shrink-0 accent-primary" />
       <span>I want educational emails and campaign updates from Living With Arthritis.
-        I can unsubscribe by emailing {CONTACT_EMAILS.info}. My email address and request go through FormSubmit to the charity inbox.
+        I can unsubscribe by emailing {CONTACT_EMAILS.info}. My email address and request go through FormSubmit to our inbox.
         Do not enter another person's email. <a href="/privacy" className="underline text-foreground">Privacy policy</a>.</span>
     </label>
   );
@@ -171,7 +171,7 @@ const EmailSignupForm = memo(({
             <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <p className="font-semibold text-emerald-900 text-sm">{successCopy}</p>
-              <p className="text-xs text-emerald-800 mt-1">We do not save signups in a website database. Delivery is by email to the charity inbox (or a draft if email delivery is unavailable).</p>
+              <p className="text-xs text-emerald-800 mt-1">We do not save signups in a website database. Delivery is by email to our inbox (or a draft if email delivery is unavailable).</p>
             </div>
           </div>
         ) : (
