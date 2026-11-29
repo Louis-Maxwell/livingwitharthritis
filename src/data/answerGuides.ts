@@ -22,6 +22,8 @@ export interface AnswerGuideCopy extends SupportPageCopy {
   breadcrumb: string;
   /** Official pages every health statement on the guide comes from. */
   sources: AnswerGuideSource[];
+  /** How the source list is described in the review line. Defaults to "NHS and NICE pages". */
+  sourceLabel?: string;
 }
 
 const CHECKED = "2026-11-29";

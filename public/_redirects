@@ -2054,3 +2054,6 @@
 /blog/what-causes-joint-pain /guides/what-causes-joint-pain 301
 /blog/can-arthritis-be-prevented /guides/can-arthritis-be-prevented 301
 /blog/newly-diagnosed-rheumatoid-arthritis /guides/newly-diagnosed-rheumatoid-arthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/pip-assessment-arthritis /guides/pip-assessment-arthritis 301

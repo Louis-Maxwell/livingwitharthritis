@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { SUPPORT_PAGES } from "../src/data/supportPages";
 import { FREE_RESOURCES_FAQS } from "../src/data/freeResourcesFaqs";
 import { ANSWER_GUIDES } from "../src/data/answerGuides";
+import { NIMT_GUIDES } from "../src/data/nimtGuides";
 const REVIEWED = (JSON.parse(readFileSync("src/data/reviewRecords.json", "utf8")) as { pages: Record<string, string> }).pages;
 
 const PATH = "scripts/ai-head-data.json";
@@ -56,7 +57,7 @@ for (const page of SUPPORT_PAGES) {
     faqs: page.faqs.map((f) => ({ q: f.question, a: f.answer })),
   };
 }
-for (const page of ANSWER_GUIDES) {
+for (const page of [...ANSWER_GUIDES, ...NIMT_GUIDES]) {
   data[page.path] = {
     title: `${page.title} | Living With Arthritis`,
     description: page.description,
@@ -75,4 +76,4 @@ const free = data["/guides/free-arthritis-resources-uk"];
 free.faqs = FREE_RESOURCES_FAQS.map((f) => ({ q: f.question, a: f.answer }));
 
 writeFileSync(PATH, JSON.stringify(data, null, 2) + "\n");
-console.log(`[support-head] synced ${SUPPORT_PAGES.length + ANSWER_GUIDES.length + 1} routes`);
+console.log(`[support-head] synced ${SUPPORT_PAGES.length + ANSWER_GUIDES.length + NIMT_GUIDES.length + 1} routes`);
