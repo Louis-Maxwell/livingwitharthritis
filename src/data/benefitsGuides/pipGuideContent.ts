@@ -249,9 +249,6 @@ ${PIP_HOWTO_HTML}
 <li><a href="https://www.gov.uk/government/publications/example-pip2-how-your-disability-affects-you" rel="noopener">GOV.UK: Example PIP2 – How your disability affects you</a></li>
 <li><a href="https://www.gov.uk/mandatory-reconsideration" rel="noopener">GOV.UK: Challenge a benefit decision (mandatory reconsideration)</a></li>
 <li><a href="https://www.gov.uk/appeal-benefit-decision" rel="noopener">GOV.UK: Appeal a benefit decision</a></li>
-<li><a href="https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/before-claiming/check-you-are-eligible/" rel="noopener">Citizens Advice: Check if you're eligible for PIP</a></li>
-<li><a href="https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/" rel="noopener">Citizens Advice: Check how to fill in your claim form</a></li>
-<li><a href="https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/" rel="noopener">Citizens Advice: Getting evidence to support your PIP claim</a></li>
 <li><a href="https://www.mygov.scot/adult-disability-payment" rel="noopener">mygov.scot: Adult Disability Payment</a></li>
 <li><a href="https://www.nidirect.gov.uk/articles/personal-independence-payment-pip" rel="noopener">nidirect: Personal Independence Payment (Northern Ireland)</a></li>
 </ul>`;

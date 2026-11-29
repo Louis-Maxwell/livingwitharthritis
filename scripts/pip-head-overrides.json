@@ -132,8 +132,16 @@
         "url": "https://www.gov.uk/pip"
       },
       {
+        "name": "GOV.UK: PIP eligibility",
+        "url": "https://www.gov.uk/pip/eligibility"
+      },
+      {
         "name": "GOV.UK: How to claim PIP",
         "url": "https://www.gov.uk/pip/how-to-claim"
+      },
+      {
+        "name": "Department for Work and Pensions: Benefit and pension rates 2026 to 2027",
+        "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027"
       },
       {
         "name": "Department for Work and Pensions: PIP assessment guide part 1: the assessment process",
@@ -150,14 +158,6 @@
       {
         "name": "GOV.UK: Appeal a benefit decision",
         "url": "https://www.gov.uk/appeal-benefit-decision"
-      },
-      {
-        "name": "Citizens Advice: Check how to fill in your PIP claim form",
-        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/"
-      },
-      {
-        "name": "Citizens Advice: Getting evidence to support your PIP claim",
-        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/"
       }
     ]
   }

@@ -60,12 +60,20 @@
         "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/diagnosis/"
       },
       {
+        "name": "NHS: Treating polymyalgia rheumatica",
+        "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/treatment/"
+      },
+      {
         "name": "NICE Clinical Knowledge Summaries: Polymyalgia rheumatica",
         "url": "https://cks.nice.org.uk/topics/polymyalgia-rheumatica/"
       },
       {
         "name": "NHS: Temporal arteritis",
         "url": "https://www.nhs.uk/conditions/temporal-arteritis/"
+      },
+      {
+        "name": "Arthritis UK: Polymyalgia rheumatica (PMR)",
+        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/polymyalgia-rheumatica-pmr/"
       }
     ]
   }

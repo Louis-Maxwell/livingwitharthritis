@@ -27,6 +27,7 @@ import KeyTakeaways from "@/components/article/KeyTakeaways";
 import GeoPageActions from "@/components/geo/GeoPageActions";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import { revisedSinceReview } from "@/lib/routeSchema";
+import ArticleCitations from "@/components/blog/ArticleCitations";
 import {
   Activity,
   Stethoscope,
@@ -410,6 +411,11 @@ const ConditionSubpagePage = () => {
         <SocialShareButtons title={title} slug={`conditions/${cond.slug}/${subpage}`} />
 
         <div className="mt-8 space-y-6">
+          {GEO_SCHEMA[path]?.citations?.length ? (
+            <ArticleCitations
+              citations={GEO_SCHEMA[path].citations!.map((c) => ({ label: c.name, url: c.url }))}
+            />
+          ) : null}
           <EducationalDisclaimerBox lastReviewed={pendingRevision ? undefined : REVIEW_RECORDS.conditionSubpage} reviewStatus={pendingRevision ? "pending" : "reviewed"} pendingText={`Editorial safety update: ${pendingRevision ?? "24 November 2026"}. Awaiting separate clinical review. Earlier review dates do not attest to this revision.`} />
           <TopicClusterNav path={path} />
           <MedicalDisclaimerStrip variant="short" />

@@ -5,9 +5,9 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Users, TrendingUp, Timer, Scale } from "lucide-react";
+import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun } from "lucide-react";
 import { motion } from "framer-motion";
-import { StatCounter, HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
+import { HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
 import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import ConditionBlogStrip from "@/components/ConditionBlogStrip";
@@ -17,6 +17,8 @@ import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import ArticleCitations from "@/components/blog/ArticleCitations";
+import { CITATIONS_KNEE_ARTHRITIS } from "@/data/clinical/ukCitations";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/conditions/knee-arthritis`;
@@ -94,14 +96,14 @@ const KneeArthritis = () => (
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
       <meta property="og:site_name" content="Living With Arthritis" />
-      <meta property="og:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta property="og:image" content={`${BASE}/og/conditions-knee-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Knee arthritis – symptoms, exercises and treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Knee Arthritis – Symptoms, Exercises & Treatment" />
       <meta name="twitter:description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
-      <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta name="twitter:image" content={`${BASE}/og/conditions-knee-arthritis.png`} />
       <meta name="geo.region" content="GB" />
       <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -128,7 +130,7 @@ const KneeArthritis = () => (
             <DirectAnswerCapsule route="/conditions/knee-arthritis" />
             <AeoEnhancement route="/conditions/knee-arthritis" />
             <p className="speakable-intro text-lg text-muted-foreground leading-relaxed">
-              The knee is the most commonly affected joint in osteoarthritis. This guide covers what knee arthritis feels like, the exercises that help most, and the treatment ladder used in the UK — from self-management through to knee replacement.
+              Osteoarthritis most often causes problems in the knees, hips and the small joints of the hands. This guide covers what knee arthritis feels like, the exercises that help most, and the treatment ladder used in the UK — from self-management through to knee replacement.
             </p>
           </motion.div>
         </div>
@@ -137,11 +139,11 @@ const KneeArthritis = () => (
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Knee arthritis at a glance</p>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="4.11" suffix="M" label="UK adults with knee OA" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="45" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="4" suffix="×" label="Force per lb of body weight" icon={<Scale className="w-6 h-6" />} color="amber" />
-            <StatCounter value="50" suffix="%" label="Pain drop with strength training" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <HighlightCard title="Common site" description="Osteoarthritis often affects the knees, hips and small joints of the hands." />
+            <HighlightCard title="Age" description="It becomes more common as people get older." />
+            <HighlightCard title="Core care" description="NICE recommends exercise, and weight management if you are overweight." />
+            <HighlightCard title="Activity" description="The NHS says regular strengthening and fitness exercise usually helps symptoms." />
           </div>
         </div>
       </section>
@@ -155,7 +157,7 @@ const KneeArthritis = () => (
           <p>Knee arthritis is the gradual wearing down of the cartilage that lines the knee joint. The knee has three compartments — medial (inside), lateral (outside) and patellofemoral (under the kneecap) — and arthritis can affect any combination of them.</p>
           <p>As cartilage thins, the bones underneath thicken, small bony spurs (osteophytes) form, and the lining of the joint can become inflamed. This produces the familiar mix of pain, stiffness and swelling.</p>
           <h3>How common is it in the UK?</h3>
-          <p>Around <strong>4.11 million</strong> people in the UK live with knee osteoarthritis, making it the single most common cause of mobility loss in older adults.</p>
+          <p>The NHS notes that osteoarthritis most often causes problems in the knees, hips and small joints of the hands. This guide focuses on the knee.</p>
         </Section>
 
         <Section icon={ThermometerSun} title="What are the symptoms of knee arthritis?">
@@ -203,13 +205,13 @@ const KneeArthritis = () => (
           <h3>Low-impact cardio</h3>
           <ul>
             <li><strong>Stationary cycling</strong> — set the saddle high enough that the knee is almost straight at the bottom</li>
-            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy removes 70–90% of body weight from the joint</li>
+            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy reduces the load on the joint</li>
             <li><strong>Walking</strong> — start with 10-minute blocks, build to 30; cushioned shoes only</li>
           </ul>
         </Section>
 
         <Section icon={Apple} title="What diet helps knee arthritis?">
-          <p>Weight loss is the single most powerful non-surgical treatment for knee arthritis. A 5% reduction in body weight typically delivers a 20–30% drop in knee pain. Pair calorie control with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
+          <p>If you are overweight, NICE recommends weight management as a core treatment for osteoarthritis, alongside exercise. It advises that any amount of weight loss is likely to be beneficial, and that losing 10% of body weight is likely to be better than 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
           <ul>
             <li>Oily fish twice a week (salmon, mackerel, sardines)</li>
             <li>Plenty of vegetables, berries, nuts, olive oil and whole grains</li>
@@ -222,7 +224,7 @@ const KneeArthritis = () => (
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <HighlightCard title="Strength" description="Straight-leg raises and wall sits — start small, build slowly." />
             <HighlightCard title="Cycle" description="Cycling is easier on the knee than running or jumping." />
-            <HighlightCard title="Weight" description="Losing 5% of body weight often eases knee load a lot." />
+            <HighlightCard title="Weight" description="If you are overweight, losing weight is likely to ease the load on the knee." />
             <HighlightCard title="Ice" description="Ten minutes after activity if the knee is warm or swollen." />
           </div>
         </motion.div>
@@ -307,6 +309,7 @@ const KneeArthritis = () => (
 
       <ClusterGpAndLinks path="/conditions/knee-arthritis" />
       <UrgentHelpAndSources path="/conditions/knee-arthritis" />
+      <ArticleCitations citations={CITATIONS_KNEE_ARTHRITIS} />
       <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       <TopicClusterNav path="/conditions/knee-arthritis" />
 <CrossLinkBanner

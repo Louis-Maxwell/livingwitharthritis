@@ -54,7 +54,7 @@
     {
       "id": 1,
       "name": "p0-core-guides",
-      "status": "in_progress",
+      "status": "merged",
       "guides": [
         "hip-replacement-recovery-week-by-week",
         "pip-for-arthritis-uk",
@@ -82,7 +82,26 @@
         "community-alarm-arthritis-frailty-uk",
         "bereavement-arthritis-frailty-living-alone-uk"
       ],
-      "notes": "P0 content batch: 5–8+ verified citations, takeaways, FAQs, word-boundary-safe answers; two stock covers replaced with branded title cards; gout ULT-during-flare wording aligned with Arthritis UK; soft-404 work already shipped in PR 682."
+      "notes": "P0 content batch: 5–8+ verified citations, takeaways, FAQs, word-boundary-safe answers; two stock covers replaced with branded title cards; gout ULT-during-flare wording aligned with Arthritis UK; soft-404 work already shipped in PR 682.",
+      "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/683"
+    },
+    {
+      "id": 2,
+      "name": "p0-standalone-pages",
+      "status": "in_progress",
+      "guides": [
+        "/guides/knee-exercises-for-osteoarthritis",
+        "/guides/benefits-pip",
+        "/guides/can-exercise-make-osteoarthritis-worse",
+        "/guides/hip-exercises-for-osteoarthritis",
+        "/conditions/polymyalgia-rheumatica/symptoms",
+        "/conditions/osteoarthritis",
+        "/conditions/knee-arthritis",
+        "/conditions/hip-arthritis",
+        "/conditions/rheumatoid-arthritis"
+      ],
+      "notes": "Standalone P0 pages: 5–8 verified official citations each; unique OG images; unsourced percentage and prevalence claims corrected to match NHS/NICE wording.",
+      "pr": null
     }
   ]
 }
