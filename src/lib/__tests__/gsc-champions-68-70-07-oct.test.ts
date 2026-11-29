@@ -67,7 +67,7 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
     slug: "best-sleep-positions-joint-pain",
     title: /Best Sleep Positions for Joint Pain.*\(UK\)/i,
     cites: [
-      "https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/",
+      "https://www.nhs.uk/live-well/sleep-and-tiredness/",
       "https://www.nhs.uk/conditions/insomnia/",
       "https://www.nice.org.uk/guidance/ng226",
     ],
