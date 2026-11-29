@@ -315,7 +315,7 @@
   "display_order": 5000,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-knee-osteoarthritis-frailty-staying-steady-home-uk.webp",
-  "word_count": 1413,
+  "word_count": 1414,
   "reading_minutes": 8
  },
  {
@@ -485,7 +485,7 @@
  {
   "slug": "hip-oa-frailty-getting-into-car-uk",
   "title": "Hip osteoarthritis and frailty: getting into a car without a jolt (UK)",
-  "meta_title": "Hip osteoarthritis and frailty: getting into a car without a jolt",
+  "meta_title": "Hip osteoarthritis: getting into a car",
   "excerpt": "Step-by-step tips for getting in and out of a car with painful hip osteoarthritis and frailty, plus aids such as swivel cushions and handy bars.",
   "date": "2026-09-03",
   "updated_at": "2026-11-20T11:30:00.000Z",
@@ -495,7 +495,7 @@
   "keywords": "getting into a car hip arthritis, swivel cushion, car transfer, hip osteoarthritis, frailty, UK",
   "display_order": 4985,
   "image_url": "/openverse/lwa-title-hip-oa-frailty-getting-into-car-uk.webp",
-  "word_count": 479,
+  "word_count": 539,
   "reading_minutes": 3
  },
  {
@@ -511,7 +511,7 @@
   "keywords": "late onset rheumatoid arthritis, rheumatoid arthritis diagnosed over 65, newly diagnosed rheumatoid arthritis older adults, first months RA treatment UK, RA diagnosis later in life",
   "display_order": 4980,
   "image_url": "/openverse/cover-0269-stretching-exercises.webp",
-  "word_count": 1501,
+  "word_count": 1504,
   "reading_minutes": 8
  },
  {
@@ -560,7 +560,7 @@
   "keywords": "rheumatoid arthritis monitoring older adults, RA blood tests how often, DAS28 score explained, RA annual review NICE, what to report rheumatology advice line",
   "display_order": 4976,
   "image_url": "/openverse/lwa-title-ra-monitoring-older-frail-adults-uk.webp",
-  "word_count": 1341,
+  "word_count": 1344,
   "reading_minutes": 7
  },
  {
@@ -577,7 +577,7 @@
   "display_order": 4975,
   "last_reviewed": "2026-11-02",
   "image_url": "/openverse/lwa-title-pmr-frailty-morning-stiffness-uk.webp",
-  "word_count": 302,
+  "word_count": 376,
   "reading_minutes": 2
  },
  {
@@ -1386,8 +1386,8 @@
   "keywords": "kitchen adaptations, arthritis, frailty, kitchen aids, perching stool, kettle tipper, occupational therapy, UK",
   "display_order": 4905,
   "image_url": "/openverse/lwa-title-kitchen-adaptations-arthritis-frailty-uk.webp",
-  "word_count": 399,
-  "reading_minutes": 2
+  "word_count": 487,
+  "reading_minutes": 3
  },
  {
   "slug": "disabled-facilities-grant-arthritis-frailty-uk",
@@ -2156,8 +2156,8 @@
   "display_order": 4846,
   "last_reviewed": "2026-11-02",
   "image_url": "/openverse/lwa-title-falls-response-service-arthritis-uk.webp",
-  "word_count": 345,
-  "reading_minutes": 2
+  "word_count": 408,
+  "reading_minutes": 3
  },
  {
   "slug": "nine-nine-nine-vs-111-arthritis-frailty-uk",
@@ -3082,14 +3082,14 @@
   "date": "2026-10-25",
   "updated_at": "2026-10-25T10:00:00.000Z",
   "category": "Exercise & movement",
-  "cover": "commons-home-exercise-programme-for-arthritis-b1248e.webp",
+  "cover": "lwa-title-arthritis-exercise-programme.webp",
   "author": "Louis Maxwell",
   "keywords": "arthritis exercise programme, gentle exercises for arthritis, arthritis exercise for beginners",
   "display_order": 2000,
   "last_reviewed": "2026-10-29",
-  "image_url": "/openverse/commons-home-exercise-programme-for-arthritis-b1248e.webp",
-  "word_count": 215,
-  "reading_minutes": 2
+  "image_url": "/openverse/lwa-title-arthritis-exercise-programme.webp",
+  "word_count": 596,
+  "reading_minutes": 3
  },
  {
   "slug": "arthritis-health-guides",
@@ -4039,7 +4039,7 @@
   "display_order": 969,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-omega-3-foods-for-joints.webp",
-  "word_count": 635,
+  "word_count": 717,
   "reading_minutes": 4
  },
  {
@@ -4304,8 +4304,8 @@
   "display_order": 953,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-occupational-therapy-arthritis-uk.webp",
-  "word_count": 967,
-  "reading_minutes": 5
+  "word_count": 1075,
+  "reading_minutes": 6
  },
  {
   "slug": "arthritis-and-sleep-problems",
@@ -5833,7 +5833,7 @@
   "keywords": "arthritis flare warning signs, flare triggers, rheumatoid arthritis flare signs, flare tracker printable, predict arthritis flare",
   "display_order": 0,
   "image_url": "/openverse/lwa-arthritis-flare-early-warning-signs.webp",
-  "word_count": 2569,
+  "word_count": 2570,
   "reading_minutes": 13
  },
  {
@@ -5946,12 +5946,12 @@
   "date": "2026-10-10",
   "updated_at": "2026-11-24T19:30:00.000Z",
   "category": "Conditions",
-  "cover": "lwa-arthritis-blood-tests-explained-uk.webp",
+  "cover": "lwa-title-arthritis-blood-tests-explained-uk.webp",
   "author": "Louis Maxwell",
   "keywords": "arthritis blood tests, rheumatoid factor test, anti-CCP test, CRP ESR arthritis, HLA-B27 test, methotrexate blood tests, blood test results arthritis",
   "display_order": 0,
-  "image_url": "/openverse/lwa-arthritis-blood-tests-explained-uk.webp",
-  "word_count": 2678,
+  "image_url": "/openverse/lwa-title-arthritis-blood-tests-explained-uk.webp",
+  "word_count": 2688,
   "reading_minutes": 14
  },
  {
@@ -6638,12 +6638,12 @@
   "date": "2026-09-25",
   "updated_at": "2026-09-25T09:00:00.000Z",
   "category": "Conditions",
-  "cover": "lwa-how-arthritis-is-diagnosed-tests-scans-results.webp",
+  "cover": "lwa-title-how-arthritis-is-diagnosed-tests-scans-results.webp",
   "author": "Louis Maxwell",
   "keywords": "arthritis blood test, how is arthritis diagnosed, CRP ESR, rheumatoid factor, anti-CCP, X-ray arthritis, rheumatology referral",
   "display_order": 0,
   "last_reviewed": "2026-10-23",
-  "image_url": "/openverse/lwa-how-arthritis-is-diagnosed-tests-scans-results.webp",
+  "image_url": "/openverse/lwa-title-how-arthritis-is-diagnosed-tests-scans-results.webp",
   "word_count": 1306,
   "reading_minutes": 7
  },
@@ -6810,8 +6810,8 @@
   "keywords": "sulfasalazine, sulphasalazine, inflammatory arthritis, DMARD, sulfasalazine blood tests, sulfasalazine rash, orange urine",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-starting-sulfasalazine.webp",
-  "word_count": 1553,
-  "reading_minutes": 8
+  "word_count": 1660,
+  "reading_minutes": 9
  },
  {
   "slug": "vaccines-on-dmards-and-biologics-uk-guide",
@@ -7246,8 +7246,8 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-gout-flare-up-diet-foods-avoid.webp",
-  "word_count": 1079,
-  "reading_minutes": 6
+  "word_count": 1215,
+  "reading_minutes": 7
  },
  {
   "slug": "juvenile-arthritis-school-support-parents",
@@ -8254,8 +8254,8 @@
   "keywords": "methotrexate side effects, methotrexate nausea, folic acid, mouth ulcers, methotrexate fatigue, weekly methotrexate safety",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-methotrexate-side-effects.webp",
-  "word_count": 1519,
-  "reading_minutes": 8
+  "word_count": 1629,
+  "reading_minutes": 9
  },
  {
   "slug": "nsaid-stomach-protection-when-you-need-a-ppi",
@@ -8271,7 +8271,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-nsaid-stomach-protection-when-you-need-a-ppi.webp",
-  "word_count": 1219,
+  "word_count": 1213,
   "reading_minutes": 7
  },
  {
@@ -8371,7 +8371,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-dmards-explained-how-methotrexate-slows-rheumatoid-arthritis.webp",
-  "word_count": 1234,
+  "word_count": 1237,
   "reading_minutes": 7
  },
  {
@@ -8404,8 +8404,8 @@
   "keywords": "steroid injections vs tablets arthritis, joint injection prednisolone, steroid injection risks, steroid tablets taper, osteoarthritis steroid injection",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-steroid-routes.webp",
-  "word_count": 1279,
-  "reading_minutes": 7
+  "word_count": 1405,
+  "reading_minutes": 8
  },
  {
   "slug": "early-arthritis-intervention-uk",
