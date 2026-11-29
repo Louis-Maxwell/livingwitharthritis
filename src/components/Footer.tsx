@@ -209,7 +209,7 @@ const Footer = () => {
             )}
             <p className="mt-1.5">Recently registered with the Charity Commission for England and Wales.</p>
             <p className="mt-1.5">
-              {CHARITY.shortName} is an independent charity, not affiliated with Arthritis UK.
+              {CHARITY.shortName} is an independent charity, not part of any other arthritis organisation.
             </p>
             <p className="mt-1.5">
               Educational health information only —{" "}
