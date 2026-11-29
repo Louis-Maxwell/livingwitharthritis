@@ -1040,6 +1040,7 @@
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /self-help-tool /self-help 301
+/blog/free-arthritis-advice-websites-compared /guides/free-arthritis-advice-websites-compared 301
 /sitemap /site-index 301
 /regions/england /arthritis-support 301
 /regions/northern-ireland /blog/free-arthritis-support-northern-ireland 301
