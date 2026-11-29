@@ -9,8 +9,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import {
-  Shield, Users, FileText, Download, MapPin, Mail, Phone,
-  Scale, BookOpen, CheckCircle, Building2, Gavel, Heart, Clock
+  Shield, Users, FileText, MapPin, Mail, Phone,
+  Scale, BookOpen, CheckCircle, Building2, Gavel, Heart
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { CONTACT_EMAILS } from "@/config/contact";
@@ -19,90 +19,14 @@ import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 
 const governancePolicies = [
-  { title: "Conflict of Interest Policy", desc: "All trustees declare interests annually. No trustee may benefit financially from the charity." },
-  { title: "Safeguarding Policy", desc: "Comprehensive DBS checks and safeguarding procedures for all staff and volunteers working with vulnerable adults." },
-  { title: "Financial Controls Policy", desc: "Dual-signatory banking, quarterly financial reviews, and annual independent examination of accounts." },
-  { title: "Data Protection (GDPR)", desc: "Full compliance with UK GDPR. Data Protection Officer appointed. Privacy Impact Assessments conducted." },
-  { title: "Complaints Procedure", desc: "Formal complaints process with acknowledgement within 5 working days and resolution within 28 days." },
-  { title: "Equality & Diversity", desc: "Committed to equal access regardless of age, disability, ethnicity, gender, religion, or sexual orientation." },
-];
-
-const meetingSchedule = [
-  { quarter: "Q1 (Jan–Mar)", focus: "Annual planning, budget approval, strategy review" },
-  { quarter: "Q2 (Apr–Jun)", focus: "Programme evaluation, risk assessment, partnership review" },
-  { quarter: "Q3 (Jul–Sep)", focus: "Mid-year financial review, impact measurement, AGM preparation" },
-  { quarter: "Q4 (Oct–Dec)", focus: "Annual accounts review, annual report drafting, forward planning" },
+  { title: "Privacy and data", desc: "Read how information submitted through the website is handled.", href: "/privacy" },
+  { title: "Safeguarding", desc: "Read the published safeguarding information and how to raise a concern.", href: "/safeguarding" },
+  { title: "Complaints", desc: "Read how to contact the charity with a complaint.", href: "/complaints" },
+  { title: "Accessibility", desc: "Read the accessibility statement and how to report a barrier.", href: "/accessibility" },
 ];
 
 const Governance = () => {
   useEffect(() => injectJsonLd("ld-charity-governance", buildCharitySchema()), []);
-  const handleDownloadConstitution = () => {
-    // Generate a simple text-based constitution document
-    const constitutionText = `
-CONSTITUTION OF LIVING WITH ARTHRITIS
-======================================
-A Charitable Incorporated Organisation (CIO)
-
-Date of Registration: 15 June 2026
-
-1. NAME
-The name of the Charitable Incorporated Organisation is "Living With Arthritis" ("the CIO").
-
-2. NATIONAL LOCATION
-The CIO's principal office is in England and Wales.
-
-3. OBJECTS
-The objects of the CIO are:
-(a) To relieve the suffering of people affected by arthritis and related musculoskeletal conditions through the provision of information, education, and support services;
-(b) To advance the education of the general public about arthritis, its causes, prevention, treatment, and management;
-(c) To promote research into the causes, treatment, and management of arthritis and to publish the useful results thereof.
-
-4. POWERS
-The CIO has power to do anything which is calculated to further its objects or is conducive or incidental to doing so.
-
-5. APPLICATION OF INCOME AND PROPERTY
-(a) The income and property of the CIO shall be applied solely towards the promotion of the objects.
-(b) No part of the income or property shall be paid or transferred to the trustees except in payment of reasonable expenses.
-
-6. BENEFITS AND PAYMENTS TO TRUSTEES
-No trustee may receive any payment of money or benefit in kind from the CIO except:
-(a) Reimbursement of reasonable out-of-pocket expenses;
-(b) Interest on money lent to the CIO at a reasonable rate.
-
-7. MEMBERSHIP
-The CIO does not have a wider membership beyond the charity trustees.
-
-8. CHARITY TRUSTEES
-(a) The CIO shall have a minimum of three and a maximum of twelve charity trustees.
-(b) Trustees are appointed for a term of three years, renewable once.
-(c) The board shall meet at least quarterly.
-
-9. DECISION MAKING
-(a) Decisions may be taken at meetings or by written resolution.
-(b) Each trustee has one vote. Decisions require a simple majority.
-(c) The chair has a casting vote.
-
-10. AMENDMENT
-This constitution may be amended by a resolution agreed by not less than two-thirds of the trustees.
-
-11. DISSOLUTION
-(a) If the CIO is wound up, any remaining assets shall be given to another charity with similar purposes.
-(b) Assets may not be distributed to trustees or members.
-
-Adopted on 15 June 2026.
-Amended on 1 January 2024.
-
-Regulated by the Charity Commission for England and Wales.
-    `.trim();
-
-    const blob = new Blob([constitutionText], { type: "text/plain" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "Living-With-Arthritis-Constitution.txt";
-    a.click();
-    URL.revokeObjectURL(url);
-  };
 
   return (
     <>
@@ -124,7 +48,7 @@ Regulated by the Charity Commission for England and Wales.
             "@id": `${CHARITY.siteUrl}/#organization`,
             "@type": "NGO",
             name: CHARITY.legalName,
-            foundingDate: String(CHARITY.foundedYear),
+            
             identifier: {
               "@type": "PropertyValue",
               propertyID: "GB-CHC",
@@ -156,13 +80,8 @@ Regulated by the Charity Commission for England and Wales.
           </div>
         }
         title={<>Our <span className="text-primary">Governance</span> &amp; Constitution</>}
-        subtitle="Full transparency on how Living With Arthritis is governed, our board of trustees, and our founding constitution. Regulated by the Charity Commission for England and Wales."
+        subtitle="Check our official charity record, find published policies and contact us about governance. Registered with the Charity Commission for England and Wales."
       />
-      <div className="container mx-auto px-6 md:px-10 max-w-5xl -mt-4 mb-6">
-        <p className="text-xs text-muted-foreground flex items-center gap-1.5">
-          <Clock className="w-3 h-3" /> Last updated: March 2026
-        </p>
-      </div>
 
       <main id="main-content">
         {/* Registered Details */}
@@ -234,13 +153,10 @@ Regulated by the Charity Commission for England and Wales.
                 <div className="flex-1 text-center md:text-left">
                   <h2 className="text-xl font-bold text-foreground mb-2">Our Governing Document</h2>
                   <p className="text-sm text-muted-foreground leading-relaxed max-w-xl">
-                    Our constitution sets out our charitable objects, trustee responsibilities, and how the organisation is governed.
-                    It is publicly available as required by the Charity Commission.
+                    Use the Charity Commission register to check the charity's legal record. Contact us if you need a copy of the adopted governing document. This page does not generate or substitute a constitution.
                   </p>
                 </div>
-                <Button onClick={handleDownloadConstitution} className="rounded-full px-6 h-11 font-semibold shrink-0">
-                  <Download className="w-4 h-4 mr-2" /> Download Constitution
-                </Button>
+                <a href={CHARITY.registerUrl} target="_blank" rel="noopener noreferrer" className="rounded-full px-6 py-3 font-semibold border border-border text-foreground">View official register</a>
               </CardContent>
             </Card>
           </div>
@@ -255,7 +171,7 @@ Regulated by the Charity Commission for England and Wales.
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Charitable Objects</h2>
-                <p className="text-sm text-muted-foreground">Our legally defined purposes as registered with the Charity Commission</p>
+                <p className="text-sm text-muted-foreground">A plain-language summary of our focus, not a reproduction of the legal governing document</p>
               </div>
             </div>
             <div className="space-y-4">
@@ -295,39 +211,14 @@ Regulated by the Charity Commission for England and Wales.
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Board of Trustees</h2>
-                <p className="text-sm text-muted-foreground">Our board meets quarterly to review finances, impact, strategy, and compliance</p>
+                <p className="text-sm text-muted-foreground">For the current trustee record, check the Charity Commission register.</p>
               </div>
             </div>
 
             <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 text-center">
               <p className="text-muted-foreground text-sm">
-                Trustee names and biographies will be published here once confirmed.
+                Use the official register for trustee details. Contact the charity with governance questions; we do not present an unverified meeting schedule or trustee biography here.
               </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Meeting Schedule */}
-        <section className="py-14 lg:py-20 bg-muted/20">
-          <div className="container mx-auto px-6 md:px-10 max-w-5xl">
-            <div className="flex items-center gap-3 mb-8">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Clock className="w-5 h-5 text-primary" />
-              </div>
-              <div>
-                <h2 className="text-2xl font-bold text-foreground">Quarterly Board Meetings</h2>
-                <p className="text-sm text-muted-foreground">Our trustees meet four times a year to govern the charity</p>
-              </div>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-4">
-              {meetingSchedule.map((m) => (
-                <Card key={m.quarter} className="border border-border/40">
-                  <CardContent className="p-5">
-                    <h3 className="font-semibold text-foreground text-sm mb-1">{m.quarter}</h3>
-                    <p className="text-sm text-muted-foreground">{m.focus}</p>
-                  </CardContent>
-                </Card>
-              ))}
             </div>
           </div>
         </section>
@@ -341,7 +232,7 @@ Regulated by the Charity Commission for England and Wales.
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Governance Policies</h2>
-                <p className="text-sm text-muted-foreground">Key policies ensuring we operate responsibly and transparently</p>
+                <p className="text-sm text-muted-foreground">Links to the information currently published on this website</p>
               </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
@@ -359,6 +250,7 @@ Regulated by the Charity Commission for England and Wales.
                         <CheckCircle className="w-4 h-4 text-primary shrink-0" /> {p.title}
                       </h3>
                       <p className="text-xs text-muted-foreground leading-relaxed">{p.desc}</p>
+                      <Link to={p.href} className="inline-block mt-3 text-sm underline text-foreground">Read the page</Link>
                     </CardContent>
                   </Card>
                 </motion.div>
@@ -373,7 +265,7 @@ Regulated by the Charity Commission for England and Wales.
             <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-3">Questions About Our Governance?</h2>
             <p className="text-sm text-muted-foreground mb-6 leading-relaxed max-w-md mx-auto">
-              We welcome enquiries about how we operate. Contact our trustees directly or view our other compliance pages.
+              We welcome enquiries about how we operate. Contact the charity or view the pages below.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <Link to="/trust">
