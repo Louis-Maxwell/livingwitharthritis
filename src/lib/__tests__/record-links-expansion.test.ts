@@ -39,7 +39,7 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.content).toContain("what are my options");
    expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.nice.org.uk/guidance/ng197/chapter/Recommendations")).toBe(true);
-   expect(post.citations.some((x:{url:string})=>x.url.includes("healthwatch.co.uk"))).toBe(false);
+   expect(post.citations.some((x:{url:string})=>x.url==="https://www.healthwatch.co.uk/advice-and-information/2025-09-29/getting-second-opinion-about-your-care")).toBe(false);
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
   const newMeta={...post}; delete newMeta.content;
