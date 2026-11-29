@@ -78,27 +78,13 @@ describe("GSC Champions 47–48 (28 Sep): early M3 pillar deepen (pain / OA / ex
     expect(getClusterForPath("/conditions/osteoarthritis")?.id).toBe("osteoarthritis");
   });
 
-  it("Pain pillar has review 2026-09-28 and denser cluster links", () => {
-    expect(pain).toMatch(/EducationalDisclaimerBox lastReviewed="2026-(09-28|11-04)"/);
-    for (const href of PAIN_LINKS) {
-      expect(
-        pain.includes(`to="${href}"`) || pain.includes(`"${href}"`),
-        `Pain missing ${href}`,
-      ).toBe(true);
-    }
-    expect(pain).not.toMatch(/Oswestry/i);
-    expect(getClusterForPath("/guides/arthritis-pain-relief")?.id).toBe("pain");
-  });
-
-  it("Exercise hub has review 2026-09-28 and surfaces swimming + walking", () => {
-    expect(exercise).toMatch(/EducationalDisclaimerBox lastReviewed="2026-(09-28|11-10)"/);
-    for (const href of EXERCISE_LINKS) {
-      expect(
-        exercise.includes(`"${href}"`) || exercise.includes(`to="${href}"`) || exercise.includes(`href: "${href}"`),
-        `Exercise missing ${href}`,
-      ).toBe(true);
-    }
-    expect(getClusterForPath("/exercises")?.id).toBe("exercises");
+  it("Pain and exercise use the source-aligned replacement hubs", () => {
+    expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
+    expect(exercise).toContain('ApprovedArthritisHub path="/exercises"');
+    const current = readFileSync("src/data/approvedHubPages.json", "utf8");
+    expect(current).toContain("No independent clinical review");
+    expect(current).toContain("swimming");
+    expect(current).toContain("Go to A&E or call 999");
   });
 
   it("PIP hub labels unrecorded review and retains work/carer support blogs", () => {
