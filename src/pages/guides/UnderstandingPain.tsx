@@ -485,6 +485,12 @@ const UnderstandingPain = () => (
         <p className="text-sm font-semibold text-foreground m-0 mb-3">Related help</p>
         <ul className="text-sm text-muted-foreground space-y-2 m-0 list-disc list-inside">
           <li>
+            <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">
+              What causes joint pain?
+            </Link>{" "}
+            — common causes and when to get help
+          </li>
+          <li>
             <Link to="/guides/arthritis-pain-relief" className="text-primary underline underline-offset-2">
               Arthritis pain relief
             </Link>{" "}

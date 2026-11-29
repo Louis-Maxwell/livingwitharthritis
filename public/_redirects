@@ -2049,3 +2049,8 @@
 /blog/meditation-vs-cbt-arthritis-pain /guides/meditation-vs-cbt-arthritis-pain 301
 /blog/cold-plunge-vs-warm-bath-arthritis /guides/cold-plunge-vs-warm-bath-arthritis 301
 /blog/dog-arthritis-supplements-vs-prescription /guides/dog-arthritis-supplements-vs-prescription 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/what-causes-joint-pain /guides/what-causes-joint-pain 301
+/blog/can-arthritis-be-prevented /guides/can-arthritis-be-prevented 301
+/blog/newly-diagnosed-rheumatoid-arthritis /guides/newly-diagnosed-rheumatoid-arthritis 301

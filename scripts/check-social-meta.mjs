@@ -43,6 +43,10 @@ for (const file of walk(ROOT)) {
     // Indexable support pages share a layout that writes OG/Twitter tags itself.
     (src.includes('from "./SupportPageLayout"') &&
       readFileSync("src/pages/support/SupportPageLayout.tsx", "utf8").includes('property="og:title"')) ||
+    // Answer-first guides wrap the same support layout.
+    (src.includes('from "./AnswerGuideShell"') &&
+      readFileSync("src/pages/guides/AnswerGuideShell.tsx", "utf8").includes('from "@/pages/support/SupportPageLayout"')) ||
+    src.includes('from "@/pages/support/SupportPageLayout"') ||
     // CorporatePartnerships delegates its whole page and path-specific head.
     (src.includes('import CorporateGiving from "@/pages/CorporateGiving"') &&
       src.includes('return <CorporateGiving path="/corporate-partnerships" />')) ||
