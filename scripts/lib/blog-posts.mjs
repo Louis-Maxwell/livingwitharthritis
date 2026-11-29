@@ -7,6 +7,7 @@
  * Schema: src/lib/blog/schema.ts (validated by scripts/generate-blog-catalog.ts
  * and src/lib/__tests__/blog-catalog-integrity.test.ts).
  */
+import { neutralBlogIdentity } from '../../src/lib/neutralIdentity.mjs';
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
 
@@ -39,7 +40,7 @@ export function readAllBlogPosts(root = process.cwd()) {
 
 /** Published guides only. */
 export function readPublishedBlogPosts(root = process.cwd()) {
-  return readAllBlogPosts(root).filter((p) => p.is_published !== false);
+  return readAllBlogPosts(root).filter((p) => p.is_published !== false).map(neutralBlogIdentity);
 }
 
 /** Plain-text word count of an HTML/Markdown body. */
