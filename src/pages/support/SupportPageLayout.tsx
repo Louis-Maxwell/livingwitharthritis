@@ -11,6 +11,9 @@ import type { SupportPageCopy } from "@/data/supportPages";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
+/** Reviewer as stated on reviewed answer guides. */
+const PAGE_REVIEWER = { name: "Louis Maxwell", jobTitle: "Operations Director", identifier: "HCPC PH128483" };
+
 interface SupportPageLayoutProps {
   page: SupportPageCopy;
   badge: string;
@@ -18,13 +21,15 @@ interface SupportPageLayoutProps {
   children: ReactNode;
   /** Short note on what the page is based on and who is responsible for it. */
   responsibility: ReactNode;
+  /** Recorded clinical review (src/data/reviewRecords.json); adds MedicalWebPage reviewedBy/lastReviewed. */
+  lastReviewed?: string;
 }
 
 /**
  * Indexable support-service page. The answer box, visible FAQ and FAQPage
  * JSON-LD all come from the same `page` copy, so they cannot drift.
  */
-export default function SupportPageLayout({ page, badge, breadcrumbs, children, responsibility }: SupportPageLayoutProps) {
+export default function SupportPageLayout({ page, badge, breadcrumbs, children, responsibility, lastReviewed }: SupportPageLayoutProps) {
   const url = `${CHARITY.siteUrl}${page.path}`;
   const updated = new Date(page.updatedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   return (
@@ -42,7 +47,14 @@ export default function SupportPageLayout({ page, badge, breadcrumbs, children, 
         <meta name="twitter:title" content={page.title} />
         <meta name="twitter:description" content={page.description} />
       </Helmet>
-      <PageSchema url={page.path} faqs={page.faqs} idPrefix={page.path.replace(/\//g, "-").replace(/^-/, "")} />
+      <PageSchema
+        url={page.path}
+        faqs={page.faqs}
+        idPrefix={page.path.replace(/\//g, "-").replace(/^-/, "")}
+        {...(lastReviewed
+          ? { name: page.title, description: page.description, lastReviewed, reviewedBy: PAGE_REVIEWER, reviewerAsGiven: true }
+          : {})}
+      />
       <Header />
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero title={page.h1} subtitle={page.description} badge={badge} />

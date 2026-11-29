@@ -8,7 +8,7 @@ export default function ConnectGroups() {
       page={CONNECT_GROUPS_PAGE}
       badge="Peer support"
       breadcrumbs={[{ label: "Community", href: "/community" }, { label: "Connect Groups" }]}
-      responsibility={<p>Run by Living With Arthritis. Details of other charities&apos; peer support were checked on their own websites on 28 November 2026.</p>}
+      responsibility={<p>Run by Living With Arthritis. Details of other charities&apos; peer support were checked on their own websites on 28 November 2026. Group size and facilitation confirmed on 29 November 2026.</p>}
     >
       <section aria-labelledby="connect-enquiry-heading" className="not-prose mb-8 rounded-xl border border-primary/20 bg-primary/5 p-5 sm:p-6">
         <h2 id="connect-enquiry-heading" className="text-xl font-semibold text-foreground">Ask about a group</h2>
@@ -17,10 +17,21 @@ export default function ConnectGroups() {
         <p className="mt-3 text-sm text-muted-foreground">This is an enquiry, not a group booking or confirmation of a place. The contact form opens a draft in your email app. Check it and press Send there.</p>
       </section>
 
+      <h2>How Connect Groups are run</h2>
+      <ul>
+        <li><strong>Who runs them:</strong> each group is run by a physiotherapist.</li>
+        <li><strong>Group size:</strong> up to 30 people.</li>
+        <li><strong>Cost:</strong> free to join.</li>
+      </ul>
+      <p>Ask us about the groups available to you using the enquiry button above.</p>
+
       <h2>Why peer support helps</h2>
       <p>
+        The NHS says many people with <a href="https://www.nhs.uk/conditions/osteoarthritis/living-with/" rel="noopener noreferrer" target="_blank">osteoarthritis</a> or <a href="https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/" rel="noopener noreferrer" target="_blank">rheumatoid arthritis</a> find it helpful to talk to other people in a similar position, in a group or one to one.
+      </p>
+      <p>
         Peer support can help when appointments are short and friends or family do not fully understand flares, pacing or treatment side effects.
-        A group is a space to share what is working, ask practical questions and feel less alone. It does not replace your GP, pharmacist or clinical team, and no medical advice is given in groups.
+        A group is a space to share what is working, ask practical questions and feel less alone. It does not replace your GP, pharmacist or clinical team, and no individual medical advice is given in groups.
       </p>
 
       <h2>Other peer support in the UK</h2>

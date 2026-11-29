@@ -69,6 +69,15 @@ export const ORGANIZATION_PAYLOAD = {
       contactType: "customer support",
       availableLanguage: ["English", "en-GB"],
       areaServed: "GB",
+      // Helpline hours confirmed by Louis Maxwell on 29 November 2026 (UK time).
+      hoursAvailable: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "09:00",
+          closes: "17:00",
+        },
+      ],
     },
   ],
   knowsAbout: ["Arthritis information", "Musculoskeletal health", "UK disability benefits information"],
