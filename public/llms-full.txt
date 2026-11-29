@@ -75,7 +75,11 @@ Each line names the page on this site that answers the question. Check the page 
 - Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
 - How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
-- Newly diagnosed with arthritis or rheumatoid arthritis: https://livingwitharthritis.org.uk/guides/newly-diagnosed | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
+- Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
+- Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
+- What causes joint pain?: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
+- Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
+- Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
 - Arthritis helpline: who to call: https://livingwitharthritis.org.uk/helpline
 - Arthritis peer support groups: https://livingwitharthritis.org.uk/community/connect-groups
@@ -1238,6 +1242,28 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
+## Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
+Last updated: 2026-11-29
+Clinical review: check the status displayed on the source page.
+Q: Can arthritis be prevented?
+A: Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.
+Q: Can you prevent osteoarthritis?
+A: Not altogether, says the NHS, but you may lower your risk by avoiding injury and living a healthy lifestyle: regular exercise, good posture, not staying in one position for too long, and losing weight if you are overweight. The NHS suggests at least 150 minutes of moderate aerobic activity a week, plus strength exercises on 2 or more days.
+Q: What increases the risk of osteoarthritis?
+A: The NHS lists joint injury, other joint conditions such as rheumatoid arthritis or gout, getting older, family history, obesity and being a woman. Exercise or a job that puts frequent strain on your joints can also increase the risk.
+Q: Can you prevent rheumatoid arthritis?
+A: The NHS does not describe a way to prevent it. Rheumatoid arthritis is an autoimmune condition, and the NHS says it is not clear what triggers it. Your risk is higher if you are a woman, have a family history of it, or smoke. Early diagnosis and treatment can stop it getting worse and reduce the risk of joint damage.
+Q: Can you prevent gout attacks?
+A: Healthy lifestyle choices may stop or reduce further attacks. The NHS suggests losing weight if you are overweight (avoiding crash diets), having alcohol-free days and no more than 14 units a week, drinking plenty of fluids, exercising regularly, trying to quit smoking and cutting down on sugary drinks and snacks.
+Q: Can you stop arthritis getting worse?
+A: Treatment and self-care can help. The NHS says osteoarthritis does not necessarily get worse over time and can sometimes improve, and regular exercise, losing weight if needed and suitable footwear can help. For rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, ideally within 3 months of persistent symptoms.
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+
 ## Can Exercise Make Osteoarthritis Worse? | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/can-exercise-make-osteoarthritis-worse
 Last updated: 2026-07-01
@@ -1532,28 +1558,53 @@ Last updated: 2026-09-29
 Clinical review: check the status displayed on the source page.
 Q: What should I do after an arthritis diagnosis?
 A: Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.
-Q: Iâve just been diagnosed â what should I do first?
-A: Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Donât rush major treatment decisions in the first week.
+Q: What support is available when you are newly diagnosed with arthritis?
+A: Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (weekdays, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650.
+Q: I’ve just been diagnosed — what should I do first?
+A: Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Don’t rush major treatment decisions in the first week.
 Q: Will I become disabled?
 A: Most people with arthritis stay independent throughout their lives with the right treatment. Outcomes have improved dramatically over the last 20 years thanks to earlier diagnosis, better medications, and stronger evidence for exercise and self-management.
 Q: Should I stop exercising?
-A: No â almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if youâre unsure where to begin.
+A: No — almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if you’re unsure where to begin.
 Q: Is arthritis hereditary?
-A: Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isnât the whole story. Lifestyle, weight, joint injuries and environment all play significant roles.
+A: Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isn’t the whole story. Lifestyle, weight, joint injuries and environment all play significant roles.
 Q: Can I still work?
-A: Yes â most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details.
+A: Yes — most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details.
 Q: Do I need to change my diet?
-A: A Mediterranean-style diet has the strongest evidence for arthritis â plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters.
+A: A Mediterranean-style diet has the strongest evidence for arthritis — plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters.
 Q: What about supplements?
-A: Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting â several interact with arthritis medications.
+A: Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications.
 Q: When should I call my team between appointments?
-A: Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Donât wait if something feels wrong.
+A: Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong.
 Q: Can I claim any benefits?
 A: If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process.
 Q: How do I find other people with arthritis?
-A: Our free Connect Groups are facilitated peer communities â online and in-person, by condition or life stage. Sharing the experience with people who get it makes a real difference to wellbeing and outcomes.
+A: Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+
+## Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis
+Last updated: 2026-11-29
+Clinical review: check the status displayed on the source page.
+Q: Newly diagnosed with rheumatoid arthritis: what to do
+A: If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.
+Q: What should I do first after a rheumatoid arthritis diagnosis?
+A: Start the treatment your rheumatology team offers, ask them to explain the risks and benefits of each option, and find out who your named contact is. NICE says you should have rapid access to specialist care in a flare, information on how to get it, and ongoing monitoring of your medicines.
+Q: What treatment will I be offered first?
+A: NICE recommends one conventional disease-modifying medicine (cDMARD), usually methotrexate, leflunomide or sulfasalazine, as soon as possible and ideally within 3 months of persistent symptoms. Hydroxychloroquine may be considered for mild disease. A short course of steroids may be used while the DMARD starts to work.
+Q: What is the aim of treatment?
+A: NICE calls it treat-to-target: the aim is remission, or low disease activity if remission cannot be reached. Your team may check blood tests (CRP) and a disease activity score monthly until you reach the target, and may try other medicines, one after another, if the first does not work well enough.
+Q: Who else can help me?
+A: NICE says adults with rheumatoid arthritis should have access to a multidisciplinary team, including specialist physiotherapy, occupational therapy if daily tasks or hand function are difficult, a podiatrist for foot problems, and psychological support to help you adjust. You can also ask about self-management education.
+Q: Will changing my diet help rheumatoid arthritis?
+A: NICE says there is no strong evidence that changing your diet will help your arthritis, but you could follow the principles of a Mediterranean diet: more bread, fruit, vegetables and fish, less meat, and plant-oil products instead of butter and cheese.
+Q: Can I keep working with rheumatoid arthritis?
+A: Many people can. The NHS says early diagnosis and the right treatment let many people go months or even years between flares, which can help them lead full lives and continue regular employment.
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
 ## NHS vs Private Rheumatology in the UK
 URL: https://livingwitharthritis.org.uk/guides/nhs-vs-private-rheumatology
@@ -1837,6 +1888,26 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
+## What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
+Last updated: 2026-11-29
+Clinical review: check the status displayed on the source page.
+Q: What causes joint pain?
+A: Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.
+Q: What are the most common causes of joint pain?
+A: The NHS lists sprains and strains, osteoarthritis, bursitis, rheumatoid arthritis, gout and joint infection (septic arthritis) as possible causes. Perimenopause and menopause can also cause aching, painful joints because of lower oestrogen levels. Do not self-diagnose: see a GP if you are worried.
+Q: How do I know if my joint pain is arthritis?
+A: Only a GP or other health professional can tell you. The NHS says a GP may suspect osteoarthritis if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer stiffness in the morning can be a sign of rheumatoid arthritis.
+Q: When should I see a GP about joint pain?
+A: The NHS says see a GP if joint pain stops you doing normal activities or affects your sleep, the pain or swelling is getting worse or keeps coming back, it has not improved after 2 weeks of treating it at home, or your joints are stiff for more than 30 minutes after waking up.
+Q: When is joint pain an emergency?
+A: Ask for an urgent GP appointment or contact NHS 111 if the joint is swollen and the skin feels hot, or you feel unwell, have a high temperature or feel hot, cold or shivery. Go to A&E or call 999 for very bad pain after a fall or injury, if you cannot walk or put weight on the joint, or the joint has moved out of place.
+Q: How can I ease joint pain at home?
+A: The NHS suggests resting the joint if you can, using an ice pack wrapped in a towel for up to 20 minutes every 2 to 3 hours, asking a pharmacist or GP which painkiller to take, losing weight if you are overweight, and eating a healthy diet and exercising regularly. Do not stop moving the joint completely, and do not smoke.
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+
 ## Yoga vs Pilates for Arthritis | UK Comparison Guide
 URL: https://livingwitharthritis.org.uk/guides/yoga-vs-pilates-arthritis
 Last updated: 2026-07-04
@@ -2117,7 +2188,7 @@ Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
 ## Adult Children as Carers: Managing Roles, Boundaries and Family Dynamics
 URL: https://livingwitharthritis.org.uk/blog/adult-children-as-caregivers-arthritis
-Last updated: 2026-09-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -2645,12 +2716,20 @@ Reference: https://rmdopen.bmj.com/content/9/3/e003350 — https://rmdopen.bmj.c
 
 ## Managing Arthritis Fatigue – A UK Guide
 URL: https://livingwitharthritis.org.uk/blog/arthritis-fatigue-management-uk
-Last updated: 2026-10-02
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Managing Arthritis Fatigue – A UK Guide
 A: Arthritis fatigue is extreme tiredness that is not fully fixed by sleep. Inflammation, pain, poor sleep, mood, medicines and deconditioning can all contribute. Pace activity, protect sleep, keep gentle movement, and see your GP if fatigue is new, severe or comes with red-flag symptoms.
+> [!NOTE]
+> Fatigue is a common part of many types of arthritis, not simply a sign of poor sleep.
+> [!NOTE]
+> Pacing, rest breaks and a regular sleep routine can make days more manageable.
+> [!NOTE]
+> The NHS and Arthritis UK both describe fatigue as something to raise with your care team.
+> [!NOTE]
+> Seek medical advice for sudden, severe exhaustion, or fatigue with unexplained weight loss or fever.
 Reference: Arthritis UK: Managing fatigue — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/
 Reference: NHS: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -2696,12 +2775,20 @@ Reference: NHS sudden confusion (delirium) — https://www.nhs.uk/symptoms/confu
 
 ## Arthritis Flare-Up: What to Do When Symptoms Get Worse
 URL: https://livingwitharthritis.org.uk/blog/arthritis-flare-up-what-to-do
-Last updated: 2026-10-02
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Flare-Up: What to Do When Symptoms Get Worse
 A: An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.
+> [!NOTE]
+> Pace activity, rest short periods, and keep moving gently if you can during a flare.
+> [!NOTE]
+> Use your usual prescribed or pharmacist-advised pain relief unless your clinician has said otherwise.
+> [!NOTE]
+> A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.
+> [!NOTE]
+> Sleep, stress and over-activity can all make a flare harder to manage.
 Reference: Arthritis UK: Managing arthritis flare ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
@@ -3142,7 +3229,7 @@ Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk
 
 ## Best Exercises for Back Arthritis: A Complete UK Physiotherapy Guide
 URL: https://livingwitharthritis.org.uk/blog/back-arthritis-exercises-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -3192,14 +3279,25 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Bereavement, living alone, arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/bereavement-arthritis-frailty-living-alone-uk
-Last updated: 2026-11-02
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-11-02
 Q: Bereavement, living alone, arthritis and frailty (UK)
-A: Losing a partner or close person can bring grief alongside practical changes, such as living alone for the first time. With arthritis and frailty, everyday tasks and safety may need planning. Support is available from your GP, bereavement services and local groups.
+A: Losing a partner or close person can bring grief alongside practical changes, such as living alone for the first time. With arthritis and frailty, everyday tasks and safety may need planning. Support is available from your GP, NHS talking therapies, bereavement services and local groups.
+> [!NOTE]
+> Grief can affect sleep, appetite, energy and how you cope with pain — tell your GP if you are struggling.
+> [!NOTE]
+> Plan practical safety if you now live alone, including a way to call for help after a fall.
+> [!NOTE]
+> You can often refer yourself to NHS talking therapies for anxiety or depression if you are registered with a GP.
+> [!NOTE]
+> If you or someone else is in immediate danger, call 999, or contact Samaritans on 116 123.
 Reference: NHS: Grief after bereavement or loss — https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/
-Reference: NHS: NHS Talking Therapies for anxiety and depression — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
+Reference: NHS: Talking therapies — https://www.nhs.uk/tests-and-treatments/talking-therapies/
+Reference: GOV.UK: What to do after someone dies — https://www.gov.uk/after-a-death
+Reference: GOV.UK: Bereavement Support Payment — https://www.gov.uk/bereavement-support-payment
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
 ## Berries and Antioxidants: Food Medicine for Inflammation
 URL: https://livingwitharthritis.org.uk/blog/berries-antioxidants-inflammation
@@ -3305,33 +3403,29 @@ Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 
 ## Shoes for plantar fasciitis: a practical fit guide
 URL: https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk
-Last updated: 2026-11-26
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
-Q: Shoes for plantar fasciitis: a practical fit guide
-A: For plantar-fasciitis heel or arch pain, NHS advice favours cushioned heels and good arch support. A shoe should fit comfortably rather than squeeze the toes or rub the heel. There is no verified best brand in this guide. A pharmacist or podiatrist can help if you need advice about insoles, pads or suitable footwear.
-> [!NOTE]
-> Choose comfortable heel cushioning, arch support and a fit that does not squeeze your toes.
-> [!NOTE]
-> Bring any existing insoles to the fitting and check the actual retailer return terms.
-> [!NOTE]
-> New shoes do not replace an assessment: see a GP for severe, worsening or recurrent pain, or pain not improving after two weeks of self-care.
-Reference: NHS: Plantar fasciitis — https://www.nhs.uk/conditions/plantar-fasciitis/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## The Best Sleeping Positions for Every Joint with Arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/best-sleep-positions-joint-pain
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: The Best Sleeping Positions for Every Joint with Arthritis (UK)
 A: The best sleep position depends on which joint hurts. Generally, keep joints in a comfortable, supported middle position: a pillow between the knees for hip, knee or back pain when lying on your side, a pillow under the knees on your back, and lying on the opposite side, hugging a pillow, for a painful shoulder.
-Reference: NHS: How to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/
+> [!NOTE]
+> There is no single best sleep position for every painful joint.
+> [!NOTE]
+> Support the affected joint with pillows so it can rest in a comfortable mid-range position.
+> [!NOTE]
+> If you have had a hip replacement, follow the sleep positions your surgical team has advised.
+> [!NOTE]
+> See your GP if night pain or poor sleep continues, or if you have symptoms of sleep apnoea.
+Reference: NHS: How to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NHS: Insomnia — https://www.nhs.uk/conditions/insomnia/
 Reference: NHS: Carpal tunnel syndrome — https://www.nhs.uk/conditions/carpal-tunnel-syndrome/
-Reference: NHS: Shoulder pain — https://www.nhs.uk/conditions/shoulder-pain/
-Reference: NHS: Hip replacement – recovery — https://www.nhs.uk/conditions/hip-replacement/recovery/
+Reference: NHS: Shoulder pain — https://www.nhs.uk/symptoms/shoulder-pain/
+Reference: NHS: Hip replacement – recovery — https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
 ## Best Supplement for Knee Joints? Evidence and Safety
@@ -3349,7 +3443,7 @@ Reference: NHS SPS: complementary products and conventional medicines — https:
 
 ## Best Supplements for Arthritis in the UK
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk
-Last updated: 2026-11-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.
 Clinical review: no named reviewer recorded.
@@ -3366,19 +3460,13 @@ A: No supplement is best for every type of arthritis. A November 2026 Cochrane r
 Reference: NICE NG226: recommendations 1.4.6 and 1.4.7 — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NICE NG100: complementary therapies, recommendations 1.8.9 and 1.8.10 — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
-Reference: NCCIH: Omega-3 supplements — https://www.nccih.nih.gov/health/omega3-supplements-what-you-need-to-know
-Reference: NCCIH: Rheumatoid arthritis in depth — https://www.nccih.nih.gov/health/rheumatoid-arthritis-in-depth
-Reference: NCCIH: Turmeric — https://www.nccih.nih.gov/health/turmeric
-Reference: Welsh Medicines Advice Service: Turmeric potential adverse effects — https://www.wmic.wales.nhs.uk/turmeric-potential-adverse-effects/
 Reference: Committee on Toxicity: turmeric and curcumin supplement safety — https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary
 Reference: Liang et al. 2024: Collagen derivatives meta-analysis, abstract — https://pubmed.ncbi.nlm.nih.gov/38218227/
-Reference: NCCIH: Ginger — https://www.nccih.nih.gov/health/ginger
 Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
 Reference: MHRA: Traditional Herbal Registration scheme — https://www.gov.uk/guidance/apply-for-a-traditional-herbal-registration-thr
 Reference: Guys and St Thomas: Herbal remedies and dietary supplements — https://www.guysandstthomas.nhs.uk/health-information/herbal-remedies-and-dietary-supplements
-Reference: Hertfordshire and West Essex: Glucosamine and chondroitin patient leaflet — https://www.hweclinicalguidance.nhs.uk/prescribing-guidance/glucosamine-and-chondroitin-patient-information-leaflet/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NHS: Chest pain — https://www.nhs.uk/conditions/chest-pain/
+Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
 Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 
 ## Supplements for Joint Pain: Evidence and Safety (UK)
@@ -3399,14 +3487,21 @@ Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://w
 
 ## Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial evidence and wording update: 26 November 2026. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 A: Choose footwear that fits the length, width and depth of your feet and holds them securely without squeezing painful joints. Sole stiffness, cushioning and space for insoles depend on your needs. NICE does not rank retail shoe brands. Ask for podiatry advice if arthritis makes comfortable footwear difficult to find.
+> [!NOTE]
+> Choose a comfortable fit, cushioning and a sole with good grip rather than a particular brand.
+> [!NOTE]
+> Try shoes later in the day if your feet swell, and wear the socks or insoles you usually use.
+> [!NOTE]
+> Check return terms before wearing new shoes outdoors.
+> [!NOTE]
+> Get medical advice for foot pain if you have diabetes, sudden swelling in one leg, or ulcers.
 Reference: NHS Bristol, North Somerset and South Gloucestershire footwear advice — https://myjointhealthhub.bnssg.nhs.uk/footwear/
-Reference: NHS Ayrshire & Arran's footwear guidance — https://www.nhsaaa.net/musculoskeletal-msk-service-patient-portal/foot-and-ankle-msk-patient-portal/footwear-advice-msk-patient-portal/
 Reference: NICE NG226, recommendation 1.3.11 — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NICE NG100, recommendations 1.8.5 and 1.8.6 — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS recommends wide shoes with a low heel and soft sole — https://www.nhs.uk/conditions/bunions/
@@ -3418,7 +3513,7 @@ Reference: NHS swelling advice — https://www.nhs.uk/conditions/oedema/
 Reference: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: NHS inform's diabetic foot advice — https://www.nhsinform.scot/illnesses-and-conditions/diabetes/diabetic-foot-issues/
 Reference: NHS DVT advice — https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
-Reference: NHS foot pain hub — https://www.nhs.uk/conditions/foot-pain/
+Reference: NHS foot pain hub — https://www.nhs.uk/symptoms/foot-pain/
 
 ## Biologic Side Effects: Infection, Reactions and Monitoring
 URL: https://livingwitharthritis.org.uk/blog/biologic-side-effects-infections-injections-and-monitoring
@@ -3805,15 +3900,25 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Community alarms for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/community-alarm-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Community alarms for arthritis and frailty (UK)
-A: A community alarm lets you call for help by pressing a button, often worn as a pendant or wristband. Some include fall detectors. Your council or private providers can supply one; there is usually a charge.
+A: A community alarm, also called telecare or a personal alarm, lets you call for help by pressing a button, often worn as a pendant or wristband. Some systems can alert a call centre or carer after a fall. Your local authority or a private provider can supply one; there is usually a charge, and some councils help with costs.
+> [!NOTE]
+> The NHS advises wearing a personal alarm or carrying a phone you can reach if you are at risk of falls.
+> [!NOTE]
+> Some councils provide telecare after a home assessment; private providers usually charge a regular fee.
+> [!NOTE]
+> Fall detectors can help but do not replace a button you can press or a phone you can reach.
+> [!NOTE]
+> Call 999 if someone has fallen and may have a serious injury or cannot get up.
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
-Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Find a telecare provider — https://www.gov.uk/guidance/find-a-telecare-provider
+Reference: NHS: Care services, equipment and care homes, including personal alarms and telecare — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: NICE NG249: Falls assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/symptoms/confusion/
 
 ## Community nurses and matrons, arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/community-matron-arthritis-frailty-uk
@@ -4812,12 +4917,20 @@ Reference: BNF: British National Formulary — https://bnf.nice.org.uk/
 
 ## Foods to Avoid With Arthritis: A Practical UK Guide
 URL: https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis
-Last updated: 2026-11-16
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
 Clinical review: no named reviewer recorded.
 Q: Foods to Avoid With Arthritis: A Practical UK Guide
 A: There is no universal list of foods everyone with arthritis must avoid. For general health, it is sensible to limit foods high in saturated fat, salt and free sugars, while avoiding unnecessary elimination diets. If a particular food repeatedly seems to affect your symptoms, discuss it with a GP or dietitian before making major restrictions.
+> [!NOTE]
+> There is no single list of foods everyone with arthritis must avoid.
+> [!NOTE]
+> For general health, it is sensible to limit foods high in saturated fat, salt and free sugars.
+> [!NOTE]
+> Food changes do not replace prescribed treatment or advice from your own clinician.
+> [!NOTE]
+> Speak to a dietitian or your GP before starting a strict elimination diet.
 Reference: NHS healthy balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 Reference: NHS Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 Reference: NHS food labels — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/
@@ -4989,14 +5102,7 @@ Reference: NHS exercise — https://www.nhs.uk/live-well/exercise/
 
 ## Giant cell arteritis: urgent symptoms and assessment
 URL: https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs
-Last updated: 2026-11-26
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
-Q: Giant cell arteritis: urgent symptoms and assessment
-A: Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&E or call 999. Do not drive yourself.
-Reference: NHS: Temporal arteritis — https://www.nhs.uk/conditions/giant-cell-arteritis/
-Reference: NHS: Vision loss — https://www.nhs.uk/conditions/vision-loss/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Ginger for Arthritis: Evidence and Safety
 URL: https://livingwitharthritis.org.uk/blog/ginger-root-natural-anti-inflammatory
@@ -5404,18 +5510,31 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Hip Replacement for Arthritis – UK Guide
 URL: https://livingwitharthritis.org.uk/blog/hip-replacement-arthritis-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Hip Replacement for Arthritis – UK Guide
 A: Hip replacement is recommended when severe hip pain impacts daily life and non-surgical treatments have failed. Over 90% of patients experience excellent results lasting 15-25+ years. There are two main types: total hip replacement and hip resurfacing. Recovery typically involves using crutches for 6 weeks, with full benefits usually seen after 12 months, alongside following specific hip precautions.
+> [!NOTE]
+> Hip replacement is considered when pain and limited movement persist despite other treatments.
+> [!NOTE]
+> Recovery often takes several months and follows your own surgical and physiotherapy plan.
+> [!NOTE]
+> The NHS advises waiting at least six weeks before driving, and only when you are fit to drive.
+> [!NOTE]
+> Seek urgent help for chest pain, breathing difficulty, or a wound or joint that may be infected.
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/
+Reference: NHS: Recovering from a hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/
+Reference: NHS: Complications of a hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/complications-of-a-hip-replacement/
+Reference: NICE NG157: Joint replacement rehabilitation recommendations — https://www.nice.org.uk/guidance/ng157/chapter/Recommendations
+Reference: DVLA: Assessing fitness to drive after surgery — https://www.gov.uk/guidance/miscellaneous-conditions-assessing-fitness-to-drive
 
 ## Hip Replacement Recovery Week by Week
 URL: https://livingwitharthritis.org.uk/blog/hip-replacement-recovery-week-by-week
-Last updated: 2026-11-24
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial evidence update: 24 November 2026. This revision has not yet had a fresh clinical review. Awaiting separate clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
@@ -5603,27 +5722,29 @@ Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.
 
 ## How to Sleep Better with Arthritis – A UK Guide
 URL: https://livingwitharthritis.org.uk/blog/how-to-sleep-with-arthritis-uk
-Last updated: 2026-10-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: How to Sleep Better with Arthritis – A UK Guide
-A: To sleep better with arthritis, ease pain and stiffness before bed (a warm shower or wheat bag for stiffness, a cool pack earlier if a joint is hot), support painful joints with pillows, keep regular bed and wake times, and keep gentle movement in the day. Ask your GP about medicine timing, and get checked if you snore loudly, gasp at night or your mood is dropping.
+A: Pain and stiffness can make it harder to get to sleep and stay asleep. A regular wind-down, a comfortable position with supportive pillows, and daytime movement may help. Speak to your GP if poor sleep continues, or if you have symptoms of a sleep condition such as sleep apnoea.
+> [!NOTE]
+> Pain and sleep affect each other, so night-time comfort and daytime habits both matter.
+> [!NOTE]
+> A regular bedtime routine and a comfortable supported position are a sensible first step.
+> [!NOTE]
+> Daytime exercise may help sleep, but vigorous exercise close to bedtime can make it harder to drop off.
+> [!NOTE]
+> See your GP if poor sleep continues, or if you have symptoms such as very loud snoring and daytime sleepiness.
 Reference: NHS: Insomnia — https://www.nhs.uk/conditions/insomnia/
-Reference: NHS: How to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/
+Reference: NHS: How to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NHS: Sleep apnoea — https://www.nhs.uk/conditions/sleep-apnoea/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: How can I sleep better with arthritis? — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/ask-the-experts/ask-the-sleep-expert-how-can-i-sleep-better-with-arthritis/
 
 ## Hydration, gout and frailty in older adults (UK)
 URL: https://livingwitharthritis.org.uk/blog/hydration-gout-frailty-older-adults-uk
-Last updated: 2026-11-02
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
-Q: Hydration, gout and frailty in older adults (UK)
-A: Not drinking enough can raise the risk of gout attacks and cause other problems in frailty, such as confusion, constipation and falls. Drinking regularly, eating well and taking gout medicines as prescribed help. Some medicines and conditions need fluid advice from your GP.
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Malnutrition — https://www.nhs.uk/conditions/malnutrition/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Hydrotherapy for Arthritis: Benefits, Access and What to Expect (UK)
 URL: https://livingwitharthritis.org.uk/blog/hydrotherapy-arthritis-uk
@@ -5900,14 +6021,25 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Best Knee Exercises for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Best Knee Exercises for Arthritis
 A: Knee exercises are beneficial for arthritis by strengthening muscles, particularly the quadriceps, which can act as shock absorbers and reduce cartilage load. Key exercises include straight leg raises, wall sits, step-ups, hamstring curls, calf raises, and seated knee extensions, performed consistently three times a week. These help reduce pain and improve physical function.
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+> [!NOTE]
+> The NHS describes exercise as one of the most important treatments for osteoarthritis, including muscle strengthening.
+> [!NOTE]
+> A physiotherapist can help you start at a safe level and build up.
+> [!NOTE]
+> Doing too much too quickly, or the wrong type of exercise, may aggravate joints.
+> [!NOTE]
+> A suddenly hot, swollen knee with illness needs urgent assessment, not a harder workout.
+Reference: NHS: Osteoarthritis overview — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis treatment and support, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: Why exercise is important for people with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/why-is-exercise-important-for-people-with-arthritis/
+Reference: NHS: Exercise guidelines — https://www.nhs.uk/live-well/exercise/
 
 ## Knee osteoarthritis and frailty: stairs and banisters (UK)
 URL: https://livingwitharthritis.org.uk/blog/knee-oa-frailty-stairs-banisters-uk
@@ -5942,14 +6074,26 @@ Reference: Age UK: Falls prevention exercises — https://www.ageuk.org.uk/infor
 
 ## Knee Replacement for Arthritis – UK Guide
 URL: https://livingwitharthritis.org.uk/blog/knee-replacement-arthritis-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Knee Replacement for Arthritis – UK Guide
-A: Knee replacement is recommended when severe pain affects quality of life, non-surgical treatments fail, and X-rays show significant joint damage. Approximately 100,000 such operations are performed annually in the UK, mostly for osteoarthritis. Recovery typically involves 1-3 days in hospital, followed by physiotherapy. Most people return to light activities in 6-12 weeks, with maximum benefit achieved around 12 months.
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+A: Knee replacement can be considered when osteoarthritis pain and limited movement persist despite other treatments. Recovery usually takes several months and follows your surgical team's plan. Physiotherapy and prescribed exercises help you get moving again. Ask your team about driving, work and when to seek urgent help.
+> [!NOTE]
+> Knee replacement is usually considered when other treatments no longer control pain or movement well enough.
+> [!NOTE]
+> You will usually start walking with help from physiotherapists soon after the operation.
+> [!NOTE]
+> Full recovery often takes several months and varies between people.
+> [!NOTE]
+> Seek urgent help for chest pain, breathing difficulty, or signs of a wound or joint infection.
+Reference: NHS: Knee replacement — https://www.nhs.uk/tests-and-treatments/knee-replacement/
+Reference: NHS: Recovering from a knee replacement — https://www.nhs.uk/tests-and-treatments/knee-replacement/recovery/
+Reference: NHS: Complications of a knee replacement — https://www.nhs.uk/tests-and-treatments/knee-replacement/complications/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Osteoarthritis treatment, including when surgery may be considered — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG157: Joint replacement rehabilitation recommendations — https://www.nice.org.uk/guidance/ng157/chapter/Recommendations
 
 ## Lasting power of attorney conversations in arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/lasting-power-of-attorney-arthritis-frailty-uk
@@ -6677,16 +6821,26 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## How to Manage Arthritis Flare-Ups at Home
 URL: https://livingwitharthritis.org.uk/blog/managing-arthritis-flare-ups-at-home
-Last updated: 2026-11-16
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
 Clinical review: no named reviewer recorded.
 Q: How to Manage Arthritis Flare-Ups at Home
 A: To manage arthritis flare-ups at home, reduce demanding activities, pace yourself, take short rests and keep your joints moving gently where comfortable. Heat or cold may help some symptoms. Continue your medicines as prescribed and speak to a pharmacist or healthcare professional if unsure. Seek medical advice for severe, unusual or persistent symptoms.
+> [!NOTE]
+> Reduce demanding activity during a flare, but keep joints moving gently if you can.
+> [!NOTE]
+> Heat or cold may ease symptoms for some people; use a wrapped pack and limit how long it stays on the skin.
+> [!NOTE]
+> A suddenly hot, swollen joint with illness or shivering needs urgent GP or NHS 111 advice, not a wait-and-see plan.
+> [!NOTE]
+> Ask your clinician before changing prescribed medicines during a flare.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
+Reference: NHS: Rheumatoid arthritis overview — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
 ## Methotrexate Side Effects: Nausea, Folic Acid and When to Get Help
 URL: https://livingwitharthritis.org.uk/blog/managing-methotrexate-side-effects-practical-tips
@@ -7458,12 +7612,20 @@ Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
 
 ## PIP for Arthritis: How to Build a Strong Application
 URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-how-to-build-a-strong-application
-Last updated: 2026-11-08
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: PIP for Arthritis: How to Build a Strong Application
 A: This page is about building evidence for an application, not about whether you qualify. Describe how arthritis affects daily living and mobility on better and worse days, including what you can do safely, how long tasks take, and whether you need help or equipment. Difficulties should affect you on more than half of days. A diary keeps those examples specific.
+> [!NOTE]
+> PIP is scored on daily living and mobility activities, and each part is added up separately.
+> [!NOTE]
+> Describe how you do tasks reliably, repeatedly, safely and in a reasonable time, including flare days.
+> [!NOTE]
+> A diary, clinic letters and a note from someone who helps you can support the form, but they do not guarantee an award.
+> [!NOTE]
+> Eight points only reach the standard rate if they all sit in the same part, not split across both parts.
 Reference: Personal Independence Payment (PIP) — https://www.gov.uk/pip
 Reference: PIP eligibility — https://www.gov.uk/pip/eligibility
 Reference: How to claim PIP — https://www.gov.uk/pip/how-to-claim
@@ -7474,7 +7636,7 @@ Reference: PIP regulations: mobility component (regulation 6) — https://www.le
 
 ## Can You Get PIP for Arthritis? UK Points & Evidence
 URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk
-Last updated: 2026-11-22
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
@@ -7498,7 +7660,6 @@ Reference: Pension Age Disability Payment — https://www.mygov.scot/pension-age
 Reference: PIP amounts — https://www.gov.uk/pip/how-much-youll-get
 Reference: How to claim PIP — https://www.gov.uk/pip/how-to-claim
 Reference: Mandatory reconsideration — https://www.gov.uk/mandatory-reconsideration
-Reference: Challenging a PIP decision: England advice — https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/appeals/mandatory-reconsideration-pip/
 Reference: PIP Regulations 2013: daily living scoring, regulation 5 — https://www.legislation.gov.uk/uksi/2013/377/regulation/5
 Reference: PIP Regulations 2013: mobility scoring, regulation 6 — https://www.legislation.gov.uk/uksi/2013/377/regulation/6
 
@@ -7774,7 +7935,7 @@ Reference: Age UK – Frailty — https://www.ageuk.org.uk/our-impact/policy-res
 
 ## Psoriatic arthritis in later life and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/psoriatic-arthritis-later-life-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
@@ -8176,14 +8337,7 @@ Reference: Versus Arthritis (now Arthritis UK): Exercising with arthritis — ht
 
 ## A suddenly painful, swollen joint: urgent help
 URL: https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency
-Last updated: 2026-11-26
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
-Q: A suddenly painful, swollen joint: urgent help
-A: Ask for an urgent GP appointment or contact NHS 111 for a suddenly very painful joint, swelling, skin colour change, difficulty moving it, or joint pain with feeling unwell, fever or shivering. Septic arthritis is a joint infection needing prompt treatment. Fever is not always present, so do not wait for it.
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Sex and Intimacy With Arthritis: Pain-Free Positions and Techniques
 URL: https://livingwitharthritis.org.uk/blog/sex-and-intimacy-with-arthritis
@@ -8341,16 +8495,7 @@ Reference: Department of Health (NI): More healthcare professionals can now cert
 
 ## Early rheumatoid arthritis: signs and getting assessed
 URL: https://livingwitharthritis.org.uk/blog/signs-rheumatoid-arthritis-early-stages
-Last updated: 2026-11-26
-Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
-Q: Early rheumatoid arthritis: signs and getting assessed
-A: Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but symptoms differ. Persistent unexplained joint swelling needs prompt assessment. A GP can arrange tests and refer to rheumatology; blood tests should not hold up an urgent referral.
-Reference: NHS: RA symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
-Reference: NICE NG100, recommendations 1.1.1-1.1.2 — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
-Reference: NICE QS33, referral — https://www.nice.org.uk/guidance/qs33/chapter/Quality-statement-1-Referral
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Sit-to-stand practice with arthritis: getting up from a chair more easily (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/sit-to-stand-practice-frail-arthritis-uk
@@ -8787,17 +8932,26 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Swimming strokes for hip arthritis
 URL: https://livingwitharthritis.org.uk/blog/swimming-exercises-hip-osteoarthritis
-Last updated: 2026-11-17
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was revised on 17 November 2026 after a source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Swimming strokes for hip arthritis
 A: There is no single swimming stroke that suits everyone with hip osteoarthritis. Choose a comfortable activity and adapt any movement that causes pain. If changing the activity does not help, end the session and seek advice. A physiotherapist or swimming teacher can help you find an appropriate starting point.
-Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
-Reference: Swim England: musculoskeletal conditions and swimming — https://www.swimming.org/justswim/musculoskeletal-conditions-swimming/
-Reference: Arthritis UK: aquatic therapy — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/therapies/hydrotherapy/
-Reference: Cochrane: aquatic exercise for knee or hip osteoarthritis (2016) — https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip
-Reference: NHS: hip pain in adults — https://www.nhs.uk/conditions/hip-pain/
+> [!NOTE]
+> There is no single swimming stroke that suits everyone with hip osteoarthritis.
+> [!NOTE]
+> NICE recommends exercise, including local muscle strengthening, as part of osteoarthritis care.
+> [!NOTE]
+> Cochrane evidence found aquatic exercise may slightly improve pain and function in the short term compared with no aquatic exercise.
+> [!NOTE]
+> Check with your clinician before starting if you have an unhealed wound, an infection, or a sudden worsening of hip pain.
+Reference: NICE NG226: Osteoarthritis recommendations, including exercise — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: Arthritis UK: Hydrotherapy — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/therapies/hydrotherapy/
+Reference: Cochrane: Aquatic exercise for people with osteoarthritis in the knee or hip — https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip
+Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
+Reference: NHS: Osteoarthritis treatment, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Arthritis UK: Why exercise is important for people with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/why-is-exercise-important-for-people-with-arthritis/
 
 ## Swimming for Arthritis: A Complete Guide
 URL: https://livingwitharthritis.org.uk/blog/swimming-for-arthritis
@@ -9089,7 +9243,7 @@ Reference: NHS: septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 
 ## Turmeric for Arthritis: Evidence, Dose Context and UK Safety
 URL: https://livingwitharthritis.org.uk/blog/turmeric-for-arthritis
-Last updated: 2026-11-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.
 Clinical review: no named reviewer recorded.
@@ -9106,17 +9260,12 @@ Reference: NICE NG226: Osteoarthritis recommendations — https://www.nice.org.u
 Reference: NICE NG100: Rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: NSAIDs — https://www.nhs.uk/conditions/nsaids/
+Reference: NHS: NSAIDs — https://www.nhs.uk/medicines/nsaids/
 Reference: Committee on Toxicity: Turmeric and curcumin safety — https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary
-Reference: NCCIH: Turmeric — https://www.nccih.nih.gov/health/turmeric
-Reference: Welsh Medicines Advice Service: Turmeric interactions — https://www.wmic.wales.nhs.uk/turmeric-potential-interactions/
-Reference: Welsh Medicines Advice Service: Turmeric adverse effects — https://www.wmic.wales.nhs.uk/turmeric-potential-adverse-effects/
-Reference: NHS: Methotrexate and supplements — https://www.nhs.uk/medicines/methotrexate/taking-methotrexate-with-other-medicines-and-herbal-supplements/
-Reference: TGA: Turmeric and liver injury — https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/medicines-containing-turmeric-or-curcumin-risk-liver-injury
-Reference: NHS: Herbal medicines — https://www.nhs.uk/conditions/herbal-medicines/
+Reference: NHS: Methotrexate and supplements — https://www.nhs.uk/medicines/methotrexate/
+Reference: NHS: Herbal medicines — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
 Reference: MHRA: Traditional herbal registration — https://www.gov.uk/guidance/apply-for-a-traditional-herbal-registration-thr
 Reference: 2021 knee osteoarthritis systematic review — https://pubmed.ncbi.nlm.nih.gov/34216044/
-Reference: 2025 critical review of systematic reviews — https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1664319/full
 Reference: NHS: Jaundice — https://www.nhs.uk/conditions/jaundice/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: NHS: Anaphylaxis — https://www.nhs.uk/conditions/anaphylaxis/
@@ -9313,12 +9462,20 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Walking With Arthritis: A Beginner's 8-Week Walking Programme (UK)
 URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis-start-build-up-keep-going
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Walking With Arthritis: A Beginner's 8-Week Walking Programme (UK)
 A: To start walking with arthritis, find the time you can walk comfortably, even 5 minutes, then walk that most days and add a minute or two each week. Use the 24-hour rule: if pain settles by the next day, carry on. Supportive shoes, flat routes, poles or a stick help. Aim to build towards 150 minutes a week.
+> [!NOTE]
+> Walking is a practical way to meet NHS activity guidance if you build up gradually.
+> [!NOTE]
+> Comfortable, well-fitting shoes with a good grip make walking safer.
+> [!NOTE]
+> On sore days, shorten the walk rather than stopping altogether, unless you have been advised to rest.
+> [!NOTE]
+> Seek urgent help for chest pain, sudden shortness of breath, or a sudden inability to take weight on a joint.
 Reference: NHS: Walking for health — https://www.nhs.uk/live-well/exercise/walking-for-health/
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
@@ -9420,12 +9577,20 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## What Is Arthritis? Symptoms, Types and Next Steps
 URL: https://livingwitharthritis.org.uk/blog/what-is-arthritis
-Last updated: 2026-11-20
+Last updated: 2026-11-29
 Author: Louis Maxwell
 Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS arthritis guidance and NICE referral recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: What Is Arthritis? Symptoms, Types and Next Steps
 A: Arthritis causes joint pain, swelling or stiffness, but it is not one diagnosis. Osteoarthritis, rheumatoid arthritis and gout differ in cause and treatment. See a GP for unexplained symptoms lasting more than a few days. A suddenly very painful, hot or swollen joint needs urgent GP or NHS 111 advice.
+> [!NOTE]
+> Arthritis is a term for conditions that cause joint pain, swelling or stiffness, not a single disease.
+> [!NOTE]
+> Osteoarthritis and rheumatoid arthritis are among the most common types, and they are managed differently.
+> [!NOTE]
+> Persistent joint swelling, especially with stiffness after rest, is a reason to see a GP.
+> [!NOTE]
+> A suddenly hot, swollen joint with illness needs urgent assessment in case of infection.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
