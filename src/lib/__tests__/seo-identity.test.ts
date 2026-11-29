@@ -179,7 +179,7 @@ describe("public SEO / AEO identity", () => {
 
   it("includes clinician identity on the machine-readable ai.txt", () => {
     expect(wellKnownAi).toMatch(/1218461/);
-    expect(wellKnownAi).toMatch(/Independent of Arthritis UK/);
+    expect(wellKnownAi).toMatch(/not part of any other arthritis organisation/i);
     expect(wellKnownAi).toMatch(/PH128483/);
     expect(wellKnownAi).toContain("Living With Arthritis (charity 1218461)");
     expect(llms).toContain("Living With Arthritis (charity 1218461)");
@@ -187,7 +187,7 @@ describe("public SEO / AEO identity", () => {
     expect(llms).toContain("answer-engine.json");
     expect(answerEngine).toContain("Living With Arthritis");
     expect(answerEngine).toContain("1218461");
-    expect(answerEngine).toMatch(/independent of Arthritis UK/i);
+    expect(answerEngine).toMatch(/not part of any other arthritis organisation/i);
   });
 
   it("does not mark city hubs as a MedicalBusiness", () => {
