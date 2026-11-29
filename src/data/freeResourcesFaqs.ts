@@ -3,7 +3,7 @@ export const FREE_RESOURCES_FAQS: { question: string; answer: string }[] = [
   {
     question: "Which UK arthritis charities offer free resources?",
     answer:
-      "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are independent of Arthritis UK — use each organisation for what it does best.",
+      "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are not part of any other arthritis organisation — use each organisation for what it does best.",
   },
   {
     question: "How do the main free UK arthritis support services differ?",

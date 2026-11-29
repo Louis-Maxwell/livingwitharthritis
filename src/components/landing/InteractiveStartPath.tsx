@@ -156,7 +156,7 @@ const DONATE_LINKS: ResultLink[] = [
   {
     href: "/about",
     label: "About the charity",
-    sub: "Registered charity 1218461, serving the UK. Independent of Arthritis UK.",
+    sub: "Registered charity 1218461, serving the UK. Not part of any other arthritis organisation.",
   },
 ];
 
@@ -208,7 +208,7 @@ function buildResults(joint: JointId, need: NeedId): { links: ResultLink[]; next
     return {
       links: DONATE_LINKS,
       nextStep:
-        "A gift keeps evidence-informed guidance free. Living With Arthritis is charity 1218461, a UK national charity independent of Arthritis UK.",
+        "A gift keeps evidence-informed guidance free. Living With Arthritis is charity 1218461, a UK national charity not part of any other arthritis organisation.",
     };
   }
 

@@ -156,7 +156,7 @@ Ask about exercises, diet, flares, PIP, or browse **/about**.`,
       "Donate or get in touch if you want to support the work",
     ],
     related: [
-      { type: "guide", title: "About us", url: "/about", description: "Charity 1218461 · independent of Arthritis UK" },
+      { type: "guide", title: "About us", url: "/about", description: "Charity 1218461 · not part of any other arthritis organisation" },
       { type: "guide", title: "Contact", url: "/contact", description: "Email or WhatsApp the team" },
       { type: "guide", title: "Donate", url: "https://www.gofundme.com/f/help-fund-critical-arthritis-research", description: "Support free UK arthritis guidance" },
     ],
@@ -434,7 +434,7 @@ Hearing a diagnosis can feel overwhelming. You do not need to fix everything tod
 - Aggressive new exercise programmes during an active flare
 - Relying on chat or social media instead of your clinical team
 
-We are Living With Arthritis (charity **1218461**), independent of Arthritis UK — free guides only; we do not diagnose or prescribe.`,
+We are Living With Arthritis (charity **1218461**), not part of any other arthritis organisation — free guides only; we do not diagnose or prescribe.`,
     nextSteps: [
       "Bookmark /exercises and /diet",
       "Read the flare-up guide",
@@ -1851,7 +1851,7 @@ Track duration for your clinician. Movement hub: **/exercises**. Condition overv
 - Diet & supplements caution → **/guides/diet**, **/supplements**
 - UK benefits orientation → **/benefits-pip**
 
-We are Living With Arthritis, charity **1218461**, independent of Arthritis UK (formerly Versus Arthritis). Clinically reviewed themes are led by Louis Maxwell (HCPC **PH128483**). We do **not** diagnose — see your GP for personal assessment.`,
+We are Living With Arthritis, charity **1218461**, not part of any other arthritis organisation. Clinically reviewed themes are led by Louis Maxwell (HCPC **PH128483**). We do **not** diagnose — see your GP for personal assessment.`,
     nextSteps: [
       "Name the joint or type (OA, RA, gout…) for a more specific answer",
       "Browse the health library at /library",

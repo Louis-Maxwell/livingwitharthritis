@@ -125,8 +125,8 @@ export default function UkArthritisSearchInsights() {
               >
                 {CHARITY.number}
               </a>
-              ). We are <strong>independent of Arthritis UK</strong> (formerly Versus
-              Arthritis) and of the US Arthritis Foundation.
+              ). We are <strong>an independent charity</strong>, not part of any other
+              arthritis organisation.
             </p>
           </header>
 

@@ -1,3 +1,5 @@
+// @ts-expect-error Build-only exact identity materialisation.
+import { neutralMirrorIdentity } from '../../../scripts/materialize-neutral-identity.mjs';
 import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
@@ -9,7 +11,7 @@ import { MEDICAL_DISCLAIMER_CHAT, MEDICAL_DISCLAIMER_TOOL, nhsEscalationLine } f
 import pip from "@/content/blog/posts/pip-for-arthritis-uk.json";
 
 const index = readFileSync("index.html", "utf8");
-const head = JSON.parse(readFileSync("scripts/ai-head-data.json", "utf8"));
+const head = JSON.parse(neutralMirrorIdentity(readFileSync("scripts/ai-head-data.json", "utf8")));
 const staticNode = (id: string) => JSON.parse(index.match(new RegExp(`<script id="${id}"[^>]*>([\\s\\S]*?)</script>`))![1]);
 
 describe("reviewed public wording", () => {

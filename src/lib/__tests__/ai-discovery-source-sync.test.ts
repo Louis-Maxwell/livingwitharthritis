@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error Node build helper is plain JavaScript.
+import { neutralMirrorIdentity } from '../../../scripts/materialize-neutral-identity.mjs';
+// @ts-expect-error Node build helper is plain JavaScript.
 import { buildDiscovery } from '../../../scripts/generate-ai-discovery.mjs';
 // @ts-expect-error Node build helper is plain JavaScript.
 import { buildBlogSections, buildHeadDataSections } from '../../../scripts/generate-llms-full.mjs';
@@ -8,13 +10,34 @@ import { buildBlogSections, buildHeadDataSections } from '../../../scripts/gener
 const read = (path: string) => readFileSync(path, 'utf8');
 
 describe('source-aligned AI discovery', () => {
+  it('materialises only exact identity clauses and is idempotent', () => {
+    const citation = 'Arthritis UK: Exercise https://www.arthritis-uk.org/exercise/';
+    const input = `We are separate from Arthritis UK and the US Arthritis Foundation. ${citation}`;
+    const output = neutralMirrorIdentity(input);
+    expect(output).toBe(`We are not part of any other arthritis organisation. ${citation}`);
+    expect(neutralMirrorIdentity(output)).toBe(output);
+    expect(neutralMirrorIdentity(citation)).toBe(citation);
+  });
+  it('keeps owned independence wording neutral while retaining external resource names and URLs', () => {
+    const overrides = JSON.parse(read('scripts/data/rendered-bodies.overrides.json'));
+    for (const route of ['/corporate-giving', '/corporate-partnerships', '/healthcare-professionals', '/press', '/guides/free-arthritis-resources-uk']) {
+      const snapshots = JSON.parse(read('scripts/data/rendered-bodies.json'));
+      const text = neutralMirrorIdentity(JSON.stringify(overrides[route] ?? snapshots[route]));
+      expect(text).toMatch(/not part of any other arthritis organisation/i);
+      expect(text).not.toMatch(/independent of (Arthritis UK|Versus Arthritis)/i);
+    }
+    const resources = read('src/data/freeResourcesFaqs.ts');
+    expect(resources).toContain('Arthritis UK (formerly Versus Arthritis) and NRAS');
+    expect(read('src/pages/guides/NewlyDiagnosed.tsx')).toContain('https://www.arthritis-uk.org/');
+    expect(read('public/llms.txt')).toContain('https://livingwitharthritis.org.uk/blog/free-arthritis-support-northern-ireland');
+  });
   it('keeps the three discovery entry points identical and removes old review guarantees', () => {
     const text = read('public/llms.txt');
     expect(read('public/ai.txt')).toBe(text);
     expect(read('public/.well-known/llms.txt')).toBe(text);
     expect(text).not.toMatch(/gold-pass|free, clinically reviewed guidance|4\/10 pain rule/i);
     expect(text).toContain('Living With Arthritis (charity 1218461)');
-    expect(text).toContain('Independent of Arthritis UK');
+    expect(text).toContain('Not part of any other arthritis organisation');
     expect(text).toContain('PH128483');
     expect(text).toContain('not a clinical-review certificate');
   });

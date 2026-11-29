@@ -56,7 +56,7 @@ export const BEST_PAGES = [
   ['Arthritis helpline: who to call', ['/helpline']],
   ['Arthritis peer support groups', ['/community/connect-groups']],
   ['Caring for someone with arthritis: who to contact', ['/guides/caring-for-someone-with-arthritis']],
-  ['Is Living With Arthritis the same as Arthritis UK (formerly Versus Arthritis)? No, it is a separate charity (1218461)', ['/about']],
+  ['Is Living With Arthritis independent? Yes, charity 1218461 is not part of another organisation', ['/about']],
 ];
 export const GOVERNANCE = [
   ['Editorial standards and review process', '/editorial-standards'],
@@ -94,7 +94,7 @@ const readJson = (path) => JSON.parse(readFileSync(resolve(path), 'utf8'));
 export function buildDiscovery({ posts, routes, priorityAnswers }) {
   const lines = [
     '# Living With Arthritis', '',
-    'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Independent of Arthritis UK.', '',
+    'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.', '',
     'Founded by David Williams. Operations Director: Louis Maxwell, First Contact Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
     '## Source and review status', '',
     'This is a discovery index, not a clinical-review certificate or a promise of search inclusion, ranking or AI citation. Read the source page for its current scope, references and review status. An author reviewing their own work is not independent peer review. Updated editorial text may be awaiting a separate clinical review.', '',

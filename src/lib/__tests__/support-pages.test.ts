@@ -1,3 +1,5 @@
+// @ts-expect-error Build-only exact identity materialisation.
+import { neutralMirrorIdentity } from '../../../scripts/materialize-neutral-identity.mjs';
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -7,7 +9,7 @@ import { FREE_RESOURCES_FAQS } from "@/data/freeResourcesFaqs";
 import { PAGE_AEO } from "@/data/page-aeo";
 
 const read = (p: string) => readFileSync(resolve(process.cwd(), p), "utf8");
-const head = JSON.parse(read("scripts/ai-head-data.json")) as Record<string, { faqs?: { q: string; a: string }[]; answer?: string; description?: string }>;
+const head = JSON.parse(neutralMirrorIdentity(read("scripts/ai-head-data.json"))) as Record<string, { faqs?: { q: string; a: string }[]; answer?: string; description?: string }>;
 
 describe("support pages (helpline, Connect Groups, carers)", () => {
   it("static head FAQ matches the visible FAQ exactly (run bun scripts/sync-support-head.ts)", () => {

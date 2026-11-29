@@ -80,7 +80,7 @@ export default function CorporateGiving({ path = "/corporate-giving" }: { path?:
             <h2 className="text-2xl font-bold">A practical place to start</h2>
             <p className="mt-4 leading-relaxed text-muted-foreground">Our website shares educational information about arthritis, movement and everyday life. Explore the resources before deciding how you would like to help.</p>
             <Link className="inline-block mt-5 underline underline-offset-4 font-medium" to="/guides">See the free guides</Link>
-            <div className="mt-6 pt-5 border-t border-border text-sm space-y-2"><p>Registered charity in England and Wales</p><p className="text-xl font-bold">No. 1218461</p><p className="text-muted-foreground">Independent of Arthritis UK</p></div>
+            <div className="mt-6 pt-5 border-t border-border text-sm space-y-2"><p>Registered charity in England and Wales</p><p className="text-xl font-bold">No. 1218461</p><p className="text-muted-foreground">Not part of any other arthritis organisation</p></div>
           </aside>
         </div>
       </section>

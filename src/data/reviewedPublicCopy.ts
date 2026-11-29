@@ -1,6 +1,6 @@
 /** Public wording reviewed 22 November 2026. Not specialist clinical or legal sign-off. */
 
-export const ORGANIZATION_DESCRIPTION = "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are separate from Arthritis UK and the US Arthritis Foundation.";
+export const ORGANIZATION_DESCRIPTION = "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.";
 
 export const HOMEPAGE_INTRODUCTION = "Find clear information about arthritis and practical tools for everyday life. Explore joint-exercise guides, a symptom and flare tracker, UK benefits information and help while waiting for NHS appointments. Start with the resource that matches your question, and check the guidance with your healthcare team when making decisions about your own care.";
 
@@ -42,7 +42,7 @@ export const UK_URGENT_CARE = [
 export const HOMEPAGE_FAQS = [
   {
     "q": "What is Living With Arthritis?",
-    "a": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), publishing free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information does not replace personal medical advice. We are separate from Arthritis UK and the US Arthritis Foundation."
+    "a": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), publishing free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information does not replace personal medical advice. We are not part of any other arthritis organisation."
   },
   {
     "q": "What types of arthritis do you cover?",

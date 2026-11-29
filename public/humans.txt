@@ -14,7 +14,7 @@ Charity number (England and Wales): 1218461
 Registered: 15 June 2026
 Scope: UK national charity (England and Wales registration)
 Site: https://livingwitharthritis.org.uk/
-Disambiguation: Independent of Arthritis UK (formerly Versus Arthritis) and of the US Arthritis Foundation.
+Disambiguation: Independent charity, not part of any other arthritis organisation.
 
 /* SITE */
 Standards: NICE-aligned patient information where applicable; YMYL content clinically reviewed

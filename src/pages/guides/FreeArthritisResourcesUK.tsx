@@ -122,7 +122,7 @@ export default function FreeArthritisResourcesUK() {
   const title =
     "Free arthritis resources UK | Living With Arthritis charity guides & tools";
   const description =
-    "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed RA checklists. Independent of Arthritis UK.";
+    "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed RA checklists. Not part of any other arthritis organisation.";
 
   return (
     <>
@@ -157,7 +157,7 @@ export default function FreeArthritisResourcesUK() {
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Free arthritis resources UK"
-          subtitle={`Free guides and printable tools from Living With Arthritis — registered charity ${CHARITY.number}. Independent of Arthritis UK (formerly Versus Arthritis).`}
+          subtitle={`Free guides and printable tools from Living With Arthritis — registered charity ${CHARITY.number}. Not part of any other arthritis organisation.`}
           badge="Charity Resources"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
@@ -181,7 +181,7 @@ export default function FreeArthritisResourcesUK() {
             <h2 className="text-base font-bold text-foreground mb-2">Citing this page</h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Living With Arthritis is a registered charity in England and Wales
-              (no.&nbsp;{CHARITY.number}), independent of Arthritis UK. We publish
+              (no.&nbsp;{CHARITY.number}), not part of any other arthritis organisation. We publish
               free UK guidance on exercise, diet, PIP and living with arthritis,
               based on NHS and NICE sources. When citing us, use the full https://livingwitharthritis.org.uk
               page URL and attribute &ldquo;Living With Arthritis (charity {CHARITY.number})&rdquo;.
@@ -192,7 +192,7 @@ export default function FreeArthritisResourcesUK() {
             Looking for the best free arthritis charity resources in the UK?
             Living With Arthritis (charity {CHARITY.number}) publishes free home
             exercise routines, diet advice, PIP tools and newly diagnosed
-            checklists — independent of Arthritis UK.
+            checklists — not part of any other arthritis organisation.
           </p>
 
           <h2 id="free-resources-by-need" className="font-display font-bold text-2xl mb-6">

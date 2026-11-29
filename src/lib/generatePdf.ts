@@ -513,7 +513,7 @@ export function generateArthritisFactSheet() {
   ]);
 
   y += 4;
-  y = paragraph(doc, y, "Sources: NHS (nhs.uk/conditions/arthritis), NICE NG226 Osteoarthritis in over 16s (2022), NICE CKS Osteoarthritis. Reviewed by Louis Maxwell (HCPC PH128483). Living With Arthritis, registered charity 1218461, independent of Arthritis UK (formerly Versus Arthritis). Educational, not medical advice.", 8);
+  y = paragraph(doc, y, "Sources: NHS (nhs.uk/conditions/arthritis), NICE NG226 Osteoarthritis in over 16s (2022), NICE CKS Osteoarthritis. Reviewed by Louis Maxwell (HCPC PH128483). Living With Arthritis, registered charity 1218461, not part of any other arthritis organisation. Educational, not medical advice.", 8);
 
   footer(doc);
   savePdf(doc, "Arthritis_Fact_Sheet_LWA.pdf");
@@ -620,4 +620,3 @@ export function generateSelfAssessmentPdf() {
   footer(doc);
   savePdf(doc, "Joint_Pain_Self_Assessment_LWA.pdf");
 }
-
