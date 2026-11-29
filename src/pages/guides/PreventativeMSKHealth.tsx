@@ -124,6 +124,8 @@ export default function PreventativeMSKHealth() {
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">
         <h2 className="text-2xl font-bold mb-4">Related guides</h2>
         <ul className="space-y-2">
+          <li><Link to="/guides/can-arthritis-be-prevented" className="text-primary underline">Can arthritis be prevented?</Link></li>
+          <li><Link to="/guides/what-causes-joint-pain" className="text-primary underline">What causes joint pain?</Link></li>
           <li><Link to="/guides/musculoskeletal-health" className="text-primary underline">Musculoskeletal health</Link></li>
           <li><Link to="/living-with-arthritis" className="text-primary underline">Living with arthritis</Link></li>
           <li><Link to="/guides/diet" className="text-primary underline">Anti-inflammatory diet</Link></li>

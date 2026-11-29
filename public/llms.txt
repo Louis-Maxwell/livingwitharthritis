@@ -84,7 +84,11 @@ Each line names the page on this site that answers the question. Check the page 
 - Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
 - How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
-- Newly diagnosed with arthritis or rheumatoid arthritis: https://livingwitharthritis.org.uk/guides/newly-diagnosed | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
+- Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
+- Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
+- What causes joint pain?: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
+- Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
+- Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
 - Arthritis helpline: who to call: https://livingwitharthritis.org.uk/helpline
 - Arthritis peer support groups: https://livingwitharthritis.org.uk/community/connect-groups
@@ -229,6 +233,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Blue Badge vs Disability Parking Concessions](https://livingwitharthritis.org.uk/guides/blue-badge-vs-disability-parking)
 - [Improving Bone Density & Osteoporosis | UK Guide](https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis)
 - [Bursitis vs Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/bursitis-vs-arthritis)
+- [Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis](https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented)
 - [Can Exercise Make Osteoarthritis Worse? | UK Guide](https://livingwitharthritis.org.uk/guides/can-exercise-make-osteoarthritis-worse)
 - [Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis)
 - [Chair Yoga vs Tai Chi for Arthritis](https://livingwitharthritis.org.uk/guides/chair-yoga-vs-tai-chi)
@@ -250,6 +255,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Mediterranean Diet vs Anti-Inflammatory Diet](https://livingwitharthritis.org.uk/guides/mediterranean-diet-vs-anti-inflammatory-diet)
 - [Musculoskeletal Health Guide | Living With Arthritis](https://livingwitharthritis.org.uk/guides/musculoskeletal-health)
 - [Newly Diagnosed With Arthritis: UK First Steps Checklist](https://livingwitharthritis.org.uk/guides/newly-diagnosed)
+- [Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis](https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis)
 - [NHS vs Private Rheumatology in the UK](https://livingwitharthritis.org.uk/guides/nhs-vs-private-rheumatology)
 - [Osteoarthritis vs Rheumatoid Arthritis](https://livingwitharthritis.org.uk/guides/osteoarthritis-vs-rheumatoid-arthritis)
 - [Paracetamol vs Ibuprofen for Arthritis Pain](https://livingwitharthritis.org.uk/guides/paracetamol-vs-ibuprofen-for-arthritis)
@@ -269,6 +275,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Understanding Arthritis Pain | Talking to Your GP](https://livingwitharthritis.org.uk/guides/understanding-pain)
 - [Walking Stick vs Crutch for Arthritis](https://livingwitharthritis.org.uk/guides/walking-stick-vs-crutch-arthritis)
 - [Wet Heat vs Dry Heat for Arthritis](https://livingwitharthritis.org.uk/guides/wet-vs-dry-heat-therapy)
+- [What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis](https://livingwitharthritis.org.uk/guides/what-causes-joint-pain)
 - [Yoga vs Pilates for Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/yoga-vs-pilates-arthritis)
 - [Arthritis Helpline: Call 07760 512 084 on Weekdays | Living With Arthritis](https://livingwitharthritis.org.uk/helpline)
 - [Arthritis Health Library UK | Pain, Exercise & PIP](https://livingwitharthritis.org.uk/library)
@@ -398,7 +405,7 @@ Summary: Weight loss may help osteoarthritis when someone has overweight or obes
 - [Supplements for Joint Pain: Evidence and Safety (UK)](https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain)
 ### Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
-Updated: 2026-11-26
+Updated: 2026-11-29
 Author: Louis Maxwell
 Review note: Editorial evidence and wording update: 26 November 2026. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no completed review of this edition is asserted by this index. Check the source page.
