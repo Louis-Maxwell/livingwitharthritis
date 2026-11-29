@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error Node build helper is plain JavaScript.
+import { neutralMirrorIdentity } from '../../../scripts/materialize-neutral-identity.mjs';
+// @ts-expect-error Node build helper is plain JavaScript.
 import { buildDiscovery } from '../../../scripts/generate-ai-discovery.mjs';
 // @ts-expect-error Node build helper is plain JavaScript.
 import { buildBlogSections, buildHeadDataSections } from '../../../scripts/generate-llms-full.mjs';
@@ -8,10 +10,19 @@ import { buildBlogSections, buildHeadDataSections } from '../../../scripts/gener
 const read = (path: string) => readFileSync(path, 'utf8');
 
 describe('source-aligned AI discovery', () => {
+  it('materialises only exact identity clauses and is idempotent', () => {
+    const citation = 'Arthritis UK: Exercise https://www.arthritis-uk.org/exercise/';
+    const input = `We are separate from Arthritis UK and the US Arthritis Foundation. ${citation}`;
+    const output = neutralMirrorIdentity(input);
+    expect(output).toBe(`We are not part of any other arthritis organisation. ${citation}`);
+    expect(neutralMirrorIdentity(output)).toBe(output);
+    expect(neutralMirrorIdentity(citation)).toBe(citation);
+  });
   it('keeps owned independence wording neutral while retaining external resource names and URLs', () => {
     const overrides = JSON.parse(read('scripts/data/rendered-bodies.overrides.json'));
     for (const route of ['/corporate-giving', '/corporate-partnerships', '/healthcare-professionals', '/press', '/guides/free-arthritis-resources-uk']) {
-      const text = JSON.stringify(overrides[route]);
+      const snapshots = JSON.parse(read('scripts/data/rendered-bodies.json'));
+      const text = neutralMirrorIdentity(JSON.stringify(overrides[route] ?? snapshots[route]));
       expect(text).toMatch(/not part of any other arthritis organisation/i);
       expect(text).not.toMatch(/independent of (Arthritis UK|Versus Arthritis)/i);
     }
