@@ -1,0 +1,42 @@
+name: Prepare approved article generated files
+on:
+  push:
+    branches: [Louis-Maxwell-patch-2]
+    paths: [.github/workflows/prepare-approved-articles.yml]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Louis-Maxwell-patch-2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      - run: npm ci --no-audit --no-fund
+      - name: Normalise article upload filenames
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if re.match(r'^\d+-', p.stem) and p.stem.endswith('-' + d['slug']):
+                  p.rename(p.with_name(d['slug'] + '.json'))
+          for p in pathlib.Path('src/content/blog/posts').glob('*.json'):
+              d = json.loads(p.read_text())
+              if 'lwa-pdf29-' in d.get('cover', ''):
+                  d['editorial_review_note'] = 'Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh independent clinical review. No independent clinical review is claimed.'
+                  p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
+          PY
+      - run: npm run content:generate
+      - run: node scripts/sync-host-redirects.mjs
+      - name: Commit generated content surfaces
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/content/blog src/data scripts/blog-head-data.json public/sitemap.xml public/sitemap-index.xml public/rss.xml public/_redirects
+          git diff --cached --quiet || git commit -m 'Generate approved article catalogue, metadata and sitemaps'
+          git push origin HEAD:Louis-Maxwell-patch-2
