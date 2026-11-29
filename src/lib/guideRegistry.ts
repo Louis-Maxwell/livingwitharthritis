@@ -167,6 +167,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/uk-arthritis-helplines-and-support",
+    title: "UK arthritis helplines compared",
+    description: "Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK: numbers, hours and who to call.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/carer-support-arthritis-uk",
+    title: "Support for carers",
+    description: "Carer's Allowance, Carer Support Payment in Scotland, Carer's Credit, carer's assessments and carer's leave.",
+    cluster: "support",
+  },
+  {
     path: "/guides/frailty-management-hub",
     title: "Frailty management",
     description: "A coordinated plan for older adults living with frailty.",
