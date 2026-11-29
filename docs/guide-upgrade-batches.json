@@ -172,7 +172,7 @@
         "knee-osteoarthritis-frailty-staying-steady-home-uk"
       ],
       "notes": "Next 25 blog guides after batch 1 and the standalone P0 pages. Remaining 2 P0 guides first, then 23 P1 guides ranked by aggregated Google Search Console clicks and impressions for 31 August–26 November 2026 (property https://livingwitharthritis.org.uk/). Citations verified against fetched official pages; gout cherry-percentage and NSAID wording corrected to match NHS/NICE; nidirect.gov.uk added as an allowed nation-site host; three unsafe covers replaced with branded title cards (hand X-ray; needle close-up; sports-brand logo).",
-      "pr": null
+      "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/686"
     }
   ],
   "remaining_batches": [
