@@ -14,6 +14,7 @@ export const ALLOWED_CITATION_HOST_SUFFIXES = [
   "nhsinform.scot",
   "mygov.scot",
   "gov.scot",
+  "nidirect.gov.uk",
   "cochranelibrary.com",
   "cochrane.org",
   "pubmed.ncbi.nlm.nih.gov",

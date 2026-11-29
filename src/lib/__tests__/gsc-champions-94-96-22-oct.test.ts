@@ -42,7 +42,7 @@ const cases: Array<{
       "https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/",
       "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
       "https://www.nice.org.uk/guidance/ng100",
-      "https://nras.org.uk/resource/methotrexate/",
+      "https://bnf.nice.org.uk/drugs/methotrexate/",
       "https://yellowcard.mhra.gov.uk/",
     ],
     links: [
@@ -70,7 +70,7 @@ const cases: Array<{
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/",
       "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
-      "https://nras.org.uk/resource/what-is-ra/",
+      "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/",
     ],
     links: [
       "/guides/newly-diagnosed",
@@ -93,7 +93,7 @@ const cases: Array<{
     cites: [
       "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/",
-      "https://nras.org.uk/resource/monitoring-ra/",
+      "https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/",
       "https://yellowcard.mhra.gov.uk/",
     ],
     links: [

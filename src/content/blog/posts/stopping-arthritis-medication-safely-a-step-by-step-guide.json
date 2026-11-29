@@ -4,7 +4,7 @@
   "meta_title": "Stopping Arthritis Medication Safely: A Step-By-Step Guide",
   "meta_description": "Stopping arthritis medication should always be a joint decision with your rheumatologist, even if you feel well. Abruptly stopping or significantly reducing.",
   "excerpt": "Stopping arthritis medication should always be a joint decision with your rheumatologist, even if you feel well. Abruptly stopping or significantly reducing.",
-  "direct_answer": "Stopping arthritis medication should always be a joint decision with your rheumatologist, even if you feel well. Abruptly stopping or significantly reducing effective treatments for inflammatory arthritis can increase flare-up risk and potential joint damage. It is a gradual process, often taking months, with consistent symptom monitoring throughout. If symptoms return, contact your care team promptly.",
+  "direct_answer": "Do not stop or change an arthritis medicine on your own, even if you feel well. Any change should be agreed with your GP or rheumatology team, because a flare or withdrawal problem can follow a sudden stop. If symptoms return after a planned change, contact your team promptly.",
   "date": "2026-06-16",
   "updated_at": "2026-09-05T11:02:30.705Z",
   "category": "Treatments & medicines",
@@ -23,6 +23,47 @@
       "label": "NHS: Arthritis",
       "url": "https://www.nhs.uk/conditions/arthritis/",
       "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Rheumatoid arthritis treatment",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Methotrexate",
+      "url": "https://www.nhs.uk/medicines/methotrexate/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Prednisolone tablets",
+      "url": "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Steroids",
+      "url": "https://www.nhs.uk/medicines/steroids/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NICE NG100: rheumatoid arthritis management",
+      "url": "https://www.nice.org.uk/guidance/ng100",
+      "publisher": "NICE"
+    },
+    {
+      "label": "Arthritis UK: rheumatoid arthritis",
+      "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/",
+      "publisher": "Arthritis UK"
+    },
+    {
+      "label": "BNF: Methotrexate",
+      "url": "https://bnf.nice.org.uk/drugs/methotrexate/",
+      "publisher": "BNF"
     }
+  ],
+  "key_takeaways": [
+    "Do not stop a prescribed arthritis medicine suddenly unless your team has told you to.",
+    "Steroids in particular often need a planned reduction rather than an abrupt stop.",
+    "Feeling well is not, on its own, a reason to stop a disease-modifying medicine without advice.",
+    "If symptoms return after a planned change, contact your rheumatology team or GP promptly."
   ]
 }
