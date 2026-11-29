@@ -85,14 +85,8 @@ const ABOUT_FAQS = [
       "Living With Arthritis is a Charitable Incorporated Organisation and a registered charity in England and Wales (no. 1218461), registered on 15 June 2026. We publish free UK guidance for people living with arthritis, with clinical-review status shown on each page.",
   },
   {
-    question: "Are you Arthritis UK (formerly Versus Arthritis)?",
-    answer:
-      "No. Living With Arthritis is an independent UK charity (registered charity 1218461). We are not Arthritis UK (formerly Versus Arthritis), and not the US Arthritis Foundation. We sometimes link to those organisations as external resources, but our guidance is our own and should not be attributed to them.",
-  },
-  {
-    question: "Is Living With Arthritis the same as Arthritis UK?",
-    answer:
-      "No. We are a separate, independent charity. We are not Arthritis UK (formerly Versus Arthritis) and we are not the US Arthritis Foundation. Our content should not be attributed to those organisations.",
+    question: "Is Living With Arthritis independent?",
+    answer: "Yes. Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), not part of another arthritis organisation. Our guidance is our own educational information.",
   },
   {
     question: "Who reviews your medical content?",
@@ -100,9 +94,9 @@ const ABOUT_FAQS = [
       "Clinical review is led by Maxwell, a First Contact Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
   },
   {
-    question: "Is everything on the site free?",
+    question: "What is free, and what might cost money?",
     answer:
-      "Yes. Every guide, exercise and tool is free to use. We are funded by individual donations (Gift Aid reclaim will start only after HMRC registration is live), alongside subcontracting partnerships with healthcare providers. Clinical content stays editorially independent of funders. See /guides/free-arthritis-resources-uk for a full list of free Living With Arthritis resources.",
+      "Our educational guides, exercise information and downloadable tools are free. Products linked from the shop are paid purchases, with prices and terms shown by the seller. Donations are optional and are not needed to read our guides.",
   },
   {
     question: "What free arthritis resources does Living With Arthritis offer in the UK?",
@@ -146,7 +140,7 @@ const teamMembers = [
     name: "Louis Maxwell",
     role: "Operations Director · First Contact Practitioner",
     credentials: "HCPC PH128483 · Chartered Society of Physiotherapy",
-    bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are still a small charity, building this with you.",
+    bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are building this with you.",
   },
 ];
 
@@ -257,8 +251,8 @@ const AboutUs = () => {
               </Badge>
             </div>
           }
-          title={<>From one hard diagnosis to a <span className="text-primary">small charity with a big heart</span></>}
-          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered First Contact Practitioner, reviews our clinical content. We are still young, independent of Arthritis UK, and building this with you."
+          title={<>About Living With Arthritis</>}
+          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered First Contact Practitioner, reviews our clinical content. We are an independent charity, building this with you."
         >
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {impactStats.map((stat) => (
@@ -323,7 +317,7 @@ const AboutUs = () => {
               public name of <strong>{CHARITY.legalName}</strong>, a {CHARITY.type}{" "}
               registered in {CHARITY.jurisdiction}. We publish free UK guidance on exercise,
               diet, pain self-management and UK benefits for people
-              living with arthritis. We are an independent charity, not affiliated with Arthritis UK.
+              living with arthritis. We are an independent charity, not part of any other arthritis organisation.
             </p>
             <dl className="mt-4 grid gap-2 text-sm text-foreground/90">
               <div className="flex flex-wrap gap-x-2">
@@ -377,7 +371,7 @@ const AboutUs = () => {
               What does Living With Arthritis offer for free?
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Everything on this website is free to use, with no sign-up needed to read it. It is
+              Our educational guides and downloadable tools are free to read and use. They are
               for adults in the UK living with arthritis or joint pain, and for the family members
               and carers who support them. Each page shows its clinical-review status.
             </p>
@@ -392,10 +386,17 @@ const AboutUs = () => {
               ))}
             </ul>
             <p className="text-sm text-muted-foreground leading-relaxed mt-3">
-              We are independent of Arthritis UK (formerly Versus Arthritis) and of the US Arthritis
-              Foundation. Our guidance is educational and does not replace advice from your GP,
+              We are an independent charity, not part of any other arthritis organisation. Our guidance is educational and does not replace advice from your GP,
               pharmacist or rheumatology team.
             </p>
+          </div>
+        </section>
+
+        <section aria-labelledby="free-paid-heading" className="container mx-auto max-w-3xl px-4 mb-10">
+          <div className="rounded-xl border border-border/40 bg-card p-5 md:p-6">
+            <h2 id="free-paid-heading" className="text-xl font-bold text-foreground mb-3">Free information, paid products and donations</h2>
+            <p className="text-sm text-foreground leading-relaxed">Reading our guides and using our downloadable tools does not require a payment or donation. Products linked from our <a href="https://shop.brandangels.co.uk/living-with-arthritis" className="underline">Brand Angels shop</a> are paid purchases. Check the seller's price, delivery and returns terms before buying. Donations are optional. Gift Aid is not currently offered through this website.</p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">Our website provides general educational information, not a diagnosis or a personal treatment plan. For details of support and any service arrangements, see our <Link to="/helpline" className="underline">helpline page</Link> or <Link to="/contact" className="underline">contact us</Link>.</p>
           </div>
         </section>
 
@@ -679,7 +680,7 @@ const AboutUs = () => {
               Free arthritis resources from Living With Arthritis
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Registered charity 1218461 — independent of Arthritis UK (formerly Versus Arthritis).
+              Registered charity 1218461.
               Every guide and tool below is free; each page shows whether clinical review is complete.
             </p>
             <Link

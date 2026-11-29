@@ -36,7 +36,7 @@ const situations = [
 
 const impactNotes = [
   { value: "Free", label: "Guides you can read without a paywall", icon: BookOpen },
-  { value: "UK", label: "National charity, independent of Arthritis UK", icon: Shield },
+  { value: "UK", label: "Independent registered charity", icon: Shield },
   { value: "2026", label: "Registered on 15 June (charity 1218461)", icon: Heart },
 ];
 
@@ -59,11 +59,11 @@ const publicBenefitEvidence = [
     ],
   },
   {
-    title: "What we will not claim",
+    title: "What we can measure",
     points: [
       "We do not publish visitor counts, people-supported totals or satisfaction scores we cannot verify",
       "We do not claim a panel of specialists or a measured pages-per-visit figure",
-      "The charity was registered on 15 June 2026. We will not invent earlier reach",
+      "Registration is not evidence of the number of people helped",
     ],
   },
 ];
@@ -72,11 +72,11 @@ const ImpactStories = () => {
   return (
     <>
       <Helmet>
-        <title>Patient Stories & Impact | Living With Arthritis</title>
+        <title>Our work and impact | Living With Arthritis</title>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          "name": "Impact & Patient Stories",
+          "name": "Our work and impact",
           "url": "https://livingwitharthritis.org.uk/impact",
           "inLanguage": "en-GB",
           "description": "Situations Living With Arthritis writes about. Not a count of people supported.",
@@ -85,8 +85,8 @@ const ImpactStories = () => {
         <meta name="description" content="Explore the everyday situations covered by Living With Arthritis, registered charity 1218461, and how our free guides support people with arthritis and carers." />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-      <meta property="og:title" content="Our Impact & Patient Stories | Living With Arthritis Charity" />
-      <meta property="og:description" content="Situations Living With Arthritis writes about. Young independent charity 1218461. Not audited outcomes." />
+      <meta property="og:title" content="Our Our work and impact | Living With Arthritis Charity" />
+      <meta property="og:description" content="What Living With Arthritis publishes, who it is for and the limits of the available impact evidence." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/impact" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -96,8 +96,8 @@ const ImpactStories = () => {
       <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Impact Stories | Living With Arthritis" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Our Impact & Patient Stories | Living With Arthritis Charity" />
-      <meta name="twitter:description" content="Situations Living With Arthritis writes about. Young independent charity 1218461. Not audited outcomes." />
+      <meta name="twitter:title" content="Our Our work and impact | Living With Arthritis Charity" />
+      <meta name="twitter:description" content="What Living With Arthritis publishes, who it is for and the limits of the available impact evidence." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
 
@@ -186,7 +186,7 @@ const ImpactStories = () => {
           </div>
         </section>
 
-        {/* Public Benefit Evidence */}
+        {/* Our intended public benefit */}
         <section className="py-14 lg:py-20 bg-muted/20">
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
@@ -194,8 +194,8 @@ const ImpactStories = () => {
                 <Target className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">Public Benefit Evidence</h2>
-                <p className="text-sm text-muted-foreground">Demonstrating who benefits from our charity and how, as required by the Charity Commission</p>
+                <h2 className="text-2xl font-bold text-foreground">Our intended public benefit</h2>
+                <p className="text-sm text-muted-foreground">Who our resources are intended for. These descriptions are not measured outcomes.</p>
               </div>
             </div>
 
@@ -231,8 +231,8 @@ const ImpactStories = () => {
                 <Star className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">We do not publish a satisfaction survey</h2>
-                <p className="text-sm text-muted-foreground">There is no verified 2024/25 survey behind earlier percentages on this page. If something on the site helped or missed the mark, write to us.</p>
+                <h2 className="text-2xl font-bold text-foreground">Reporting outcomes</h2>
+                <p className="text-sm text-muted-foreground">We do not currently publish a verified satisfaction score or a total of people supported. Website visits are not the same as people helped. Contact us for the evidence behind an impact claim or to share feedback.</p>
               </div>
             </div>
 

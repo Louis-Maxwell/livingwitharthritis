@@ -181,7 +181,7 @@ Ask about exercises, diet, flares, PIP, or browse **/about**.`,
     chips: ["Who are you?", "PIP benefits", "Exercise hub"],
     answer: `**Donate or contact Living With Arthritis**
 
-We are a small independent UK charity (**1218461**). Donations and Gift Aid help keep guides, exercises and this chat free.
+We are an independent UK charity (**1218461**). Donations and Gift Aid help keep guides, exercises and this chat free.
 
 **Contact**
 - Email: **info@livingwitharthritis.org.uk**
