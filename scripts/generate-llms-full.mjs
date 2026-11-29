@@ -5,6 +5,7 @@
  * review dates or clinical claims are authored by this generator.
  * Run: node scripts/generate-llms-full.mjs (also runs during prebuild).
  */
+import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
 import { reviewRecordFor } from "./lib/review-records.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -13,7 +14,7 @@ import { resolveInternalHref, isRedirectedPath } from "./lib/internal-href.mjs";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
-const routeInventory = JSON.parse(readFileSync(resolve("scripts/ai-head-data.json"), "utf8"));
+const routeInventory = {...JSON.parse(readFileSync(resolve("scripts/ai-head-data.json"), "utf8")), ...APPROVED_HUB_HEADS};
 const priorityAnswers = JSON.parse(readFileSync(resolve('src/data/priority-direct-answers.json'), 'utf8'));
 // Preserve established answers outside the checked source-based priority layer.
 // Current route metadata supplies sources and review status, not permission to
