@@ -90,6 +90,8 @@ Each line names the page on this site that answers the question. Check the page 
 - What causes joint pain?: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
 - What causes joint pain over 50?: https://livingwitharthritis.org.uk/guides/causes-of-joint-pain-over-50
 - Frailty and arthritis: https://livingwitharthritis.org.uk/guides/frailty-and-arthritis | https://livingwitharthritis.org.uk/guides/frailty-management-hub
+- UK arthritis helplines compared: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support | https://livingwitharthritis.org.uk/helpline
+- Support for carers of someone with arthritis: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk | https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
 - Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 - Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
@@ -238,6 +240,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Bursitis vs Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/bursitis-vs-arthritis)
 - [Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis](https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented)
 - [Can Exercise Make Osteoarthritis Worse? | UK Guide](https://livingwitharthritis.org.uk/guides/can-exercise-make-osteoarthritis-worse)
+- [Support for Carers of Someone With Arthritis (UK guide) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk)
 - [Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis)
 - [Causes of Joint Pain Over 50: When to See a GP (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/causes-of-joint-pain-over-50)
 - [Chair Yoga vs Tai Chi for Arthritis](https://livingwitharthritis.org.uk/guides/chair-yoga-vs-tai-chi)
@@ -278,6 +281,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Swimming vs Walking for Arthritis](https://livingwitharthritis.org.uk/guides/swimming-vs-walking-arthritis)
 - [Tendonitis vs Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/tendonitis-vs-arthritis)
 - [Topical NSAID Gel vs Oral NSAID: Which Is Safer?](https://livingwitharthritis.org.uk/guides/topical-nsaid-vs-oral-nsaid-arthritis)
+- [UK Arthritis Helplines Compared: Who to Call (UK guide) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support)
 - [Understanding Arthritis Pain | Talking to Your GP](https://livingwitharthritis.org.uk/guides/understanding-pain)
 - [Walking Stick vs Crutch for Arthritis](https://livingwitharthritis.org.uk/guides/walking-stick-vs-crutch-arthritis)
 - [Wet Heat vs Dry Heat for Arthritis](https://livingwitharthritis.org.uk/guides/wet-vs-dry-heat-therapy)

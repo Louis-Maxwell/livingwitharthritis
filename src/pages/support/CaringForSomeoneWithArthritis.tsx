@@ -73,7 +73,7 @@ export default function CaringForSomeoneWithArthritis() {
 
       <h2>Looking after yourself</h2>
       <p>
-        Caring can be tiring, and it is easy to put your own health last. A carer&apos;s assessment is a chance to ask for breaks and practical help, and Carers UK&apos;s helpline can talk through your options.
+        Caring can be tiring, and it is easy to put your own health last. A carer&apos;s assessment is a chance to ask for breaks and practical help, and Carers UK&apos;s helpline can talk through your options. Our guide to <Link to="/guides/carer-support-arthritis-uk">support for carers</Link> covers carer benefits in each UK nation, Carer&apos;s Credit and carer&apos;s leave from work.
         Our articles may help: <Link to="/blog/carers-how-to-help-without-taking-over-uk">helping without taking over</Link>, <Link to="/blog/carer-burnout-arthritis-frailty-uk">carer burnout</Link>, <Link to="/blog/respite-care-arthritis-frailty-carers-uk">respite care</Link> and <Link to="/blog/caring-for-parent-with-arthritis">caring for a parent with arthritis</Link>.
       </p>
     </SupportPageLayout>

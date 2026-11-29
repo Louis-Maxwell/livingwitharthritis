@@ -148,6 +148,8 @@ const CURATED = [
   "/guides/pip-assessment-arthritis",
   "/guides/causes-of-joint-pain-over-50",
   "/guides/frailty-and-arthritis",
+  "/guides/uk-arthritis-helplines-and-support",
+  "/guides/carer-support-arthritis-uk",
   "/helpline",
   "/community/connect-groups",
   "/privacy",

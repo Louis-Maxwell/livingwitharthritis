@@ -64,7 +64,7 @@ export default function Helpline() {
           <tr><th scope="row"><a href="https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" {...ext}>Citizens Advice</a></th><td>Benefits, money and other problems</td><td>Adviceline (England) 0800 144 8848, usually Monday to Friday, 9am to 5pm. Advicelink (Wales) 0800 702 2020, Monday to Friday, 8am to 7pm and Saturday, 9am to 1pm</td></tr>
         </tbody>
       </table>
-      <p>Opening hours can change, so check each organisation&apos;s website before you call.</p>
+      <p>Opening hours can change, so check each organisation&apos;s website before you call. Our guide to <Link to="/guides/uk-arthritis-helplines-and-support">UK arthritis helplines</Link> compares them in more detail, including which to call first.</p>
     </SupportPageLayout>
   );
 }
