@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { SUPPORT_PAGES } from "../src/data/supportPages";
 import { FREE_RESOURCES_FAQS } from "../src/data/freeResourcesFaqs";
 import { ANSWER_GUIDES } from "../src/data/answerGuides";
+const REVIEWED = (JSON.parse(readFileSync("src/data/reviewRecords.json", "utf8")) as { pages: Record<string, string> }).pages;
 
 const PATH = "scripts/ai-head-data.json";
 const data = JSON.parse(readFileSync(PATH, "utf8")) as Record<string, Record<string, unknown>>;
@@ -60,6 +61,9 @@ for (const page of ANSWER_GUIDES) {
     breadcrumb: page.breadcrumb,
     sources: page.sources,
     faqs: page.faqs.map((f) => ({ q: f.question, a: f.answer })),
+    ...(REVIEWED[page.path]
+      ? { reviewedBy: "Louis Maxwell", reviewerCredentials: "HCPC PH128483", lastReviewed: REVIEWED[page.path] }
+      : {}),
   };
 }
 const free = data["/guides/free-arthritis-resources-uk"];

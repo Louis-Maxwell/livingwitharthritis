@@ -72,6 +72,9 @@ export interface PageSchemaProps {
     /** Professional registration, e.g. "HCPC PH128483". */
     identifier?: string;
   };
+  /** Use `reviewedBy` exactly as given (with Louis Maxwell's stable @id) instead
+   *  of the shared profile node, so the page's own stated reviewer role is kept. */
+  reviewerAsGiven?: boolean;
   /** Stable id prefix to scope script cleanup if multiple instances render. */
   idPrefix?: string;
 }
@@ -93,6 +96,7 @@ export default function PageSchema({
   speakableSelector,
   lastReviewed,
   reviewedBy,
+  reviewerAsGiven = false,
   idPrefix = "page-schema",
 }: PageSchemaProps) {
   useEffect(() => {
@@ -142,8 +146,9 @@ export default function PageSchema({
       }
       if (lastReviewed && reviewedBy) {
         medicalPage.lastReviewed = lastReviewed;
-        medicalPage.reviewedBy = isLouisMaxwell(reviewedBy.name, reviewedBy.identifier) ? { ...LOUIS_MAXWELL_REF } : {
+        medicalPage.reviewedBy = isLouisMaxwell(reviewedBy.name, reviewedBy.identifier) && !reviewerAsGiven ? { ...LOUIS_MAXWELL_REF } : {
           "@type": "Person",
+          ...(isLouisMaxwell(reviewedBy.name, reviewedBy.identifier) ? { "@id": LOUIS_MAXWELL_REF["@id"] } : {}),
           name: reviewedBy.name,
           jobTitle: reviewedBy.jobTitle,
           ...(reviewedBy.identifier ? { identifier: reviewedBy.identifier } : {}),
@@ -179,7 +184,7 @@ export default function PageSchema({
     });
 
     return () => nodes.forEach((n) => n.remove());
-  }, [url, name, description, breadcrumbs, faqs, medical, howTo, speakableSelector, lastReviewed, reviewedBy, idPrefix]);
+  }, [url, name, description, breadcrumbs, faqs, medical, howTo, speakableSelector, lastReviewed, reviewedBy, reviewerAsGiven, idPrefix]);
 
   return null;
 }
