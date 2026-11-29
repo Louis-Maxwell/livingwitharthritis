@@ -135,6 +135,9 @@ const HipExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides
 const KneeExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides/KneeExercisesForOsteoarthritis"));
 const FreeArthritisResourcesUK = lazyWithRetry(() => import("./pages/guides/FreeArthritisResourcesUK"));
 const CaringForSomeoneWithArthritis = lazyWithRetry(() => import("./pages/support/CaringForSomeoneWithArthritis"));
+const WhatCausesJointPain = lazyWithRetry(() => import("./pages/guides/WhatCausesJointPain"));
+const CanArthritisBePrevented = lazyWithRetry(() => import("./pages/guides/CanArthritisBePrevented"));
+const NewlyDiagnosedRheumatoidArthritis = lazyWithRetry(() => import("./pages/guides/NewlyDiagnosedRheumatoidArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -433,6 +436,9 @@ function AnimatedRoutes() {
         <Route path="/guides/knee-exercises-for-osteoarthritis" element={<KneeExercisesForOsteoarthritis />} />
         <Route path="/guides/free-arthritis-resources-uk" element={<FreeArthritisResourcesUK />} />
         <Route path="/guides/caring-for-someone-with-arthritis" element={<CaringForSomeoneWithArthritis />} />
+        <Route path="/guides/what-causes-joint-pain" element={<WhatCausesJointPain />} />
+        <Route path="/guides/can-arthritis-be-prevented" element={<CanArthritisBePrevented />} />
+        <Route path="/guides/newly-diagnosed-rheumatoid-arthritis" element={<NewlyDiagnosedRheumatoidArthritis />} />
         <Route path="/guides/shoulder-pain-relief" element={<ShoulderPainRelief />} />
         <Route path="/guides/benefits-pip" element={<BenefitsPIPGuide />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />

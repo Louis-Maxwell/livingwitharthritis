@@ -777,12 +777,20 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100"
       }
     ],
     "faqs": [
       {
-        "q": "Iâve just been diagnosed â what should I do first?",
-        "a": "Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Donât rush major treatment decisions in the first week."
+        "q": "What support is available when you are newly diagnosed with arthritis?",
+        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (weekdays, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650."
+      },
+      {
+        "q": "I’ve just been diagnosed — what should I do first?",
+        "a": "Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Don’t rush major treatment decisions in the first week."
       },
       {
         "q": "Will I become disabled?",
@@ -790,27 +798,27 @@
       },
       {
         "q": "Should I stop exercising?",
-        "a": "No â almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if youâre unsure where to begin."
+        "a": "No — almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if you’re unsure where to begin."
       },
       {
         "q": "Is arthritis hereditary?",
-        "a": "Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isnât the whole story. Lifestyle, weight, joint injuries and environment all play significant roles."
+        "a": "Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isn’t the whole story. Lifestyle, weight, joint injuries and environment all play significant roles."
       },
       {
         "q": "Can I still work?",
-        "a": "Yes â most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details."
+        "a": "Yes — most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details."
       },
       {
         "q": "Do I need to change my diet?",
-        "a": "A Mediterranean-style diet has the strongest evidence for arthritis â plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters."
+        "a": "A Mediterranean-style diet has the strongest evidence for arthritis — plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters."
       },
       {
         "q": "What about supplements?",
-        "a": "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting â several interact with arthritis medications."
+        "a": "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications."
       },
       {
         "q": "When should I call my team between appointments?",
-        "a": "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Donât wait if something feels wrong."
+        "a": "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong."
       },
       {
         "q": "Can I claim any benefits?",
@@ -818,7 +826,7 @@
       },
       {
         "q": "How do I find other people with arthritis?",
-        "a": "Our free Connect Groups are facilitated peer communities â online and in-person, by condition or life stage. Sharing the experience with people who get it makes a real difference to wellbeing and outcomes."
+        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis."
       }
     ]
   },
@@ -8248,6 +8256,150 @@
       {
         "q": "Where can I get advice about their pain relief?",
         "a": "Ask their pharmacist or GP. A pharmacist can check what is safe alongside their other medicines without an appointment. For a suddenly hot, red, swollen joint with a high temperature, or if they feel very unwell, contact NHS 111 urgently."
+      }
+    ]
+  },
+  "/guides/what-causes-joint-pain": {
+    "title": "What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis",
+    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP, based on NHS advice.",
+    "question": "What causes joint pain?",
+    "answer": "Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "What causes joint pain?",
+    "sources": [
+      {
+        "name": "NHS: Joint pain",
+        "url": "https://www.nhs.uk/symptoms/joint-pain/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the most common causes of joint pain?",
+        "a": "The NHS lists sprains and strains, osteoarthritis, bursitis, rheumatoid arthritis, gout and joint infection (septic arthritis) as possible causes. Perimenopause and menopause can also cause aching, painful joints because of lower oestrogen levels. Do not self-diagnose: see a GP if you are worried."
+      },
+      {
+        "q": "How do I know if my joint pain is arthritis?",
+        "a": "Only a GP or other health professional can tell you. The NHS says a GP may suspect osteoarthritis if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer stiffness in the morning can be a sign of rheumatoid arthritis."
+      },
+      {
+        "q": "When should I see a GP about joint pain?",
+        "a": "The NHS says see a GP if joint pain stops you doing normal activities or affects your sleep, the pain or swelling is getting worse or keeps coming back, it has not improved after 2 weeks of treating it at home, or your joints are stiff for more than 30 minutes after waking up."
+      },
+      {
+        "q": "When is joint pain an emergency?",
+        "a": "Ask for an urgent GP appointment or contact NHS 111 if the joint is swollen and the skin feels hot, or you feel unwell, have a high temperature or feel hot, cold or shivery. Go to A&E or call 999 for very bad pain after a fall or injury, if you cannot walk or put weight on the joint, or the joint has moved out of place."
+      },
+      {
+        "q": "How can I ease joint pain at home?",
+        "a": "The NHS suggests resting the joint if you can, using an ice pack wrapped in a towel for up to 20 minutes every 2 to 3 hours, asking a pharmacist or GP which painkiller to take, losing weight if you are overweight, and eating a healthy diet and exercising regularly. Do not stop moving the joint completely, and do not smoke."
+      }
+    ]
+  },
+  "/guides/can-arthritis-be-prevented": {
+    "title": "Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis",
+    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change, and how to stop it getting worse.",
+    "question": "Can arthritis be prevented?",
+    "answer": "Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Can arthritis be prevented?",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you prevent osteoarthritis?",
+        "a": "Not altogether, says the NHS, but you may lower your risk by avoiding injury and living a healthy lifestyle: regular exercise, good posture, not staying in one position for too long, and losing weight if you are overweight. The NHS suggests at least 150 minutes of moderate aerobic activity a week, plus strength exercises on 2 or more days."
+      },
+      {
+        "q": "What increases the risk of osteoarthritis?",
+        "a": "The NHS lists joint injury, other joint conditions such as rheumatoid arthritis or gout, getting older, family history, obesity and being a woman. Exercise or a job that puts frequent strain on your joints can also increase the risk."
+      },
+      {
+        "q": "Can you prevent rheumatoid arthritis?",
+        "a": "The NHS does not describe a way to prevent it. Rheumatoid arthritis is an autoimmune condition, and the NHS says it is not clear what triggers it. Your risk is higher if you are a woman, have a family history of it, or smoke. Early diagnosis and treatment can stop it getting worse and reduce the risk of joint damage."
+      },
+      {
+        "q": "Can you prevent gout attacks?",
+        "a": "Healthy lifestyle choices may stop or reduce further attacks. The NHS suggests losing weight if you are overweight (avoiding crash diets), having alcohol-free days and no more than 14 units a week, drinking plenty of fluids, exercising regularly, trying to quit smoking and cutting down on sugary drinks and snacks."
+      },
+      {
+        "q": "Can you stop arthritis getting worse?",
+        "a": "Treatment and self-care can help. The NHS says osteoarthritis does not necessarily get worse over time and can sometimes improve, and regular exercise, losing weight if needed and suitable footwear can help. For rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, ideally within 3 months of persistent symptoms."
+      }
+    ]
+  },
+  "/guides/newly-diagnosed-rheumatoid-arthritis": {
+    "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis",
+    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team, with NHS and NICE links.",
+    "question": "Newly diagnosed with rheumatoid arthritis: what to do",
+    "answer": "If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Newly diagnosed with rheumatoid arthritis",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What should I do first after a rheumatoid arthritis diagnosis?",
+        "a": "Start the treatment your rheumatology team offers, ask them to explain the risks and benefits of each option, and find out who your named contact is. NICE says you should have rapid access to specialist care in a flare, information on how to get it, and ongoing monitoring of your medicines."
+      },
+      {
+        "q": "What treatment will I be offered first?",
+        "a": "NICE recommends one conventional disease-modifying medicine (cDMARD), usually methotrexate, leflunomide or sulfasalazine, as soon as possible and ideally within 3 months of persistent symptoms. Hydroxychloroquine may be considered for mild disease. A short course of steroids may be used while the DMARD starts to work."
+      },
+      {
+        "q": "What is the aim of treatment?",
+        "a": "NICE calls it treat-to-target: the aim is remission, or low disease activity if remission cannot be reached. Your team may check blood tests (CRP) and a disease activity score monthly until you reach the target, and may try other medicines, one after another, if the first does not work well enough."
+      },
+      {
+        "q": "Who else can help me?",
+        "a": "NICE says adults with rheumatoid arthritis should have access to a multidisciplinary team, including specialist physiotherapy, occupational therapy if daily tasks or hand function are difficult, a podiatrist for foot problems, and psychological support to help you adjust. You can also ask about self-management education."
+      },
+      {
+        "q": "Will changing my diet help rheumatoid arthritis?",
+        "a": "NICE says there is no strong evidence that changing your diet will help your arthritis, but you could follow the principles of a Mediterranean diet: more bread, fruit, vegetables and fish, less meat, and plant-oil products instead of butter and cheese."
+      },
+      {
+        "q": "Can I keep working with rheumatoid arthritis?",
+        "a": "Many people can. The NHS says early diagnosis and the right treatment let many people go months or even years between flares, which can help them lead full lives and continue regular employment."
       }
     ]
   }
