@@ -4,6 +4,7 @@ import { ArrowLeft, AlertCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTranslation } from "@/hooks/useTranslation";
 import { buildLangUrl } from "@/lib/translations";
+import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 
 /**
  * Translated osteoarthritis condition page (ES/FR/DE/PT). Acts as

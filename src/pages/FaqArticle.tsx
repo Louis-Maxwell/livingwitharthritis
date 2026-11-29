@@ -12,6 +12,7 @@ import EducationalDisclaimerBox from '@/components/seo/EducationalDisclaimerBox'
 import TopicClusterNav from '@/components/seo/TopicClusterNav';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import { getClusterForPath } from '@/data/topicClusters';
+import { fitSeoDescription } from '@/lib/technicalSeo.mjs';
 
 const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   'what-is-osteoarthritis': [

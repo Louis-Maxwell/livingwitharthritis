@@ -7,6 +7,7 @@ import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { ukCities } from "@/data/ukCities";
 import { MapPin, Hospital, ArrowRight, Stethoscope, Calculator, Users } from "lucide-react";
 import NotFound from "@/pages/NotFound";
+import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
