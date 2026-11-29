@@ -118,6 +118,7 @@ export default function FrailtyManagementHub() {
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">
         <h2 className="text-2xl font-bold mb-4">Related guides</h2>
         <ul className="space-y-2">
+          <li><Link to="/guides/frailty-and-arthritis" className="text-primary underline">Frailty and arthritis: quick answers</Link></li>
           <li><Link to="/guides/sarcopenia-muscle-loss" className="text-primary underline">Sarcopenia &amp; muscle loss</Link></li>
           <li><Link to="/guides/fall-prevention-older-adults" className="text-primary underline">Fall prevention for older adults</Link></li>
           <li><Link to="/guides/bone-density-osteoporosis" className="text-primary underline">Bone density &amp; osteoporosis</Link></li>
