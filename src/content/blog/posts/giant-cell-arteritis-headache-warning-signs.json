@@ -2,11 +2,11 @@
   "slug": "giant-cell-arteritis-headache-warning-signs",
   "title": "Giant cell arteritis: urgent symptoms and assessment",
   "meta_title": "Giant cell arteritis: urgent symptoms and assessment",
-  "meta_description": "Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent ",
-  "excerpt": "Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&E or call 999. Do not drive yourself.",
-  "direct_answer": "Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&E or call 999. Do not drive yourself.",
+  "meta_description": "Giant cell arteritis can threaten sight. Ask for an urgent GP appointment or NHS 111. Sudden vision loss or severe eye pain needs 999 or A&E.",
+  "excerpt": "Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. Ask for an urgent GP appointment or contact NHS 111 if you think you may have it. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&E or call 999. Do not drive yourself.",
+  "direct_answer": "Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. Ask for an urgent GP appointment or contact NHS 111 if you think you may have it. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&E or call 999. Do not drive yourself.",
   "date": "2026-09-25",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Pain & flares",
   "cover": "lwa-title-giant-cell-arteritis-headache-warning-signs.webp",
   "author": "Louis Maxwell",
@@ -18,16 +18,37 @@
   "is_published": true,
   "citations": [
     {
-      "label": "NHS: Temporal arteritis",
-      "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/",
+      "label": "NHS: Temporal arteritis (giant cell arteritis)",
+      "url": "https://www.nhs.uk/conditions/temporal-arteritis/",
       "publisher": "NHS"
     },
     {
-      "label": "NHS: Vision loss",
+      "label": "NHS: Vision loss — when to go to A&E",
       "url": "https://www.nhs.uk/conditions/vision-loss/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NICE CKS: Giant cell arteritis",
+      "url": "https://cks.nice.org.uk/topics/giant-cell-arteritis/",
+      "publisher": "NICE"
+    },
+    {
+      "label": "Arthritis UK: Giant cell arteritis (GCA)",
+      "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/giant-cell-arteritis-GCA/",
+      "publisher": "Arthritis UK"
+    },
+    {
+      "label": "NHS: Polymyalgia rheumatica, which can occur with giant cell arteritis",
+      "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/",
       "publisher": "NHS"
     }
   ],
-  "content": "<section><h2>Get help promptly</h2><p>Giant cell arteritis, also called temporal arteritis, is inflammation of arteries that can threaten sight. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment. If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&amp;E or call 999. Do not drive yourself.</p></section><section><h2>Symptoms to explain</h2><p>Tell the clinician about a new or severe headache, tenderness at the temples or scalp, jaw pain when chewing or talking, and any change in vision. Tiredness, weight loss and flu-like symptoms can also occur. Symptoms overlap with other conditions, so this page cannot diagnose the cause.</p></section><section><h2>Vision changes need urgent attention</h2><p>Blurred or double vision, a dark shadow or other new visual changes need urgent GP or NHS 111 assessment. Tell them if these occur with headache, scalp tenderness or jaw pain. NHS temporal-arteritis guidance says people with vision problems should have a same-day hospital eye-specialist appointment. Sudden inability to see or sudden severe eye pain uses the emergency route above.</p></section><section><h2>What assessment may involve</h2><p>A clinician may examine you, arrange blood tests and refer you for specialist assessment. Ultrasound of the temporal arteries or a biopsy may be used. Because delayed treatment can risk sight, clinicians may begin steroid treatment before the diagnosis is fully confirmed.</p></section><section><h2>Treatment and follow-up</h2><p>Treatment commonly involves prednisolone with a plan to reduce it under supervision. Follow-up checks both the disease and treatment side effects. Do not suddenly stop prescribed steroids. Ask your team whom to contact if symptoms return or new vision symptoms appear.</p></section>",
-  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed."
+  "content": "<section>\n<h2>When should I get help for possible giant cell arteritis?</h2>\n<p>Giant cell arteritis, also called temporal arteritis, is inflammation of arteries, particularly those at the temples. The NHS describes it as serious and needing urgent treatment, because it can lead to problems such as sight loss or stroke if it is not treated quickly. If you think you may have it, ask for an urgent GP appointment or contact NHS 111. Do not wait for a routine headache appointment.</p>\n<p>If you suddenly cannot see from one or both eyes, or have sudden severe eye pain, go to A&amp;E or call 999. Do not drive yourself; ask someone to drive you or call an ambulance.</p>\n</section>\n<section>\n<h2>What symptoms should I explain?</h2>\n<p>Tell the clinician about a new or severe headache, pain or tenderness at the temples or scalp, jaw pain while eating or talking, and any change in vision, including double vision or loss of vision in one or both eyes. Tiredness, weight loss and flu-like symptoms can also occur. Some people also develop polymyalgia rheumatica, which causes pain and stiffness around the shoulders, neck and hips. These signs overlap with other conditions, so this page cannot diagnose the cause.</p>\n</section>\n<section>\n<h2>What should I do if my vision changes?</h2>\n<p>Blurred or double vision, a dark shadow or other new visual changes need urgent GP or NHS 111 assessment. Tell them if these occur with headache, scalp tenderness or jaw pain. NHS temporal-arteritis guidance says people with vision problems should have a same-day appointment with a hospital eye specialist. NICE CKS likewise advises urgent same-day ophthalmology assessment when suspected giant cell arteritis comes with new vision loss or double vision. Sudden inability to see, or sudden severe eye pain, uses the emergency route above.</p>\n</section>\n<section>\n<h2>What might assessment and treatment involve?</h2>\n<p>A GP may ask about your symptoms, examine your temples, arrange blood tests and refer you to a specialist. Ultrasound of the temporal arteries or a biopsy may be used. Because of the risk of vision loss, the NHS says treatment with steroid medicine, usually prednisolone, is started before the diagnosis is confirmed. Do not suddenly stop taking prescribed steroids unless your doctor tells you to, because stopping a prescribed course could make you very ill. You should have regular follow-up to check both the condition and treatment side effects. Ask your team whom to contact if symptoms return or new vision symptoms appear.</p>\n</section>\n<section>\n<h2>Frequently asked questions</h2>\n<h3>Is giant cell arteritis the same as temporal arteritis?</h3>\n<p>Yes. The NHS uses both names for the same condition: inflammation of arteries, particularly those at the side of the head. Some people also have polymyalgia rheumatica at the same time.</p>\n<h3>Will I have tests before steroids are started?</h3>\n<p>You may have blood tests, an ultrasound scan or a biopsy, but the NHS says steroid treatment is usually started before temporal arteritis is confirmed because of the risk of vision loss if treatment is delayed. Follow the plan you are given, and ask if you are unsure why a medicine has been started.</p>\n<h3>Should I stop steroids when I feel better?</h3>\n<p>No, not unless your doctor tells you to. After symptoms improve, the dose is often reduced gradually over a longer period, sometimes years, under supervision. Suddenly stopping prescribed steroids can make you very ill.</p>\n</section>\n<section class=\"internal-links\" aria-labelledby=\"continue-reading\">\n<h2 id=\"continue-reading\">Continue with related help</h2>\n<ul>\n<li><a href=\"/conditions/polymyalgia-rheumatica/symptoms\">Polymyalgia rheumatica symptoms</a></li>\n<li><a href=\"/blog/septic-arthritis-hot-swollen-joint-emergency\">A suddenly painful, swollen joint</a></li>\n<li><a href=\"/blog/arthritis-flare-up-what-to-do\">What to do in an arthritis flare-up</a></li>\n</ul>\n</section>\n",
+  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.",
+  "key_takeaways": [
+    "Ask for an urgent GP appointment or contact NHS 111 if you think you may have giant cell arteritis.",
+    "Sudden vision loss or sudden severe eye pain needs A&E or 999; do not drive yourself.",
+    "Steroid treatment may start before tests confirm the diagnosis, because of the risk to sight.",
+    "Do not suddenly stop prescribed steroids unless your doctor tells you to."
+  ]
 }

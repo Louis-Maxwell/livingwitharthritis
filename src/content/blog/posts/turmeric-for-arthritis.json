@@ -6,7 +6,7 @@
   "excerpt": "Turmeric for arthritis: the November 2026 Cochrane findings, NICE scope, liver injury, medicine interactions and why no universal dose is recommended.",
   "direct_answer": "A November 2026 Cochrane review found low-certainty evidence that turmeric supplements may make little or no difference to knee osteoarthritis pain, function or quality of life versus placebo. Rare liver injury and medicine interactions matter. NICE does not recommend a turmeric product or dose. Do not replace prescribed arthritis treatment.",
   "date": "2026-03-08",
-  "updated_at": "2026-11-25T00:40:00.000Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "lwa-title-turmeric-for-arthritis.webp",
   "author": "Louis Maxwell",
@@ -44,7 +44,7 @@
     },
     {
       "label": "NHS: NSAIDs",
-      "url": "https://www.nhs.uk/conditions/nsaids/",
+      "url": "https://www.nhs.uk/medicines/nsaids/",
       "publisher": "NHS"
     },
     {
@@ -53,33 +53,13 @@
       "publisher": "GOV.UK"
     },
     {
-      "label": "NCCIH: Turmeric",
-      "url": "https://www.nccih.nih.gov/health/turmeric",
-      "publisher": "NCCIH"
-    },
-    {
-      "label": "Welsh Medicines Advice Service: Turmeric interactions",
-      "url": "https://www.wmic.wales.nhs.uk/turmeric-potential-interactions/",
-      "publisher": "NHS"
-    },
-    {
-      "label": "Welsh Medicines Advice Service: Turmeric adverse effects",
-      "url": "https://www.wmic.wales.nhs.uk/turmeric-potential-adverse-effects/",
-      "publisher": "NHS"
-    },
-    {
       "label": "NHS: Methotrexate and supplements",
-      "url": "https://www.nhs.uk/medicines/methotrexate/taking-methotrexate-with-other-medicines-and-herbal-supplements/",
+      "url": "https://www.nhs.uk/medicines/methotrexate/",
       "publisher": "NHS"
-    },
-    {
-      "label": "TGA: Turmeric and liver injury",
-      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/medicines-containing-turmeric-or-curcumin-risk-liver-injury",
-      "publisher": "TGA"
     },
     {
       "label": "NHS: Herbal medicines",
-      "url": "https://www.nhs.uk/conditions/herbal-medicines/",
+      "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/",
       "publisher": "NHS"
     },
     {
@@ -91,11 +71,6 @@
       "label": "2021 knee osteoarthritis systematic review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34216044/",
       "publisher": "PubMed"
-    },
-    {
-      "label": "2025 critical review of systematic reviews",
-      "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1664319/full",
-      "publisher": "Frontiers in Pharmacology"
     },
     {
       "label": "NHS: Jaundice",

@@ -2,11 +2,11 @@
   "slug": "signs-rheumatoid-arthritis-early-stages",
   "title": "Early rheumatoid arthritis: signs and getting assessed",
   "meta_title": "Early rheumatoid arthritis: signs and getting assessed",
-  "meta_description": "Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but",
+  "meta_description": "Early rheumatoid arthritis can cause painful, swollen joints, stiffness after rest and tiredness. Persistent swelling needs prompt GP assessment and referral.",
   "excerpt": "Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but symptoms differ. Persistent unexplained joint swelling needs prompt assessment. A GP can arrange tests and refer to rheumatology; blood tests should not hold up an urgent referral.",
   "direct_answer": "Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but symptoms differ. Persistent unexplained joint swelling needs prompt assessment. A GP can arrange tests and refer to rheumatology; blood tests should not hold up an urgent referral.",
   "date": "2026-07-24",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-signs-rheumatoid-arthritis-early-stages.webp",
   "author": "Louis Maxwell",
@@ -16,28 +16,44 @@
   "keywords": "signs rheumatoid arthritis early stages, early ra symptoms, early rheumatoid arthritis signs uk",
   "display_order": 0,
   "is_published": true,
-  "content": "<section><h2>Quick answer</h2><p>Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. Small joints in the hands and feet are often affected, but symptoms differ. Persistent unexplained joint swelling needs prompt assessment. A GP can arrange tests and refer to rheumatology; blood tests should not hold up an urgent referral.</p></section><section><h2>What to notice</h2><p>Joint pain, swelling and stiffness may develop over weeks, although symptoms sometimes begin more quickly. Both sides of the body can be affected, but a perfectly symmetrical pattern is not required. Fatigue and feeling generally unwell can accompany joint symptoms. These signs do not establish a diagnosis by themselves.</p></section><section><h2>What to tell the GP</h2><p>Explain which joints are swollen, when symptoms began, how mornings and daily tasks are affected, and whether symptoms come and go. Mention symptoms even if pain is manageable or you have had a normal blood test. NICE recommends urgent specialist referral for persistent synovitis when small hand or foot joints, or more than one joint, are affected; delay in seeking help is another reason for urgency.</p></section><section><h2>What three working days means</h2><p>NICE quality standard QS33 sets a target for referral within three working days of presentation in primary care for suspected persistent synovitis affecting multiple joints or the small joints of the hands and feet. That is the referral target, not a guarantee that the specialist appointment will take place within three days. Do not wait six weeks before reporting persistent swelling.</p></section><section><h2>While assessment is arranged</h2><p>Ask your GP what pain relief and activity are suitable and how to seek help if symptoms change. Keep a short symptom record if useful. Do not start or stop prescription treatment based on this page. A suddenly very painful, hot or swollen joint, especially with illness or shivering, needs urgent GP or NHS 111 assessment rather than waiting for a routine appointment.</p></section>",
+  "content": "<section>\n<h2>What are the early signs of rheumatoid arthritis?</h2>\n<p>Rheumatoid arthritis can begin with painful, swollen joints, stiffness after rest and tiredness. The NHS says symptoms often develop gradually over several weeks, although some cases progress quickly over a number of days. Small joints in the hands and feet are often the first to be affected, but any joint can be involved. Both sides of the body are often affected, but a perfectly symmetrical pattern is not required. These signs do not establish a diagnosis by themselves.</p>\n</section>\n<section>\n<h2>What should I tell the GP?</h2>\n<p>Explain which joints are swollen, when symptoms began, how mornings and daily tasks are affected, and whether symptoms come and go. Mention symptoms even if pain is manageable or you have had a normal blood test. NICE recommends urgent specialist referral for persistent synovitis when small hand or foot joints, or more than one joint, are affected. Delay in seeking help is another reason for urgency. Blood tests can support assessment, but blood tests should not hold up an urgent referral when the clinical picture already raises concern.</p>\n</section>\n<section>\n<h2>What does a three-working-day referral target mean?</h2>\n<p>NICE quality standard QS33 sets a target for referral within three working days of presentation in primary care for suspected persistent synovitis affecting multiple joints or the small joints of the hands and feet. That is the referral target, not a guarantee that the specialist appointment will take place within three days. Do not wait six weeks before reporting persistent swelling.</p>\n</section>\n<section>\n<h2>What can I do while assessment is arranged?</h2>\n<p>Ask your GP what pain relief and activity are suitable and how to seek help if symptoms change. Keep a short symptom record if useful. Do not start or stop prescription treatment based on this page. A suddenly very painful, hot or swollen joint, especially with illness or shivering, needs urgent GP or NHS 111 assessment rather than waiting for a routine appointment.</p>\n</section>\n<section>\n<h2>Frequently asked questions</h2>\n<h3>Do early rheumatoid arthritis symptoms always start in the hands?</h3>\n<p>No. The NHS says the small joints in the hands and feet are often the first to be affected, but rheumatoid arthritis can cause problems in any joint. Feeling generally unwell and tired can accompany joint symptoms.</p>\n<h3>Does a normal blood test rule out rheumatoid arthritis?</h3>\n<p>No. Mention ongoing swelling and stiffness even if a blood test has been normal. NICE is clear that referral for suspected persistent synovitis should not wait on test results when the joints already raise concern.</p>\n<h3>When is a hot, swollen joint an emergency rather than early rheumatoid arthritis?</h3>\n<p>A suddenly very painful, hot or swollen joint, especially with feeling unwell, fever or shivering, needs urgent GP or NHS 111 assessment. That pattern can be a joint infection, which must be treated promptly and cannot be ruled out at home.</p>\n</section>\n<section class=\"internal-links\" aria-labelledby=\"continue-reading\">\n<h2 id=\"continue-reading\">Continue with related help</h2>\n<ul>\n<li><a href=\"/blog/what-is-arthritis\">What is arthritis?</a></li>\n<li><a href=\"/conditions/rheumatoid-arthritis\">Rheumatoid arthritis guide</a></li>\n<li><a href=\"/blog/septic-arthritis-hot-swollen-joint-emergency\">A suddenly painful, swollen joint</a></li>\n</ul>\n</section>\n",
   "citations": [
     {
-      "label": "NHS: RA symptoms",
+      "label": "NHS: Rheumatoid arthritis symptoms",
       "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/",
       "publisher": "NHS"
     },
     {
-      "label": "NICE NG100, recommendations 1.1.1-1.1.2",
+      "label": "NHS: Rheumatoid arthritis overview",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NICE NG100: Rheumatoid arthritis in adults, recommendations 1.1.1–1.1.2",
       "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
       "publisher": "NICE"
     },
     {
-      "label": "NICE QS33, referral",
+      "label": "NICE QS33: Referral within three working days for suspected persistent synovitis",
       "url": "https://www.nice.org.uk/guidance/qs33/chapter/Quality-statement-1-Referral",
       "publisher": "NICE"
     },
     {
-      "label": "NHS: Arthritis",
-      "url": "https://www.nhs.uk/conditions/arthritis/",
-      "publisher": "NHS"
+      "label": "NICE CKS: Rheumatoid arthritis",
+      "url": "https://cks.nice.org.uk/topics/rheumatoid-arthritis/",
+      "publisher": "NICE"
+    },
+    {
+      "label": "Arthritis UK: Rheumatoid arthritis",
+      "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/",
+      "publisher": "Arthritis UK"
     }
   ],
-  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.",
+  "key_takeaways": [
+    "Painful, swollen joints, stiffness after rest and tiredness can be early signs, especially in the hands or feet.",
+    "Persistent unexplained swelling needs prompt GP assessment, even if a blood test has been normal.",
+    "NICE sets a three-working-day target for referral of suspected persistent synovitis in primary care — not a guaranteed appointment date.",
+    "A suddenly hot, swollen joint with illness needs urgent assessment, not a routine wait."
+  ]
 }

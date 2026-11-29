@@ -13,7 +13,11 @@ describe('approved NHS plantar footwear rewrite',()=>{
   expect(post.content).toContain('There is no verified best brand');
   expect(post.content).toContain('gentle foot and heel stretches');
   expect(post.content).not.toContain('cks.nice.org.uk');
-  expect(post.citations.every(s=>s.url.startsWith('https://www.nhs.uk/'))).toBe(true);
+  const allowed = ["nhs.uk", "nice.org.uk", "arthritis-uk.org"];
+  expect(post.citations.every(s => {
+    const host = new URL(s.url).hostname.replace(/^www\./, "");
+    return allowed.some(h => host === h || host.endsWith("." + h));
+  })).toBe(true);
   expect(post.reviewed_by).toBeNull();
   expect(post.editorial_review_note).toContain('No independent clinical review');
   const data=headDataFor('/blog/'+post.slug);

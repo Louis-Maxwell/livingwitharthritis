@@ -19,8 +19,8 @@ type Row = {
 // Review stamps: the 20 Sep visibility sprint, or a later full rewrite
 // (best-walking-shoes-arthritis-uk was rewritten in content batch 6, 11 Oct 2026).
 const REVIEW_DATES: Record<string, string> = {
-  "best-walking-shoes-arthritis-uk": "2026-11-26",
-  "turmeric-for-arthritis": "2026-11-25",
+  "best-walking-shoes-arthritis-uk": "2026-11-29",
+  "turmeric-for-arthritis": "2026-11-29",
 };
 
 const SLUGS = [
@@ -31,7 +31,6 @@ const SLUGS = [
 const ALLOWED_HOSTS = [
   "www.nhs.uk",
   "nhs.uk",
-  "nhsaaa.net",
   "nhsinform.scot",
   "www.nice.org.uk",
   "www.arthritis-uk.org",
@@ -39,11 +38,7 @@ const ALLOWED_HOSTS = [
   "www.gov.uk",
   "www.cochrane.org",
   "pubmed.ncbi.nlm.nih.gov",
-  "www.frontiersin.org",
-  "www.nccih.nih.gov",
-  "www.tga.gov.au",
   "www.nidirect.gov.uk",
-  "www.wmic.wales.nhs.uk",
 ];
 
 const CUSTOMER_JOB_HREFS = [

@@ -6,7 +6,7 @@
   "excerpt": "A UK guide to supplement evidence in osteoarthritis and rheumatoid arthritis, with medicine interactions, turmeric safety and questions for your pharmacist.",
   "direct_answer": "No supplement is best for every type of arthritis. A November 2026 Cochrane review found low-certainty evidence that turmeric may make little or no difference to knee osteoarthritis pain, function or quality of life. NICE says not to offer glucosamine for osteoarthritis. Supplements do not replace prescribed treatment. Check safety with a pharmacist.",
   "date": "2026-03-13",
-  "updated_at": "2026-11-25T00:40:00.000Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "lwa-title-best-supplements-arthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -34,26 +34,6 @@
       "publisher": "NHS"
     },
     {
-      "label": "NCCIH: Omega-3 supplements",
-      "url": "https://www.nccih.nih.gov/health/omega3-supplements-what-you-need-to-know",
-      "publisher": "NCCIH"
-    },
-    {
-      "label": "NCCIH: Rheumatoid arthritis in depth",
-      "url": "https://www.nccih.nih.gov/health/rheumatoid-arthritis-in-depth",
-      "publisher": "NCCIH"
-    },
-    {
-      "label": "NCCIH: Turmeric",
-      "url": "https://www.nccih.nih.gov/health/turmeric",
-      "publisher": "NCCIH"
-    },
-    {
-      "label": "Welsh Medicines Advice Service: Turmeric potential adverse effects",
-      "url": "https://www.wmic.wales.nhs.uk/turmeric-potential-adverse-effects/",
-      "publisher": "NHS Wales"
-    },
-    {
       "label": "Committee on Toxicity: turmeric and curcumin supplement safety",
       "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary",
       "publisher": "UK Committee on Toxicity"
@@ -62,11 +42,6 @@
       "label": "Liang et al. 2024: Collagen derivatives meta-analysis, abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38218227/",
       "publisher": "Osteoarthritis and Cartilage"
-    },
-    {
-      "label": "NCCIH: Ginger",
-      "url": "https://www.nccih.nih.gov/health/ginger",
-      "publisher": "NCCIH"
     },
     {
       "label": "NHS: Herbal medicines and complementary therapies",
@@ -84,18 +59,13 @@
       "publisher": "NHS"
     },
     {
-      "label": "Hertfordshire and West Essex: Glucosamine and chondroitin patient leaflet",
-      "url": "https://www.hweclinicalguidance.nhs.uk/prescribing-guidance/glucosamine-and-chondroitin-patient-information-leaflet/",
-      "publisher": "NHS"
-    },
-    {
       "label": "NHS: Septic arthritis",
       "url": "https://www.nhs.uk/conditions/septic-arthritis/",
       "publisher": "NHS"
     },
     {
       "label": "NHS: Chest pain",
-      "url": "https://www.nhs.uk/conditions/chest-pain/",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
       "publisher": "NHS"
     },
     {
