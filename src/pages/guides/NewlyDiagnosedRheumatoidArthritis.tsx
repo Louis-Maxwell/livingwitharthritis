@@ -44,7 +44,7 @@ export default function NewlyDiagnosedRheumatoidArthritis() {
         <li><strong>psychological support</strong>, such as relaxation, stress management and coping skills, to help you adjust</li>
       </ul>
       <p>
-        Outside the NHS, NRAS runs a free rheumatoid arthritis helpline on 0800 298 7650. Our <Link to="/helpline">helpline</Link> on <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a> (weekdays) offers advice about your diagnosis and benefits, and our <Link to="/community/connect-groups">Connect Groups</Link> offer peer support. If daily living is harder, read our <Link to="/guides/benefits-pip">PIP guide</Link>. Family members can read our guide for <Link to="/guides/caring-for-someone-with-arthritis">people caring for someone with arthritis</Link>.
+        Outside the NHS, NRAS runs a free rheumatoid arthritis helpline on 0800 298 7650. Our <Link to="/helpline">helpline</Link> on <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a> (Monday to Friday, 9am to 5pm) offers advice about your diagnosis and benefits, and our <Link to="/community/connect-groups">Connect Groups</Link> offer peer support. If daily living is harder, read our <Link to="/guides/benefits-pip">PIP guide</Link>. Family members can read our guide for <Link to="/guides/caring-for-someone-with-arthritis">people caring for someone with arthritis</Link>.
       </p>
 
       <h2>Will changing my diet help rheumatoid arthritis?</h2>

@@ -19,8 +19,13 @@ const SOURCES: Record<string, { name: string; url: string }[]> = {
     { name: "Living With Arthritis: About us", url: "https://livingwitharthritis.org.uk/about" },
     { name: "Arthritis UK: Get help", url: "https://www.arthritis-uk.org/get-help/" },
     { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" },
+    { name: "Carers UK: Helpline and other support", url: "https://www.carersuk.org/help-and-advice/helpline-and-other-support/" },
+    { name: "Age UK Advice Line", url: "https://www.ageuk.org.uk/services/age-uk-advice-line/" },
+    { name: "Citizens Advice: Contact us", url: "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" },
   ],
   "/community/connect-groups": [
+    { name: "NHS: Living with osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/living-with/" },
+    { name: "NHS: Living with rheumatoid arthritis", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/" },
     { name: "Arthritis UK: Online community", url: "https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/" },
     { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" },
   ],

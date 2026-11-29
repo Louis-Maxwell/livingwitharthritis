@@ -23,9 +23,14 @@ describe("support pages (helpline, Connect Groups, carers)", () => {
   it("makes no unconfirmed service claims", () => {
     const all = SUPPORT_PAGES.map((p) => [p.answer, p.description, ...p.faqs.flatMap((f) => [f.question, f.answer])].join(" ")).join(" ")
       + read("src/pages/support/Helpline.tsx") + read("src/pages/support/ConnectGroups.tsx") + read("src/pages/support/CaringForSomeoneWithArthritis.tsx");
-    expect(all).not.toMatch(/drop-in|training pack|trained (volunteer|facilitator|people)|9am to 5pm|chatbot|\bAI\b|\bbot\b|\[CONFIRM/i);
+    expect(all).not.toMatch(/drop-in|training pack|trained (volunteer|facilitator|people)|chatbot|\bAI\b|\bbot\b|\[CONFIRM/i);
     expect(all).not.toMatch(/Living With Arthritis UK/);
     expect(HELPLINE_PAGE.answer).toContain("07760 512 084");
+    // Owner-confirmed on 29 November 2026.
+    expect(HELPLINE_PAGE.answer).toContain("Monday to Friday, 9am to 5pm");
+    expect(CONNECT_GROUPS_PAGE.answer).toContain("up to 30 people");
+    expect(CONNECT_GROUPS_PAGE.answer).toContain("physiotherapist");
+    expect(all).not.toMatch(/\[(HOURS|verify|Confirm)\]/i);
     expect(CONNECT_GROUPS_PAGE.faqs.map((f) => f.question)).not.toContain("Can I start my own group?");
   });
 
