@@ -126,18 +126,18 @@ export function useStreamingChat() {
     };
 
     try {
-        replaceAssistant("");
-        await chatService.sendMessage(
-          userMsg.content,
-          getRateLimitUserId(),
-          (chunk) => {
-            updateStatus(null);
-            appendToAssistant(chunk);
-          },
-          () => {},
-          (status) => updateStatus(status),
-        );
-        appendToAssistant(EMAIL_NOTE);
+      replaceAssistant("");
+      await chatService.sendMessage(
+        userMsg.content,
+        getRateLimitUserId(),
+        (chunk) => {
+          updateStatus(null);
+          appendToAssistant(chunk);
+        },
+        () => {},
+        (status) => updateStatus(status),
+      );
+      appendToAssistant(EMAIL_NOTE);
     } catch {
       const fallback = getFallbackAnswer(userMsg.content) + EMAIL_NOTE;
       replaceAssistant(fallback);
