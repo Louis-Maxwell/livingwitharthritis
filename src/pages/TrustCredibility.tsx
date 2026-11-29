@@ -37,7 +37,7 @@ const impactMetrics = [
   { value: "1218461", label: "registered charity number" },
   { value: "Free", label: "public guides and resources" },
   { value: "UK-wide", label: "educational information" },
-  { value: "Independent", label: "not affiliated with Arthritis UK" },
+  { value: "Independent", label: "not part of another organisation" },
 ];
 
 const TrustCredibility = () => {
