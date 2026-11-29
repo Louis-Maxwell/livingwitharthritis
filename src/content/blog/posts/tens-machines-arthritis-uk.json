@@ -32,7 +32,23 @@
       "label": "Rheumatoid arthritis: treatment",
       "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
       "publisher": "NHS"
+    },
+    {
+      "publisher": "NHS",
+      "label": "NHS: osteoarthritis treatment and support",
+      "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+    },
+    {
+      "publisher": "NICE",
+      "label": "NICE CKS: osteoarthritis",
+      "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
     }
   ],
-  "editorial_review_note": "TENS precautions for pacemakers, epilepsy and numb or damaged skin were corrected on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review."
+  "editorial_review_note": "TENS precautions for pacemakers, epilepsy and numb or damaged skin were corrected on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.",
+  "key_takeaways": [
+    "TENS may give temporary pain relief for some people, but results vary.",
+    "NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient.",
+    "Do not use TENS if you have a pacemaker or epilepsy, and ask a clinician whether it is safe for you.",
+    "Do not put TENS pads on irritated, broken, infected or numb skin."
+  ]
 }

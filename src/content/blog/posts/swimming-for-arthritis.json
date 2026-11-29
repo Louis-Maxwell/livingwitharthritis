@@ -20,36 +20,50 @@
   "citations": [
     {
       "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
-      "label": "www.nice.org.uk"
+      "label": "www.nice.org.uk",
+      "publisher": "NICE"
     },
     {
       "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
-      "label": "www.nice.org.uk"
+      "label": "www.nice.org.uk",
+      "publisher": "NICE"
     },
     {
       "url": "https://www.worcsacute.nhs.uk/leaflets/hydrotherapy/",
-      "label": "www.worcsacute.nhs.uk"
+      "label": "www.worcsacute.nhs.uk",
+      "publisher": "NHS"
     },
     {
       "url": "https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip",
-      "label": "www.cochrane.org"
+      "label": "www.cochrane.org",
+      "publisher": "Cochrane"
     },
     {
       "url": "https://royalcornwallhospitals.nhs.uk/services/hydrotherapy/",
-      "label": "royalcornwallhospitals.nhs.uk"
+      "label": "royalcornwallhospitals.nhs.uk",
+      "publisher": "NHS"
     },
     {
       "url": "https://www.nhs.uk/conditions/septic-arthritis/",
-      "label": "www.nhs.uk"
+      "label": "www.nhs.uk",
+      "publisher": "NHS"
     },
     {
       "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
-      "label": "www.nhs.uk"
+      "label": "www.nhs.uk",
+      "publisher": "NHS"
     },
     {
       "url": "https://www.nhs.uk/symptoms/chest-pain/",
-      "label": "www.nhs.uk"
+      "label": "www.nhs.uk",
+      "publisher": "NHS"
     }
   ],
-  "editorial_review_note": "Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.",
+  "key_takeaways": [
+    "Water-based exercise can make movement more comfortable for some people with arthritis.",
+    "For hip or knee osteoarthritis, research suggests only small, short-term improvements in pain and function.",
+    "Swimming, exercise classes and physiotherapist-led hydrotherapy are different activities, and suitability needs an individual check.",
+    "A hot, swollen joint or new chest pain or severe breathlessness needs urgent medical advice, not a pool session."
+  ]
 }

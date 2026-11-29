@@ -79,7 +79,7 @@ const cases: Array<{
     cites: [
       "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/",
       "https://www.nice.org.uk/guidance/cg91",
-      "https://www.samaritans.org/",
+      "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
     ],
     links: MH_LINKS,
   },

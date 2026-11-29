@@ -25,6 +25,14 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.editorial_review_note).toContain("not yet had a fresh clinical review");
    expect(post.content).toContain("awaiting separate clinical review");
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.nhs.uk/conditions/confusion/")).toBe(true);
+  }else if(slug==="rheumatology-waiting-times-uk") {
+   expect(post.reviewed_by).toMatch(/Louis Maxwell/);
+   expect(post.last_reviewed).toBe("2026-10-23");
+   expect(post.content).toContain("maximum 18-week wait from referral to the start of non-urgent consultant-led treatment");
+   expect(post.content).toContain("My Planned Care");
+   expect(post.content).not.toContain("6 weeks to over 6 months");
+   expect(post.citations.some((x:{url:string})=>x.url==="https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/")).toBe(true);
+   expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
   const newMeta={...post}; delete newMeta.content;
