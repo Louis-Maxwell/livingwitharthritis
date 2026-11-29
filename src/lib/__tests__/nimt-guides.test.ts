@@ -7,7 +7,8 @@ import { NIMT_GUIDES } from "@/data/nimtGuides";
 const read = (p: string) => readFileSync(resolve(process.cwd(), p), "utf8");
 const head = JSON.parse(read("scripts/ai-head-data.json")) as Record<string, Record<string, unknown>>;
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
-const OFFICIAL = /^https:\/\/www\.(nhs\.uk|nice\.org\.uk|gov\.uk|mygov\.scot|nidirect\.gov\.uk)\//;
+const OFFICIAL = /^https:\/\/www\.(nhs\.uk|england\.nhs\.uk|nice\.org\.uk|gov\.uk|mygov\.scot|nidirect\.gov\.uk)\//;
+const HELPLINE_ORGS = /^https:\/\/(www\.)?(arthritis-uk\.org|nras\.org\.uk|carersuk\.org|ageuk\.org\.uk|citizensadvice\.org\.uk)\//;
 
 describe("AI-search plan guides (29 Nov 2026)", () => {
   it("static head matches the visible answer and FAQ, with the recorded review", () => {
@@ -28,7 +29,9 @@ describe("AI-search plan guides (29 Nov 2026)", () => {
       expect(words(page.answer), page.path).toBeGreaterThanOrEqual(30);
       expect(words(page.answer), page.path).toBeLessThanOrEqual(60);
       expect(page.sources.length).toBeGreaterThanOrEqual(2);
-      for (const s of page.sources) expect(s.url).toMatch(OFFICIAL);
+      // The helplines comparison lists services, not health facts, so it cites each organisation's own contact page.
+      const allowed = page.path === "/guides/uk-arthritis-helplines-and-support" ? HELPLINE_ORGS : OFFICIAL;
+      for (const s of page.sources) expect(s.url).toMatch(allowed);
     }
   });
 
@@ -54,5 +57,13 @@ describe("AI-search plan guides (29 Nov 2026)", () => {
   it("links the PIP assessment guide both ways with the PIP guide", () => {
     expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain('to="/guides/pip-assessment-arthritis"');
     expect(read("src/pages/guides/PipAssessmentArthritis.tsx")).toContain('to="/guides/benefits-pip"');
+  });
+
+  it("links the helplines comparison and carers hub from their parent pages", () => {
+    expect(read("src/pages/support/Helpline.tsx")).toContain('to="/guides/uk-arthritis-helplines-and-support"');
+    expect(read("src/pages/guides/UkArthritisHelplines.tsx")).toContain('to="/helpline"');
+    expect(read("src/pages/support/CaringForSomeoneWithArthritis.tsx")).toContain('to="/guides/carer-support-arthritis-uk"');
+    expect(read("src/pages/guides/CarerSupportArthritis.tsx")).toContain('to="/guides/caring-for-someone-with-arthritis"');
+    expect(read("src/pages/guides/FreeArthritisResourcesUK.tsx")).toContain('to="/guides/uk-arthritis-helplines-and-support"');
   });
 });

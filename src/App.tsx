@@ -139,6 +139,10 @@ const WhatCausesJointPain = lazyWithRetry(() => import("./pages/guides/WhatCause
 const CanArthritisBePrevented = lazyWithRetry(() => import("./pages/guides/CanArthritisBePrevented"));
 const NewlyDiagnosedRheumatoidArthritis = lazyWithRetry(() => import("./pages/guides/NewlyDiagnosedRheumatoidArthritis"));
 const PipAssessmentArthritis = lazyWithRetry(() => import("./pages/guides/PipAssessmentArthritis"));
+const CausesOfJointPainOver50 = lazyWithRetry(() => import("./pages/guides/CausesOfJointPainOver50"));
+const FrailtyAndArthritis = lazyWithRetry(() => import("./pages/guides/FrailtyAndArthritis"));
+const UkArthritisHelplines = lazyWithRetry(() => import("./pages/guides/UkArthritisHelplines"));
+const CarerSupportArthritis = lazyWithRetry(() => import("./pages/guides/CarerSupportArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -443,6 +447,10 @@ function AnimatedRoutes() {
         <Route path="/guides/shoulder-pain-relief" element={<ShoulderPainRelief />} />
         <Route path="/guides/benefits-pip" element={<BenefitsPIPGuide />} />
         <Route path="/guides/pip-assessment-arthritis" element={<PipAssessmentArthritis />} />
+        <Route path="/guides/causes-of-joint-pain-over-50" element={<CausesOfJointPainOver50 />} />
+        <Route path="/guides/frailty-and-arthritis" element={<FrailtyAndArthritis />} />
+        <Route path="/guides/uk-arthritis-helplines-and-support" element={<UkArthritisHelplines />} />
+        <Route path="/guides/carer-support-arthritis-uk" element={<CarerSupportArthritis />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
         <Route path="/guides/steroids-for-arthritis" element={<SteroidsGuide />} />
         <Route path="/guides/azathioprine-for-arthritis" element={<AzathioprineGuide />} />

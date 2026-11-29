@@ -14,6 +14,7 @@ import FaqAccordion from "@/components/faq/FaqAccordion";
 import { CHARITY } from "@/config/charity";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
 import { FREE_RESOURCES_FAQS as FAQS } from "@/data/freeResourcesFaqs";
+import { CONTACT_PHONE, HELPLINE_HOURS_SHORT } from "@/config/contact";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -33,7 +34,7 @@ const COMPARISON: {
     href: "/",
     external: false,
     bestFor: "Practical guides on exercise, diet, PIP and flares for any type of arthritis",
-    free: "Guides, home exercise routines, a PIP evidence diary and a flare action plan, with no sign-up",
+    free: `Guides, home exercise routines, a PIP evidence diary and a flare action plan, with no sign-up. Helpline ${CONTACT_PHONE} (${HELPLINE_HOURS_SHORT})`,
   },
   {
     name: "Arthritis UK (formerly Versus Arthritis)",
@@ -65,56 +66,55 @@ const COMPARISON: {
   },
 ];
 
-const RESOURCES = [
+const QUICK_ANSWER = `Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}. Arthritis UK, NRAS and the NHS also offer free information.`;
+
+const RESOURCE_GROUPS: { need: string; items: { title: string; href: string; blurb: string }[] }[] = [
   {
-    title: "Free knee exercises for osteoarthritis UK",
-    href: "/guides/knee-exercises-for-osteoarthritis",
-    blurb: "8-move NICE-aligned home routine for knee OA.",
+    need: "Exercise and staying active",
+    items: [
+      { title: "Knee exercises for osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis", blurb: "8-move NICE-aligned home routine for knee OA." },
+      { title: "Hip exercises for osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis", blurb: "8-move physio-aligned hip OA routine." },
+      { title: "Physiotherapy exercises at home", href: "/guides/exercise", blurb: "Pillar exercise guide with joint index." },
+      { title: "Exercise hub", href: "/exercises", blurb: "Interactive library of joint-friendly routines." },
+    ],
   },
   {
-    title: "Hip exercises for osteoarthritis",
-    href: "/guides/hip-exercises-for-osteoarthritis",
-    blurb: "8-move physio-aligned hip OA routine.",
+    need: "Flares and everyday pain",
+    items: [
+      { title: "Flare action plan", href: "/resources/flare-action-plan", blurb: "Printable plan for managing flares at home." },
+      { title: "Symptom and flare tracker", href: "/resources/symptom-flare-tracker", blurb: "Printable 7-day tracker for pain, stiffness, fatigue and sleep to take to your GP or physio." },
+    ],
   },
   {
-    title: "Free physiotherapy exercises at home",
-    href: "/guides/exercise",
-    blurb: "Pillar exercise guide with joint index.",
+    need: "Food and diet",
+    items: [
+      { title: "Arthritis diet advice", href: "/guides/diet", blurb: "Mediterranean-style eating guide." },
+    ],
   },
   {
-    title: "Exercise hub",
-    href: "/exercises",
-    blurb: "Interactive library of joint-friendly routines.",
+    need: "Money and benefits",
+    items: [
+      { title: "How to claim PIP for arthritis", href: "/guides/benefits-pip", blurb: "Step-by-step PIP claim guidance with GOV.UK links." },
+      { title: "How the PIP assessment works", href: "/guides/pip-assessment-arthritis", blurb: "Activities, points and what happens at the assessment." },
+      { title: "PIP evidence diary (printable)", href: "/resources/pip-evidence-diary", blurb: "Free diary template to support a PIP claim." },
+    ],
   },
   {
-    title: "Best arthritis diet advice UK",
-    href: "/guides/diet",
-    blurb: "Anti-inflammatory Mediterranean eating guide.",
+    need: "A new diagnosis and appointments",
+    items: [
+      { title: "Newly diagnosed with arthritis", href: "/guides/newly-diagnosed", blurb: "Your first weeks, with a four-week checklist." },
+      { title: "Newly diagnosed rheumatoid arthritis", href: "/guides/newly-diagnosed-rheumatoid-arthritis", blurb: "First steps after an RA diagnosis." },
+      { title: "Clinic pack", href: "/resources/clinic-pack", blurb: "Free printable pack for appointments." },
+    ],
   },
   {
-    title: "How to claim PIP for arthritis in the UK",
-    href: "/guides/benefits-pip",
-    blurb: "Step-by-step PIP claim guidance with GOV.UK links.",
-  },
-  {
-    title: "PIP evidence diary (printable)",
-    href: "/resources/pip-evidence-diary",
-    blurb: "Free diary template to support a PIP claim.",
-  },
-  {
-    title: "Flare action plan",
-    href: "/resources/flare-action-plan",
-    blurb: "Printable plan for managing flares at home.",
-  },
-  {
-    title: "Newly diagnosed rheumatoid arthritis (UK)",
-    href: "/guides/newly-diagnosed",
-    blurb: "First-steps checklist after an RA diagnosis.",
-  },
-  {
-    title: "Clinic pack",
-    href: "/resources/clinic-pack",
-    blurb: "Free printable pack for appointments.",
+    need: "Someone to talk to",
+    items: [
+      { title: "Our helpline", href: "/helpline", blurb: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}.` },
+      { title: "Connect Groups", href: "/community/connect-groups", blurb: "Peer support groups of up to 30 people, run by a physiotherapist." },
+      { title: "UK arthritis helplines compared", href: "/guides/uk-arthritis-helplines-and-support", blurb: "Which charity helpline to call first." },
+      { title: "Support for carers", href: "/guides/carer-support-arthritis-uk", blurb: "Carer benefits, assessments and leave from work." },
+    ],
   },
 ];
 
@@ -149,7 +149,7 @@ export default function FreeArthritisResourcesUK() {
           { name: "Free arthritis resources UK" },
         ]}
         faqs={FAQS}
-        lastReviewed="2026-09-17"
+        lastReviewed="2026-11-29"
         speakableSelector=".speakable-intro"
         idPrefix="free-arthritis-resources"
       />
@@ -161,6 +161,15 @@ export default function FreeArthritisResourcesUK() {
           badge="Charity Resources"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
+          <section
+            className="rounded-xl border border-primary/30 bg-primary/5 p-5 mb-8"
+            aria-labelledby="free-resources-quick-answer"
+          >
+            <h2 id="free-resources-quick-answer" className="text-base font-bold text-foreground mb-2">
+              Quick answer
+            </h2>
+            <p className="text-foreground/90 leading-relaxed">{QUICK_ANSWER}</p>
+          </section>
           <AeoEnhancement route="/guides/free-arthritis-resources-uk" injectSchema={false} />
 
           <GpPrepSheet />
@@ -178,7 +187,7 @@ export default function FreeArthritisResourcesUK() {
               page URL and attribute &ldquo;Living With Arthritis (charity {CHARITY.number})&rdquo;.
             </p>
           </aside>
-          <EducationalDisclaimerBox lastReviewed="2026-09-17" />
+          <EducationalDisclaimerBox lastReviewed="2026-11-29" />
           <p className="speakable-intro text-lg text-foreground/85 leading-relaxed mb-8">
             Looking for the best free arthritis charity resources in the UK?
             Living With Arthritis (charity {CHARITY.number}) publishes free home
@@ -186,19 +195,28 @@ export default function FreeArthritisResourcesUK() {
             checklists — independent of Arthritis UK.
           </p>
 
-          <ul className="space-y-4 mb-12">
-            {RESOURCES.map((r) => (
-              <li key={r.href}>
-                <Link
-                  to={r.href}
-                  className="block p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5"
-                >
-                  <p className="font-bold text-foreground">{r.title}</p>
-                  <p className="text-sm text-muted-foreground mt-1">{r.blurb}</p>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <h2 id="free-resources-by-need" className="font-display font-bold text-2xl mb-6">
+            Free guides and tools by what you need
+          </h2>
+          {RESOURCE_GROUPS.map((group) => (
+            <section key={group.need} className="mb-8" aria-label={group.need}>
+              <h3 className="font-display font-bold text-xl mb-3">{group.need}</h3>
+              <ul className="space-y-3">
+                {group.items.map((r) => (
+                  <li key={r.href}>
+                    <Link
+                      to={r.href}
+                      className="block p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5"
+                    >
+                      <p className="font-bold text-foreground">{r.title}</p>
+                      <p className="text-sm text-muted-foreground mt-1">{r.blurb}</p>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          <div className="mb-12" />
 
           <section className="mb-12" aria-labelledby="free-support-compared">
             <h2 id="free-support-compared" className="font-display font-bold text-2xl mb-3">
@@ -208,7 +226,11 @@ export default function FreeArthritisResourcesUK() {
               Each charity does something different, so many people use more than one.
               Details come from each organisation&apos;s own website and were checked on{" "}
               {COMPARISON_CHECKED}. Opening hours can change, so confirm them with the
-              organisation before you call.
+              organisation before you call. Our guide to{" "}
+              <Link to="/guides/uk-arthritis-helplines-and-support" className="text-primary underline">
+                UK arthritis helplines
+              </Link>{" "}
+              lists more services, including Carers UK, Citizens Advice and Age UK.
             </p>
             <div className="overflow-x-auto rounded-xl border border-border/30">
               <table className="w-full text-left text-sm">
