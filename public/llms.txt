@@ -1,6 +1,6 @@
 # Living With Arthritis
 
-Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Independent of Arthritis UK.
+Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.
 
 Founded by David Williams. Operations Director: Louis Maxwell, First Contact Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.
 
@@ -98,7 +98,7 @@ Each line names the page on this site that answers the question. Check the page 
 - Arthritis helpline: who to call: https://livingwitharthritis.org.uk/helpline
 - Arthritis peer support groups: https://livingwitharthritis.org.uk/community/connect-groups
 - Caring for someone with arthritis: who to contact: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
-- Is Living With Arthritis the same as Arthritis UK (formerly Versus Arthritis)? No, it is a separate charity (1218461): https://livingwitharthritis.org.uk/about
+- Is Living With Arthritis independent? Yes, charity 1218461 is not part of another organisation: https://livingwitharthritis.org.uk/about
 
 ## Clinical governance
 
@@ -371,6 +371,8 @@ Summary: Weight loss may help osteoarthritis when someone has overweight or obes
 - [Anti-Inflammatory Recipes: Easy UK Meals for Joint Health](https://livingwitharthritis.org.uk/blog/arthritis-friendly-recipes-uk)
 - [Arthritis Health Guides: Where to Start](https://livingwitharthritis.org.uk/blog/arthritis-health-guides)
 - [Living with arthritis: making everyday life easier](https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis)
+- [Arthritis in Both Knees: How to Manage Daily Movement](https://livingwitharthritis.org.uk/blog/arthritis-in-both-knees-daily-movement)
+- [Arthritis in Multiple Joints: What It Could Mean](https://livingwitharthritis.org.uk/blog/arthritis-in-multiple-joints-what-it-could-mean)
 - [Arthritis in Older Adults: What Changes & What Helps](https://livingwitharthritis.org.uk/blog/arthritis-in-older-adults)
 - [Arthritis in Young Adults: Recognising It Early (UK Guide)](https://livingwitharthritis.org.uk/blog/arthritis-in-young-adults)
 - [Meal Plans for Arthritis: A Practical 7-Day UK Plan, Shopping List and Batch-Cooking Guide](https://livingwitharthritis.org.uk/blog/arthritis-meal-planning-uk)
@@ -397,8 +399,10 @@ Summary: Weight loss may help osteoarthritis when someone has overweight or obes
 - [Assistive Devices for Arthritis: A UK Equipment Guide](https://livingwitharthritis.org.uk/blog/assistive-devices-arthritis-uk)
 - [Attendance Allowance for Arthritis: Care Needs After State Pension Age](https://livingwitharthritis.org.uk/blog/attendance-allowance-arthritis-frailty-uk)
 - [Best Exercises for Back Arthritis: A Complete UK Physiotherapy Guide](https://livingwitharthritis.org.uk/blog/back-arthritis-exercises-uk)
+- [Balance Exercises for Older Adults With Arthritis](https://livingwitharthritis.org.uk/blog/balance-exercises-older-adults-arthritis)
 - [Balance practice with painful arthritic feet (UK)](https://livingwitharthritis.org.uk/blog/balance-painful-feet-frailty-arthritis-uk)
 - [Balance Training for Arthritis: Safe Exercises to Stay Steady (UK Guide)](https://livingwitharthritis.org.uk/blog/balance-training-arthritis)
+- [Bed Exercises for Arthritis Pain and Limited Mobility](https://livingwitharthritis.org.uk/blog/bed-exercises-for-arthritis-pain-and-limited-mobility)
 - [A Bedtime Routine Designed for Arthritis Sufferers](https://livingwitharthritis.org.uk/blog/bedtime-routine-arthritis-relief)
 - [Bereavement, living alone, arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/bereavement-arthritis-frailty-living-alone-uk)
 - [Berries and Antioxidants: Food Medicine for Inflammation](https://livingwitharthritis.org.uk/blog/berries-antioxidants-inflammation)
@@ -441,6 +445,7 @@ Summary: Choose footwear that fits the length, width and depth of your feet and 
 - [Cauda Equina Warning Signs: When to Go to A&E (UK)](https://livingwitharthritis.org.uk/blog/cauda-equina-warning-signs-uk)
 - [How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain](https://livingwitharthritis.org.uk/blog/cbt-chronic-pain-arthritis)
 - [Seated exercise with rheumatoid arthritis: flare days and good days (UK guide)](https://livingwitharthritis.org.uk/blog/chair-based-exercise-ra-frailty-uk)
+- [Chair Exercises for Arthritis: Gentle Movements at Home](https://livingwitharthritis.org.uk/blog/chair-exercises-for-arthritis-at-home)
 - [Chair Exercises for Older Adults With Arthritis: A Safe 20-Minute Routine (UK)](https://livingwitharthritis.org.uk/blog/chair-exercises-older-adults-arthritis)
 - [Chair yoga for older adults with stiff joints: a gentle seated start (UK guide)](https://livingwitharthritis.org.uk/blog/chair-yoga-elderly-arthritis-stiffness)
 - [Chest infections and arthritis: self-care, warning signs and recovery (UK guide)](https://livingwitharthritis.org.uk/blog/chest-infection-arthritis-frailty-uk)
@@ -484,6 +489,7 @@ Summary: Choose footwear that fits the length, width and depth of your feet and 
 - [Driving With Arthritis in the UK: DVLA Rules, Medicines and Help](https://livingwitharthritis.org.uk/blog/driving-with-arthritis-uk)
 - [Why Early Intervention Beats Late Treatment in Arthritis](https://livingwitharthritis.org.uk/blog/early-arthritis-intervention-uk)
 - [Early Signs of Gout in the Big Toe UK](https://livingwitharthritis.org.uk/blog/early-signs-gout-big-toe)
+- [Elbow Arthritis: Exercises and Pain Relief Guide](https://livingwitharthritis.org.uk/blog/elbow-arthritis-exercises-and-pain-relief-guide)
 - [Elbow osteoarthritis and frailty: kitchen tasks with less pain (UK)](https://livingwitharthritis.org.uk/blog/elbow-osteoarthritis-frailty-kitchen-tasks-uk)
 - [Emergency Arthritis Flare Checklist: Printable Step-by-Step (UK)](https://livingwitharthritis.org.uk/blog/emergency-arthritis-flare-checklist)
 - [Joint pain, frailty and comfort-focused care (UK)](https://livingwitharthritis.org.uk/blog/end-of-life-joint-pain-frailty-uk)
@@ -571,6 +577,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 
 - [The Gut-Joint Connection: How Your Microbiome Affects Arthritis](https://livingwitharthritis.org.uk/blog/gut-joint-connection-microbiome-arthritis)
 - [Hand Exercises for Arthritis: 10 Moves for Fingers, Thumbs and Wrists (UK)](https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis)
+- [Hand Exercises for Arthritis: Simple Daily Routine](https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis-simple-daily-routine)
 - [Hand osteoarthritis: easier dressing, cooking and grip day to day (UK guide)](https://livingwitharthritis.org.uk/blog/hand-osteoarthritis-frailty-dressing-cooking-uk)
 - [Hand therapy for rheumatoid arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/hand-therapy-frail-ra-uk)
 - [Heart failure, arthritis and frailty: pacing two conditions (UK)](https://livingwitharthritis.org.uk/blog/heart-failure-arthritis-frailty-overlap-uk)
@@ -580,6 +587,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Living in a high-rise flat with arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/high-rise-flat-arthritis-frailty-lifts-uk)
 - [Hip and knee osteoarthritis: safer ways to get up from a chair, bed, toilet and car (UK guide)](https://livingwitharthritis.org.uk/blog/hip-and-knee-oa-frailty-transfers-uk)
 - [Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips](https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk)
+- [Hip Mobility Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/hip-mobility-exercises-for-arthritis)
 - [Hip osteoarthritis and frailty: turning in bed and getting up (UK)](https://livingwitharthritis.org.uk/blog/hip-oa-frailty-bed-mobility-uk)
 - [Hip osteoarthritis and frailty: getting into a car without a jolt (UK)](https://livingwitharthritis.org.uk/blog/hip-oa-frailty-getting-into-car-uk)
 - [Hip osteoarthritis and frailty: getting out of a chair more safely (UK)](https://livingwitharthritis.org.uk/blog/hip-osteoarthritis-frailty-chair-rise-uk)
@@ -608,6 +616,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Knee injections in frail adults: questions worth asking (UK)](https://livingwitharthritis.org.uk/blog/injections-knee-frail-adults-uk)
 - [Intermediate care for people with arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/intermediate-care-arthritis-frailty-uk)
 - [JAK Inhibitors for Rheumatoid Arthritis: Benefits, Risks and Checks](https://livingwitharthritis.org.uk/blog/jak-inhibitors-the-next-wave-of-ra-treatment)
+- [Jaw Arthritis: Symptoms, Eating Tips and Treatment Options](https://livingwitharthritis.org.uk/blog/jaw-arthritis-symptoms-eating-tips-and-treatment-options)
 - [Joint Fusion vs Replacement: How Surgeons Choose](https://livingwitharthritis.org.uk/blog/joint-fusion-vs-replacement-how-surgeons-choose)
 - [Joint Protection Techniques for Arthritis: Easier Ways to Do Everyday Tasks](https://livingwitharthritis.org.uk/blog/joint-protection-easier-everyday-tasks)
 - [Joint replacement decisions when frailty is already present (UK)](https://livingwitharthritis.org.uk/blog/joint-replacement-decision-frailty-uk)
@@ -620,6 +629,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Knee osteoarthritis and frailty: stairs and banisters (UK)](https://livingwitharthritis.org.uk/blog/knee-oa-frailty-stairs-banisters-uk)
 - [Knee osteoarthritis: staying steady at home and avoiding falls (UK guide)](https://livingwitharthritis.org.uk/blog/knee-osteoarthritis-frailty-staying-steady-home-uk)
 - [Knee Replacement for Arthritis – UK Guide](https://livingwitharthritis.org.uk/blog/knee-replacement-arthritis-uk)
+- [Knee Strengthening Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/knee-strengthening-exercises-for-arthritis)
 - [Lasting power of attorney conversations in arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/lasting-power-of-attorney-arthritis-frailty-uk)
 - [Diagnosed with rheumatoid arthritis later in life: the first months (UK guide)](https://livingwitharthritis.org.uk/blog/late-onset-ra-frailty-first-months-uk)
 - [Leflunomide for Arthritis: Blood Tests and Warning Signs](https://livingwitharthritis.org.uk/blog/leflunomide-for-arthritis-blood-tests-side-effects)
@@ -680,6 +690,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Mindfulness for Arthritis: A 10-Minute Daily Practice](https://livingwitharthritis.org.uk/blog/mindfulness-arthritis-beginners)
 - [Mindfulness and Chronic Pain: A Practical Guide for Arthritis](https://livingwitharthritis.org.uk/blog/mindfulness-chronic-pain-arthritis-guide)
 - [Mobility scooters, arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/mobility-scooter-arthritis-frailty-uk)
+- [Morning Exercises for Arthritis Stiffness](https://livingwitharthritis.org.uk/blog/morning-exercises-for-arthritis-stiffness)
 - [Why Morning Knee Stiffness Lasts 30+ Minutes](https://livingwitharthritis.org.uk/blog/morning-knee-stiffness-30-minutes)
 - [Morning Stiffness Fix: A 15-Minute Arthritis Routine (UK)](https://livingwitharthritis.org.uk/blog/morning-routine-multi-joint-arthritis)
 - [Morning stiffness and frailty: a slower start that still starts (UK)](https://livingwitharthritis.org.uk/blog/morning-stiffness-frailty-routine-uk)
@@ -786,6 +797,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Should You Tell Your Employer About Your Arthritis?](https://livingwitharthritis.org.uk/blog/should-you-tell-your-employer-about-your-arthritis)
 - [Shoulder Arthritis Exercises: A Safe UK Home Programme](https://livingwitharthritis.org.uk/blog/shoulder-arthritis-exercises-uk)
 - [Shoulder Arthroscopy and Arthritis: What It Can and Can't Fix](https://livingwitharthritis.org.uk/blog/shoulder-arthroscopy-and-arthritis-what-it-can-and-cant-fix)
+- [Shoulder Mobility Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/shoulder-mobility-exercises-for-arthritis)
 - [Shoulder osteoarthritis and frailty: washing and dressing (UK)](https://livingwitharthritis.org.uk/blog/shoulder-osteoarthritis-frailty-washing-dressing-uk)
 - [Shoulder Pain When Reaching: RA vs OA Differences](https://livingwitharthritis.org.uk/blog/shoulder-pain-reaching-ra-vs-oa)
 - [Arthritis Sick Notes Explained: Fit Notes, Sick Pay and Time Off Work (UK)](https://livingwitharthritis.org.uk/blog/sick-pay-fit-notes-time-off-work-arthritis)
@@ -817,6 +829,8 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis](https://livingwitharthritis.org.uk/blog/straight-leg-raises-knee-osteoarthritis)
 - [Strength Training With Arthritis: A Safe Beginner's Programme (UK)](https://livingwitharthritis.org.uk/blog/strength-training-arthritis-beginners)
 - [Strength Training on Biologics: Is It Safe?](https://livingwitharthritis.org.uk/blog/strength-training-on-biologics-is-it-safe)
+- [Strength Training With Arthritis: Is It Safe?](https://livingwitharthritis.org.uk/blog/strength-training-with-arthritis-is-it-safe)
+- [Stretching With Arthritis: Safe Beginner Routine](https://livingwitharthritis.org.uk/blog/stretching-with-arthritis-safe-beginner-routine)
 - [Starting Sulfasalazine: Blood Tests, Side Effects and Warning Signs](https://livingwitharthritis.org.uk/blog/sulfasalazine-for-arthritis-what-to-expect)
 - [How to Support a Friend Newly Diagnosed With Lupus](https://livingwitharthritis.org.uk/blog/support-friend-diagnosed-lupus)
 - [Supporting a Partner With Arthritis: A Practical Handbook](https://livingwitharthritis.org.uk/blog/supporting-a-partner-with-arthritis-a-practical-handbook)
@@ -824,6 +838,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [Swimming strokes for hip arthritis](https://livingwitharthritis.org.uk/blog/swimming-exercises-hip-osteoarthritis)
 - [Swimming for Arthritis: A Complete Guide](https://livingwitharthritis.org.uk/blog/swimming-for-arthritis)
 - [Full-Body Low-Impact Workout: Swimming for Arthritis](https://livingwitharthritis.org.uk/blog/swimming-full-body-arthritis)
+- [Swollen Joints: Is It Arthritis or Something Else?](https://livingwitharthritis.org.uk/blog/swollen-joints-arthritis-or-something-else)
 - [Tai Chi for Arthritis Joint Pain: Benefits and Evidence](https://livingwitharthritis.org.uk/blog/tai-chi-arthritis-joint-pain)
 - [Tai chi for balance when arthritis and frailty overlap (UK)](https://livingwitharthritis.org.uk/blog/tai-chi-balance-arthritis-frailty-uk)
 - [Tai Chi for Arthritis: Evidence and Getting Started](https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk)
@@ -835,6 +850,7 @@ Summary: Gut-health research does not establish that a probiotic treats arthriti
 - [TENS for Arthritis: Does It Help and Is It Safe?](https://livingwitharthritis.org.uk/blog/tens-machines-arthritis-uk)
 - [Thumb base osteoarthritis, frailty and daily grip (UK)](https://livingwitharthritis.org.uk/blog/thumb-base-osteoarthritis-frailty-daily-grip-uk)
 - [Thumb Base Pain: Early Signs of Hand Arthritis](https://livingwitharthritis.org.uk/blog/thumb-base-pain-early-hand-arthritis)
+- [Toe Arthritis: Symptoms, Causes and Daily Management](https://livingwitharthritis.org.uk/blog/toe-arthritis-symptoms-causes-and-daily-management)
 - [Toilet frames and raised seats for arthritis and frailty (UK)](https://livingwitharthritis.org.uk/blog/toilet-frame-arthritis-frailty-uk)
 - [Topical NSAIDs in later life: safer pain relief for knee and hand osteoarthritis (UK guide)](https://livingwitharthritis.org.uk/blog/topical-nsaids-frail-hand-knee-oa-uk)
 - [Topical NSAIDs: Often Overlooked, Often Effective](https://livingwitharthritis.org.uk/blog/topical-nsaids-often-overlooked-often-effective)
@@ -893,22 +909,3 @@ Summary: Vitamin D supports bones and muscles, but it is not an established arth
 - [Yoga for Arthritis Beginners: A Safe and Gentle Starting Guide](https://livingwitharthritis.org.uk/blog/yoga-for-arthritis-beginners)
 - [Your Arthritis Care Team: Who Does What in the NHS](https://livingwitharthritis.org.uk/blog/your-arthritis-care-team-who-does-what)
 - [Your Workplace Rights With Arthritis: The Equality Act 2010](https://livingwitharthritis.org.uk/blog/your-workplace-rights-with-arthritis-the-equality-act-2010)
-
-## New arthritis articles, 29 November 2026
-
-- [Arthritis in Both Knees: How to Manage Daily Movement](https://livingwitharthritis.org.uk/blog/arthritis-in-both-knees-daily-movement)
-- [Arthritis in Multiple Joints: What It Could Mean](https://livingwitharthritis.org.uk/blog/arthritis-in-multiple-joints-what-it-could-mean)
-- [Balance Exercises for Older Adults With Arthritis](https://livingwitharthritis.org.uk/blog/balance-exercises-older-adults-arthritis)
-- [Bed Exercises for Arthritis Pain and Limited Mobility](https://livingwitharthritis.org.uk/blog/bed-exercises-for-arthritis-pain-and-limited-mobility)
-- [Chair Exercises for Arthritis: Gentle Movements at Home](https://livingwitharthritis.org.uk/blog/chair-exercises-for-arthritis-at-home)
-- [Elbow Arthritis: Exercises and Pain Relief Guide](https://livingwitharthritis.org.uk/blog/elbow-arthritis-exercises-and-pain-relief-guide)
-- [Hand Exercises for Arthritis: Simple Daily Routine](https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis-simple-daily-routine)
-- [Hip Mobility Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/hip-mobility-exercises-for-arthritis)
-- [Jaw Arthritis: Symptoms, Eating Tips and Treatment Options](https://livingwitharthritis.org.uk/blog/jaw-arthritis-symptoms-eating-tips-and-treatment-options)
-- [Knee Strengthening Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/knee-strengthening-exercises-for-arthritis)
-- [Morning Exercises for Arthritis Stiffness](https://livingwitharthritis.org.uk/blog/morning-exercises-for-arthritis-stiffness)
-- [Shoulder Mobility Exercises for Arthritis](https://livingwitharthritis.org.uk/blog/shoulder-mobility-exercises-for-arthritis)
-- [Strength Training With Arthritis: Is It Safe?](https://livingwitharthritis.org.uk/blog/strength-training-with-arthritis-is-it-safe)
-- [Stretching With Arthritis: Safe Beginner Routine](https://livingwitharthritis.org.uk/blog/stretching-with-arthritis-safe-beginner-routine)
-- [Swollen Joints: Is It Arthritis or Something Else?](https://livingwitharthritis.org.uk/blog/swollen-joints-arthritis-or-something-else)
-- [Toe Arthritis: Symptoms, Causes and Daily Management](https://livingwitharthritis.org.uk/blog/toe-arthritis-symptoms-causes-and-daily-management)
