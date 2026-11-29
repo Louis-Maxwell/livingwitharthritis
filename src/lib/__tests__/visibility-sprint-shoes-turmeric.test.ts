@@ -122,7 +122,7 @@ describe("visibility sprint: customer-job hub polish", () => {
     expect(pain).toContain("/guides/benefits-pip");
     expect(pain).toMatch(/pain relief/i);
 
-    expect(newly).toMatch(/lastReviewed="2026-09-(20|29)"/);
+    expect(newly).toMatch(/lastReviewed="2026-(09-20|09-29|11-29)"/);
     expect(newly).toContain("/guides/arthritis-pain-relief");
     expect(newly).toContain("/guides/benefits-pip");
     expect(newly).toContain("/resources/pip-evidence-diary");

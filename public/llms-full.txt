@@ -74,6 +74,7 @@ Each line names the page on this site that answers the question. Check the page 
 - Free physiotherapy exercises for arthritis at home: https://livingwitharthritis.org.uk/exercises | https://livingwitharthritis.org.uk/guides/exercise
 - Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
 - How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
+- How the PIP assessment works for arthritis: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
 - Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 - Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
@@ -1583,7 +1584,7 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Newly Diagnosed With Arthritis: UK First Steps Checklist
 URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed
-Last updated: 2026-09-29
+Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Q: What should I do after an arthritis diagnosis?
 A: Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.
@@ -1714,6 +1715,32 @@ A: Even after surgery, physiotherapy is essential for recovery — muscle streng
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
+
+## How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
+Last updated: 2026-11-29
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
+Q: How does the PIP assessment work for arthritis?
+A: After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.
+Q: How long does a PIP assessment take?
+A: GOV.UK says the assessment usually takes 1 hour. It can be at an assessment centre, at your home, over the phone or by video call.
+Q: How many points do you need for PIP?
+A: PIP has a daily living part and a mobility part, scored separately. In each part, 8 points gets the standard rate and 12 points gets the enhanced rate. Points come from the descriptor chosen for each activity.
+Q: What does 'reliably' mean in a PIP assessment?
+A: DWP's assessment guide says you must be able to do an activity safely, to an acceptable standard, as often as you reasonably need to, and in no more than twice the time a person without your condition would usually take. If you cannot, a higher-scoring descriptor should be considered.
+Q: My arthritis is worse on some days. How is that assessed?
+A: A descriptor applies if it fits you on more than 50% of days over a 12-month period. If no single descriptor does, the one that applies on the most days is chosen. Explain how often you have bad days, what you cannot do on them and how long they last.
+Q: Do painkillers affect my PIP score?
+A: DWP's guide says if medicine lets you do a task reliably when you need to, you would not score for that task. If you have to wait a long time for it to work, for example 2 hours before you can get washed and dressed, that delay should be considered.
+Q: Can someone come with me to my PIP assessment?
+A: Yes. GOV.UK says you can have someone with you, for example a friend or support worker. The audio of the assessment is recorded; if you do not want it recorded, contact the assessment provider using the details in your invitation letter.
+Q: What if I disagree with my PIP decision?
+A: You can ask DWP to look at the decision again. This is called mandatory reconsideration. GOV.UK says you usually need to ask within one month of the date on your decision letter.
+Reference: GOV.UK: Personal Independence Payment (PIP) — https://www.gov.uk/pip
+Reference: GOV.UK: PIP, after you've applied — https://www.gov.uk/pip/after-youve-applied
+Reference: GOV.UK: PIP assessment guide part 1, the assessment process — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process
+Reference: GOV.UK: PIP assessment guide part 2, the assessment criteria — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria
+Reference: GOV.UK: Mandatory reconsideration — https://www.gov.uk/mandatory-reconsideration
 
 ## PIP vs Attendance Allowance for Arthritis
 URL: https://livingwitharthritis.org.uk/guides/pip-vs-attendance-allowance

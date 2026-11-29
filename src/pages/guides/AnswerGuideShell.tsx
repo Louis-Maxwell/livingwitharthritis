@@ -22,11 +22,11 @@ export default function AnswerGuideShell({ page, badge, children }: { page: Answ
           <PublisherLine />
           {lastReviewed ? (
             <p data-review-status>
-              Clinically reviewed by Louis Maxwell, Operations Director (HCPC PH128483), on <time dateTime={lastReviewed}>{fmt(lastReviewed)}</time>. Sources checked against the NHS and NICE pages listed below.
+              Clinically reviewed by Louis Maxwell, Operations Director (HCPC PH128483), on <time dateTime={lastReviewed}>{fmt(lastReviewed)}</time>. Sources checked against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
             </p>
           ) : (
             <p data-review-status>
-              Sources last checked {fmt(page.updatedAt)} against the NHS and NICE pages listed below. Clinical review by Louis Maxwell (HCPC PH128483) is pending for this new guide.
+              Sources last checked {fmt(page.updatedAt)} against the {page.sourceLabel ?? "NHS and NICE pages"} listed below. Clinical review by Louis Maxwell (HCPC PH128483) is pending for this new guide.
             </p>
           )}
         </>

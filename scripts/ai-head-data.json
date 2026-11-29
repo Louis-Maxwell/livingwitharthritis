@@ -768,7 +768,7 @@
     "description": "Newly diagnosed with arthritis in the UK? Find first steps, questions for your GP, rheumatology preparation and guides to pain, exercise, diet and benefits.",
     "question": "What should I do after an arthritis diagnosis?",
     "answer": "Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.",
-    "updatedAt": "2026-09-29",
+    "updatedAt": "2026-11-29",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -8442,6 +8442,69 @@
       {
         "q": "Can I keep working with rheumatoid arthritis?",
         "a": "Many people can. The NHS says early diagnosis and the right treatment let many people go months or even years between flares, which can help them lead full lives and continue regular employment."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/pip-assessment-arthritis": {
+    "title": "How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis",
+    "description": "How the PIP assessment works if you have arthritis: the 12 activities, how points add up, the 'reliably' test, what happens on the day and explaining flares.",
+    "question": "How does the PIP assessment work for arthritis?",
+    "answer": "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "PIP assessment and arthritis",
+    "sources": [
+      {
+        "name": "GOV.UK: Personal Independence Payment (PIP)",
+        "url": "https://www.gov.uk/pip"
+      },
+      {
+        "name": "GOV.UK: PIP, after you've applied",
+        "url": "https://www.gov.uk/pip/after-youve-applied"
+      },
+      {
+        "name": "GOV.UK: PIP assessment guide part 1, the assessment process",
+        "url": "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process"
+      },
+      {
+        "name": "GOV.UK: PIP assessment guide part 2, the assessment criteria",
+        "url": "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria"
+      },
+      {
+        "name": "GOV.UK: Mandatory reconsideration",
+        "url": "https://www.gov.uk/mandatory-reconsideration"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does a PIP assessment take?",
+        "a": "GOV.UK says the assessment usually takes 1 hour. It can be at an assessment centre, at your home, over the phone or by video call."
+      },
+      {
+        "q": "How many points do you need for PIP?",
+        "a": "PIP has a daily living part and a mobility part, scored separately. In each part, 8 points gets the standard rate and 12 points gets the enhanced rate. Points come from the descriptor chosen for each activity."
+      },
+      {
+        "q": "What does 'reliably' mean in a PIP assessment?",
+        "a": "DWP's assessment guide says you must be able to do an activity safely, to an acceptable standard, as often as you reasonably need to, and in no more than twice the time a person without your condition would usually take. If you cannot, a higher-scoring descriptor should be considered."
+      },
+      {
+        "q": "My arthritis is worse on some days. How is that assessed?",
+        "a": "A descriptor applies if it fits you on more than 50% of days over a 12-month period. If no single descriptor does, the one that applies on the most days is chosen. Explain how often you have bad days, what you cannot do on them and how long they last."
+      },
+      {
+        "q": "Do painkillers affect my PIP score?",
+        "a": "DWP's guide says if medicine lets you do a task reliably when you need to, you would not score for that task. If you have to wait a long time for it to work, for example 2 hours before you can get washed and dressed, that delay should be considered."
+      },
+      {
+        "q": "Can someone come with me to my PIP assessment?",
+        "a": "Yes. GOV.UK says you can have someone with you, for example a friend or support worker. The audio of the assessment is recorded; if you do not want it recorded, contact the assessment provider using the details in your invitation letter."
+      },
+      {
+        "q": "What if I disagree with my PIP decision?",
+        "a": "You can ask DWP to look at the decision again. This is called mandatory reconsideration. GOV.UK says you usually need to ask within one month of the date on your decision letter."
       }
     ],
     "reviewedBy": "Louis Maxwell",
