@@ -75,7 +75,32 @@
     "chair-yoga-elderly-arthritis-stiffness",
     "university-with-arthritis-disability-support-and-dsa",
     "best-supplements-joint-pain",
-    "arthritis-and-mental-health-uk"
+    "arthritis-and-mental-health-uk",
+    "anti-inflammatory-diet",
+    "joint-protection-easier-everyday-tasks",
+    "olive-oil-polyphenols-pain-management",
+    "dosette-boxes-arthritis-frailty-hands-uk",
+    "anti-inflammatory-shopping-list-uk",
+    "arthritis-friendly-recipes-uk",
+    "expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild",
+    "gadgets-aids-arthritis-uk",
+    "blue-badge-arthritis-scotland",
+    "questions-to-ask-your-consultant-arthritis",
+    "mediterranean-diet-shopping-list-arthritis",
+    "arthritis-and-alcohol-uk",
+    "what-makes-arthritis-pain-worse",
+    "walking-with-arthritis",
+    "shoulder-arthritis-exercises-uk",
+    "working-with-arthritis-uk-rights",
+    "yoga-for-arthritis",
+    "your-arthritis-care-team-who-does-what",
+    "talking-to-your-partner-about-arthritis",
+    "expert-qa-exercising-through-a-flare-up",
+    "arthritis-and-travel-uk",
+    "aquatic-therapy-arthritis-guide",
+    "supporting-a-partner-with-arthritis-strategies",
+    "should-you-tell-your-employer-about-your-arthritis",
+    "your-workplace-rights-with-arthritis-the-equality-act-2010"
   ],
   "flagged_below_5_citations": [],
   "image_sources": {
@@ -106,7 +131,11 @@
     "denylisted_covers_replaced_in_batch_3": [
       "access-to-work-scheme-arthritis-guide",
       "anxiety-and-arthritis-management"
-    ]
+    ],
+    "unattributed_covers_replaced_in_batch_4": {
+      "talking-to-your-partner-about-arthritis": "Unattributed kitchen-conversation photograph replaced with a branded title card.",
+      "supporting-a-partner-with-arthritis-strategies": "Unattributed jar-opening photograph replaced with a branded title card."
+    }
   },
   "batches": [
     {
@@ -206,7 +235,7 @@
     {
       "id": 4,
       "name": "gsc-remaining-1",
-      "status": "in_progress",
+      "status": "merged",
       "guides": [
         "turmeric-and-methotrexate-interaction",
         "rheumatology-appointment-what-to-expect-uk",
@@ -234,20 +263,19 @@
         "best-supplements-joint-pain",
         "arthritis-and-mental-health-uk"
       ],
-      "notes": "GSC-ranked remaining batch 1 (user batch 3): 25 P2/P3 guides upgraded with 5–8+ verified official citations, takeaways and at least three FAQs. Disallowed citation hosts (TGA, NCCIH, Citizens Advice, Age UK, Liver UK, Motability, Driving Mobility, nhs24.scot, crisis-line sites) replaced with NHS, NICE, GOV.UK, NHS Inform and Cochrane pages fetched in this run. Unsourced waiting-time ranges, biologics trial claims, fibromyalgia fixed durations and ginger/turmeric NCCIH wording were aligned with official sources. Direct answers trimmed to 40–60 words. Two covers (Access to Work treadmill with a brand logo; distressed-patient anxiety photo) replaced with branded title cards. Crisis helpline links kept in the mental-health article body.",
-      "pr": null,
+      "notes": "GSC-ranked remaining batch 1 (user batch 3): 25 P2/P3 guides upgraded with 5–8+ verified official citations, takeaways and at least three FAQs. Disallowed citation hosts (TGA, NCCIH, Citizens Advice, Age UK, Liver UK, Motability, Driving Mobility, nhs24.scot, crisis-line sites) were replaced with NHS, NICE, GOV.UK, NHS Inform and Cochrane pages fetched in that run. Unsourced waiting-time ranges, biologics trial claims, fibromyalgia fixed durations and ginger/turmeric NCCIH wording were aligned with official sources. Direct answers trimmed to 40–60 words. Two covers (Access to Work treadmill with a brand logo; distressed-patient anxiety photo) were replaced with branded title cards. Crisis helpline links were kept in body text only, not in citation arrays. Merged as PR 689.",
+      "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/689",
       "priorities": {
         "P2": 16,
         "P3": 9
       }
-    }
-  ],
-  "remaining_batches": [
+    },
     {
       "id": 5,
       "name": "gsc-remaining-2",
-      "status": "planned",
-      "count": 25,
+      "status": "in_progress",
+      "notes": "GSC-ranked remaining batch 2 (user batch 4): 16 P2 and 9 P3 guides (139 clicks / 13,760 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (BDA, Frontiers HTML, HCPC, Living Made Easy, Healthwatch, NRAS) were removed from citation arrays; the 2025 diet systematic review is cited via doi.org. Unsourced claims were aligned with official wording, including a 5% weight-loss promise, 'strong evidence' diet-as-treatment language, yoga percentage claims, a modest alcohol–RA risk benefit, methotrexate alcohol advice, Blue Badge automatic eligibility (point scores, not simply enhanced mobility), aquatic 15–20 minute schedules, and Equality Act / disclosure wording. Direct answers are 40–60 words. Two unattributed partner photographs were replaced with branded title cards.",
+      "pr": null,
       "guides": [
         "anti-inflammatory-diet",
         "joint-protection-easier-everyday-tasks",
@@ -274,14 +302,10 @@
         "supporting-a-partner-with-arthritis-strategies",
         "should-you-tell-your-employer-about-your-arthritis",
         "your-workplace-rights-with-arthritis-the-equality-act-2010"
-      ],
-      "priorities": {
-        "P2": 16,
-        "P3": 9
-      },
-      "gsc_clicks_sum": 139,
-      "gsc_impressions_sum": 13760
-    },
+      ]
+    }
+  ],
+  "remaining_batches": [
     {
       "id": 6,
       "name": "gsc-remaining-3",

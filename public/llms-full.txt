@@ -2331,7 +2331,7 @@ Reference: RA: dietary changes and treatment — https://www.nhs.uk/conditions/r
 
 ## Anti-Inflammatory Diet for Arthritis: What the Evidence Says and How to Eat (UK Guide)
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
-Last updated: 2026-11-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.
 Clinical review: no named reviewer recorded.
@@ -2349,11 +2349,8 @@ Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food
 Reference: NICE NG100: Rheumatoid arthritis in adults – recommendation 1.8.8 (diet) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NICE NG226: Osteoarthritis in over 16s – weight management — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: Hagen KB et al. Dietary interventions for rheumatoid arthritis. Cochrane Database Syst Rev 2009 (PMID 19160281) — https://pubmed.ncbi.nlm.nih.gov/19160281/
-Reference: BDA: Omega-3 food fact sheet — https://www.bda.uk.com/resource/omega-3.html
 Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
-Reference: BDA: Rheumatoid arthritis and diet — https://www.bda.uk.com/resource/rheumatoid-arthritis-diet.html
-Reference: BDA: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
-Reference: 2025 systematic review of diet in inflammatory arthritis — https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1655165/full
+Reference: 2025 systematic review of diet in inflammatory arthritis — https://doi.org/10.3389/fmed.2025.1655165
 Reference: NHS: Methotrexate with medicines and supplements — https://www.nhs.uk/medicines/methotrexate/taking-methotrexate-with-other-medicines-and-herbal-supplements/
 Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
 Reference: NHS: Anticoagulant considerations — https://www.nhs.uk/medicines/anticoagulants/considerations/
@@ -2362,7 +2359,6 @@ Reference: NHS: Salt — https://www.nhs.uk/live-well/eat-well/food-types/salt-n
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 Reference: Northern Ireland: GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
-Reference: HCPC: Regulated professions — https://www.hcpc-uk.org/about-us/who-we-regulate/the-professions/
 Reference: Cochrane: Turmeric for osteoarthritis, November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 Reference: NHS: Anticoagulant side effects — https://www.nhs.uk/medicines/anticoagulants/side-effects/
 
@@ -2387,12 +2383,28 @@ Reference: NHS: septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 
 ## An Anti-Inflammatory Shopping List for UK Supermarkets
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: An Anti-Inflammatory Shopping List for UK Supermarkets
-A: To reduce arthritis pain, prioritise movement and exercise, aiming for 150 minutes of moderate activity weekly. Follow an anti-inflammatory diet, like a Mediterranean-style pattern, with oily fish, vegetables, olive oil, and whole grains. Manage weight, as even a 5% reduction can significantly ease symptoms. Use heat for stiffness and cold for swelling. Improve pain perception by ensuring consistent, adequate sleep.
+A: A Mediterranean-style pattern, with vegetables, fruit, beans, wholegrains and two fish portions a week including one oily, fits NHS Eatwell advice. NICE says there is no strong evidence that diet changes treat rheumatoid arthritis itself. If you are overweight, NHS and NICE support healthy-weight care. Keep prescribed treatment and ask a clinician about individual needs.
+> [!NOTE]
+> Build a weekly shop around Eatwell principles: fruit, vegetables, beans, wholegrains, unsweetened dairy or alternatives, and two fish portions including one oily.
+> [!NOTE]
+> NICE does not present diet as a proven treatment for rheumatoid arthritis itself, though a Mediterranean-style pattern can be encouraged.
+> [!NOTE]
+> Frozen, tinned and own-brand options can make the same pattern more affordable.
+> [!NOTE]
+> Do not stop prescribed medicines because of a diet change, and be cautious with supplement dose claims.
+Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
+Reference: Managing your weight — https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/
+Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Smoothie Recipes for Arthritis: Ingredients and Safety
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-smoothie-recipes
@@ -2521,28 +2533,49 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Water-Based Exercise for Arthritis: A Complete UK Guide to Pool Exercise
 URL: https://livingwitharthritis.org.uk/blog/aquatic-therapy-arthritis-guide
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Water-Based Exercise for Arthritis: A Complete UK Guide to Pool Exercise
-A: Water-based exercise suits arthritis because the water supports your weight, warm water eases stiffness and moving against water gently builds strength. Options include water walking, aqua classes, swimming and physiotherapist-led hydrotherapy. Start with 15 to 20 minutes in the shallow end, two or three times a week, and build up gradually. You do not need to be able to swim.
+A: NICE recommends exercise, including muscle strengthening and general aerobic fitness, for osteoarthritis, and some people find water-based activity more comfortable. Start gently in water you find comfortable and build up at a pace you can tolerate. You do not need a formal swimming stroke to walk or move in water.
+> [!NOTE]
+> NICE NG226 recommends therapeutic exercise for osteoarthritis; water-based activity is one option some people find easier to tolerate.
+> [!NOTE]
+> You can start with comfortable movement in water; a formal swimming stroke is not required for water walking.
+> [!NOTE]
+> A physiotherapist can advise on a supervised hydrotherapy or pool programme if you need one.
+> [!NOTE]
+> Build up gradually and stop if pain is sharp, unusual or comes with significant swelling.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
-Reference: NHS: Physiotherapy – accessing — https://www.nhs.uk/conditions/physiotherapy/accessing/
+Reference: NHS physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Arthritis and Alcohol – What You Need to Know
 URL: https://livingwitharthritis.org.uk/blog/arthritis-and-alcohol-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis and Alcohol – What You Need to Know
-A: Moderate alcohol consumption may slightly reduce rheumatoid arthritis risk but can also worsen inflammation, gout, and sleep. Alcohol interacts with many arthritis medications: combining it with methotrexate increases liver damage risk, and with NSAIDs or steroids, it raises stomach ulcer risk. The NHS recommends no more than 14 units per week. Discuss alcohol intake with your rheumatologist.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: The NHS advises adults not to drink more than 14 units a week, spread over 3 or more days. Do not drink alcohol while taking methotrexate, as this can increase the risk of liver damage. Drinking a lot of alcohol with NSAIDs may irritate your stomach. For gout, NHS advice includes alcohol-free days and the 14-unit limit.
+> [!NOTE]
+> NHS low-risk drinking advice is no more than 14 units a week on a regular basis, spread over 3 or more days.
+> [!NOTE]
+> NHS methotrexate guidance is: do not drink alcohol while taking methotrexate, as it can increase the risk of liver damage.
+> [!NOTE]
+> You can usually eat and drink normally with NSAIDs, but drinking a lot of alcohol may increase side-effects or irritate your stomach.
+> [!NOTE]
+> For gout, NHS advice includes having alcohol-free days and not drinking more than 14 units a week.
+Reference: Alcohol units — https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/
+Reference: The risks of drinking too much — https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/
+Reference: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
+Reference: NSAIDs — https://www.nhs.uk/medicines/nsaids/
+Reference: Gout — https://www.nhs.uk/conditions/gout/
+Reference: Prednisolone tablets and liquid — https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Cycling for Arthritis: Benefits, Tips and Getting Started (UK)
 URL: https://livingwitharthritis.org.uk/blog/arthritis-and-cycling-uk
@@ -2672,13 +2705,27 @@ Reference: NHS Talking Therapies — https://www.nhs.uk/mental-health/talking-th
 
 ## Travelling with Arthritis – UK & Abroad Guide
 URL: https://livingwitharthritis.org.uk/blog/arthritis-and-travel-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Travelling with Arthritis – UK & Abroad Guide
-A: When travelling with arthritis, declare your condition for travel insurance and carry medications in hand luggage with a GP letter. Request airport assistance, reserve an aisle seat, and move frequently during flights. Choose accessible accommodation, such as ground-floor rooms or those with lifts and walk-in showers. Pace yourself, use a fold-up walking stick, and consider a RADAR key for accessible toilets.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: Before you travel, take out appropriate travel insurance and declare medical conditions as the policy requires. Carry medicines in original packaging and check GOV.UK rules on taking medicine in or out of the UK. NHS pages also cover healthcare abroad. Plan rest, keep medicines in your hand luggage when flying, and ask your clinician if you are unsure.
+> [!NOTE]
+> GOV.UK advises taking out appropriate travel insurance before you go and checking what the policy covers.
+> [!NOTE]
+> Check official rules on taking medicine in or out of the UK and keep medicines in original packaging.
+> [!NOTE]
+> NHS healthcare-abroad pages cover planned care and what to think about before you travel.
+> [!NOTE]
+> Build rest into the trip and ask your clinician if you are unsure about flying, immunisations or a change to your medicines.
+Reference: Foreign travel insurance — https://www.gov.uk/guidance/foreign-travel-insurance
+Reference: Take medicine in or out of the UK — https://www.gov.uk/take-medicine-in-or-out-uk
+Reference: Foreign travel checklist — https://www.gov.uk/guidance/foreign-travel-checklist
+Reference: Healthcare abroad — https://www.nhs.uk/using-the-nhs/healthcare-abroad/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: When to use NHS 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Healthy Weight and Arthritis: A Practical UK Guide to Losing Weight Safely When Your Joints Hurt
 URL: https://livingwitharthritis.org.uk/blog/arthritis-and-weight-loss-uk
@@ -2947,13 +2994,27 @@ Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.
 
 ## Anti-Inflammatory Recipes: Easy UK Meals for Joint Health
 URL: https://livingwitharthritis.org.uk/blog/arthritis-friendly-recipes-uk
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Anti-Inflammatory Recipes: Easy UK Meals for Joint Health
-A: Anti-inflammatory recipes for joint health use ingredients that help reduce inflammation in the body. The Mediterranean diet, rich in omega-3 fats, antioxidants, and fibre, has strong evidence for reducing arthritis symptoms. Examples include salmon, turmeric, ginger, beetroot, berries, lentils, mackerel, and oats, which provide compounds like omega-3 fatty acids, curcumin, betalains, and fibre.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: Recipes that follow a Mediterranean-style or Eatwell pattern — vegetables, pulses, oily fish, wholegrains and olive oil — can support a balanced diet if you have arthritis. NICE says there is no strong evidence that dietary changes benefit rheumatoid arthritis itself. Use recipes as a way to eat well, not as a treatment that replaces prescribed medicines.
+> [!NOTE]
+> Base recipes on vegetables, pulses, oily fish, wholegrains and unsaturated fats, in line with NHS Eatwell advice.
+> [!NOTE]
+> NICE says there is no strong evidence that diet changes benefit rheumatoid arthritis itself.
+> [!NOTE]
+> Include two fish portions a week, including one oily; canned tuna does not count as oily fish.
+> [!NOTE]
+> Recipe ideas are not a reason to stop or change prescribed treatment.
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
+Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 
 ## Arthritis Health Guides: Where to Start
 URL: https://livingwitharthritis.org.uk/blog/arthritis-health-guides
@@ -3740,13 +3801,28 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## How to Get a Blue Badge for Arthritis in Scotland
 URL: https://livingwitharthritis.org.uk/blog/blue-badge-arthritis-scotland
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: How to Get a Blue Badge for Arthritis in Scotland
-A: Blue Badge Scotland for arthritis: apply at mygov.scot/blue-badge. Automatic eligibility with PIP/ADP enhanced mobility. Otherwise assessed on walking difficulty. Describe worst typical days, include GP supporting letter, OT report and X-rays if available. Valid UK-wide for 3 years.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: In Scotland, apply for a Blue Badge through GOV.UK or your council. Automatic qualification can include ADP or PIP with 8 or more moving-around points, 12 journey points, or higher-rate DLA mobility. You can still apply if you cannot walk or find walking very difficult. Badges usually last 3 years and can be used elsewhere in the UK.
+> [!NOTE]
+> Automatic qualification in Scotland is based on specific ADP, PIP or DLA mobility points or rates, not simply a diagnosis of arthritis.
+> [!NOTE]
+> If you do not automatically qualify, you can still apply if you cannot walk or find walking very difficult.
+> [!NOTE]
+> Most people apply via GOV.UK; councils usually take around 12 weeks and may ask for documents or a mobility assessment.
+> [!NOTE]
+> A badge usually lasts 3 years, does not renew automatically, and can be used in other parts of the UK, with some local rule differences.
+Reference: Apply or reapply for a Blue Badge in Scotland — https://www.mygov.scot/apply-for-blue-badge
+Reference: Who automatically qualifies for a Blue Badge — https://www.mygov.scot/apply-for-blue-badge/who-automatically-qualifies
+Reference: Who else can get a Blue Badge — https://www.mygov.scot/apply-for-blue-badge/who-else-can-get-blue-badge
+Reference: How to apply or reapply for a Blue Badge — https://www.mygov.scot/apply-for-blue-badge/how-to-apply
+Reference: Using your Blue Badge outside Scotland — https://www.mygov.scot/how-to-use-blue-badge/outside-scotland
+Reference: Apply for or renew a Blue Badge — https://www.gov.uk/apply-blue-badge
+Reference: Blue Badge scheme in Scotland — https://www.transport.gov.scot/our-approach/accessible-transport/blue-badge-scheme/
+Reference: Adult Disability Payment — https://www.mygov.scot/adult-disability-payment
 
 ## Blue Badge With Arthritis: Who Qualifies, How to Apply and the Rules in Each UK Nation
 URL: https://livingwitharthritis.org.uk/blog/blue-badge-frailty-arthritis-uk
@@ -4539,12 +4615,20 @@ Reference: MHRA: methotrexate once-weekly dosing — https://www.gov.uk/drug-saf
 
 ## Dosette boxes, blister packs and tablets when arthritis affects your hands (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/dosette-boxes-arthritis-frailty-hands-uk
-Last updated: 2026-11-01
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-30
 Q: Dosette boxes, blister packs and tablets when arthritis affects your hands (UK guide)
-A: If arthritis makes it hard to open bottles, pop tablets out of blister foil or handle small pills, start by talking to your pharmacist. They can often give you easy-open tops instead of child-resistant caps, larger labels, or check whether a different form of a medicine would suit you, and they can assess whether a dosette box or pharmacy-filled pack is right for you. These packs suit some people and some medicines but not all, so do not decant tablets into a box yourself without checking. Keep weekly medicines such as methotrexate clearly separate from daily ones, and contact your pharmacist or NHS 111 if you miss doses or take too many. Never stop or change a prescribed medicine yourself.
+A: If arthritis makes bottles or blister packs hard to handle, ask your pharmacist first. They can often offer easy-open tops, larger labels, or assess whether a dosette or pharmacy-filled pack is suitable. Do not decant tablets yourself without checking. Keep weekly methotrexate separate from daily medicines, and contact a pharmacist or NHS 111 if you miss doses.
+> [!NOTE]
+> Ask your pharmacist before changing how you store or take medicines, including before using a dosette box.
+> [!NOTE]
+> NHS pharmacy services can help with easy-open tops, larger labels and newly prescribed medicines.
+> [!NOTE]
+> Keep weekly medicines such as methotrexate clearly separate from daily tablets.
+> [!NOTE]
+> Contact your pharmacist or NHS 111 if you miss doses or take too many; do not stop a prescribed medicine yourself.
 Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
 Reference: NICE NG67: Managing medicines for adults receiving social care in the community — https://www.nice.org.uk/guidance/ng67
 Reference: NHS: How pharmacies can help — https://www.nhs.uk/nhs-services/pharmacies/how-pharmacies-can-help/
@@ -4805,18 +4889,27 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Exercise During a Flare-Up: What to Do, What to Avoid and How to Restart
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-exercising-through-a-flare-up
-Last updated: 2026-11-26
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source update, 26 November 2026. No new independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
 Q: Exercise During a Flare-Up: What to Do, What to Avoid and How to Restart
 A: During a familiar arthritis flare, balance short rests with gentle movement that you can tolerate. Reduce demanding activity rather than forcing through pain or staying completely inactive. There is no single routine or pain score that suits everyone. Follow your own flare plan and ask your team if symptoms are worsening, unusual or not settling.
+> [!NOTE]
+> During a familiar flare, official advice supports balancing short rests with gentle movement you can tolerate, rather than forcing through pain or stopping all activity.
+> [!NOTE]
+> NICE NG226 and NHS osteoarthritis living-with pages emphasise staying active in a way you can manage.
+> [!NOTE]
+> Follow your own flare plan, and contact your team if symptoms are worsening, unusual or not settling.
+> [!NOTE]
+> Heat or cold may help some people, but check your skin and follow advice you have been given.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Rheumatoid arthritis – treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Osteoarthritis – living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: Versus Arthritis / Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
-Reference: NRAS: Exercise and rheumatoid arthritis — https://nras.org.uk/resource/exercise/
+Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
 ## Expert Q&A: How Do I Know If Surgery Is Right for Me?
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me
@@ -4894,13 +4987,25 @@ A: Returning to work after an arthritis flare requires a personalised, phased ap
 
 ## Expert Q&A: Should I Apply for PIP If My Arthritis Is Mild?
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Expert Q&A: Should I Apply for PIP If My Arthritis Is Mild?
-A: Eligibility for financial support like Personal Independence Payment (PIP) focuses on how your condition impacts daily life and mobility, not solely the medical diagnosis or perceived severity. If your arthritis makes everyday tasks harder, you may be eligible, even if it is considered mild. The key is the effect on your functional abilities.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: PIP is awarded on how a long-term condition affects everyday tasks and getting around, not on the diagnosis or whether arthritis is called mild. Difficulties usually need to last at least 12 months. In Scotland, new claims are for Adult Disability Payment instead of PIP. Use official GOV.UK or mygov.scot guidance, and get help with the form if needed.
+> [!NOTE]
+> PIP looks at daily living and mobility difficulties, not at how mild or severe a clinician has labelled your arthritis.
+> [!NOTE]
+> Difficulties usually need to have lasted, or be expected to last, at least 12 months.
+> [!NOTE]
+> If you live in Scotland, apply for Adult Disability Payment rather than a new PIP claim.
+> [!NOTE]
+> Official GOV.UK and mygov.scot pages explain eligibility and how to claim.
+Reference: Personal Independence Payment (PIP) — https://www.gov.uk/pip
+Reference: PIP eligibility — https://www.gov.uk/pip/eligibility
+Reference: Adult Disability Payment — https://www.mygov.scot/adult-disability-payment
+Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Expert Q&A: Should You Start DMARDs at Diagnosis?
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-should-you-start-dmards-at-diagnosis
@@ -5247,19 +5352,26 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## How to Choose Arthritis-Friendly Products: Criteria, Red Flags and VAT Relief
 URL: https://livingwitharthritis.org.uk/blog/gadgets-aids-arthritis-uk
-Last updated: 2026-10-11
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: How to Choose Arthritis-Friendly Products: Criteria, Red Flags and VAT Relief
-A: Start with the task you find hard, then look for the simplest solution. Check first for free help: a council needs assessment can provide equipment, and an occupational therapist can advise. Look for thick, light, easy-grip designs that reduce force and reach. Be wary of cure claims and pressure selling. If you are disabled, you may not pay VAT on qualifying products.
+A: Start with the task you find hard, then look for the simplest solution. Check for free help first: a council needs assessment can provide equipment, and an occupational therapist can advise. Look for light, easy-grip designs that reduce force and reach. Be wary of cure claims. If you are disabled, you may not pay VAT on qualifying products.
+> [!NOTE]
+> Ask about a council needs assessment and occupational therapy advice before buying expensive equipment.
+> [!NOTE]
+> NHS guidance covers household gadgets that can make daily tasks easier.
+> [!NOTE]
+> Disabled people may not pay VAT on some qualifying products; check the official GOV.UK VAT relief rules.
+> [!NOTE]
+> Be cautious of cure claims, and use official consumer-rights guidance if a product is faulty or mis-sold.
 Reference: GOV.UK: VAT relief for disabled people — https://www.gov.uk/financial-help-disabled/vat-relief
 Reference: GOV.UK: Accepting returns and giving refunds — https://www.gov.uk/accepting-returns-and-giving-refunds
 Reference: GOV.UK: Consumer rights — https://www.gov.uk/consumer-protection-rights
 Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: NHS: Household gadgets and equipment to make life easier — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/household-gadgets-and-equipment-to-make-life-easier/
 Reference: Arthritis UK: Aids and adaptations — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/home-and-garden/aids-and-adaptations/
-Reference: Living Made Easy — https://livingmadeeasy.org.uk/
 Reference: MHRA: Regulating medical devices in the UK — https://www.gov.uk/guidance/regulating-medical-devices-in-the-uk
 Reference: MHRA: Yellow Card scheme — https://yellowcard.mhra.gov.uk/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -6147,12 +6259,20 @@ A: Joint replacement is often preferred for large, weight-bearing joints like th
 
 ## Joint Protection Techniques for Arthritis: Easier Ways to Do Everyday Tasks
 URL: https://livingwitharthritis.org.uk/blog/joint-protection-easier-everyday-tasks
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Joint Protection Techniques for Arthritis: Easier Ways to Do Everyday Tasks
 A: Joint protection means doing everyday tasks in ways that put less strain on painful joints. Use larger, stronger joints instead of small ones, spread loads, avoid tight or prolonged grips, change position often, pace activities and use gadgets such as jar openers. It works best alongside regular exercise, and an occupational therapist can tailor advice.
+> [!NOTE]
+> Joint protection means doing everyday tasks in ways that put less strain on painful joints, not stopping activity altogether.
+> [!NOTE]
+> NICE and NHS osteoarthritis guidance support staying active and using aids or occupational therapy advice where everyday tasks are difficult.
+> [!NOTE]
+> An occupational therapist can tailor techniques and equipment; a council needs assessment may provide equipment in some cases.
+> [!NOTE]
+> Pacing, changing position often, using larger joints and labour-saving gadgets are practical starting points.
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7211,13 +7331,27 @@ Reference: NHS back pain — https://www.nhs.uk/conditions/back-pain/
 
 ## Mediterranean Diet Shopping List for Arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-shopping-list-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Mediterranean Diet Shopping List for Arthritis (UK)
-A: Mediterranean diet shopping list for arthritis (UK): tinned sardines/mackerel, salmon, eggs, chickpeas, frozen berries and vegetables, wholemeal grains, extra virgin olive oil, walnuts and turmeric. Budget approximately £35-50/week using own-brand and frozen options.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: A Mediterranean-style shopping list follows NHS Eatwell principles: vegetables, fruit, beans, wholegrains, unsweetened dairy or alternatives, extra virgin olive oil, nuts, and two fish portions a week including one oily fish. Frozen and tinned options count. NICE says this pattern can be encouraged, but diet is not a proven treatment for rheumatoid arthritis itself.
+> [!NOTE]
+> Shop for vegetables, fruit, beans, wholegrains, unsweetened dairy or alternatives, olive oil, nuts and oily fish, in line with the Eatwell Guide.
+> [!NOTE]
+> NHS advice is at least two fish portions a week, including one oily; canned tuna does not count as oily fish.
+> [!NOTE]
+> Frozen and tinned foods can keep the same pattern affordable.
+> [!NOTE]
+> NICE does not present diet as a proven treatment for rheumatoid arthritis itself.
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
+Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 
 ## Menopause, HRT and Joint Pain: What Women Should Know
 URL: https://livingwitharthritis.org.uk/blog/menopause-hrt-and-joint-pain
@@ -7582,14 +7716,29 @@ Reference: GOV.UK: Disabled facilities grants — https://www.gov.uk/disabled-fa
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
 
-## Olive Oil Polyphenols: A Natural Pain Management Tool
+## Olive Oil and Arthritis: What Official UK Guidance Says
 URL: https://livingwitharthritis.org.uk/blog/olive-oil-polyphenols-pain-management
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
-Q: Olive Oil Polyphenols: A Natural Pain Management Tool
-A: The article says arthritis pain has multiple drivers, and management depends on recognising inflammatory or degenerative patterns. It presents strongest support for structured exercise, Mediterranean-style anti-inflammatory eating including olive oil, weight management, heat or cold, and sleep hygiene. It suggests small weekly habits and tracking pain and function, while seeking GP or physiotherapy advice for red flags.
+Q: Olive Oil and Arthritis: What Official UK Guidance Says
+A: Olive oil, especially extra virgin, can form part of a Mediterranean-style pattern that NICE says can be encouraged. Official UK guidance does not treat olive oil or polyphenols as a pain medicine or a substitute for prescribed treatment. Use it as a healthy fat in an Eatwell-style diet, and see a GP if pain is new or severe.
+> [!NOTE]
+> NICE says there is no strong evidence that dietary changes benefit rheumatoid arthritis itself, but a Mediterranean-style pattern can be encouraged.
+> [!NOTE]
+> The NHS Eatwell Guide includes unsaturated oils such as olive oil, used in small amounts, as part of a balanced diet.
+> [!NOTE]
+> Olive oil is a food, not a licensed pain treatment, and it does not replace exercise, weight management or prescribed medicines.
+> [!NOTE]
+> Ask your GP or rheumatology team if symptoms change, or before using supplements sold for joint pain.
+Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
+Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Omega-3 Foods for Joint Health (UK Guide)
 URL: https://livingwitharthritis.org.uk/blog/omega-3-foods-for-joints
@@ -8269,17 +8418,26 @@ Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-
 
 ## Questions to Ask Your Consultant About Arthritis: A Ready-to-Use UK List
 URL: https://livingwitharthritis.org.uk/blog/questions-to-ask-your-consultant-arthritis
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Questions to Ask Your Consultant About Arthritis: A Ready-to-Use UK List
-A: Start with NICE's three shared decision-making questions: what are my options, what are the benefits and risks of each, and how can we decide together what is right for me? Then add specific questions about your diagnosis, tests, medicines, surgery, work and follow-up. Pick three to five, put the most important first, and ask for a copy of the clinic letter.
-Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197/chapter/Recommendations
-Reference: NHS: Consent to treatment — https://www.nhs.uk/tests-and-treatments/consent-to-treatment/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: Healthwatch: Getting a second opinion about your care — https://www.healthwatch.co.uk/advice-and-information/2025-09-29/getting-second-opinion-about-your-care
+A: Start with NICE's three shared decision-making questions: what are my options, what are the benefits and risks of each, and how can we decide together what is right for me? Add questions about your diagnosis, tests, medicines, surgery, work and follow-up. Pick three to five, put the most important first, and ask for a copy of the clinic letter.
+> [!NOTE]
+> NICE shared decision-making guidance highlights three questions: options, benefits and risks, and how you decide together.
+> [!NOTE]
+> NHS consent guidance supports being informed about benefits, risks and alternatives before you agree to treatment.
+> [!NOTE]
+> Write down three to five questions, put the most important first, and ask for a copy of the clinic letter.
+> [!NOTE]
+> You can also ask your GP or consultant about getting a further opinion if you are unsure about a recommended treatment.
+Reference: NICE NG197: shared decision making recommendations — https://www.nice.org.uk/guidance/ng197/chapter/Recommendations
+Reference: Consent to treatment — https://www.nhs.uk/tests-and-treatments/consent-to-treatment/
+Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: GP services — https://www.nhs.uk/nhs-services/gps/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## RA fatigue in later life: pacing, sleep, mood and when tiredness needs checking (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/ra-fatigue-frailty-energy-envelope-uk
@@ -8762,27 +8920,48 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## Should You Tell Your Employer About Your Arthritis?
 URL: https://livingwitharthritis.org.uk/blog/should-you-tell-your-employer-about-your-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Should You Tell Your Employer About Your Arthritis?
-A: The article says telling your employer about arthritis can help if done early and met with understanding, because supportive disclosure may improve job retention, reduce symptom interference and enable reasonable adjustments. It advises discussing concerns with your GP or rheumatologist, tracking symptoms, preparing clear work-related requests, knowing your rights, and seeking help if symptoms worsen.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: There is no single official rule that everyone with arthritis must tell their employer. If your condition meets the Equality Act definition, employers must make reasonable adjustments so you are not substantially disadvantaged, and Access to Work can help fund support. Whether to disclose is a personal decision; you may need to share enough information for adjustments to be considered.
+> [!NOTE]
+> Disclosure is a personal decision; official pages do not set one rule that everyone must or must not tell their employer.
+> [!NOTE]
+> The Equality Act definition depends on a substantial and long-term effect on day-to-day activities.
+> [!NOTE]
+> Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged.
+> [!NOTE]
+> Access to Work can help fund workplace support if you have a disability or health condition.
+Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
+Reference: Reasonable adjustments for disabled workers — https://www.gov.uk/reasonable-adjustments-for-disabled-workers
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Equality Act 2010 guidance — https://www.gov.uk/guidance/equality-act-2010-guidance
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Taking sick leave — https://www.gov.uk/taking-sick-leave
 
 ## Shoulder Arthritis Exercises: A Safe UK Home Programme
 URL: https://livingwitharthritis.org.uk/blog/shoulder-arthritis-exercises-uk
-Last updated: 2026-10-10
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Shoulder Arthritis Exercises: A Safe UK Home Programme
 A: Safe shoulder arthritis exercises start with gentle movement such as pendulum swings, assisted arm lifts and wall slides, then add strengthening like shoulder blade squeezes, isometric holds and light band rotations. Do movement daily and strength 2 to 3 times a week, within comfort. Sharp pain, sudden weakness or night pain that keeps worsening needs a GP or physio.
+> [!NOTE]
+> NICE recommends therapeutic exercise, including local muscle strengthening and general aerobic fitness, for osteoarthritis.
+> [!NOTE]
+> Start with gentle, comfortable shoulder movement and add strengthening only if you can tolerate it.
+> [!NOTE]
+> NHS shoulder-pain and physiotherapy pages explain when to get help and how to access physiotherapy.
+> [!NOTE]
+> Sharp pain, sudden weakness or night pain that keeps worsening needs a GP or physiotherapist review.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Shoulder pain — https://www.nhs.uk/conditions/shoulder-pain/
+Reference: NHS: Shoulder pain — https://www.nhs.uk/symptoms/shoulder-pain/
 Reference: NHS: Frozen shoulder — https://www.nhs.uk/conditions/frozen-shoulder/
-Reference: NHS: Physiotherapy – accessing — https://www.nhs.uk/conditions/physiotherapy/accessing/
+Reference: NHS physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Shoulder Arthroscopy and Arthritis: What It Can and Can't Fix
@@ -9290,13 +9469,27 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Supporting a Partner With Arthritis: Practical and Emotional Strategies
 URL: https://livingwitharthritis.org.uk/blog/supporting-a-partner-with-arthritis-strategies
-Last updated: 2026-09-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Supporting a Partner With Arthritis: Practical and Emotional Strategies
-A: Providing effective caregiver arthritis support means offering practical help during difficult days and providing emotional understanding without removing their independence. Effective strategies involve open communication, adapting your household routines, knowing when to step back, and looking after your own wellbeing to maintain a strong, healthy relationship.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: Supporting a partner with arthritis works best when practical help sits alongside respect for their independence. Offer help with tasks they find hard, keep communication open, and look after your own wellbeing. If you provide regular care, you can ask for a carer's assessment, and NHS talking therapies are available if mood or stress becomes difficult.
+> [!NOTE]
+> Help with specific tasks during difficult days, without taking over decisions your partner can still make.
+> [!NOTE]
+> A partner who provides regular care can request a carer's assessment from the local council.
+> [!NOTE]
+> Carer's Allowance has its own rules; check GOV.UK rather than assuming you will qualify.
+> [!NOTE]
+> NHS talking therapies and urgent mental health pages are official routes if either of you is struggling.
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+Reference: Talking therapies — https://www.nhs.uk/tests-and-treatments/talking-therapies/
+Reference: Where to get urgent help for mental health — https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/
+Reference: Rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 
 ## Swimming strokes for hip arthritis
 URL: https://livingwitharthritis.org.uk/blog/swimming-exercises-hip-osteoarthritis
@@ -9435,13 +9628,26 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Talking to Your Partner About Arthritis: Scripts and a Communication Framework
 URL: https://livingwitharthritis.org.uk/blog/talking-to-your-partner-about-arthritis
-Last updated: 2026-09-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Talking to Your Partner About Arthritis: Scripts and a Communication Framework
-A: When telling a partner about arthritis, pick a calm moment and use clear, honest language to explain your symptoms and needs. Establishing a practical communication framework helps you both handle the condition together. By sharing specific details and setting boundaries, you can manage daily challenges and support each other effectively.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: When you tell a partner about arthritis, pick a calm moment and use clear language about your symptoms, what helps, and what support would be useful. NHS talking therapies can help if mood or stress becomes hard to manage, and a partner who provides care can ask for a carer's assessment. You do not have to manage this without support.
+> [!NOTE]
+> Clear, specific information about symptoms and needs is usually more helpful than a general medical label alone.
+> [!NOTE]
+> NHS talking therapies are available if anxiety, low mood or stress related to arthritis is building up.
+> [!NOTE]
+> A partner who provides regular care can ask for a carer's assessment from their local council.
+> [!NOTE]
+> If you or your partner need urgent mental health help, use the NHS urgent-help page or call 111.
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: Talking therapies — https://www.nhs.uk/tests-and-treatments/talking-therapies/
+Reference: Where to get urgent help for mental health — https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/
+Reference: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
 
 ## Tapering Biologics for RA: Reduction, Withdrawal and Flare Risk
 URL: https://livingwitharthritis.org.uk/blog/tapering-biologics-what-the-latest-trials-show
@@ -9870,16 +10076,27 @@ Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.
 
 ## Walking With Arthritis: Is It Good or Bad for Joint Pain?
 URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis
-Last updated: 2026-11-16
+Last updated: 2026-11-29
 Author: Living With Arthritis Editorial Team
 Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
 Clinical review: no named reviewer recorded.
 Q: Walking With Arthritis: Is It Good or Bad for Joint Pain?
 A: Walking is generally a useful low-impact activity for many people with arthritis. It can help maintain mobility, fitness and muscle strength, but distance, pace and terrain should be adapted to your symptoms. Start gently, build gradually, and stop or reduce activity if pain becomes severe, sharp or unusual, or comes with significant swelling.
+> [!NOTE]
+> NHS osteoarthritis guidance treats regular exercise, including general fitness, as one of the main treatments.
+> [!NOTE]
+> Walking is a common low-impact way to stay active, but distance, pace and terrain should be adapted to your symptoms.
+> [!NOTE]
+> Build up gradually and reduce or stop if pain is severe, sharp or unusual, or comes with significant swelling.
+> [!NOTE]
+> A physiotherapist can help you plan a walking programme if you are unsure where to start.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
+Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Weather and Arthritis Pain Explained: What Helps (UK)
 URL: https://livingwitharthritis.org.uk/blog/weather-and-arthritis-pain-explained
@@ -9986,17 +10203,26 @@ Reference: NICE NG100: Rheumatoid arthritis referral and diagnosis — https://w
 
 ## What Causes Arthritis Pain to Get Worse?
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
-Last updated: 2026-11-16
+Last updated: 2026-11-29
 Author: Living With Arthritis Editorial Team
 Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
 Clinical review: no named reviewer recorded.
 Q: What Causes Arthritis Pain to Get Worse?
 A: Arthritis pain can get worse for several reasons: a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and, for some people, the weather. New, severe, persistent or unusual pain should be medically assessed rather than assumed to be a normal flare.
+> [!NOTE]
+> Arthritis pain can vary with flares, activity, inactivity, sleep, stress, illness or injury.
+> [!NOTE]
+> NHS osteoarthritis and rheumatoid arthritis pages describe symptoms that come and go, including flares.
+> [!NOTE]
+> New, severe, persistent or unusual pain should be assessed rather than assumed to be a usual flare.
+> [!NOTE]
+> Oxford University Hospitals' inflammatory arthritis flare advice is a useful official patient page alongside NHS symptom guidance.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
 Reference: Oxford University Hospitals flare guidance — https://www.ouh.nhs.uk/rheumatology/information/patients/advice/flare/
+Reference: When to use NHS 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## What Sustained Remission Means in RA
 URL: https://livingwitharthritis.org.uk/blog/what-sustained-remission-means-in-ra
@@ -10056,13 +10282,27 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Working with Arthritis – Your UK Employment Rights
 URL: https://livingwitharthritis.org.uk/blog/working-with-arthritis-uk-rights
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Working with Arthritis – Your UK Employment Rights
-A: If your arthritis significantly affects daily activities, it's considered a disability under the Equality Act 2010. This protects you from discrimination and harassment at work. Your employer must make reasonable adjustments, such as flexible hours or ergonomic equipment. The Access to Work scheme can also fund equipment and support. You are entitled to Statutory Sick Pay if you need time off.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: Under the Equality Act 2010, you may be disabled if a physical or mental impairment has a substantial and long-term adverse effect on normal day-to-day activities. Long-term usually means 12 months or more, and arthritis can be treated as a fluctuating condition. Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged. Access to Work can fund support.
+> [!NOTE]
+> The Equality Act definition depends on a substantial and long-term effect on day-to-day activities, with special rules for fluctuating conditions such as arthritis.
+> [!NOTE]
+> Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged.
+> [!NOTE]
+> Access to Work can help fund workplace equipment or support.
+> [!NOTE]
+> Statutory Sick Pay has its own qualifying rules; check GOV.UK rather than assuming you will automatically receive it.
+Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
+Reference: Equality Act 2010 guidance — https://www.gov.uk/guidance/equality-act-2010-guidance
+Reference: Reasonable adjustments for disabled workers — https://www.gov.uk/reasonable-adjustments-for-disabled-workers
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Statutory Sick Pay — https://www.gov.uk/statutory-sick-pay
+Reference: Taking sick leave — https://www.gov.uk/taking-sick-leave
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Workplace Adjustment Letter Templates for Arthritis: Copy-and-Edit Letters and Plans (UK)
 URL: https://livingwitharthritis.org.uk/blog/workplace-adjustment-letter-templates-arthritis
@@ -10144,34 +10384,71 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Yoga for Arthritis: Gentle Poses That Help
 URL: https://livingwitharthritis.org.uk/blog/yoga-for-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Yoga for Arthritis: Gentle Poses That Help
-A: Yoga for arthritis can reduce joint pain by 22% and improve physical function by 20%, according to a 2019 review of 17 studies. Gentle poses like Mountain Pose, Cat-Cow, and Seated Twist improve posture, spinal mobility, and reduce stiffness. Always use props, avoid pushing through pain, and warm up gently before practising for 15-20 minutes daily.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: Gentle yoga can be one way to stay active with arthritis if it is comfortable and adapted to your joints. Official UK guidance emphasises therapeutic exercise, including strengthening and general fitness, rather than a promised percentage of pain relief. Start slowly, use support, stop if pain is sharp or unusual, and ask a physiotherapist if you are unsure.
+> [!NOTE]
+> NICE recommends therapeutic exercise for osteoarthritis, including strengthening and general aerobic fitness.
+> [!NOTE]
+> NHS pages on exercise, flexibility and sitting exercises are a safer official starting point than unsourced percentage claims.
+> [!NOTE]
+> Choose gentle, adapted movements, use support, and do not push through sharp or unusual pain.
+> [!NOTE]
+> A physiotherapist can help you decide whether yoga, sitting exercises or another activity suits you.
+Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: Exercise — https://www.nhs.uk/live-well/exercise/
+Reference: Flexibility exercises — https://www.nhs.uk/live-well/exercise/flexibility-exercises/
+Reference: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
+Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 
 ## Your Arthritis Care Team: Who Does What in the NHS
 URL: https://livingwitharthritis.org.uk/blog/your-arthritis-care-team-who-does-what
-Last updated: 2026-09-25
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Your Arthritis Care Team: Who Does What in the NHS
 A: Your arthritis care team may include your GP or a first contact practitioner, a rheumatologist, a rheumatology specialist nurse, a physiotherapist, an occupational therapist, a podiatrist and a pharmacist, plus others such as surgeons or psychologists when needed. Many areas let you refer yourself to physiotherapy, and rheumatology departments usually run an advice line for patients under their care.
+> [!NOTE]
+> Your care team may include a GP, rheumatology or orthopaedic clinicians, a physiotherapist, an occupational therapist and a pharmacist.
+> [!NOTE]
+> NHS pages explain how to access physiotherapy and occupational therapy, and when foot pain or mental health support may help.
+> [!NOTE]
+> NICE NG100 covers rheumatoid arthritis management, including the wider team around medicines and monitoring.
+> [!NOTE]
+> Ask who to contact between appointments if symptoms worsen.
 Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 Reference: NHS: Foot pain — https://www.nhs.uk/conditions/foot-pain/
 Reference: NHS: Find NHS Talking Therapies — https://www.nhs.uk/service-search/mental-health/find-an-nhs-talking-therapies-service
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: GP services — https://www.nhs.uk/nhs-services/gps/
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Your Workplace Rights With Arthritis: The Equality Act 2010
 URL: https://livingwitharthritis.org.uk/blog/your-workplace-rights-with-arthritis-the-equality-act-2010
-Last updated: 2026-09-05
+Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Your Workplace Rights With Arthritis: The Equality Act 2010
-A: Arthritis can impact work performance due to its effects on physical tasks, concentration, and energy levels. Many individuals with arthritis work successfully, often with workplace adjustments. Reasonable adjustments, which are a legal entitlement, include flexible hours, ergonomic equipment, and adjusted duties. You do not have to disclose your arthritis to your employer unless it poses a health and safety risk.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+A: The Equality Act 2010 can protect you at work if a physical or mental impairment has a substantial and long-term adverse effect on normal day-to-day activities. Long-term usually means 12 months or more, and there are special rules for fluctuating conditions such as arthritis. Employers must make reasonable adjustments so you are not substantially disadvantaged.
+> [!NOTE]
+> The legal test is a substantial and long-term effect on normal day-to-day activities, not the diagnosis name alone.
+> [!NOTE]
+> GOV.UK notes special rules for fluctuating conditions, and gives arthritis as an example.
+> [!NOTE]
+> Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged.
+> [!NOTE]
+> Access to Work and Statutory Sick Pay are separate schemes with their own rules.
+Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
+Reference: Equality Act 2010 guidance — https://www.gov.uk/guidance/equality-act-2010-guidance
+Reference: Reasonable adjustments for disabled workers — https://www.gov.uk/reasonable-adjustments-for-disabled-workers
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Statutory Sick Pay — https://www.gov.uk/statutory-sick-pay
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
