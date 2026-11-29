@@ -8337,7 +8337,10 @@
         "q": "How can I ease joint pain at home?",
         "a": "The NHS suggests resting the joint if you can, using an ice pack wrapped in a towel for up to 20 minutes every 2 to 3 hours, asking a pharmacist or GP which painkiller to take, losing weight if you are overweight, and eating a healthy diet and exercising regularly. Do not stop moving the joint completely, and do not smoke."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
   },
   "/guides/can-arthritis-be-prevented": {
     "title": "Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis",
@@ -8389,7 +8392,10 @@
         "q": "Can you stop arthritis getting worse?",
         "a": "Treatment and self-care can help. The NHS says osteoarthritis does not necessarily get worse over time and can sometimes improve, and regular exercise, losing weight if needed and suitable footwear can help. For rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, ideally within 3 months of persistent symptoms."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
   },
   "/guides/newly-diagnosed-rheumatoid-arthritis": {
     "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis",
@@ -8437,6 +8443,9 @@
         "q": "Can I keep working with rheumatoid arthritis?",
         "a": "Many people can. The NHS says early diagnosis and the right treatment let many people go months or even years between flares, which can help them lead full lives and continue regular employment."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
   }
 }

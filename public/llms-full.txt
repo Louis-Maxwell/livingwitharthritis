@@ -1262,7 +1262,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 ## Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: Can arthritis be prevented?
 A: Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.
 Q: Can you prevent osteoarthritis?
@@ -1616,7 +1616,7 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 ## Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: Newly diagnosed with rheumatoid arthritis: what to do
 A: If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.
 Q: What should I do first after a rheumatoid arthritis diagnosis?
@@ -1920,7 +1920,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 ## What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
 Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
+Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: What causes joint pain?
 A: Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.
 Q: What are the most common causes of joint pain?

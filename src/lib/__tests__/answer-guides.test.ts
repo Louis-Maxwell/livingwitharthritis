@@ -32,7 +32,22 @@ describe("answer-first guides for unbranded questions (29 Nov 2026)", () => {
   it("makes no unconfirmed claims and follows naming rules", () => {
     const all = JSON.stringify(ANSWER_GUIDES) + JSON.stringify(NEWLY_DIAGNOSED_SUPPORT_FAQ) + PAGE_FILES.join(" ") + read("src/pages/guides/AnswerGuideShell.tsx");
     expect(all).not.toMatch(/Living With Arthritis UK|First Contact Practitioner|\bAI\b|\bbot\b|\d+\s?%|\[CONFIRM/);
-    expect(all).not.toMatch(/reviewed by Louis Maxwell on|Medically reviewed/);
+    expect(all).not.toMatch(/Medically reviewed/);
+  });
+
+  it("states the recorded clinical review consistently (29 Nov 2026)", () => {
+    const records = JSON.parse(read("src/data/reviewRecords.json")) as { pages: Record<string, string> };
+    const shell = read("src/pages/guides/AnswerGuideShell.tsx");
+    expect(shell).toContain("Clinically reviewed by Louis Maxwell, Operations Director (HCPC PH128483), on");
+    expect(shell).toContain("<PublisherLine />");
+    for (const page of ANSWER_GUIDES) {
+      expect(records.pages[page.path], page.path).toBe("2026-11-29");
+      expect(page.updatedAt).toBe("2026-11-29");
+      const h = head[page.path] as Record<string, unknown>;
+      expect(h.reviewedBy).toBe("Louis Maxwell");
+      expect(h.lastReviewed).toBe("2026-11-29");
+      expect(h.updatedAt).toBe("2026-11-29");
+    }
   });
 
   it("is indexable: routed, prerendered, in the sitemap, llms.txt and linked from the homepage", () => {
