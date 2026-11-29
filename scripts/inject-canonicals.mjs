@@ -1,3 +1,4 @@
+import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
 // Post-build: emit per-route static HTML with the correct
 // <meta property="og:url">, titles, descriptions, FAQ JSON-LD and
 // unique article bodies so non-JS crawlers (Semrush, Bing, social
@@ -521,6 +522,7 @@ function withRouteOgImage(route, data) {
 }
 
 function headDataForRaw(route, override) {
+  if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (data && TECHNICAL_PAGES[route]) {
     const technical = TECHNICAL_PAGES[route];
@@ -1186,4 +1188,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-}
+      }
