@@ -29,8 +29,8 @@ const policies = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Cookies Policy", href: "/cookies" },
   { label: "Accessibility Statement", href: "/accessibility" },
-  { label: "Safeguarding Policy", href: "/about" },
-  { label: "GDPR Compliance", href: "/privacy" },
+  { label: "Safeguarding", href: "/safeguarding" },
+  { label: "Complaints", href: "/complaints" },
 ];
 
 const impactMetrics = [
@@ -198,8 +198,8 @@ const TrustCredibility = () => {
                 <Scale className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">Policies & Compliance</h2>
-                <p className="text-sm text-muted-foreground">Our legal and safeguarding framework</p>
+                <h2 className="text-2xl font-bold text-foreground">Published policies and contact routes</h2>
+                <p className="text-sm text-muted-foreground">Read the published pages; a link is not an external accreditation.</p>
               </div>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
