@@ -70,6 +70,12 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     description: "What lowers your risk of osteoarthritis, rheumatoid arthritis and gout, and how to stop arthritis getting worse.",
     cluster: "condition",
   },
+  {
+    path: "/guides/causes-of-joint-pain-over-50",
+    title: "Causes of joint pain over 50",
+    description: "Osteoarthritis, polymyalgia rheumatica, gout and more, and when to see a GP, based on NHS advice.",
+    cluster: "condition",
+  },
 
   // MSK / movement
   {
@@ -152,6 +158,12 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     path: "/guides/newly-diagnosed-rheumatoid-arthritis",
     title: "Newly diagnosed with rheumatoid arthritis",
     description: "First steps, the treatment NICE recommends and who can help after a rheumatoid arthritis diagnosis.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/frailty-and-arthritis",
+    title: "Frailty and arthritis",
+    description: "What frailty is and NHS advice on strength, balance and preventing falls when you have arthritis.",
     cluster: "support",
   },
   {

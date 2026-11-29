@@ -4,11 +4,11 @@
   "meta_title": "Anxiety and Arthritis: Why It Happens and How to Manage It",
   "meta_description": "Why anxiety is common with arthritis, how worry and pain feed each other, and practical steps and NHS talking therapies that can help you feel calmer.",
   "excerpt": "Living with persistent joint pain naturally brings worry, but when persistent arthritis anxiety takes hold, it can make managing your physical symptoms significantly harder. Successfully managing…",
-  "direct_answer": "Living with persistent joint pain naturally brings worry, but when persistent arthritis anxiety takes hold, it can make managing your physical symptoms significantly harder. Successfully managing anxiety alongside arthritis involves understanding your triggers, adapting your daily routines, prioritising restorative rest, and seeking professional support through your local health service or rheumatology team.",
+  "direct_answer": "Living with persistent joint pain can bring worry, and anxiety can make pain and sleep harder to manage. Help is available through your GP and, in England, NHS Talking Therapies, which you can often refer yourself to. If you cannot keep yourself safe, call 999, or call 111 and select the mental health option, or Samaritans on 116 123.",
   "date": "2026-09-05",
   "updated_at": "2026-09-25T09:00:00.000Z",
   "category": "Mental health & fatigue",
-  "cover": "lwa-anxiety-and-arthritis-management.webp",
+  "cover": "lwa-title-anxiety-and-arthritis-management.webp",
   "author": "Louis Maxwell",
   "author_credentials": "First Contact Practitioner, HCPC PH128483",
   "reviewed_by": "Louis Maxwell",
@@ -23,6 +23,42 @@
       "label": "NHS: Arthritis",
       "url": "https://www.nhs.uk/conditions/arthritis/",
       "publisher": "NHS"
+    },
+    {
+      "publisher": "NHS",
+      "label": "NHS: get help with anxiety, fear or panic",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+    },
+    {
+      "publisher": "NHS",
+      "label": "NHS: talking therapies",
+      "url": "https://www.nhs.uk/tests-and-treatments/talking-therapies/"
+    },
+    {
+      "publisher": "NHS",
+      "label": "NHS: NHS Talking Therapies",
+      "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/"
+    },
+    {
+      "publisher": "NHS",
+      "label": "NHS: where to get urgent help for mental health",
+      "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/"
+    },
+    {
+      "publisher": "NHS inform",
+      "label": "NHS inform: generalised anxiety disorder",
+      "url": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/generalised-anxiety-disorder-gad"
+    },
+    {
+      "publisher": "NICE",
+      "label": "NICE CG91: depression in adults with a chronic physical health problem",
+      "url": "https://www.nice.org.uk/guidance/cg91"
     }
+  ],
+  "key_takeaways": [
+    "Anxiety is common with persistent arthritis pain and can make symptoms feel harder to manage.",
+    "Your GP can discuss treatment, and in England you can often refer yourself to NHS Talking Therapies.",
+    "If life is at risk, call 999. For urgent mental health advice, call 111 and select the mental health option, or Samaritans on 116 123.",
+    "Tell your rheumatology team if arthritis medicines appear to affect your mood."
   ]
 }

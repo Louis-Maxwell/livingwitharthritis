@@ -163,6 +163,15 @@ const ExerciseConditionPage = () => {
           </p>
         </header>
 
+        {cond.slug === "hand-arthritis" && (
+          <aside aria-label="Hand exercises" className="mb-10 rounded-xl border border-primary/25 bg-primary/5 p-5">
+            <p className="font-semibold text-foreground mb-1">Looking for exercises for your hands, fingers and thumbs?</p>
+            <p className="text-foreground/85">
+              Our step-by-step guide to <Link to="/blog/hand-exercises-for-arthritis" className="text-primary underline">hand exercises for arthritis</Link> covers finger, thumb and wrist exercises, what to do in a flare and protecting your joints.
+            </p>
+          </aside>
+        )}
+
         {/* Why these exercises work */}
         <section aria-labelledby="exerciseconditionpage-section-1" className="mb-10 bg-primary/5 rounded-xl p-6">
           <h2 id="exerciseconditionpage-section-1" className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">

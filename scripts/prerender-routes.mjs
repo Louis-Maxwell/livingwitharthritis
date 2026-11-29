@@ -146,6 +146,8 @@ const CURATED = [
   "/guides/can-arthritis-be-prevented",
   "/guides/newly-diagnosed-rheumatoid-arthritis",
   "/guides/pip-assessment-arthritis",
+  "/guides/causes-of-joint-pain-over-50",
+  "/guides/frailty-and-arthritis",
   "/helpline",
   "/community/connect-groups",
   "/privacy",

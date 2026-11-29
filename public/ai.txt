@@ -88,6 +88,8 @@ Each line names the page on this site that answers the question. Check the page 
 - Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 - Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
 - What causes joint pain?: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
+- What causes joint pain over 50?: https://livingwitharthritis.org.uk/guides/causes-of-joint-pain-over-50
+- Frailty and arthritis: https://livingwitharthritis.org.uk/guides/frailty-and-arthritis | https://livingwitharthritis.org.uk/guides/frailty-management-hub
 - Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 - Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
@@ -237,6 +239,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis](https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented)
 - [Can Exercise Make Osteoarthritis Worse? | UK Guide](https://livingwitharthritis.org.uk/guides/can-exercise-make-osteoarthritis-worse)
 - [Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis)
+- [Causes of Joint Pain Over 50: When to See a GP (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/causes-of-joint-pain-over-50)
 - [Chair Yoga vs Tai Chi for Arthritis](https://livingwitharthritis.org.uk/guides/chair-yoga-vs-tai-chi)
 - [Cold Plunge vs Warm Bath for Arthritis](https://livingwitharthritis.org.uk/guides/cold-plunge-vs-warm-bath-arthritis)
 - [Your Disability Rights With Arthritis: Equality Act 2010](https://livingwitharthritis.org.uk/guides/disability-support)
@@ -244,6 +247,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Dog Arthritis: Joint Supplements vs Prescription Medicines](https://livingwitharthritis.org.uk/guides/dog-arthritis-supplements-vs-prescription)
 - [Arthritis Exercises at Home: Free Knee, Hip & Hand Routines](https://livingwitharthritis.org.uk/guides/exercise)
 - [Fall Prevention with Arthritis | UK Strength & Balance](https://livingwitharthritis.org.uk/guides/fall-prevention-older-adults)
+- [Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/frailty-and-arthritis)
 - [Frailty Management With Arthritis | UK Guide](https://livingwitharthritis.org.uk/guides/frailty-management-hub)
 - [Free Arthritis Resources: Charity Guides and Tools](https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk)
 - [Glucosamine vs Turmeric for Arthritis](https://livingwitharthritis.org.uk/guides/glucosamine-vs-turmeric-arthritis)

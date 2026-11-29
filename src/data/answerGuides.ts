@@ -36,6 +36,7 @@ export const NHS_ARTHRITIS = { name: "NHS: Arthritis", url: "https://www.nhs.uk/
 export const NHS_OA = { name: "NHS: Osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/" };
 export const NHS_RA = { name: "NHS: Rheumatoid arthritis", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/" };
 export const NHS_GOUT = { name: "NHS: Gout", url: "https://www.nhs.uk/conditions/gout/" };
+export const NHS_ACTIVITY_ADULTS = { name: "NHS: Physical activity guidelines for adults aged 19 to 64", url: "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/" };
 export const NICE_NG100 = { name: "NICE NG100: Rheumatoid arthritis in adults (recommendations)", url: "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations" };
 
 export const JOINT_PAIN_CAUSES_PAGE: AnswerGuideCopy = {
@@ -79,7 +80,7 @@ export const PREVENT_ARTHRITIS_PAGE: AnswerGuideCopy = {
   description: "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change, and how to stop it getting worse.",
   answer: "Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.",
   updatedAt: CHECKED,
-  sources: [NHS_OA, NHS_RA, NHS_GOUT, NHS_ARTHRITIS, NICE_NG100],
+  sources: [NHS_OA, NHS_RA, NHS_GOUT, NHS_ARTHRITIS, NICE_NG100, NHS_ACTIVITY_ADULTS],
   faqs: [
     {
       question: "Can you prevent osteoarthritis?",

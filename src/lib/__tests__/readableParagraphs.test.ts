@@ -21,6 +21,6 @@ describe('plain-text answer paragraph formatting', () => {
         expect(Math.max(...groups.map(group => group.split(/\s+/).length)), file).toBeLessThanOrEqual(100);
       } else expect(groups.length).toBeLessThanOrEqual(1);
     }
-    expect(longAnswers).toBe(34);
+    expect(longAnswers).toBe(33);
   });
 });

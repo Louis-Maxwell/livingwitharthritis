@@ -35,7 +35,7 @@ Priority bands after the curated P0 list: **P0 27**, **P1 90**, **P2 289**, **P3
 
 ## Search Console re-ranking (29 November 2026)
 
-A 90-day Google Search Console extract (31 August–26 November 2026, property `https://livingwitharthritis.org.uk/`, dimension `page`, final data) was used to re-rank remaining work. Duplicate page rows were aggregated by canonical path. After the 25 P0 blog guides and nine standalone P0 pages, the next 25 blog guides are the 2 remaining P0 posts plus the 23 P1 posts with the highest clicks, then impressions. Later batches in `guide-upgrade-batches.json` (`remaining_batches`) follow the same GSC rank regardless of the earlier P2/P3 band, so high-traffic P2 guides such as turmeric and methotrexate come next.
+A 90-day Google Search Console extract (31 August–26 November 2026, property `https://livingwitharthritis.org.uk/`, dimension `page`, final data) was used to re-rank remaining work. Duplicate page rows were aggregated by canonical path. After the 25 P0 blog guides and nine standalone P0 pages, the next 25 blog guides are the 2 remaining P0 posts plus the 23 P1 posts with the highest clicks, then impressions. Later batches in `guide-upgrade-batches.json` (`remaining_batches`) follow the same GSC rank regardless of the earlier P2/P3 band, so high-traffic P2 guides such as turmeric and methotrexate come next. The first of those GSC remaining batches (turmeric and methotrexate through arthritis and mental health) was upgraded in user batch 3; tracking is in `guide-upgrade-batches.json`.
 
 ## How priority was set
 
