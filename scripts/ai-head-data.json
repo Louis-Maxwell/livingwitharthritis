@@ -786,7 +786,7 @@
     "faqs": [
       {
         "q": "What support is available when you are newly diagnosed with arthritis?",
-        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (weekdays, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650."
+        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 9am to 5pm, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650."
       },
       {
         "q": "I’ve just been diagnosed — what should I do first?",
@@ -8116,11 +8116,11 @@
     "bodyHtml": "<p>Living With Arthritis publishes educational information about arthritis and related everyday concerns. Articles, exercises, tools, downloads and help-chat responses do not replace an individual assessment, diagnosis or treatment plan from a qualified healthcare professional.</p><p>People&#x27;s symptoms, medicines and circumstances differ. Discuss treatment decisions with your GP, pharmacist, rheumatology team, physiotherapist or other appropriate clinician. Follow your prescriber&#x27;s instructions and medicine information; this website does not determine your dose or how to start, stop or change a medicine.</p><p>Check each guide&#x27;s sources, date and stated review status. An editorial source check is not the same as specialist clinical or welfare-rights review, and an author&#x27;s self-review is not independent review. Information and official rules can change. Use current official guidance and seek individual advice when needed.</p><p>Tools and help chat cannot examine you or provide emergency care. Do not wait for an online response if you need medical help. Follow the urgent-care guidance on this page, using the service for the part of the UK where you are.</p><p>External links lead to other organisations&#x27; information and services. Check their current guidance and whether it applies to your location and circumstances. Questions about the website can be sent through its current contact page; that is not an urgent medical-care route.</p><h2>When to seek urgent care</h2><h3>Call 999 for a life-threatening emergency</h3><p>Examples include a suspected heart attack or stroke, severe difficulty breathing, unconsciousness, severe uncontrolled bleeding or a severe allergic reaction. Follow the emergency call handler&#x27;s instructions. Do not use this website or wait for a charity response instead of seeking help.</p><h3>Back pain with new neurological warning signs</h3><p>If you have back pain with new bladder or bowel changes, loss of feeling around the genitals or anus, or pain, tingling, weakness or numbness in both legs, call 999 or go to A&amp;E immediately.</p><h3>A suddenly painful, hot or swollen joint</h3><p>Ask for an urgent GP appointment or urgent clinical advice if a joint becomes suddenly severely painful and swollen, the skin is hot or red, or joint pain comes with fever, shivering or feeling unwell. Use 111 where available, or your local urgent-care route in Northern Ireland. Call 999 if there are life-threatening symptoms.</p><h3>Mental health danger and urgent support</h3><p>Call 999 or go to A&amp;E if someone&#x27;s life is at risk or you cannot keep yourself or someone else safe. For urgent mental health help without immediate danger, use your local NHS or health-service crisis route. Emotional-support lines are not a replacement for emergency care.</p><h3>Urgent non-emergency help across the UK</h3><p>England: NHS 111. Scotland: NHS 24 on 111, with your own GP the usual route for urgent advice during normal working hours. Wales: NHS 111 Wales. Northern Ireland: contact your GP or local GP out-of-hours service; Phone First is available in some Trust areas.</p>"
   },
   "/helpline": {
-    "title": "Arthritis Helpline: Call 07760 512 084 on Weekdays | Living With Arthritis",
-    "description": "UK arthritis helpline from registered charity 1218461: call 07760 512 084 on weekdays for free, confidential advice about your diagnosis and benefits, such as PIP.",
+    "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 9am–5pm | Living With Arthritis",
+    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 9am to 5pm, for free, confidential advice on your diagnosis and benefits.",
     "question": "Arthritis helpline",
-    "answer": "Call 07760 512 084 on weekdays to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
-    "updatedAt": "2026-11-28",
+    "answer": "Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
+    "updatedAt": "2026-11-29",
     "breadcrumb": "Helpline",
     "sources": [
       {
@@ -8134,12 +8134,32 @@
       {
         "name": "NRAS: Get support",
         "url": "https://nras.org.uk/get-support/"
+      },
+      {
+        "name": "Carers UK: Helpline and other support",
+        "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
+      },
+      {
+        "name": "Age UK Advice Line",
+        "url": "https://www.ageuk.org.uk/services/age-uk-advice-line/"
+      },
+      {
+        "name": "Citizens Advice: Contact us",
+        "url": "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/"
       }
     ],
     "faqs": [
       {
         "q": "How do I contact the helpline?",
-        "a": "Call 07760 512 084 on weekdays. If you would rather write, email info@livingwitharthritis.org.uk."
+        "a": "Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time). If you would rather write, email info@livingwitharthritis.org.uk."
+      },
+      {
+        "q": "What are the helpline opening hours?",
+        "a": "Monday to Friday, 9am to 5pm (UK time)."
+      },
+      {
+        "q": "Who can call the helpline?",
+        "a": "Anyone in the UK living with arthritis or joint pain, whether you are newly diagnosed, waiting for a diagnosis or have lived with it for years. Family members, friends and carers can call too. You do not need a referral."
       },
       {
         "q": "What can the helpline help with?",
@@ -8159,18 +8179,26 @@
       },
       {
         "q": "Which other UK charities run arthritis helplines?",
-        "a": "Arthritis UK runs a free helpline on 0800 5200 520, and NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650. Check their opening hours on their own websites."
+        "a": "Arthritis UK runs a free helpline on 0800 5200 520, Monday to Friday, 9am to 6pm. NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call."
       }
     ]
   },
   "/community/connect-groups": {
     "title": "Arthritis Peer Support Groups: Connect Groups and UK Options | Living With Arthritis",
-    "description": "Ask about Connect Groups, free peer support from Living With Arthritis (charity 1218461), online or in person, and find other UK arthritis peer support.",
+    "description": "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
     "question": "Arthritis peer support groups",
-    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
-    "updatedAt": "2026-11-28",
+    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
+    "updatedAt": "2026-11-29",
     "breadcrumb": "Connect Groups",
     "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
       {
         "name": "Arthritis UK: Online community",
         "url": "https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/"
@@ -8181,6 +8209,14 @@
       }
     ],
     "faqs": [
+      {
+        "q": "Who runs Connect Groups?",
+        "a": "Each Connect Group is run by a physiotherapist. Groups are still peer support: members share experience with each other, and nobody gets an individual medical assessment or treatment plan in a group."
+      },
+      {
+        "q": "How big are the groups?",
+        "a": "Each group has up to 30 people."
+      },
       {
         "q": "Are Connect Groups free?",
         "a": "Yes. Connect Groups are free to join. Donations are welcome but never required."
@@ -8195,7 +8231,7 @@
       },
       {
         "q": "Is medical advice given in groups?",
-        "a": "No. Medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed."
+        "a": "No individual medical advice is given in groups, and medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed."
       },
       {
         "q": "What happened to the buddy programme?",
@@ -8239,7 +8275,7 @@
     "faqs": [
       {
         "q": "Who can I contact for practical support when caring for someone with arthritis?",
-        "a": "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (weekdays) offers advice about diagnosis and benefits."
+        "a": "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits."
       },
       {
         "q": "Can I claim Carer's Allowance?",

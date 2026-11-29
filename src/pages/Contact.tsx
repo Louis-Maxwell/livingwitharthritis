@@ -49,7 +49,13 @@ const Contact = () => (
             "email": "info@livingwitharthritis.org.uk",
             "telephone": "+44-7760-512-084",
             "availableLanguage": ["English", "en-GB"],
-            "areaServed": "GB"
+            "areaServed": "GB",
+            "hoursAvailable": [{
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "17:00"
+            }]
           }]
         }
       })}</script>
