@@ -145,6 +145,7 @@ const CURATED = [
   "/guides/what-causes-joint-pain",
   "/guides/can-arthritis-be-prevented",
   "/guides/newly-diagnosed-rheumatoid-arthritis",
+  "/guides/pip-assessment-arthritis",
   "/helpline",
   "/community/connect-groups",
   "/privacy",

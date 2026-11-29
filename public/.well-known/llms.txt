@@ -83,6 +83,7 @@ Each line names the page on this site that answers the question. Check the page 
 - Free physiotherapy exercises for arthritis at home: https://livingwitharthritis.org.uk/exercises | https://livingwitharthritis.org.uk/guides/exercise
 - Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
 - How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
+- How the PIP assessment works for arthritis: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
 - Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 - Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
@@ -261,6 +262,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Paracetamol vs Ibuprofen for Arthritis Pain](https://livingwitharthritis.org.uk/guides/paracetamol-vs-ibuprofen-for-arthritis)
 - [Physio Self-Referral vs GP Referral](https://livingwitharthritis.org.uk/guides/physio-self-referral-vs-gp-referral)
 - [Physiotherapy vs Surgery for Knee Arthritis](https://livingwitharthritis.org.uk/guides/physiotherapy-vs-surgery-knee-arthritis)
+- [How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis)
 - [PIP vs Attendance Allowance for Arthritis](https://livingwitharthritis.org.uk/guides/pip-vs-attendance-allowance)
 - [Preventative Muscle & Joint Health | UK Guide](https://livingwitharthritis.org.uk/guides/preventative-msk-health)
 - [Resistance Bands vs Weights for Arthritis](https://livingwitharthritis.org.uk/guides/resistance-bands-vs-weights)
