@@ -100,8 +100,9 @@ describe("GSC Champions 49–52 (29 Sep): about + newly-diagnosed + Access to Wo
   });
 
   it("Newly diagnosed has review 2026-09-29, cluster nav, NHS/NICE cites, dense customer-job links", () => {
-    expect(newly).toContain(`EducationalDisclaimerBox lastReviewed="${REVIEW}"`);
-    expect(newly).toContain(`lastReviewed: "${REVIEW}"`);
+    // Re-reviewed by Louis Maxwell on 29 Nov 2026 (four-week checklist and support table added).
+    expect(newly).toMatch(new RegExp(`EducationalDisclaimerBox lastReviewed="(${REVIEW}|2026-11-29)"`));
+    expect(newly).toMatch(new RegExp(`lastReviewed: "(${REVIEW}|2026-11-29)"`));
     expect(newly).toContain('<TopicClusterNav path="/guides/newly-diagnosed" />');
     expect(
       [...newly.matchAll(/https?:\/\/[^\s"'<>]+/gi)].some((match) =>

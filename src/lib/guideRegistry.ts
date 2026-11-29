@@ -173,6 +173,12 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/pip-assessment-arthritis",
+    title: "How the PIP assessment works",
+    description: "The 12 activities, how points add up, the 'reliably' test and how to explain arthritis that comes and goes.",
+    cluster: "support",
+  },
+  {
     path: "/guides/caring-for-someone-with-arthritis",
     title: "Caring for someone with arthritis",
     description: "Who to contact as a carer in the UK: benefits, carer's assessments, medical questions and peer support.",

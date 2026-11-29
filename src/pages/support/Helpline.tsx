@@ -37,7 +37,7 @@ export default function Helpline() {
       <h2>What we can help with</h2>
       <ul>
         <li>Understanding what your diagnosis means, in plain English. Our <Link to="/guides/newly-diagnosed">newly diagnosed guide</Link> is a good place to start.</li>
-        <li>Your benefits options, such as Personal Independence Payment (PIP), and what evidence helps. See our <Link to="/guides/benefits-pip">PIP guide</Link> and the free <Link to="/resources/pip-evidence-diary">PIP evidence diary</Link>.</li>
+        <li>Your benefits options, such as Personal Independence Payment (PIP), and what evidence helps. See our <Link to="/guides/benefits-pip">PIP guide</Link>, <Link to="/guides/pip-assessment-arthritis">how the PIP assessment works</Link> and the free <Link to="/resources/pip-evidence-diary">PIP evidence diary</Link>.</li>
         <li>Finding the right guide on this website, such as <Link to="/guides/exercise">home exercises</Link> or the <Link to="/resources/flare-action-plan">flare action plan</Link>.</li>
         <li>Peer support: ask about our <Link to="/community/connect-groups">Connect Groups</Link>.</li>
         <li>Caring for someone with arthritis: our guide on <Link to="/guides/caring-for-someone-with-arthritis">who to contact as a carer</Link> covers benefits, carer&apos;s assessments and support.</li>

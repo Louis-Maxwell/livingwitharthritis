@@ -24,6 +24,57 @@ import RecommendedNextStep from "@/components/RecommendedNextStep";
 import { NEWLY_DIAGNOSED_SUPPORT_FAQ } from "@/data/answerGuides";
 
 const BASE = "https://livingwitharthritis.org.uk";
+
+const linkCls = "text-primary underline underline-offset-2";
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+
+/** Who to contact in the first weeks. Numbers and hours checked on each organisation's own site, 29 Nov 2026. */
+const FIRST_WEEKS_SUPPORT: { need: string; who: React.ReactNode }[] = [
+  { need: "Questions about your diagnosis or treatment plan", who: <>Your GP, or your rheumatology team if you have been referred.</> },
+  { need: "Questions about medicines", who: <>Your pharmacist or GP. A pharmacist can check what is safe with your other medicines.</> },
+  { need: "Physiotherapy", who: <>In many areas you can refer yourself to NHS musculoskeletal (MSK) services. See our guide to <Link to="/guides/physio-self-referral-vs-gp-referral" className={linkCls}>physio self-referral</Link>.</> },
+  { need: "Urgent advice", who: <>NHS 111. Call 999 in an emergency.</> },
+  { need: "Talking it through, benefits and finding information", who: <>Our <Link to="/helpline" className={linkCls}>helpline</Link> on 07760 512 084, Monday to Friday, 9am to 5pm.</> },
+  { need: "Arthritis information from another charity", who: <><a href="https://www.arthritis-uk.org/get-help/" {...ext} className={linkCls}>Arthritis UK</a> on 0800 5200 520, Monday to Friday, 9am to 6pm.</> },
+  { need: "Rheumatoid arthritis", who: <><a href="https://nras.org.uk/get-support/" {...ext} className={linkCls}>NRAS</a> on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm.</> },
+  { need: "Meeting others with arthritis", who: <>Our <Link to="/community/connect-groups" className={linkCls}>Connect Groups</Link>, run by a physiotherapist.</> },
+  { need: "Money and benefits", who: <>Our <Link to="/guides/benefits-pip" className={linkCls}>PIP guide</Link>, or <a href="https://www.citizensadvice.org.uk/benefits/" {...ext} className={linkCls}>Citizens Advice</a> for free advice.</> },
+];
+
+const FOUR_WEEK_CHECKLIST: { week: string; items: string[] }[] = [
+  {
+    week: "Week 1: understand your diagnosis",
+    items: [
+      "Write down the type of arthritis you have been told you have, and any tests still to come.",
+      "Ask your GP or care team for written information or the NHS page for your condition.",
+      "Make a list of your medicines and ask your pharmacist about anything you are unsure of.",
+    ],
+  },
+  {
+    week: "Week 2: start tracking",
+    items: [
+      "Keep a short daily note of pain, stiffness, sleep and what you could and could not do.",
+      "Note how long morning stiffness lasts.",
+      "Write down questions for your next appointment.",
+    ],
+  },
+  {
+    week: "Week 3: gentle movement and support",
+    items: [
+      "Try a little gentle movement most days, at a level that feels manageable, and build up slowly.",
+      "Check whether you can refer yourself to NHS physiotherapy in your area.",
+      "Tell someone you trust how you are feeling, or call a helpline.",
+    ],
+  },
+  {
+    week: "Week 4: plan ahead",
+    items: [
+      "Agree with your care team what to do if your symptoms flare, and write it down.",
+      "If daily tasks or work are harder, read about PIP and Access to Work.",
+      "Book any follow-up appointments and take your notes and questions with you.",
+    ],
+  },
+];
 const SLUG = "guides/newly-diagnosed";
 
 interface Section {
@@ -184,7 +235,7 @@ export default function NewlyDiagnosed() {
           name: "Louis Maxwell",
           jobTitle: "HCPC-registered First Contact Practitioner (PH128483)",
         },
-        lastReviewed: "2026-09-29",
+        lastReviewed: "2026-11-29",
         reviewedBy: { ...LOUIS_MAXWELL_REF },
       },
       // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
@@ -331,14 +382,15 @@ export default function NewlyDiagnosed() {
             className="border-l-4 border-primary bg-accent/40 p-5 md:p-6 rounded-r-lg mb-6"
           >
             <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
-              In one paragraph
+              Quick answer
             </p>
             <p className="text-base md:text-lg text-foreground leading-relaxed">
               After an arthritis diagnosis, the first 4–6 weeks are about
               gathering information, preparing for your specialist appointment,
               starting any prescribed treatment, and making one or two small
-              lifestyle changes (movement, diet, sleep). Most people with
-              modern treatment stay independent and active for life.
+              lifestyle changes (movement, diet, sleep). You do not have to do
+              it alone: your GP, pharmacist and free helplines can help, and
+              the four-week checklist below breaks it into small steps.
             </p>
           </aside>
 
@@ -536,6 +588,52 @@ export default function NewlyDiagnosed() {
             </p>
           </section>
 
+          <section id="first-weeks-support" aria-labelledby="first-weeks-support-heading" className="my-12 scroll-mt-20">
+            <h2 id="first-weeks-support-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              Support in the first weeks: who to contact
+            </h2>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm md:text-base border-collapse">
+                <thead>
+                  <tr className="border-b border-border text-left">
+                    <th scope="col" className="py-2 pr-4">What you need</th>
+                    <th scope="col" className="py-2">Who to contact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {FIRST_WEEKS_SUPPORT.map((row) => (
+                    <tr key={row.need} className="border-b border-border/50 align-top">
+                      <th scope="row" className="py-2 pr-4 font-semibold text-left">{row.need}</th>
+                      <td className="py-2">{row.who}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-muted-foreground mt-3">
+              Phone numbers and hours were read on each organisation&apos;s own website on 29 November 2026. Hours can change, so check before you call.
+            </p>
+          </section>
+
+          <section id="four-week-checklist" aria-labelledby="four-week-checklist-heading" className="my-12 scroll-mt-20">
+            <h2 id="four-week-checklist-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              Your first four weeks: a simple checklist
+            </h2>
+            <p className="text-base text-muted-foreground leading-relaxed mb-6">
+              There is no set timetable, and your own care team&apos;s plan comes first. This is a practical way to spread the first steps out so nothing gets missed.
+            </p>
+            <ol className="grid gap-4 md:grid-cols-2 list-none p-0">
+              {FOUR_WEEK_CHECKLIST.map((w) => (
+                <li key={w.week} className="rounded-xl border border-border bg-card p-5">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-primary mb-3">{w.week}</h3>
+                  <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-foreground">
+                    {w.items.map((item) => <li key={item}>{item}</li>)}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+          </section>
+
           <RecommendedNextStep path="/guides/newly-diagnosed" placement="mid" />
           {/* FAQ */}
           <section
@@ -554,7 +652,7 @@ export default function NewlyDiagnosed() {
             />
           </section>
 
-          <EducationalDisclaimerBox lastReviewed="2026-09-29" />
+          <EducationalDisclaimerBox lastReviewed="2026-11-29" />
           <TopicClusterNav path="/guides/newly-diagnosed" />
 
           {/* Related */}
