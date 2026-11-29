@@ -144,5 +144,5 @@ export const ANSWER_GUIDES = [JOINT_PAIN_CAUSES_PAGE, PREVENT_ARTHRITIS_PAGE, NE
 /** Added to /guides/newly-diagnosed: the "what support is available" prompt. */
 export const NEWLY_DIAGNOSED_SUPPORT_FAQ = {
   question: "What support is available when you are newly diagnosed with arthritis?",
-  answer: "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (weekdays, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650.",
+  answer: "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 9am to 5pm, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650.",
 };

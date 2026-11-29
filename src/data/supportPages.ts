@@ -6,13 +6,15 @@
  * src/lib/__tests__/support-pages.test.ts) the static crawler head, so the
  * schema can never say something the page does not.
  *
- * Fact rules: our phone number, "weekdays", free, confidential and "no
- * medical advice" are existing service statements on this site. Other
- * organisations' numbers and hours were read from their own sites or from
- * NHS / GOV.UK pages on 28 November 2026. Do not add opening hours, group
- * names, places or staff credentials until they are confirmed.
+ * Fact rules: our phone number, free, confidential and "no medical advice"
+ * are existing service statements on this site. Helpline hours (Monday to
+ * Friday, 9am to 5pm) and Connect Groups' size (up to 30 people) and
+ * physiotherapist facilitation were confirmed by Louis Maxwell on
+ * 29 November 2026. Other organisations' numbers and hours were read from
+ * their own sites on 29 November 2026. Do not add group format, frequency,
+ * places or names until they are confirmed.
  */
-import { CONTACT_EMAILS, CONTACT_PHONE } from "@/config/contact";
+import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT } from "@/config/contact";
 
 export interface SupportFaq {
   question: string;
@@ -33,15 +35,23 @@ const UPDATED = "2026-11-28";
 
 export const HELPLINE_PAGE: SupportPageCopy = {
   path: "/helpline",
-  title: `Arthritis Helpline: Call ${CONTACT_PHONE} on Weekdays`,
+  title: `Arthritis Helpline: Call ${CONTACT_PHONE}, Mon–Fri 9am–5pm`,
   h1: "Arthritis helpline",
-  description: `UK arthritis helpline from registered charity 1218461: call ${CONTACT_PHONE} on weekdays for free, confidential advice about your diagnosis and benefits, such as PIP.`,
-  answer: `Call ${CONTACT_PHONE} on weekdays to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.`,
-  updatedAt: UPDATED,
+  description: `UK arthritis helpline from charity 1218461: call ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}, for free, confidential advice on your diagnosis and benefits.`,
+  answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}, to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.`,
+  updatedAt: "2026-11-29",
   faqs: [
     {
       question: "How do I contact the helpline?",
-      answer: `Call ${CONTACT_PHONE} on weekdays. If you would rather write, email ${CONTACT_EMAILS.info}.`,
+      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}. If you would rather write, email ${CONTACT_EMAILS.info}.`,
+    },
+    {
+      question: "What are the helpline opening hours?",
+      answer: `${HELPLINE_HOURS}.`,
+    },
+    {
+      question: "Who can call the helpline?",
+      answer: "Anyone in the UK living with arthritis or joint pain, whether you are newly diagnosed, waiting for a diagnosis or have lived with it for years. Family members, friends and carers can call too. You do not need a referral.",
     },
     {
       question: "What can the helpline help with?",
@@ -61,7 +71,7 @@ export const HELPLINE_PAGE: SupportPageCopy = {
     },
     {
       question: "Which other UK charities run arthritis helplines?",
-      answer: "Arthritis UK runs a free helpline on 0800 5200 520, and NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650. Check their opening hours on their own websites.",
+      answer: "Arthritis UK runs a free helpline on 0800 5200 520, Monday to Friday, 9am to 6pm. NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call.",
     },
   ],
 };
@@ -70,10 +80,18 @@ export const CONNECT_GROUPS_PAGE: SupportPageCopy = {
   path: "/community/connect-groups",
   title: "Arthritis Peer Support Groups: Connect Groups and UK Options",
   h1: "Arthritis peer support groups",
-  description: "Ask about Connect Groups, free peer support from Living With Arthritis (charity 1218461), online or in person, and find other UK arthritis peer support.",
-  answer: "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
-  updatedAt: UPDATED,
+  description: "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
+  answer: "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
+  updatedAt: "2026-11-29",
   faqs: [
+    {
+      question: "Who runs Connect Groups?",
+      answer: "Each Connect Group is run by a physiotherapist. Groups are still peer support: members share experience with each other, and nobody gets an individual medical assessment or treatment plan in a group.",
+    },
+    {
+      question: "How big are the groups?",
+      answer: "Each group has up to 30 people.",
+    },
     {
       question: "Are Connect Groups free?",
       answer: "Yes. Connect Groups are free to join. Donations are welcome but never required.",
@@ -88,7 +106,7 @@ export const CONNECT_GROUPS_PAGE: SupportPageCopy = {
     },
     {
       question: "Is medical advice given in groups?",
-      answer: "No. Medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed.",
+      answer: "No individual medical advice is given in groups, and medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed.",
     },
     {
       question: "What happened to the buddy programme?",
@@ -111,7 +129,7 @@ export const CARERS_PAGE: SupportPageCopy = {
   faqs: [
     {
       question: "Who can I contact for practical support when caring for someone with arthritis?",
-      answer: "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (weekdays) offers advice about diagnosis and benefits.",
+      answer: "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits.",
     },
     {
       question: "Can I claim Carer's Allowance?",
