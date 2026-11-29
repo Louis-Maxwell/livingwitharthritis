@@ -100,7 +100,32 @@
     "aquatic-therapy-arthritis-guide",
     "supporting-a-partner-with-arthritis-strategies",
     "should-you-tell-your-employer-about-your-arthritis",
-    "your-workplace-rights-with-arthritis-the-equality-act-2010"
+    "your-workplace-rights-with-arthritis-the-equality-act-2010",
+    "expert-brief-frozen-shoulder-vs-ra",
+    "arthritis-red-flag-symptoms",
+    "strength-training-arthritis-beginners",
+    "best-low-impact-exercises",
+    "desk-setup-arthritis-uk-workers",
+    "emergency-arthritis-flare-checklist",
+    "parenting-with-arthritis-hacks-for-babies-and-toddlers",
+    "knee-arthritis-exercises-uk",
+    "assistive-devices-arthritis-uk",
+    "sarcopenia-muscle-loss-how-to-combat",
+    "arthritis-pain-management-day-by-day",
+    "gentle-exercises-for-arthritis",
+    "shingles-vaccine-arthritis-frailty-uk",
+    "meal-delivery-arthritis-frailty-uk",
+    "care-home-life-arthritis-pain-frailty-uk",
+    "arthritis-exercises-uk-clinical",
+    "private-treatment-costs-uk-arthritis",
+    "lower-back-stiffness-worse-after-sitting",
+    "exercise-for-energy-arthritis-fatigue",
+    "expert-qa-why-did-my-arthritis-come-back",
+    "exercise-for-hip-arthritis",
+    "grants-for-adapting-your-home-with-arthritis",
+    "circadian-rhythm-arthritis-inflammation",
+    "arthritis-fatigue-recovery-guide",
+    "support-friend-diagnosed-lupus"
   ],
   "flagged_below_5_citations": [],
   "image_sources": {
@@ -135,6 +160,11 @@
     "unattributed_covers_replaced_in_batch_4": {
       "talking-to-your-partner-about-arthritis": "Unattributed kitchen-conversation photograph replaced with a branded title card.",
       "supporting-a-partner-with-arthritis-strategies": "Unattributed jar-opening photograph replaced with a branded title card."
+    },
+    "unsafe_or_unattributed_covers_replaced_in_batch_5": {
+      "arthritis-red-flag-symptoms": "West Midlands Ambulance Service branded ambulance behind barbed wire replaced with a branded title card.",
+      "parenting-with-arthritis-hacks-for-babies-and-toddlers": "Off-topic party photograph replaced with a branded title card.",
+      "exercise-for-energy-arthritis-fatigue": "Unattributed chair-exercise photograph replaced with a branded title card."
     }
   },
   "batches": [
@@ -273,9 +303,9 @@
     {
       "id": 5,
       "name": "gsc-remaining-2",
-      "status": "in_progress",
-      "notes": "GSC-ranked remaining batch 2 (user batch 4): 16 P2 and 9 P3 guides (139 clicks / 13,760 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (BDA, Frontiers HTML, HCPC, Living Made Easy, Healthwatch, NRAS) were removed from citation arrays; the 2025 diet systematic review is cited via doi.org. Unsourced claims were aligned with official wording, including a 5% weight-loss promise, 'strong evidence' diet-as-treatment language, yoga percentage claims, a modest alcohol–RA risk benefit, methotrexate alcohol advice, Blue Badge automatic eligibility (point scores, not simply enhanced mobility), aquatic 15–20 minute schedules, and Equality Act / disclosure wording. Direct answers are 40–60 words. Two unattributed partner photographs were replaced with branded title cards.",
-      "pr": null,
+      "status": "merged",
+      "notes": "GSC-ranked remaining batch 2 (user batch 4): 16 P2 and 9 P3 guides (139 clicks / 13,760 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (BDA, Frontiers HTML, HCPC, Living Made Easy, Healthwatch, NRAS) were removed from citation arrays; the 2025 diet systematic review is cited via doi.org. Unsourced claims were aligned with official wording, including a 5% weight-loss promise, 'strong evidence' diet-as-treatment language, yoga percentage claims, a modest alcohol–RA risk benefit, methotrexate alcohol advice, Blue Badge automatic eligibility (point scores, not simply enhanced mobility), aquatic 15–20 minute schedules, and Equality Act / disclosure wording. Direct answers are 40–60 words. Two unattributed partner photographs were replaced with branded title cards. Merged as PR 694.",
+      "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/694",
       "guides": [
         "anti-inflammatory-diet",
         "joint-protection-easier-everyday-tasks",
@@ -303,14 +333,12 @@
         "should-you-tell-your-employer-about-your-arthritis",
         "your-workplace-rights-with-arthritis-the-equality-act-2010"
       ]
-    }
-  ],
-  "remaining_batches": [
+    },
     {
       "id": 6,
       "name": "gsc-remaining-3",
-      "status": "planned",
-      "count": 25,
+      "status": "in_progress",
+      "pr": null,
       "guides": [
         "expert-brief-frozen-shoulder-vs-ra",
         "arthritis-red-flag-symptoms",
@@ -338,13 +366,10 @@
         "arthritis-fatigue-recovery-guide",
         "support-friend-diagnosed-lupus"
       ],
-      "priorities": {
-        "P2": 18,
-        "P3": 7
-      },
-      "gsc_clicks_sum": 70,
-      "gsc_impressions_sum": 4984
-    },
+      "notes": "GSC-ranked remaining batch 3 (user batch 5): 18 P2 and 7 P3 guides (70 clicks / 4,984 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (British Red Cross, GOV.WALES, CQC, Circle Health Group, Nuffield Health, BMA) were removed from citation arrays; the CQC care-home finder link was kept in body text only. Unsourced claims were aligned with official wording, including private self-pay price lists, a 25–50% knee-pain reduction and cartilage-nourishment claim, sarcopenia 'reversal', circadian meal- and light-timing flare claims, a frozen-shoulder off-topic direct answer, lower-back disc and hip-flexor mechanisms, desk setups that 'prevent flares', and an unverified Lupus UK helpline number in the direct answer. Direct answers are 40–60 words. Three covers (a West Midlands Ambulance Service branded ambulance behind barbed wire; an off-topic party photograph; an unattributed exercise-for-energy photograph) were replaced with branded title cards."
+    }
+  ],
+  "remaining_batches": [
     {
       "id": 7,
       "name": "gsc-remaining-4",
