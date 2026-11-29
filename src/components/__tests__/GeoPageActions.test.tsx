@@ -87,6 +87,8 @@ describe("GeoPageActions", () => {
   });
 
   const submit = async (email: string) => {
+    const consent = screen.getByTestId("resource-download-card").querySelector('input[type="checkbox"]') as HTMLInputElement;
+    if (!consent.checked) fireEvent.click(consent);
     fireEvent.change(screen.getByTestId("resource-download-card").querySelector('input[type="email"]')!, {
       target: { value: email },
     });
