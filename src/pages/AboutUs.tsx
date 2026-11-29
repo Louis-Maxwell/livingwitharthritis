@@ -85,14 +85,8 @@ const ABOUT_FAQS = [
       "Living With Arthritis is a Charitable Incorporated Organisation and a registered charity in England and Wales (no. 1218461), registered on 15 June 2026. We publish free UK guidance for people living with arthritis, with clinical-review status shown on each page.",
   },
   {
-    question: "Are you Arthritis UK (formerly Versus Arthritis)?",
-    answer:
-      "No. Living With Arthritis is an independent UK charity (registered charity 1218461). We are not Arthritis UK (formerly Versus Arthritis), and not the US Arthritis Foundation. We sometimes link to those organisations as external resources, but our guidance is our own and should not be attributed to them.",
-  },
-  {
-    question: "Is Living With Arthritis the same as Arthritis UK?",
-    answer:
-      "No. We are a separate, independent charity. We are not Arthritis UK (formerly Versus Arthritis) and we are not the US Arthritis Foundation. Our content should not be attributed to those organisations.",
+    question: "Is Living With Arthritis independent?",
+    answer: "Yes. Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), not part of another arthritis organisation. Our guidance is our own educational information.",
   },
   {
     question: "Who reviews your medical content?",
@@ -258,7 +252,7 @@ const AboutUs = () => {
             </div>
           }
           title={<>About Living With Arthritis</>}
-          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered First Contact Practitioner, reviews our clinical content. We are still young, independent of Arthritis UK, and building this with you."
+          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered First Contact Practitioner, reviews our clinical content. We are an independent charity, building this with you."
         >
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {impactStats.map((stat) => (
@@ -323,7 +317,7 @@ const AboutUs = () => {
               public name of <strong>{CHARITY.legalName}</strong>, a {CHARITY.type}{" "}
               registered in {CHARITY.jurisdiction}. We publish free UK guidance on exercise,
               diet, pain self-management and UK benefits for people
-              living with arthritis. We are an independent charity, not affiliated with Arthritis UK.
+              living with arthritis. We are an independent charity, not part of any other arthritis organisation.
             </p>
             <dl className="mt-4 grid gap-2 text-sm text-foreground/90">
               <div className="flex flex-wrap gap-x-2">
@@ -392,8 +386,7 @@ const AboutUs = () => {
               ))}
             </ul>
             <p className="text-sm text-muted-foreground leading-relaxed mt-3">
-              We are independent of Arthritis UK (formerly Versus Arthritis) and of the US Arthritis
-              Foundation. Our guidance is educational and does not replace advice from your GP,
+              We are an independent charity, not part of any other arthritis organisation. Our guidance is educational and does not replace advice from your GP,
               pharmacist or rheumatology team.
             </p>
           </div>
@@ -687,7 +680,7 @@ const AboutUs = () => {
               Free arthritis resources from Living With Arthritis
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Registered charity 1218461 — independent of Arthritis UK (formerly Versus Arthritis).
+              Registered charity 1218461.
               Every guide and tool below is free; each page shows whether clinical review is complete.
             </p>
             <Link
