@@ -523,6 +523,7 @@ function withRouteOgImage(route, data) {
 
 function headDataForRaw(route, override) {
   if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
+  if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (data && TECHNICAL_PAGES[route]) {
     const technical = TECHNICAL_PAGES[route];
@@ -1188,4 +1189,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-      }
+}
