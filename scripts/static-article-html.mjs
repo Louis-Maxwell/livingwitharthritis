@@ -1,3 +1,4 @@
+import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIdentity.mjs';
 // Shared helpers for baking unique article HTML into the first response
 // so non-JS crawlers (and Google's first pass) do not see an empty SPA
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
@@ -165,6 +166,7 @@ export function labelArticleSections(html) {
 }
 
 export function buildStaticArticleInner(data) {
+  data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: neutralIdentityText(data?.bodyHtml) };
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
   let bodyHtml = labelArticleSections(composeArticleBody(data));
@@ -350,7 +352,7 @@ export function htmlHasFullArticle(html, data) {
 
 export function embedArticleJson(html, article) {
   if (!article?.slug || !article?.content) return html;
-  const payload = JSON.stringify(article).replace(/</g, "\\u003c");
+  const payload = JSON.stringify(neutralBlogIdentity(article)).replace(/</g, "\\u003c");
   const tag = `<script type="application/json" id="static-article-data">${payload}</script>`;
   if (html.includes('id="static-article-data"')) {
     return html.replace(
