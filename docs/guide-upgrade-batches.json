@@ -50,12 +50,37 @@
     "how-arthritis-is-diagnosed-tests-scans-results",
     "pmr-frailty-morning-stiffness-uk",
     "ra-monitoring-older-frail-adults-uk",
-    "knee-osteoarthritis-frailty-staying-steady-home-uk"
+    "knee-osteoarthritis-frailty-staying-steady-home-uk",
+    "turmeric-and-methotrexate-interaction",
+    "rheumatology-appointment-what-to-expect-uk",
+    "anti-inflammatory-smoothie-recipes",
+    "pip-osteoarthritis-both-knees",
+    "rheumatology-waiting-times-uk",
+    "paracetamol-for-arthritis-pain-what-the-evidence-says",
+    "swimming-for-arthritis",
+    "tens-machines-arthritis-uk",
+    "glucosamine-vs-collagen",
+    "ginger-vs-turmeric-for-arthritis",
+    "medication-supplement-interactions-arthritis",
+    "anti-inflammatory-diet-rheumatoid-arthritis",
+    "mediterranean-diet-arthritis-14-day-plan",
+    "arthritis-in-older-adults",
+    "driving-with-arthritis-uk",
+    "fibromyalgia-flare-ups-without-medication",
+    "access-to-work-scheme-arthritis-guide",
+    "motability-scheme-arthritis-uk",
+    "manage-arthritis-pain-flare-ups-night",
+    "anxiety-and-arthritis-management",
+    "nhs-access-to-biologics-how-the-approval-pathway-works",
+    "chair-yoga-elderly-arthritis-stiffness",
+    "university-with-arthritis-disability-support-and-dsa",
+    "best-supplements-joint-pain",
+    "arthritis-and-mental-health-uk"
   ],
   "flagged_below_5_citations": [],
   "image_sources": {
-    "branded_title_cards_existing": 423,
-    "photographic_or_custom_covers": 110,
+    "branded_title_cards_existing": 425,
+    "photographic_or_custom_covers": 108,
     "denylisted_mid_article_images_removed_in_foundations": 78,
     "denylisted_covers_replaced_in_foundations": [
       "adult-children-as-caregivers-arthritis",
@@ -77,7 +102,11 @@
       "end_date": "2026-11-26",
       "data_state": "final",
       "method": "Rows aggregated by canonical path (sum of clicks and impressions). This batch: remaining P0, then remaining P1 by clicks then impressions. Leftover published guides were then re-batched by the same GSC rank, any priority."
-    }
+    },
+    "denylisted_covers_replaced_in_batch_3": [
+      "access-to-work-scheme-arthritis-guide",
+      "anxiety-and-arthritis-management"
+    ]
   },
   "batches": [
     {
@@ -143,7 +172,7 @@
     {
       "id": 3,
       "name": "gsc-reranked-p0-p1",
-      "status": "in_progress",
+      "status": "merged",
       "guides": [
         "hip-oa-frailty-getting-into-car-uk",
         "falls-response-service-arthritis-uk",
@@ -173,14 +202,11 @@
       ],
       "notes": "Next 25 blog guides after batch 1 and the standalone P0 pages. Remaining 2 P0 guides first, then 23 P1 guides ranked by aggregated Google Search Console clicks and impressions for 31 August–26 November 2026 (property https://livingwitharthritis.org.uk/). Citations verified against fetched official pages; gout cherry-percentage and NSAID wording corrected to match NHS/NICE; nidirect.gov.uk added as an allowed nation-site host; three unsafe covers replaced with branded title cards (hand X-ray; needle close-up; sports-brand logo).",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/686"
-    }
-  ],
-  "remaining_batches": [
+    },
     {
       "id": 4,
       "name": "gsc-remaining-1",
-      "status": "planned",
-      "count": 25,
+      "status": "in_progress",
       "guides": [
         "turmeric-and-methotrexate-interaction",
         "rheumatology-appointment-what-to-expect-uk",
@@ -208,13 +234,15 @@
         "best-supplements-joint-pain",
         "arthritis-and-mental-health-uk"
       ],
+      "notes": "GSC-ranked remaining batch 1 (user batch 3): 25 P2/P3 guides upgraded with 5–8+ verified official citations, takeaways and at least three FAQs. Disallowed citation hosts (TGA, NCCIH, Citizens Advice, Age UK, Liver UK, Motability, Driving Mobility, nhs24.scot, crisis-line sites) replaced with NHS, NICE, GOV.UK, NHS Inform and Cochrane pages fetched in this run. Unsourced waiting-time ranges, biologics trial claims, fibromyalgia fixed durations and ginger/turmeric NCCIH wording were aligned with official sources. Direct answers trimmed to 40–60 words. Two covers (Access to Work treadmill with a brand logo; distressed-patient anxiety photo) replaced with branded title cards. Crisis helpline links kept in the mental-health article body.",
+      "pr": null,
       "priorities": {
         "P2": 16,
         "P3": 9
-      },
-      "gsc_clicks_sum": 505,
-      "gsc_impressions_sum": 44520
-    },
+      }
+    }
+  ],
+  "remaining_batches": [
     {
       "id": 5,
       "name": "gsc-remaining-2",

@@ -50,14 +50,14 @@
       "publisher": "GOV.UK"
     },
     {
-      "label": "Blood Cancer UK: Eating safely with neutropenia",
-      "url": "https://bloodcancer.org.uk/understanding-blood-cancer/treatment/infection-neutropenia-sepsis/neutropenia/eating-safely-neutropenia/",
-      "publisher": "Blood Cancer UK"
+      "publisher": "GOV.UK",
+      "label": "UK Committee on Toxicity: turmeric and curcumin supplements",
+      "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary"
     },
     {
-      "label": "NCCIH: Turmeric safety",
-      "url": "https://www.nccih.nih.gov/health/turmeric",
-      "publisher": "NCCIH"
+      "publisher": "NHS",
+      "label": "NHS: herbal medicines and complementary therapies",
+      "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
     }
   ],
   "key_takeaways": [
