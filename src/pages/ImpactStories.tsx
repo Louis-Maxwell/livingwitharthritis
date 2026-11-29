@@ -36,7 +36,7 @@ const situations = [
 
 const impactNotes = [
   { value: "Free", label: "Guides you can read without a paywall", icon: BookOpen },
-  { value: "UK", label: "National charity, independent of Arthritis UK", icon: Shield },
+  { value: "UK", label: "Independent registered charity", icon: Shield },
   { value: "2026", label: "Registered on 15 June (charity 1218461)", icon: Heart },
 ];
 
