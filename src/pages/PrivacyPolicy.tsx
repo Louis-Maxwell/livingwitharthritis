@@ -14,9 +14,9 @@ const PrivacyPolicy = () => (
   <>
     <Helmet>
       <title>Privacy Policy | {CHARITY.shortName}</title>
-      <meta name="description" content="How the Living With Arthritis website handles enquiries, newsletter requests, local help chat, cookies and donations." />
+      <meta name="description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta property="og:title" content={`Privacy Policy | ${CHARITY.shortName}`} />
-      <meta property="og:description" content="How the Living With Arthritis website handles enquiries, newsletter requests, local help chat, cookies and donations." />
+      <meta property="og:description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={`${CHARITY.siteUrl}/privacy`} />
       <meta property="og:locale" content="en_GB" />
@@ -32,7 +32,7 @@ const PrivacyPolicy = () => (
       })}</script>
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={`Privacy Policy – UK GDPR Data Protection | ${CHARITY.shortName}`} />
-      <meta name="twitter:description" content="How the Living With Arthritis website handles enquiries, newsletter requests, local help chat, cookies and donations." />
+      <meta name="twitter:description" content="Read how the Living With Arthritis website handles enquiries, newsletter requests, local help chat, optional cookies and GoFundMe donations." />
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
         <meta property="og:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
         <meta property="og:image:width" content="1200" />
@@ -51,7 +51,7 @@ const PrivacyPolicy = () => (
           </Badge>
         }
         title="Privacy Policy"
-        subtitle="How we collect, use and protect your personal data in accordance with UK GDPR."
+        subtitle="How this website handles enquiries, newsletter requests, local help chat and optional cookies."
       />
       <main id="main-content" className="w-full px-6 md:px-10 lg:px-20 py-10 md:py-16 max-w-5xl mx-auto">
         <div className="prose prose-lg max-w-none space-y-8 text-foreground/80 leading-relaxed">
@@ -64,7 +64,7 @@ const PrivacyPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">2. Information We Collect</h2>
             <p>We may collect the following types of personal information:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li><strong>Contact details:</strong> Your name, email address and phone number when you choose to contact us. Most forms open a draft in your email app, which you must send yourself. Newsletter requests instead send your email address, opt-in statement and source to FormSubmit.co for delivery to the charity inbox, with an email-draft fallback.</li>
+              <li><strong>Contact details:</strong> Your name, email address and phone number when you choose to contact us. Most forms open a draft in your email app, which you must send yourself. Newsletter requests instead send your email address, opt-in statement and source to FormSubmit.co for delivery to our inbox, with an email-draft fallback.</li>
               <li><strong>Health-related information:</strong> Information you choose to enter in self-help tools or the help chat is processed locally in your browser. Chat messages and optional profile details are held in session storage for that tab, not a website account or server history. Use New chat or Clear to remove chat messages; avoid names, contact details and identifiable health information.</li>
               <li><strong>Usage data:</strong> Information about how you navigate our website, including pages visited, time spent and device information, collected through cookies and similar technologies.</li>
               <li><strong>Donation data:</strong> Donation buttons link to our external GoFundMe campaign. GoFundMe handles the donation and payment details under its own privacy terms. This website does not take card payments.</li>
@@ -99,7 +99,7 @@ const PrivacyPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">5. Sharing Your Information</h2>
             <p>We do not sell your personal information to third parties. We may share data with:</p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
-              <li>Service providers who help us deliver our website and services (e.g. hosting, payment processing, email delivery), under strict data protection agreements.</li>
+              <li>Service providers involved in the choices you make on this website, including hosting, FormSubmit email delivery, optional analytics and external GoFundMe donations. Each provider also has its own privacy terms.</li>
               <li>Regulatory or law enforcement bodies where required by law.</li>
               <li>HMRC for Gift Aid processing only once Gift Aid registration is live and a valid declaration exists.</li>
             </ul>
@@ -145,7 +145,7 @@ const PrivacyPolicy = () => (
               As of 29 November 2026 this website is a static educational site with no member accounts or website database. Many forms
               hand off to email (mailto) rather than posting personal data to our servers. Analytics
               (Google Analytics and Evarist) load only with cookie consent where required. Donation
-              payments are handled on GoFundMe, outside this website. The local help chat uses prepared answers, not a generative AI service, and cannot confirm charity policies or make commitments. This summary is not a substitute for solicitor-reviewed
+              payments are handled on GoFundMe, outside this website. The local help chat uses prepared answers, not a generative AI service, and cannot confirm organisational policies or make commitments. This summary is not a substitute for solicitor-reviewed
               privacy wording; trustees should commission a formal review as processing expands.
             </p>
           </section>
