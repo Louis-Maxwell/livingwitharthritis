@@ -181,7 +181,6 @@ const Header = () => {
         { label: "Advocacy", desc: "Share your story, shape research", icon: ShieldCheck, href: "/advocacy", action: () => navigate("/advocacy"), color: "text-primary bg-primary/10" },
         { label: "Corporate Giving", desc: "Partner with us as an organisation", icon: Globe, href: "/corporate-giving", action: () => navigate("/corporate-giving"), color: "text-primary bg-primary/10" },
         { label: "Corporate Partnerships", desc: "Formal partnership programme", icon: Globe, href: "/corporate-partnerships", action: () => navigate("/corporate-partnerships"), color: "text-primary bg-primary/10" },
-        { label: "Zakat Appeal", desc: "Give your Zakat to joint health", icon: Globe, href: "/zakat-appeal", action: () => navigate("/zakat-appeal"), color: "text-primary bg-primary/10" },
         { label: "Ways to Help", desc: "All the ways you can support us", icon: Heart, href: "/ways-to-help", action: () => navigate("/ways-to-help"), color: "text-primary bg-primary/10" },
       ],
     },
@@ -707,17 +706,6 @@ const Header = () => {
               >
                 <MessageCircle className="w-4 h-4 mr-2" />
                 Start a chat
-              </Button>
-              <Button
-                variant="outline"
-                className="w-full h-12 rounded-full text-xs font-semibold"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  navigate("/zakat-appeal");
-                }}
-              >
-                <Globe className="w-3.5 h-3.5 mr-2" />
-                Zakat Appeal
               </Button>
             </div>
           </div>

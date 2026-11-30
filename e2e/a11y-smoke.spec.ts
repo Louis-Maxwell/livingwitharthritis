@@ -15,7 +15,6 @@ const ROUTES = [
   "/blog/sex-and-intimacy-with-arthritis",
   "/contact",
   "/donate",
-  "/zakat-appeal",
   "/faq",
 ];
 

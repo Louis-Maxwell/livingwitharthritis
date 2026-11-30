@@ -130,7 +130,7 @@ const STATIC_EXCLUDE = new Set([
 const EXCLUDE_PREFIXES = ["/admin", "/debug", "/auth", "/dashboard", "/checkout", "/callback", "/.lovable"];
 
 function parseNavigateAliasPaths(): Set<string> {
-  // <Route path="/zakat" element={<Navigate to="/zakat-appeal" replace />} />
+  // <Route path="/zakat" element={<Navigate to="/donate" replace />} />
   // and similar aliases must never appear in the sitemap (canonical ≠ loc).
   const src = read("src/App.tsx");
   const aliases = new Set<string>();

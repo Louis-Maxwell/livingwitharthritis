@@ -138,7 +138,6 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Terms & Conditions", href: "/terms" },
   { label: "Trust & Credibility", href: "/trust" },
   { label: "Ways to Help", href: "/ways-to-help" },
-  { label: "Zakat Appeal", href: "/zakat-appeal" },
 
   // Conditions
   { label: "Ankylosing Spondylitis", href: "/conditions/ankylosing-spondylitis" },

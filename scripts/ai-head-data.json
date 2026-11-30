@@ -3,7 +3,7 @@
     "title": "Donate to Living With Arthritis | Gift Aid",
     "description": "Give to Living With Arthritis: your donation funds free arthritis exercises, diet guides and UK support. Gift Aid adds 25p for every £1 at no extra cost.",
     "question": "How do I donate to Living With Arthritis?",
-    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK. To give Zakat or Sadaqah, use the Palestine and Gaza rehabilitation appeal.",
+    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK.",
     "breadcrumb": "Donate",
     "about": "Charitable donations",
     "faqs": [
@@ -14,10 +14,6 @@
       {
         "q": "What is your charity number?",
         "a": "Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are independent of Arthritis UK."
-      },
-      {
-        "q": "Should I donate here or through the Zakat appeal?",
-        "a": "Use this page for a general donation that funds our free UK arthritis support. To give Zakat or Sadaqah, use the Palestine & Gaza rehabilitation appeal at https://livingwitharthritis.org.uk/zakat-appeal."
       }
     ]
   },

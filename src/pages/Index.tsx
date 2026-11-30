@@ -34,7 +34,6 @@ const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeA
 // competes with the hero for bandwidth or main-thread time on first load.
 const JointExerciseSection = lazyWithRetry(() => import("@/components/JointExerciseSection"));
 const HomeToolsBand = lazyWithRetry(() => import("@/components/landing/HomeToolsBand"));
-const HomeZakatLink = lazyWithRetry(() => import("@/components/landing/HomeZakatLink"));
 const ConditionPillBand = lazyWithRetry(() => import("@/components/landing/ConditionPillBand"));
 const LatestGrid = lazyWithRetry(() => import("@/components/landing/LatestGrid"));
 const ImpactProgressBand = lazyWithRetry(() => import("@/components/landing/ImpactProgressBand"));
@@ -105,10 +104,6 @@ function HomePage() {
             <FinalDonateBand />
           </ViewportSection>
 
-          {/* 08 — Deprioritised Zakat entry (small link only) */}
-          <Suspense fallback={null}>
-            <HomeZakatLink />
-          </Suspense>
         </main>
 
         <ViewportSection rootMargin="200px 0px" fallback={<div className="h-64" aria-hidden="true" />}>

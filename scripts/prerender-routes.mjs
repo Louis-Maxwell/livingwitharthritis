@@ -115,7 +115,6 @@ const CURATED = [
   "/health-tools",
   "/ways-to-help",
   "/donate",
-  "/zakat-appeal",
   "/corporate-giving",
   "/trust",
   "/community",

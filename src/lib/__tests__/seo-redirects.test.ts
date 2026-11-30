@@ -118,8 +118,9 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/faq/arthritis-and-cold-weather")).toBeNull();
   });
 
-  it("301s /zakat onto the appeal page", () => {
-    expect(resolveSeoRedirect("/zakat")).toBe("/zakat-appeal");
+  it("redirects both retired appeal URLs directly to donations", () => {
+    expect(resolveSeoRedirect("/zakat")).toBe("/donate");
+    expect(resolveSeoRedirect("/zakat-appeal")).toBe("/donate");
   });
 
   it("301s legacy alias paths onto their canonical English pages", () => {

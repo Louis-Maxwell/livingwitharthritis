@@ -33,10 +33,6 @@ export const photoBreakCommunity = "/openverse/community-02-wolf-creek-nfh-2022-
 export const photoBreakActive = "/openverse/cover-0108-old-runner-a3.webp"; // person active outdoors
 export const videoCtaExercise = "/openverse/cover-0290-female-physiotherapist-with-elderly-female-pa.webp"; // physiotherapy session
 export const mobileAppMockup = "/og/home.png"; // branded placeholder (no phone mockup on disk)
-export const zakatAppealHero = "/openverse/cover-0332-holding-hands-10-10-10.webp"; // helping hands
-// ── Palestine & Gaza rehabilitation appeal ──────────────────
-export const gazaAppealHero = "/openverse/cover-0322-close-elderly-person-hand-holding.webp"; // hands held together in solidarity
-export const gazaRehabStory = "/openverse/community-08-physical-therapy-teaching-lab-at-cu-anschutz-octob.webp"; // physiotherapist supporting a patient
 
 // ── Founder / About ─────────────────────────────────────────
 export const founderPortrait = "/openverse/community-09-us-navy-100306-n-5319a-020-occupational-therapist-.webp"; // clinician / therapist (not a claimed founder photo)

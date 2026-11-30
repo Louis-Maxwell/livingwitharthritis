@@ -189,9 +189,6 @@ export function exactRedirects() {
     /* generated list may be absent on first bootstrap */
   }
 
-  // App.tsx alias that is not in EXACT_SEO_REDIRECTS.
-  add("/zakat", "/zakat-appeal");
-
   for (const { from, to } of wrongPrefixBlogRedirects()) add(from, to);
 
   return pairs;
