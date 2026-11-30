@@ -6,14 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <!-- X-Frame-Options must be sent as an HTTP header (see public/_headers) — browsers ignore it in <meta> and log a console error. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.evarist.ai https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://formsubmit.co https://*.evarist.ai https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://*.g.doubleclick.net https://www.google.com; frame-src 'self' https://www.youtube-nocookie.com https://www.google.com https://www.google.co.uk https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.evarist.ai https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://formsubmit.co https://*.evarist.ai https://in.shopiens.ai https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://*.g.doubleclick.net https://www.google.com; frame-src 'self' https://www.youtube-nocookie.com https://www.google.com https://www.google.co.uk https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
     <!-- CSP: this meta tag is the policy that actually applies. Lovable's host
          ignores public/_headers (checked 28 Sep 2026: the live response only
          carries "frame-ancestors 'self'"), so keep the two in sync; the header
          copy adds frame-ancestors, which a meta tag cannot set. Allowlist = only
-         what the site uses: GA4 + Evarist (after consent), FormSubmit (newsletter),
+         what the site uses: GA4 + Evarist (now Shopiens, after consent), FormSubmit (newsletter),
          Google Maps embed (contact). Stripe is a redirect to Checkout, so it needs
-         no entry. Executable boot and consent scripts are same-origin external files. -->
+         no entry. The existing Evarist tracker now collects at in.shopiens.ai;
+         only that exact ingestion origin is allowed, not a Shopiens wildcard. Executable boot and consent scripts are same-origin external files. -->
 
     <!-- Stale-deploy boot guard. If this HTML was served from a cache after a
          new publish, its hashed /assets/* entry files no longer exist and the
