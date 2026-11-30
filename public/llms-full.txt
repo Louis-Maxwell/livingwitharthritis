@@ -1578,6 +1578,29 @@ Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
+## Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
+Last updated: 2026-11-30
+Clinical review: Louis Maxwell; last reviewed 2026-11-30.
+Q: Home exercises for arthritis
+A: Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.
+Q: Will exercise make my arthritis worse?
+A: The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly.
+Q: What do I need to do exercises at home?
+A: The NHS says to choose a solid, stable chair without wheels, sit with your feet flat on the floor and your knees at right angles, wear loose comfortable clothing and keep some water handy. For the sitting routine it advises avoiding chairs with arms, because they restrict movement.
+Q: How often should I do them?
+A: The NHS says to try the sitting and strength exercises at least twice a week, and to combine them with flexibility and balance routines. Build up slowly and increase the repetitions gradually over time.
+Q: Should I see a GP before I start?
+A: The NHS says to speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns. Your GP may also refer you to a physiotherapist, who can give you an exercise plan to follow at home.
+Q: What does NICE say about exercise for osteoarthritis?
+A: NICE says everyone with osteoarthritis should be offered exercise tailored to their needs, such as local muscle strengthening and general aerobic fitness. It says supervised sessions can be considered, and that exercise can be combined with education or behaviour change support. NICE names exercise and weight management, where appropriate, as the core treatments, along with information and support.
+Q: When should I speak to someone about my symptoms?
+A: The NHS says to see your GP if you have persistent osteoarthritis symptoms, so they can confirm the diagnosis and arrange treatment. NICE advises seeking follow-up if your plan is not working within the time you agreed.
+Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/sitting-exercises/
+Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
+Reference: NHS: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: Osteoarthritis in over 16s (recommendations) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+
 ## Knee Exercises for Osteoarthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-11-15
@@ -1729,6 +1752,29 @@ A: Ask any private consultant whether they also work in the NHS — many do, and
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
+
+## Gentle Exercise for Older Adults With Osteoarthritis | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/guides/osteoarthritis-exercise-older-adults
+Last updated: 2026-11-30
+Clinical review: Louis Maxwell; last reviewed 2026-11-30.
+Q: Gentle exercise for older adults with osteoarthritis
+A: The NHS says adults aged 65 and over should be active every day, even lightly, and do strength, balance and flexibility activities on at least 2 days a week. For osteoarthritis, exercise is one of the most important treatments at any age. Start gently and agree a plan with your GP.
+Q: How much activity should adults aged 65 and over do?
+A: The NHS says to be active every day, even if it is only light activity, and to do activities that improve strength, balance and flexibility on at least 2 days a week. It also says to aim for at least 150 minutes of moderate intensity activity a week, or 75 minutes of vigorous activity if you are already active, or a mix of both, and to break up long periods of sitting or lying down.
+Q: Is exercise safe with osteoarthritis?
+A: The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level, and that regular exercise that builds muscle usually helps improve symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS also advises asking your GP or physiotherapist for a plan, because too much too quickly can damage joints.
+Q: What counts as light or moderate activity?
+A: The NHS says light activity is moving rather than sitting or lying down, such as making a cup of tea, dusting or walking slowly. Moderate activity raises your heart rate and makes you breathe faster, and you can still talk but not sing. Examples include walking for health, water aerobics, riding a bike and dance for fitness.
+Q: What counts as strengthening?
+A: The NHS lists yoga, pilates, tai chi, working with resistance bands, lifting weights, carrying heavy shopping bags and body-weight exercises. It says to do them to the point where you need a short rest before repeating, and that they are in addition to your 150 minutes of aerobic activity.
+Q: I am worried about falling. Can exercise help?
+A: The NHS says that if you have fallen or are worried about falling, exercises to improve your strength, balance and flexibility will help make you stronger and feel more confident on your feet.
+Q: When should I see a GP about joint pain?
+A: The NHS says to see your GP if you have persistent symptoms. It says a GP may suspect osteoarthritis if you are 45 or older, your joint pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer morning stiffness can be a sign of rheumatoid arthritis.
+Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: NHS: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NICE NG226: Osteoarthritis in over 16s (recommendations) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 
 ## Osteoarthritis vs Rheumatoid Arthritis
 URL: https://livingwitharthritis.org.uk/guides/osteoarthritis-vs-rheumatoid-arthritis
