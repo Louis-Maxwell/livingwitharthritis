@@ -90,7 +90,6 @@ const ReactiveArthritis = lazyWithRetry(() => import("./pages/conditions/Reactiv
 const CalcificPeriarthritis = lazyWithRetry(() => import("./pages/conditions/CalcificPeriarthritis"));
 const SelfHelpTool = lazyWithRetry(() => import("./pages/SelfHelpTool"));
 const SymptomChecker = lazyWithRetry(() => import("./pages/SymptomChecker"));
-const ZakatAppeal = lazyWithRetry(() => import("./pages/ZakatAppeal"));
 const ExerciseHub = lazyWithRetry(() => import("./pages/ExerciseHub"));
 const MediterraneanDietForArthritis = lazyWithRetry(() => import("./pages/diet/MediterraneanDietForArthritis"));
 const FoodsToAvoidWithArthritis = lazyWithRetry(() => import("./pages/diet/FoodsToAvoidWithArthritis"));
@@ -399,8 +398,8 @@ function AnimatedRoutes() {
         <Route path="/diet/mediterranean-diet-for-arthritis" element={<MediterraneanDietForArthritis />} />
         <Route path="/diet/foods-to-avoid-with-arthritis" element={<FoodsToAvoidWithArthritis />} />
         <Route path="/myths/does-cracking-knuckles-cause-arthritis" element={<DoesCrackingKnucklesCauseArthritis />} />
-        <Route path="/zakat-appeal" element={<ZakatAppeal />} />
-        <Route path="/zakat" element={<Navigate to="/zakat-appeal" replace />} />
+        <Route path="/zakat-appeal" element={<Navigate to="/donate" replace />} />
+        <Route path="/zakat" element={<Navigate to="/donate" replace />} />
         <Route path="/trust" element={<TrustCredibility />} />
         <Route path="/community" element={<CommunityHub />} />
         <Route path="/trusted-local-services" element={<TrustedLocalServices />} />
