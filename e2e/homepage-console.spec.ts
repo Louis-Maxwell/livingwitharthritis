@@ -36,7 +36,7 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
       await route.fulfill({ status: 204, headers: { "Access-Control-Allow-Origin": "*" } });
     });
     // Keep any router telemetry in the test process as well.
-    await page.route(/https:\/\/[^/]*google-analytics\.com\//, route => route.fulfill({ status: 204 }));
+    await page.route(/^https:\/\/(?:[a-z0-9-]+\.)?google-analytics\.com\//, route => route.fulfill({ status: 204 }));
     await page.goto("/");
     await expect(page.locator("#main-content")).toBeVisible();
     if (choice === "accepted") {
