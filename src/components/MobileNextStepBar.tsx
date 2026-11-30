@@ -101,7 +101,7 @@ function getStepConfig(pathname: string): StepConfig | null {
   }
 
   // Donate / ways to help
-  if (pathname.startsWith("/donate") || pathname === "/zakat-appeal" || pathname === "/ways-to-help") {
+  if (pathname.startsWith("/donate") || pathname === "/ways-to-help") {
     return {
       eyebrow: "Support our mission",
       primary: { label: "Donate now", href: "https://www.gofundme.com/f/help-fund-critical-arthritis-research", Icon: HeartHandshake },
