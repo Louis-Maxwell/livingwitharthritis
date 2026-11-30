@@ -6,7 +6,6 @@ import { Heart, ArrowRight, Globe, HandHeart, Users, Building2, Gift, Landmark, 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useNavigate } from "react-router-dom";
-import { gazaAppealHero } from "@/data/images";
 import { trackDonationClick } from "@/lib/ga-events";
 import { GOFUNDME_URL } from "@/components/landing/homeJobs";
 import CharityRegBadge from "@/components/CharityRegBadge";
@@ -48,15 +47,6 @@ const WAYS_TO_GIVE = [
     title: "One-Off Donation",
     desc: "A one-off gift that keeps free arthritis support in reach for someone who needs it today",
     action: "Give once",
-    href: GOFUNDME_URL,
-    external: true,
-    color: "text-primary bg-primary/10",
-  },
-  {
-    icon: Globe,
-    title: "Zakat & Sadaqah",
-    desc: "Give your Zakat or Sadaqah to our Palestine & Gaza rehabilitation appeal",
-    action: "Give Zakat",
     href: GOFUNDME_URL,
     external: true,
     color: "text-primary bg-primary/10",
@@ -107,11 +97,6 @@ const DONATE_FAQS: FAQItem[] = [
     question: "What is your charity number?",
     answer:
       "Living With Arthritis is a registered charity in England and Wales, no. 1218461, serving people across the UK. We are not part of any other arthritis organisation.",
-  },
-  {
-    question: "Should I donate here or through the Zakat appeal?",
-    answer:
-      "Gifts, including Zakat and Sadaqah, are taken on our GoFundMe campaign. This page does not take card payments.",
   },
 ];
 
@@ -181,47 +166,6 @@ export default function Donate() {
             </Button>
           </div>
         </section>
-
-        {/* Urgent appeal: Palestine & Gaza */}
-        <section className="container mx-auto px-6 md:px-10 pt-12 max-w-5xl">
-          <div className="relative overflow-hidden rounded-2xl bg-foreground">
-            <img
-              src={gazaAppealHero}
-              alt="Hands held together in solidarity, symbolising support for families in Palestine"
-              width={1600}
-              height={700}
-              loading="lazy"
-              decoding="async"
-              className="absolute inset-0 w-full h-full object-cover opacity-40"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-black/30" />
-            <div className="relative p-8 md:p-12 max-w-2xl">
-              <p className="inline-block bg-primary text-primary-foreground px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em]">
-                Urgent appeal
-              </p>
-              <h2 className="mt-4 text-2xl md:text-3xl font-extrabold text-white leading-tight">
-                Palestine & Gaza: fund rehabilitation for war survivors
-              </h2>
-              <p className="mt-3 text-sm md:text-base text-white/90 leading-relaxed">
-                Give your Zakat or Sadaqah to fund physiotherapy and pain care for
-                people living with crushed joints and amputations in Gaza.
-                Shariah-compliant and scholar-guided.
-              </p>
-              <a
-                href={GOFUNDME_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackDonationClick({ source: "donate_page_gaza_card" })}
-                className="mt-6 inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full text-sm font-bold hover:bg-primary/90 transition-colors"
-              >
-                Give to the appeal <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            </div>
-          </div>
-        </section>
-
-
 
         {/* Donation Widget */}
         <section id="give" className="container mx-auto px-6 md:px-10 py-16 max-w-3xl scroll-mt-24">
@@ -448,15 +392,6 @@ export default function Donate() {
               <h3 className="font-semibold text-foreground mb-2">Shares & Securities</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 Donating qualifying shares gives you both Income Tax relief on the value and exemption from Capital Gains Tax.
-              </p>
-            </div>
-            <div className="bg-card rounded-2xl border border-border/30 p-6">
-              <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Heart className="w-5 h-5" />
-              </div>
-              <h3 className="font-semibold text-foreground mb-2">Zakat</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Fulfil your Zakat through our Shariah-compliant appeal, funding rehabilitation for those most in need.
               </p>
             </div>
           </div>
