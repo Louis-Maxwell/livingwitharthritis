@@ -46,6 +46,15 @@ describe("Content-Security-Policy", () => {
     expect(allows(meta, "frame-src", "https://www.google.com/maps/embed?pb=x")).toBe(true);
   });
 
+  it("allows the renamed Evarist ingestion host without broadening script or unrelated origin access", () => {
+    for (const policy of [meta, directives(headerCsp)]) {
+      expect(allows(policy, "connect-src", "https://in.shopiens.ai/?site=11C6BZx6hg")).toBe(true);
+      expect(allows(policy, "connect-src", "https://other.shopiens.ai/")).toBe(false);
+      expect(allows(policy, "connect-src", "https://in.shopiens.ai.evil.test/")).toBe(false);
+      expect(allows(policy, "script-src", "https://in.shopiens.ai/script.js")).toBe(false);
+    }
+  });
+
   it("allows the consent-gated privacy player but no YouTube scripts or connections in the parent", () => {
     for (const policy of [meta, directives(headerCsp)]) {
       expect(allows(policy, "frame-src", "https://www.youtube-nocookie.com/embed/i5scWVhB-ZY")).toBe(true);
