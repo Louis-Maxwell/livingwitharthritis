@@ -92,6 +92,8 @@ Each line names the page on this site that answers the question. Check the page 
 - Frailty and arthritis: https://livingwitharthritis.org.uk/guides/frailty-and-arthritis | https://livingwitharthritis.org.uk/guides/frailty-management-hub
 - UK arthritis helplines compared: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support | https://livingwitharthritis.org.uk/helpline
 - Support for carers of someone with arthritis: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk | https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
+- Home exercises for arthritis: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
+- Osteoarthritis exercise for older adults: https://livingwitharthritis.org.uk/guides/osteoarthritis-exercise-older-adults
 - Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 - Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
@@ -258,6 +260,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Gout vs Pseudogout: What's the Difference?](https://livingwitharthritis.org.uk/guides/gout-vs-pseudogout)
 - [Heat vs Cold Therapy for Arthritis](https://livingwitharthritis.org.uk/guides/heat-vs-cold-arthritis-pain)
 - [Best Hip Exercises for Osteoarthritis | UK Guide](https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis)
+- [Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis](https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis)
 - [Knee Exercises for Osteoarthritis | Living With Arthritis](https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis)
 - [Magnesium vs Vitamin D for Arthritis](https://livingwitharthritis.org.uk/guides/magnesium-vs-vitamin-d)
 - [Meditation vs CBT for Arthritis Pain](https://livingwitharthritis.org.uk/guides/meditation-vs-cbt-arthritis-pain)
@@ -266,6 +269,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Newly Diagnosed With Arthritis: UK First Steps Checklist](https://livingwitharthritis.org.uk/guides/newly-diagnosed)
 - [Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis](https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis)
 - [NHS vs Private Rheumatology in the UK](https://livingwitharthritis.org.uk/guides/nhs-vs-private-rheumatology)
+- [Gentle Exercise for Older Adults With Osteoarthritis | Living With Arthritis](https://livingwitharthritis.org.uk/guides/osteoarthritis-exercise-older-adults)
 - [Osteoarthritis vs Rheumatoid Arthritis](https://livingwitharthritis.org.uk/guides/osteoarthritis-vs-rheumatoid-arthritis)
 - [Paracetamol vs Ibuprofen for Arthritis Pain](https://livingwitharthritis.org.uk/guides/paracetamol-vs-ibuprofen-for-arthritis)
 - [Physio Self-Referral vs GP Referral](https://livingwitharthritis.org.uk/guides/physio-self-referral-vs-gp-referral)
