@@ -32,7 +32,7 @@ test.describe("Donation page", () => {
 
   test("lists every way to give", async ({ page }) => {
     await expect(page.getByRole("heading", { name: "Ways to Give" })).toBeVisible();
-    for (const name of ["One-Off Donation", "Zakat & Sadaqah", "Fundraise for Us", "Corporate Giving", "Volunteer"]) {
+    for (const name of ["One-Off Donation", "Fundraise for Us", "Corporate Giving", "Volunteer"]) {
       await expect(page.getByRole("heading", { name, exact: true })).toBeVisible();
     }
   });
@@ -42,18 +42,12 @@ test.describe("Donation page", () => {
     await expect(page.getByRole("heading", { name: "Gift Aid (+25%)" })).toBeVisible();
   });
 
-  test("the appeal opens the campaign in a safe new tab", async ({ page }) => {
-    const link = page.getByRole("link", { name: /^Give to the appeal/ });
-    await expect(link).toHaveAttribute("href", CAMPAIGN_URL);
-    await expect(link).toHaveAttribute("target", "_blank");
-    await expect(link).toHaveAttribute("rel", /\bnoopener\b/);
-    await expect(link).toHaveAttribute("rel", /\bnoreferrer\b/);
-    const popupPromise = page.waitForEvent("popup");
-    await link.click();
-    const popup = await popupPromise;
-    await expect(popup).toHaveURL(CAMPAIGN_URL);
-    await expect(page).toHaveURL(/\/donate$/);
-    await popup.close();
+  test("has no Zakat or Gaza appeal content and old URLs redirect here", async ({ page }) => {
+    await expect(page.locator("body")).not.toContainText(/zakat|gaza|sadaqah/i);
+    for (const old of ["/zakat-appeal", "/zakat"]) {
+      await page.goto(old);
+      await expect(page).toHaveURL(/\/donate$/, { timeout: 15000 });
+    }
   });
 
   test("Start Fundraising goes to Ways to Help", async ({ page }) => {
