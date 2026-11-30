@@ -149,6 +149,8 @@ const CURATED = [
   "/guides/frailty-and-arthritis",
   "/guides/uk-arthritis-helplines-and-support",
   "/guides/carer-support-arthritis-uk",
+  "/guides/home-exercises-for-arthritis",
+  "/guides/osteoarthritis-exercise-older-adults",
   "/helpline",
   "/community/connect-groups",
   "/privacy",
@@ -204,4 +206,3 @@ console.log(
       : "") +
     (rawLimit > 0 ? ` (PRERENDER_LIMIT=${rawLimit})` : ""),
 );
-
