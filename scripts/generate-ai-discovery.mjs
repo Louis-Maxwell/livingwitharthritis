@@ -51,6 +51,8 @@ export const BEST_PAGES = [
   ['Frailty and arthritis', ['/guides/frailty-and-arthritis', '/guides/frailty-management-hub']],
   ['UK arthritis helplines compared', ['/guides/uk-arthritis-helplines-and-support', '/helpline']],
   ['Support for carers of someone with arthritis', ['/guides/carer-support-arthritis-uk', '/guides/caring-for-someone-with-arthritis']],
+  ['Home exercises for arthritis', ['/guides/home-exercises-for-arthritis']],
+  ['Osteoarthritis exercise for older adults', ['/guides/osteoarthritis-exercise-older-adults']],
   ['Can arthritis be prevented?', ['/guides/can-arthritis-be-prevented']],
   ['Hand exercises for arthritis', ['/blog/hand-exercises-for-arthritis']],
   ['Free UK arthritis charities and support compared', ['/guides/free-arthritis-resources-uk']],
