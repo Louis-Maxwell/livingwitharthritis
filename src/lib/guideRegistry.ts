@@ -179,6 +179,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/home-exercises-for-arthritis",
+    title: "Home exercises for arthritis",
+    description: "Gentle NHS sitting and strength routines you can do at home, with repetitions and when to speak to a GP.",
+    cluster: "msk",
+  },
+  {
+    path: "/guides/osteoarthritis-exercise-older-adults",
+    title: "Exercise for older adults with osteoarthritis",
+    description: "NHS activity targets for adults aged 65 and over and how to start gently with osteoarthritis.",
+    cluster: "msk",
+  },
+  {
     path: "/guides/frailty-management-hub",
     title: "Frailty management",
     description: "A coordinated plan for older adults living with frailty.",
