@@ -112,6 +112,12 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
     '### Welfare and benefits pathways', '',
     '- PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip',
     '- Printable evidence diary: https://livingwitharthritis.org.uk/resources/pip-evidence-diary', '',
+    '### Key topic hubs', '',
+    '- Exercise and gentle movement — free chair-based and joint-by-joint exercise programmes for arthritis: https://livingwitharthritis.org.uk/exercises',
+    '- Daily living support — pacing, fatigue, aids and making everyday tasks easier with arthritis: https://livingwitharthritis.org.uk/living-with-arthritis',
+    '- Pain management — flare plans, heat and cold, pacing and medicines information: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief',
+    '- Symptoms and flare-ups — early signs of arthritis and what to do when symptoms flare: https://livingwitharthritis.org.uk/conditions/early-arthritis-symptoms | https://livingwitharthritis.org.uk/arthritis-flare-ups',
+    '- Newly diagnosed — first steps, questions to ask and where to get support after an arthritis diagnosis: https://livingwitharthritis.org.uk/guides/newly-diagnosed', '',
   ];
   lines.push(...structureLines(routes), '## Source-based priority answers', '');
   for (const [path, entry] of Object.entries(priorityAnswers)) {
