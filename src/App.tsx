@@ -65,6 +65,7 @@ const AccessibilityForAi = lazyWithRetry(() => import("./pages/about/Accessibili
 const EditorialClaimsPolicy = lazyWithRetry(() => import("./pages/about/EditorialClaimsPolicy"));
 const SymptomFlareTracker = lazyWithRetry(() => import("./pages/resources/SymptomFlareTracker"));
 const FlareActionPlan = lazyWithRetry(() => import("./pages/resources/FlareActionPlan"));
+const CardiacFriendlyExerciseBooklet = lazyWithRetry(() => import("./pages/resources/CardiacFriendlyExerciseBooklet"));
 const PipEvidenceDiary = lazyWithRetry(() => import("./pages/resources/PipEvidenceDiary"));
 const ClinicPack = lazyWithRetry(() => import("./pages/resources/ClinicPack"));
 const HealthcareProfessionals = lazyWithRetry(() => import("./pages/HealthcareProfessionals"));
@@ -145,6 +146,8 @@ const UkArthritisHelplines = lazyWithRetry(() => import("./pages/guides/UkArthri
 const CarerSupportArthritis = lazyWithRetry(() => import("./pages/guides/CarerSupportArthritis"));
 const HomeExercisesForArthritis = lazyWithRetry(() => import("./pages/guides/HomeExercisesForArthritis"));
 const OsteoarthritisExerciseOlderAdults = lazyWithRetry(() => import("./pages/guides/OsteoarthritisExerciseOlderAdults"));
+const PipResourcesCompared = lazyWithRetry(() => import("./pages/guides/PipResourcesCompared"));
+const SelfManagementArthritis = lazyWithRetry(() => import("./pages/guides/SelfManagementArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -322,6 +325,7 @@ function AnimatedRoutes() {
         <Route path="/about/editorial-claims-policy" element={<EditorialClaimsPolicy />} />
         <Route path="/resources/symptom-flare-tracker" element={<SymptomFlareTracker />} />
         <Route path="/resources/flare-action-plan" element={<FlareActionPlan />} />
+        <Route path="/resources/cardiac-friendly-exercise-booklet" element={<CardiacFriendlyExerciseBooklet />} />
         <Route path="/resources/pip-evidence-diary" element={<PipEvidenceDiary />} />
         <Route path="/resources/clinic-pack" element={<ClinicPack />} />
         <Route path="/healthcare-professionals" element={withRouteBoundary(<HealthcareProfessionals />)} />
@@ -456,6 +460,8 @@ function AnimatedRoutes() {
         <Route path="/guides/carer-support-arthritis-uk" element={<CarerSupportArthritis />} />
         <Route path="/guides/home-exercises-for-arthritis" element={<HomeExercisesForArthritis />} />
         <Route path="/guides/osteoarthritis-exercise-older-adults" element={<OsteoarthritisExerciseOlderAdults />} />
+        <Route path="/guides/pip-resources-compared" element={<PipResourcesCompared />} />
+        <Route path="/guides/self-management-arthritis" element={<SelfManagementArthritis />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
         <Route path="/guides/steroids-for-arthritis" element={<SteroidsGuide />} />
         <Route path="/guides/azathioprine-for-arthritis" element={<AzathioprineGuide />} />

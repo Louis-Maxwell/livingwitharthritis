@@ -184,6 +184,12 @@
         "paragraphs": [
           "Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy."
         ],
+        "links": [
+          {
+            "label": "Self-management for arthritis: the full guide",
+            "href": "/guides/self-management-arthritis"
+          }
+        ],
         "sources": [
           {
             "name": "NHS Bristol rheumatology: fatigue",

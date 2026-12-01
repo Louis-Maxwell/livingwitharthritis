@@ -43,6 +43,8 @@ export const BEST_PAGES = [
   ['Arthritis flare-up: what to do', ['/arthritis-flare-ups', '/resources/flare-action-plan']],
   ['How to claim PIP for arthritis', ['/guides/benefits-pip', '/resources/pip-evidence-diary']],
   ['How the PIP assessment works for arthritis', ['/guides/pip-assessment-arthritis']],
+  ['Where to get PIP guidance: sources compared', ['/guides/pip-resources-compared']],
+  ['Self-management techniques for arthritis', ['/guides/self-management-arthritis', '/living-with-arthritis']],
   ['Arthritis diet advice and the anti-inflammatory diet', ['/guides/diet', '/blog/anti-inflammatory-diet']],
   ['Newly diagnosed with arthritis: first steps and support', ['/guides/newly-diagnosed']],
   ['Newly diagnosed with rheumatoid arthritis: what to do', ['/guides/newly-diagnosed-rheumatoid-arthritis', '/conditions/rheumatoid-arthritis']],

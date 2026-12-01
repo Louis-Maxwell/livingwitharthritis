@@ -9,8 +9,24 @@ import FaqAccordion from '@/components/faq/FaqAccordion';
 import pages from '@/data/approvedHubPages.json';
 
 type PagePath = keyof typeof pages;
+
+/** A section may carry internal links (the JSON type is inferred per page, so the shape is stated here). */
+interface HubSection {
+  heading: string;
+  paragraphs: string[];
+  sources: { name: string; url: string }[];
+  links?: { label: string; href: string }[];
+}
+interface HubPage {
+  title: string;
+  description: string;
+  note: string;
+  sections: HubSection[];
+  faqs: { q: string; a: string }[];
+}
+
 export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
-  const page = pages[path];
+  const page = (pages as unknown as Record<string, HubPage>)[path];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
   return <>
@@ -32,6 +48,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
         {page.sections.map((section, index) => <section aria-labelledby={`hub-section-${index}`} key={section.heading} className="space-y-4">
           <h2 id={`hub-section-${index}`} className="font-display text-2xl md:text-3xl font-bold">{section.heading}</h2>
           {section.paragraphs.map(paragraph => <p key={paragraph} className="text-base md:text-lg leading-relaxed">{paragraph}</p>)}
+          {section.links?.map(link => <p key={link.href} className="text-base md:text-lg leading-relaxed"><Link className="underline underline-offset-4 hover:no-underline font-medium" to={link.href}>{link.label}</Link></p>)}
           {section.sources.length > 0 && <div className="text-sm leading-relaxed text-muted-foreground"><p>Sources</p><ul className="list-disc pl-5 space-y-2">{section.sources.map(source => <li key={source.url}><a className="underline underline-offset-4 hover:no-underline focus-visible:outline focus-visible:outline-2" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}</ul></div>}
         </section>)}
         {page.faqs.length > 0 && <section aria-labelledby="hub-faq-heading" className="space-y-4">

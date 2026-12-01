@@ -92,6 +92,8 @@ Each line names the page on this site that answers the question. Check the page 
 - Arthritis flare-up: what to do: https://livingwitharthritis.org.uk/arthritis-flare-ups | https://livingwitharthritis.org.uk/resources/flare-action-plan
 - How to claim PIP for arthritis: https://livingwitharthritis.org.uk/guides/benefits-pip | https://livingwitharthritis.org.uk/resources/pip-evidence-diary
 - How the PIP assessment works for arthritis: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
+- Where to get PIP guidance: sources compared: https://livingwitharthritis.org.uk/guides/pip-resources-compared
+- Self-management techniques for arthritis: https://livingwitharthritis.org.uk/guides/self-management-arthritis | https://livingwitharthritis.org.uk/living-with-arthritis
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
 - Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 - Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
@@ -283,12 +285,14 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Physio Self-Referral vs GP Referral](https://livingwitharthritis.org.uk/guides/physio-self-referral-vs-gp-referral)
 - [Physiotherapy vs Surgery for Knee Arthritis](https://livingwitharthritis.org.uk/guides/physiotherapy-vs-surgery-knee-arthritis)
 - [How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis)
+- [PIP Help Compared: Where to Get PIP Guidance in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/pip-resources-compared)
 - [PIP vs Attendance Allowance for Arthritis](https://livingwitharthritis.org.uk/guides/pip-vs-attendance-allowance)
 - [Preventative Muscle & Joint Health | UK Guide](https://livingwitharthritis.org.uk/guides/preventative-msk-health)
 - [Resistance Bands vs Weights for Arthritis](https://livingwitharthritis.org.uk/guides/resistance-bands-vs-weights)
 - [Rollator vs Walking Frame (Zimmer): Which Should You Choose?](https://livingwitharthritis.org.uk/guides/rollator-vs-walking-frame)
 - [Sarcopenia & Muscle Loss With Arthritis | UK Guide](https://livingwitharthritis.org.uk/guides/sarcopenia-muscle-loss)
 - [Sciatica vs Hip Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/sciatica-vs-hip-arthritis)
+- [Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis](https://livingwitharthritis.org.uk/guides/self-management-arthritis)
 - [Standing Desk vs Sitting Desk for Arthritis](https://livingwitharthritis.org.uk/guides/standing-desk-vs-sitting-desk)
 - [Steroid Injection vs Hyaluronic Acid for Knee Arthritis](https://livingwitharthritis.org.uk/guides/steroid-injection-vs-hyaluronic-acid)
 - [Swimming vs Walking for Arthritis](https://livingwitharthritis.org.uk/guides/swimming-vs-walking-arthritis)

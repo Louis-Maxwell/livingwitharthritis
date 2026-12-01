@@ -66,6 +66,17 @@
           ev.setAttribute('data-evarist', '11C6BZx6hg');
           (document.head || document.documentElement).appendChild(ev);
 
+          // Searchable Analytics — AI-search visibility tracking.
+          window.sa = window.sa || function () {
+            (window.sa.q = window.sa.q || []).push(arguments);
+          };
+          var saScript = document.createElement('script');
+          saScript.defer = true;
+          saScript.src = 'https://tracker.searchableanalytics.com/s.js';
+          saScript.setAttribute('data-domain', 'livingwitharthritis.org.uk');
+          saScript.setAttribute('data-site-token', 'pst_ddc284b40b4fbac5ee4030fc');
+          (document.head || document.documentElement).appendChild(saScript);
+
           window.__ANALYTICS_READY__ = true;
           window.dispatchEvent(new Event('analytics-ready'));
         }

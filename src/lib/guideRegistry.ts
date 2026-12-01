@@ -215,6 +215,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/pip-resources-compared",
+    title: "PIP help compared",
+    description: "The main sources of free PIP guidance compared: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/self-management-arthritis",
+    title: "Self-management for arthritis",
+    description: "Keeping active, pacing, pain, weight, sleep and flare plans: the day-to-day techniques that help alongside treatment.",
+    cluster: "lifestyle",
+  },
+  {
     path: "/guides/caring-for-someone-with-arthritis",
     title: "Caring for someone with arthritis",
     description: "Who to contact as a carer in the UK: benefits, carer's assessments, medical questions and peer support.",
