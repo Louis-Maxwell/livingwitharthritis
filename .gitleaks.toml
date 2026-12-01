@@ -34,6 +34,10 @@ regexes = [
   # See public/c98cc1e7f04d43b213d256e243f9ddd6.txt.
   '''c98cc1e7f04d43b213d256e243f9ddd6''',
   '''pk_(live|test)_[A-Za-z0-9]+''',
+  # Searchable Analytics site token: a public embed token by design,
+  # printed in the install snippet Searchable gives every site owner.
+  # Exact-value exception only; other API keys remain scanned.
+  '''pst_ddc284b40b4fbac5ee4030fc''',
   '''G-[A-Z0-9]{8,}''',
 ]
 
