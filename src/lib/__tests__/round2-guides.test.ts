@@ -11,17 +11,20 @@ const OFFICIAL = /^https:\/\/www\.(nhs\.uk|england\.nhs\.uk|nice\.org\.uk|gov\.u
 const COMPARED_ORGS = /^https:\/\/(www\.)?(citizensadvice\.org\.uk|arthritis-uk\.org|turn2us\.org\.uk|disabilityrightsuk\.org)\//;
 
 describe("Round-2 guides from Searchable and NIMT gaps (1 Dec 2026)", () => {
-  it("static head matches the visible answer and FAQ, with the recorded review", () => {
+  it("static head matches the visible answer and FAQ, with no recorded review", () => {
     const records = JSON.parse(read("src/data/reviewRecords.json")) as { pages: Record<string, string> };
     for (const page of ROUND2_GUIDES) {
       const h = head[page.path];
       expect(h?.answer, page.path).toBe(page.answer);
       expect(h?.description).toBe(page.description);
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
-      expect(records.pages[page.path], page.path).toBe("2026-12-01");
+      // No clinical-review record for these guides: Louis has not reviewed
+      // them yet, so neither the records nor the static head may claim one.
+      expect(records.pages[page.path], page.path).toBeUndefined();
       expect(page.updatedAt).toBe("2026-12-01");
-      expect(h?.reviewedBy).toBe("Louis Maxwell");
-      expect(h?.lastReviewed).toBe("2026-12-01");
+      expect(h?.reviewedBy).toBeUndefined();
+      expect(h?.reviewerCredentials).toBeUndefined();
+      expect(h?.lastReviewed).toBeUndefined();
     }
   });
 
