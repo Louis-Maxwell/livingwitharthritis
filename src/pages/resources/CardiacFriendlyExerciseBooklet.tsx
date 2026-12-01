@@ -5,11 +5,30 @@ import Footer from "@/components/Footer";
 import SeoHead from "@/components/SeoHead";
 import { CHARITY } from "@/config/charity";
 import { jsonLdScript } from "@/utils/sanitizeHtml";
+import { CARDIAC_BOOKLET_COVER } from "@/data/cardiacBookletCover";
 
 const PATH = "/resources/cardiac-friendly-exercise-booklet";
 const URL = `https://livingwitharthritis.org.uk${PATH}`;
-const PDF = "/downloads/lwa-cardiac-friendly-exercise-booklet.pdf";
-const COVER = "/images/cardiac-friendly-exercise-booklet-cover.jpg";
+const PDF_NAME = "lwa-cardiac-friendly-exercise-booklet.pdf";
+const COVER = CARDIAC_BOOKLET_COVER;
+
+async function downloadBooklet() {
+  const [{ CARDIAC_BOOKLET_PDF_A }, { CARDIAC_BOOKLET_PDF_B }] = await Promise.all([
+    import("@/data/cardiacBookletPdfA"),
+    import("@/data/cardiacBookletPdfB"),
+  ]);
+  const bin = atob(CARDIAC_BOOKLET_PDF_A + CARDIAC_BOOKLET_PDF_B);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+  const url = window.URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = PDF_NAME;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  window.setTimeout(() => window.URL.revokeObjectURL(url), 10000);
+}
 
 const FAQS = [
   {
@@ -39,8 +58,7 @@ const pageLd = {
   inLanguage: "en-GB",
   datePublished: "2026-12-01",
   dateModified: "2026-12-01",
-  primaryImageOfPage: { "@type": "ImageObject", url: `https://livingwitharthritis.org.uk${COVER}` },
-  publisher: { "@type": "Organization", name: "Living With Arthritis", url: "https://livingwitharthritis.org.uk" },
+    publisher: { "@type": "Organization", name: "Living With Arthritis", url: "https://livingwitharthritis.org.uk" },
 };
 
 const bookLd = {
@@ -52,7 +70,7 @@ const bookLd = {
     "A free 21-page home exercise booklet for people living with arthritis and a heart condition, with start and move photos, stretches and breathing.",
   inLanguage: "en-GB",
   encodingFormat: "application/pdf",
-  url: `https://livingwitharthritis.org.uk${PDF}`,
+  url: URL,
   publisher: { "@type": "Organization", name: "Living With Arthritis", url: "https://livingwitharthritis.org.uk" },
 };
 
@@ -118,13 +136,13 @@ export default function CardiacFriendlyExerciseBooklet() {
             className="w-full max-w-[220px] rounded-lg border border-border"
           />
           <div>
-            <a
-              href={PDF}
-              download
+            <button
+              type="button"
+              onClick={() => void downloadBooklet()}
               className="inline-flex min-h-11 items-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground"
             >
               Download the booklet (PDF)
-            </a>
+            </button>
             <p className="mt-3 text-sm text-muted-foreground">
               About 270 KB. Free to print. No sign-in needed. The photos are AI-generated illustrations of the
               exercises, not photographs of real people.
