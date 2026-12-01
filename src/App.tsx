@@ -65,6 +65,7 @@ const AccessibilityForAi = lazyWithRetry(() => import("./pages/about/Accessibili
 const EditorialClaimsPolicy = lazyWithRetry(() => import("./pages/about/EditorialClaimsPolicy"));
 const SymptomFlareTracker = lazyWithRetry(() => import("./pages/resources/SymptomFlareTracker"));
 const FlareActionPlan = lazyWithRetry(() => import("./pages/resources/FlareActionPlan"));
+const CardiacFriendlyExerciseBooklet = lazyWithRetry(() => import("./pages/resources/CardiacFriendlyExerciseBooklet"));
 const PipEvidenceDiary = lazyWithRetry(() => import("./pages/resources/PipEvidenceDiary"));
 const ClinicPack = lazyWithRetry(() => import("./pages/resources/ClinicPack"));
 const HealthcareProfessionals = lazyWithRetry(() => import("./pages/HealthcareProfessionals"));
@@ -322,6 +323,7 @@ function AnimatedRoutes() {
         <Route path="/about/editorial-claims-policy" element={<EditorialClaimsPolicy />} />
         <Route path="/resources/symptom-flare-tracker" element={<SymptomFlareTracker />} />
         <Route path="/resources/flare-action-plan" element={<FlareActionPlan />} />
+        <Route path="/resources/cardiac-friendly-exercise-booklet" element={<CardiacFriendlyExerciseBooklet />} />
         <Route path="/resources/pip-evidence-diary" element={<PipEvidenceDiary />} />
         <Route path="/resources/clinic-pack" element={<ClinicPack />} />
         <Route path="/healthcare-professionals" element={withRouteBoundary(<HealthcareProfessionals />)} />
