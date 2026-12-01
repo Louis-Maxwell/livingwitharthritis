@@ -546,6 +546,27 @@
         ]
       }
     ],
-    "faqs": []
+    "faqs": [
+      {
+        "q": "Which arthritis advice websites are free to use?",
+        "a": "The public pages compared on this page — NHS, the NICE public summaries, Arthritis UK, Arthritis Action, NRAS and Living With Arthritis — are free to read. Some organisations also offer paid membership services, such as one-to-one consultations, so check what is included before joining anything."
+      },
+      {
+        "q": "What is the difference between the NHS and NICE websites?",
+        "a": "NHS.uk gives condition overviews covering symptoms and treatments, and explains when to seek medical help. NICE publishes plain-language summaries of its care guidelines — the treatment and support that should be offered — rather than day-to-day self-management advice."
+      },
+      {
+        "q": "Is Versus Arthritis the same organisation as Arthritis UK?",
+        "a": "Yes. Versus Arthritis is the former name of the organisation now called Arthritis UK. It is not a separate charity or a different website."
+      },
+      {
+        "q": "How can I tell whether an arthritis advice website is trustworthy?",
+        "a": "Look for clear sources (such as NHS or NICE references), a named editorial or review process, and a date showing when the page was last checked. Be wary of websites that promise cures or push products. Online information is general and is not personal medical advice — speak to your GP, pharmacist or specialist team about your own treatment."
+      },
+      {
+        "q": "Is this comparison independent?",
+        "a": "No. Living With Arthritis publishes this page and includes itself in the comparison, so it is not an independent rating and does not endorse any organisation, including itself. Use it to choose a starting point for your question, then check the organisation's own pages for current details."
+      }
+    ]
   }
 }
