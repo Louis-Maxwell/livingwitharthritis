@@ -13,11 +13,12 @@ const PDF_NAME = "lwa-cardiac-friendly-exercise-booklet.pdf";
 const COVER = CARDIAC_BOOKLET_COVER;
 
 async function downloadBooklet() {
-  const [{ CARDIAC_BOOKLET_PDF_A }, { CARDIAC_BOOKLET_PDF_B }] = await Promise.all([
+  const [{ CARDIAC_BOOKLET_PDF_A }, { CARDIAC_BOOKLET_PDF_B }, { CARDIAC_BOOKLET_PDF_C }] = await Promise.all([
     import("@/data/cardiacBookletPdfA"),
     import("@/data/cardiacBookletPdfB"),
+    import("@/data/cardiacBookletPdfC"),
   ]);
-  const bin = atob(CARDIAC_BOOKLET_PDF_A + CARDIAC_BOOKLET_PDF_B);
+  const bin = atob(CARDIAC_BOOKLET_PDF_A + CARDIAC_BOOKLET_PDF_B + CARDIAC_BOOKLET_PDF_C);
   const bytes = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
   const url = window.URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
@@ -33,7 +34,7 @@ async function downloadBooklet() {
 const FAQS = [
   {
     q: "What is the cardiac-friendly exercise booklet?",
-    a: "It is a free 21-page home exercise booklet from Living With Arthritis for people living with arthritis and a heart condition. It has a simple routine, a guide to how hard an activity should feel, and stretches and breathing, each shown with start and move photos.",
+    a: "It is a free 25-page home exercise booklet from Living With Arthritis for people living with arthritis and a heart condition. It has a simple routine, a guide to how hard an activity should feel, and stretches and breathing, each shown with start and move photos.",
   },
   {
     q: "Do I need to check with my cardiac team before I start?",
@@ -67,7 +68,7 @@ const bookLd = {
   "@id": `${URL}#booklet`,
   name: "Cardiac-friendly exercise booklet",
   description:
-    "A free 21-page home exercise booklet for people living with arthritis and a heart condition, with start and move photos, stretches and breathing.",
+    "A free 25-page home exercise booklet for people living with arthritis and a heart condition, with start and move photos, stretches and breathing.",
   inLanguage: "en-GB",
   encodingFormat: "application/pdf",
   url: URL,
@@ -117,7 +118,7 @@ export default function CardiacFriendlyExerciseBooklet() {
           Cardiac-friendly exercise booklet
         </h1>
         <p className="mb-4 text-lg leading-relaxed text-muted-foreground">
-          A free 21-page home exercise booklet for people living with arthritis and a heart condition.
+          A free 25-page home exercise booklet for people living with arthritis and a heart condition.
           It gives you a gentle, joint-friendly routine, a guide to how hard an activity should feel, and
           stretches and breathing, with a start and move photo for every exercise.
         </p>
