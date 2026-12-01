@@ -99,8 +99,8 @@ export default function CardiacFriendlyExerciseBooklet() {
   return (
     <div className="min-h-dvh bg-background">
       <SeoHead
-        title="Cardiac-friendly exercise booklet (free PDF)"
-        description="Free cardiac-friendly exercise booklet for people with arthritis and a heart condition: moderate effort guide, stretches and photos. Check with your cardiac team first."
+        title="Cardiac-friendly exercise booklet"
+        description="Free cardiac-friendly exercise booklet for people with arthritis and a heart condition. Check with your cardiac team or GP first."
         path={PATH}
         type="article"
       />
