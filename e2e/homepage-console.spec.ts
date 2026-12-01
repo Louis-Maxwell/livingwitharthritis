@@ -31,6 +31,10 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
         }).then(function () { window.__testIngestionDone = true; });`,
       });
     });
+    await page.route("https://tracker.searchableanalytics.com/**", async route => {
+      analyticsScripts.push(route.request().url());
+      await route.fulfill({ contentType: "application/javascript", body: "/* Searchable stub, no telemetry */" });
+    });
     await page.route("https://in.shopiens.ai/**", async route => {
       ingestionRequests++;
       await route.fulfill({ status: 204, headers: { "Access-Control-Allow-Origin": "*" } });
@@ -42,7 +46,7 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
     if (choice === "accepted") {
       await expect.poll(() => ingestionRequests).toBe(1);
       await page.waitForFunction(() => (window as Window & { __testIngestionDone?: boolean }).__testIngestionDone === true);
-      expect(analyticsScripts).toHaveLength(2);
+      expect(analyticsScripts).toHaveLength(3);
     } else {
       // The local deferred loader has executed by the load event.
       await page.waitForLoadState("load");

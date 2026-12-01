@@ -76,7 +76,7 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts).toHaveLength(2);
+    expect(app.scripts).toHaveLength(3);
     expect(app.events).toEqual(["analytics-ready"]);
     const queue = app.win.dataLayer as IArguments[];
     const config = Array.from(queue[1]);
@@ -105,7 +105,7 @@ describe("shipped consent loader", () => {
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(2);
+    expect(app.scripts).toHaveLength(3);
     expect(app.events).toEqual(["analytics-ready"]);
   });
 });
