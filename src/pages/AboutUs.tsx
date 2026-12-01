@@ -361,6 +361,39 @@ const AboutUs = () => {
           </div>
         </section>
 
+        {/* Our history and mission — stated plainly; we are a young charity */}
+        <section
+          aria-labelledby="history-mission-heading"
+          className="container mx-auto max-w-3xl px-4 mb-10"
+        >
+          <div className="rounded-xl border border-border/40 bg-card p-5 md:p-6">
+            <h2 id="history-mission-heading" className="text-xl font-bold text-foreground mb-3">
+              Our history and mission
+            </h2>
+            <p className="text-sm text-foreground leading-relaxed">
+              Living With Arthritis was founded by David Williams and registered as a
+              Charitable Incorporated Organisation with the Charity Commission on
+              15 June 2026 (charity number {CHARITY.number}). We are a young charity,
+              and we would rather say that plainly than dress up a longer history
+              than we have.
+            </p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">
+              The charity exists because of a gap our Operations Director, Louis
+              Maxwell, lived himself: diagnosed at 28, he was left with a photocopied
+              exercise sheet and little else. Too many people get a diagnosis and
+              then have to work out the practical side — movement, pain, work,
+              money — on their own.
+            </p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">
+              Our mission is to close that gap with free, plain-English UK guidance
+              on exercise, diet, pain self-management and benefits, for people living
+              with arthritis and the family members and carers who support them.
+              We are independent: not part of the NHS or of any other arthritis
+              organisation, and our guidance is our own educational information.
+            </p>
+          </div>
+        </section>
+
         {/* What we offer for free: plain, citable summary of real site features */}
         <section
           aria-labelledby="free-offer-heading"
@@ -673,7 +706,41 @@ const AboutUs = () => {
           </div>
         </section>
 
-        
+
+        {/* How clinical review works — the process behind the bylines */}
+        <section id="clinical-review" className="py-16 px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
+              How our clinical review works
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Clinical review is led by one named, registered clinician rather than
+              an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
+              Operations Director, Band 7 First Contact Practitioner and an
+              HCPC-registered physiotherapist (PH128483), and a member of the
+              Chartered Society of Physiotherapy — reviews our clinical guides
+              page by page.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-foreground/90 leading-relaxed">
+              <li>Writers check health statements against primary sources first: NICE guidelines, NHS pages, GOV.UK for benefits, peer-reviewed research and Cochrane reviews.</li>
+              <li>A page shows a reviewer name and a review date only when that review has been completed and recorded. Updated text that is waiting for a fresh review is labelled as such.</li>
+              <li>We revisit pages when the relevant NHS or NICE guidance changes, and each page shows its own review status so you can see where it stands.</li>
+              <li>Found something that looks wrong or out of date? <Link to="/contact" className="text-primary underline underline-offset-2">Contact us</Link> with the page address and a clinician will review it.</li>
+            </ul>
+            <p className="text-sm text-muted-foreground leading-relaxed mt-4">
+              Read the full process in our{" "}
+              <Link to="/editorial-standards" className="text-primary underline underline-offset-2">
+                editorial standards
+              </Link>
+              , or see{" "}
+              <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                Louis Maxwell&rsquo;s reviewer profile
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         <section id="free-resources" className="py-16 px-4 bg-muted/30">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">

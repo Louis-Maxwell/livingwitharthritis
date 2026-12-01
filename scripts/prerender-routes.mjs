@@ -152,6 +152,8 @@ const CURATED = [
   "/guides/carer-support-arthritis-uk",
   "/guides/home-exercises-for-arthritis",
   "/guides/osteoarthritis-exercise-older-adults",
+  "/guides/pip-resources-compared",
+  "/guides/self-management-arthritis",
   "/helpline",
   "/community/connect-groups",
   "/privacy",
