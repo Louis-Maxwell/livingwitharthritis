@@ -12,6 +12,12 @@ const files = ["public/sitemap.xml", "public/sitemap-images.xml"];
 const redirectPaths = exactRedirectPathSet();
 const errors = [];
 const allLocs = new Map();
+// The image sitemap lists the same landing pages as sitemap.xml by design
+// (Google requires the page URL as the parent of each image:loc), so only
+// standard URL sitemaps are checked against each other for overlap.
+const IMAGE_SITEMAP = "public/sitemap-images.xml";
+const pageLocs = new Set();
+const imageLocs = new Set();
 const locPattern = new RegExp("<loc>([^<]+)</loc>", "g");
 
 function fail(file, message) {
@@ -45,10 +51,19 @@ for (const relative of files) {
     if (url.search || url.hash) fail(relative, "query string or fragment in sitemap URL: " + loc);
     if (url.pathname.includes("\\") || /utm_|session|token/i.test(url.pathname)) fail(relative, "tracking or unsafe path: " + loc);
     if (relative === "public/sitemap.xml" && redirectPaths.has(url.pathname)) fail(relative, "redirect source listed: " + loc);
+    if (relative === IMAGE_SITEMAP) {
+      imageLocs.add(loc);
+      continue;
+    }
     const previous = allLocs.get(loc);
     if (previous) fail(relative, "URL also appears in " + previous + ": " + loc);
     else allLocs.set(loc, relative);
+    pageLocs.add(loc);
   }
+}
+
+for (const loc of imageLocs) {
+  if (!pageLocs.has(loc)) fail(IMAGE_SITEMAP, "image sitemap page is not listed in public/sitemap.xml: " + loc);
 }
 
 if (errors.length) {
@@ -56,4 +71,4 @@ if (errors.length) {
   for (const error of errors) console.error("- " + error);
   process.exit(1);
 }
-console.log("sitemap-integrity: validated " + allLocs.size + " unique URLs across " + files.length + " files");
+console.log("sitemap-integrity: validated " + allLocs.size + " unique page URLs and " + imageLocs.size + " image-sitemap pages across " + files.length + " files");
