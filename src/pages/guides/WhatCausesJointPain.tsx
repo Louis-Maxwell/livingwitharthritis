@@ -28,7 +28,7 @@ export default function WhatCausesJointPain() {
 
       <h2>How do I know if my joint pain is arthritis?</h2>
       <p>
-        Only a GP or other health professional can tell you. The <a href={NHS_OA.url} {...ext}>NHS</a> says a GP may suspect osteoarthritis if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer stiffness in the morning can be a sign of rheumatoid arthritis. If you have just been told you have arthritis, our <Link to="/guides/newly-diagnosed">newly diagnosed checklist</Link> explains what to do next.
+        Only a GP or other health professional can tell you. The <a href={NHS_OA.url} {...ext}>NHS</a> says a GP may suspect osteoarthritis if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer stiffness in the morning can be a sign of rheumatoid arthritis. Our <Link to="/guides/arthritis-diagnosis-guide">arthritis diagnosis guide</Link> explains how GPs and specialists diagnose each type, including the blood tests and scans they use. If you have just been told you have arthritis, our <Link to="/guides/newly-diagnosed">newly diagnosed checklist</Link> explains what to do next.
       </p>
 
       <h2>When should I see a GP about joint pain?</h2>

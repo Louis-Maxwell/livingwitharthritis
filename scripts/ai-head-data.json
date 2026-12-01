@@ -1018,7 +1018,7 @@
     "faqs": [
       {
         "q": "Which UK arthritis charities offer free resources?",
-        "a": "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are independent of Arthritis UK — use each organisation for what it does best."
+        "a": "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are not part of any other arthritis organisation — use each organisation for what it does best."
       },
       {
         "q": "How do the main free UK arthritis support services differ?",
@@ -8970,6 +8970,110 @@
       {
         "q": "Does self-management differ by type of arthritis?",
         "a": "Yes. In osteoarthritis, activity, muscle strength and weight are central. In rheumatoid arthritis and other inflammatory types, taking disease-modifying medicines as prescribed and keeping monitoring blood tests matters most, with activity and pacing on top. In gout, long-term urate-lowering treatment and lifestyle changes reduce further attacks. Your care team can advise on your type."
+      }
+    ]
+  },
+  "/guides/arthritis-diagnosis-guide": {
+    "title": "Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK | Living With Arthritis",
+    "description": "How arthritis is diagnosed in the UK: what happens at your GP appointment, referral to rheumatology, the blood tests and scans explained, typical timescales, and what happens after a diagnosis.",
+    "question": "How is arthritis diagnosed?",
+    "answer": "Arthritis is usually diagnosed by a GP or rheumatologist from your symptoms, an examination of your joints and, where needed, blood tests or scans. Osteoarthritis is often diagnosed from symptoms alone. Inflammatory types such as rheumatoid arthritis need blood tests and a prompt specialist referral, because early treatment protects joints.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "Arthritis diagnosis guide",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How is arthritis diagnosed?",
+        "a": "A GP or specialist asks about your symptoms and examines your joints. Osteoarthritis is often diagnosed from the pattern of symptoms alone: the NHS says a GP may suspect it if you are 45 or older, pain is worse when you use the joint and morning stiffness lasts less than 30 minutes. If an inflammatory type is possible, blood tests and a referral to rheumatology follow."
+      },
+      {
+        "q": "What happens at a GP appointment for joint pain?",
+        "a": "The GP will ask when the pain started, which joints are affected, how long morning stiffness lasts and what the pain stops you doing. They will examine the joints for swelling, warmth, movement and strength, and may arrange blood tests. Many people are diagnosed and given a treatment plan by their GP; others are referred to a rheumatologist or physiotherapist."
+      },
+      {
+        "q": "Which blood tests are used to diagnose arthritis?",
+        "a": "Tests for inflammation (ESR and CRP) show whether inflammation is present but not its cause. Rheumatoid factor and anti-CCP antibodies support a diagnosis of rheumatoid arthritis, and a uric acid test supports gout. Blood tests alone cannot confirm or rule out arthritis: some people with rheumatoid arthritis have normal results, so the specialist weighs the tests alongside your symptoms and examination."
+      },
+      {
+        "q": "Will I need an X-ray or scan to diagnose arthritis?",
+        "a": "Not always. Osteoarthritis is usually diagnosed without an X-ray, although one may be arranged if the diagnosis is unclear or another problem needs ruling out. X-rays can show joint damage in established arthritis. Ultrasound can show inflammation in and around joints, and MRI is sometimes used to look at early inflammation or damage in more detail."
+      },
+      {
+        "q": "How quickly should I be referred to a rheumatologist?",
+        "a": "NICE recommends that a GP refers anyone with suspected persistent joint inflammation (synovitis) that has no clear cause promptly, within 3 working days, because starting treatment early protects joints. A hot, swollen joint with a high temperature needs urgent same-day advice, as it can be a joint infection. In England you also have a legal right to start consultant-led treatment within 18 weeks of referral, although actual waits vary."
+      },
+      {
+        "q": "What happens after I am diagnosed with arthritis?",
+        "a": "You should leave with a treatment plan: medicines if they are needed, activity and pain-relief advice, and a follow-up arrangement. Inflammatory types need regular monitoring, including blood tests while on disease-modifying medicines. Ask what to do in a flare and who to contact between appointments. Our newly diagnosed guide sets out the first steps and the support available."
+      }
+    ]
+  },
+  "/guides/first-rheumatology-appointment": {
+    "title": "Your First Rheumatology Appointment: How to Prepare | Living With Arthritis",
+    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask, and what happens at the appointment and afterwards.",
+    "question": "How to prepare for your first rheumatology appointment",
+    "answer": "Prepare for your first rheumatology appointment by tracking your symptoms for a few weeks: where it hurts, morning stiffness and how long it lasts, swelling and what helps. Take a list of your medicines, your questions and any recent test results. The specialist will examine your joints and may arrange blood tests or scans.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "First rheumatology appointment",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What happens at a first rheumatology appointment?",
+        "a": "The specialist (a rheumatologist, sometimes with a specialist nurse) takes a detailed history: when symptoms started, which joints are affected, and how they affect your daily life. They examine your joints and may check your skin, nails, heart and lungs. Blood tests, and sometimes an X-ray or ultrasound scan, are often arranged, and you may be weighed and asked for a urine sample."
+      },
+      {
+        "q": "What should I take to my first rheumatology appointment?",
+        "a": "Take a list of all your medicines, including anything you buy yourself and any supplements, plus your allergies. Take your symptom notes and any photographs of swollen joints or rashes, recent blood test results or scan reports if you have them, and your written questions. Wear loose clothing so the specialist can examine your joints easily."
+      },
+      {
+        "q": "Will I get a diagnosis at my first rheumatology appointment?",
+        "a": "Often the specialist can make or strongly suspect a diagnosis on the day, but not always. Some diagnoses need blood test or scan results first, and early inflammatory arthritis can be hard to pin down. If the diagnosis is not certain, you should still leave knowing what happens next: which tests are planned, when you will be seen again and who to contact in the meantime."
+      },
+      {
+        "q": "What questions should I ask at my first rheumatology appointment?",
+        "a": "Ask what type of arthritis they think you have and how sure they are; what treatment they recommend and why; what the medicines' benefits and side effects are and which monitoring blood tests you will need; what to do in a flare; how active you should stay; and who to contact between appointments if things get worse."
+      },
+      {
+        "q": "Can I take someone with me to my rheumatology appointment?",
+        "a": "Yes, you can usually take a relative or friend. They can help you remember what was said, add things you might forget about how your symptoms affect you, and take notes. If you need an interpreter or other support, contact the department before the appointment so it can be arranged."
+      },
+      {
+        "q": "What happens after my first rheumatology appointment?",
+        "a": "The department writes to your GP with the diagnosis and plan, and you should receive a copy. Treatment may start on the day or after test results. For inflammatory arthritis, NICE recommends starting a disease-modifying medicine as soon as possible after diagnosis, with regular blood-test monitoring. You will usually have a follow-up appointment and a contact number for the specialist nurse team."
       }
     ]
   }
