@@ -113,6 +113,7 @@ export default function PipAssessmentArthritis() {
       <h2>Related guides</h2>
       <ul>
         <li><Link to="/guides/benefits-pip">PIP and benefits for arthritis</Link></li>
+        <li><Link to="/guides/pip-resources-compared">PIP help compared: where to get guidance</Link></li>
         <li><Link to="/guides/pip-vs-attendance-allowance">PIP or Attendance Allowance?</Link></li>
         <li><Link to="/guides/caring-for-someone-with-arthritis">Caring for someone with arthritis</Link></li>
       </ul>

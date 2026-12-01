@@ -50,6 +50,24 @@ type GeoSchemaEntry = {
 };
 const GEO_SCHEMA = geoPageSchema as unknown as Record<string, GeoSchemaEntry>;
 
+/**
+ * The one date source for a subpage edition: the geo schema entry when it
+ * carries one, otherwise the recorded condition-subpage review date.
+ * Juvenile arthritis has its own recorded edition date. Only real,
+ * recorded dates are ever used — never "today".
+ */
+function subpageDateModified(path: string, condSlug: string): string {
+  return GEO_SCHEMA[path]?.dateModified
+    ?? (condSlug === "juvenile-arthritis" ? "2026-11-24" : REVIEW_RECORDS.conditionSubpage);
+}
+
+const formatGbDate = (iso: string) =>
+  new Date(`${iso}T00:00:00`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+
 const isSubpage = (v: string | undefined): v is SubpageSlug =>
   !!v && (subpageSlugs as readonly string[]).includes(v);
 
@@ -109,8 +127,7 @@ const ConditionSubpagePage = () => {
         geographicArea: { "@type": "Country", name: "United Kingdom" },
       },
       // Only real dates: never stamp "today" as the modified date.
-      dateModified: geo?.dateModified
-        ?? (cond.slug === "juvenile-arthritis" ? "2026-11-24" : REVIEW_RECORDS.conditionSubpage),
+      dateModified: subpageDateModified(path, cond.slug),
       // reviewedBy is only attached when the review record covers this edition.
       ...(geo?.reviewedBy === "maxwell"
         ? { reviewedBy: LOUIS_MAXWELL_REF, ...(geo.lastReviewed ? { lastReviewed: geo.lastReviewed } : {}) }
@@ -119,13 +136,30 @@ const ConditionSubpagePage = () => {
         ? { citation: geo.citations.map((c) => ({ "@type": "CreativeWork", name: c.name, url: c.url })) }
         : {}),
     };
+    // An Article node alongside the MedicalWebPage one, so article-level
+    // extractors see a headline, the organisation as author and the same
+    // recorded modified date. Dates come only from subpageDateModified.
+    const articleLd = {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: title,
+      description,
+      url,
+      inLanguage: "en-GB",
+      dateModified: medicalLd.dateModified,
+      author: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
+      publisher: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
+    };
     // BreadcrumbList intentionally not emitted here — <PageBreadcrumb> below covers it.
     // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
-    const s = document.createElement("script");
-    s.type = "application/ld+json";
-    s.text = JSON.stringify(medicalLd);
-    document.head.appendChild(s);
-    return () => s.remove();
+    const nodes = [medicalLd, articleLd].map((ld) => {
+      const s = document.createElement("script");
+      s.type = "application/ld+json";
+      s.text = JSON.stringify(ld);
+      document.head.appendChild(s);
+      return s;
+    });
+    return () => nodes.forEach((n) => n.remove());
   }, [condition, subpage]);
 
   if (!isSubpage(subpage)) return <Navigate to="/conditions/arthritis" replace />;
@@ -138,6 +172,7 @@ const ConditionSubpagePage = () => {
 
   const sub = content[subpage];
   const path = `/conditions/${cond.slug}/${subpage}`;
+  const dateModified = subpageDateModified(path, cond.slug);
   const subLabel = subpageLabel[subpage];
   const lcName = cond.name.toLowerCase();
   const title = subpageTitle(cond.name, subpage);
@@ -178,6 +213,10 @@ const ConditionSubpagePage = () => {
             {sub.headline}
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">{sub.intro}</p>
+          <p className="text-sm text-muted-foreground mt-4">
+            By Living With Arthritis · Last updated{" "}
+            <time dateTime={dateModified}>{formatGbDate(dateModified)}</time>
+          </p>
         </header>
 
         {cond.slug === "juvenile-arthritis" && <ChildArthritisSafety />}

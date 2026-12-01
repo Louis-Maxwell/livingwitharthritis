@@ -157,6 +157,7 @@ export default function BenefitsPIPGuide() {
               <li><strong>Turned down or awarded less than you expected:</strong> see <a href="#challenge" className="text-primary underline">how to challenge the decision</a>. Time limits apply, so act soon.</li>
               <li><strong>Over State Pension age:</strong> new PIP claims usually need you to be under State Pension age. Read our <Link to="/blog/attendance-allowance-arthritis-frailty-uk" className="text-primary underline">Attendance Allowance guide</Link> instead.</li>
               <li><strong>Caring for someone with arthritis:</strong> see <Link to="/blog/carers-allowance-help-if-you-care-for-someone" className="text-primary underline">Carer's Allowance</Link> and get <a href="#free-help" className="text-primary underline">free, independent help</a> with the claim.</li>
+              <li><strong>Not sure where to get help:</strong> compare the main sources of free PIP guidance — Citizens Advice, Arthritis UK, Turn2us, Disability Rights UK and us — in <Link to="/guides/pip-resources-compared" className="text-primary underline">PIP help compared</Link>.</li>
             </ul>
             <p className="text-xs text-muted-foreground mt-4 mb-0">This guide is general information, not benefits advice. A free adviser, such as Citizens Advice, can look at your own situation.</p>
           </section>

@@ -8864,5 +8864,119 @@
     "reviewedBy": "Louis Maxwell",
     "reviewerCredentials": "HCPC PH128483",
     "lastReviewed": "2026-11-30"
+  },
+  "/guides/pip-resources-compared": {
+    "title": "PIP Help Compared: Where to Get PIP Guidance in the UK | Living With Arthritis",
+    "description": "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how the PIP assessment process works for arthritis.",
+    "question": "PIP help compared: where to get guidance",
+    "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "PIP help compared",
+    "sources": [
+      {
+        "name": "GOV.UK: Personal Independence Payment (PIP)",
+        "url": "https://www.gov.uk/pip"
+      },
+      {
+        "name": "Citizens Advice: Personal Independence Payment (PIP)",
+        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/"
+      },
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "Turn2us: Benefits calculator and grants search",
+        "url": "https://www.turn2us.org.uk/"
+      },
+      {
+        "name": "Disability Rights UK: PIP guidance",
+        "url": "https://www.disabilityrightsuk.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where can I get free help with a PIP claim?",
+        "a": "Citizens Advice gives free, independent help with eligibility, the claim form, assessments and challenging a decision, online, by phone and in person. Local advice services and disability charities can also help. Our helpline can talk through how arthritis affects daily living and mobility, and our PIP guide explains each stage of the claim."
+      },
+      {
+        "q": "Which PIP guidance is best for arthritis?",
+        "a": "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, such as ours and Arthritis UK's, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities."
+      },
+      {
+        "q": "How does the PIP assessment process work?",
+        "a": "You start a claim, complete the 'How your disability affects you' form, and may then be invited to an assessment with a health professional. They suggest how you score against 12 activities; a DWP case manager decides. Eight points gives the standard rate of a part and 12 points the enhanced rate. Our assessment guide explains each step."
+      },
+      {
+        "q": "Can you get PIP for osteoarthritis?",
+        "a": "PIP is not awarded for a diagnosis label. It is based on how your condition affects your daily living and mobility on most days, and whether you can do each activity reliably: safely, to an acceptable standard, repeatedly and in a reasonable time. Osteoarthritis can score points where pain, stiffness or fatigue limit activities in that way."
+      },
+      {
+        "q": "What evidence helps a PIP claim for arthritis?",
+        "a": "Evidence that shows how you manage on most days: a diary of daily living and mobility over a few weeks, prescription lists, care plans, and letters or reports from your GP, physiotherapist or rheumatology team. Describe bad days as well as good ones, and how long tasks take. Our free PIP evidence diary is a simple way to record this."
+      },
+      {
+        "q": "What if my PIP claim is turned down?",
+        "a": "You can ask the DWP to look at the decision again. This is called mandatory reconsideration, and you usually have one month from the date on your decision letter. Citizens Advice gives free help with reconsiderations and with appeals to a tribunal if the decision does not change."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-01"
+  },
+  "/guides/self-management-arthritis": {
+    "title": "Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis",
+    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",
+    "question": "Self-management for arthritis: what helps day to day",
+    "answer": "Self-management means the things you do yourself, alongside your treatment, to live well with arthritis. The NHS advises keeping active, keeping to a healthy weight, pacing activities and using pain relief sensibly. The mix differs by type: exercise and weight matter most in osteoarthritis, while prescribed medicines control inflammation in rheumatoid arthritis.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "Self-management for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does self-management mean for arthritis?",
+        "a": "It means the everyday steps you take yourself, alongside your medical treatment: staying active, pacing tasks, managing pain, looking after your weight, sleep and mood, and knowing what to do in a flare. It does not mean managing without help; your GP, physiotherapist and care team stay part of the plan."
+      },
+      {
+        "q": "Can self-management replace my arthritis medication?",
+        "a": "No. For inflammatory types such as rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, because it controls the inflammation that damages joints. Self-management sits alongside prescribed treatment and can make it work better. Never stop a prescribed medicine without talking to your care team."
+      },
+      {
+        "q": "What self-management helps osteoarthritis most?",
+        "a": "The NHS says regular exercise, losing weight if you are overweight and wearing suitable footwear can help osteoarthritis, and that it does not necessarily get worse over time. Strengthening the muscles around a joint supports it, and a physiotherapist can help you build up activity gradually and safely."
+      },
+      {
+        "q": "How do I pace myself with arthritis?",
+        "a": "Break bigger jobs into smaller parts, spread demanding tasks through the day or week, and plan rest breaks before you are exhausted rather than after. Many people keep a simple diary of activity, pain and fatigue for a few weeks to spot the pattern of good and bad days, then plan around it."
+      },
+      {
+        "q": "What should I do when my arthritis flares?",
+        "a": "Ease off the affected joint without stopping movement completely, use the pain relief your GP or pharmacist has advised, and follow any flare plan you have agreed with your care team. Contact your GP or NHS 111 if a joint is hot and swollen, you have a temperature, or a flare is much worse than usual or does not settle."
+      },
+      {
+        "q": "Does self-management differ by type of arthritis?",
+        "a": "Yes. In osteoarthritis, activity, muscle strength and weight are central. In rheumatoid arthritis and other inflammatory types, taking disease-modifying medicines as prescribed and keeping monitoring blood tests matters most, with activity and pacing on top. In gout, long-term urate-lowering treatment and lifestyle changes reduce further attacks. Your care team can advise on your type."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-01"
   }
 }

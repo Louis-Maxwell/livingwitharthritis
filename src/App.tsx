@@ -146,6 +146,8 @@ const UkArthritisHelplines = lazyWithRetry(() => import("./pages/guides/UkArthri
 const CarerSupportArthritis = lazyWithRetry(() => import("./pages/guides/CarerSupportArthritis"));
 const HomeExercisesForArthritis = lazyWithRetry(() => import("./pages/guides/HomeExercisesForArthritis"));
 const OsteoarthritisExerciseOlderAdults = lazyWithRetry(() => import("./pages/guides/OsteoarthritisExerciseOlderAdults"));
+const PipResourcesCompared = lazyWithRetry(() => import("./pages/guides/PipResourcesCompared"));
+const SelfManagementArthritis = lazyWithRetry(() => import("./pages/guides/SelfManagementArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -458,6 +460,8 @@ function AnimatedRoutes() {
         <Route path="/guides/carer-support-arthritis-uk" element={<CarerSupportArthritis />} />
         <Route path="/guides/home-exercises-for-arthritis" element={<HomeExercisesForArthritis />} />
         <Route path="/guides/osteoarthritis-exercise-older-adults" element={<OsteoarthritisExerciseOlderAdults />} />
+        <Route path="/guides/pip-resources-compared" element={<PipResourcesCompared />} />
+        <Route path="/guides/self-management-arthritis" element={<SelfManagementArthritis />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
         <Route path="/guides/steroids-for-arthritis" element={<SteroidsGuide />} />
         <Route path="/guides/azathioprine-for-arthritis" element={<AzathioprineGuide />} />
