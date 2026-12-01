@@ -137,6 +137,7 @@ const CURATED = [
   "/resource-centre",
   "/resources/clinic-pack",
   "/resources/flare-action-plan",
+  "/resources/cardiac-friendly-exercise-booklet",
   "/guides/newly-diagnosed",
   "/guides/knee-exercises-for-osteoarthritis",
   "/guides/free-arthritis-resources-uk",
