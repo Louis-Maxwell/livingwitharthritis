@@ -46,6 +46,8 @@ export const BEST_PAGES = [
   ['Where to get PIP guidance: sources compared', ['/guides/pip-resources-compared']],
   ['Self-management techniques for arthritis', ['/guides/self-management-arthritis', '/living-with-arthritis']],
   ['Arthritis diet advice and the anti-inflammatory diet', ['/guides/diet', '/blog/anti-inflammatory-diet']],
+  ['How is arthritis diagnosed in the UK?', ['/guides/arthritis-diagnosis-guide']],
+  ['How to prepare for your first rheumatology appointment', ['/guides/first-rheumatology-appointment', '/guides/arthritis-diagnosis-guide']],
   ['Newly diagnosed with arthritis: first steps and support', ['/guides/newly-diagnosed']],
   ['Newly diagnosed with rheumatoid arthritis: what to do', ['/guides/newly-diagnosed-rheumatoid-arthritis', '/conditions/rheumatoid-arthritis']],
   ['What causes joint pain?', ['/guides/what-causes-joint-pain']],

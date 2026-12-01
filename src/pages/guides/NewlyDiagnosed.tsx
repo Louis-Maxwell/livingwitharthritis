@@ -582,6 +582,8 @@ export default function NewlyDiagnosed() {
               <li>Money: our <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">PIP guide</Link> and free <Link to="/resources/pip-evidence-diary" className="text-primary underline underline-offset-2">PIP evidence diary</Link>.</li>
               <li>Family and carers: <Link to="/guides/caring-for-someone-with-arthritis" className="text-primary underline underline-offset-2">caring for someone with arthritis</Link>.</li>
               <li>Not sure what is causing your pain? Read <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">what causes joint pain</Link>.</li>
+              <li>Still waiting for tests or answers? Read <Link to="/guides/arthritis-diagnosis-guide" className="text-primary underline underline-offset-2">how arthritis is diagnosed</Link>, including referral and the blood tests explained.</li>
+              <li>First specialist appointment coming up? Read <Link to="/guides/first-rheumatology-appointment" className="text-primary underline underline-offset-2">how to prepare for your first rheumatology appointment</Link>.</li>
             </ul>
             <p className="text-sm text-muted-foreground mt-4">
               Sources: <a href="https://www.nhs.uk/conditions/arthritis/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">NHS: Arthritis</a> (MSK self-referral). Charity helpline numbers as published on each charity&apos;s own website, checked 28 November 2026.

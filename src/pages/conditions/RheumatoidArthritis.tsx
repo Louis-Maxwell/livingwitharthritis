@@ -330,6 +330,8 @@ const RheumatoidArthritis = () => (
               title: "Flare-ups & support",
               links: [
                 { label: "Managing arthritis flare-ups", to: "/arthritis-flare-ups" },
+                { label: "How rheumatoid arthritis is diagnosed", to: "/guides/arthritis-diagnosis-guide" },
+                { label: "Your first rheumatology appointment", to: "/guides/first-rheumatology-appointment" },
                 { label: "Help while waiting for rheumatology", to: "/arthritis-waiting-list-help" },
                 { label: "Community & peer support", to: "/community" },
                 { label: "Browse the Advice Hub", to: "/blog-hub" },
