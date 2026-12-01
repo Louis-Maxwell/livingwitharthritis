@@ -1,0 +1,41 @@
+# Dependency Review on pull requests: fails the PR if it would introduce a
+# dependency with a known high-severity vulnerability, and posts a summary
+# comment of the dependency changes on the PR.
+#
+# This closes the gap the other workflows leave: Dependabot and npm audit
+# scan the dependencies already in the tree, while this checks the changes
+# a PR is about to add, before they merge.
+#
+# Together, the workflows now cover:
+#   - Gitleaks          -> leaked secrets in commits
+#   - Dependabot        -> vulnerable dependency versions
+#   - CodeQL            -> vulnerable patterns in your own code
+#   - Dependency Review -> vulnerable dependencies a PR would add (this file)
+#   - Scorecard         -> supply-chain security best-practice posture
+
+name: Dependency Review
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: dependency-review-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dependency-review:
+    name: Dependency Review
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Dependency Review
+        uses: actions/dependency-review-action@v5
+        with:
+          fail-on-severity: high
+          comment-summary-in-pr: true
