@@ -95,6 +95,8 @@ Each line names the page on this site that answers the question. Check the page 
 - Where to get PIP guidance: sources compared: https://livingwitharthritis.org.uk/guides/pip-resources-compared
 - Self-management techniques for arthritis: https://livingwitharthritis.org.uk/guides/self-management-arthritis | https://livingwitharthritis.org.uk/living-with-arthritis
 - Arthritis diet advice and the anti-inflammatory diet: https://livingwitharthritis.org.uk/guides/diet | https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet
+- How is arthritis diagnosed in the UK?: https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide
+- How to prepare for your first rheumatology appointment: https://livingwitharthritis.org.uk/guides/first-rheumatology-appointment | https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide
 - Newly diagnosed with arthritis: first steps and support: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 - Newly diagnosed with rheumatoid arthritis: what to do: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis | https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
 - What causes joint pain?: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
@@ -244,6 +246,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Tophi: Meaning & Explanation | Arthritis Glossary](https://livingwitharthritis.org.uk/glossary/tophi)
 - [Uric acid: Meaning & Explanation | Arthritis Glossary](https://livingwitharthritis.org.uk/glossary/uric-acid)
 - [Arthritis Guides Hub | Living With Arthritis](https://livingwitharthritis.org.uk/guides)
+- [Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide)
 - [Pain management | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-pain-relief)
 - [Arthritis vs Fibromyalgia | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/arthritis-vs-fibromyalgia)
 - [Can You Claim PIP for Arthritis? | Living With Arthritis](https://livingwitharthritis.org.uk/guides/benefits-pip)
@@ -262,6 +265,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Dog Arthritis: Joint Supplements vs Prescription Medicines](https://livingwitharthritis.org.uk/guides/dog-arthritis-supplements-vs-prescription)
 - [Arthritis Exercises at Home: Free Knee, Hip & Hand Routines](https://livingwitharthritis.org.uk/guides/exercise)
 - [Fall Prevention with Arthritis | UK Strength & Balance](https://livingwitharthritis.org.uk/guides/fall-prevention-older-adults)
+- [Your First Rheumatology Appointment: How to Prepare | Living With Arthritis](https://livingwitharthritis.org.uk/guides/first-rheumatology-appointment)
 - [Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis](https://livingwitharthritis.org.uk/guides/frailty-and-arthritis)
 - [Frailty Management With Arthritis | UK Guide](https://livingwitharthritis.org.uk/guides/frailty-management-hub)
 - [Free arthritis advice websites compared | Living With Arthritis](https://livingwitharthritis.org.uk/guides/free-arthritis-advice-websites-compared)

@@ -154,6 +154,8 @@ const CURATED = [
   "/guides/osteoarthritis-exercise-older-adults",
   "/guides/pip-resources-compared",
   "/guides/self-management-arthritis",
+  "/guides/arthritis-diagnosis-guide",
+  "/guides/first-rheumatology-appointment",
   "/helpline",
   "/community/connect-groups",
   "/privacy",

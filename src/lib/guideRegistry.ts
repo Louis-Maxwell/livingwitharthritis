@@ -161,6 +161,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/arthritis-diagnosis-guide",
+    title: "Arthritis diagnosis guide",
+    description: "How arthritis is diagnosed in the UK: the GP appointment, referral to rheumatology, blood tests and scans explained, and typical timescales.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/first-rheumatology-appointment",
+    title: "Your first rheumatology appointment",
+    description: "How to prepare: what to track and photograph, what to take, the questions to ask and what happens on the day.",
+    cluster: "support",
+  },
+  {
     path: "/guides/frailty-and-arthritis",
     title: "Frailty and arthritis",
     description: "What frailty is and NHS advice on strength, balance and preventing falls when you have arthritis.",
