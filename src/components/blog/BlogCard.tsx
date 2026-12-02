@@ -109,8 +109,7 @@ const BlogCard = ({
           <img
             src={safeCoverSrc(cover.src)}
             {...(coverSrcSet ? { srcSet: coverSrcSet, sizes: coverSizes } : {})}
-            alt=""
-            aria-hidden="true"
+            alt={title}
             width={640}
             height={360}
             loading={priority ? "eager" : "lazy"}
