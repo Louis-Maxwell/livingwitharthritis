@@ -27,7 +27,7 @@ const jsonLd = {
   "url": URL,
   "inLanguage": "en-GB",
   "datePublished": "2026-06-12",
-  "dateModified": "2026-06-12",
+  "dateModified": "2026-12-02",
   "author": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE },
   "publisher": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE, "logo": { "@type": "ImageObject", "url": `${BASE}/og/landing-share.png` } },
   "about": {
@@ -56,7 +56,8 @@ const faqLd = {
     { "@type": "Question", "name": "Is elbow pain always arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "No. The most common causes of elbow pain in UK adults are tennis elbow (lateral epicondylitis) and golfer's elbow (medial epicondylitis) — tendon overload conditions rather than joint arthritis. True elbow arthritis is less common and usually follows an old fracture or develops in people with rheumatoid arthritis." } },
     { "@type": "Question", "name": "What is the best exercise for elbow arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Gentle range-of-motion work — bending and straightening the elbow within a pain-free range, plus forearm rotations (palm up, palm down) — is the most evidence-supported routine. Light isometric grip work protects forearm strength without loading the joint." } },
     { "@type": "Question", "name": "Should I see a GP about elbow pain?", "acceptedAnswer": { "@type": "Answer", "text": "See your GP if elbow pain lasts more than six weeks, wakes you at night, locks or catches, or is accompanied by tingling into the ring and little fingers — that pattern can indicate ulnar nerve irritation that benefits from early treatment." } },
-    { "@type": "Question", "name": "Can elbow arthritis be cured?", "acceptedAnswer": { "@type": "Answer", "text": "Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases." } }
+    { "@type": "Question", "name": "Can elbow arthritis be cured?", "acceptedAnswer": { "@type": "Answer", "text": "Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases." } },
+    { "@type": "Question", "name": "What happens after my GP refers me for elbow arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Most people are referred first to physiotherapy or a musculoskeletal (MSK) service for assessment and a graded exercise plan. If inflammatory arthritis is suspected, the referral goes to rheumatology instead. Bring a list of your symptoms, how long they have lasted, and the medicines you take." } }
   ]
 };
 
@@ -274,7 +275,7 @@ const ElbowArthritis = () => (
             <li>Night pain wakes you regularly</li>
             <li>You have known rheumatoid or psoriatic arthritis and a new flare</li>
           </ul>
-          <p>If your appointment is delayed, our <Link to="/arthritis-waiting-list-help" className="text-primary underline">waiting-list help guide</Link> covers what you can do in the meantime.</p>
+          <p>If your appointment is delayed, our <Link to="/arthritis-waiting-list-help" className="text-primary underline">waiting-list help guide</Link> covers what you can do in the meantime. If you are still waiting for a confirmed diagnosis, <Link to="/guides/arthritis-diagnosis-guide" className="text-primary underline">how arthritis is diagnosed</Link> explains the tests and scans your GP may use, and <Link to="/guides/first-rheumatology-appointment" className="text-primary underline">your first rheumatology appointment</Link> explains what happens if inflammatory arthritis is suspected.</p>
         </Section>
 
         <ArticleFaqSection
@@ -322,6 +323,7 @@ const ElbowArthritis = () => (
               title: "Support",
               links: [
                 { label: "Managing flare-ups", to: "/arthritis-flare-ups" },
+                { label: "Self-management for arthritis", to: "/guides/self-management-arthritis" },
                 { label: "Help while waiting for care", to: "/arthritis-waiting-list-help" },
                 { label: "Self-help tool", to: "/self-help" },
               ],

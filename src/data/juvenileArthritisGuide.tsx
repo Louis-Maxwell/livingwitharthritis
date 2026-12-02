@@ -43,6 +43,27 @@ export const juvenileArthritisData: ConditionPageData = {
     "JIA is not something a child catches from another person",
     "Nothing a child or parent did or did not do caused their JIA",
   ],
+  diagnosis: (
+    <>
+      <p>
+        Assessment starts with your GP. Arrange an appointment for any child
+        with joint pain, swelling or stiffness, or an unexplained limp — do
+        not wait for symptoms to last a set number of weeks.
+      </p>
+      <p>
+        The GP can refer your child to a paediatric rheumatology team. The
+        team examines the joints, asks about fevers, rashes and tiredness,
+        and arranges the tests and follow-up your child needs. Regular eye
+        screening is part of assessment, because JIA eye inflammation
+        (uveitis) often has no symptoms.
+      </p>
+      <p>
+        Before the appointment, note when symptoms appear, which joints are
+        affected, and how your child is managing at school and in play. This
+        helps the team build a treatment and monitoring plan for your child.
+      </p>
+    </>
+  ),
   treatments: [
     "An individual treatment and monitoring plan from paediatric rheumatology",
     "Medicines to control inflammation, selected and monitored for the child",
@@ -105,6 +126,11 @@ export const juvenileArthritisData: ConditionPageData = {
       question: "Can my child still play sport?",
       answer:
         "When JIA is assessed and well controlled, children can often take part in activities they enjoy. The paediatric physiotherapist and school should agree adaptations for the individual child, particularly during a flare or after a procedure. Do not apply an adult exercise programme to a child.",
+    },
+    {
+      question: "How is JIA diagnosed?",
+      answer:
+        "Your GP assesses joint problems or an unexplained limp and can refer your child to a paediatric rheumatology team. The team examines the joints, asks about fevers, rashes and tiredness, and arranges tests, follow-up and regular eye screening. Do not wait for symptoms to last a set number of weeks before seeking assessment.",
     },
   ],
   related: [
