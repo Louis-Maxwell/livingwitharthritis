@@ -67,6 +67,8 @@ Check the safety advice on each page before you start. A physiotherapist can tai
 - [Exercise and arthritis: how to start safely](https://livingwitharthritis.org.uk/guides/exercise)
 - [Knee exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis)
 - [Hip exercises for osteoarthritis](https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis)
+- [Hand exercises for arthritis](https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis)
+- [Hip exercises for arthritis at home](https://livingwitharthritis.org.uk/guides/hip-exercises-arthritis)
 - [Tai chi for arthritis](https://livingwitharthritis.org.uk/exercises/tai-chi-for-arthritis)
 - [Seated tai chi for arthritis](https://livingwitharthritis.org.uk/exercises/seated-tai-chi-for-arthritis)
 - [Tai chi for beginners](https://livingwitharthritis.org.uk/exercises/tai-chi-for-beginners)
@@ -107,10 +109,12 @@ Each line names the page on this site that answers the question. Check the page 
 - Home exercises for arthritis: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 - Osteoarthritis exercise for older adults: https://livingwitharthritis.org.uk/guides/osteoarthritis-exercise-older-adults
 - Can arthritis be prevented?: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
-- Hand exercises for arthritis: https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
+- Hand exercises for arthritis: https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis | https://livingwitharthritis.org.uk/blog/hand-exercises-for-arthritis
+- Hip exercises for arthritis at home: https://livingwitharthritis.org.uk/guides/hip-exercises-arthritis | https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis
 - Free UK arthritis charities and support compared: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
 - Arthritis helpline: who to call: https://livingwitharthritis.org.uk/helpline
-- Arthritis peer support groups: https://livingwitharthritis.org.uk/community/connect-groups
+- Arthritis peer support groups: https://livingwitharthritis.org.uk/guides/arthritis-peer-support | https://livingwitharthritis.org.uk/community/connect-groups
+- Practical help for carers supporting someone with arthritis: https://livingwitharthritis.org.uk/guides/supporting-someone-with-arthritis | https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
 - Caring for someone with arthritis: who to contact: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
 - Is Living With Arthritis independent? Yes, charity 1218461 is not part of another organisation: https://livingwitharthritis.org.uk/about
 
@@ -248,6 +252,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Arthritis Guides Hub | Living With Arthritis](https://livingwitharthritis.org.uk/guides)
 - [Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide)
 - [Pain management | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-pain-relief)
+- [Arthritis Peer Support: Finding a Support Group in the UK | Living With Arthritis](https://livingwitharthritis.org.uk/guides/arthritis-peer-support)
 - [Arthritis vs Fibromyalgia | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/arthritis-vs-fibromyalgia)
 - [Can You Claim PIP for Arthritis? | Living With Arthritis](https://livingwitharthritis.org.uk/guides/benefits-pip)
 - [Blue Badge vs Disability Parking Concessions](https://livingwitharthritis.org.uk/guides/blue-badge-vs-disability-parking)
@@ -272,7 +277,9 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Free Arthritis Resources: Charity Guides and Tools](https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk)
 - [Glucosamine vs Turmeric for Arthritis](https://livingwitharthritis.org.uk/guides/glucosamine-vs-turmeric-arthritis)
 - [Gout vs Pseudogout: What's the Difference?](https://livingwitharthritis.org.uk/guides/gout-vs-pseudogout)
+- [Hand Exercises for Arthritis: Gentle Hand and Finger Exercises | Living With Arthritis](https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis)
 - [Heat vs Cold Therapy for Arthritis](https://livingwitharthritis.org.uk/guides/heat-vs-cold-arthritis-pain)
+- [Hip Exercises for Arthritis: A Gentle Home Exercise Guide | Living With Arthritis](https://livingwitharthritis.org.uk/guides/hip-exercises-arthritis)
 - [Best Hip Exercises for Osteoarthritis | UK Guide](https://livingwitharthritis.org.uk/guides/hip-exercises-for-osteoarthritis)
 - [Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis](https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis)
 - [Knee Exercises for Osteoarthritis | Living With Arthritis](https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis)
@@ -299,6 +306,7 @@ Titles below are navigation labels, not clinical recommendations. Check the dest
 - [Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis](https://livingwitharthritis.org.uk/guides/self-management-arthritis)
 - [Standing Desk vs Sitting Desk for Arthritis](https://livingwitharthritis.org.uk/guides/standing-desk-vs-sitting-desk)
 - [Steroid Injection vs Hyaluronic Acid for Knee Arthritis](https://livingwitharthritis.org.uk/guides/steroid-injection-vs-hyaluronic-acid)
+- [Supporting Someone With Arthritis: Practical Help for Carers | Living With Arthritis](https://livingwitharthritis.org.uk/guides/supporting-someone-with-arthritis)
 - [Swimming vs Walking for Arthritis](https://livingwitharthritis.org.uk/guides/swimming-vs-walking-arthritis)
 - [Tendonitis vs Arthritis | UK Comparison Guide](https://livingwitharthritis.org.uk/guides/tendonitis-vs-arthritis)
 - [Topical NSAID Gel vs Oral NSAID: Which Is Safer?](https://livingwitharthritis.org.uk/guides/topical-nsaid-vs-oral-nsaid-arthritis)

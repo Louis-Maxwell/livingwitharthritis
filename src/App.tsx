@@ -150,6 +150,10 @@ const PipResourcesCompared = lazyWithRetry(() => import("./pages/guides/PipResou
 const SelfManagementArthritis = lazyWithRetry(() => import("./pages/guides/SelfManagementArthritis"));
 const ArthritisDiagnosisGuide = lazyWithRetry(() => import("./pages/guides/ArthritisDiagnosisGuide"));
 const FirstRheumatologyAppointment = lazyWithRetry(() => import("./pages/guides/FirstRheumatologyAppointment"));
+const HandExercisesArthritis = lazyWithRetry(() => import("./pages/guides/HandExercisesArthritis"));
+const HipExercisesArthritis = lazyWithRetry(() => import("./pages/guides/HipExercisesArthritis"));
+const ArthritisPeerSupport = lazyWithRetry(() => import("./pages/guides/ArthritisPeerSupport"));
+const SupportingSomeoneWithArthritis = lazyWithRetry(() => import("./pages/guides/SupportingSomeoneWithArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -466,6 +470,10 @@ function AnimatedRoutes() {
         <Route path="/guides/self-management-arthritis" element={<SelfManagementArthritis />} />
         <Route path="/guides/arthritis-diagnosis-guide" element={<ArthritisDiagnosisGuide />} />
         <Route path="/guides/first-rheumatology-appointment" element={<FirstRheumatologyAppointment />} />
+        <Route path="/guides/hand-exercises-arthritis" element={<HandExercisesArthritis />} />
+        <Route path="/guides/hip-exercises-arthritis" element={<HipExercisesArthritis />} />
+        <Route path="/guides/arthritis-peer-support" element={<ArthritisPeerSupport />} />
+        <Route path="/guides/supporting-someone-with-arthritis" element={<SupportingSomeoneWithArthritis />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
         <Route path="/guides/steroids-for-arthritis" element={<SteroidsGuide />} />
         <Route path="/guides/azathioprine-for-arthritis" element={<AzathioprineGuide />} />

@@ -293,6 +293,7 @@ const HandArthritis = () => (
             {
               title: "Exercises & movement",
               links: [
+                { label: "Hand exercises for arthritis (home guide)", to: "/guides/hand-exercises-arthritis" },
                 { label: "Hand & finger exercises", to: "/exercises" },
                 { label: "Tai Chi for joint health", to: "/exercises/tai-chi-for-balance" },
                 { label: "Exercises to avoid", to: "/guides/exercise" },

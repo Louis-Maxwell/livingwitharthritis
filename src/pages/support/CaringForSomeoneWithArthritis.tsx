@@ -56,6 +56,9 @@ export default function CaringForSomeoneWithArthritis() {
       </p>
 
       <h2>Helping with pain and flares</h2>
+      <p>
+        Our practical guide to <Link to="/guides/supporting-someone-with-arthritis">supporting someone with arthritis at home</Link> covers pain relief routines, pacing, medicines, moving around safely and bad-day plans in detail.
+      </p>
       <ul>
         <li>Agree a plan before the next flare using our free <Link to="/resources/flare-action-plan">flare action plan</Link>, and read <Link to="/arthritis-flare-ups">what to do in a flare</Link>.</li>
         <li>Questions about pain relief go to their pharmacist or GP. We can&apos;t advise on medicines.</li>
