@@ -38,6 +38,9 @@ regexes = [
   # printed in the install snippet Searchable gives every site owner.
   # Exact-value exception only; other API keys remain scanned.
   '''pst_ddc284b40b4fbac5ee4030fc''',
+  # Weglot client-side API key: public by design, sent to the browser in the
+  # install snippet. Exact-value exception only.
+  '''wg_292d072b0dbd669209c149d73f1b9f503''',
   '''G-[A-Z0-9]{8,}''',
 ]
 
