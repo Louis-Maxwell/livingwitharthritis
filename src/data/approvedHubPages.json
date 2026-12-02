@@ -52,6 +52,32 @@
         ]
       },
       {
+        "heading": "Exercises for a specific joint",
+        "paragraphs": [
+          "If one joint causes you the most trouble, a short routine for that joint can sit alongside your general activity. Our hand guide gives a gentle finger, thumb and wrist routine with a flare plan, and our hip guide gives a supported home routine for strengthening the buttock and thigh muscles."
+        ],
+        "links": [
+          {
+            "label": "Hand exercises for arthritis",
+            "href": "/guides/hand-exercises-arthritis"
+          },
+          {
+            "label": "Hip exercises for arthritis at home",
+            "href": "/guides/hip-exercises-arthritis"
+          }
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis recommendations",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/"
+          },
+          {
+            "name": "NHS: hand pain",
+            "url": "https://www.nhs.uk/symptoms/hand-pain/"
+          }
+        ]
+      },
+      {
         "heading": "Can chair exercises be a useful starting point?",
         "paragraphs": [
           "Seated movement can be an option if standing is difficult. Use a solid, stable chair without wheels, with your feet supported on the floor. The NHS sitting-exercise guide shows individual movements and how to set up. Check with a healthcare professional if you are unsure whether they suit you, particularly after an operation or if your health has changed."
@@ -258,6 +284,32 @@
           {
             "name": "NHS Bristol rheumatology: fatigue",
             "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/"
+          }
+        ]
+      },
+      {
+        "heading": "Can talking to other people with arthritis help?",
+        "paragraphs": [
+          "Many people find it helps to talk to others in a similar position, in a group or one to one. Peer support is a place to share what is working, ask practical questions and feel less alone with flares, pacing and treatment side effects. Our Connect Groups are free peer support groups run by a physiotherapist, and other UK charities run local and online groups too."
+        ],
+        "links": [
+          {
+            "label": "Arthritis peer support groups: how to find and join one",
+            "href": "/guides/arthritis-peer-support"
+          },
+          {
+            "label": "Connect Groups: ask about a group",
+            "href": "/community/connect-groups"
+          }
+        ],
+        "sources": [
+          {
+            "name": "NHS: living with osteoarthritis",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis and daily life",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
           }
         ]
       }

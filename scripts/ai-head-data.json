@@ -9076,5 +9076,201 @@
         "a": "The department writes to your GP with the diagnosis and plan, and you should receive a copy. Treatment may start on the day or after test results. For inflammatory arthritis, NICE recommends starting a disease-modifying medicine as soon as possible after diagnosis, with regular blood-test monitoring. You will usually have a follow-up appointment and a contact number for the specialist nurse team."
       }
     ]
+  },
+  "/guides/hand-exercises-arthritis": {
+    "title": "Hand Exercises for Arthritis: Gentle Hand and Finger Exercises | Living With Arthritis",
+    "description": "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
+    "question": "Hand exercises for arthritis",
+    "answer": "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Hand exercises for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Hand pain",
+        "url": "https://www.nhs.uk/symptoms/hand-pain/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the best hand exercises for arthritis?",
+        "a": "Gentle mobility exercises suit most arthritic hands: slowly bending and straightening each finger, making fist shapes, touching your thumb to each fingertip, and spreading your fingers wide on a table. Warm your hands first in warm water or with a wheat bag. Little and often works better than one long session."
+      },
+      {
+        "q": "How often should I do hand exercises?",
+        "a": "Little and often through the day is a good pattern: a few minutes of gentle movement several times a day, rather than one long session. Build up gradually as your hands allow, and keep going on good days and bad days, with smaller movements when your hands are sore."
+      },
+      {
+        "q": "Should I exercise my hands during a flare?",
+        "a": "During a flare, rest your hands briefly and use a cold pack if a joint is hot and swollen, but keep some gentle movement so your fingers do not stiffen up. Make the movements smaller and stop anything that causes sharp pain. If a joint is very hot and swollen and you have a high temperature or feel unwell, get urgent medical advice the same day."
+      },
+      {
+        "q": "Is it normal for hand exercises to hurt?",
+        "a": "A mild ache while you exercise is common and usually settles quickly. Sharp pain is a signal to stop or make the movement smaller. If your hands are clearly worse the next day, do less next time. Pain that keeps building, or a joint that stays hot and swollen, needs medical advice."
+      },
+      {
+        "q": "Can hand exercises help my grip?",
+        "a": "Yes. Gentle grip practice, such as squeezing a soft ball or a sponge and holding for a few seconds before releasing, helps the hand muscles keep working. Avoid hard gripping during a flare, and stop if squeezing causes sharp pain. A physiotherapist or hand therapist can tailor grip work to your hands."
+      },
+      {
+        "q": "When should I get help about my hands?",
+        "a": "Get urgent same-day advice for a hot, swollen joint with a high temperature, a finger or thumb you suddenly cannot move, or new numbness. See your GP if pain is not settling, your hands keep swelling, or exercises are not helping after a few weeks. You may be referred to a physiotherapist, occupational therapist or hand therapist."
+      }
+    ]
+  },
+  "/guides/hip-exercises-arthritis": {
+    "title": "Hip Exercises for Arthritis: A Gentle Home Exercise Guide | Living With Arthritis",
+    "description": "Gentle hip exercises for arthritis to do at home: strengthening and mobility moves, how to progress safely, walking aids, and when to get help.",
+    "question": "Hip exercises for arthritis at home",
+    "answer": "The best hip exercises for arthritis strengthen the buttock and thigh muscles and keep the joint moving: bridges, sit-to-stands, side leg lifts and supported standing exercises, done little and often at home. Use a chair or worktop for balance, build up gradually, and keep pain at a manageable level.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Hip exercises for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NICE NG226: Osteoarthritis in over 16s (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Physical activity guidelines for adults aged 19 to 64",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the best hip exercises for arthritis?",
+        "a": "Exercises that strengthen the buttock and thigh muscles, such as bridges, sit-to-stands, side leg lifts and supported standing knee lifts, combined with gentle mobility work and regular aerobic activity like walking, cycling or swimming. NICE recommends tailored strengthening and aerobic exercise as a core treatment for osteoarthritis."
+      },
+      {
+        "q": "How often should I do hip exercises at home?",
+        "a": "Do the strengthening routine 2 or 3 times a week on non-consecutive days, with gentle movement most days. Start with a few repetitions of each exercise and build up over several weeks. Aerobic activity on other days helps you build towards the activity levels the NHS recommends."
+      },
+      {
+        "q": "Is it normal for my hip to ache after exercise?",
+        "a": "Mild aching up to about 4 out of 10 that settles within 24 hours is common, especially when you start, and is not a sign of harm. If pain is higher, lasts into the next day, or you are limping more, make the exercises smaller or do fewer repetitions next time."
+      },
+      {
+        "q": "Can I exercise during a hip flare?",
+        "a": "Yes, gently. Keep moving with smaller, easier movements and reduce how much you do, then build back up as the flare settles. Avoid anything that causes sharp pain. If a flare is not settling, or the joint is hot and swollen and you feel unwell, get medical advice."
+      },
+      {
+        "q": "Is walking good for an arthritic hip?",
+        "a": "Yes, for most people. Walking builds general fitness and keeps the hip moving. Start with short walks on flat ground, wear supportive shoes, and consider a walking stick held in the opposite hand if you limp. If walking is very painful, cycling or exercise in water are good alternatives."
+      },
+      {
+        "q": "When should I get help about hip pain?",
+        "a": "Get urgent advice if you cannot bear weight on the leg, have had a fall or injury, or a joint is hot and swollen with a high temperature. See your GP or a physiotherapist if pain is not improving or is limiting your daily life. After a hip replacement, follow your surgical team's advice on exercises and positions to avoid."
+      }
+    ]
+  },
+  "/guides/arthritis-peer-support": {
+    "title": "Arthritis Peer Support: Finding a Support Group in the UK | Living With Arthritis",
+    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect Groups work.",
+    "question": "Arthritis peer support groups: how to find and join one",
+    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and Arthritis UK, NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Arthritis peer support",
+    "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "NRAS: Get support",
+        "url": "https://nras.org.uk/get-support/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a peer support group for arthritis?",
+        "a": "A peer support group brings together people who live with arthritis to talk, share experiences and swap practical tips about things like flares, pacing and treatment side effects. Groups are not clinics: no individual medical advice is given, and they sit alongside your GP and care team rather than replacing them."
+      },
+      {
+        "q": "How do I join a local peer support group for joint pain?",
+        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. Arthritis UK and NRAS list local groups on their websites. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
+      },
+      {
+        "q": "Are arthritis peer support groups free?",
+        "a": "Our Connect Groups are free to join, and the online communities run by Arthritis UK and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
+      },
+      {
+        "q": "What happens at a peer support group?",
+        "a": "Mostly, people talk: what is working for them, what is hard at the moment, and practical questions about daily life with arthritis. Our Connect Groups have up to 30 people and are run by a physiotherapist. You do not have to share your medical history, and you can just listen until you feel ready to join in."
+      },
+      {
+        "q": "Is arthritis peer support available online?",
+        "a": "Yes. Arthritis UK runs Arthritis Connect, a free online community and app. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
+      },
+      {
+        "q": "Can peer support help if I have just been diagnosed?",
+        "a": "Yes. Talking to people further along the same road can make a new diagnosis feel less overwhelming, and groups are a good place to ask the everyday questions that do not fit into a short appointment. Our newly diagnosed guide sets out the first steps, and a group can help you put them into practice."
+      }
+    ]
+  },
+  "/guides/supporting-someone-with-arthritis": {
+    "title": "Supporting Someone With Arthritis: Practical Help for Carers | Living With Arthritis",
+    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to call for advice.",
+    "question": "Supporting someone with arthritis: practical help at home",
+    "answer": "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday 9am to 5pm) and Carers UK can advise you too.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Supporting someone with arthritis",
+    "sources": [
+      {
+        "name": "NHS: Carer's assessments",
+        "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/"
+      },
+      {
+        "name": "Carers UK: Helpline and other support",
+        "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
+      },
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can I help someone with arthritis manage pain at home?",
+        "a": "Help them keep to the pain relief plan agreed with their GP or pharmacist, and ask the pharmacist what is safe alongside their other medicines. Heat can ease stiff joints and a cold pack can calm a hot, swollen one. Pacing helps too: spreading tasks through the day with rest breaks, rather than doing everything on a good day and paying for it afterwards."
+      },
+      {
+        "q": "What should I do when the person I care for has a flare?",
+        "a": "During a flare, take over the heavy tasks, encourage rest with some gentle movement so joints do not seize up, and help with their usual pain relief. Most flares settle in a few days. Get urgent advice from NHS 111 if a joint is suddenly hot, red and swollen and they have a high temperature or feel very unwell, as this can be a joint infection."
+      },
+      {
+        "q": "How can I help them move around the home safely?",
+        "a": "Keep walkways and stairs clear, make sure lighting is good, and put everyday things within easy reach so they do not have to stretch or climb. Aids such as tap turners, grab rails and a raised chair can help. An occupational therapist can assess the home: ask their GP or your local council's adult social services how to arrange this."
+      },
+      {
+        "q": "How do I help with medicines safely?",
+        "a": "You can organise medicines, set reminders and keep a list of what they take and when, which is also useful at appointments. Never change a dose or stop a medicine yourself: if side effects or the routine are a problem, ask their pharmacist or GP for a medicines review. A pharmacist can also check new over-the-counter products are safe with their prescriptions."
+      },
+      {
+        "q": "Who can I contact for practical support as a carer?",
+        "a": "Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice."
+      },
+      {
+        "q": "How do I look after myself as a carer?",
+        "a": "Caring is tiring, and your health matters too. A carer's assessment from your local council can recommend a break from caring, help at home or local support groups for carers. Tell your own GP that you are a carer, accept offers of help from family and friends, and look at the money and rights guides on this site: Carer's Allowance and carer's leave may apply to you."
+      }
+    ]
   }
 }

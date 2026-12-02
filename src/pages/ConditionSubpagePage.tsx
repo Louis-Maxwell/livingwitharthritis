@@ -147,6 +147,12 @@ const ConditionSubpagePage = () => {
       url,
       inLanguage: "en-GB",
       dateModified: medicalLd.dateModified,
+      // Person entry for the named clinical reviewer, under the same gate as
+      // the MedicalWebPage node above: attached only where the review record
+      // covers this edition, so article extractors see who reviewed it.
+      ...(geo?.reviewedBy === "maxwell"
+        ? { reviewedBy: LOUIS_MAXWELL_REF, ...(geo.lastReviewed ? { lastReviewed: geo.lastReviewed } : {}) }
+        : {}),
       author: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
       publisher: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
     };
