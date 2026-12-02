@@ -158,5 +158,45 @@
   "/guides/free-arthritis-advice-websites-compared": {
     "modified": "2026-11-29",
     "change": "Approved question-led hub replacement; no independent clinical review claimed."
+  },
+  "/conditions/ankylosing-spondylitis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a diagnosis section (symptom pattern, blood tests, X-ray/MRI, rheumatology referral) built from the page's existing content, a diagnosis FAQ, and links to the diagnosis and first rheumatology appointment guides. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/elbow-arthritis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a referral FAQ, diagnosis and first rheumatology appointment links in the GP section, and a self-management link. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/fibromyalgia": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a diagnosis section expanding the page's existing diagnosis FAQ, an appointment-preparation FAQ, and self-management and peer-support links. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/gout": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added FAQs on drinks that worsen gout and what to do during an attack, drawn from the page's existing causes, diet and treatment content, plus alcohol and self-management links. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/hand-arthritis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: linked the step-by-step hand exercises guide from the exercise section, added a routine FAQ, and added a self-management link. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/juvenile-arthritis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a diagnosis and assessment section (GP assessment, paediatric rheumatology referral, eye screening) consistent with the guide's existing safety content, plus a diagnosis FAQ. Editorial refresh only; review status unchanged (pending)."
+  },
+  "/conditions/lupus": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a diagnosis section summarising the site's existing lupus subpage test guidance (GP bloods and urine, ANA, specialist antibodies), a diagnosis FAQ, and rheumatology and self-management links. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/psoriatic-arthritis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: rendered the page's existing FAQ set visibly on the page (previously schema-only) and added diagnosis, first rheumatology appointment and self-management links. Editorial refresh only; no clinical review date changed."
+  },
+  "/conditions/reactive-arthritis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a diagnosis section expanding the page's existing diagnosis FAQ, plus diagnosis and self-management links. Editorial refresh only; no clinical review date changed."
+  },
+  "/guides/musculoskeletal-health": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 1: added a 'when joint pain could be arthritis' next-steps section linking the diagnosis, first rheumatology, self-management and peer-support guides; added an arthritis-warning-signs FAQ; corrected duplicated wording in the self-referral FAQ; replaced the runtime-generated dateModified with the real revision date. Editorial refresh only; lastReviewed unchanged."
   }
 }
