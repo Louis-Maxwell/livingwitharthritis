@@ -85,6 +85,7 @@ const CookiesPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">3. Third-Party Cookies</h2>
             <p>Some cookies on our site are set by third-party services that appear on our pages. We do not control these cookies. The third parties we work with include:</p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
+                            <li><strong>Weglot:</strong> Provides optional machine translation of our pages. It loads only if you accept cookies. It sends page content to Weglot's servers to translate it and stores your chosen language in your browser. Translations are automatic and may contain errors.</li>
                             <li><strong>Google Fonts:</strong> For typography delivery (no tracking cookies set).</li>
             </ul>
           </section>
