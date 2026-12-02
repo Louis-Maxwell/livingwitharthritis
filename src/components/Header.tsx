@@ -348,6 +348,7 @@ const Header = () => {
             <button
               onClick={() => navigate("/")}
               aria-label="Living With Arthritis homepage"
+              data-wg-notranslate="true"
               className="group cursor-pointer select-none shrink-0 transition-opacity hover:opacity-80"
             >
               <span className="sr-only">Go to homepage: </span>

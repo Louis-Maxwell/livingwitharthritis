@@ -13,7 +13,7 @@ export default function UrgentHelpAndSources({ path }: { path: string }) {
   return (
     <div className="container mx-auto px-6 md:px-10 max-w-3xl my-10 space-y-8" data-testid="urgent-help-and-sources">
       {flags.length > 0 && (
-        <section aria-labelledby="urgent-help-heading" className="rounded-lg border-l-4 border-destructive bg-destructive/5 p-6" data-testid="urgent-help">
+        <section aria-labelledby="urgent-help-heading" className="rounded-lg border-l-4 border-destructive bg-destructive/5 p-6" data-testid="urgent-help" data-wg-notranslate="true">
           <h2 id="urgent-help-heading" className="text-xl font-semibold text-foreground mb-3">When to get urgent help</h2>
           <p className="text-sm text-muted-foreground mb-4">
             This is not a diagnosis. It follows NHS guidance on when symptoms need checking quickly.
