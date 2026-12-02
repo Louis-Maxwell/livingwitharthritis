@@ -27,6 +27,7 @@ import HomeTrustStrip from "@/components/landing/HomeTrustStrip";
 import HomeJobRouter from "@/components/landing/HomeJobRouter";
 import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
 const HomeGuidesShowcase = lazyWithRetry(() => import("@/components/blog/HomeGuidesShowcase"));
+const HomePeopleBand = lazyWithRetry(() => import("@/components/landing/HomePeopleBand"));
 const InteractiveStartPath = lazyWithRetry(() => import("@/components/landing/InteractiveStartPath"));
 const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeAnswerSummary"));
 
@@ -72,6 +73,10 @@ function HomePage() {
 
           {/* Topic links stay rendered without waiting for a scroll event. */}
           <HomeTopicGuides />
+
+          <ViewportSection rootMargin="200px 0px" fallback={<div className="min-h-[30rem]" aria-hidden="true" />}>
+            <HomePeopleBand />
+          </ViewportSection>
 
           {/* Symptoms navigator: pick a joint and a need, routed to real guides.
               Below the fold on every viewport; height reserved so nothing shifts. */}
