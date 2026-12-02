@@ -10645,6 +10645,28 @@ Last clinically reviewed: 2026-10-23
 Q: What Sustained Remission Means in RA
 A: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. The article says it is a key treatment goal, often maintained through ongoing medication, monitoring, gentle regular movement and lifestyle support. It advises personalised clinician guidance, symptom tracking, pacing activity, and prompt review for swelling, fever, rapid function loss or medication side effects.
 
+## What to Do After Exercise if Arthritis Pain Flares
+URL: https://livingwitharthritis.org.uk/blog/what-to-do-after-exercise-arthritis-pain-flares
+Last updated: 2026-12-02
+Author: Living With Arthritis
+Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What to Do After Exercise if Arthritis Pain Flares
+A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Stop if the pain is significant, check the joint for swelling or warmth, and rest it briefly. Use a wrapped cold pack if the joint is hot or swollen, or gentle warmth if it is stiff without swelling. Gentle movement usually helps more than complete rest. Seek urgent help if a joint becomes suddenly hot, red and very swollen, especially with fever.
+> [!NOTE]
+> Stop exercising if you experience significant or worsening pain, and check the joint for swelling, warmth and unusual symptoms.
+> [!NOTE]
+> Use a wrapped cold pack for a hot or swollen joint, and consider gentle warmth for stiffness without warmth or swelling.
+> [!NOTE]
+> Rest the joint briefly, but keep moving gently within your comfortable range to prevent additional stiffness.
+> [!NOTE]
+> Reduce the duration or intensity of your next workout, build up gradually, and seek medical advice for persistent, severe or unusual symptoms.
+Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+
 ## Using a wheelchair for longer distances with arthritis: getting one, staying active and getting out (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/wheelchair-for-distance-arthritis-frailty-uk
 Last updated: 2026-11-04
