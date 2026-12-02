@@ -89,6 +89,10 @@ describe("public SEO / AEO identity", () => {
     expect(org["@type"]).toEqual(
       expect.arrayContaining(["NGO", "Organization"]),
     );
+    expect(org["@type"]).toContain("LocalBusiness");
+    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("telephone");
+    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("openingHoursSpecification");
+    expect(ORGANIZATION_PAYLOAD.areaServed[0].name).toBe("United Kingdom");
     expect(org["@type"]).not.toContain("MedicalOrganization");
     expect(JSON.stringify(org.identifier)).toContain("1218461");
     expect(org.name).toBe("Living With Arthritis");
