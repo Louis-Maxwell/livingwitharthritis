@@ -201,7 +201,7 @@
   },
   "/guides/bone-density-osteoporosis": {
     "modified": "2026-12-02",
-    "change": "Freshness batch 2: added a 'Steroids and bone protection' section (DEXA, FRAX and bisphosphonate links, plus the site's steroids-and-bone-protection blog guide) and a steroids FAQ, all drawn from the page's existing screening and risk-factor content; replaced the runtime-generated dateModified with the real revision date. Editorial refresh only; no clinical review date changed."
+    "change": "Freshness batch 2: added a 'Steroids and bone protection' section (bisphosphonates glossary link and the site's steroids-and-bone-protection blog guide) and a matching FAQ on steroids and bone protection, drawn from the page's existing screening and risk-factor content; replaced the runtime-generated Article dateModified with the real revision date. Editorial refresh only; no clinical review date changed."
   },
   "/guides/frailty-management-hub": {
     "modified": "2026-12-02",

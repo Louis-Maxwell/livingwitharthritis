@@ -129,7 +129,7 @@ export default function BoneDensityOsteoporosis() {
 
       <section id="steroids" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">9. Steroids and bone protection</h2>
-        <p className="leading-relaxed mb-4">Steroid medicines used for inflammatory arthritis directly reduce bone density, so bone protection should be planned alongside arthritis treatment rather than left until after a fracture. NICE recommends a <Link to="/glossary/dexa-scan" className="text-primary underline">DEXA scan</Link> for people on long-term steroids, and fracture risk can be estimated with the <Link to="/glossary/frax" className="text-primary underline">FRAX</Link> tool. Where risk is high enough, <Link to="/glossary/bisphosphonates" className="text-primary underline">bisphosphonates</Link> or other bone-protection medication may be offered alongside calcium and vitamin D.</p>
+        <p className="leading-relaxed mb-4">Steroid medicines used for inflammatory arthritis directly reduce bone density, so bone protection should be planned alongside arthritis treatment rather than left until after a fracture. NICE recommends a DEXA scan for people on long-term steroids, and fracture risk can be estimated with the FRAX tool. Where risk is high enough, <Link to="/glossary/bisphosphonates" className="text-primary underline">bisphosphonates</Link> or other bone-protection medication may be offered alongside calcium and vitamin D.</p>
         <p className="leading-relaxed">Read our blog guide to <Link to="/blog/bone-protection-steroids-arthritis-frailty-uk" className="text-primary underline">bone protection when taking steroids</Link> for the practical detail.</p>
       </section>
 
