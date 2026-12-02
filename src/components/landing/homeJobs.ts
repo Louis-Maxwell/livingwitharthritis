@@ -1,3 +1,4 @@
+import { FACEBOOK_GROUP_URL } from "@/config/social-media";
 import {
   HeartPulse,
   BookOpen,
@@ -115,6 +116,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
     more: [
       { label: "Helpline & support", href: "/helpline" },
       { label: "Connect groups", href: "/community/connect-groups" },
+      { label: "Free Facebook support group", href: FACEBOOK_GROUP_URL, external: true },
     ],
   },
   {
