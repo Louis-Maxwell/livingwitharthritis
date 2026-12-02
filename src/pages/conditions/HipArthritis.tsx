@@ -285,6 +285,7 @@ const HipArthritis = () => (
               title: "Exercises & movement",
               links: [
                 { label: "Hip exercises for osteoarthritis (8-move routine)", to: "/guides/hip-exercises-for-osteoarthritis" },
+                { label: "Hip exercises for arthritis at home", to: "/guides/hip-exercises-arthritis" },
                 { label: "Hip-specific exercise library", to: "/exercises" },
                 { label: "Tai Chi for balance", to: "/exercises/tai-chi-for-balance" },
                 { label: "Exercises to avoid", to: "/guides/exercise" },

@@ -97,6 +97,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "msk",
   },
   {
+    path: "/guides/hand-exercises-arthritis",
+    title: "Hand exercises for arthritis",
+    description: "Gentle hand and finger exercises for arthritis: a home routine, a flare plan and when to get help.",
+    cluster: "msk",
+  },
+  {
+    path: "/guides/hip-exercises-arthritis",
+    title: "Hip exercises for arthritis",
+    description: "Gentle hip exercises to do at home: strengthening and mobility moves, safe progression and walking aids.",
+    cluster: "msk",
+  },
+  {
     path: "/guides/knee-exercises-for-osteoarthritis",
     title: "Free knee exercises for osteoarthritis UK",
     description: "NICE-aligned 8-move home routine for knee OA — warm-up, weekly plan, 4/10 pain rule and red flags.",
@@ -242,6 +254,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     path: "/guides/caring-for-someone-with-arthritis",
     title: "Caring for someone with arthritis",
     description: "Who to contact as a carer in the UK: benefits, carer's assessments, medical questions and peer support.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/arthritis-peer-support",
+    title: "Arthritis peer support",
+    description: "Finding and joining peer support groups for joint pain: local groups, online communities and our Connect Groups.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/supporting-someone-with-arthritis",
+    title: "Supporting someone with arthritis",
+    description: "Practical help for carers at home: pain relief, flares, medicines, moving around safely and who to call.",
     cluster: "support",
   },
   {

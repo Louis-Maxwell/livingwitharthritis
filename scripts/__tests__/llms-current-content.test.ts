@@ -18,7 +18,7 @@ describe('AI answer feed uses current published route composition',()=>{
  });
  it('runs without native TypeScript stripping on the supported plain Node path',()=>{
   const output=execFileSync(process.execPath,['--no-experimental-strip-types','--input-type=module','-e',"import('./scripts/generate-llms-full.mjs').then(m=>console.log(Object.keys(m.currentFeedEntries()).length))"],{encoding:'utf8'});
-  expect(output.trim()).toBe('229'); // +3: helpline, connect-groups, caring-for-someone (28 Nov 2026); +3 answer guides (29 Nov 2026); +2 wave 3 guides; +2 round-2 guides (1 Dec 2026); +2 round-3 guides (1 Dec 2026)
+  expect(output.trim()).toBe('233'); // +3: helpline, connect-groups, caring-for-someone (28 Nov 2026); +3 answer guides (29 Nov 2026); +2 wave 3 guides; +2 round-2 guides (1 Dec 2026); +2 round-3 guides (1 Dec 2026); +4 round-4 guides (2 Dec 2026)
  });
  it('preserves cautious existing answers outside the five source-checked priority answers',()=>{
   const entries=currentFeedEntries(['/guides/newly-diagnosed','/guides/sarcopenia-muscle-loss','/guides/frailty-management-hub']);

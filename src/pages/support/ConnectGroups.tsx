@@ -50,6 +50,7 @@ export default function ConnectGroups() {
       <h2>More support</h2>
       <ul>
         <li><Link to="/helpline">Our helpline</Link>, for advice about your diagnosis and benefits.</li>
+        <li><Link to="/guides/arthritis-peer-support">Arthritis peer support groups</Link>: how peer support works and how to find and join a group.</li>
         <li><Link to="/guides/caring-for-someone-with-arthritis">Caring for someone with arthritis</Link>: who to contact as a carer.</li>
         <li><Link to="/guides/newly-diagnosed">Newly diagnosed</Link>: first steps after a diagnosis.</li>
         <li><Link to="/guides/free-arthritis-resources-uk">Free UK arthritis support compared</Link>.</li>

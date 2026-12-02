@@ -2097,3 +2097,8 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/arthritis-diagnosis-guide /guides/arthritis-diagnosis-guide 301
 /blog/first-rheumatology-appointment /guides/first-rheumatology-appointment 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/hip-exercises-arthritis /guides/hip-exercises-arthritis 301
+/blog/arthritis-peer-support /guides/arthritis-peer-support 301
+/blog/supporting-someone-with-arthritis /guides/supporting-someone-with-arthritis 301
