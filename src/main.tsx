@@ -1,3 +1,4 @@
+import { captureStaticFallback } from "@/lib/staticFallback";
 import { captureInstallPrompt } from './lib/installPrompt';
 import React from "react"; // v18
 import { createRoot } from "react-dom/client";
@@ -59,6 +60,7 @@ const AppCrashFallback = (
   </div>
 );
 
+captureStaticFallback();
 createRoot(document.getElementById("root")!).render(
   <ErrorBoundary fallback={AppCrashFallback}>
     <App />
