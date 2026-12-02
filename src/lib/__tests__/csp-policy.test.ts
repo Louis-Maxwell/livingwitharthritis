@@ -42,6 +42,8 @@ describe("Content-Security-Policy", () => {
     expect(allows(meta, "connect-src", NEWSLETTER_FORMSUBMIT_URL)).toBe(true);
     expect(allows(meta, "script-src", "https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9")).toBe(true);
     expect(allows(meta, "script-src", "https://app.evarist.ai/script.js")).toBe(true);
+    expect(allows(meta, "script-src", "https://cdn.weglot.com/weglot.min.js")).toBe(true);
+    expect(allows(meta, "connect-src", "https://api.weglot.com/translate")).toBe(true);
     expect(allows(meta, "connect-src", "https://region1.google-analytics.com/g/collect")).toBe(true);
     expect(allows(meta, "frame-src", "https://www.google.com/maps/embed?pb=x")).toBe(true);
   });
@@ -103,7 +105,7 @@ describe("Content-Security-Policy", () => {
       }
     }
     const classicSources = scripts.filter(({ attrs }) => /src=["']\/security\//.test(attrs));
-    expect(classicSources).toHaveLength(4);
+    expect(classicSources).toHaveLength(5);
     for (const { attrs } of classicSources) {
       const scriptPath = attrs.match(/src=["'](\/security\/[^"']+)/)?.[1];
       expect(scriptPath).toBeTruthy();
