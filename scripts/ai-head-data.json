@@ -213,7 +213,7 @@
     "about": "Psoriatic arthritis",
     "question": "What is psoriatic arthritis?",
     "answer": "Psoriatic arthritis (PsA) is an inflammatory arthritis that affects around 1 in 5 people with psoriasis. It causes joint pain, swelling and stiffness — often in fingers, toes, lower back or knees — plus nail changes and skin plaques. Early diagnosis and DMARDs or biologics prevent joint damage.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Can you have PsA without psoriasis?",
@@ -222,6 +222,18 @@
       {
         "q": "Is psoriatic arthritis worse than rheumatoid arthritis?",
         "a": "Both can cause serious joint damage. PsA has more variable patterns; RA is usually more symmetrical. Outcomes depend on early treatment."
+      },
+      {
+        "q": "What is psoriatic arthritis?",
+        "a": "Psoriatic arthritis (PsA) is a chronic inflammatory condition that affects both the joints and the skin. It occurs in up to 30% of people with psoriasis and causes joint pain, swelling, stiffness, and skin plaques."
+      },
+      {
+        "q": "What are the early signs of psoriatic arthritis?",
+        "a": "Early signs include swollen, painful joints (especially fingers and toes), morning stiffness, nail pitting or separation, heel or sole pain (enthesitis), and 'sausage-like' swelling of entire fingers or toes (dactylitis)."
+      },
+      {
+        "q": "How is psoriatic arthritis treated?",
+        "a": "Treatment involves NSAIDs for mild symptoms, DMARDs (methotrexate) for moderate disease, and biologic therapies (anti-TNF, IL-17, IL-23 inhibitors) for more severe cases. Physiotherapy, exercise, and weight management are also important."
       }
     ],
     "sources": [
@@ -241,7 +253,7 @@
     "about": "Ankylosing spondylitis",
     "question": "What is ankylosing spondylitis?",
     "answer": "Ankylosing spondylitis (AS), or axial spondyloarthritis, is a long-term inflammatory arthritis mainly affecting the spine and sacroiliac joints. It typically starts in the late teens or twenties with gradual lower back pain and morning stiffness that improves with movement. Daily exercise, physio and biologic drugs keep the spine flexible.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Ankylosing spondylitis",
@@ -276,6 +288,10 @@
       {
         "q": "Should I exercise if my back hurts?",
         "a": "Yes — gentle, regular movement is the single most important treatment for AS. Pain that eases with activity is typical. A physiotherapist can build a safe, progressive programme."
+      },
+      {
+        "q": "How is ankylosing spondylitis diagnosed?",
+        "a": "There is no single test. Your GP looks at the pattern of symptoms, then blood tests (including inflammation markers and HLA-B27) and scans. An MRI can show inflammation before an X-ray shows damage. If axSpA is suspected, you are referred to rheumatology."
       }
     ]
   },
@@ -285,7 +301,7 @@
     "about": "Gout",
     "question": "What is gout?",
     "answer": "Gout is a type of inflammatory arthritis caused by high uric acid crystallising inside joints — usually the big toe — triggering sudden severe pain, redness and swelling. UK guidelines recommend urate-lowering therapy (allopurinol) after a second attack to prevent joint damage. Diet and alcohol adjustments help.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Gout",
@@ -324,6 +340,14 @@
       {
         "q": "Is gout the same as arthritis?",
         "a": "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)."
+      },
+      {
+        "q": "Which drinks make gout worse?",
+        "a": "Beer and spirits are the drinks most often linked to attacks, because alcohol raises uric acid and slows its removal. Sugary fizzy drinks also raise uric acid. Water is the safest everyday choice, and staying well hydrated helps your kidneys clear urate."
+      },
+      {
+        "q": "What should I do during a gout attack?",
+        "a": "Rest the joint, apply a wrapped cold pack, and contact your GP promptly — an NSAID, colchicine or a short steroid course may be offered. Keep taking any prescribed urate-lowering medicine unless your clinician tells you to stop."
       }
     ]
   },
@@ -333,7 +357,7 @@
     "about": "Fibromyalgia",
     "question": "What is fibromyalgia?",
     "answer": "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. NICE recommends graded exercise, CBT and paced activity as first-line management.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Fibromyalgia",
@@ -364,6 +388,10 @@
       {
         "q": "Does fibromyalgia get worse over time?",
         "a": "Fibromyalgia is not progressive — it doesn't damage tissue. Symptoms fluctuate, often worsening with stress, poor sleep or overdoing activity, and easing with steady self-management."
+      },
+      {
+        "q": "What should I track before a fibromyalgia appointment?",
+        "a": "Note where the pain is, how well you are sleeping, your energy levels and what makes symptoms better or worse. There is no single test for fibromyalgia, so this pattern helps your GP rule out other causes and make the diagnosis."
       }
     ]
   },
@@ -373,7 +401,7 @@
     "about": "Systemic lupus erythematosus",
     "question": "What is lupus?",
     "answer": "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Lupus",
@@ -404,6 +432,10 @@
       {
         "q": "Can people with lupus have children?",
         "a": "Yes. Pregnancy in lupus needs to be planned with your rheumatology and obstetric team, ideally during a period of stable disease, with medications reviewed in advance."
+      },
+      {
+        "q": "How is lupus diagnosed?",
+        "a": "There is no single test. A GP can start blood and urine tests, including an ANA screen, and refer you to rheumatology. Specialists may add anti-dsDNA, ENA, complement and antiphospholipid antibodies. A positive ANA alone does not mean you have lupus — your symptoms have to match."
       }
     ]
   },
@@ -517,7 +549,7 @@
     "about": "Hand arthritis",
     "question": "What is hand arthritis?",
     "answer": "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -548,6 +580,14 @@
       {
         "q": "When is hand surgery needed?",
         "a": "Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months."
+      },
+      {
+        "q": "What are the signs of arthritis in hands?",
+        "a": "Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved."
+      },
+      {
+        "q": "Where can I find a step-by-step hand exercise routine?",
+        "a": "Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain."
       }
     ]
   },
@@ -597,7 +637,7 @@
     "about": "Elbow arthritis",
     "question": "What is elbow arthritis?",
     "answer": "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -628,6 +668,10 @@
       {
         "q": "Can elbow arthritis be cured?",
         "a": "Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases."
+      },
+      {
+        "q": "What happens after my GP refers me for elbow arthritis?",
+        "a": "Most people are referred first to physiotherapy or a musculoskeletal (MSK) service for assessment and a graded exercise plan. If inflammatory arthritis is suspected, the referral goes to rheumatology instead. Bring a list of your symptoms, how long they have lasted, and the medicines you take."
       }
     ]
   },
@@ -637,7 +681,7 @@
     "about": "Juvenile idiopathic arthritis",
     "question": "What is juvenile arthritis?",
     "answer": "Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. Early paediatric rheumatology care and DMARDs help most children live active lives.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis in children (NHS)",
@@ -668,6 +712,10 @@
       {
         "q": "Can my child still play sport?",
         "a": "Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff."
+      },
+      {
+        "q": "How is JIA diagnosed?",
+        "a": "Your GP assesses joint problems or an unexplained limp and can refer your child to a paediatric rheumatology team. The team examines the joints, asks about fevers, rashes and tiredness, and arranges tests, follow-up and regular eye screening. Do not wait for symptoms to last a set number of weeks before seeking assessment."
       }
     ]
   },
@@ -677,7 +725,7 @@
     "about": "Reactive arthritis",
     "question": "What is reactive arthritis?",
     "answer": "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Reactive arthritis",
@@ -1189,7 +1237,7 @@
     "description": "Understand musculoskeletal health: back and neck pain, common symptoms, workplace ergonomics, UK healthcare pathways and rehabilitation options.",
     "question": "What is musculoskeletal health?",
     "answer": "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",

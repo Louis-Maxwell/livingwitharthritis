@@ -75,6 +75,29 @@ const data: ConditionPageData = {
     "Age — most cases begin in late teens to mid-40s",
     "Possible link to gut bacteria and inflammatory bowel disease",
   ],
+  diagnosis: (
+    <>
+      <p>
+        There is no single test for axSpA. A GP starts with the pattern of your
+        symptoms — especially back pain that began before age 45, lasts more
+        than three months, and improves with movement rather than rest.
+      </p>
+      <h3>Blood tests and scans</h3>
+      <p>
+        Blood tests can check inflammation markers and the HLA-B27 gene.
+        HLA-B27 is found in around 90% of UK people with AS, but a positive
+        result on its own does not confirm the diagnosis. An X-ray may show
+        sacroiliac joint damage in ankylosing spondylitis. An MRI can show
+        inflammation earlier, before damage appears on an X-ray.
+      </p>
+      <p>
+        If axSpA is suspected, your GP refers you to rheumatology. Bring notes
+        on when the pain started, how long morning stiffness lasts, and any
+        eye, skin or bowel symptoms — these details help the specialist join
+        up the picture.
+      </p>
+    </>
+  ),
   treatments: [
     "<strong>Daily exercise and physiotherapy</strong> — the single most important treatment",
     "<strong>NSAIDs</strong> (ibuprofen, naproxen) for inflammation and stiffness",
@@ -150,8 +173,23 @@ const data: ConditionPageData = {
       answer:
         "Yes — gentle, regular movement is the single most important treatment for AS. Pain that eases with activity is typical. A physiotherapist can build a safe, progressive programme.",
     },
+    {
+      question: "How is ankylosing spondylitis diagnosed?",
+      answer:
+        "There is no single test. Your GP looks at the pattern of symptoms, then blood tests (including inflammation markers and HLA-B27) and scans. An MRI can show inflammation before an X-ray shows damage. If axSpA is suspected, you are referred to rheumatology.",
+    },
   ],
   related: [
+    {
+      label: "How arthritis is diagnosed",
+      to: "/guides/arthritis-diagnosis-guide",
+      desc: "Tests, scans and referrals explained, step by step",
+    },
+    {
+      label: "Your first rheumatology appointment",
+      to: "/guides/first-rheumatology-appointment",
+      desc: "What to expect and how to prepare",
+    },
     {
       label: "Exercise Hub",
       to: "/exercises",

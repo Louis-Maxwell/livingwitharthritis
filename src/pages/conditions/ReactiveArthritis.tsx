@@ -44,6 +44,21 @@ const data: ConditionPageData = {
     "Age 20–40 and male sex (slightly higher risk for STI-triggered cases)",
     "Family history of reactive arthritis, psoriasis or ankylosing spondylitis",
   ],
+  diagnosis: (
+    <>
+      <p>
+        Your GP will ask about recent gut, urinary or chest infections, then
+        examine your joints, eyes and skin. Symptoms usually appear one to
+        four weeks after the original infection.
+      </p>
+      <p>
+        Blood tests (CRP, ESR and HLA-B27), urine tests and sometimes joint
+        fluid analysis or imaging help confirm the diagnosis and rule out
+        other types of arthritis. If a sexually transmitted infection is the
+        trigger, partners need testing and treatment too.
+      </p>
+    </>
+  ),
   treatments: [
     "<strong>Treat the underlying infection</strong> — antibiotics for chlamydia and any active gut or urinary infection",
     "<strong>NSAIDs</strong> (ibuprofen, naproxen) — first-line for joint pain and swelling",
@@ -128,6 +143,16 @@ const data: ConditionPageData = {
     },
   ],
   related: [
+    {
+      label: "How arthritis is diagnosed",
+      to: "/guides/arthritis-diagnosis-guide",
+      desc: "Tests, scans and referrals explained, step by step",
+    },
+    {
+      label: "Self-management for arthritis",
+      to: "/guides/self-management-arthritis",
+      desc: "Pacing, sleep and flare planning while you recover",
+    },
     {
       label: "Ankylosing spondylitis",
       to: "/conditions/ankylosing-spondylitis",
