@@ -79,7 +79,7 @@ const PrivacyPolicy = () => (
               <li>Provide educational guides, self-help tools and local help-chat answers.</li>
               <li>Respond to enquiries you send us.</li>
               <li>Process and acknowledge donations. Gift Aid reclaim will only apply after HMRC Gift Aid registration is live; we will update this policy when that happens.</li>
-              <li>Understand website use through optional Google Analytics, Evarist and Searchable Analytics after analytics consent. These providers may process device and usage information; analytics should not be described as guaranteed anonymous.</li>
+              <li>Understand website use through optional Google Analytics, Evarist and Searchable Analytics after analytics consent. Optional machine translation is provided by Weglot after you accept cookies; it processes page content and your language choice. Translations are automatic and may contain errors. These providers may process device and usage information; analytics should not be described as guaranteed anonymous.</li>
               <li>Searchable Analytics measures website visits, including traffic referred by AI assistants; it sets no cookies by default and collects no personally identifiable information.</li>
               <li>Comply with legal obligations and protect against fraud.</li>
             </ul>
