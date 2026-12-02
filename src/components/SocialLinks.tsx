@@ -15,9 +15,10 @@ import {
   Github,
   MessageCircle,
   ArrowUpRight,
+  Users,
   LucideProps,
 } from 'lucide-react';
-import { getSocialLinksForContext, trackSocialMediaClick } from '@/config/social-media';
+import { FACEBOOK_GROUP_URL, getSocialLinksForContext, trackSocialMediaClick } from '@/config/social-media';
 import type { SocialPlatform } from '@/config/social-media';
 
 interface SocialLinksProps {
@@ -101,6 +102,24 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
           </a>
         );
       })}
+      {context === 'footer' && (
+        <a
+          href={FACEBOOK_GROUP_URL}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+          className={`${linkClassName || defaultLink} hover:text-blue-600 group`}
+          aria-label={`Join our free Facebook support group${cardStyle ? " (opens in a new tab)" : ""}`}
+          title="Join our free Facebook support group"
+          onClick={() => trackSocialMediaClick('facebook', context)}
+        >
+          {!showLabels && <span className="sr-only">Join our free Facebook support group</span>}
+          <Users aria-hidden="true" className={`${sizeMap[size]} ${cardStyle ? "footer-connect__icon" : "group-hover:scale-110 transition-transform"}`} />
+          {showLabels && (
+            <span className="ml-2 text-sm font-medium">Join our free Facebook support group</span>
+          )}
+          {cardStyle && <ArrowUpRight aria-hidden="true" className="footer-connect__arrow h-4 w-4" />}
+        </a>
+      )}
     </div>
   );
 };
