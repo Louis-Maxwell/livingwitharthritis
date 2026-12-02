@@ -51,8 +51,10 @@ class ErrorBoundary extends Component<Props, State> {
       // A lazy chunk failed to load: show the article text that shipped with the
       // page instead of an error card, so the content stays readable and
       // indexable. Same for every visitor; only on the path it was captured for.
+      // This takes precedence over any custom fallback prop: replacing the whole
+      // page with an error card reads as a soft 404 to crawlers.
       const staticHtml =
-        this.props.fallback === undefined && isChunkLoadError(this.state.error) && typeof window !== "undefined"
+        isChunkLoadError(this.state.error) && typeof window !== "undefined"
           ? getStaticFallbackHtml(window.location.pathname)
           : null;
       if (staticHtml) {
