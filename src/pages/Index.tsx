@@ -10,7 +10,7 @@
  */
 
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
 
 import Header from "@/components/Header";
 import HomeHead from "@/components/landing/HomeHead";
@@ -26,7 +26,7 @@ import OAHero from "@/components/landing/OAHero";
 import HomeTrustStrip from "@/components/landing/HomeTrustStrip";
 import HomeJobRouter from "@/components/landing/HomeJobRouter";
 import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
-const HomeGuidesShowcase = lazy(() => import("@/components/blog/HomeGuidesShowcase"));
+const HomeGuidesShowcase = lazyWithRetry(() => import("@/components/blog/HomeGuidesShowcase"));
 const InteractiveStartPath = lazyWithRetry(() => import("@/components/landing/InteractiveStartPath"));
 const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeAnswerSummary"));
 
