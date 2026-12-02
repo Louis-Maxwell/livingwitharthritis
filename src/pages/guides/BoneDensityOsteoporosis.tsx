@@ -20,6 +20,7 @@ const FAQS = [
   { q: 'What are the main risk factors for osteoporosis?', a: 'Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently.' },
   { q: 'How does osteoporosis connect to falls and frailty?', a: 'Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below.' },
   { q: 'Can osteoporosis be reversed?', a: 'Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results.' },
+  { q: 'Do steroid medicines affect my bones?', a: 'Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment.' },
 ];
 
 export default function BoneDensityOsteoporosis() {
@@ -30,7 +31,7 @@ export default function BoneDensityOsteoporosis() {
       description: 'Dual management for osteoarthritis and osteoporosis. Calcium, vitamin D, magnesium, exercise and screening — UK guide.',
       author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis',
     };
     const faq = {
@@ -124,6 +125,12 @@ export default function BoneDensityOsteoporosis() {
           <li><Link to="/guides/musculoskeletal-health" className="text-primary underline">Musculoskeletal health</Link> — the full MSK picture</li>
           <li><Link to="/guides/preventative-msk-health" className="text-primary underline">Preventative MSK health</Link> — staying ahead of problems</li>
         </ul>
+      </section>
+
+      <section id="steroids" className="mb-12">
+        <h2 className="text-2xl font-bold mb-4">9. Steroids and bone protection</h2>
+        <p className="leading-relaxed mb-4">Steroid medicines used for inflammatory arthritis directly reduce bone density, so bone protection should be planned alongside arthritis treatment rather than left until after a fracture. NICE recommends a <Link to="/glossary/dexa-scan" className="text-primary underline">DEXA scan</Link> for people on long-term steroids, and fracture risk can be estimated with the <Link to="/glossary/frax" className="text-primary underline">FRAX</Link> tool. Where risk is high enough, <Link to="/glossary/bisphosphonates" className="text-primary underline">bisphosphonates</Link> or other bone-protection medication may be offered alongside calcium and vitamin D.</p>
+        <p className="leading-relaxed">Read our blog guide to <Link to="/blog/bone-protection-steroids-arthritis-frailty-uk" className="text-primary underline">bone protection when taking steroids</Link> for the practical detail.</p>
       </section>
 
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">

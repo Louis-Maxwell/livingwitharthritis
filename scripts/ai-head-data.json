@@ -51,7 +51,8 @@
     "description": "Clinical sources and evidence used across Living With Arthritis: NICE guidelines, Cochrane reviews, and the bibliography behind our educational guides.",
     "question": "Which sources does Living With Arthritis use?",
     "answer": "This page lists the clinical sources, guidelines and evidence used across Living With Arthritis, including NICE guidance, Cochrane reviews and the bibliography behind the educational guides.",
-    "breadcrumb": "Sources"
+    "breadcrumb": "Sources",
+    "updatedAt": "2026-12-02"
   },
   "/conditions/osteoarthritis": {
     "title": "Osteoarthritis: Symptoms, Treatment & Exercises (UK)",
@@ -1167,7 +1168,7 @@
     "description": "How to improve bone density in the UK: weight-bearing exercise, resistance training, calcium and vitamin D, FRAX scores and treatment.",
     "question": "How do I improve bone density?",
     "answer": "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1176,6 +1177,52 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between osteoporosis and osteoarthritis?",
+        "a": "Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments."
+      },
+      {
+        "q": "Can I have both at the same time?",
+        "a": "Yes — and many post-menopausal women do. Hormonal change, reduced activity from joint pain, and shared risk factors mean dual diagnosis is common."
+      },
+      {
+        "q": "How much calcium do I need?",
+        "a": "UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans."
+      },
+      {
+        "q": "Is weight-bearing exercise safe with arthritis?",
+        "a": "Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints."
+      },
+      {
+        "q": "When should I get a bone density scan?",
+        "a": "NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65."
+      },
+      {
+        "q": "Do I need bone medication?",
+        "a": "Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX."
+      },
+      {
+        "q": "What are the symptoms of osteoporosis?",
+        "a": "Osteoporosis is often called a \"silent\" condition because it typically has no symptoms until a fracture occurs — most commonly in the wrist, hip or spine. Loss of height over time, a stooped posture, or back pain from a spinal compression fracture can be later warning signs."
+      },
+      {
+        "q": "What are the main risk factors for osteoporosis?",
+        "a": "Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently."
+      },
+      {
+        "q": "How does osteoporosis connect to falls and frailty?",
+        "a": "Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below."
+      },
+      {
+        "q": "Can osteoporosis be reversed?",
+        "a": "Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results."
+      },
+      {
+        "q": "Do steroid medicines affect my bones?",
+        "a": "Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment."
       }
     ]
   },
@@ -1203,7 +1250,7 @@
     "description": "Managing frailty alongside arthritis: strength training, protein-rich diet, medication review, sensory checks and GP frailty assessment.",
     "question": "How is frailty managed with arthritis?",
     "answer": "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1220,7 +1267,7 @@
     "description": "Keep muscles and joints healthy for life: weekly activity targets, strength sessions, sleep, Mediterranean diet and weight guidance.",
     "question": "How do I keep my muscles and joints healthy?",
     "answer": "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1229,6 +1276,48 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can arthritis be prevented?",
+        "a": "You cannot fully prevent age-related joint changes, but you can significantly delay onset and reduce severity by managing weight, building strength, treating injuries early, and addressing posture and load."
+      },
+      {
+        "q": "What are the earliest signs of arthritis?",
+        "a": "Morning stiffness lasting under 30 minutes, joint clicking with mild discomfort, brief swelling after activity, and reduced range of motion — often dismissed as \"just getting older\"."
+      },
+      {
+        "q": "Does running cause arthritis?",
+        "a": "Recreational running does not increase osteoarthritis risk and may protect joints. High-volume competitive running, repeated injury and poor recovery do raise risk."
+      },
+      {
+        "q": "When should I see a physio?",
+        "a": "Any joint pain lasting more than 2 weeks, swelling that does not settle, or a fall or twist that changes how you move warrants a physiotherapy assessment — sooner is better."
+      },
+      {
+        "q": "Does posture really matter?",
+        "a": "Posture matters less than variety and strength. Static positions held for hours load tissues unevenly. Move often, build strength in mid-range, and avoid prolonged extremes."
+      },
+      {
+        "q": "What supplements help prevent arthritis?",
+        "a": "Vitamin D, omega-3 and a Mediterranean-style diet have the best preventative evidence. Glucosamine and chondroitin have mixed evidence and are unlikely to prevent disease."
+      },
+      {
+        "q": "Is prevention still worth it later in life?",
+        "a": "Yes. While the biggest gains come from acting in your 40s and 50s, strength training, weight-bearing activity and mineral intake continue to protect joints, bones and muscle at any age — including your 70s and 80s."
+      },
+      {
+        "q": "What is the difference between prevention and management?",
+        "a": "Prevention aims to delay or reduce the severity of MSK conditions before they develop or worsen. Management addresses a condition that already exists. The two overlap heavily — most preventative strategies (strength, movement, weight, diet) also form the backbone of good management."
+      },
+      {
+        "q": "How does preventative MSK health connect to frailty in later life?",
+        "a": "The strength, balance and bone-density work that prevents arthritis progression in your 40s and 50s is the same foundation that prevents frailty, falls and muscle loss in your 70s and beyond. Preventative MSK health is really a life-course strategy, not a one-off fix."
+      },
+      {
+        "q": "I have just been diagnosed with arthritis. Is it too late for prevention?",
+        "a": "No. Prevention and management overlap heavily: the strength training, weight management, movement variety and diet principles that delay arthritis also slow its progression once it has started, and they continue to protect your bones, muscles and balance at any age. A new diagnosis is a good reason to start, not a reason to stop."
       }
     ]
   },
@@ -4589,15 +4678,15 @@
     "breadcrumb": "DMARD",
     "question": "What is dmard?",
     "answer": "DMARD: DMARDs are drugs that slow the underlying disease process in inflammatory arthritis (RA, PsA, JIA). Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Starting a DMARD within 3 months of RA symptoms significantly reduces long-term joint damage. All require regular blood monitoring.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
       }
     ]
   },
@@ -4625,15 +4714,15 @@
     "breadcrumb": "NSAID",
     "question": "What is nsaid?",
     "answer": "NSAID: NSAIDs reduce pain and inflammation but carry stomach, kidney and heart risk with sustained use. NICE recommends topical NSAIDs first for hand/knee OA. Take with food; check with pharmacist if over 65, taking blood thinners, or with kidney/heart conditions.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: NSAIDs",
+        "url": "https://www.nhs.uk/conditions/nsaids/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Ibuprofen for adults",
+        "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
       }
     ]
   },
@@ -4913,15 +5002,15 @@
     "breadcrumb": "Morning stiffness",
     "question": "What is morning stiffness?",
     "answer": "Morning stiffness: Morning stiffness lasting under 30 minutes is typical of osteoarthritis. Stiffness over an hour, especially symmetrical, points to inflammatory arthritis like RA and needs urgent GP review. Duration is a key diagnostic clue.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — symptoms",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       }
     ]
   },
@@ -6576,7 +6665,7 @@
     "breadcrumb": "Arthritis in Dogs: Signs, Treatment & Daily Care",
     "question": "Which dog breeds get arthritis most?",
     "answer": "Around 80% of dogs over 8 show signs of arthritis. Learn the early warning signs, what your vet can offer (from supplements to Librela), and simple home changes that make a big difference. Dogs hide pain well. Look for: slowing on walks, hesitating at stairs or the car boot, stiffness after rest that eases with movement, licking one joint, reluctance to jump on the sofa, and irritability when touched. Limping is a late sign — by the time a dog visibly limps, arthritis is usually well established.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Which dog breeds get arthritis most?",
@@ -6589,6 +6678,10 @@
       {
         "q": "Is Librela worth it?",
         "a": "Many UK owners report significant improvement. It's a monthly vet-administered injection (roughly £50-80/month). Discuss with your vet whether your dog is a good candidate — response varies."
+      },
+      {
+        "q": "When should I take my arthritic dog to the vet?",
+        "a": "Book a routine appointment for gradual stiffness, slowing down or jumping less. Seek same-day attention if your dog suddenly cannot bear weight on a leg, a joint is hot and swollen, they cry out when touched or moved, or they stop eating — sudden severe signs can mean fracture, ligament rupture or joint infection."
       }
     ],
     "sources": [
@@ -6811,7 +6904,7 @@
     "description": "Free UK guides to arthritis in dogs, cats, horses, llamas and alpacas — signs, vet treatments, weight, exercise and home adaptations.",
     "question": "Can pets get arthritis?",
     "answer": "Yes — arthritis is extremely common in pets. Around 80% of dogs over 8 and up to 90% of cats over 12 show arthritic changes, and it's the leading cause of early retirement in UK horses. Living With Arthritis's pet hub covers signs, veterinary treatments (including Librela for dogs and Solensia for cats), weight management, joint-friendly exercise and home adaptations for dogs, cats, horses, llamas and alpacas. One rule above all: never give pets human painkillers — paracetamol and ibuprofen are toxic to dogs and cats.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "What pets get arthritis?",
