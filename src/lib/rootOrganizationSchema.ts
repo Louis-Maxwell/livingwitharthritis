@@ -12,7 +12,10 @@ const REGISTER_URL =
 
 export const ORGANIZATION_PAYLOAD = {
   "@context": "https://schema.org",
-  "@type": ["NGO", "Organization"],
+  // LocalBusiness is added so the entity is recognised as serving the public.
+  // The charity is UK-wide and online: there is deliberately no postal address
+  // or geo point (the registered address is pending), only areaServed.
+  "@type": ["NGO", "Organization", "LocalBusiness"],
   "@id": `${BASE}/#organization`,
   name: "Living With Arthritis",
   legalName: "Living With Arthritis",
