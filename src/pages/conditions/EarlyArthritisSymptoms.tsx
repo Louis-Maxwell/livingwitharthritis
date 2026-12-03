@@ -5,8 +5,8 @@ const DATA: ClusterLandingData = {
   path: "/conditions/early-arthritis-symptoms",
   name: "Early signs of arthritis",
   h1: "Early signs of arthritis: symptoms to look out for",
-  title: "Early Signs of Arthritis: 7 Symptoms & When to See a GP (UK)",
-  description: "The early signs of arthritis explained: joint pain, stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start differently, and when to see a GP.",
+  title: "Early Arthritis Symptoms: First Signs & What to Do Next",
+  description: "The early signs of arthritis explained: joint pain, morning stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start, and when to see a GP.",
   question: "What are the first signs of arthritis?",
   answer: STANDALONE_ANSWER_CAPSULES["/conditions/early-arthritis-symptoms"],
   sections: [

@@ -145,9 +145,9 @@
   },
   "/daily-tips/overview": {
     "title": "Daily Living Tips | Living With Arthritis",
-    "description": "Browse the published daily-living tips from Living With Arthritis.",
+    "description": "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.",
     "question": "Daily Living Tips",
-    "bodyHtml": "<p>Browse the published daily-living tips from Living With Arthritis.</p>",
+    "bodyHtml": "<p>Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.</p>",
     "breadcrumb": "Daily Living Tips",
     "relatedLinks": [
       {
@@ -432,8 +432,8 @@
     ]
   },
   "/faq/is-arthritis-a-disability": {
-    "title": "Is Arthritis a Disability? Everyday Impact and Rights",
-    "description": "Is arthritis a disability? Learn how substantial, long-term effects on everyday activities relate to disability rights, adjustments and further support.",
+    "title": "Is Arthritis a Disability? Rights, Benefits & Work (2026)",
+    "description": "Is arthritis a disability? How UK law defines it, what substantial long-term impact means, and your rights at work and with benefits. Plain-English guide.",
     "question": "Is arthritis considered a disability?",
     "answer": "Arthritis can be considered a disability when it substantially and over the long term affects normal day-to-day activities. The effect on everyday life matters, not simply the diagnosis. This page explains the legal definition, substantial impact, rights and reasonable adjustments, with links to employment and benefits questions.",
     "breadcrumb": "Is Arthritis a Disability?",
@@ -1702,7 +1702,7 @@
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: meaning and arthritis care | Living With Arthritis",
+    "title": "Corticosteroid: Meaning | Arthritis Glossary",
     "description": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
     "question": "Corticosteroid",
     "answer": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
@@ -1958,7 +1958,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: meaning and arthritis care | Living With Arthritis",
+    "title": "Joint effusion: Meaning | Arthritis Glossary",
     "description": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
     "question": "Joint effusion",
     "answer": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
@@ -2236,7 +2236,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: meaning and arthritis care | Living With Arthritis",
+    "title": "Subchondral bone: Meaning | Arthritis Glossary",
     "description": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
     "question": "Subchondral bone",
     "answer": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",

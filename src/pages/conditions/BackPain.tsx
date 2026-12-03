@@ -5,7 +5,7 @@ const DATA: ClusterLandingData = {
   path: "/conditions/back-pain",
   name: "Back pain and arthritis",
   h1: "Back pain and arthritis: is it arthritis, and what helps?",
-  title: "Is My Back Pain Arthritis? Signs, Types & When to See a GP",
+  title: "Is My Back Pain Arthritis? Signs & When to See a GP",
   description: "How to tell if back pain could be arthritis: wear-related spinal changes vs inflammatory back pain (axial SpA), self-help that works, red flags and when to see a GP.",
   question: "Is my back pain caused by arthritis?",
   answer: STANDALONE_ANSWER_CAPSULES["/conditions/back-pain"],
