@@ -1,0 +1,85 @@
+name: icon-apply
+on:
+  push:
+    branches: [feat/chatbot-icon]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    if: github.event.head_commit.message == 'icon bootstrap'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/chatbot-icon
+          fetch-depth: 0
+      - name: Apply patch, delete this workflow
+        run: |
+          cat > /tmp/icon.patch <<'PATCH_END'
+          diff --git a/public/brand/chatbot-icon.svg b/public/brand/chatbot-icon.svg
+          new file mode 100644
+          index 00000000..c6b65c21
+          --- /dev/null
+          +++ b/public/brand/chatbot-icon.svg
+          @@ -0,0 +1,9 @@
+          +<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="#2a2a2a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Chat assistant">
+          +  <g transform="rotate(-6 64 68)">
+          +    <path d="M50 42V25H32"/>
+          +    <rect x="26" y="42" width="76" height="56" rx="14" fill="#ffffff"/>
+          +    <path d="M26 70h-9"/>
+          +    <path d="M102 70h9"/>
+          +    <path d="M50 62v16M78 62v16" stroke-width="8"/>
+          +  </g>
+          +</svg>
+          diff --git a/src/components/ChatBot.tsx b/src/components/ChatBot.tsx
+          index c5ac1951..e47d0c15 100644
+          --- a/src/components/ChatBot.tsx
+          +++ b/src/components/ChatBot.tsx
+          @@ -1,7 +1,7 @@
+           import { useState, useRef, useEffect, useMemo } from "react";
+           import { Button } from "@/components/ui/button";
+           import { ScrollArea } from "@/components/ui/scroll-area";
+          -import { Send, User, Trash2, Loader2, Stethoscope, Apple, Dumbbell, HelpCircle, Heart, ShieldCheck, MessageCircle, Plus, History, X } from "lucide-react";
+          +import { Send, User, Trash2, Loader2, Stethoscope, Apple, Dumbbell, HelpCircle, Heart, ShieldCheck, Plus, History, X } from "lucide-react";
+           import { useStreamingChat, Message } from "@/hooks/useStreamingChat";
+           import { cn } from "@/lib/utils";
+           import ReactMarkdown from "react-markdown";
+          @@ -379,7 +379,7 @@ export function ChatBot() {
+                         className="flex flex-col items-center text-center pt-6 pb-2"
+                       >
+                         <div className="h-14 w-14 rounded-2xl bg-primary/8 flex items-center justify-center mb-4">
+          -                <MessageCircle className="h-7 w-7 text-primary/50" />
+          +                <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9" aria-hidden="true" />
+                         </div>
+
+                         <p className="font-semibold text-lg text-foreground mb-1">How can I help?</p>
+          diff --git a/src/components/ChatBotWidget.tsx b/src/components/ChatBotWidget.tsx
+          index e0f04147..9086bc25 100644
+          --- a/src/components/ChatBotWidget.tsx
+          +++ b/src/components/ChatBotWidget.tsx
+          @@ -2,7 +2,7 @@ import { lazyWithRetry } from "@/lib/chunkRecovery";
+           import { useRef, useState, Suspense } from "react";
+           import { useEscapeToClose, useExclusiveOverlay } from "@/hooks/useExclusiveOverlay";
+           import ErrorBoundary from "@/components/ErrorBoundary";
+          -import { X, MessageCircle } from "lucide-react";
+          +import { X } from "lucide-react";
+
+           // Only load ChatBot (and its react-markdown dependency) when user opens the widget
+           const ChatBot = lazyWithRetry(() => import("@/components/ChatBot").then(m => ({ default: m.ChatBot })));
+          @@ -29,7 +29,7 @@ export default function ChatBotWidget() {
+                   {open ? (
+                     <X className="h-6 w-6 motion-safe:animate-in motion-safe:spin-in-90 motion-safe:duration-150" aria-hidden="true" />
+                   ) : (
+          -          <MessageCircle className="h-7 w-7 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
+          +          <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
+                   )}
+                   {/* Visual hint on hover/focus; the accessible name comes from aria-label. */}
+                   <span
+          PATCH_END
+                    git apply --whitespace=nowarn /tmp/icon.patch
+                    git rm -q .github/workflows/icon-apply.yml
+                    git config user.name "github-actions[bot]"
+                    git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                    git add -A
+                    git commit -q -m "Use redrawn robot icon as chatbot launcher and empty-state icon"
+                    git push origin feat/chatbot-icon
