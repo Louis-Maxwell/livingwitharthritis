@@ -208,7 +208,7 @@
     ]
   },
   "/conditions/psoriatic-arthritis": {
-    "title": "Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)",
+    "title": "Psoriatic Arthritis: Symptoms & Treatment (UK)",
     "description": "Psoriasis plus sore, swollen joints? Learn the early signs of psoriatic arthritis, when to see a GP, and NICE-backed treatment and self-care.",
     "about": "Psoriatic arthritis",
     "question": "What is psoriatic arthritis?",
@@ -440,7 +440,7 @@
     ]
   },
   "/conditions/knee-arthritis": {
-    "title": "Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)",
+    "title": "Knee Arthritis: Symptoms, Exercises & Treatment (UK)",
     "description": "Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP.",
     "about": "Knee osteoarthritis",
     "question": "What is knee arthritis?",
@@ -4638,7 +4638,7 @@
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: Meaning & Explanation | Arthritis Glossary",
+    "title": "Corticosteroid: Meaning | Arthritis Glossary",
     "description": "Anti-inflammatory drug given as tablet, injection or infusion. Corticosteroid: Corticosteroids (prednisolone, methylprednisolone, hydrocortisone) rapidly...",
     "breadcrumb": "Corticosteroid",
     "question": "What is corticosteroid?",
@@ -4782,7 +4782,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: Meaning & Explanation | Arthritis Glossary",
+    "title": "Joint effusion: Meaning | Arthritis Glossary",
     "description": "Fluid build-up inside a joint causing swelling. Joint effusion: A joint effusion is abnormal accumulation of fluid inside the joint capsule, causing...",
     "breadcrumb": "Joint effusion",
     "question": "What is joint effusion?",
@@ -4944,7 +4944,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: Meaning & Explanation | Arthritis Glossary",
+    "title": "Subchondral bone: Meaning | Arthritis Glossary",
     "description": "The bone just underneath the joint cartilage. Subchondral bone: Subchondral bone lies immediately beneath the joint cartilage.",
     "breadcrumb": "Subchondral bone",
     "question": "What is subchondral bone?",
@@ -6994,7 +6994,7 @@
     }
   },
   "/guides/exercise": {
-    "title": "Arthritis Exercises at Home: Free Knee, Hip & Hand Routines",
+    "title": "Arthritis Exercises at Home: Knee, Hip & Hand Routines",
     "description": "Free physio-written arthritis exercises at home: knee, hip, hand and chair routines with safe progression tips and clear advice on when to stop.",
     "question": "What exercise is best for arthritis?",
     "answer": "Exercise is first-line care for osteoarthritis in the UK. Combine low-impact aerobic activity (walking, cycling, swimming), strengthening work for the muscles around the affected joint, and flexibility or balance work. Build up gradually; some discomfort that settles within 24 hours is expected and does not mean harm.",
@@ -7238,7 +7238,7 @@
     ]
   },
   "/arthritis-waiting-list-help": {
-    "title": "Arthritis Waiting List Help UK | Your Rights & What to Do",
+    "title": "Arthritis Waiting List Help: Your Rights & Next Steps",
     "description": "Waiting for rheumatology, physio or joint surgery? Your NHS waiting time rights in each UK nation, what to do while you wait and when to see your GP again.",
     "question": "What can I do while waiting for a rheumatology appointment?",
     "answer": "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland have different rules. Contact your GP if symptoms get worse so the referral can be reviewed.",
@@ -7557,7 +7557,7 @@
     "updatedAt": "2026-11-10"
   },
   "/conditions/back-pain": {
-    "title": "Is My Back Pain Arthritis? Signs, Types & When to See a GP",
+    "title": "Is My Back Pain Arthritis? Signs & When to See a GP",
     "description": "How to tell if back pain could be arthritis: wear-related spinal changes vs inflammatory back pain (axial SpA), self-help that works, red flags and when to see a GP.",
     "about": "Back pain and arthritis",
     "question": "Is my back pain caused by arthritis?",
@@ -7935,7 +7935,7 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/diet": {
-    "title": "Arthritis Diet UK | Mediterranean Eating Guide",
+    "title": "Arthritis Diet UK: Mediterranean Eating & Nutrition",
     "description": "Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis.",
     "question": "What is the best diet for arthritis?",
     "answer": "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NICE NG100 encourages people with rheumatoid arthritis to follow Mediterranean diet principles: more fruit, vegetables, fish and plant oils, less meat. No diet cures arthritis.",
@@ -8130,7 +8130,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis": {
-    "title": "Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)",
+    "title": "Foot & Ankle Arthritis: Symptoms & Treatment (UK)",
     "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
     "about": "Foot and ankle arthritis",
     "question": "What is foot and ankle arthritis?",

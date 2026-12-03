@@ -1,6 +1,6 @@
 {
   "/about/ai-transparency": {
-    "title": "AI Transparency & Clinical Review | Living With Arthritis",
+    "title": "AI Transparency & Clinical Review",
     "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content.",
     "question": "AI Transparency & Clinical Review",
     "answer": "Louis Maxwell's HCPC credentials (PH128483), the clinical review process and the evidence sources behind Living With Arthritis guides.",
@@ -112,7 +112,7 @@
     "breadcrumb": "Calcific Periarthritis"
   },
   "/conditions/foot-and-ankle-arthritis": {
-    "title": "Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)",
+    "title": "Foot & Ankle Arthritis: Symptoms & Treatment (UK)",
     "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
     "question": "Foot & Ankle Arthritis",
     "answer": "A UK guide to foot and ankle arthritis: common symptoms, supportive footwear and orthotics, gentle exercises, and when to see your GP, physiotherapist or podiatrist.",
@@ -168,7 +168,7 @@
     "breadcrumb": "Medical Disclaimer"
   },
   "/editorial-standards": {
-    "title": "Editorial & Medical Review Standards | Living With Arthritis",
+    "title": "Editorial & Medical Review Standards",
     "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
     "question": "Editorial & Medical Review Standards",
     "answer": "Clinical review is carried out by Louis Maxwell, First Contact Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
@@ -224,7 +224,7 @@
     "breadcrumb": "Cycling for Knee Arthritis"
   },
   "/exercises/cycling-for-shoulder-arthritis": {
-    "title": "Cycling for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Cycling for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Cycling for shoulder arthritis: upright cycling position, arm circles while stationary and handlebar grip releases, plus benefits and safety tips.",
     "question": "Cycling for Shoulder Arthritis",
     "answer": "Cycling is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -273,7 +273,7 @@
     "breadcrumb": "Pilates for Knee Arthritis"
   },
   "/exercises/pilates-for-shoulder-arthritis": {
-    "title": "Pilates for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Pilates for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Pilates for shoulder arthritis: arm circles, chest expansion and side arm reach, plus benefits, safety tips and when to avoid pilates. Free UK guide.",
     "question": "Pilates for Shoulder Arthritis",
     "answer": "Pilates is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -329,7 +329,7 @@
     "breadcrumb": "Strength Training for Shoulder Arthritis"
   },
   "/exercises/stretching-for-ankle-arthritis": {
-    "title": "Stretching for Ankle Arthritis: 3 Exercises & Safety Tips",
+    "title": "Stretching for Ankle Arthritis: 3 Exercises & Safety",
     "description": "Stretching for ankle arthritis: calf stretch, ankle dorsiflexion stretch and towel pull stretch, plus benefits, safety tips and when to avoid stretching.",
     "question": "Stretching for Ankle Arthritis",
     "answer": "Stretching is one of the most recommended activities for managing ankle arthritis. It helps reduce stiffness, strengthen the muscles around the ankle joint, and improve your overall mobility — all with minimal joint impact.",
@@ -364,7 +364,7 @@
     "breadcrumb": "Stretching for Knee Arthritis"
   },
   "/exercises/stretching-for-shoulder-arthritis": {
-    "title": "Stretching for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Stretching for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Stretching for shoulder arthritis: cross-body stretch, doorway stretch and pendulum swing, plus benefits, safety tips and when to avoid stretching.",
     "question": "Stretching for Shoulder Arthritis",
     "answer": "Stretching is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -406,7 +406,7 @@
     "breadcrumb": "Swimming for Knee Arthritis"
   },
   "/exercises/swimming-for-shoulder-arthritis": {
-    "title": "Swimming for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Swimming for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Swimming for shoulder arthritis: breaststroke, water arm circles and pool edge push-ups, plus benefits, safety tips and when to avoid swimming.",
     "question": "Swimming for Shoulder Arthritis",
     "answer": "Swimming is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -469,7 +469,7 @@
     "breadcrumb": "Tai Chi for Knee Arthritis"
   },
   "/exercises/tai-chi-for-shoulder-arthritis": {
-    "title": "Tai Chi for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Tai Chi for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Tai chi for shoulder arthritis: wave hands like clouds, opening & closing and brush arm past knee, plus benefits, safety tips and when to avoid tai chi.",
     "question": "Tai Chi for Shoulder Arthritis",
     "answer": "Tai Chi is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -511,7 +511,7 @@
     "breadcrumb": "Walking for Knee Arthritis"
   },
   "/exercises/walking-for-shoulder-arthritis": {
-    "title": "Walking for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Walking for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Walking for shoulder arthritis: arm swing walking, walking with shoulder rolls and Nordic walking, plus benefits, safety tips and when to avoid walking.",
     "question": "Walking for Shoulder Arthritis",
     "answer": "Walking is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -539,7 +539,7 @@
     "breadcrumb": "Yoga for Hand Arthritis"
   },
   "/exercises/yoga-for-hip-arthritis": {
-    "title": "Yoga for Hip Arthritis: 3 Exercises & Safety Tips",
+    "title": "Yoga for Hip Arthritis: 3 Exercises & Safety Guide",
     "description": "Yoga for hip arthritis: pigeon pose (modified), butterfly pose and supine hip rotation, plus benefits, safety tips and when to avoid yoga. Free UK guide.",
     "question": "Yoga for Hip Arthritis",
     "answer": "Yoga is one of the most recommended activities for managing hip arthritis. It helps reduce stiffness, strengthen the muscles around the hip joint, and improve your overall mobility — all with minimal joint impact.",

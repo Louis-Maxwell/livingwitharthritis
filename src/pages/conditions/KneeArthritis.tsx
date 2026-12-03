@@ -87,7 +87,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const KneeArthritis = () => (
   <>
     <Helmet>
-      <title>Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)</title>
+      <title>Knee Arthritis: Symptoms, Exercises & Treatment (UK)</title>
       <meta name="description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
       <meta name="keywords" content="knee arthritis, knee osteoarthritis, knee OA, knee pain, arthritic knee, knee arthritis exercises, knee arthritis treatment, knee replacement, quadriceps exercises, NICE knee osteoarthritis" />
       <meta property="og:title" content="Knee Arthritis – Symptoms, Exercises & Treatment" />
