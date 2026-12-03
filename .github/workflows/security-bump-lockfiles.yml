@@ -1,0 +1,50 @@
+name: security-bump-lockfiles
+on:
+  push:
+    branches: [chore/security-bump-lockfiles]
+    paths: [.github/workflows/security-bump-lockfiles.yml]
+permissions:
+  contents: write
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: chore/security-bump-lockfiles
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Apply lockfile fixes, gate, commit, self-delete, push
+        run: |
+          cat > /tmp/pairs.json <<'PAIRSEOF'
+          [["package-lock.json", "    \"node_modules/@isaacs/nonrecursive-glob-match\": {\n      \"version\": \"1.0.3\",\n      \"resolved\": \"https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.0.3.tgz\",\n      \"integrity\": \"sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==\",\n      \"dev\": true,", "    \"node_modules/@isaacs/nonrecursive-glob-match\": {\n      \"version\": \"1.1.0\",\n      \"resolved\": \"https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz\",\n      \"integrity\": \"sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==\",\n      \"dev\": true,", 1], ["package-lock.json", "    \"node_modules/cross-spawn\": {\n      \"version\": \"7.0.6\",\n      \"resolved\": \"https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz\",\n      \"integrity\": \"sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==\",\n      \"dev\": true,\n      \"dependencies\": {", "    \"node_modules/cross-spawn\": {\n      \"version\": \"7.1.2\",\n      \"resolved\": \"https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz\",\n      \"integrity\": \"sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==\",\n      \"dev\": true,\n      \"license\": \"MIT\",\n      \"dependencies\": {", 1], ["package-lock.json", "    \"node_modules/http-proxy-middleware\": {\n      \"version\": \"2.0.10\",\n      \"resolved\": \"https://registry.npmjs.org/http-proxy-middleware/-/http-proxy-middleware-2.0.10.tgz\",\n      \"integrity\": \"sha512-RKzRWNPxUZqbuk3BC5mGVJbBnWgr+diEnjJexIOytFbBzDy88Fbh/YvBr3DsNrl1jYAfjWfpATEv0NO35FDuPQ==\",\n      \"dev\": true,", "    \"node_modules/http-proxy-middleware\": {\n      \"version\": \"2.0.12\",\n      \"resolved\": \"https://registry.npmjs.org/http-proxy-middleware/-/http-proxy-middleware-2.0.12.tgz\",\n      \"integrity\": \"sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==\",\n      \"dev\": true,", 1], ["package-lock.json", "    \"node_modules/minimatch\": {\n      \"version\": \"11.0.3\",\n      \"resolved\": \"https://registry.npmjs.org/minimatch/-/minimatch-11.0.3.tgz\",\n      \"integrity\": \"sha512-iny/40PEGkNJQ5/Pv6z3nm6FbRAby32GeZRjCUJk2WnNDbgPSTcdI+DDvLqsgBdD4cD5sMtMheqPPnehCCa8Nw==\",\n      \"dev\": true,", "    \"node_modules/minimatch\": {\n      \"version\": \"11.0.10\",\n      \"resolved\": \"https://registry.npmjs.org/minimatch/-/minimatch-11.0.10.tgz\",\n      \"integrity\": \"sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==\",\n      \"dev\": true,", 1], ["package-lock.json", "      \"dependencies\": {\n        \"@isaacs/nonrecursive-glob-match\": \"^1.0.3\",\n        \"brace-expansion\": \"^5.0.12\"", "      \"dependencies\": {\n        \"@isaacs/nonrecursive-glob-match\": \"^1.1.0\",\n        \"brace-expansion\": \"^5.0.12\"", 1], ["package-lock.json", "      \"engines\": {\n        \"node\": \"18 || 20 || >=22\"\n      },", "      \"engines\": {\n        \"node\": \"20 || >=22\"\n      },", 1], ["package-lock.json", "    \"node_modules/ws\": {\n      \"version\": \"8.22.0\",\n      \"resolved\": \"https://registry.npmjs.org/ws/-/ws-8.22.0.tgz\",\n      \"integrity\": \"sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==\",\n      \"dev\": true,", "    \"node_modules/ws\": {\n      \"version\": \"8.23.1\",\n      \"resolved\": \"https://registry.npmjs.org/ws/-/ws-8.23.1.tgz\",\n      \"integrity\": \"sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==\",\n      \"dev\": true,", 1], ["bun.lock", "    \"@isaacs/nonrecursive-glob-match\": [\"@isaacs/nonrecursive-glob-match@1.0.3\", \"\", {}, \"sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==\"],", "    \"@isaacs/nonrecursive-glob-match\": [\"@isaacs/nonrecursive-glob-match@1.1.0\", \"\", {}, \"sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==\"],", 1], ["bun.lock", "    \"cross-spawn\": [\"cross-spawn@7.0.6\", \"\", { \"dependencies\": { \"path-key\": \"^3.1.0\", \"shebang-command\": \"^2.0.0\", \"which\": \"^2.0.1\" } }, \"sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==\"],", "    \"cross-spawn\": [\"cross-spawn@7.1.2\", \"\", { \"dependencies\": { \"path-key\": \"^3.1.0\", \"shebang-command\": \"^2.0.0\", \"which\": \"^2.0.1\" } }, \"sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==\"],", 1], ["bun.lock", "    \"http-proxy-middleware\": [\"http-proxy-middleware@2.0.10\", \"\", { \"dependencies\": { \"@types/http-proxy\": \"^1.17.8\", \"http-proxy\": \"^1.18.1\", \"is-glob\": \"^4.0.1\", \"is-plain-obj\": \"^3.0.0\", \"micromatch\": \"^4.0.2\" }, \"peerDependencies\": { \"@types/express\": \"^4.17.13\" }, \"optionalPeers\": [\"@types/express\"] }, \"sha512-RKzRWNPxUZqbuk3BC5mGVJbBnWgr+diEnjJexIOytFbBzDy88Fbh/YvBr3DsNrl1jYAfjWfpATEv0NO35FDuPQ==\"],", "    \"http-proxy-middleware\": [\"http-proxy-middleware@2.0.12\", \"\", { \"dependencies\": { \"@types/http-proxy\": \"^1.17.8\", \"http-proxy\": \"^1.18.1\", \"is-glob\": \"^4.0.1\", \"is-plain-obj\": \"^3.0.0\", \"micromatch\": \"^4.0.2\" }, \"peerDependencies\": { \"@types/express\": \"^4.17.13\" }, \"optionalPeers\": [\"@types/express\"] }, \"sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==\"],", 1], ["bun.lock", "    \"minimatch\": [\"minimatch@11.0.3\", \"\", { \"dependencies\": { \"@isaacs/nonrecursive-glob-match\": \"^1.0.3\", \"brace-expansion\": \"^5.0.12\" } }, \"sha512-iny/40PEGkNJQ5/Pv6z3nm6FbRAby32GeZRjCUJk2WnNDbgPSTcdI+DDvLqsgBdD4cD5sMtMheqPPnehCCa8Nw==\"],", "    \"minimatch\": [\"minimatch@11.0.10\", \"\", { \"dependencies\": { \"@isaacs/nonrecursive-glob-match\": \"^1.1.0\", \"brace-expansion\": \"^5.0.12\" } }, \"sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==\"],", 1], ["bun.lock", "    \"ws\": [\"ws@8.21.0\", \"\", { \"peerDependencies\": { \"bufferutil\": \"^4.0.1\", \"utf-8-validate\": \">=5.0.2\" }, \"optionalPeers\": [\"bufferutil\", \"utf-8-validate\"] }, \"sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==\"],", "    \"ws\": [\"ws@8.23.1\", \"\", { \"peerDependencies\": { \"bufferutil\": \"^4.0.1\", \"utf-8-validate\": \">=5.0.2\" }, \"optionalPeers\": [\"bufferutil\", \"utf-8-validate\"] }, \"sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==\"],", 1]]
+          PAIRSEOF
+          python3 - <<'PYEOF'
+          import json, sys, hashlib
+          pairs = json.loads(open("/tmp/pairs.json").read())
+          for path, old, new, expected in pairs:
+              s = open(path, encoding="utf-8").read()
+              n = s.count(old)
+              if n != expected:
+                  print(f"FATAL {path}: found {n}x expected {expected}x: {old[:60]!r}")
+                  sys.exit(1)
+              open(path, "w", encoding="utf-8").write(s.replace(old, new))
+          print("applied", len(pairs), "replacements")
+          exp = {"package-lock.json": "c54ec4d5a7af77cdb4d50c6dc100255a2d1c8ae4dd6cfc051780c4c6c80eb6b0", "bun.lock": "eac1b02d58f58821fb7e49413461a64569a97f4dc768463e564b03c915518227"}
+          for f, h in exp.items():
+              actual = hashlib.sha256(open(f, "rb").read()).hexdigest()
+              if actual != h:
+                  print("FATAL sha256 mismatch", f, actual)
+                  sys.exit(1)
+          print("sha256 verified")
+          PYEOF
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run test:dependency-security
+          npm audit --audit-level=moderate
+          git config user.name lwa-content-bot
+          git config user.email bot@livingwitharthritis.org.uk
+          git add package-lock.json bun.lock
+          git rm -q .github/workflows/security-bump-lockfiles.yml
+          git commit -m "Security: bump 5 vulnerable transitive dev deps (lockfiles only)"
+          git push origin chore/security-bump-lockfiles
