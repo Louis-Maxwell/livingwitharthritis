@@ -24,10 +24,10 @@ const CHECKED = "2026-12-01";
 
 export const DIAGNOSIS_GUIDE_PAGE: AnswerGuideCopy = {
   path: "/guides/arthritis-diagnosis-guide",
-  title: "Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK",
+  title: "Arthritis Blood Tests Explained: What They Show (2026)",
   h1: "How is arthritis diagnosed?",
   breadcrumb: "Arthritis diagnosis guide",
-  description: "How arthritis is diagnosed in the UK: what happens at your GP appointment, referral to rheumatology, the blood tests and scans explained, typical timescales, and what happens after a diagnosis.",
+  description: "Which blood tests show arthritis? ESR, CRP, rheumatoid factor and anti-CCP explained in plain English, plus what results can and cannot prove. UK guide.",
   answer: "Arthritis is usually diagnosed by a GP or rheumatologist from your symptoms, an examination of your joints and, where needed, blood tests or scans. Osteoarthritis is often diagnosed from symptoms alone. Inflammatory types such as rheumatoid arthritis need blood tests and a prompt specialist referral, because early treatment protects joints.",
   updatedAt: CHECKED,
   sources: [NHS_OA, NHS_RA, NHS_GOUT, NHS_ARTHRITIS, NICE_NG100],

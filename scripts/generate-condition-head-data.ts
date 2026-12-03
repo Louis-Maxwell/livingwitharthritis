@@ -17,8 +17,8 @@ import { conditionBySlug } from "../src/data/exerciseConditionRecommendations";
 import { buildSubpageFaqs } from "../src/data/conditionSubpageFaqs";
 import { revisedSinceReview } from "../src/lib/routeSchema.ts";
 import {
-  conditionSubpageTitle,
-  conditionSubpageDescription,
+  conditionSubpageTitleFor,
+  conditionSubpageDescriptionFor,
 } from "../src/data/conditionSubpageMeta";
 
 const OUT = resolve("scripts/condition-head-data.json");
@@ -30,12 +30,12 @@ function esc(value: string): string {
     .replace(/>/g, "&gt;");
 }
 
-function pageTitle(name: string, subpage: SubpageSlug): string {
-  return conditionSubpageTitle(name, subpage);
+function pageTitle(slug: string, name: string, subpage: SubpageSlug): string {
+  return conditionSubpageTitleFor(slug, name, subpage);
 }
 
-function pageDescription(name: string, subpage: SubpageSlug): string {
-  return conditionSubpageDescription(name, subpage);
+function pageDescription(slug: string, name: string, subpage: SubpageSlug): string {
+  return conditionSubpageDescriptionFor(slug, name, subpage);
 }
 
 function extraSectionsHtml(
@@ -145,11 +145,11 @@ for (const [slug, pages] of Object.entries(conditionSubpages)) {
     const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, slug);
     const route = `/conditions/${slug}/${subpage}`;
     data[route] = {
-      title: `${pageTitle(cond.name, subpage)} | Living With Arthritis`.slice(
+      title: `${pageTitle(slug, cond.name, subpage)} | Living With Arthritis`.slice(
         0,
         115,
       ),
-      description: pageDescription(cond.name, subpage),
+      description: pageDescription(slug, cond.name, subpage),
       question: sub.headline,
       answer: "quickAnswer" in sub && sub.quickAnswer ? sub.quickAnswer : sub.intro,
       breadcrumb: sub.headline,
