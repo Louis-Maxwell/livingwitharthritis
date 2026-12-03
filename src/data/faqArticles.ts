@@ -34,6 +34,8 @@ export interface FaqArticle {
   lastReviewed?: string;
   /** Trusted GOV.UK / NHS / NICE / Arthritis UK (formerly Versus Arthritis) cites only. */
   citations?: FaqCitation[];
+  /** 'pending' = written, awaiting clinical review; shown like safetyUpdated. */
+  reviewStatus?: 'pending';
 }
 
 export const faqArticles: FaqArticle[] = [
@@ -252,9 +254,9 @@ export const faqArticles: FaqArticle[] = [
     slug: 'is-arthritis-a-disability',
     title: 'Is Arthritis a Disability?',
     question: 'Is arthritis considered a disability?',
-    seoTitle: 'Is Arthritis a Disability? Everyday Impact and Rights',
+    seoTitle: 'Is Arthritis a Disability? Rights, Benefits & Work (2026)',
     metaDescription:
-      'Is arthritis a disability? Learn how substantial, long-term effects on everyday activities relate to disability rights, adjustments and further support.',
+      'Is arthritis a disability? How UK law defines it, what substantial long-term impact means, and your rights at work and with benefits. Plain-English guide.',
     quickAnswer:
       'Arthritis can be considered a disability when it substantially and over the long term affects normal day-to-day activities. The effect on everyday life matters, not simply the diagnosis. This page explains the legal definition, substantial impact, rights and reasonable adjustments, with links to employment and benefits questions.',
     sections: [
