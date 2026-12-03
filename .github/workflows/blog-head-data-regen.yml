@@ -1,0 +1,27 @@
+name: blog-head-data-regen
+on:
+  push:
+    branches: [blog/seven-diet-supplement-posts-dec3]
+    paths: [.github/workflows/blog-head-data-regen.yml]
+permissions:
+  contents: write
+jobs:
+  regen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: blog/seven-diet-supplement-posts-dec3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Regenerate, verify, commit, self-delete, push
+        run: |
+          node scripts/generate-blog-head-data.mjs
+          echo "16c17f170fd288046e065ab3f5baebc11f78db9091c3e3d697e934d5722cc587  scripts/blog-head-data.json" | sha256sum -c -
+          git config user.name lwa-content-bot
+          git config user.email bot@livingwitharthritis.org.uk
+          git add scripts/blog-head-data.json
+          git rm -q .github/workflows/blog-head-data-regen.yml
+          git commit -m "Regenerate scripts/blog-head-data.json (sha256-verified)"
+          git push origin blog/seven-diet-supplement-posts-dec3
