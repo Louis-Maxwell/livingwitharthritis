@@ -20,6 +20,16 @@ function firstThatFits(options: string[], max: number): string {
  * and client head agree.
  */
 const SUBPAGE_META_OVERRIDES: Record<string, { title: string; description: string }> = {
+  "foot-and-ankle-arthritis/treatment": {
+    title: "Foot & Ankle Arthritis Treatment: NHS & Self-Care",
+    description:
+      "How foot & ankle arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
+  },
+  "foot-and-ankle-arthritis/exercises": {
+    title: "Foot & Ankle Arthritis Exercises: Safe Routines",
+    description:
+      "Safe exercises for foot & ankle arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
+  },
   "rheumatoid-arthritis/symptoms": {
     title: "Rheumatoid Arthritis Symptoms: Early Signs & Tests (2026)",
     description:
