@@ -1,0 +1,27 @@
+name: llms-full-regen
+on:
+  push:
+    branches: [blog/seven-diet-supplement-posts-dec3]
+    paths: [.github/workflows/llms-full-regen.yml]
+permissions:
+  contents: write
+jobs:
+  regen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: blog/seven-diet-supplement-posts-dec3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Regenerate, verify, commit, self-delete, push
+        run: |
+          node scripts/generate-llms-full.mjs
+          echo "d74852bc5343c44788573500bad9d2ce6023ea55feb46ff283f530e4806af757  public/llms-full.txt" | sha256sum -c -
+          git config user.name lwa-content-bot
+          git config user.email bot@livingwitharthritis.org.uk
+          git add public/llms-full.txt
+          git rm -q .github/workflows/llms-full-regen.yml
+          git commit -m "Regenerate public/llms-full.txt (sha256-verified)"
+          git push origin blog/seven-diet-supplement-posts-dec3
