@@ -13,6 +13,40 @@ function firstThatFits(options: string[], max: number): string {
   return options.find((o) => o.length <= max) ?? options[options.length - 1];
 }
 
+/**
+ * Per-route editorial overrides for zero-click CTR wins (Dec 2026).
+ * Keyed `${conditionSlug}/${subpage}`. Must stay in sync with the matching
+ * ROUTE_TITLE_OVERRIDES entries in routeTitleOverrides.ts so the crawler head
+ * and client head agree.
+ */
+const SUBPAGE_META_OVERRIDES: Record<string, { title: string; description: string }> = {
+  "rheumatoid-arthritis/symptoms": {
+    title: "Rheumatoid Arthritis Symptoms: Early Signs & Tests (2026)",
+    description:
+      "Rheumatoid arthritis symptoms: early joint signs, morning stiffness and fatigue, plus how GPs diagnose and when to seek help. NICE and NHS based.",
+  },
+  "lupus/symptoms": {
+    title: "Lupus Symptoms: Early Warning Signs & When to Get Help",
+    description:
+      "Lupus symptoms explained: joint pain, fatigue, skin rashes and early warning signs, plus when to seek help. Plain-English UK guide based on NHS advice.",
+  },
+  "polymyalgia-rheumatica/symptoms": {
+    title: "Polymyalgia Rheumatica Symptoms: Early Signs & Treatment",
+    description:
+      "Polymyalgia rheumatica (PMR) symptoms: morning stiffness in shoulders and hips, early signs and when to see a GP. UK guidance based on NHS advice.",
+  },
+  "hip-arthritis/symptoms": {
+    title: "Hip Arthritis Symptoms: Groin Pain, Stiffness & Next Steps",
+    description:
+      "Hip arthritis symptoms: groin and thigh pain, morning stiffness, limping and trouble with socks and shoes, plus when to see a GP. NHS and NICE based.",
+  },
+  "knee-arthritis/symptoms": {
+    title: "Knee Arthritis Symptoms: Pain, Stiffness & When to See GP",
+    description:
+      "Knee arthritis symptoms: pain on walking, swelling, morning stiffness and giving way, plus when to see your GP. Plain-English guide based on NHS advice.",
+  },
+};
+
 export function conditionSubpageTitle(name: string, subpage: SubpageSlug): string {
   const options: Record<SubpageSlug, string[]> = {
     symptoms: [
@@ -44,4 +78,14 @@ export function conditionSubpageDescription(name: string, subpage: SubpageSlug):
     diet: `What to favour and limit with ${lc}: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.`,
   };
   return descriptions[subpage];
+}
+
+/** Override-aware title: pass the condition slug so editorial overrides apply. */
+export function conditionSubpageTitleFor(conditionSlug: string, name: string, subpage: SubpageSlug): string {
+  return SUBPAGE_META_OVERRIDES[`${conditionSlug}/${subpage}`]?.title ?? conditionSubpageTitle(name, subpage);
+}
+
+/** Override-aware description: pass the condition slug so editorial overrides apply. */
+export function conditionSubpageDescriptionFor(conditionSlug: string, name: string, subpage: SubpageSlug): string {
+  return SUBPAGE_META_OVERRIDES[`${conditionSlug}/${subpage}`]?.description ?? conditionSubpageDescription(name, subpage);
 }
