@@ -250,7 +250,23 @@ const BlogArchive = () => {
             </p>
           </div>
 
-          {visibleGroups.length === 0 && !isLoading ? (
+          {isLoading && visibleGroups.length === 0 ? (
+            <section aria-hidden="true" className="mb-12">
+              <div className="mb-6 h-8 w-40 rounded bg-muted/40" />
+              <ul className="divide-y divide-border/50 overflow-hidden rounded-2xl border border-border/60 bg-card">
+                {Array.from({ length: 12 }).map((_, i) => (
+                  <li
+                    key={i}
+                    className="grid min-h-11 gap-1 px-4 py-3.5 sm:grid-cols-[7rem_minmax(0,1fr)_auto] sm:items-baseline sm:gap-4 sm:px-5"
+                  >
+                    <div className="h-4 w-16 rounded bg-muted/40" />
+                    <div className="h-4 w-3/4 rounded bg-muted/40" />
+                    <div className="hidden h-4 w-20 rounded bg-muted/40 sm:block" />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : visibleGroups.length === 0 && !isLoading ? (
             <p className="rounded-xl border border-dashed border-border/60 bg-muted/20 px-5 py-8 text-sm text-muted-foreground">
               No guides match this filter.{" "}
               <button
