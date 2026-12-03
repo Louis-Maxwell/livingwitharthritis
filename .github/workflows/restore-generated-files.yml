@@ -1,0 +1,43 @@
+name: restore-generated-files-oneoff
+on:
+  push:
+    branches:
+      - blog/seven-diet-supplement-posts-dec3
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: blog/seven-diet-supplement-posts-dec3
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - run: bun install --frozen-lockfile
+      - name: Regenerate content artifacts
+        run: bun run content:generate
+      - name: Restore _redirects from chunk
+        run: base64 -d .transfer/redirects.gz.b64 | gunzip > public/_redirects
+      - name: Verify byte-exact hashes
+        run: |
+          set -e
+          echo "c3e5cc289f46111354b06ba13a116d2b9d742fb956fca6cbdfd7a63426097818  public/sitemap.xml" | sha256sum -c -
+          echo "d5dd72caf6a8c5f06cfc70df3e1ff19a5e6d18ed717c0f07186bd5c68d3d7b7f  public/rss.xml" | sha256sum -c -
+          echo "da2f9742a630cff9882e8b057afa2b081a82f7bcbb342c972e7eb4acfd9a3456  src/content/blog/catalog.generated.json" | sha256sum -c -
+          echo "0bd0b3838cc2fabad243c80c1f03102e81ddefb3414c64e450a18eb16e4b2395  scripts/blog-head-data.json" | sha256sum -c -
+          echo "7e77620fcd272ff152d0056eb1b81312c97170789dee60596041ced077518c46  public/_redirects" | sha256sum -c -
+      - name: Commit files and remove one-off scaffolding
+        run: |
+          git config user.email "agent@instinct.com"
+          git config user.name "Instinct Agent"
+          git add public/_redirects public/sitemap.xml public/rss.xml src/content/blog/catalog.generated.json scripts/blog-head-data.json
+          git rm -q -r .transfer
+          git rm -q .github/workflows/restore-generated-files.yml
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "chore: restore generated artifacts for the seven blog posts (byte-exact)"
+          git push origin HEAD:blog/seven-diet-supplement-posts-dec3
