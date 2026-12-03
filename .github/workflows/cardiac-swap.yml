@@ -1,0 +1,33 @@
+name: cardiac-swap
+on:
+  push:
+    branches: [content/cardiac-booklet-photo-version]
+    paths: ['.github/workflows/cardiac-swap.yml']
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/cardiac-booklet-photo-version
+      - name: Swap booklet
+        run: |
+          curl -sL "https://drive.google.com/uc?export=download&id=1sbyZ4DAgEQdVBUiphU09PNeyv7C96dk5" -o b.pdf
+          echo "6f858b3627d777f1e1694efba03c4f9999bd67264db260073d478735c0ea4c35  b.pdf" | sha256sum -c -
+          python3 - <<'PY'
+          import base64, math
+          b = base64.b64encode(open('b.pdf','rb').read()).decode()
+          L = math.ceil(len(b)/3)
+          for i,k in enumerate('ABC'):
+              open(f'src/data/cardiacBookletPdf{k}.ts','w').write(f'// Base64 of the booklet PDF (part {i+1} of 3).\nexport const CARDIAC_BOOKLET_PDF_{k} = "' + b[i*L:(i+1)*L] + '";\n')
+          PY
+          f=src/pages/resources/CardiacFriendlyExerciseBooklet.tsx
+          sed -i 's/free 25-page/free 21-page/; s/A free 25-page/A free 21-page/; s/About 270 KB/About 2.5 MB/' $f
+          rm b.pdf .github/workflows/cardiac-swap.yml
+          git config user.name "Instinct Agent"
+          git config user.email "agent@instinct.com"
+          git add -A
+          git commit -m "Replace cardiac booklet with final 21-page photo version"
+          git push
