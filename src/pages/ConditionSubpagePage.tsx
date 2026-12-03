@@ -6,7 +6,7 @@ import Header from "@/components/Header";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import Footer from "@/components/Footer";
 import SeoHead from "@/components/SeoHead";
-import { conditionSubpageTitle, conditionSubpageDescription } from "@/data/conditionSubpageMeta";
+import { conditionSubpageTitleFor, conditionSubpageDescriptionFor } from "@/data/conditionSubpageMeta";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import SocialShareButtons from "@/components/SocialShareButtons";
 import NextReadStrip from "@/components/NextReadStrip";
@@ -78,12 +78,12 @@ const subpageIcon: Record<SubpageSlug, typeof Activity> = {
   diet: Apple,
 };
 
-function subpageTitle(condName: string, subpage: SubpageSlug): string {
-  return conditionSubpageTitle(condName, subpage);
+function subpageTitle(condSlug: string, condName: string, subpage: SubpageSlug): string {
+  return conditionSubpageTitleFor(condSlug, condName, subpage);
 }
 
-function subpageDescription(condName: string, subpage: SubpageSlug): string {
-  return conditionSubpageDescription(condName, subpage);
+function subpageDescription(condSlug: string, condName: string, subpage: SubpageSlug): string {
+  return conditionSubpageDescriptionFor(condSlug, condName, subpage);
 }
 
 /**
@@ -105,8 +105,8 @@ const ConditionSubpagePage = () => {
     const path = `/conditions/${cond.slug}/${subpage}`;
     const url = `${BASE}${path}`;
     const subLabel = subpageLabel[subpage];
-    const title = subpageTitle(cond.name, subpage);
-    const description = subpageDescription(cond.name, subpage);
+    const title = subpageTitle(cond.slug, cond.name, subpage);
+    const description = subpageDescription(cond.slug, cond.name, subpage);
     const geo = GEO_SCHEMA[path];
 
     const medicalLd = {
@@ -181,8 +181,8 @@ const ConditionSubpagePage = () => {
   const dateModified = subpageDateModified(path, cond.slug);
   const subLabel = subpageLabel[subpage];
   const lcName = cond.name.toLowerCase();
-  const title = subpageTitle(cond.name, subpage);
-  const description = subpageDescription(cond.name, subpage);
+  const title = subpageTitle(cond.slug, cond.name, subpage);
+  const description = subpageDescription(cond.slug, cond.name, subpage);
   const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, cond.slug);
 
   const Icon = subpageIcon[subpage];
