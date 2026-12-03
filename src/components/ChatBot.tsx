@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { Send, User, Trash2, Loader2, Stethoscope, Apple, Dumbbell, HelpCircle, Heart, ShieldCheck, MessageCircle, Plus, History, X } from "lucide-react";
+import { Send, User, Trash2, Loader2, Stethoscope, Apple, Dumbbell, HelpCircle, Heart, ShieldCheck, Plus, History, X } from "lucide-react";
 import { useStreamingChat, Message } from "@/hooks/useStreamingChat";
 import { cn } from "@/lib/utils";
 import ReactMarkdown from "react-markdown";
@@ -379,7 +379,7 @@ export function ChatBot() {
               className="flex flex-col items-center text-center pt-6 pb-2"
             >
               <div className="h-14 w-14 rounded-2xl bg-primary/8 flex items-center justify-center mb-4">
-                <MessageCircle className="h-7 w-7 text-primary/50" />
+                <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9" aria-hidden="true" />
               </div>
 
               <p className="font-semibold text-lg text-foreground mb-1">How can I help?</p>
