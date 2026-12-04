@@ -16,7 +16,8 @@ const FAQS = [
   { q: 'Do I need a scan for back or joint pain?', a: 'Most MSK conditions do not require imaging — a clinical assessment is usually enough. Scans are reserved for red-flag symptoms, suspected fractures or when surgery is being considered.' },
   { q: 'What home strategies help most?', a: 'Movement, graded strength training, sleep, stress management, postural variety and targeted supports such as insoles or lumbar cushions are the highest-value home interventions.' },
   { q: 'What are the common symptoms of an MSK condition?', a: 'Pain, stiffness, swelling, reduced range of movement, weakness and a catching or grinding sensation in a joint are the most common signs. Symptoms that worsen with rest rather than movement, or that wake you at night, warrant a clinical assessment.' },
-  { q: 'Can I refer myself to physiotherapy on the UK healthcare system?', a: 'Many UK healthcare areas in the UK now offer MSK self-referral, meaning you can book a physiotherapy assessment directly without seeing your GP first. Availability varies by local Integrated Care Board, so check your GP practice website or NHS.uk for the self-referral option in your area.' },
+  { q: 'Can I refer myself to physiotherapy on the UK healthcare system?', a: 'Many areas of the UK now offer MSK self-referral, meaning you can book a physiotherapy assessment directly without seeing your GP first. Availability varies by local Integrated Care Board, so check your GP practice website or NHS.uk for the self-referral option in your area.' },
+  { q: 'When should joint pain be checked as possible arthritis?', a: 'See your GP if joint pain, swelling or stiffness lasts more than a few weeks, if morning stiffness lasts longer than 30 minutes, or if a joint becomes hot and swollen. These patterns can point to arthritis rather than a simple strain, and earlier assessment leads to earlier treatment.' },
   { q: 'What does a good MSK diet look like?', a: 'There is no single "MSK diet", but a Mediterranean-style pattern — vegetables, oily fish, whole grains, olive oil and legumes — combined with maintaining a healthy weight reduces load on weight-bearing joints and supports general tissue health. See our diet hub for specifics.' },
   { q: 'How does musculoskeletal health change with age?', a: 'Muscle mass and bone density naturally decline with age, and joint tissue becomes less resilient. This is why MSK health overlaps closely with frailty, sarcopenia and falls prevention in later life — see our dedicated guides on each below.' },
   { q: 'Is there a self-assessment score for MSK problems?', a: 'Clinicians often use validated tools such as the STarT Back Screening Tool for lower back pain, or region-specific outcome measures, to gauge severity and guide treatment. Our free self-assessment tool can help you organise your symptoms before a clinical appointment.' },
@@ -31,7 +32,7 @@ export default function MusculoskeletalHealth() {
       description: 'UK guide to musculoskeletal health — acute vs chronic conditions, physiotherapy, workplace ergonomics and home strategies. Reviewed by HCPC physio.',
       author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-22', dateModified: new Date().toISOString().slice(0, 10),
+      datePublished: '2026-06-22', dateModified: '2026-12-02',
       reviewedBy: { ...LOUIS_MAXWELL_REF },
       lastReviewed: '2026-06-22',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/musculoskeletal-health',
@@ -163,6 +164,17 @@ export default function MusculoskeletalHealth() {
           <li><strong>Sports and remedial massage</strong> alongside active rehabilitation</li>
         </ul>
         <p className="mt-4 text-sm text-muted-foreground italic">Educational information only — we don&apos;t endorse specific brands or products. Speak to a clinician before purchasing equipment or starting a new programme.</p>
+      </section>
+
+      <section id="arthritis-next-steps" className="mb-12">
+        <h2 className="text-2xl font-bold mb-4">10. When joint pain could be arthritis: your next steps</h2>
+        <p className="leading-relaxed mb-4">Not every MSK problem is arthritis — but some patterns deserve a GP appointment rather than watchful waiting: pain, swelling or stiffness that lasts more than a few weeks, morning stiffness over 30 minutes, or a joint that becomes hot and swollen. If that sounds familiar, these guides explain what happens next:</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li><Link to="/guides/arthritis-diagnosis-guide" className="text-primary underline">How arthritis is diagnosed</Link> — the tests, scans and referrals your GP may use</li>
+          <li><Link to="/guides/first-rheumatology-appointment" className="text-primary underline">Your first rheumatology appointment</Link> — what to expect and how to prepare</li>
+          <li><Link to="/guides/self-management-arthritis" className="text-primary underline">Self-management for arthritis</Link> — pacing, sleep and flare planning while you wait</li>
+          <li><Link to="/guides/arthritis-peer-support" className="text-primary underline">Peer support for arthritis</Link> — finding people who understand</li>
+        </ul>
       </section>
 
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">

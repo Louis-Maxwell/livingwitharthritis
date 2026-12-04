@@ -3,6 +3,7 @@ import { reportError } from "@/lib/errorReporting";
 import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { isChunkLoadError, reloadOnce } from "@/lib/chunkRecovery";
+import { getStaticFallbackHtml } from "@/lib/staticFallback";
 
 interface Props {
   children: ReactNode;
@@ -47,6 +48,29 @@ class ErrorBoundary extends Component<Props, State> {
 
   render() {
     if (this.state.hasError) {
+      // A lazy chunk failed to load: show the article text that shipped with the
+      // page instead of an error card, so the content stays readable and
+      // indexable. Same for every visitor; only on the path it was captured for.
+      // This takes precedence over any custom fallback prop: replacing the whole
+      // page with an error card reads as a soft 404 to crawlers.
+      const staticHtml =
+        isChunkLoadError(this.state.error) && typeof window !== "undefined"
+          ? getStaticFallbackHtml(window.location.pathname)
+          : null;
+      if (staticHtml) {
+        return (
+          <div className="container mx-auto px-4 md:px-6 py-8 max-w-3xl" data-testid="static-article-fallback">
+            <p role="status" className="mb-6 text-sm text-muted-foreground">
+              Some interactive parts of this page did not load, so you are seeing the article text.{" "}
+              <button type="button" className="underline underline-offset-2" onClick={() => window.location.reload()}>
+                Reload the page
+              </button>{" "}
+              for the full version.
+            </p>
+            <div dangerouslySetInnerHTML={{ __html: staticHtml }} />
+          </div>
+        );
+      }
       return (
         this.props.fallback !== undefined ? this.props.fallback : (
           <div className="min-h-[300px] flex items-center justify-center p-12">

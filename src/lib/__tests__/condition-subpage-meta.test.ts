@@ -4,6 +4,8 @@ import { conditionBySlug } from "@/data/exerciseConditionRecommendations";
 import {
   conditionSubpageTitle,
   conditionSubpageDescription,
+  conditionSubpageTitleFor,
+  conditionSubpageDescriptionFor,
   CONDITION_TITLE_MAX,
   CONDITION_DESCRIPTION_MAX,
 } from "@/data/conditionSubpageMeta";
@@ -12,7 +14,7 @@ import headData from "../../../scripts/condition-head-data.json";
 const BRAND = " | Living With Arthritis";
 const pages = Object.keys(conditionSubpages).flatMap((slug) => {
   const cond = conditionBySlug.get(slug);
-  return cond ? subpageSlugs.map((sub) => ({ route: `/conditions/${slug}/${sub}`, name: cond.name, sub })) : [];
+  return cond ? subpageSlugs.map((sub) => ({ route: `/conditions/${slug}/${sub}`, slug, name: cond.name, sub })) : [];
 });
 
 describe("condition subpage titles and descriptions", () => {
@@ -40,11 +42,11 @@ describe("condition subpage titles and descriptions", () => {
 
   it("crawler head data matches the page head", () => {
     const data = headData as Record<string, { title: string; description: string }>;
-    for (const { route, name, sub } of pages) {
+    for (const { route, slug, name, sub } of pages) {
       const entry = data[route];
       expect(entry, route).toBeTruthy();
-      expect(entry.title.replace(BRAND, "")).toBe(conditionSubpageTitle(name, sub));
-      expect(entry.description).toBe(conditionSubpageDescription(name, sub));
+      expect(entry.title.replace(BRAND, "")).toBe(conditionSubpageTitleFor(slug, name, sub));
+      expect(entry.description).toBe(conditionSubpageDescriptionFor(slug, name, sub));
     }
   });
 });

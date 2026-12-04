@@ -36,6 +36,10 @@ export interface SocialLink {
 export const FACEBOOK_PAGE_ID = '862105853655104';
 export const FACEBOOK_PAGE_URL = `https://www.facebook.com/profile.php?id=${FACEBOOK_PAGE_ID}`;
 
+/** Free Facebook support group run by the charity. A group, not a profile, so it
+ * is linked from the footer but kept out of the schema sameAs list. */
+export const FACEBOOK_GROUP_URL = 'https://www.facebook.com/groups/1089611276848908/';
+
 /**
  * All social media profiles for Living With Arthritis
  * These should match actual, verified accounts

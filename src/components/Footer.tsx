@@ -3,11 +3,12 @@ import PageDownloads from '@/components/PageDownloads';
 import { Link, useLocation } from "react-router-dom";
 import { MapPin } from "lucide-react";
 import FooterMostRead from "@/components/FooterMostRead";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
+import { lazyWithRetry } from "@/lib/chunkRecovery";
 import DeferredMount from "@/components/DeferredMount";
 import ViewportSection from "@/components/ViewportSection";
-const RelatedGuidesBlock = lazy(() => import("@/components/blog/RelatedGuidesBlock"));
-const PageShareButtons = lazy(() => import('@/components/PageShareButtons'));
+const RelatedGuidesBlock = lazyWithRetry(() => import("@/components/blog/RelatedGuidesBlock"));
+const PageShareButtons = lazyWithRetry(() => import('@/components/PageShareButtons'));
 import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
 import HubSpotlight from "@/components/HubSpotlight";
@@ -132,7 +133,7 @@ const Footer = () => {
       <FooterMostRead />
       <PageDownloads />
       <div className="container mx-auto px-6 pt-6 text-sm">
-        <p>Educational information only, not a diagnosis or individual treatment plan. For emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
+        <p>Educational information only, not a diagnosis or individual treatment plan. For urgent advice use NHS 111; for emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
         <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>
       </div>
       <div className="container mx-auto px-6 md:px-12 py-16 lg:py-20">

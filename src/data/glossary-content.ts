@@ -327,8 +327,15 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     short:
       "Disease-modifying anti-rheumatic drug — slows autoimmune arthritis damage rather than just easing pain.",
     body:
-      "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by an UK healthcare rheumatologist, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.",
+      "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by a specialist rheumatology team, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.",
     related: ["biologic", "nsaid", "remission", "flare"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: Rheumatoid arthritis — treatment", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/" },
+      { name: "NHS: Rheumatoid arthritis", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/" },
+    ],
   },
   biologic: {
     label: "Biologic",
@@ -345,6 +352,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     body:
       "NSAID stands for Non-Steroidal Anti-Inflammatory Drug. This family — ibuprofen, naproxen, diclofenac, etoricoxib and others — reduces pain, swelling and stiffness by blocking COX enzymes that produce inflammatory prostaglandins. NSAIDs are widely used in osteoarthritis, gout flares and inflammatory arthritis, either as tablets, topical gels or by injection. Because they can irritate the stomach and raise blood-pressure or kidney-injury risk, UK guidance recommends the lowest effective dose for the shortest time, often with a stomach-protecting drug (PPI) for people over 45 or on long courses.",
     related: ["corticosteroid", "dmard", "flare"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: NSAIDs", url: "https://www.nhs.uk/conditions/nsaids/" },
+      { name: "NHS: Ibuprofen for adults", url: "https://www.nhs.uk/medicines/ibuprofen-for-adults/" },
+    ],
   },
   corticosteroid: {
     label: "Corticosteroid",
@@ -473,6 +487,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     body:
       "Morning stiffness is stiffness in joints on first waking or after long rest. Inflammatory arthritis (rheumatoid, psoriatic, ankylosing spondylitis, polymyalgia rheumatica) typically causes prolonged stiffness of over 30–60 minutes that improves with movement. Osteoarthritis stiffness is usually shorter — less than 30 minutes — and tends to return after activity. Clinicians ask about duration and pattern because it is one of the most useful clues when deciding which type of arthritis is likely.",
     related: ["flare", "remission", "crepitus"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: Rheumatoid arthritis — symptoms", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/" },
+      { name: "NHS: Osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/" },
+    ],
   },
   osteophyte: {
     label: "Osteophyte",

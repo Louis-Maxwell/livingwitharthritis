@@ -51,7 +51,8 @@
     "description": "Clinical sources and evidence used across Living With Arthritis: NICE guidelines, Cochrane reviews, and the bibliography behind our educational guides.",
     "question": "Which sources does Living With Arthritis use?",
     "answer": "This page lists the clinical sources, guidelines and evidence used across Living With Arthritis, including NICE guidance, Cochrane reviews and the bibliography behind the educational guides.",
-    "breadcrumb": "Sources"
+    "breadcrumb": "Sources",
+    "updatedAt": "2026-12-02"
   },
   "/conditions/osteoarthritis": {
     "title": "Osteoarthritis: Symptoms, Treatment & Exercises (UK)",
@@ -208,12 +209,12 @@
     ]
   },
   "/conditions/psoriatic-arthritis": {
-    "title": "Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)",
+    "title": "Psoriatic Arthritis: Symptoms & Treatment (UK)",
     "description": "Psoriasis plus sore, swollen joints? Learn the early signs of psoriatic arthritis, when to see a GP, and NICE-backed treatment and self-care.",
     "about": "Psoriatic arthritis",
     "question": "What is psoriatic arthritis?",
     "answer": "Psoriatic arthritis (PsA) is an inflammatory arthritis that affects around 1 in 5 people with psoriasis. It causes joint pain, swelling and stiffness — often in fingers, toes, lower back or knees — plus nail changes and skin plaques. Early diagnosis and DMARDs or biologics prevent joint damage.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Can you have PsA without psoriasis?",
@@ -222,6 +223,18 @@
       {
         "q": "Is psoriatic arthritis worse than rheumatoid arthritis?",
         "a": "Both can cause serious joint damage. PsA has more variable patterns; RA is usually more symmetrical. Outcomes depend on early treatment."
+      },
+      {
+        "q": "What is psoriatic arthritis?",
+        "a": "Psoriatic arthritis (PsA) is a chronic inflammatory condition that affects both the joints and the skin. It occurs in up to 30% of people with psoriasis and causes joint pain, swelling, stiffness, and skin plaques."
+      },
+      {
+        "q": "What are the early signs of psoriatic arthritis?",
+        "a": "Early signs include swollen, painful joints (especially fingers and toes), morning stiffness, nail pitting or separation, heel or sole pain (enthesitis), and 'sausage-like' swelling of entire fingers or toes (dactylitis)."
+      },
+      {
+        "q": "How is psoriatic arthritis treated?",
+        "a": "Treatment involves NSAIDs for mild symptoms, DMARDs (methotrexate) for moderate disease, and biologic therapies (anti-TNF, IL-17, IL-23 inhibitors) for more severe cases. Physiotherapy, exercise, and weight management are also important."
       }
     ],
     "sources": [
@@ -241,7 +254,7 @@
     "about": "Ankylosing spondylitis",
     "question": "What is ankylosing spondylitis?",
     "answer": "Ankylosing spondylitis (AS), or axial spondyloarthritis, is a long-term inflammatory arthritis mainly affecting the spine and sacroiliac joints. It typically starts in the late teens or twenties with gradual lower back pain and morning stiffness that improves with movement. Daily exercise, physio and biologic drugs keep the spine flexible.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Ankylosing spondylitis",
@@ -276,6 +289,10 @@
       {
         "q": "Should I exercise if my back hurts?",
         "a": "Yes — gentle, regular movement is the single most important treatment for AS. Pain that eases with activity is typical. A physiotherapist can build a safe, progressive programme."
+      },
+      {
+        "q": "How is ankylosing spondylitis diagnosed?",
+        "a": "There is no single test. Your GP looks at the pattern of symptoms, then blood tests (including inflammation markers and HLA-B27) and scans. An MRI can show inflammation before an X-ray shows damage. If axSpA is suspected, you are referred to rheumatology."
       }
     ]
   },
@@ -285,7 +302,7 @@
     "about": "Gout",
     "question": "What is gout?",
     "answer": "Gout is a type of inflammatory arthritis caused by high uric acid crystallising inside joints — usually the big toe — triggering sudden severe pain, redness and swelling. UK guidelines recommend urate-lowering therapy (allopurinol) after a second attack to prevent joint damage. Diet and alcohol adjustments help.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Gout",
@@ -324,6 +341,14 @@
       {
         "q": "Is gout the same as arthritis?",
         "a": "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)."
+      },
+      {
+        "q": "Which drinks make gout worse?",
+        "a": "Beer and spirits are the drinks most often linked to attacks, because alcohol raises uric acid and slows its removal. Sugary fizzy drinks also raise uric acid. Water is the safest everyday choice, and staying well hydrated helps your kidneys clear urate."
+      },
+      {
+        "q": "What should I do during a gout attack?",
+        "a": "Rest the joint, apply a wrapped cold pack, and contact your GP promptly — an NSAID, colchicine or a short steroid course may be offered. Keep taking any prescribed urate-lowering medicine unless your clinician tells you to stop."
       }
     ]
   },
@@ -333,7 +358,7 @@
     "about": "Fibromyalgia",
     "question": "What is fibromyalgia?",
     "answer": "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. NICE recommends graded exercise, CBT and paced activity as first-line management.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Fibromyalgia",
@@ -364,6 +389,10 @@
       {
         "q": "Does fibromyalgia get worse over time?",
         "a": "Fibromyalgia is not progressive — it doesn't damage tissue. Symptoms fluctuate, often worsening with stress, poor sleep or overdoing activity, and easing with steady self-management."
+      },
+      {
+        "q": "What should I track before a fibromyalgia appointment?",
+        "a": "Note where the pain is, how well you are sleeping, your energy levels and what makes symptoms better or worse. There is no single test for fibromyalgia, so this pattern helps your GP rule out other causes and make the diagnosis."
       }
     ]
   },
@@ -373,7 +402,7 @@
     "about": "Systemic lupus erythematosus",
     "question": "What is lupus?",
     "answer": "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Lupus",
@@ -404,11 +433,15 @@
       {
         "q": "Can people with lupus have children?",
         "a": "Yes. Pregnancy in lupus needs to be planned with your rheumatology and obstetric team, ideally during a period of stable disease, with medications reviewed in advance."
+      },
+      {
+        "q": "How is lupus diagnosed?",
+        "a": "There is no single test. A GP can start blood and urine tests, including an ANA screen, and refer you to rheumatology. Specialists may add anti-dsDNA, ENA, complement and antiphospholipid antibodies. A positive ANA alone does not mean you have lupus — your symptoms have to match."
       }
     ]
   },
   "/conditions/knee-arthritis": {
-    "title": "Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)",
+    "title": "Knee Arthritis: Symptoms, Exercises & Treatment (UK)",
     "description": "Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP.",
     "about": "Knee osteoarthritis",
     "question": "What is knee arthritis?",
@@ -517,7 +550,7 @@
     "about": "Hand arthritis",
     "question": "What is hand arthritis?",
     "answer": "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -548,6 +581,14 @@
       {
         "q": "When is hand surgery needed?",
         "a": "Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months."
+      },
+      {
+        "q": "What are the signs of arthritis in hands?",
+        "a": "Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved."
+      },
+      {
+        "q": "Where can I find a step-by-step hand exercise routine?",
+        "a": "Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain."
       }
     ]
   },
@@ -597,7 +638,7 @@
     "about": "Elbow arthritis",
     "question": "What is elbow arthritis?",
     "answer": "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -628,6 +669,10 @@
       {
         "q": "Can elbow arthritis be cured?",
         "a": "Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases."
+      },
+      {
+        "q": "What happens after my GP refers me for elbow arthritis?",
+        "a": "Most people are referred first to physiotherapy or a musculoskeletal (MSK) service for assessment and a graded exercise plan. If inflammatory arthritis is suspected, the referral goes to rheumatology instead. Bring a list of your symptoms, how long they have lasted, and the medicines you take."
       }
     ]
   },
@@ -637,7 +682,7 @@
     "about": "Juvenile idiopathic arthritis",
     "question": "What is juvenile arthritis?",
     "answer": "Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. Early paediatric rheumatology care and DMARDs help most children live active lives.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis in children (NHS)",
@@ -668,6 +713,10 @@
       {
         "q": "Can my child still play sport?",
         "a": "Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff."
+      },
+      {
+        "q": "How is JIA diagnosed?",
+        "a": "Your GP assesses joint problems or an unexplained limp and can refer your child to a paediatric rheumatology team. The team examines the joints, asks about fevers, rashes and tiredness, and arranges tests, follow-up and regular eye screening. Do not wait for symptoms to last a set number of weeks before seeking assessment."
       }
     ]
   },
@@ -677,7 +726,7 @@
     "about": "Reactive arthritis",
     "question": "What is reactive arthritis?",
     "answer": "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Reactive arthritis",
@@ -1119,7 +1168,7 @@
     "description": "How to improve bone density in the UK: weight-bearing exercise, resistance training, calcium and vitamin D, FRAX scores and treatment.",
     "question": "How do I improve bone density?",
     "answer": "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1128,6 +1177,52 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between osteoporosis and osteoarthritis?",
+        "a": "Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments."
+      },
+      {
+        "q": "Can I have both at the same time?",
+        "a": "Yes — and many post-menopausal women do. Hormonal change, reduced activity from joint pain, and shared risk factors mean dual diagnosis is common."
+      },
+      {
+        "q": "How much calcium do I need?",
+        "a": "UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans."
+      },
+      {
+        "q": "Is weight-bearing exercise safe with arthritis?",
+        "a": "Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints."
+      },
+      {
+        "q": "When should I get a bone density scan?",
+        "a": "NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65."
+      },
+      {
+        "q": "Do I need bone medication?",
+        "a": "Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX."
+      },
+      {
+        "q": "What are the symptoms of osteoporosis?",
+        "a": "Osteoporosis is often called a \"silent\" condition because it typically has no symptoms until a fracture occurs — most commonly in the wrist, hip or spine. Loss of height over time, a stooped posture, or back pain from a spinal compression fracture can be later warning signs."
+      },
+      {
+        "q": "What are the main risk factors for osteoporosis?",
+        "a": "Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently."
+      },
+      {
+        "q": "How does osteoporosis connect to falls and frailty?",
+        "a": "Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below."
+      },
+      {
+        "q": "Can osteoporosis be reversed?",
+        "a": "Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results."
+      },
+      {
+        "q": "Do steroid medicines affect my bones?",
+        "a": "Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment."
       }
     ]
   },
@@ -1155,7 +1250,7 @@
     "description": "Managing frailty alongside arthritis: strength training, protein-rich diet, medication review, sensory checks and GP frailty assessment.",
     "question": "How is frailty managed with arthritis?",
     "answer": "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1172,7 +1267,7 @@
     "description": "Keep muscles and joints healthy for life: weekly activity targets, strength sessions, sleep, Mediterranean diet and weight guidance.",
     "question": "How do I keep my muscles and joints healthy?",
     "answer": "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1182,6 +1277,48 @@
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
       }
+    ],
+    "faqs": [
+      {
+        "q": "Can arthritis be prevented?",
+        "a": "You cannot fully prevent age-related joint changes, but you can significantly delay onset and reduce severity by managing weight, building strength, treating injuries early, and addressing posture and load."
+      },
+      {
+        "q": "What are the earliest signs of arthritis?",
+        "a": "Morning stiffness lasting under 30 minutes, joint clicking with mild discomfort, brief swelling after activity, and reduced range of motion — often dismissed as \"just getting older\"."
+      },
+      {
+        "q": "Does running cause arthritis?",
+        "a": "Recreational running does not increase osteoarthritis risk and may protect joints. High-volume competitive running, repeated injury and poor recovery do raise risk."
+      },
+      {
+        "q": "When should I see a physio?",
+        "a": "Any joint pain lasting more than 2 weeks, swelling that does not settle, or a fall or twist that changes how you move warrants a physiotherapy assessment — sooner is better."
+      },
+      {
+        "q": "Does posture really matter?",
+        "a": "Posture matters less than variety and strength. Static positions held for hours load tissues unevenly. Move often, build strength in mid-range, and avoid prolonged extremes."
+      },
+      {
+        "q": "What supplements help prevent arthritis?",
+        "a": "Vitamin D, omega-3 and a Mediterranean-style diet have the best preventative evidence. Glucosamine and chondroitin have mixed evidence and are unlikely to prevent disease."
+      },
+      {
+        "q": "Is prevention still worth it later in life?",
+        "a": "Yes. While the biggest gains come from acting in your 40s and 50s, strength training, weight-bearing activity and mineral intake continue to protect joints, bones and muscle at any age — including your 70s and 80s."
+      },
+      {
+        "q": "What is the difference between prevention and management?",
+        "a": "Prevention aims to delay or reduce the severity of MSK conditions before they develop or worsen. Management addresses a condition that already exists. The two overlap heavily — most preventative strategies (strength, movement, weight, diet) also form the backbone of good management."
+      },
+      {
+        "q": "How does preventative MSK health connect to frailty in later life?",
+        "a": "The strength, balance and bone-density work that prevents arthritis progression in your 40s and 50s is the same foundation that prevents frailty, falls and muscle loss in your 70s and beyond. Preventative MSK health is really a life-course strategy, not a one-off fix."
+      },
+      {
+        "q": "I have just been diagnosed with arthritis. Is it too late for prevention?",
+        "a": "No. Prevention and management overlap heavily: the strength training, weight management, movement variety and diet principles that delay arthritis also slow its progression once it has started, and they continue to protect your bones, muscles and balance at any age. A new diagnosis is a good reason to start, not a reason to stop."
+      }
     ]
   },
   "/guides/musculoskeletal-health": {
@@ -1189,7 +1326,7 @@
     "description": "Understand musculoskeletal health: back and neck pain, common symptoms, workplace ergonomics, UK healthcare pathways and rehabilitation options.",
     "question": "What is musculoskeletal health?",
     "answer": "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -4541,15 +4678,15 @@
     "breadcrumb": "DMARD",
     "question": "What is dmard?",
     "answer": "DMARD: DMARDs are drugs that slow the underlying disease process in inflammatory arthritis (RA, PsA, JIA). Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Starting a DMARD within 3 months of RA symptoms significantly reduces long-term joint damage. All require regular blood monitoring.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
       }
     ]
   },
@@ -4577,20 +4714,20 @@
     "breadcrumb": "NSAID",
     "question": "What is nsaid?",
     "answer": "NSAID: NSAIDs reduce pain and inflammation but carry stomach, kidney and heart risk with sustained use. NICE recommends topical NSAIDs first for hand/knee OA. Take with food; check with pharmacist if over 65, taking blood thinners, or with kidney/heart conditions.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: NSAIDs",
+        "url": "https://www.nhs.uk/conditions/nsaids/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Ibuprofen for adults",
+        "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
       }
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: Meaning & Explanation | Arthritis Glossary",
+    "title": "Corticosteroid: Meaning | Arthritis Glossary",
     "description": "Anti-inflammatory drug given as tablet, injection or infusion. Corticosteroid: Corticosteroids (prednisolone, methylprednisolone, hydrocortisone) rapidly...",
     "breadcrumb": "Corticosteroid",
     "question": "What is corticosteroid?",
@@ -4734,7 +4871,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: Meaning & Explanation | Arthritis Glossary",
+    "title": "Joint effusion: Meaning | Arthritis Glossary",
     "description": "Fluid build-up inside a joint causing swelling. Joint effusion: A joint effusion is abnormal accumulation of fluid inside the joint capsule, causing...",
     "breadcrumb": "Joint effusion",
     "question": "What is joint effusion?",
@@ -4865,15 +5002,15 @@
     "breadcrumb": "Morning stiffness",
     "question": "What is morning stiffness?",
     "answer": "Morning stiffness: Morning stiffness lasting under 30 minutes is typical of osteoarthritis. Stiffness over an hour, especially symmetrical, points to inflammatory arthritis like RA and needs urgent GP review. Duration is a key diagnostic clue.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — symptoms",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       }
     ]
   },
@@ -4896,7 +5033,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: Meaning & Explanation | Arthritis Glossary",
+    "title": "Subchondral bone: Meaning | Arthritis Glossary",
     "description": "The bone just underneath the joint cartilage. Subchondral bone: Subchondral bone lies immediately beneath the joint cartilage.",
     "breadcrumb": "Subchondral bone",
     "question": "What is subchondral bone?",
@@ -6528,7 +6665,7 @@
     "breadcrumb": "Arthritis in Dogs: Signs, Treatment & Daily Care",
     "question": "Which dog breeds get arthritis most?",
     "answer": "Around 80% of dogs over 8 show signs of arthritis. Learn the early warning signs, what your vet can offer (from supplements to Librela), and simple home changes that make a big difference. Dogs hide pain well. Look for: slowing on walks, hesitating at stairs or the car boot, stiffness after rest that eases with movement, licking one joint, reluctance to jump on the sofa, and irritability when touched. Limping is a late sign — by the time a dog visibly limps, arthritis is usually well established.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Which dog breeds get arthritis most?",
@@ -6541,6 +6678,10 @@
       {
         "q": "Is Librela worth it?",
         "a": "Many UK owners report significant improvement. It's a monthly vet-administered injection (roughly £50-80/month). Discuss with your vet whether your dog is a good candidate — response varies."
+      },
+      {
+        "q": "When should I take my arthritic dog to the vet?",
+        "a": "Book a routine appointment for gradual stiffness, slowing down or jumping less. Seek same-day attention if your dog suddenly cannot bear weight on a leg, a joint is hot and swollen, they cry out when touched or moved, or they stop eating — sudden severe signs can mean fracture, ligament rupture or joint infection."
       }
     ],
     "sources": [
@@ -6763,7 +6904,7 @@
     "description": "Free UK guides to arthritis in dogs, cats, horses, llamas and alpacas — signs, vet treatments, weight, exercise and home adaptations.",
     "question": "Can pets get arthritis?",
     "answer": "Yes — arthritis is extremely common in pets. Around 80% of dogs over 8 and up to 90% of cats over 12 show arthritic changes, and it's the leading cause of early retirement in UK horses. Living With Arthritis's pet hub covers signs, veterinary treatments (including Librela for dogs and Solensia for cats), weight management, joint-friendly exercise and home adaptations for dogs, cats, horses, llamas and alpacas. One rule above all: never give pets human painkillers — paracetamol and ibuprofen are toxic to dogs and cats.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "What pets get arthritis?",
@@ -6946,7 +7087,7 @@
     }
   },
   "/guides/exercise": {
-    "title": "Arthritis Exercises at Home: Free Knee, Hip & Hand Routines",
+    "title": "Arthritis Exercises at Home: Knee, Hip & Hand Routines",
     "description": "Free physio-written arthritis exercises at home: knee, hip, hand and chair routines with safe progression tips and clear advice on when to stop.",
     "question": "What exercise is best for arthritis?",
     "answer": "Exercise is first-line care for osteoarthritis in the UK. Combine low-impact aerobic activity (walking, cycling, swimming), strengthening work for the muscles around the affected joint, and flexibility or balance work. Build up gradually; some discomfort that settles within 24 hours is expected and does not mean harm.",
@@ -7190,7 +7331,7 @@
     ]
   },
   "/arthritis-waiting-list-help": {
-    "title": "Arthritis Waiting List Help UK | Your Rights & What to Do",
+    "title": "Arthritis Waiting List Help: Your Rights & Next Steps",
     "description": "Waiting for rheumatology, physio or joint surgery? Your NHS waiting time rights in each UK nation, what to do while you wait and when to see your GP again.",
     "question": "What can I do while waiting for a rheumatology appointment?",
     "answer": "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland have different rules. Contact your GP if symptoms get worse so the referral can be reviewed.",
@@ -7509,7 +7650,7 @@
     "updatedAt": "2026-11-10"
   },
   "/conditions/back-pain": {
-    "title": "Is My Back Pain Arthritis? Signs, Types & When to See a GP",
+    "title": "Is My Back Pain Arthritis? Signs & When to See a GP",
     "description": "How to tell if back pain could be arthritis: wear-related spinal changes vs inflammatory back pain (axial SpA), self-help that works, red flags and when to see a GP.",
     "about": "Back pain and arthritis",
     "question": "Is my back pain caused by arthritis?",
@@ -7531,8 +7672,8 @@
     ]
   },
   "/conditions/early-arthritis-symptoms": {
-    "title": "Early Signs of Arthritis: 7 Symptoms & When to See a GP (UK)",
-    "description": "The early signs of arthritis explained: joint pain, stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start differently, and when to see a GP.",
+    "title": "Early Arthritis Symptoms: First Signs & What to Do Next",
+    "description": "The early signs of arthritis explained: joint pain, morning stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start, and when to see a GP.",
     "about": "Early symptoms of arthritis",
     "question": "What are the first signs of arthritis?",
     "answer": "The first signs of arthritis are joint pain, stiffness, swelling or reduced movement lasting more than a few weeks. Osteoarthritis starts gradually with brief stiffness and pain after activity; inflammatory arthritis more often causes warm swollen joints and morning stiffness over 30 minutes. See a GP if a joint is swollen or symptoms are not settling.",
@@ -7887,7 +8028,7 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/diet": {
-    "title": "Arthritis Diet UK | Mediterranean Eating Guide",
+    "title": "Arthritis Diet UK: Mediterranean Eating & Nutrition",
     "description": "Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis.",
     "question": "What is the best diet for arthritis?",
     "answer": "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NICE NG100 encourages people with rheumatoid arthritis to follow Mediterranean diet principles: more fruit, vegetables, fish and plant oils, less meat. No diet cures arthritis.",
@@ -8082,7 +8223,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis": {
-    "title": "Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)",
+    "title": "Foot & Ankle Arthritis: Symptoms & Treatment (UK)",
     "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
     "about": "Foot and ankle arthritis",
     "question": "What is foot and ankle arthritis?",
@@ -8974,8 +9115,8 @@
     ]
   },
   "/guides/arthritis-diagnosis-guide": {
-    "title": "Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK | Living With Arthritis",
-    "description": "How arthritis is diagnosed in the UK: what happens at your GP appointment, referral to rheumatology, the blood tests and scans explained, typical timescales, and what happens after a diagnosis.",
+    "title": "Arthritis Blood Tests Explained: What They Show (2026) | Living With Arthritis",
+    "description": "Which blood tests show arthritis? ESR, CRP, rheumatoid factor and anti-CCP explained in plain English, plus what results can and cannot prove. UK guide.",
     "question": "How is arthritis diagnosed?",
     "answer": "Arthritis is usually diagnosed by a GP or rheumatologist from your symptoms, an examination of your joints and, where needed, blood tests or scans. Osteoarthritis is often diagnosed from symptoms alone. Inflammatory types such as rheumatoid arthritis need blood tests and a prompt specialist referral, because early treatment protects joints.",
     "updatedAt": "2026-12-01",
