@@ -101,7 +101,7 @@ const AITransparency = () => {
             Data &amp; privacy
           </h2>
           <ul className="space-y-3 text-foreground/85 list-disc list-inside">
-            <li>No third-party tracking beyond Google Analytics for anonymised metrics.</li>
+            <li>Analytics tools (Google Analytics, Evarist and Searchable Analytics) load only after you consent to analytics cookies. Searchable Analytics sets no cookies by default and collects no personal information. See our privacy policy for the full detail.</li>
             <li>We never sell personal data.</li>
             <li>GDPR compliant (UK data protection).</li>
           </ul>
