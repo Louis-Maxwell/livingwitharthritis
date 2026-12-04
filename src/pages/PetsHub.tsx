@@ -5,6 +5,20 @@ import { Link } from "react-router-dom";
 import { PawPrint, AlertTriangle } from "lucide-react";
 import PET_ARTICLES from "@/data/pets-arthritis.generated";
 import SeoHead from "@/components/SeoHead";
+import FaqAccordion from "@/components/faq/FaqAccordion";
+
+const HUB_FAQS = [
+  {
+    question: "What pets get arthritis?",
+    answer:
+      "Dogs, cats, horses, llamas, alpacas and rabbits all commonly develop arthritis, especially with age, excess weight or previous joint injury.",
+  },
+  {
+    question: "Can I give my pet human painkillers?",
+    answer:
+      "Never. Paracetamol and ibuprofen are toxic to dogs and cats — paracetamol can be fatal to a cat in one dose. Only use medication prescribed by your vet.",
+  },
+];
 
 /**
  * /pets — Pets & Arthritis Hub
@@ -108,6 +122,12 @@ export default function PetsHub() {
         </section>
 
         <div className="max-w-5xl mx-auto px-6 pb-10"><PetPhotoCredits images={shown.flatMap(article => article.images)} /></div>
+
+        {/* FAQs — the same questions answered in this page's structured data */}
+        <section className="max-w-5xl mx-auto px-6 pb-12">
+          <h2 className="text-2xl font-bold mb-4">Frequently asked questions</h2>
+          <FaqAccordion idPrefix="pets-hub-faq" items={HUB_FAQS} />
+        </section>
 
         {/* Cross-link to human content — internal linking reduces bounce */}
         <section className="bg-gray-50 px-6 py-12">

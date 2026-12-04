@@ -14,8 +14,9 @@ const sections: { title: string; id: string; items: SrcLink[] }[] = [
     title: "UK Clinical Guidelines",
     id: "uk-guidelines",
     items: [
-      { id: "nice-oa", label: "NICE — Osteoarthritis: care and management (NG226)", url: "https://www.nice.org.uk/guidance/ng226" },
+      { id: "nice-oa", label: "NICE — Osteoarthritis in over 16s: diagnosis and management (NG226)", url: "https://www.nice.org.uk/guidance/ng226" },
       { label: "NICE — Rheumatoid arthritis in adults: management (NG100)", url: "https://www.nice.org.uk/guidance/ng100" },
+      { label: "NICE — Multimorbidity: clinical assessment and management (NG56)", url: "https://www.nice.org.uk/guidance/ng56" },
       { label: "Royal College of Physicians — Rheumatology clinical guidance", url: "https://www.rcp.ac.uk/" },
       { label: "Arthritis UK (formerly Versus Arthritis) — patient resources", url: "https://www.arthritis-uk.org/" },
       { label: "Arthritis Society Canada — exercise & lifestyle", url: "https://arthritis.ca/" },
@@ -69,7 +70,7 @@ const Sources = () => {
       publisher: { "@id": `${SITE}/#organization` },
       mainEntityOfPage: `${SITE}${PATH}`,
       inLanguage: "en-GB",
-      dateModified: "2026-06-25",
+      dateModified: "2026-12-02",
     });
     const c2 = injectJsonLd(
       "sources-breadcrumb",

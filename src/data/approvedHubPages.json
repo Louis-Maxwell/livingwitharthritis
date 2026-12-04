@@ -706,11 +706,11 @@
       {
         "heading": "The main types of arthritis",
         "paragraphs": [
-          "Osteoarthritis is the most common type. It most often affects the knees, hips and small joints of the hands,. The cartilage that cushions the ends of the bones breaks down, and the joint becomes painful and stiff. Its severity varies a great deal. For some people it is mild and comes and goes. For others it is more constant and makes everyday activities harder.",
-          "Rheumatoid arthritis is an autoimmune condition, which means the immune system mistakenly attacks the lining of the joints. It usually first affects the small joints of the hands and feet and the wrists,. It can also cause tiredness and general symptoms, and sometimes affects other parts of the body.",
+          "Osteoarthritis is the most common type. It most often affects the knees, hips and small joints of the hands. The cartilage that cushions the ends of the bones breaks down, and the joint becomes painful and stiff. Its severity varies a great deal. For some people it is mild and comes and goes. For others it is more constant and makes everyday activities harder.",
+          "Rheumatoid arthritis is an autoimmune condition, which means the immune system mistakenly attacks the lining of the joints. It usually first affects the small joints of the hands and feet and the wrists. It can also cause tiredness and general symptoms, and sometimes affects other parts of the body.",
           "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
           "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
-          "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray.",
+          "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray.",
           "Juvenile idiopathic arthritis affects children under 16. There are several types, and some are milder than others. Many other conditions can also cause joint pain, and the NHS advises not to self-diagnose: see a GP if you are worried."
         ],
         "sources": [
@@ -1658,6 +1658,330 @@
       {
         "q": "Can I get benefits for arthritis?",
         "a": "You may be able to claim Personal Independence Payment if you are of working age and have difficulty with daily tasks or getting around, or Attendance Allowance if you are State Pension age or older and need help with personal care. In Scotland, Adult Disability Payment and Pension Age Disability Payment apply instead. Entitlement depends on how your condition affects you, not on the diagnosis."
+      }
+    ]
+  },
+  "/symptoms": {
+    "title": "Arthritis symptoms: signs, types and when to get help",
+    "description": "Plain-English guide to the symptoms of arthritis in the UK: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help, based on NICE and NHS guidance.",
+    "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.",
+    "sections": [
+      {
+        "heading": "When to get medical help",
+        "paragraphs": [
+          "Most joint pain can be talked through with a GP in a routine appointment. A few patterns need faster help. Ask for an urgent GP appointment or call NHS 111 if you have severe pain and swelling in one joint that started suddenly, pain that does not ease with painkillers such as paracetamol, or skin over the joint that is red or hot (redness can be harder to see on brown and black skin).",
+          "Get urgent advice too if sore joints come with a high or low temperature or you feel hot, cold or shivery, if you have sore joints with red, sore eyes or problems with your vision, or if joint pain comes with pain when you pee, discharge, or a rash or sores on your genitals. A hot, swollen joint with a fever can be a sign of infection in the joint, which needs prompt treatment.",
+          "Go to A&E or call 999 for very bad joint pain after an injury, if you cannot walk or put weight on the leg, if a joint looks out of place, or if there is tingling or loss of feeling around the joint after an injury.",
+          "If your joint pain has lasted more than a few days without a clear reason, see a GP. Do not wait for it to become unbearable. In rheumatoid arthritis in particular, early diagnosis and treatment can reduce the risk of joint damage.",
+          "If you are unsure which route applies where you live, your GP surgery can tell you what to do, including out of hours."
+        ],
+        "sources": [
+          {
+            "name": "NHS: arthritis",
+            "url": "https://www.nhs.uk/conditions/arthritis/"
+          },
+          {
+            "name": "NHS: joint pain",
+            "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Symptom checker",
+            "href": "/symptom-checker"
+          },
+          {
+            "label": "Waiting list help",
+            "href": "/arthritis-waiting-list-help"
+          }
+        ]
+      },
+      {
+        "heading": "Common symptoms of arthritis",
+        "paragraphs": [
+          "The core symptoms are pain, swelling and stiffness in the joints, and difficulty moving the affected joint. Symptoms can come on gradually or suddenly, depending on the type. Some people have mild symptoms that come and go. Others have more constant problems that make daily tasks harder.",
+          "Many people with arthritis also describe fatigue, poor sleep, and low mood. These are real parts of living with the condition and are worth raising at appointments, not just the joint pain."
+        ],
+        "sources": [
+          {
+            "name": "NHS: arthritis",
+            "url": "https://www.nhs.uk/conditions/arthritis/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Early signs of arthritis",
+            "href": "/conditions/early-arthritis-symptoms"
+          },
+          {
+            "label": "Arthritis symptoms explained",
+            "href": "/library/arthritis-symptoms"
+          },
+          {
+            "label": "Can arthritis cause fatigue?",
+            "href": "/faq/can-arthritis-cause-fatigue"
+          }
+        ]
+      },
+      {
+        "heading": "Symptoms by type of arthritis",
+        "paragraphs": [
+          "Osteoarthritis: pain that tends to get worse the more you use the joint, swelling, tenderness, and sometimes a grating or crackling sound when the joint moves. Morning stiffness is either absent or short.",
+          "Rheumatoid arthritis: joint pain, swelling and stiffness, often starting in the small joints of the hands and feet and the wrists. You may also feel very tired or lose weight.",
+          "Psoriatic arthritis: swollen fingers or toes, nail changes and tiredness are common, and symptoms can be worse first thing in the morning and ease with movement.",
+          "Ankylosing spondylitis: back pain and stiffness are usual, along with pain where tendons join bone, and extreme tiredness.",
+          "Gout: the first sign is usually sudden severe pain in a joint, often the big toe, with hot, swollen, red skin."
+        ],
+        "sources": [
+          {
+            "name": "NHS: osteoarthritis",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+          },
+          {
+            "name": "NHS: psoriatic arthritis",
+            "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+          },
+          {
+            "name": "NHS: ankylosing spondylitis",
+            "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+          },
+          {
+            "name": "NHS: gout",
+            "url": "https://www.nhs.uk/conditions/gout/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Osteoarthritis symptoms",
+            "href": "/conditions/osteoarthritis/symptoms"
+          },
+          {
+            "label": "Rheumatoid arthritis symptoms",
+            "href": "/conditions/rheumatoid-arthritis/symptoms"
+          },
+          {
+            "label": "Psoriatic arthritis symptoms",
+            "href": "/conditions/psoriatic-arthritis/symptoms"
+          },
+          {
+            "label": "Ankylosing spondylitis symptoms",
+            "href": "/conditions/ankylosing-spondylitis/symptoms"
+          },
+          {
+            "label": "Gout symptoms",
+            "href": "/conditions/gout/symptoms"
+          }
+        ]
+      },
+      {
+        "heading": "Morning stiffness: what it can tell you",
+        "paragraphs": [
+          "In osteoarthritis, morning stiffness is either absent or short, lasting less than 30 minutes. Prolonged stiffness in the morning can be a sign of an inflammatory type such as rheumatoid arthritis.",
+          "Only a health professional can tell which type you have. If your joints stay stiff for a long time in the morning, or the stiffness comes with swelling, mention it to your GP."
+        ],
+        "sources": [
+          {
+            "name": "NHS: arthritis",
+            "url": "https://www.nhs.uk/conditions/arthritis/"
+          },
+          {
+            "name": "NHS: osteoarthritis",
+            "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Morning stiffness (glossary)",
+            "href": "/glossary/morning-stiffness"
+          }
+        ]
+      },
+      {
+        "heading": "Fatigue, poor sleep and low mood",
+        "paragraphs": [
+          "Many people with arthritis also describe fatigue, poor sleep, and low mood. These are real parts of living with the condition and are worth raising at appointments, not just the joint pain.",
+          "Fatigue and poor sleep often go hand in hand with pain. The NHS lists extreme tiredness as a symptom of several types of arthritis. Pacing, gentle regular activity and a regular sleep routine can help, and it is worth telling your team how tired you are, since fatigue sometimes links with inflammation, mood or medicines.",
+          "The NHS describes depression as feeling persistently sad for weeks or months, and it can include tiredness, poor sleep, and aches and pains. See a GP if you think you may be depressed. The sooner you get help, the sooner you can begin to feel better."
+        ],
+        "sources": [
+          {
+            "name": "NHS: depression in adults",
+            "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/"
+          },
+          {
+            "name": "NHS: ankylosing spondylitis",
+            "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Arthritis and mental health",
+            "href": "/arthritis-mental-health"
+          },
+          {
+            "label": "Arthritis and sleep",
+            "href": "/faq/arthritis-and-sleep"
+          }
+        ]
+      },
+      {
+        "heading": "Flares: what they are and how to plan for them",
+        "paragraphs": [
+          "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict.",
+          "Flares can happen with every type of arthritis. In gout, an attack usually lasts 1 to 2 weeks if left untreated, and starting your prescribed medicine as soon as an attack begins matters. In rheumatoid arthritis, good treatment can reduce the number of flares. NICE says adults with rheumatoid arthritis should have rapid access to specialist care for flares and clear information about when and how to get it. For spondyloarthritis, NICE says to consider developing a flare management plan tailored to you.",
+          "A flare plan written down in advance helps when you are in pain and tired. It can list what helps you (pacing, rest, a pack, taking your usual medicine on time), who to contact and how, and which signs mean urgent help is needed. Share the plan with someone close to you.",
+          "Keep gently moving through a flare if you can, and reduce the amount rather than stopping completely. Tell your team if flares are becoming more frequent, last longer, or are not settling, as your treatment may need a review. Seek urgent advice if a single joint becomes suddenly hot, red and very painful, or if you feel unwell or feverish.",
+          "Some people find tracking symptoms useful to spot patterns, such as links with activity, stress, or missed medicines. A simple diary is enough. You can print our flare tools and take them to appointments."
+        ],
+        "sources": [
+          {
+            "name": "NICE NG226: osteoarthritis in over 16s",
+            "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+          },
+          {
+            "name": "NICE NG100: rheumatoid arthritis in adults",
+            "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+          },
+          {
+            "name": "NICE NG65: spondyloarthritis",
+            "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+          },
+          {
+            "name": "NICE NG193: chronic pain",
+            "url": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations"
+          },
+          {
+            "name": "NHS: arthritis",
+            "url": "https://www.nhs.uk/conditions/arthritis/"
+          },
+          {
+            "name": "NHS: rheumatoid arthritis",
+            "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+          },
+          {
+            "name": "NHS: gout",
+            "url": "https://www.nhs.uk/conditions/gout/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Arthritis flare-ups",
+            "href": "/arthritis-flare-ups"
+          },
+          {
+            "label": "Flare action plan",
+            "href": "/resources/flare-action-plan"
+          },
+          {
+            "label": "Symptom and flare tracker",
+            "href": "/resources/symptom-flare-tracker"
+          },
+          {
+            "label": "What is a flare? (glossary)",
+            "href": "/glossary/flare"
+          }
+        ]
+      },
+      {
+        "heading": "Keeping track of your symptoms",
+        "paragraphs": [
+          "Some people find tracking symptoms useful to spot patterns, such as links with activity, stress, or missed medicines. A simple diary is enough.",
+          "You can print our symptom and flare tracker and take it to appointments, so you can describe what has changed and when."
+        ],
+        "sources": [],
+        "links": [
+          {
+            "label": "Symptom and flare tracker",
+            "href": "/resources/symptom-flare-tracker"
+          },
+          {
+            "label": "Symptom checker",
+            "href": "/symptom-checker"
+          },
+          {
+            "label": "Flare action plan",
+            "href": "/resources/flare-action-plan"
+          }
+        ]
+      },
+      {
+        "heading": "Symptom guides by condition",
+        "paragraphs": [
+          "Each condition has its own symptoms page. They are a starting point for a conversation with your GP or care team, not a way to diagnose yourself."
+        ],
+        "sources": [],
+        "links": [
+          {
+            "label": "Osteoarthritis",
+            "href": "/conditions/osteoarthritis/symptoms"
+          },
+          {
+            "label": "Rheumatoid arthritis",
+            "href": "/conditions/rheumatoid-arthritis/symptoms"
+          },
+          {
+            "label": "Psoriatic arthritis",
+            "href": "/conditions/psoriatic-arthritis/symptoms"
+          },
+          {
+            "label": "Gout",
+            "href": "/conditions/gout/symptoms"
+          },
+          {
+            "label": "Ankylosing spondylitis",
+            "href": "/conditions/ankylosing-spondylitis/symptoms"
+          },
+          {
+            "label": "Fibromyalgia",
+            "href": "/conditions/fibromyalgia/symptoms"
+          },
+          {
+            "label": "Lupus",
+            "href": "/conditions/lupus/symptoms"
+          },
+          {
+            "label": "Hip arthritis",
+            "href": "/conditions/hip-arthritis/symptoms"
+          },
+          {
+            "label": "Knee arthritis",
+            "href": "/conditions/knee-arthritis/symptoms"
+          },
+          {
+            "label": "Hand arthritis",
+            "href": "/conditions/hand-arthritis/symptoms"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the early signs of arthritis?",
+        "a": "The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage."
+      },
+      {
+        "q": "When should I see a GP about joint pain?",
+        "a": "If your joint pain has lasted more than a few days without a clear reason, see a GP. Do not wait for it to become unbearable. In rheumatoid arthritis in particular, early diagnosis and treatment can reduce the risk of joint damage."
+      },
+      {
+        "q": "Is morning stiffness a sign of arthritis?",
+        "a": "In osteoarthritis, morning stiffness is either absent or short, lasting less than 30 minutes. Prolonged stiffness in the morning can be a sign of an inflammatory type such as rheumatoid arthritis. Only a health professional can tell which type you have."
+      },
+      {
+        "q": "What is an arthritis flare?",
+        "a": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict."
       }
     ]
   }

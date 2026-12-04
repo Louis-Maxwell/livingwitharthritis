@@ -11233,6 +11233,28 @@ Last clinically reviewed: 2026-10-23
 Q: What Sustained Remission Means in RA
 A: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. The article says it is a key treatment goal, often maintained through ongoing medication, monitoring, gentle regular movement and lifestyle support. It advises personalised clinician guidance, symptom tracking, pacing activity, and prompt review for swelling, fever, rapid function loss or medication side effects.
 
+## What to Do After Exercise if Arthritis Pain Flares
+URL: https://livingwitharthritis.org.uk/blog/what-to-do-after-exercise-arthritis-pain-flares
+Last updated: 2026-12-02
+Author: Living With Arthritis
+Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What to Do After Exercise if Arthritis Pain Flares
+A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Stop if the pain is significant, check the joint for swelling or warmth, and rest it briefly. Use a wrapped cold pack if the joint is swollen, or gentle warmth if it is stiff without swelling. Gentle movement usually helps more than complete rest. Ask for an urgent GP appointment or get help from NHS 111 if a swollen joint also feels hot, or if you feel generally unwell or have a high temperature.
+> [!NOTE]
+> Stop exercising if you experience significant or worsening pain, and check the joint for swelling, warmth and unusual symptoms.
+> [!NOTE]
+> Use a wrapped cold pack for a swollen joint, and consider gentle warmth for stiffness without swelling. A swollen joint that also feels hot needs urgent advice.
+> [!NOTE]
+> Rest the joint briefly, but keep moving gently within your comfortable range to prevent additional stiffness.
+> [!NOTE]
+> Reduce the duration or intensity of your next workout, build up gradually, and seek medical advice for persistent, severe or unusual symptoms.
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+
 ## Using a wheelchair for longer distances with arthritis: getting one, staying active and getting out (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/wheelchair-for-distance-arthritis-frailty-uk
 Last updated: 2026-11-04
@@ -11319,6 +11341,26 @@ Reference: GOV.UK: Definition of disability under the Equality Act 2010 — http
 Reference: GOV.UK: Access to Work — https://www.gov.uk/access-to-work
 Reference: GOV.UK: Make a claim to an employment tribunal — https://www.gov.uk/employment-tribunals
 Reference: nidirect: Disability discrimination law – employment rights — https://www.nidirect.gov.uk/articles/disability-discrimination-law-employment-rights
+
+## Worst Drinks for Arthritis Inflammation
+URL: https://livingwitharthritis.org.uk/blog/worst-drinks-for-arthritis-inflammation
+Last updated: 2026-12-02
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 2 December 2026. This article has not yet had a clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Worst Drinks for Arthritis Inflammation
+A: There is no single drink that causes every type of arthritis to flare, but some drinks are worth limiting, particularly if you have gout. Alcohol (especially beer and spirits) and sugar-sweetened drinks containing fructose are linked with higher uric-acid levels and a greater risk of gout attacks in some people. The evidence is strongest for gout: these drinks are not proven direct triggers of rheumatoid arthritis or osteoarthritis in everyone.
+> [!NOTE]
+> Alcohol and sugar-sweetened drinks are particularly relevant to gout risk; beer and spirits deserve special attention.
+> [!NOTE]
+> Sugary drinks may contribute to excess calorie intake, but they are not proven to directly cause every type of arthritis inflammation.
+> [!NOTE]
+> Water and unsweetened drinks are useful everyday swaps.
+> [!NOTE]
+> Diet can support arthritis care, but it does not replace prescribed medication or clinical treatment.
+Reference: NHS – Gout — https://www.nhs.uk/conditions/gout/
+Reference: NICE Guideline NG219 – Gout: diagnosis and management — https://www.nice.org.uk/guidance/ng219
+Reference: Arthritis Foundation – Gout — https://www.arthritis.org/
 
 ## Wound care when reaching is hard with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/wound-care-reaching-arthritis-frailty-uk

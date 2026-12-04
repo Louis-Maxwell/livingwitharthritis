@@ -19,7 +19,7 @@ const HubSpotlight = () => {
   const spot = DATA[route];
   if (!spot) return null;
 
-  if (route === "/") {
+  if (route === "/blog") {
     return (
       <nav aria-labelledby="hub-spotlight-heading" className="container mx-auto px-4 py-10 sm:py-14">
         <h2 id="hub-spotlight-heading" className="mb-6 text-2xl font-semibold tracking-tight sm:text-3xl">{spot.heading}</h2>

@@ -66,6 +66,7 @@ export default function FaqArticle() {
   const relatedSlugs = [...new Set([...(article?.relatedArticles || []), ...(linkedSlugs || [])])];
 
   const safetyUpdated = ["arthritis-and-nutrition", "arthritis-exercise-myths", "reduce-arthritis-pain-naturally"].includes(article?.slug ?? "");
+  const reviewPending = article?.reviewStatus === "pending";
 
   useEffect(() => {
     if (!article || safetyUpdated) return;
@@ -133,7 +134,7 @@ export default function FaqArticle() {
 
 
       {safetyUpdated && <section className="my-8"><h2 className="text-2xl font-bold mb-3">{nextStep.heading}</h2>{nextStep.paragraphs.map(text => <p key={text} className="leading-relaxed mb-4">{text}</p>)}</section>}
-      <EducationalDisclaimerBox lastReviewed={safetyUpdated ? undefined : article.lastReviewed ?? REVIEW_RECORDS.faqArticleFallback} reviewStatus={safetyUpdated ? "pending" : "reviewed"} />
+      <EducationalDisclaimerBox lastReviewed={safetyUpdated || reviewPending ? undefined : article.lastReviewed ?? REVIEW_RECORDS.faqArticleFallback} reviewStatus={safetyUpdated || reviewPending ? "pending" : "reviewed"} />
       {getClusterForPath(`/faq/${article.slug}`) && (
         <TopicClusterNav path={`/faq/${article.slug}`} />
       )}

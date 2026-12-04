@@ -1127,16 +1127,11 @@ function writeRouteFiles() {
     return;
   }
   // collectRoutes excludes the root: enrich its English signals separately.
-  // Homepage: append its hub spotlight to the static main body only.
-  const rootSpot = withHubSpotlight("/", { bodyHtml: "" });
   const rootData = {
     title: 'Living With Arthritis: Pain Relief & Flare-Up Help',
     description: 'Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
-  if (rootSpot?.bodyHtml && rootHtml.includes("</main>")) {
-    rootHtml = rootHtml.replace("</main>", `<section aria-label="Popular practical guides">${rootSpot.bodyHtml}</section></main>`);
-  }
   writeFileAtomicSync(SRC, rootHtml);
   const routes = collectRoutes();
   let written = 0;
