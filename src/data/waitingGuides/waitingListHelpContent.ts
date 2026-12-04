@@ -6,7 +6,7 @@
 
 export const WAIT_LIST_TITLE = "Surviving NHS Waiting Lists With Arthritis: Your Rights and What to Do While You Wait";
 
-export const WAIT_LIST_META_TITLE = "Arthritis Waiting List Help UK | Your Rights & What to Do";
+export const WAIT_LIST_META_TITLE = "Arthritis Waiting List Help: Your Rights & Next Steps";
 
 export const WAIT_LIST_DESCRIPTION = "Waiting for rheumatology, physio or joint surgery? Your NHS waiting time rights in each UK nation, what to do while you wait and when to see your GP again.";
 

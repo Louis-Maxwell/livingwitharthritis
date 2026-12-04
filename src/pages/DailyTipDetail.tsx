@@ -67,7 +67,7 @@ const DailyTipDetail = () => {
   if (!isOverview && !tip) {
     return (
       <div className="min-h-dvh flex flex-col">
-        <SeoHead title="Tip not found" description="This daily tip is not available. Browse the published daily-living tips from Living With Arthritis." path={`/daily-tips/${slug || ''}`} noindex />
+        <SeoHead title="Tip not found" description="This daily tip is not available. Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home." path={`/daily-tips/${slug || ''}`} noindex />
         <Header />
         <main id="main-content" className="flex-1 flex items-center justify-center">
           <div className="text-center">
@@ -84,12 +84,12 @@ const DailyTipDetail = () => {
   const title = isTipsIndex ? "Daily Living Tips" : slug === 'health-tips' ? 'Everyday arthritis tips for joint health' : isOverview ? dailyLivingIntro.title : tip?.title || '';
   const metaTitle = isOverview ? title : (tip?.metaTitle || tip?.title || '');
   const description = isTipsIndex
-    ? "Browse the published daily-living tips from Living With Arthritis."
+    ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home."
     : slug === 'health-tips'
     ? 'Short, practical everyday tips for living with arthritis in the UK — movement, food, pacing and sleep.'
     : isOverview ? dailyLivingIntro.subtitle : tip?.desc || '';
   const tipCanonical = `https://livingwitharthritis.org.uk/daily-tips/${slug || 'overview'}`;
-  const content = isTipsIndex ? "Browse the published daily-living tips from Living With Arthritis." : isOverview
+  const content = isTipsIndex ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home." : isOverview
     ? slug === 'health-tips' ? dailyLivingIntro.tipsOverview : slug === 'daily-living' ? dailyLivingIntro.content : dailyLivingIntro.tipsOverview
     : tip?.detail || '';
   const image = isOverview ? dailyLivingIntro.image : tip?.image || '';

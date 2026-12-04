@@ -11,6 +11,7 @@ import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { dailyTips } from "@/data/dailyTips";
+import { FACEBOOK_GROUP_URL } from "@/config/social-media";
 import { CONTENT_INVENTORY, formatInventoryCount } from "@/config/contentInventory";
 import {
   Users, MessageCircle, Sparkles, ArrowRight,
@@ -29,6 +30,7 @@ const communityFeatures = [
     description: "Browse practical UK guides on movement, pain, benefits and everyday self-management.",
     color: "text-primary bg-primary/10",
     href: "/guides",
+    cta: "Browse free guides",
   },
   {
     icon: Download,
@@ -36,6 +38,7 @@ const communityFeatures = [
     description: "Download free trackers and action plans to use at home or discuss with your healthcare team.",
     color: "text-primary bg-primary/10",
     href: "/resource-centre",
+    cta: "Download free resources",
   },
   {
     icon: MessageCircle,
@@ -43,6 +46,16 @@ const communityFeatures = [
     description: "Use the local information assistant for general signposting. It does not diagnose or provide a personal treatment plan.",
     color: "text-primary bg-primary/10",
     href: "/chat",
+    cta: "Start a chat",
+  },
+  {
+    icon: Users,
+    title: "Free Facebook support group",
+    description: "Ask questions and swap day-to-day tips with others who understand life with arthritis.",
+    color: "text-primary bg-primary/10",
+    href: FACEBOOK_GROUP_URL,
+    cta: "Join the group",
+    external: true,
   },
 ];
 
@@ -261,7 +274,24 @@ const CommunityHub = () => {
                       </div>
                       <h3 className="font-semibold text-foreground mb-2">{f.title}</h3>
                       <p className="text-sm text-muted-foreground mb-3">{f.description}</p>
-
+                      {"external" in f && f.external ? (
+                        <a
+                          href={f.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+                        >
+                          {f.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      ) : (
+                        <Link
+                          to={f.href}
+                          className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+                        >
+                          {f.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                        </Link>
+                      )}
                     </CardContent>
                   </Card>
                 </motion.div>
