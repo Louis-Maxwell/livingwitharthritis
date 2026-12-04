@@ -11240,18 +11240,18 @@ Author: Living With Arthritis
 Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
 Q: What to Do After Exercise if Arthritis Pain Flares
-A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Stop if the pain is significant, check the joint for swelling or warmth, and rest it briefly. Use a wrapped cold pack if the joint is hot or swollen, or gentle warmth if it is stiff without swelling. Gentle movement usually helps more than complete rest. Seek urgent help if a joint becomes suddenly hot, red and very swollen, especially with fever.
+A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Stop if the pain is significant, check the joint for swelling or warmth, and rest it briefly. Use a wrapped cold pack if the joint is swollen, or gentle warmth if it is stiff without swelling. Gentle movement usually helps more than complete rest. Ask for an urgent GP appointment or get help from NHS 111 if a swollen joint also feels hot, or if you feel generally unwell or have a high temperature.
 > [!NOTE]
 > Stop exercising if you experience significant or worsening pain, and check the joint for swelling, warmth and unusual symptoms.
 > [!NOTE]
-> Use a wrapped cold pack for a hot or swollen joint, and consider gentle warmth for stiffness without warmth or swelling.
+> Use a wrapped cold pack for a swollen joint, and consider gentle warmth for stiffness without swelling. A swollen joint that also feels hot needs urgent advice.
 > [!NOTE]
 > Rest the joint briefly, but keep moving gently within your comfortable range to prevent additional stiffness.
 > [!NOTE]
 > Reduce the duration or intensity of your next workout, build up gradually, and seek medical advice for persistent, severe or unusual symptoms.
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
+Reference: NHS: Rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 
