@@ -1,0 +1,171 @@
+name: apply-faq2
+on:
+  push:
+    branches: [content/faq-stage-2]
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'icon bootstrap'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: apply
+        run: |
+          cat > /tmp/x.patch <<'PATCH_END'
+          diff --git a/src/data/approvedHubPages.json b/src/data/approvedHubPages.json
+          index 9cdc49a..518059a 100644
+          --- a/src/data/approvedHubPages.json
+          +++ b/src/data/approvedHubPages.json
+          @@ -706,11 +706,11 @@
+                 {
+                   "heading": "The main types of arthritis",
+                   "paragraphs": [
+          -          "Osteoarthritis is the most common type. It most often affects the knees, hips and small joints of the hands,. The cartilage that cushions the ends of the bones breaks down, and the joint becomes painful and stiff. Its severity varies a great deal. For some people it is mild and comes and goes. For others it is more constant and makes everyday activities harder.",
+          -          "Rheumatoid arthritis is an autoimmune condition, which means the immune system mistakenly attacks the lining of the joints. It usually first affects the small joints of the hands and feet and the wrists,. It can also cause tiredness and general symptoms, and sometimes affects other parts of the body.",
+          +          "Osteoarthritis is the most common type. It most often affects the knees, hips and small joints of the hands. The cartilage that cushions the ends of the bones breaks down, and the joint becomes painful and stiff. Its severity varies a great deal. For some people it is mild and comes and goes. For others it is more constant and makes everyday activities harder.",
+          +          "Rheumatoid arthritis is an autoimmune condition, which means the immune system mistakenly attacks the lining of the joints. It usually first affects the small joints of the hands and feet and the wrists. It can also cause tiredness and general symptoms, and sometimes affects other parts of the body.",
+                     "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
+                     "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
+          -          "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray.",
+          +          "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray.",
+                     "Juvenile idiopathic arthritis affects children under 16. There are several types, and some are milder than others. Many other conditions can also cause joint pain, and the NHS advises not to self-diagnose: see a GP if you are worried."
+                   ],
+                   "sources": [
+          diff --git a/src/data/faqArticles.ts b/src/data/faqArticles.ts
+          index e2f3613..22ba6bc 100644
+          --- a/src/data/faqArticles.ts
+          +++ b/src/data/faqArticles.ts
+          @@ -1001,4 +1001,112 @@ export const faqArticles: FaqArticle[] = [
+               ],
+               reviewStatus: 'pending',
+             },
+          +  {
+          +    id: 47,
+          +    slug: 'how-do-i-plan-for-an-arthritis-flare',
+          +    title: 'How Do I Plan for an Arthritis Flare?',
+          +    question: 'How do I plan for an arthritis flare?',
+          +    quickAnswer:
+          +      "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
+          +    sections: [
+          +      { heading: 'What a flare is', content: "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict." },
+          +      { heading: 'Flares in different types of arthritis', content: "Flares can happen with every type of arthritis. In gout, an attack usually lasts 1 to 2 weeks if left untreated, and starting your prescribed medicine as soon as an attack begins matters. In rheumatoid arthritis, good treatment can reduce the number of flares. NICE says adults with rheumatoid arthritis should have rapid access to specialist care for flares and clear information about when and how to get it. For spondyloarthritis, NICE says to consider developing a flare management plan tailored to you." },
+          +      { heading: 'Writing a flare plan', content: "A flare plan written down in advance helps when you are in pain and tired. It can list what helps you (pacing, rest, a pack, taking your usual medicine on time), who to contact and how, and which signs mean urgent help is needed. Share the plan with someone close to you." },
+          +      { heading: 'Staying active and when to get help', content: "Keep gently moving through a flare if you can, and reduce the amount rather than stopping completely. Tell your team if flares are becoming more frequent, last longer, or are not settling, as your treatment may need a review. Seek urgent advice if a single joint becomes suddenly hot, red and very painful, or if you feel unwell or feverish." },
+          +      { heading: 'Tracking patterns', content: "Some people find tracking symptoms useful to spot patterns, such as links with activity, stress, or missed medicines. A simple diary is enough. You can print our flare tools and take them to appointments." },
+          +      { heading: 'Get medical advice', content: "This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent." }
+          +    ],
+          +    relatedArticles: ['arthritis-pain-management', 'when-to-see-a-rheumatologist'],
+          +    category: 'Symptom Management',
+          +    citations: [
+          +      { label: 'NICE NG226: osteoarthritis in over 16s', url: 'https://www.nice.org.uk/guidance/ng226/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG100: rheumatoid arthritis in adults', url: 'https://www.nice.org.uk/guidance/ng100/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG65: spondyloarthritis', url: 'https://www.nice.org.uk/guidance/ng65/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG193: chronic pain', url: 'https://www.nice.org.uk/guidance/ng193/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NHS: arthritis', url: 'https://www.nhs.uk/conditions/arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: rheumatoid arthritis', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: gout', url: 'https://www.nhs.uk/conditions/gout/', publisher: 'NHS' }
+          +    ],
+          +    reviewStatus: 'pending',
+          +  },
+          +  {
+          +    id: 48,
+          +    slug: 'what-do-physiotherapists-and-occupational-therapists-do-for-arthritis',
+          +    title: 'What Do Physiotherapists and Occupational Therapists Do for Arthritis?',
+          +    question: 'What do physiotherapists and occupational therapists do for arthritis?',
+          +    quickAnswer:
+          +      "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
+          +    sections: [
+          +      { heading: 'Physiotherapy', content: "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis." },
+          +      { heading: 'Occupational therapy', content: "Occupational therapy helps with everyday tasks such as washing, dressing and cooking, and with protecting your joints at home and at work. An occupational therapist can suggest splints or devices that make things like opening jars or turning taps easier. NICE says adults with rheumatoid arthritis who have difficulty with everyday activities or hand function should have access to one. Podiatry can help with foot problems and may include insoles or therapeutic footwear." },
+          +      { heading: 'Walking aids', content: "For osteoarthritis, NICE says walking aids such as a stick can be considered for lower limb joints. It does not routinely recommend insoles, braces, tape or splints unless there is joint instability or abnormal loading, exercise alone is not working or suitable, and the aid is likely to improve movement and function. The NHS advises holding a walking stick on the opposite side from the sore leg." },
+          +      { heading: 'Hand exercises in rheumatoid arthritis', content: "For rheumatoid arthritis, NICE says a tailored strengthening and stretching hand exercise programme can be considered when you have hand or wrist pain and you are either not on drug treatment or have been on a stable regimen for at least 3 months, delivered by a practitioner trained in this area." },
+          +      { heading: 'Self-referral to MSK services', content: "In many areas you can refer yourself to NHS community musculoskeletal (MSK) services for physiotherapy and similar help without seeing a GP first. Check what your local area offers." },
+          +      { heading: 'Get medical advice', content: "This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent." }
+          +    ],
+          +    relatedArticles: ['best-exercises-arthritis', 'arthritis-walking-aids'],
+          +    category: 'Treatment',
+          +    citations: [
+          +      { label: 'NICE NG226: osteoarthritis in over 16s', url: 'https://www.nice.org.uk/guidance/ng226/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG100: rheumatoid arthritis in adults', url: 'https://www.nice.org.uk/guidance/ng100/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NHS: osteoarthritis treatment', url: 'https://www.nhs.uk/conditions/osteoarthritis/treatment/', publisher: 'NHS' },
+          +      { label: 'NHS: rheumatoid arthritis treatment', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/', publisher: 'NHS' },
+          +      { label: 'NHS: arthritis', url: 'https://www.nhs.uk/conditions/arthritis/', publisher: 'NHS' },
+          +      { label: 'NICE NG65: spondyloarthritis', url: 'https://www.nice.org.uk/guidance/ng65/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NHS: rheumatoid arthritis diagnosis', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/', publisher: 'NHS' },
+          +      { label: 'NHS: gout', url: 'https://www.nhs.uk/conditions/gout/', publisher: 'NHS' }
+          +    ],
+          +    reviewStatus: 'pending',
+          +  },
+          +  {
+          +    id: 49,
+          +    slug: 'what-is-ankylosing-spondylitis',
+          +    title: 'What Is Ankylosing Spondylitis?',
+          +    question: 'What is ankylosing spondylitis?',
+          +    quickAnswer:
+          +      "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,.",
+          +    sections: [
+          +      { heading: 'What it is', content: "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray." },
+          +      { heading: 'Symptoms', content: "Back pain and stiffness are usual, along with pain where tendons join bone, and extreme tiredness. The back pain and stiffness last longer than ordinary backache." },
+          +      { heading: 'What causes it', content: "For ankylosing spondylitis the cause is not known, although there is thought to be a link with a gene variant called HLA-B27." },
+          +      { heading: 'Get medical advice', content: "This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent." }
+          +    ],
+          +    relatedArticles: ['osteoarthritis-vs-rheumatoid-arthritis', 'when-to-see-a-rheumatologist'],
+          +    category: 'Condition Guides',
+          +    citations: [
+          +      { label: 'NHS: arthritis', url: 'https://www.nhs.uk/conditions/arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: osteoarthritis', url: 'https://www.nhs.uk/conditions/osteoarthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: rheumatoid arthritis', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: gout', url: 'https://www.nhs.uk/conditions/gout/', publisher: 'NHS' },
+          +      { label: 'NHS: psoriatic arthritis', url: 'https://www.nhs.uk/conditions/psoriatic-arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: ankylosing spondylitis', url: 'https://www.nhs.uk/conditions/ankylosing-spondylitis/', publisher: 'NHS' },
+          +      { label: 'NHS: rheumatoid arthritis causes', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/', publisher: 'NHS' }
+          +    ],
+          +    reviewStatus: 'pending',
+          +  },
+          +  {
+          +    id: 50,
+          +    slug: 'do-you-need-an-xray-to-diagnose-arthritis',
+          +    title: 'Do You Need an X-ray to Diagnose Arthritis?',
+          +    question: 'Do you need an X-ray to diagnose arthritis?',
+          +    quickAnswer:
+          +      "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else.",
+          +    sections: [
+          +      { heading: 'Osteoarthritis', content: "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else. Those features include a recent injury, long-lasting morning stiffness, rapid worsening or deformity, a hot swollen joint, or concerns about infection or cancer." },
+          +      { heading: 'Rheumatoid arthritis', content: "Rheumatoid arthritis can be harder to pin down because many conditions cause joint stiffness and inflammation, and no single blood test proves or rules it out. NICE says adults with suspected persistent joint swelling of unknown cause should be referred for a specialist opinion, and urgently if the small joints of the hands or feet are affected, more than one joint is affected, or there has been a delay of three months or more between symptoms starting and seeking advice. Blood tests can include rheumatoid factor and anti-CCP antibodies, along with inflammation markers, and X-rays of the hands and feet may be used. Do not be put off by a normal blood result. NICE says referral should not wait for tests." },
+          +      { heading: 'The first assessment', content: "A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect. They can include blood tests, an X-ray or ultrasound scan, and sometimes a sample of fluid taken from a joint with a thin needle, which helps to confirm gout." },
+          +      { heading: 'Get medical advice', content: "This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent." }
+          +    ],
+          +    relatedArticles: ['how-is-arthritis-diagnosed', 'when-to-see-a-rheumatologist'],
+          +    category: 'Diagnosis & Specialist Care',
+          +    citations: [
+          +      { label: 'NICE NG226: osteoarthritis in over 16s', url: 'https://www.nice.org.uk/guidance/ng226/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG100: rheumatoid arthritis in adults', url: 'https://www.nice.org.uk/guidance/ng100/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NICE NG65: spondyloarthritis', url: 'https://www.nice.org.uk/guidance/ng65/chapter/Recommendations', publisher: 'NICE' },
+          +      { label: 'NHS: arthritis', url: 'https://www.nhs.uk/conditions/arthritis/', publisher: 'NHS' },
+          +      { label: 'NHS: rheumatoid arthritis diagnosis', url: 'https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/', publisher: 'NHS' },
+          +      { label: 'NHS: gout', url: 'https://www.nhs.uk/conditions/gout/', publisher: 'NHS' }
+          +    ],
+          +    reviewStatus: 'pending',
+          +  },
+           ];
+          PATCH_END
+          git apply /tmp/x.patch
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - run: npm run content:generate
+      - run: node scripts/sync-host-redirects.mjs
+      - name: commit
+        run: |
+          git rm -q -f .github/workflows/icon-apply-faq2.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Add 4 more sourced question pages (stage 2), fix stray punctuation, regenerate surfaces"
+          git push origin content/faq-stage-2
