@@ -1,0 +1,41 @@
+name: fix-f723b
+on:
+  push:
+    branches: [blog/exercise-pain-flares-post]
+jobs:
+  fix:
+    if: github.event.head_commit.message == 'icon f723b'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          cat > /tmp/p.py <<'PY_END'
+          import json,re
+          d=json.load(open('src/content/blog/posts/what-to-do-after-exercise-arthritis-pain-flares.json'))
+          P='public/llms-full.txt'
+          s=open(P).read()
+          a=s.index('## What to Do After Exercise if Arthritis Pain Flares')
+          b=s.find('\n## ',a+5)
+          if b==-1: b=len(s)
+          sec=s[a:b]
+          lines=sec.split('\n'); out=[]
+          for l in lines:
+              if l.startswith('A: Arthritis pain after exercise is common'): l='A: '+d['direct_answer']
+              elif l.startswith('> Use a wrapped cold pack for a hot or swollen joint'): l='> '+d['key_takeaways'][1]
+              elif l.startswith('Reference: Arthritis UK: Exercising'): l='Reference: NHS: Osteoarthritis treatment \u2014 https://www.nhs.uk/conditions/osteoarthritis/treatment/'
+              elif l.startswith('Reference: Arthritis UK: Managing'): l='Reference: NHS: Rheumatoid arthritis, living with \u2014 https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/'
+              out.append(l)
+          sec2='\n'.join(out)
+          assert 'Arthritis UK' not in sec2 and sec2!=sec
+          open(P,'w').write(s[:a]+sec2+s[b:])
+          PY_END
+          python3 /tmp/p.py
+          git rm -q -f .github/workflows/icon-f723b.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Align llms-full section with the revised post"
+          git push origin blog/exercise-pain-flares-post
