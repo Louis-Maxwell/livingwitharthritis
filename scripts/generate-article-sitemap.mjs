@@ -37,7 +37,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(BUILD_DATE)) {
 
 function withLastmod(entry) {
   if (/<lastmod>\s*\d{4}-\d{2}-\d{2}\s*<\/lastmod>/.test(entry)) return entry;
-  return entry.replace(/<loc>([^<]+)<\/loc>/, `<loc>$1</loc>\n    <lastmod>${BUILD_DATE}</lastmod>`);
+  // Never invent a lastmod from the build date: an honest sitemap omits it.
+  return entry;
 }
 
 const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
