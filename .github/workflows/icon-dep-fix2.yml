@@ -1,0 +1,31 @@
+name: dep-fix2
+on:
+  push:
+    branches: [chore/dompurify-audit-fix]
+jobs:
+  fix:
+    if: github.event.head_commit.message == 'icon dep2'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: apply
+        run: |
+          python3 - <<'PY_END'
+          p='bun.lock'
+          s=open(p).read()
+          a='"dompurify@3.4.17"'
+          assert a in s
+          s=s.replace(a,'"dompurify@3.5.1"')
+          old='sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w=='
+          assert old in s
+          s=s.replace(old,'sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==')
+          open(p,'w').write(s)
+          PY_END
+          git rm -q -f .github/workflows/icon-dep-fix2.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Update dompurify in bun.lock to 3.5.1"
+          git push origin chore/dompurify-audit-fix
