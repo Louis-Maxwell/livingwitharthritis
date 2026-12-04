@@ -44,6 +44,26 @@ const data: ConditionPageData = {
     "More common alongside rheumatoid arthritis, lupus or osteoarthritis",
     "Sleep disorders and unrefreshing sleep",
   ],
+  diagnosis: (
+    <>
+      <p>
+        There is no single test for fibromyalgia. Diagnosis is clinical: your
+        GP looks for widespread pain lasting more than three months, together
+        with fatigue, unrefreshing sleep and thinking or memory problems.
+      </p>
+      <p>
+        Blood tests are used to rule out other conditions that can feel
+        similar, such as thyroid problems, vitamin D deficiency or
+        inflammatory arthritis. If the picture is unclear, your GP may refer
+        you to rheumatology or a pain service.
+      </p>
+      <p>
+        It helps to keep a short record before your appointment: where the
+        pain is, how you are sleeping, and what makes symptoms better or
+        worse. That pattern is often what makes the diagnosis clear.
+      </p>
+    </>
+  ),
   treatments: [
     "<strong>Pacing</strong> — balancing activity and rest to avoid boom-and-bust cycles",
     "<strong>Graded exercise</strong> built up slowly, especially aerobic and aquatic work",
@@ -113,8 +133,23 @@ const data: ConditionPageData = {
       answer:
         "Fibromyalgia is not progressive — it doesn't damage tissue. Symptoms fluctuate, often worsening with stress, poor sleep or overdoing activity, and easing with steady self-management.",
     },
+    {
+      question: "What should I track before a fibromyalgia appointment?",
+      answer:
+        "Note where the pain is, how well you are sleeping, your energy levels and what makes symptoms better or worse. There is no single test for fibromyalgia, so this pattern helps your GP rule out other causes and make the diagnosis.",
+    },
   ],
   related: [
+    {
+      label: "Self-management for arthritis and long-term pain",
+      to: "/guides/self-management-arthritis",
+      desc: "Pacing, sleep and flare planning you can start today",
+    },
+    {
+      label: "Peer support for arthritis",
+      to: "/guides/arthritis-peer-support",
+      desc: "Finding people who understand life with chronic pain",
+    },
     {
       label: "Fibromyalgia library guide",
       to: "/library/fibromyalgia",

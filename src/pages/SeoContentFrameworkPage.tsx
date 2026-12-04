@@ -79,7 +79,7 @@ export default function SeoContentFrameworkPage() {
             <p className="text-lg text-muted-foreground leading-relaxed">
               Living With Arthritis (charity 1218461, UK national charity) publishes free, clinically
               reviewed guidance. This page documents the framework every new guide and blog post
-              should follow — independent of Arthritis UK.
+              should follow. We are an independent charity.
             </p>
           </header>
 

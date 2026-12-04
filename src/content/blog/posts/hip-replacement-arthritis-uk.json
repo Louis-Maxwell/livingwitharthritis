@@ -6,9 +6,9 @@
   "excerpt": "Considering a hip replacement for arthritis? UK guide to NHS eligibility, types of hip replacement, recovery timeline, and physiotherapy after surgery.",
   "direct_answer": "Hip replacement is recommended when severe hip pain impacts daily life and non-surgical treatments have failed. Over 90% of patients experience excellent results lasting 15-25+ years. There are two main types: total hip replacement and hip resurfacing. Recovery typically involves using crutches for 6 weeks, with full benefits usually seen after 12 months, alongside following specific hip precautions.",
   "date": "2026-01-20",
-  "updated_at": "2026-09-05T11:02:30.686Z",
+  "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Surgery & recovery",
-  "cover": "cover-0284-stretching-exercises.webp",
+  "cover": "lwa-title-hip-replacement-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "author_credentials": "First Contact Practitioner, HCPC PH128483",
   "reviewed_by": "Louis Maxwell",
@@ -27,7 +27,38 @@
     {
       "label": "NICE NG226: Osteoarthritis in over 16s",
       "url": "https://www.nice.org.uk/guidance/ng226",
-      "publisher": "NICE NG226"
+      "publisher": "NICE"
+    },
+    {
+      "label": "NHS: Hip replacement",
+      "url": "https://www.nhs.uk/tests-and-treatments/hip-replacement/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Recovering from a hip replacement",
+      "url": "https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Complications of a hip replacement",
+      "url": "https://www.nhs.uk/tests-and-treatments/hip-replacement/complications-of-a-hip-replacement/",
+      "publisher": "NHS"
+    },
+    {
+      "label": "NICE NG157: Joint replacement rehabilitation recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng157/chapter/Recommendations",
+      "publisher": "NICE"
+    },
+    {
+      "label": "DVLA: Assessing fitness to drive after surgery",
+      "url": "https://www.gov.uk/guidance/miscellaneous-conditions-assessing-fitness-to-drive",
+      "publisher": "GOV.UK"
     }
+  ],
+  "key_takeaways": [
+    "Hip replacement is considered when pain and limited movement persist despite other treatments.",
+    "Recovery often takes several months and follows your own surgical and physiotherapy plan.",
+    "The NHS advises waiting at least six weeks before driving, and only when you are fit to drive.",
+    "Seek urgent help for chest pain, breathing difficulty, or a wound or joint that may be infected."
   ]
 }

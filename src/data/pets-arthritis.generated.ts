@@ -46,6 +46,10 @@ export const PET_ARTICLES: PetArticle[] = [
       {
         "heading": "Home adaptations that help today",
         "body": "Non-slip runners on hard floors, a ramp for the car or sofa, a warm orthopaedic bed away from draughts, raised food and water bowls for large breeds, and keeping nails short all reduce daily joint strain. Little-and-often exercise (three 15-minute walks beats one 45-minute hike) keeps joints moving without overload."
+      },
+      {
+        "heading": "When to see the vet",
+        "body": "Gradual stiffness, slowing down or jumping less suit a routine appointment, where your vet can examine your dog properly and build a stepped plan. Some signs need same-day attention: your dog suddenly cannot bear weight on a leg, a joint is hot and swollen, they cry out when touched or moved, or they stop eating. Sudden severe signs can mean fracture, ligament rupture or joint infection. A short phone video of the stiffness or lameness at home is genuinely useful to show your vet — many dogs move differently in the consult room."
       }
     ],
     "warning": "Never give your dog human painkillers. Paracetamol and ibuprofen are toxic to dogs and can be fatal. Only use medication prescribed by your vet.",
@@ -61,6 +65,10 @@ export const PET_ARTICLES: PetArticle[] = [
       {
         "q": "Is Librela worth it?",
         "a": "Many UK owners report significant improvement. It's a monthly vet-administered injection (roughly £50-80/month). Discuss with your vet whether your dog is a good candidate — response varies."
+      },
+      {
+        "q": "When should I take my arthritic dog to the vet?",
+        "a": "Book a routine appointment for gradual stiffness, slowing down or jumping less. Seek same-day attention if your dog suddenly cannot bear weight on a leg, a joint is hot and swollen, they cry out when touched or moved, or they stop eating — sudden severe signs can mean fracture, ligament rupture or joint infection."
       }
     ]
   },

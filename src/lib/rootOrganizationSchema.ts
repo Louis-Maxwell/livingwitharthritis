@@ -1,3 +1,4 @@
+import { ORGANIZATION_DESCRIPTION, HOMEPAGE_INTRODUCTION } from "../data/reviewedPublicCopy.ts";
 import { getSchemaOrgSameAs } from "@/config/social-media";
 
 /**
@@ -11,7 +12,10 @@ const REGISTER_URL =
 
 export const ORGANIZATION_PAYLOAD = {
   "@context": "https://schema.org",
-  "@type": ["NGO", "Organization"],
+  // LocalBusiness is added so the entity is recognised as serving the public.
+  // The charity is UK-wide and online: there is deliberately no postal address
+  // or geo point (the registered address is pending), only areaServed.
+  "@type": ["NGO", "Organization", "LocalBusiness"],
   "@id": `${BASE}/#organization`,
   name: "Living With Arthritis",
   legalName: "Living With Arthritis",
@@ -31,16 +35,13 @@ export const ORGANIZATION_PAYLOAD = {
     height: 630,
   },
   disambiguatingDescription:
-    "UK charity 1218461 providing free arthritis guidance, with clinical-review status shown on each page — not Arthritis UK (formerly Versus Arthritis).",
-  foundingDate: "2026-06-15",
+    ORGANIZATION_DESCRIPTION,
   founder: {
     "@type": "Person",
     name: "David Williams",
   },
   description:
-    "Living With Arthritis is a registered charity in England and Wales no. 1218461, independent of Arthritis UK, publishing free educational guidance about arthritis, exercise, diet, benefits and self-management for people across the United Kingdom.",
-  keywords:
-    "arthritis charity UK, arthritis help UK, osteoarthritis exercises, rheumatoid arthritis support, joint pain advice, frailty support, PIP arthritis guidance, NICE aligned exercise, arthritis pain relief UK, arthritis waiting list help, arthritis disability benefits UK, Mediterranean diet for arthritis",
+    ORGANIZATION_DESCRIPTION,
   email: "info@livingwitharthritis.org.uk",
   knowsLanguage: ["en-GB", "English"],
   areaServed: [
@@ -71,39 +72,18 @@ export const ORGANIZATION_PAYLOAD = {
       contactType: "customer support",
       availableLanguage: ["English", "en-GB"],
       areaServed: "GB",
+      // Helpline hours confirmed by Louis Maxwell on 29 November 2026 (UK time).
+      hoursAvailable: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "09:00",
+          closes: "17:00",
+        },
+      ],
     },
   ],
-  knowsAbout: [
-    "Osteoarthritis",
-    "Rheumatoid arthritis",
-    "Psoriatic arthritis",
-    "Gout",
-    "Ankylosing spondylitis",
-    "Fibromyalgia",
-    "Lupus",
-    "Polymyalgia rheumatica",
-    "Anti-inflammatory diet",
-    "Mediterranean diet",
-    "Joint exercises",
-    "PIP arthritis benefits",
-    "Adult Disability Payment Scotland",
-    "Blue Badge arthritis",
-    "Access to Work",
-    "Equality Act reasonable adjustments",
-    "Rheumatology waiting lists UK",
-    "Methotrexate side effects",
-    "NICE osteoarthritis exercise",
-    "Arthritis pain relief UK",
-    "Arthritis waiting list help UK",
-    "Arthritis disability benefits UK",
-    "Arthritis charity UK",
-    "Frailty and arthritis exercises",
-    "Working with arthritis UK rights",
-    "Mediterranean diet for arthritis",
-    "Knee exercises for osteoarthritis",
-    "Free arthritis resources UK",
-    "Newly diagnosed arthritis UK",
-  ],
+  knowsAbout: ["Arthritis information", "Musculoskeletal health", "UK disability benefits information"],
   // sameAs strengthens the entity graph for LLMs and search engines.
   // Only include URLs that resolve to a real, publicly-visible profile
   // owned by this charity. Generated from centralized social-media.ts config.
@@ -123,7 +103,7 @@ export const WEBSITE_PAYLOAD = {
   url: `${BASE}/`,
   inLanguage: "en-GB",
   description:
-    "Free UK arthritis guidance from Living With Arthritis (registered charity 1218461), with clinical-review status shown on each page — NICE-aligned exercise, diet, PIP and waiting-list help. Independent of Arthritis UK.",
+    HOMEPAGE_INTRODUCTION,
   about: [
     "Living with arthritis in the United Kingdom",
     "Osteoarthritis",

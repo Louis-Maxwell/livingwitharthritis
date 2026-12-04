@@ -3,10 +3,12 @@ import PageDownloads from '@/components/PageDownloads';
 import { Link, useLocation } from "react-router-dom";
 import { MapPin } from "lucide-react";
 import FooterMostRead from "@/components/FooterMostRead";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
+import { lazyWithRetry } from "@/lib/chunkRecovery";
 import DeferredMount from "@/components/DeferredMount";
-const RelatedGuidesBlock = lazy(() => import("@/components/blog/RelatedGuidesBlock"));
-const PageShareButtons = lazy(() => import('@/components/PageShareButtons'));
+import ViewportSection from "@/components/ViewportSection";
+const RelatedGuidesBlock = lazyWithRetry(() => import("@/components/blog/RelatedGuidesBlock"));
+const PageShareButtons = lazyWithRetry(() => import('@/components/PageShareButtons'));
 import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
 import HubSpotlight from "@/components/HubSpotlight";
@@ -41,12 +43,9 @@ const columns = [
       { label: "Rheumatoid Arthritis", href: "/conditions/rheumatoid-arthritis" },
       { label: "Psoriatic Arthritis", href: "/conditions/psoriatic-arthritis" },
       { label: "Blog & Research", href: "/blog" },
-      { label: "UK Arthritis Guide", href: "/guides/uk-arthritis" },
+      { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
       { label: "Health Services Guide", href: "/guides/health-services" },
-      { label: "Diet & Nutrition Guide", href: "/guides/diet" },
       { label: "Exercise Guide", href: "/guides/exercise" },
-      { label: "Guides Hub", href: "/guides" },
-      { label: "How to claim PIP for arthritis in the UK", href: "/guides/benefits-pip" },
       { label: "Search", href: "/search" },
       { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "Azathioprine Guide", href: "/guides/azathioprine-for-arthritis" },
@@ -124,17 +123,17 @@ const Footer = () => {
     )}
     <footer className="bg-muted/30 border-t border-border/20 pb-20 lg:pb-0" role="contentinfo" aria-label="Site footer">
       {/* Helpline strip — sits above the footer on every page */}
-      <DeferredMount>
-        <Suspense fallback={null}>
-          <RelatedGuidesBlock />
-        </Suspense>
-      </DeferredMount>
+      {/* Keep catalogue-backed recommendations off the initial route request.
+          Mount near the footer, without removing any links or changing their order. */}
+      <ViewportSection>
+        <RelatedGuidesBlock />
+      </ViewportSection>
       <HelplineWidget />
 
       <FooterMostRead />
       <PageDownloads />
       <div className="container mx-auto px-6 pt-6 text-sm">
-        <p>Educational information only, not a diagnosis or individual treatment plan. For emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
+        <p>Educational information only, not a diagnosis or individual treatment plan. For urgent advice use NHS 111; for emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
         <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>
       </div>
       <div className="container mx-auto px-6 md:px-12 py-16 lg:py-20">
@@ -211,7 +210,7 @@ const Footer = () => {
             )}
             <p className="mt-1.5">Recently registered with the Charity Commission for England and Wales.</p>
             <p className="mt-1.5">
-              {CHARITY.shortName} is an independent charity, not affiliated with Arthritis UK.
+              {CHARITY.shortName} is an independent charity, not part of any other arthritis organisation.
             </p>
             <p className="mt-1.5">
               Educational health information only —{" "}

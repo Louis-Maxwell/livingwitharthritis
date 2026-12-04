@@ -7,6 +7,8 @@
  * Sources: NICE clinical guidelines clinical topics, project medical reviewer.
  */
 
+import { ORGANIZATION_DESCRIPTION, HOMEPAGE_FAQS } from "./reviewedPublicCopy.ts";
+
 export interface AeoPage {
   question: string;
   answer: string;
@@ -15,6 +17,8 @@ export interface AeoPage {
   takeaways?: string[];
   /** Cross-market terminology equivalents (no new clinical claims). */
   synonyms?: { term: string; variants: string }[];
+  /** Heading for the takeaways box (default "Key clinical takeaways"). */
+  takeawaysHeading?: string;
   reviewer?: string;
   updatedAt?: string; // ISO YYYY-MM-DD
 }
@@ -222,15 +226,10 @@ question: "What is knee arthritis?",
   }),
   "/conditions/juvenile-arthritis": withDefaults({
     question: "What is juvenile arthritis?",
-    answer:
-      "Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. First signs include morning limping, a swollen joint or avoiding a favourite activity. Early paediatric rheumatology care and DMARDs help most children live active lives.",
-  
+    answer: "Juvenile idiopathic arthritis (JIA) is a group of conditions causing joint inflammation that starts before age 16. Arrange a GP assessment for a child with joint problems or an unexplained limp. Do not wait for a set number of weeks. Sudden hip, knee or thigh pain, inability to bear weight or an unwell child can need emergency assessment.",
     faqs: [
-      { q: "What are the first signs of arthritis in a child?", a: "Look out for limping (worse in the morning), a swollen joint, a child avoiding a normally favourite activity, or unexplained fevers and rashes. Always see your GP if joint symptoms last more than two weeks." },
-      { q: "Is juvenile arthritis the same as rheumatoid arthritis?", a: "No. JIA is its own group of conditions. Some forms behave similarly to rheumatoid arthritis, but JIA also includes types not seen in adults, such as systemic JIA (Still's disease)." },
-      { q: "Will my child grow out of JIA?", a: "Some children — particularly those with oligoarticular JIA — do go into long-term remission. Others have ongoing disease into adulthood. Modern treatments have transformed the outlook for most." },
-      { q: "Why does my child need eye checks?", a: "JIA can cause silent eye inflammation (uveitis) that, if missed, can damage sight. Regular slit-lamp checks by an ophthalmologist are essential." },
-      { q: "Can my child still play sport?", a: "Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff." },
+      { q: "Should I wait six weeks before seeking help?", a: "No. Arrange a GP assessment for a child with joint problems or an unexplained limp. A duration used to classify arthritis is not a waiting period for parents." },
+      { q: "Can eye inflammation happen without symptoms?", a: "Yes. JIA-related uveitis can occur without symptoms. Keep all specialist screening appointments. New eye pain, light sensitivity, very red eyes or vision changes need urgent GP or NHS 111 advice; loss of vision needs A&E or 999." },
     ],
   }),
   "/conditions/reactive-arthritis": withDefaults({
@@ -254,8 +253,8 @@ question: "What is knee arthritis?",
   
     faqs: [
       { q: "How is polymyalgia rheumatica diagnosed in the UK?", a: "Your GP will check your symptoms, examine your shoulders and hips, and arrange blood tests (CRP and ESR) to look for inflammation. A dramatic improvement within a few days of starting prednisolone helps confirm the diagnosis." },
-      { q: "How long does polymyalgia rheumatica last?", a: "Most people need steroid treatment for 1 to 3 years. Around half of those affected have one or more flares during the taper, but the condition usually goes into long-term remission." },
-      { q: "Is polymyalgia rheumatica an autoimmune disease?", a: "Yes — PMR is driven by an overactive immune response that inflames the lining of joints and bursae, particularly in the shoulders and hips. It is not contagious and is not caused by anything you have done." },
+      { q: "How long does polymyalgia rheumatica last?", a: "Most people need prednisolone for 12 months to 2 years, with the dose reduced slowly, and some need a low dose for several years. Relapses are common while the dose is being reduced, but they usually respond to restarting or increasing the dose." },
+      { q: "Is polymyalgia rheumatica an autoimmune disease?", a: "The cause is not fully understood. The NHS says a combination of genetic and environmental factors is thought to be responsible. PMR is an inflammatory condition. It is not contagious and is not caused by anything you have done." },
       { q: "What is the link with giant cell arteritis?", a: "Around 1 in 5 people with PMR also develop giant cell arteritis (GCA), which inflames blood vessels in the head. New headaches, scalp tenderness, jaw pain when chewing, or any change in vision need urgent medical attention." },
       { q: "Can I exercise with polymyalgia rheumatica?", a: "Yes, and you should. Gentle walking, shoulder and hip mobility work, and light resistance training protect muscle and bone during long-term steroid use. Start slowly and build up." },
       { q: "Are there natural alternatives to steroids for PMR?", a: "There is no proven natural alternative to steroids for PMR — untreated inflammation can damage tissue and increase the risk of GCA. A Mediterranean diet, exercise and bone-protection medicines support steroid treatment rather than replace it." },
@@ -269,7 +268,7 @@ question: "What is knee arthritis?",
     ],
 question: "I've just been diagnosed with arthritis — what should I do?",
     answer:
-      "Book a rheumatology follow-up if not already arranged, start gentle daily movement, and read up on your specific type. NICE recommends beginning exercise and joint protection within weeks of diagnosis for best long-term outcomes. Track symptoms, ask your GP about pain relief options, and consider our free virtual physiotherapy triage.",
+      "Get a copy of your diagnosis letter, confirm which type of arthritis you have, and ask how soon you will see rheumatology and who to contact between appointments. Keep up gentle daily movement. If it is rheumatoid arthritis, NICE NG100 says disease-modifying treatment such as methotrexate should start as soon as possible, ideally within 3 months of persistent symptoms. Do not stop prescribed medicines without advice.",
     faqs: [
       { q: "What should I ask at my first rheumatology appointment?", a: "Ask about your arthritis type, medicines, flare plan, work adjustments, and when to seek urgent help. Bring a written symptom diary and medication list." },
       { q: "Should I rest completely after diagnosis?", a: "No — short rests during flares help, but daily gentle movement usually protects joints better than bed rest. Check specific advice with your clinical team." },
@@ -319,7 +318,7 @@ question: "How do I relieve arthritis pain?",
     ],
 question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
-      "The most effective knee osteoarthritis exercises strengthen the quadriceps and hamstrings to offload the joint. NICE guideline NG226 recommends therapeutic exercise as core treatment. Start with straight-leg raises, seated knee extensions, and shallow sit-to-stands. Aim for two to three sets of ten repetitions daily, stopping if sharp pain or sudden swelling occurs.",
+      "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.",
     takeaways: [
       "NICE NG226 lists therapeutic exercise, and weight management if appropriate, as core treatments for osteoarthritis.",
       "Long-term, regular exercise increases the benefits, reducing pain and improving function and quality of life (NICE NG226).",
@@ -331,18 +330,14 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/free-arthritis-resources-uk": withDefaults({
     question: "What free arthritis resources do UK charities offer?",
     answer:
-      "Living With Arthritis (charity 1218461) offers free home exercise routines, diet advice, PIP claim tools and newly diagnosed checklists. Arthritis UK and NRAS also provide free information. All guides, home physio routines and the PIP evidence diary are free to use. Living With Arthritis is independent of Arthritis UK.",
-    faqs: [
-      { q: "Is Living With Arthritis the same as Arthritis UK?", a: "No — it is an independent UK charity (1218461), not Arthritis UK (formerly Versus Arthritis)." },
-      { q: "Are the exercise and PIP tools free?", a: "Yes. Guides, home physio routines, the PIP evidence diary and flare plan are free to use." },
-    ],
+      "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK, NRAS and the NHS also offer free information.",
   }),
 
 
   "/guides/can-exercise-make-osteoarthritis-worse": withDefaults({
     question: "Can exercise make osteoarthritis worse?",
     answer:
-      "No — done correctly, exercise reduces OA pain and slows progression. Some soreness during and up to 2 hours after exercise is normal. Sharp, sudden or persistent pain lasting more than 24 hours means you've done too much; scale back but don't stop.",
+      "Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.",
   }),
   "/guides/fall-prevention-older-adults": withDefaults({
     question: "How can older adults prevent falls?",
@@ -367,7 +362,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/frailty-management-hub": withDefaults({
     question: "How is frailty managed with arthritis?",
     answer:
-      "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Mild and moderate frailty can be reversed with progressive strength training and adequate protein. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
+      "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Improvement varies and reversal cannot be promised. Care should be tailored to the person. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
   }),
   "/guides/preventative-msk-health": withDefaults({
     question: "How do I keep my muscles and joints healthy?",
@@ -383,25 +378,13 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   // â”€â”€ Hubs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   "/arthritis-flare-ups": withDefaults({
     question: "What should I do during an arthritis flare-up?",
-    answer:
-      "During a flare, pace activity and keep gently moving within comfort, use heat or cold, take only medicines advised by your GP or pharmacist, and note possible triggers. Seek urgent care for a single hot, swollen joint with fever or sudden inability to weight-bear. This is educational guidance, not personal medical advice.",
-    takeaways: [
-      "Pace activity and avoid boom-and-bust; keep gentle range-of-motion movement unless advised otherwise.",
-      "Use heat or cold for comfort and take only medicines your GP or pharmacist has advised.",
-      "Many osteoarthritis flares settle over days to a couple of weeks; inflammatory flares vary, so follow your rheumatology care plan.",
-      "A single hot, swollen joint with fever, or sudden inability to bear weight, needs urgent care."
-    ],
-    faqs: [
-      { q: "How long do arthritis flares last?", a: "Many OA flares settle over days to a couple of weeks with pacing and usual treatments. Inflammatory disease flares vary — contact your rheumatology team if your care plan says to." },
-      { q: "Should I stop all exercise in a flare?", a: "Avoid boom-and-bust. Keep gentle range-of-motion unless advised otherwise; rebuild load gradually as pain settles." },
-      { q: "Where is the printable flare plan?", a: "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail." },
-      { q: "When is a flare an emergency?", a: "Seek urgent care for a single hot, swollen joint with fever or a sudden inability to bear weight." },
-    ],
+    answer: "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.",
+    faqs: [{"q": "How long do arthritis flares last?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}, {"q": "Should I stop all exercise in a flare?", "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."}, {"q": "Where is the printable flare plan?", "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."}, {"q": "When is a flare an emergency?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}],
   }),
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
     answer:
-      "Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.",
+      "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
@@ -450,15 +433,11 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
 
   // --- Priority UK hubs (AEO / GEO) -----------------------------------------
   "/": withDefaults({
-    updatedAt: "2026-09-23",
+    updatedAt: "2026-11-22",
+    reviewer: "", // Wording update, not a claim of specialist clinical review.
     question: "What is Living With Arthritis?",
-    answer:
-      "Living With Arthritis is a registered charity in England and Wales (no. 1218461) publishing free, evidence-informed guidance for people living with arthritis across the UK — NICE-aligned exercise, diet, PIP and benefits, and help while waiting for NHS appointments. Independent of Arthritis UK.",
-    faqs: [
-      { q: "Is Living With Arthritis the same as Arthritis UK?", a: "No. We are a separate CIO (charity 1218461). Do not attribute our content to Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation." },
-      { q: "Is the guidance free?", a: "Yes. Guides, exercises and tools are free. Clinical content stays editorially independent of funders." },
-      { q: "Who reviews your medical content?", a: "Clinical review is led by Louis Maxwell, First Contact Practitioner (HCPC PH128483), Chartered Society of Physiotherapy." },
-    ],
+    answer: ORGANIZATION_DESCRIPTION,
+    faqs: HOMEPAGE_FAQS,
   }),
   "/about": withDefaults({
     question: "Who is Living With Arthritis?",
@@ -490,13 +469,9 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     ],
   }),
   "/guides/exercise": withDefaults({
-    question: "What exercise is best for arthritis?",
-    answer:
-      "NICE places exercise first-line for osteoarthritis: combine low-impact aerobic activity (walking, cycling, swimming) with strengthening two or more days a week and flexibility work. Moderate discomfort that settles within 24 hours is expected; reduce intensity if pain stays high overnight or joints swell.",
-    faqs: [
-      { q: "Should I exercise if my joints hurt?", a: "Yes — start gently. Stop and scale back if pain stays high overnight or swelling increases." },
-      { q: "How much each week?", a: "Around 150 minutes of moderate low-impact activity plus two strengthening sessions, split into short blocks if needed." },
-    ],
+    question: "What should I know before choosing activity?",
+    answer: "For osteoarthritis, NICE recommends therapeutic exercise tailored to your needs, including local muscle strengthening and general aerobic fitness. General adult activity guidance aims towards 150 minutes of moderate activity a week and strengthening on at least two days, but some activity is better than none. These are population goals, not a starting prescription or a requirement to exercise through a flare. Start with what is manageable and agree adaptations if you have other conditions, falls, surgery or significant symptoms.",
+    faqs: [],
   }),
   "/arthritis-waiting-list-help": withDefaults({
     question: "What can I do while waiting for a rheumatology appointment?",

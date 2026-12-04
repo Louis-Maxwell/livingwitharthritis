@@ -14,7 +14,7 @@
   },
   "/daily-tips/stay-hydrated": {
     "title": "Stay Hydrated — Daily Living Tips",
-    "description": "Aim for 6-8 glasses of water daily — dehydration can worsen joint stiffness.",
+    "description": "Keep a reusable bottle with you. Steady sipping through the day beats large gulps only when you remember.",
     "question": "Stay Hydrated",
     "bodyHtml": "<p>Aim for about 6–8 glasses of fluid a day (more if you are active or it is hot). Dehydration can leave you more fatigued and joints feeling stiffer.</p><p>Practical ways to keep up:<br>• Drink a glass of water on waking<br>• Keep a reusable bottle with you<br>• Include hydrating foods such as cucumber, melon and soup<br>• Flavour water with lemon, mint or berries if plain water puts you off<br>• Count tea and coffee towards fluids, but balance with water</p><p>Dark urine, dry mouth and an afternoon slump can be early signs you need more fluid. Steady sipping through the day beats large gulps only when you remember.</p>",
     "breadcrumb": "Stay Hydrated",
@@ -53,7 +53,7 @@
   },
   "/daily-tips/prioritise-sleep": {
     "title": "Prioritise Sleep — Daily Living Tips",
-    "description": "Quality sleep reduces inflammation — aim for 7-9 hours with a consistent schedule.",
+    "description": "Keep the same bedtime and wake time where possible. If pain regularly wakes you, talk to your GP.",
     "question": "Prioritise Sleep",
     "bodyHtml": "<p>Aim for 7–9 hours with a regular bedtime and wake time. Poor sleep often heightens pain sensitivity and next-day fatigue.</p><p>Sleep habits that help many people with arthritis:<br>• Cool, dark, quiet bedroom<br>• Screens off around 30 minutes before bed<br>• Same routine on weekdays and weekends where possible<br>• Side sleeping with a pillow between the knees, or back sleeping with a pillow under the knees</p><p>A warm shower or heat pack before bed can ease stiff joints. If pain regularly wakes you, talk to your GP about timing of pain relief, mattress support or a sleep referral — do not struggle alone for months.</p>",
     "breadcrumb": "Prioritise Sleep",
@@ -111,11 +111,11 @@
     ]
   },
   "/daily-tips/health-tips": {
-    "title": "Tips for Every Day — Daily Living Tips",
-    "description": "Short UK daily tips that support joint health and everyday living with arthritis.",
-    "question": "Tips for Every Day",
+    "title": "Everyday arthritis tips for joint health — Daily Living Tips",
+    "description": "Short, practical everyday tips for living with arthritis in the UK — movement, food, pacing and sleep.",
+    "question": "Everyday arthritis tips for joint health",
     "bodyHtml": "<p>Everyday tips work best when they are short, realistic and easy to repeat. Use them as a menu, not a checklist to finish in one day.</p><p>1. Start the morning with a glass of water and a few gentle stretches before getting busy.<br>2. Stand or walk for a minute each hour if you sit for long periods.<br>3. Keep joint-friendly snacks ready — walnuts, berries, yoghurt, vegetable sticks.<br>4. Pace chores: one room or one task, then a short rest.<br>5. Warmth helps many people — layers, warm showers, or a heat pack before activity.<br>6. Note flares in a simple diary so you can spot patterns and discuss them with your GP or rheumatology team.<br>7. Ask about occupational therapy aids if dressing, cooking or bathing is becoming hard.<br>8. Protect sleep: a regular bedtime and a cool, dark room make a real difference to pain and mood.</p><p>Small changes, kept up, usually beat ambitious plans you cannot sustain.</p>",
-    "breadcrumb": "Tips for Every Day",
+    "breadcrumb": "Everyday arthritis tips for joint health",
     "relatedLinks": [
       {
         "path": "/daily-tips/morning-stretches",
@@ -144,11 +144,11 @@
     ]
   },
   "/daily-tips/overview": {
-    "title": "Daily living overview — Daily Living Tips",
-    "description": "Overview of practical UK daily-living habits for people with arthritis.",
-    "question": "Daily living overview",
-    "bodyHtml": "<p>Living well with arthritis is less about perfect routines and more about small, repeatable habits that protect your joints day to day.</p><p>Joints need regular, gentle movement, steady hydration, and enough rest to recover. Long spells of sitting, skipping meals, or pushing through every good day often make stiffness and fatigue worse.</p><p>Focus on four building blocks:</p><p>• Movement — change position often; short walks and light stretches keep joints from locking up<br>• Food — favour oily fish, nuts, fruit, vegetables and whole foods; cut back on ultra-processed snacks where you can<br>• Hydration — water helps joints move more comfortably<br>• Rest — consistent sleep and pacing reduce next-day flares</p><p>At home, favour ergonomic tools (larger-handled cutlery, jar openers, perching stools) and plan tasks in short bursts. On tougher days, scale activity rather than stopping altogether — Arthritis UK (formerly Versus Arthritis) and NHS advice both emphasise staying as active as you safely can.</p><p>These habits will not replace prescribed treatment, but they make daily life more manageable alongside your care team.</p><p>Everyday tips work best when they are short, realistic and easy to repeat. Use them as a menu, not a checklist to finish in one day.</p><p>1. Start the morning with a glass of water and a few gentle stretches before getting busy.<br>2. Stand or walk for a minute each hour if you sit for long periods.<br>3. Keep joint-friendly snacks ready — walnuts, berries, yoghurt, vegetable sticks.<br>4. Pace chores: one room or one task, then a short rest.<br>5. Warmth helps many people — layers, warm showers, or a heat pack before activity.<br>6. Note flares in a simple diary so you can spot patterns and discuss them with your GP or rheumatology team.<br>7. Ask about occupational therapy aids if dressing, cooking or bathing is becoming hard.<br>8. Protect sleep: a regular bedtime and a cool, dark room make a real difference to pain and mood.</p><p>Small changes, kept up, usually beat ambitious plans you cannot sustain.</p>",
-    "breadcrumb": "Daily living overview",
+    "title": "Daily Living Tips | Living With Arthritis",
+    "description": "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.",
+    "question": "Daily Living Tips",
+    "bodyHtml": "<p>Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.</p>",
+    "breadcrumb": "Daily Living Tips",
     "relatedLinks": [
       {
         "path": "/daily-tips/morning-stretches",
@@ -303,18 +303,23 @@
   },
   "/faq/reduce-arthritis-pain-naturally": {
     "title": "How can I reduce arthritis pain naturally? | Living With Arthritis",
-    "description": "Heat therapy, gentle exercise, anti-inflammatory foods, weight management, sleep, and stress reduction all reduce arthritis pain without medication.",
+    "description": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team.",
     "question": "How can I reduce arthritis pain naturally?",
-    "answer": "Heat therapy, gentle exercise, anti-inflammatory foods, weight management, sleep, and stress reduction all reduce arthritis pain without medication.",
+    "answer": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team.",
     "breadcrumb": "How to Reduce Arthritis Pain Naturally",
-    "bodyHtml": "<h2>Heat &amp; Cold Therapy</h2><p>Heat (hot water bottle, warm bath, heating pad) reduces stiffness. Cold (ice pack) reduces swelling. Use 15-20 mins at a time. Test which helps you most.</p><h2>Anti-Inflammatory Foods</h2><p>Omega-3 fish, olive oil, colourful vegetables, berries, nuts, turmeric, ginger. These contain natural compounds that reduce inflammation.</p><h2>Gentle Movement</h2><p>Walking, swimming, yoga, tai chi. Movement reduces pain more than rest in most cases. Start gently.</p><h2>Sleep, Stress, Weight</h2><p>Good sleep helps inflammation. Stress worsens pain (try meditation). Extra weight stresses joints (even 5kg loss helps).</p>",
+    "bodyHtml": "<h2>Tailored exercise</h2><p>NICE recommends local muscle strengthening and aerobic activity for osteoarthritis. Start at a level you can manage. Some discomfort at first is possible; ask a physiotherapist for advice if you are unsure what is suitable.</p><h2>Weight management where appropriate</h2><p>If you have osteoarthritis and are living with overweight or obesity, supported weight loss can reduce pain and improve function. It is not appropriate for everyone, particularly if you are underweight, losing weight unintentionally or at risk of malnutrition.</p><h2>Keep necessary treatment</h2><p>Self-management can sit alongside medicines and other treatment. Do not stop prescribed medicines or replace inflammatory-arthritis treatment with food, supplements or home remedies. Ask a pharmacist or your healthcare team about persistent pain.</p>",
     "faqs": [
       {
         "q": "How can I reduce arthritis pain naturally?",
-        "a": "Heat therapy, gentle exercise, anti-inflammatory foods, weight management, sleep, and stress reduction all reduce arthritis pain without medication."
+        "a": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team."
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/faq",
@@ -427,8 +432,8 @@
     ]
   },
   "/faq/is-arthritis-a-disability": {
-    "title": "Is Arthritis a Disability? Everyday Impact and Rights",
-    "description": "Is arthritis a disability? Learn how substantial, long-term effects on everyday activities relate to disability rights, adjustments and further support.",
+    "title": "Is Arthritis a Disability? Rights, Benefits & Work (2026)",
+    "description": "Is arthritis a disability? How UK law defines it, what substantial long-term impact means, and your rights at work and with benefits. Plain-English guide.",
     "question": "Is arthritis considered a disability?",
     "answer": "Arthritis can be considered a disability when it substantially and over the long term affects normal day-to-day activities. The effect on everyday life matters, not simply the diagnosis. This page explains the legal definition, substantial impact, rights and reasonable adjustments, with links to employment and benefits questions.",
     "breadcrumb": "Is Arthritis a Disability?",
@@ -703,18 +708,23 @@
   },
   "/faq/arthritis-exercise-myths": {
     "title": "What are common myths about exercise and arthritis? | Living With Arthritis",
-    "description": "The biggest myths — that exercise wears joints out, that rest is best, and that pain means damage — are wrong. Movement is one of the most effective arthritis treatments.",
+    "description": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable.",
     "question": "What are common myths about exercise and arthritis?",
-    "answer": "The biggest myths — that exercise wears joints out, that rest is best, and that pain means damage — are wrong. Movement is one of the most effective arthritis treatments.",
+    "answer": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable.",
     "breadcrumb": "Common Myths About Exercise and Arthritis",
-    "bodyHtml": "<h2>Myth 1: 'Exercise Wears Joints Out'</h2><p>Cartilage is living tissue and depends on movement for nutrition — joint fluid is squeezed in and out like a sponge with every step. Decades of research, including long-term running studies, show that regular low-impact exercise does not cause or worsen osteoarthritis. It is inactivity, not activity, that accelerates joint degeneration.</p><h2>Myth 2: 'Rest is Best During a Flare'</h2><p>Brief rest for 24-48 hours during an acute flare is sensible, but complete bed rest is harmful. Muscles weaken within days, joints stiffen, mood drops and pain sensitivity rises. Gentle range-of-motion exercise even during a flare preserves function. Our flare management guide shows what to do day-by-day.</p><h2>Myth 3: 'No Pain, No Gain'</h2><p>In arthritis the opposite applies. Mild discomfort during exercise that settles within an hour is acceptable; sharp pain or pain still worse 24 hours later means the dose was too high. The right exercise intensity makes you breathe a little harder but does not flare you the next day.</p><h2>Myth 4: 'Painkillers Before Exercise Are a Cheat'</h2><p>For some people, a planned dose of paracetamol or a topical NSAID 30 minutes before activity is the difference between exercising and not exercising. Discuss with your GP, but using analgesia strategically to enable movement is good practice, not weakness.</p><h2>Myth 5: 'Strength Training Is Dangerous'</h2><p>Progressive resistance training is one of the strongest evidence-based treatments for knee and hip OA, reducing pain by 30-50% in trials. Start with bodyweight or light bands, two to three sessions per week, and progress gradually. Strong quadriceps absorb load that would otherwise hit the knee joint.</p><h2>Myth 6: 'I'm Too Old / Too Stiff to Start'</h2><p>Studies in people over 80 with severe OA show meaningful gains in strength, balance and pain within 8-12 weeks. It is never too late. Begin with chair-based exercise, pool work or 5-minute walks and build slowly.</p><h2>What the Evidence Actually Recommends</h2><p>150 minutes of moderate aerobic activity per week, two strength sessions and daily flexibility work — the same prescription as for the general population, adapted to your joints. Our best exercises for arthritis guide gives a starter plan for every joint.</p>",
+    "bodyHtml": "<h2>Exercise is part of osteoarthritis treatment</h2><p>NICE recommends tailored therapeutic exercise for everyone with osteoarthritis. This can include local muscle strengthening and general aerobic activity. The plan should reflect your needs and preferences.</p><h2>Build up gradually</h2><p>Joint pain may initially increase when starting exercise. NICE advises that regular, consistent exercise can reduce pain and improve function and quality of life in the long term. Ask about supervised exercise if you need help getting started.</p><h2>Do not use a fixed pain or medicine rule</h2><p>There is no single exercise dose or pain threshold that suits everyone. Ask a physiotherapist about adapting activity if symptoms are difficult to manage. Do not take a medicine specifically before exercise without checking that it is suitable for you.</p>",
     "faqs": [
       {
         "q": "What are common myths about exercise and arthritis?",
-        "a": "The biggest myths — that exercise wears joints out, that rest is best, and that pain means damage — are wrong. Movement is one of the most effective arthritis treatments."
+        "a": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable."
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/faq",
@@ -852,7 +862,7 @@
     ]
   },
   "/faq/osteoarthritis-vs-rheumatoid-arthritis": {
-    "title": "What is the difference between osteoarthritis and rheumatoid arthritis? | Living With Arthritis",
+    "title": "Osteoarthritis vs Rheumatoid Arthritis: Key Differences",
     "description": "OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and can affect any age.",
     "question": "What is the difference between osteoarthritis and rheumatoid arthritis?",
     "answer": "OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and can affect any age.",
@@ -878,18 +888,23 @@
   },
   "/faq/arthritis-and-nutrition": {
     "title": "What nutrients help with arthritis? | Living With Arthritis",
-    "description": "Omega-3 fats, vitamin D, polyphenol-rich plants and a Mediterranean eating pattern have the strongest evidence for reducing arthritis pain and inflammation.",
+    "description": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment. NICE advises against offering glucosamine. Do not replace prescribed arthritis treatment with diet or supplements.",
     "question": "What nutrients help with arthritis?",
-    "answer": "Omega-3 fats, vitamin D, polyphenol-rich plants and a Mediterranean eating pattern have the strongest evidence for reducing arthritis pain and inflammation.",
+    "answer": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment. NICE advises against offering glucosamine. Do not replace prescribed arthritis treatment with diet or supplements.",
     "breadcrumb": "Nutrients That Help Arthritis",
-    "bodyHtml": "<h2>The Mediterranean Pattern Wins</h2><p>Of all the diets studied in arthritis, the Mediterranean pattern has the most consistent evidence. It reduces inflammatory markers, lowers pain scores, supports weight loss and improves cardiovascular health — important because RA itself raises heart-disease risk. The pattern is built on vegetables, legumes, whole grains, oily fish, nuts, olive oil and modest dairy, with minimal ultra-processed food.</p><h2>Omega-3 Fatty Acids</h2><p>EPA and DHA from oily fish — salmon, mackerel, sardines, herring, anchovies — reduce inflammatory prostaglandins. Aim for two portions a week, or consider a 1-2 g daily fish-oil supplement if you do not eat fish. Plant sources (flaxseed, walnuts, chia) provide ALA, which converts only modestly to EPA but still adds anti-inflammatory value.</p><h2>Vitamin D</h2><p>Around half of UK adults are vitamin-D insufficient in winter, and low levels are linked to higher musculoskeletal pain and worse arthritis outcomes. UK healthcare advice is to take 10 micrograms (400 IU) daily from October to March — many people with arthritis are advised to take this year-round. Have levels checked if pain is poorly controlled.</p><h2>Polyphenols and Antioxidants</h2><p>Berries, dark leafy greens, green tea, extra-virgin olive oil, turmeric, ginger and dark chocolate (70%+) are rich in polyphenols that dampen inflammatory pathways. Variety matters more than chasing a single 'superfood'.</p><h2>Protein and Muscle</h2><p>Chronic inflammation accelerates muscle loss. Spread 20-30 g of protein across each main meal — eggs, fish, poultry, dairy, legumes, tofu — to support the muscle that protects your joints. Older adults often need more, around 1.0-1.2 g per kg body weight daily.</p><h2>What to Limit</h2><p>Ultra-processed food, added sugar, refined grains, processed meat, excess alcohol and trans fats all raise inflammatory markers. See our foods to avoid with arthritis guide for specifics. Small consistent swaps work better than restrictive 'detox' phases.</p><h2>When Supplements Help</h2><p>Most nutrients should come from food, but vitamin D, omega-3 (if fish intake is low) and sometimes glucosamine or curcumin extracts have a reasonable evidence base. Discuss with your GP if you take blood thinners, immunosuppressants or have kidney disease before starting any supplement.</p>",
+    "bodyHtml": "<h2>Food and osteoarthritis care</h2><p>NICE identifies tailored exercise and weight management, where appropriate, as core osteoarthritis treatments. There is no single food or supplement that should replace this care or prescribed treatment.</p><h2>Avoid treatment promises</h2><p>We do not recommend glucosamine, MSM or curcumin as proven arthritis treatments or give a supplement dose for pain relief. NICE advises against offering glucosamine for osteoarthritis because there is no strong evidence of benefit. Other supplements are not established substitutes for recommended care.</p><h2>Individual nutrition needs</h2><p>Ask your GP or a dietitian about unintentional weight loss, poor appetite or a restricted diet. A supplement may be advised for a specific nutritional need, but correcting a deficiency is different from treating arthritis. Ask a pharmacist about interactions before starting any supplement.</p>",
     "faqs": [
       {
         "q": "What nutrients help with arthritis?",
-        "a": "Omega-3 fats, vitamin D, polyphenol-rich plants and a Mediterranean eating pattern have the strongest evidence for reducing arthritis pain and inflammation."
+        "a": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment. NICE advises against offering glucosamine. Do not replace prescribed arthritis treatment with diet or supplements."
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/faq",
@@ -1026,6 +1041,568 @@
       }
     ]
   },
+  "/glossary/etanercept": {
+    "title": "Etanercept: meaning and arthritis care | Living With Arthritis",
+    "description": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
+    "question": "Etanercept",
+    "answer": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
+    "breadcrumb": "Etanercept",
+    "bodyHtml": "<p>Etanercept is a biological disease-modifying anti-rheumatic drug (DMARD). For rheumatoid arthritis it may be offered when other treatment has not controlled the disease adequately. It acts on the immune system to reduce inflammation and is given by injection. Like other biological treatments, it can increase the risk of infection, so specialist screening and follow-up are important. Your rheumatology team will explain whether it is suitable and what to do if you become unwell. Follow your own prescription and team advice rather than changing treatment from this definition.</p>",
+    "definedTerm": {
+      "name": "Etanercept",
+      "description": "Etanercept is a biological disease-modifying anti-rheumatic drug (DMARD). For rheumatoid arthritis it may be offered when other treatment has not controlled the disease adequately. It acts on the immune system to reduce inflammation and is given by injection. Like other biological treatments, it can increase the risk of infection, so specialist screening and follow-up are important. Your rheumatology team will explain whether it is suitable and what to do if you become unwell. Follow your own prescription and team advice rather than changing treatment from this definition."
+    },
+    "updatedAt": "2026-11-26",
+    "summaryReviewNote": "Editorial draft checked against the linked NHS sources. Pending Maxwell’s final clinical review; no independent clinical review is claimed.",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      },
+      {
+        "path": "/glossary/biologic",
+        "title": "Biologic"
+      },
+      {
+        "path": "/glossary/adalimumab",
+        "title": "Adalimumab"
+      }
+    ]
+  },
+  "/glossary/adalimumab": {
+    "title": "Adalimumab: meaning and arthritis care | Living With Arthritis",
+    "description": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
+    "question": "Adalimumab",
+    "answer": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
+    "breadcrumb": "Adalimumab",
+    "bodyHtml": "<p>Adalimumab is a biological disease-modifying anti-rheumatic drug (DMARD) prescribed by a specialist. It acts on the immune system to reduce inflammation in conditions including rheumatoid arthritis. It is given by injection under the skin. It can increase the risk of infection. Your specialist will arrange safety checks and explain monitoring and what to do if you become unwell. Different brands are available; follow the instructions for your prescribed product and do not change treatment from this definition.</p>",
+    "definedTerm": {
+      "name": "Adalimumab",
+      "description": "Adalimumab is a biological disease-modifying anti-rheumatic drug (DMARD) prescribed by a specialist. It acts on the immune system to reduce inflammation in conditions including rheumatoid arthritis. It is given by injection under the skin. It can increase the risk of infection. Your specialist will arrange safety checks and explain monitoring and what to do if you become unwell. Different brands are available; follow the instructions for your prescribed product and do not change treatment from this definition."
+    },
+    "updatedAt": "2026-11-26",
+    "summaryReviewNote": "Editorial draft checked against the linked NHS sources. Pending Maxwell’s final clinical review; no independent clinical review is claimed.",
+    "sources": [
+      {
+        "name": "NHS: Adalimumab",
+        "url": "https://www.nhs.uk/medicines/adalimumab/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      },
+      {
+        "path": "/glossary/biologic",
+        "title": "Biologic"
+      },
+      {
+        "path": "/glossary/etanercept",
+        "title": "Etanercept"
+      }
+    ]
+  },
+  "/glossary/facet-joint-injection": {
+    "title": "Facet joint injection: meaning and arthritis care | Living With Arthritis",
+    "description": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
+    "question": "Facet joint injection",
+    "answer": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
+    "breadcrumb": "Facet joint injection",
+    "bodyHtml": "<p>Facet joints link the bones of the spine and help guide movement. A specialist may offer an injection of local anaesthetic and steroid into these joints for selected back or neck pain. The injection may reduce pain temporarily; it is not a cure and does not help everyone. It is usually performed with imaging guidance. Discuss the possible benefits, alternatives and risks, including infection, bleeding and a temporary increase in pain, with your treating team. Follow their preparation and aftercare instructions rather than assuming advice for another injection applies.</p>",
+    "definedTerm": {
+      "name": "Facet joint injection",
+      "description": "Facet joints link the bones of the spine and help guide movement. A specialist may offer an injection of local anaesthetic and steroid into these joints for selected back or neck pain. The injection may reduce pain temporarily; it is not a cure and does not help everyone. It is usually performed with imaging guidance. Discuss the possible benefits, alternatives and risks, including infection, bleeding and a temporary increase in pain, with your treating team. Follow their preparation and aftercare instructions rather than assuming advice for another injection applies."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "East Kent Hospitals NHS: Facet joint injections",
+        "url": "https://leaflets.ekhuft.nhs.uk/facet-joint-injections/html/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/corticosteroid",
+        "title": "Corticosteroid"
+      }
+    ]
+  },
+  "/glossary/methotrexate": {
+    "title": "Methotrexate: meaning and arthritis care | Living With Arthritis",
+    "description": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
+    "question": "Methotrexate",
+    "answer": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
+    "breadcrumb": "Methotrexate",
+    "bodyHtml": "<p>Methotrexate is used for inflammatory conditions including rheumatoid and psoriatic arthritis. For these conditions it is taken once a week, on the same day each week, not every day. Cancer treatment uses different specialist regimens. It may be prescribed as tablets, liquid or an injection. Follow your prescription and keep your weekly dose record with you. Methotrexate can increase the risk of infection, so ask your prescribing team for urgent advice if you develop an infection. Your team will explain monitoring, blood tests and precautions with other medicines.</p>",
+    "definedTerm": {
+      "name": "Methotrexate",
+      "description": "Methotrexate is used for inflammatory conditions including rheumatoid and psoriatic arthritis. For these conditions it is taken once a week, on the same day each week, not every day. Cancer treatment uses different specialist regimens. It may be prescribed as tablets, liquid or an injection. Follow your prescription and keep your weekly dose record with you. Methotrexate can increase the risk of infection, so ask your prescribing team for urgent advice if you develop an infection. Your team will explain monitoring, blood tests and precautions with other medicines."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: About methotrexate",
+        "url": "https://www.nhs.uk/medicines/methotrexate/about-methotrexate/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      },
+      {
+        "path": "/glossary/sulfasalazine",
+        "title": "Sulfasalazine"
+      }
+    ]
+  },
+  "/glossary/pain-scale": {
+    "title": "Pain scale: meaning and arthritis care | Living With Arthritis",
+    "description": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
+    "question": "Pain scale",
+    "answer": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
+    "breadcrumb": "Pain scale",
+    "bodyHtml": "<p>A pain scale helps you communicate your experience to a healthcare professional. A common numerical scale runs from 0, meaning no pain, to 10, meaning the worst pain. The score records your own experience of pain. It is also useful to describe where the pain is, when it occurs and how it affects sleep, movement and daily activities. Use the same scale when tracking change. Ask your clinician how your score should guide your individual activity or treatment plan.</p>",
+    "definedTerm": {
+      "name": "Pain scale",
+      "description": "A pain scale helps you communicate your experience to a healthcare professional. A common numerical scale runs from 0, meaning no pain, to 10, meaning the worst pain. The score records your own experience of pain. It is also useful to describe where the pain is, when it occurs and how it affects sleep, movement and daily activities. Use the same scale when tracking change. Ask your clinician how your score should guide your individual activity or treatment plan."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "Kingston and Richmond NHS: Physio after your appointment",
+        "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/after-physio"
+      },
+      {
+        "name": "Robert Jones and Agnes Hunt NHS: Managing pain after surgery",
+        "url": "https://www.rjah.nhs.uk/media/jhljg23f/managing-pain-after-surgery-print-friendly-new.pdf"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/flare",
+        "title": "Flare"
+      }
+    ]
+  },
+  "/glossary/self-referral": {
+    "title": "Self-referral: meaning and arthritis care | Living With Arthritis",
+    "description": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
+    "question": "Self-referral",
+    "answer": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
+    "breadcrumb": "Self-referral",
+    "bodyHtml": "<p>Self-referral lets you ask a service for help directly, often through an online form. In England, many community musculoskeletal services accept self-referrals for joint, muscle or back problems, including arthritis, without a confirmed diagnosis. Availability and eligibility vary by area; some services still need a GP referral. A health professional reviews the request and the service explains what happens next, including waiting times. Self-referral is not a guaranteed appointment or immediate treatment. Routine community MSK services do not provide urgent or emergency help; use the appropriate urgent-care route when needed.</p>",
+    "definedTerm": {
+      "name": "Self-referral",
+      "description": "Self-referral lets you ask a service for help directly, often through an online form. In England, many community musculoskeletal services accept self-referrals for joint, muscle or back problems, including arthritis, without a confirmed diagnosis. Availability and eligibility vary by area; some services still need a GP referral. A health professional reviews the request and the service explains what happens next, including waiting times. Self-referral is not a guaranteed appointment or immediate treatment. Routine community MSK services do not provide urgent or emergency help; use the appropriate urgent-care route when needed."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Get help for back or joint problems",
+        "url": "https://www.nhs.uk/nhs-services/get-nhs-help-for-back-joint-problems/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/physiotherapy-triage",
+        "title": "Physiotherapy triage"
+      }
+    ]
+  },
+  "/glossary/bone-density": {
+    "title": "Bone density: meaning and arthritis care | Living With Arthritis",
+    "description": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
+    "question": "Bone density",
+    "answer": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
+    "breadcrumb": "Bone density",
+    "bodyHtml": "<p>Bone density describes how dense your bones are. A DEXA scan uses low-dose X-rays to measure it, often at the hip and lower spine. The result helps assess osteoporosis and fracture risk, but it is not the whole picture: your age, previous fractures and other risk factors also matter. Low bone density can be present without symptoms until a bone breaks. A clinician interprets the scan alongside your medical history and explains whether treatment or other steps are needed. Tell the scanning team if you may be pregnant.</p>",
+    "definedTerm": {
+      "name": "Bone density",
+      "description": "Bone density describes how dense your bones are. A DEXA scan uses low-dose X-rays to measure it, often at the hip and lower spine. The result helps assess osteoporosis and fracture risk, but it is not the whole picture: your age, previous fractures and other risk factors also matter. Low bone density can be present without symptoms until a bone breaks. A clinician interprets the scan alongside your medical history and explains whether treatment or other steps are needed. Tell the scanning team if you may be pregnant."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Bone density scan",
+        "url": "https://www.nhs.uk/tests-and-treatments/dexa-scan/"
+      },
+      {
+        "name": "NHS: How a bone density scan is performed",
+        "url": "https://www.nhs.uk/tests-and-treatments/dexa-scan/what-happens/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/bisphosphonates",
+        "title": "Bisphosphonates"
+      }
+    ]
+  },
+  "/glossary/codeine": {
+    "title": "Codeine: meaning and arthritis care | Living With Arthritis",
+    "description": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed.",
+    "question": "Codeine",
+    "answer": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed.",
+    "breadcrumb": "Codeine",
+    "bodyHtml": "<p>Codeine is an opioid medicine used for pain. Some products combine it with another painkiller, so check the ingredients to avoid accidentally taking the same medicine twice. Common side effects include constipation, nausea and sleepiness. Do not drive or use machinery if it makes you sleepy. Dependence and addiction can occur; discuss the dose, duration and any plan to stop with your prescriber or pharmacist. Do not increase the dose yourself. Tell your healthcare team about other medicines and supplements, as combinations can increase the risk of serious side effects.</p>",
+    "definedTerm": {
+      "name": "Codeine",
+      "description": "Codeine is an opioid medicine used for pain. Some products combine it with another painkiller, so check the ingredients to avoid accidentally taking the same medicine twice. Common side effects include constipation, nausea and sleepiness. Do not drive or use machinery if it makes you sleepy. Dependence and addiction can occur; discuss the dose, duration and any plan to stop with your prescriber or pharmacist. Do not increase the dose yourself. Tell your healthcare team about other medicines and supplements, as combinations can increase the risk of serious side effects."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Codeine",
+        "url": "https://www.nhs.uk/medicines/codeine/"
+      },
+      {
+        "name": "NHS: About ibuprofen and codeine",
+        "url": "https://www.nhs.uk/medicines/ibuprofen-and-codeine-nurofen-plus/about-ibuprofen-and-codeine/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/nsaid",
+        "title": "NSAID"
+      }
+    ]
+  },
+  "/glossary/nice": {
+    "title": "NICE: meaning and arthritis care | Living With Arthritis",
+    "description": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care.",
+    "question": "NICE",
+    "answer": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care.",
+    "breadcrumb": "NICE",
+    "bodyHtml": "<p>NICE is the National Institute for Health and Care Excellence. Its guidelines contain evidence-based recommendations for health and care in England and Wales, including advice relevant to arthritis assessment and treatment. NICE develops recommendations using evidence reviews and input from professionals, people using services and carers. It also produces other types of guidance, such as technology appraisals, as well as quality standards. Reading a NICE recommendation can help you discuss choices with your healthcare team. It is not a personal diagnosis or an instruction to start, stop or change treatment yourself.</p>",
+    "definedTerm": {
+      "name": "NICE",
+      "description": "NICE is the National Institute for Health and Care Excellence. Its guidelines contain evidence-based recommendations for health and care in England and Wales, including advice relevant to arthritis assessment and treatment. NICE develops recommendations using evidence reviews and input from professionals, people using services and carers. It also produces other types of guidance, such as technology appraisals, as well as quality standards. Reading a NICE recommendation can help you discuss choices with your healthcare team. It is not a personal diagnosis or an instruction to start, stop or change treatment yourself."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NICE: About NICE guidelines",
+        "url": "https://www.nice.org.uk/what-nice-does/our-guidance/about-nice-guidelines"
+      },
+      {
+        "name": "NICE: What NICE does",
+        "url": "https://www.nice.org.uk/what-nice-does"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      }
+    ]
+  },
+  "/glossary/bisphosphonates": {
+    "title": "Bisphosphonates: meaning and arthritis care | Living With Arthritis",
+    "description": "Medicines that slow bone loss and help maintain bone strength, used to treat or prevent osteoporosis in suitable people.",
+    "question": "Bisphosphonates",
+    "answer": "Medicines that slow bone loss and help maintain bone strength, used to treat or prevent osteoporosis in suitable people.",
+    "breadcrumb": "Bisphosphonates",
+    "bodyHtml": "<p>Bisphosphonates are medicines used to slow the weakening of bones and reduce fracture risk in people with osteoporosis or certain risk factors. Alendronic acid is one example. Your clinician chooses treatment using your fracture risk, scan results, medical history and preferences. Instructions differ between medicines and formulations. Some tablets have strict rules about taking them with water and staying upright afterwards; follow your own leaflet and prescription. Tell your dentist about treatment and keep up dental checks. Discuss side effects, treatment duration and any planned pause with your prescribing team.</p>",
+    "definedTerm": {
+      "name": "Bisphosphonates",
+      "description": "Bisphosphonates are medicines used to slow the weakening of bones and reduce fracture risk in people with osteoporosis or certain risk factors. Alendronic acid is one example. Your clinician chooses treatment using your fracture risk, scan results, medical history and preferences. Instructions differ between medicines and formulations. Some tablets have strict rules about taking them with water and staying upright afterwards; follow your own leaflet and prescription. Tell your dentist about treatment and keep up dental checks. Discuss side effects, treatment duration and any planned pause with your prescribing team."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/treatment/"
+      },
+      {
+        "name": "NHS: About alendronic acid",
+        "url": "https://www.nhs.uk/medicines/alendronic-acid/about-alendronic-acid/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/bone-density",
+        "title": "Bone density"
+      }
+    ]
+  },
+  "/glossary/hydroxychloroquine": {
+    "title": "Hydroxychloroquine: meaning and arthritis care | Living With Arthritis",
+    "description": "A prescription disease-modifying anti-rheumatic drug used for rheumatoid arthritis, lupus and some other inflammatory conditions.",
+    "question": "Hydroxychloroquine",
+    "answer": "A prescription disease-modifying anti-rheumatic drug used for rheumatoid arthritis, lupus and some other inflammatory conditions.",
+    "breadcrumb": "Hydroxychloroquine",
+    "bodyHtml": "<p>Hydroxychloroquine is a DMARD, a disease-modifying anti-rheumatic drug. It changes the immune response to help control conditions such as rheumatoid arthritis and lupus. It usually comes as tablets; take the prescribed dose with food or milk and follow your medicine leaflet. Nausea, diarrhoea, headache and rash are possible side effects. Eye problems are uncommon but important: your team may arrange regular eye checks depending on treatment duration and risk. Seek prompt medical advice about new persistent vision changes. Ask your prescriber or pharmacist before combining it with other medicines.</p>",
+    "definedTerm": {
+      "name": "Hydroxychloroquine",
+      "description": "Hydroxychloroquine is a DMARD, a disease-modifying anti-rheumatic drug. It changes the immune response to help control conditions such as rheumatoid arthritis and lupus. It usually comes as tablets; take the prescribed dose with food or milk and follow your medicine leaflet. Nausea, diarrhoea, headache and rash are possible side effects. Eye problems are uncommon but important: your team may arrange regular eye checks depending on treatment duration and risk. Seek prompt medical advice about new persistent vision changes. Ask your prescriber or pharmacist before combining it with other medicines."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Hydroxychloroquine",
+        "url": "https://www.nhs.uk/medicines/hydroxychloroquine/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      }
+    ]
+  },
+  "/glossary/dass-score": {
+    "title": "DASS score (not DAS28): meaning and arthritis care | Living With Arthritis",
+    "description": "DASS measures symptoms of depression, anxiety and stress. It is different from DAS28, a rheumatoid arthritis disease-activity assessment.",
+    "question": "DASS score (not DAS28)",
+    "answer": "DASS measures symptoms of depression, anxiety and stress. It is different from DAS28, a rheumatoid arthritis disease-activity assessment.",
+    "breadcrumb": "DASS score (not DAS28)",
+    "bodyHtml": "<p>The Depression Anxiety Stress Scales (DASS) are questionnaires about emotional symptoms over the past week. The original form has 42 questions; DASS21 is a shorter version. Scores describe symptom severity but do not, on their own, diagnose a mental health condition. They do not measure rheumatoid arthritis inflammation. DAS28 is a different assessment combining a joint examination, blood tests and your view of your health. If a clinic letter mentions a score, ask your healthcare team which assessment was used and what it means for you.</p>",
+    "definedTerm": {
+      "name": "DASS score (not DAS28)",
+      "description": "The Depression Anxiety Stress Scales (DASS) are questionnaires about emotional symptoms over the past week. The original form has 42 questions; DASS21 is a shorter version. Scores describe symptom severity but do not, on their own, diagnose a mental health condition. They do not measure rheumatoid arthritis inflammation. DAS28 is a different assessment combining a joint examination, blood tests and your view of your health. If a clinic letter mentions a score, ask your healthcare team which assessment was used and what it means for you."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "UNSW: Overview of the DASS and its uses",
+        "url": "https://dass.psy.unsw.edu.au/over.htm"
+      },
+      {
+        "name": "NRAS: The DAS28 score",
+        "url": "https://nras.org.uk/resource/the-das28-score/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      }
+    ]
+  },
+  "/glossary/cfs": {
+    "title": "Chronic fatigue syndrome (ME/CFS): meaning and arthritis care | Living With Arthritis",
+    "description": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
+    "question": "Chronic fatigue syndrome (ME/CFS)",
+    "answer": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
+    "breadcrumb": "Chronic fatigue syndrome (ME/CFS)",
+    "bodyHtml": "<p>Myalgic encephalomyelitis, also called chronic fatigue syndrome (ME/CFS), can affect daily activities, sleep, concentration and memory. A key symptom is post-exertional malaise: symptoms get worse after activity and recovery can be prolonged. ME/CFS is not simply feeling tired after a busy day. There is no single diagnostic test; a GP assesses symptoms and checks for other causes. Persistent fatigue with arthritis does not automatically mean ME/CFS. Seek a GP assessment rather than self-diagnosing. Management is individual and can include help with energy management and other symptoms.</p>",
+    "definedTerm": {
+      "name": "Chronic fatigue syndrome (ME/CFS)",
+      "description": "Myalgic encephalomyelitis, also called chronic fatigue syndrome (ME/CFS), can affect daily activities, sleep, concentration and memory. A key symptom is post-exertional malaise: symptoms get worse after activity and recovery can be prolonged. ME/CFS is not simply feeling tired after a busy day. There is no single diagnostic test; a GP assesses symptoms and checks for other causes. Persistent fatigue with arthritis does not automatically mean ME/CFS. Seek a GP assessment rather than self-diagnosing. Management is individual and can include help with energy management and other symptoms."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: ME/CFS overview",
+        "url": "https://www.nhs.uk/conditions/chronic-fatigue-syndrome-cfs/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      }
+    ]
+  },
+  "/glossary/passive-vs-active-movement": {
+    "title": "Passive and active movement: meaning and arthritis care | Living With Arthritis",
+    "description": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
+    "question": "Passive and active movement",
+    "answer": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
+    "breadcrumb": "Passive and active movement",
+    "bodyHtml": "<p>In physiotherapy, active movement means moving a joint using your own muscle power. Passive movement means the joint is moved with outside help, for example using your other hand while the affected muscles relax. The type of movement advised depends on the joint, injury and stage of recovery; one is not always better than the other. Follow the plan from your physiotherapist or hand therapist, especially after surgery. Move slowly and within the limits they give you. Do not force a stretch through sharp or lasting pain.</p>",
+    "definedTerm": {
+      "name": "Passive and active movement",
+      "description": "In physiotherapy, active movement means moving a joint using your own muscle power. Passive movement means the joint is moved with outside help, for example using your other hand while the affected muscles relax. The type of movement advised depends on the joint, injury and stage of recovery; one is not always better than the other. Follow the plan from your physiotherapist or hand therapist, especially after surgery. Move slowly and within the limits they give you. Do not force a stretch through sharp or lasting pain."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "Sherwood Forest Hospitals NHS: Thumb exercises",
+        "url": "https://www.sfh-tr.nhs.uk/media/bbapxq3v/pil202503-05-te-thumb-exercises.pdf"
+      },
+      {
+        "name": "Dorset County Hospital NHS: Wrist exercises",
+        "url": "https://dchft.nhs.uk/leaflets/wrist-exercises/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      }
+    ]
+  },
+  "/glossary/meniscus": {
+    "title": "Meniscus: meaning and arthritis care | Living With Arthritis",
+    "description": "A meniscus is cartilage in the knee that helps protect the joint during movement. A tear can cause pain, swelling or difficulty moving the knee.",
+    "question": "Meniscus",
+    "answer": "A meniscus is cartilage in the knee that helps protect the joint during movement. A tear can cause pain, swelling or difficulty moving the knee.",
+    "breadcrumb": "Meniscus",
+    "bodyHtml": "<p>The meniscus is cartilage between the bones of the knee. It helps protect them as the knee moves. A tear may follow a twisting injury, including a relatively minor twist, and can cause pain, stiffness, swelling or difficulty bending and straightening the leg. These symptoms can have other causes, so clicking alone does not establish a meniscus tear. Treatment depends on the problem and may include physiotherapy; not every tear needs surgery. Get urgent GP or NHS 111 help if you cannot bear weight or straighten the knee, or it becomes hot and swollen.</p>",
+    "definedTerm": {
+      "name": "Meniscus",
+      "description": "The meniscus is cartilage between the bones of the knee. It helps protect them as the knee moves. A tear may follow a twisting injury, including a relatively minor twist, and can cause pain, stiffness, swelling or difficulty bending and straightening the leg. These symptoms can have other causes, so clicking alone does not establish a meniscus tear. Treatment depends on the problem and may include physiotherapy; not every tear needs surgery. Get urgent GP or NHS 111 help if you cannot bear weight or straighten the knee, or it becomes hot and swollen."
+    },
+    "updatedAt": "2026-11-18",
+    "summaryReviewNote": "This definition was checked against the linked sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Meniscus tear",
+        "url": "https://www.nhs.uk/conditions/meniscus-tear/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/cartilage",
+        "title": "Cartilage"
+      }
+    ]
+  },
+  "/glossary/sulfasalazine": {
+    "title": "Sulfasalazine: meaning and arthritis care | Living With Arthritis",
+    "description": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
+    "question": "Sulfasalazine",
+    "answer": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
+    "breadcrumb": "Sulfasalazine",
+    "bodyHtml": "<p>Sulfasalazine reduces inflammation. In rheumatoid arthritis, it may take one to three months before symptoms improve; it is not an immediate pain reliever. Blood, liver and kidney tests are usually needed before treatment and regularly afterwards. Follow the monitoring plan from your prescribing team rather than a fixed schedule found online. Feeling sick and indigestion are common side effects, and urine can turn orange. Take the medicine as prescribed. Speak to your doctor before stopping it, and ask your pharmacist or rheumatology team about side effects or other medicines.</p>",
+    "definedTerm": {
+      "name": "Sulfasalazine",
+      "description": "Sulfasalazine reduces inflammation. In rheumatoid arthritis, it may take one to three months before symptoms improve; it is not an immediate pain reliever. Blood, liver and kidney tests are usually needed before treatment and regularly afterwards. Follow the monitoring plan from your prescribing team rather than a fixed schedule found online. Feeling sick and indigestion are common side effects, and urine can turn orange. Take the medicine as prescribed. Speak to your doctor before stopping it, and ask your pharmacist or rheumatology team about side effects or other medicines."
+    },
+    "updatedAt": "2026-11-17",
+    "summaryReviewNote": "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: About sulfasalazine",
+        "url": "https://www.nhs.uk/medicines/sulfasalazine/about-sulfasalazine/"
+      },
+      {
+        "name": "NHS: Common questions about sulfasalazine",
+        "url": "https://www.nhs.uk/medicines/sulfasalazine/common-questions-about-sulfasalazine/"
+      },
+      {
+        "name": "NHS Specialist Pharmacy Service: Sulfasalazine monitoring",
+        "url": "https://sps.nhs.uk/monitorings/sulfasalazine-monitoring/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      },
+      {
+        "path": "/glossary/dmard",
+        "title": "DMARD"
+      },
+      {
+        "path": "/glossary/flare",
+        "title": "Flare"
+      }
+    ]
+  },
+  "/glossary/raynauds": {
+    "title": "Raynaud's phenomenon: meaning and arthritis care | Living With Arthritis",
+    "description": "Episodes of reduced blood flow, usually in fingers or toes, often triggered by cold or stress and causing colour changes, pain or numbness.",
+    "question": "Raynaud's phenomenon",
+    "answer": "Episodes of reduced blood flow, usually in fingers or toes, often triggered by cold or stress and causing colour changes, pain or numbness.",
+    "breadcrumb": "Raynaud's phenomenon",
+    "bodyHtml": "<p>Raynaud's phenomenon affects circulation, usually in the fingers and toes. Cold or stress can trigger colour changes, pain, numbness or pins and needles. Keeping warm and avoiding sudden temperature changes can help. It can occur on its own or alongside another condition; symptoms alone do not diagnose arthritis or lupus. See a GP if symptoms are severe, worsening, one-sided, affect daily life, start for the first time after age 30, or occur with joint pain, a rash or muscle weakness. Sores or damaged skin on affected fingers or toes need prompt medical assessment.</p>",
+    "definedTerm": {
+      "name": "Raynaud's phenomenon",
+      "description": "Raynaud's phenomenon affects circulation, usually in the fingers and toes. Cold or stress can trigger colour changes, pain, numbness or pins and needles. Keeping warm and avoiding sudden temperature changes can help. It can occur on its own or alongside another condition; symptoms alone do not diagnose arthritis or lupus. See a GP if symptoms are severe, worsening, one-sided, affect daily life, start for the first time after age 30, or occur with joint pain, a rash or muscle weakness. Sores or damaged skin on affected fingers or toes need prompt medical assessment."
+    },
+    "updatedAt": "2026-11-17",
+    "summaryReviewNote": "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Raynaud's",
+        "url": "https://www.nhs.uk/conditions/raynauds/"
+      },
+      {
+        "name": "NHS Tayside: Raynaud's phenomenon referral guidance",
+        "url": "https://www.rightdecisions.scot.nhs.uk/nhs-tayside-refguide/medicine/rheumatology/raynauds-phenomenon/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/glossary",
+        "title": "Arthritis glossary"
+      }
+    ]
+  },
   "/glossary/dmard": {
     "title": "DMARD: meaning and arthritis care | Living With Arthritis",
     "description": "Disease-modifying anti-rheumatic drug — slows autoimmune arthritis damage rather than just easing pain.",
@@ -1125,7 +1702,7 @@
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: meaning and arthritis care | Living With Arthritis",
+    "title": "Corticosteroid: Meaning | Arthritis Glossary",
     "description": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
     "question": "Corticosteroid",
     "answer": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
@@ -1381,7 +1958,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: meaning and arthritis care | Living With Arthritis",
+    "title": "Joint effusion: Meaning | Arthritis Glossary",
     "description": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
     "question": "Joint effusion",
     "answer": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
@@ -1659,7 +2236,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: meaning and arthritis care | Living With Arthritis",
+    "title": "Subchondral bone: Meaning | Arthritis Glossary",
     "description": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
     "question": "Subchondral bone",
     "answer": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",

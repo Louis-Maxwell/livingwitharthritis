@@ -7,6 +7,7 @@ import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 type Post = {
   last_reviewed?: string;
   reviewStatus?: string;
+  editorial_review_note?: string;
   reviewed_by?: string | null;
   reviewer_credentials?: string | null;
   meta_title?: string;
@@ -78,7 +79,7 @@ const cases: Array<{
     cites: [
       "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/",
       "https://www.nice.org.uk/guidance/cg91",
-      "https://www.samaritans.org/",
+      "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
     ],
     links: MH_LINKS,
   },
@@ -98,15 +99,22 @@ const cases: Array<{
 
 describe("GSC Champions 62–64 (5 Oct): sleep + mental health + cold weather", () => {
   for (const c of cases) {
-    it(`${c.name} blog is clinically reviewed by Louis Maxwell with CTR meta, UK cites and customer-job links`, () => {
+    it(`${c.name} blog has explicit review provenance with CTR meta, UK cites and customer-job links`, () => {
       const raw = read(c.slug);
       const json = JSON.parse(raw) as Post;
       // Clinically reviewed by Louis Maxwell (audit, 23 Oct 2026)
       expect(json.reviewStatus).toBeUndefined();
-      expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(json.reviewed_by).toMatch(/Louis Maxwell/);
-      expect(json.reviewer_credentials).toMatch(/PH128483/);
-            expect(json.content).not.toMatch(/Pending clinical review/i);
+      if (c.slug === "cold-weather-arthritis-uk-winter") {
+        expect(json.last_reviewed).toBeUndefined();
+        expect(json.reviewed_by).toBeNull();
+        expect(json.reviewer_credentials).toBeNull();
+        expect(json.editorial_review_note).toBe("Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.");
+      } else {
+        expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        expect(json.reviewed_by).toMatch(/Louis Maxwell/);
+        expect(json.reviewer_credentials).toMatch(/PH128483/);
+      }
+      expect(json.content).not.toMatch(/Pending clinical review/i);
       expect(json.meta_title).toMatch(c.title);
       expect((json.meta_title || "").length).toBeLessThanOrEqual(60);
       expect((json.meta_description || "").length).toBeLessThanOrEqual(155);

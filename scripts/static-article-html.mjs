@@ -1,8 +1,10 @@
+import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIdentity.mjs';
 // Shared helpers for baking unique article HTML into the first response
 // so non-JS crawlers (and Google's first pass) do not see an empty SPA
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
 import { marked } from "marked";
+import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
 import { resolveInternalHref } from "./lib/internal-href.mjs";
 import { keywordRelatedLinks } from "./keyword-related-links.mjs";
 import { conditionTopicLinks } from "./condition-topic-links.mjs";
@@ -164,18 +166,33 @@ export function labelArticleSections(html) {
 }
 
 export function buildStaticArticleInner(data) {
+  data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: neutralIdentityText(data?.bodyHtml) };
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
-  const bodyHtml = labelArticleSections(composeArticleBody(data));
+  let bodyHtml = labelArticleSections(composeArticleBody(data));
+  // The direct answer belongs right after the H1. When the captured body
+  // already holds it as its own paragraph, move it up instead of repeating it.
+  if (data?.answer) {
+    const own = `<p>${data.answer}</p>`;
+    if (bodyHtml.includes(own)) {
+      bodyHtml = bodyHtml.replace(own, "")
+        // Drop a passage section left holding only its heading.
+        .replace(/<section aria-labelledby="passage-[^"]*"><h2 id="[^"]*">[^<]*<\/h2>\s*<\/section>/, "");
+    }
+  }
   const answer = data?.answer && !bodyHtml.includes(data.answer)
-    ? `<aside role="region" aria-label="Quick Answer" class="direct-answer-capsule answer-box"><blockquote data-callout="note"><p><strong>Note</strong></p><p><strong>${escText(data.answer)}</strong></p></blockquote></aside>`
+    ? `<aside role="region" aria-label="Quick Answer" class="direct-answer-capsule answer-box"><blockquote data-callout="note"><p><strong>Note</strong></p>${readableParagraphs(data.answer).map(paragraph => `<p><strong>${escText(paragraph)}</strong></p>`).join("")}</blockquote></aside>`
     : "";
-  const takeawaySource = Array.isArray(data?.article?.key_takeaways) ? data.article.key_takeaways
+  // Blog articles carry key_takeaways; guide/condition head data carries
+  // keyTakeaways (same visible "Key clinical takeaways" box in React).
+  const rawTakeaways = Array.isArray(data?.article?.key_takeaways) ? data.article.key_takeaways
     : Array.isArray(data?.keyTakeaways) ? data.keyTakeaways : [];
-  const takeawayItems = takeawaySource.filter((t) => typeof t === "string" && t.trim());
-  const takeawayHeading = data?.article?.editorial_review_note ? 'Key takeaways' : 'Key clinical takeaways';
+  const takeawayItems = rawTakeaways.filter((t) => typeof t === "string" && t.trim());
+  const takeawayHeading = data?.article
+    ? (data.article.editorial_review_note ? "Key takeaways" : "Key clinical takeaways")
+    : data?.takeawaysHeading || "Key clinical takeaways";
   const takeaways = takeawayItems.length >= 3
-    ? `<section class="key-takeaways" aria-label="${takeawayHeading}"><h2>${takeawayHeading}</h2><ul>${takeawayItems.map((t) => `<li>${escText(t)}</li>`).join("")}</ul></section>`
+    ? `<section class="key-takeaways" aria-labelledby="static-key-takeaways"><h2 id="static-key-takeaways">${escText(takeawayHeading)}</h2><ul>${takeawayItems.map((t) => `<li>${escText(t)}</li>`).join("")}</ul></section>`
     : "";
   const nextStep = data?.article?.slug
     ? recommendedNextStepsHtml(`/blog/${data.article.slug}`, `${data.article.title || ""} ${data.article.keywords || ""}`)
@@ -335,7 +352,7 @@ export function htmlHasFullArticle(html, data) {
 
 export function embedArticleJson(html, article) {
   if (!article?.slug || !article?.content) return html;
-  const payload = JSON.stringify(article).replace(/</g, "\\u003c");
+  const payload = JSON.stringify(neutralBlogIdentity(article)).replace(/</g, "\\u003c");
   const tag = `<script type="application/json" id="static-article-data">${payload}</script>`;
   if (html.includes('id="static-article-data"')) {
     return html.replace(

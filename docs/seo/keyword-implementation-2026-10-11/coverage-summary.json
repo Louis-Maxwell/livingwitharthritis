@@ -11,15 +11,15 @@
     "keywords_for_import.csv": 10000,
     "docs/seo/growth-2026-10-11/keyword-map.csv": 1480
   },
-  "authoredPagesAudited": 650,
+  "authoredPagesAudited": 654,
   "statusCounts": {
-    "phrase_present": 508,
-    "intent_review": 27890,
-    "content_gap": 76205
+    "phrase_present": 505,
+    "intent_review": 28059,
+    "content_gap": 76039
   },
-  "invalidDeclaredTargetKeywords": 11029,
-  "searchAliases": 451,
-  "linkedBlogPages": 476,
+  "invalidDeclaredTargetKeywords": 10584,
+  "searchAliases": 450,
+  "linkedBlogPages": 484,
   "notes": [
     "Stored/generated candidates are not measured organic rankings.",
     "Literal presence and token co-occurrence do not prove intent satisfaction.",

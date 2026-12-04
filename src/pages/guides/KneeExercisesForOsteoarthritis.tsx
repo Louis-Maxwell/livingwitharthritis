@@ -19,6 +19,7 @@ import { CITATIONS_KNEE_EXERCISES } from "@/data/clinical/ukCitations";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
 
@@ -304,13 +305,13 @@ export default function KneeExercisesForOsteoarthritis() {
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Living With Arthritis" />
-        <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-knee-exercises-for-osteoarthritis.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-knee-exercises-for-osteoarthritis.png" />
         <script type="application/ld+json">{JSON.stringify(HOWTO_LD)}</script>
       </Helmet>
       <PageSchema
@@ -363,6 +364,7 @@ export default function KneeExercisesForOsteoarthritis() {
             <p className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-5 text-sm">{kneeEditorialEnhancement.note}</p>
             <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(kneeEditorialEnhancement.html) }} />
           </section>
+          <GeoPageActions path="/guides/knee-exercises-for-osteoarthritis" title="Free knee exercises for osteoarthritis" />
 
           <div className="mt-12 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">

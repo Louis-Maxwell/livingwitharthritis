@@ -19,6 +19,7 @@ import ReadNextCards from "@/components/ReadNextCards";
 import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AnswerBox from "@/components/seo/AnswerBox";
+import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
@@ -32,7 +33,7 @@ const jsonLd = {
   "url": `${BASE}/conditions/psoriatic-arthritis`,
   "inLanguage": "en-GB",
   "datePublished": "2025-06-01",
-  "dateModified": "2025-12-15",
+  "dateModified": "2026-12-02",
   "author": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE },
   "publisher": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE, "logo": { "@type": "ImageObject", "url": `${BASE}/og/landing-share.png` } },
   "about": {
@@ -88,7 +89,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const PsoriaticArthritis = () => (
   <>
     <Helmet>
-      <title>Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)</title>
+      <title>Psoriatic Arthritis: Symptoms & Treatment (UK)</title>
       <meta name="description" content="Psoriasis plus sore, swollen joints? Learn the early signs of psoriatic arthritis, when to see a GP, and NICE-backed treatment and self-care." />
       <meta name="keywords" content="psoriatic arthritis, psoriatic arthritis symptoms, psoriatic arthritis treatment, PsA, psoriasis arthritis, dactylitis, enthesitis, ankylosing spondylitis, biologic therapy, psoriatic arthritis diet, anti-inflammatory diet, autoimmune arthritis, joint inflammation, chronic pain management, what causes arthritis, arthritis medication" />
       <meta property="og:title" content="Psoriatic Arthritis – Symptoms, Causes & Treatment" />
@@ -257,6 +258,13 @@ const PsoriaticArthritis = () => (
           <p>Some individuals report food triggers for skin flares (gluten, nightshades, dairy). Keeping a food diary may help identify personal triggers, though evidence for elimination diets is limited.</p>
         </Section>
 
+        <ArticleFaqSection
+          faqs={faqLd.mainEntity.map((f) => ({
+            question: f.name,
+            answer: f.acceptedAnswer.text,
+          }))}
+        />
+
         {/* Live Blog & Stories — Advice & Guidance */}
         <ConditionBlogStrip
           conditionName="Psoriatic Arthritis"
@@ -291,6 +299,9 @@ const PsoriaticArthritis = () => (
               title: "Flare-ups & support",
               links: [
                 { label: "Managing arthritis flare-ups", to: "/arthritis-flare-ups" },
+                { label: "How arthritis is diagnosed", to: "/guides/arthritis-diagnosis-guide" },
+                { label: "Your first rheumatology appointment", to: "/guides/first-rheumatology-appointment" },
+                { label: "Self-management for arthritis", to: "/guides/self-management-arthritis" },
                 { label: "Help while waiting for rheumatology", to: "/arthritis-waiting-list-help" },
                 { label: "Community & peer support", to: "/community" },
                 { label: "Browse the Advice Hub", to: "/blog-hub" },
@@ -347,9 +358,9 @@ const PsoriaticArthritis = () => (
               },
               {
                 to: "/tools/waiting-time",
-                eyebrow: "Free tool",
-                title: "rheumatology waiting time",
-                description: "PsA needs early specialist input — estimate your local 2026 wait now.",
+                eyebrow: "Referral information",
+                title: "Rheumatology referral information",
+                description: "Check your referral and find out who to contact while you wait.",
                 readTime: "2 min",
                 icon: Timer,
                 tint: "bg-tint-sky",

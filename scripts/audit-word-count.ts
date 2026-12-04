@@ -46,7 +46,6 @@ const ROUTES: Array<{ path: string; file: string }> = [
   { path: "/guides/diet", file: "pages/DietHub.tsx" },
   { path: "/diet/mediterranean-diet-for-arthritis", file: "pages/diet/MediterraneanDietForArthritis.tsx" },
   { path: "/myths/does-cracking-knuckles-cause-arthritis", file: "pages/myths/DoesCrackingKnucklesCauseArthritis.tsx" },
-  { path: "/zakat-appeal", file: "pages/ZakatAppeal.tsx" },
   { path: "/trust", file: "pages/TrustCredibility.tsx" },
   { path: "/community", file: "pages/CommunityHub.tsx" },
   { path: "/privacy", file: "pages/PrivacyPolicy.tsx" },

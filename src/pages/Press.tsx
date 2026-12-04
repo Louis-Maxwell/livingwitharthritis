@@ -97,7 +97,7 @@ export default function Press() {
               Our guides are reviewed by Louis Maxwell, Operations Director and HCPC-registered physiotherapist (PH128483), and cite NHS and NICE guidance. They are educational, not a diagnosis, and do not replace advice from your GP, physiotherapist or rheumatology team.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              From printable exercise routines and flare-up plans to a PIP evidence diary, everything we publish is free to read and share. We are independent of Versus Arthritis (now Arthritis UK).
+              From printable exercise routines and flare-up plans to a PIP evidence diary, everything we publish is free to read and share. We are an independent charity, not part of any other arthritis organisation.
             </p>
           </div>
         </section>

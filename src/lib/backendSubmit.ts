@@ -66,7 +66,9 @@ function mailtoFallback(opts: { formId: string; subject: string; body: string })
 export async function subscribeNewsletter(opts: {
   email: string;
   source?: string;
+  consent?: boolean;
 }): Promise<BackendSubmitResult> {
+  if (opts.consent !== true) return { ok: false, via: "none", message: "Please opt in to the newsletter before sending your email address." };
   const email = sanitizeEmail(opts.email);
   if (!email) {
     return { ok: false, via: "none", message: "Please enter a valid email address." };
@@ -87,6 +89,8 @@ export async function subscribeNewsletter(opts: {
         },
         body: JSON.stringify({
           email,
+          consent: "Explicit opt-in: visitor requested educational emails and campaign updates",
+          consent_version: "2026-11-29",
           _replyto: email,
           _subject: `Newsletter signup (${source})`,
           message: `Please add this address to the newsletter list.\nEmail: ${email}\nSource: ${source}`,
@@ -125,6 +129,8 @@ export async function subscribeNewsletter(opts: {
   });
 }
 
+export const CONTACT_MESSAGE_MAX_LENGTH = 5000;
+
 export async function submitContactInquiry(opts: {
   name: string;
   email: string;
@@ -133,6 +139,12 @@ export async function submitContactInquiry(opts: {
   message: string;
   formId?: string;
 }): Promise<BackendSubmitResult> {
+  if (opts.message.length > CONTACT_MESSAGE_MAX_LENGTH) {
+    return {
+      ok: false, via: "none",
+      message: `Your message is too long. Please keep it to ${CONTACT_MESSAGE_MAX_LENGTH} characters so none of it is lost.`,
+    };
+  }
   const limited = throttled(opts.formId || "contact");
   if (limited) return limited;
 
@@ -141,7 +153,7 @@ export async function submitContactInquiry(opts: {
     email: opts.email.trim().toLowerCase().slice(0, 320),
     phone: opts.phone?.trim() ? opts.phone.trim().slice(0, 40) : null,
     subject: opts.subject.trim().slice(0, 200) || "Website enquiry",
-    message: opts.message.trim().slice(0, 5000),
+    message: opts.message.trim(),
   };
 
   const lines = [

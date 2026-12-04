@@ -1,3 +1,4 @@
+import PriorityTechnicalSchema from "@/components/seo/PriorityTechnicalSchema";
 import { normaliseRouteSchemaEntries } from "@/lib/routeSchema";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
@@ -72,7 +73,7 @@ const MANAGED_META = [
  * Anything else came from the static index.html template and may be pruned.
  */
 function isAppManaged(el: Element): boolean {
-  if (el.hasAttribute("data-rh")) return true;
+  if (el.hasAttribute("data-rh") || el.id === "priority-technical-page") return true;
   return Object.keys(el).some((key) => key.startsWith("__react"));
 }
 
@@ -173,6 +174,8 @@ export default function SeoDefaults() {
   const bingVerify = bingSiteVerification();
 
   return (
+    <>
+    <PriorityTechnicalSchema />
     <Helmet>
       {untranslatedLangPath && <meta name="robots" content="noindex,follow" />}
       {bingVerify && (
@@ -207,5 +210,6 @@ export default function SeoDefaults() {
       ))}
       <html lang={HREFLANG_CODES[currentLang]} />
     </Helmet>
+    </>
   );
-    }
+}

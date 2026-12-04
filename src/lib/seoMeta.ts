@@ -10,25 +10,17 @@
  * violates the limits so authors see the issue in the console.
  */
 
-import { cleanBrand } from './technicalSeo.mjs';
+import { cleanBrand, shortenTitle, truncateOnWord, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX } from './technicalSeo.mjs';
 const SITE_SUFFIX = " | Living With Arthritis";
 const SHORT_SITE_SUFFIX = " | LWA"; // legacy; no longer appended
-const MAX_TITLE = 60;
-const MAX_DESC = 155;
+const MAX_TITLE = SEO_TITLE_MAX;
+const MAX_DESC = SEO_DESCRIPTION_MAX;
 const MIN_DESC = 120;
 
 const isDev =
   typeof import.meta !== "undefined" &&
   // Vite injects import.meta.env.DEV; guard so non-Vite tooling doesn't crash.
   !!(import.meta as unknown as { env?: { DEV?: boolean } }).env?.DEV;
-
-function truncateOnWord(text: string, max: number): string {
-  if (text.length <= max) return text;
-  const slice = text.slice(0, max - 1);
-  const lastSpace = slice.lastIndexOf(" ");
-  const base = lastSpace > max * 0.6 ? slice.slice(0, lastSpace) : slice;
-  return base.replace(/[\s\-–—,;:.]+$/, "") + "…";
-}
 
 export interface EnforceTitleOptions {
   includeSiteName?: boolean;
@@ -46,7 +38,7 @@ export function enforceTitle(
   if (!includeSiteName) {
     if (title.length <= MAX_TITLE) return title;
     if (isDev) warnLength("title", title.length, MAX_TITLE, route, title);
-    return truncateOnWord(title, MAX_TITLE);
+    return shortenTitle(title, MAX_TITLE);
   }
 
   const composed = `${title}${SITE_SUFFIX}`;
@@ -58,7 +50,7 @@ export function enforceTitle(
   // page title to make room for the suffix caused hundreds of programmatic
   // city/condition pages to collapse onto identical titles.
   if (isDev) warnLength("title", composed.length, MAX_TITLE, route, composed);
-  return title.length <= MAX_TITLE ? title : truncateOnWord(title, MAX_TITLE);
+  return title.length <= MAX_TITLE ? title : shortenTitle(title, MAX_TITLE);
 }
 
 /** Returns a description ≤ 155 chars. Warns (dev only) when < 120. */

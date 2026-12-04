@@ -3,7 +3,7 @@
     "title": "Donate to Living With Arthritis | Gift Aid",
     "description": "Give to Living With Arthritis: your donation funds free arthritis exercises, diet guides and UK support. Gift Aid adds 25p for every £1 at no extra cost.",
     "question": "How do I donate to Living With Arthritis?",
-    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK. To give Zakat or Sadaqah, use the Palestine and Gaza rehabilitation appeal.",
+    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK.",
     "breadcrumb": "Donate",
     "about": "Charitable donations",
     "faqs": [
@@ -14,10 +14,6 @@
       {
         "q": "What is your charity number?",
         "a": "Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are independent of Arthritis UK."
-      },
-      {
-        "q": "Should I donate here or through the Zakat appeal?",
-        "a": "Use this page for a general donation that funds our free UK arthritis support. To give Zakat or Sadaqah, use the Palestine & Gaza rehabilitation appeal at https://livingwitharthritis.org.uk/zakat-appeal."
       }
     ]
   },
@@ -55,7 +51,8 @@
     "description": "Clinical sources and evidence used across Living With Arthritis: NICE guidelines, Cochrane reviews, and the bibliography behind our educational guides.",
     "question": "Which sources does Living With Arthritis use?",
     "answer": "This page lists the clinical sources, guidelines and evidence used across Living With Arthritis, including NICE guidance, Cochrane reviews and the bibliography behind the educational guides.",
-    "breadcrumb": "Sources"
+    "breadcrumb": "Sources",
+    "updatedAt": "2026-12-02"
   },
   "/conditions/osteoarthritis": {
     "title": "Osteoarthritis: Symptoms, Treatment & Exercises (UK)",
@@ -88,8 +85,24 @@
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       },
       {
+        "name": "NHS: OA symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "name": "NHS: OA treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
         "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "Arthritis UK: Osteoarthritis",
+        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
       }
     ],
     "condition": {
@@ -149,12 +162,28 @@
     ],
     "sources": [
       {
+        "name": "NICE: Rheumatoid arthritis in adults: management (NG100)",
+        "url": "https://www.nice.org.uk/guidance/ng100"
+      },
+      {
         "name": "NHS: Rheumatoid arthritis",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
       },
       {
-        "name": "NICE NG100: Rheumatoid arthritis in adults",
-        "url": "https://www.nice.org.uk/guidance/ng100"
+        "name": "NHS: Rheumatoid arthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "Arthritis UK: Rheumatoid arthritis information",
+        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NICE CKS: Rheumatoid arthritis",
+        "url": "https://cks.nice.org.uk/topics/rheumatoid-arthritis/"
       }
     ],
     "condition": {
@@ -180,12 +209,12 @@
     ]
   },
   "/conditions/psoriatic-arthritis": {
-    "title": "Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)",
+    "title": "Psoriatic Arthritis: Symptoms & Treatment (UK)",
     "description": "Psoriasis plus sore, swollen joints? Learn the early signs of psoriatic arthritis, when to see a GP, and NICE-backed treatment and self-care.",
     "about": "Psoriatic arthritis",
     "question": "What is psoriatic arthritis?",
     "answer": "Psoriatic arthritis (PsA) is an inflammatory arthritis that affects around 1 in 5 people with psoriasis. It causes joint pain, swelling and stiffness — often in fingers, toes, lower back or knees — plus nail changes and skin plaques. Early diagnosis and DMARDs or biologics prevent joint damage.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Can you have PsA without psoriasis?",
@@ -194,6 +223,18 @@
       {
         "q": "Is psoriatic arthritis worse than rheumatoid arthritis?",
         "a": "Both can cause serious joint damage. PsA has more variable patterns; RA is usually more symmetrical. Outcomes depend on early treatment."
+      },
+      {
+        "q": "What is psoriatic arthritis?",
+        "a": "Psoriatic arthritis (PsA) is a chronic inflammatory condition that affects both the joints and the skin. It occurs in up to 30% of people with psoriasis and causes joint pain, swelling, stiffness, and skin plaques."
+      },
+      {
+        "q": "What are the early signs of psoriatic arthritis?",
+        "a": "Early signs include swollen, painful joints (especially fingers and toes), morning stiffness, nail pitting or separation, heel or sole pain (enthesitis), and 'sausage-like' swelling of entire fingers or toes (dactylitis)."
+      },
+      {
+        "q": "How is psoriatic arthritis treated?",
+        "a": "Treatment involves NSAIDs for mild symptoms, DMARDs (methotrexate) for moderate disease, and biologic therapies (anti-TNF, IL-17, IL-23 inhibitors) for more severe cases. Physiotherapy, exercise, and weight management are also important."
       }
     ],
     "sources": [
@@ -213,7 +254,7 @@
     "about": "Ankylosing spondylitis",
     "question": "What is ankylosing spondylitis?",
     "answer": "Ankylosing spondylitis (AS), or axial spondyloarthritis, is a long-term inflammatory arthritis mainly affecting the spine and sacroiliac joints. It typically starts in the late teens or twenties with gradual lower back pain and morning stiffness that improves with movement. Daily exercise, physio and biologic drugs keep the spine flexible.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Ankylosing spondylitis",
@@ -248,6 +289,10 @@
       {
         "q": "Should I exercise if my back hurts?",
         "a": "Yes — gentle, regular movement is the single most important treatment for AS. Pain that eases with activity is typical. A physiotherapist can build a safe, progressive programme."
+      },
+      {
+        "q": "How is ankylosing spondylitis diagnosed?",
+        "a": "There is no single test. Your GP looks at the pattern of symptoms, then blood tests (including inflammation markers and HLA-B27) and scans. An MRI can show inflammation before an X-ray shows damage. If axSpA is suspected, you are referred to rheumatology."
       }
     ]
   },
@@ -257,7 +302,7 @@
     "about": "Gout",
     "question": "What is gout?",
     "answer": "Gout is a type of inflammatory arthritis caused by high uric acid crystallising inside joints — usually the big toe — triggering sudden severe pain, redness and swelling. UK guidelines recommend urate-lowering therapy (allopurinol) after a second attack to prevent joint damage. Diet and alcohol adjustments help.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Gout",
@@ -296,6 +341,14 @@
       {
         "q": "Is gout the same as arthritis?",
         "a": "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)."
+      },
+      {
+        "q": "Which drinks make gout worse?",
+        "a": "Beer and spirits are the drinks most often linked to attacks, because alcohol raises uric acid and slows its removal. Sugary fizzy drinks also raise uric acid. Water is the safest everyday choice, and staying well hydrated helps your kidneys clear urate."
+      },
+      {
+        "q": "What should I do during a gout attack?",
+        "a": "Rest the joint, apply a wrapped cold pack, and contact your GP promptly — an NSAID, colchicine or a short steroid course may be offered. Keep taking any prescribed urate-lowering medicine unless your clinician tells you to stop."
       }
     ]
   },
@@ -305,7 +358,7 @@
     "about": "Fibromyalgia",
     "question": "What is fibromyalgia?",
     "answer": "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. NICE recommends graded exercise, CBT and paced activity as first-line management.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Fibromyalgia",
@@ -336,6 +389,10 @@
       {
         "q": "Does fibromyalgia get worse over time?",
         "a": "Fibromyalgia is not progressive — it doesn't damage tissue. Symptoms fluctuate, often worsening with stress, poor sleep or overdoing activity, and easing with steady self-management."
+      },
+      {
+        "q": "What should I track before a fibromyalgia appointment?",
+        "a": "Note where the pain is, how well you are sleeping, your energy levels and what makes symptoms better or worse. There is no single test for fibromyalgia, so this pattern helps your GP rule out other causes and make the diagnosis."
       }
     ]
   },
@@ -345,7 +402,7 @@
     "about": "Systemic lupus erythematosus",
     "question": "What is lupus?",
     "answer": "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Lupus",
@@ -376,11 +433,15 @@
       {
         "q": "Can people with lupus have children?",
         "a": "Yes. Pregnancy in lupus needs to be planned with your rheumatology and obstetric team, ideally during a period of stable disease, with medications reviewed in advance."
+      },
+      {
+        "q": "How is lupus diagnosed?",
+        "a": "There is no single test. A GP can start blood and urine tests, including an ANA screen, and refer you to rheumatology. Specialists may add anti-dsDNA, ENA, complement and antiphospholipid antibodies. A positive ANA alone does not mean you have lupus — your symptoms have to match."
       }
     ]
   },
   "/conditions/knee-arthritis": {
-    "title": "Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)",
+    "title": "Knee Arthritis: Symptoms, Exercises & Treatment (UK)",
     "description": "Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP.",
     "about": "Knee osteoarthritis",
     "question": "What is knee arthritis?",
@@ -398,12 +459,28 @@
     ],
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
+        "url": "https://www.nice.org.uk/guidance/ng226"
       },
       {
-        "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: Knee pain",
+        "url": "https://www.nhs.uk/symptoms/knee-pain/"
+      },
+      {
+        "name": "Arthritis UK: Osteoarthritis information",
+        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NICE CKS: Osteoarthritis",
+        "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
       }
     ]
   },
@@ -416,12 +493,28 @@
     "updatedAt": "2026-07-01",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
+        "url": "https://www.nice.org.uk/guidance/ng226"
       },
       {
-        "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "name": "NHS: Hip pain",
+        "url": "https://www.nhs.uk/symptoms/hip-pain/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "Arthritis UK: Osteoarthritis information",
+        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NICE CKS: Osteoarthritis",
+        "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
       }
     ],
     "faqs": [
@@ -457,7 +550,7 @@
     "about": "Hand arthritis",
     "question": "What is hand arthritis?",
     "answer": "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -488,6 +581,14 @@
       {
         "q": "When is hand surgery needed?",
         "a": "Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months."
+      },
+      {
+        "q": "What are the signs of arthritis in hands?",
+        "a": "Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved."
+      },
+      {
+        "q": "Where can I find a step-by-step hand exercise routine?",
+        "a": "Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain."
       }
     ]
   },
@@ -537,7 +638,7 @@
     "about": "Elbow arthritis",
     "question": "What is elbow arthritis?",
     "answer": "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -568,6 +669,10 @@
       {
         "q": "Can elbow arthritis be cured?",
         "a": "Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases."
+      },
+      {
+        "q": "What happens after my GP refers me for elbow arthritis?",
+        "a": "Most people are referred first to physiotherapy or a musculoskeletal (MSK) service for assessment and a graded exercise plan. If inflammatory arthritis is suspected, the referral goes to rheumatology instead. Bring a list of your symptoms, how long they have lasted, and the medicines you take."
       }
     ]
   },
@@ -577,7 +682,7 @@
     "about": "Juvenile idiopathic arthritis",
     "question": "What is juvenile arthritis?",
     "answer": "Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. Early paediatric rheumatology care and DMARDs help most children live active lives.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis in children (NHS)",
@@ -608,6 +713,10 @@
       {
         "q": "Can my child still play sport?",
         "a": "Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff."
+      },
+      {
+        "q": "How is JIA diagnosed?",
+        "a": "Your GP assesses joint problems or an unexplained limp and can refer your child to a paediatric rheumatology team. The team examines the joints, asks about fevers, rashes and tiredness, and arranges tests, follow-up and regular eye screening. Do not wait for symptoms to last a set number of weeks before seeking assessment."
       }
     ]
   },
@@ -617,7 +726,7 @@
     "about": "Reactive arthritis",
     "question": "What is reactive arthritis?",
     "answer": "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Reactive arthritis",
@@ -679,11 +788,11 @@
       },
       {
         "q": "How long does polymyalgia rheumatica last?",
-        "a": "Most people need steroid treatment for 1 to 3 years. Around half of those affected have one or more flares during the taper, but the condition usually goes into long-term remission."
+        "a": "Most people need prednisolone for 12 months to 2 years, with the dose reduced slowly, and some need a low dose for several years. Relapses are common while the dose is being reduced, but they usually respond to restarting or increasing the dose."
       },
       {
         "q": "Is polymyalgia rheumatica an autoimmune disease?",
-        "a": "Yes — PMR is driven by an overactive immune response that inflames the lining of joints and bursae, particularly in the shoulders and hips. It is not contagious and is not caused by anything you have done."
+        "a": "The cause is not fully understood. The NHS says a combination of genetic and environmental factors is thought to be responsible. PMR is an inflammatory condition. It is not contagious and is not caused by anything you have done."
       },
       {
         "q": "What is the link with giant cell arteritis?",
@@ -704,7 +813,7 @@
     "description": "Newly diagnosed with arthritis in the UK? Find first steps, questions for your GP, rheumatology preparation and guides to pain, exercise, diet and benefits.",
     "question": "What should I do after an arthritis diagnosis?",
     "answer": "Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.",
-    "updatedAt": "2026-09-29",
+    "updatedAt": "2026-11-29",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -713,12 +822,20 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100"
       }
     ],
     "faqs": [
       {
-        "q": "Iâve just been diagnosed â what should I do first?",
-        "a": "Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Donât rush major treatment decisions in the first week."
+        "q": "What support is available when you are newly diagnosed with arthritis?",
+        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 9am to 5pm, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650."
+      },
+      {
+        "q": "I’ve just been diagnosed — what should I do first?",
+        "a": "Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Don’t rush major treatment decisions in the first week."
       },
       {
         "q": "Will I become disabled?",
@@ -726,27 +843,27 @@
       },
       {
         "q": "Should I stop exercising?",
-        "a": "No â almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if youâre unsure where to begin."
+        "a": "No — almost the opposite. Appropriate exercise is one of the most effective treatments for arthritis. Start gently (walking, swimming, tai chi), build slowly, and work with a physiotherapist if you’re unsure where to begin."
       },
       {
         "q": "Is arthritis hereditary?",
-        "a": "Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isnât the whole story. Lifestyle, weight, joint injuries and environment all play significant roles."
+        "a": "Genetics influences risk for several types of arthritis (especially rheumatoid and ankylosing spondylitis), but isn’t the whole story. Lifestyle, weight, joint injuries and environment all play significant roles."
       },
       {
         "q": "Can I still work?",
-        "a": "Yes â most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details."
+        "a": "Yes — most people with arthritis continue working. You have legal protection under the Equality Act 2010, including the right to reasonable adjustments. See our work-and-arthritis guide for details."
       },
       {
         "q": "Do I need to change my diet?",
-        "a": "A Mediterranean-style diet has the strongest evidence for arthritis â plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters."
+        "a": "A Mediterranean-style diet has the strongest evidence for arthritis — plenty of vegetables, oily fish, olive oil, nuts and whole grains, with less red meat and processed food. There is no single magic food, but the overall pattern matters."
       },
       {
         "q": "What about supplements?",
-        "a": "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting â several interact with arthritis medications."
+        "a": "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications."
       },
       {
         "q": "When should I call my team between appointments?",
-        "a": "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Donât wait if something feels wrong."
+        "a": "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong."
       },
       {
         "q": "Can I claim any benefits?",
@@ -754,7 +871,7 @@
       },
       {
         "q": "How do I find other people with arthritis?",
-        "a": "Our free Connect Groups are facilitated peer communities â online and in-person, by condition or life stage. Sharing the experience with people who get it makes a real difference to wellbeing and outcomes."
+        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis."
       }
     ]
   },
@@ -783,12 +900,28 @@
     "updatedAt": "2026-07-01",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
+        "url": "https://www.nice.org.uk/guidance/ng226"
       },
       {
-        "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "name": "Arthritis UK: Exercise and arthritis",
+        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
+      },
+      {
+        "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
+        "url": "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report"
+      },
+      {
+        "name": "NHS: Hip pain",
+        "url": "https://www.nhs.uk/symptoms/hip-pain/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
       }
     ]
   },
@@ -796,16 +929,32 @@
     "title": "Knee Exercises for Osteoarthritis | Living With Arthritis",
     "description": "Evidence-based knee exercises for osteoarthritis. Strengthen quadriceps, ease morning stiffness, and protect joints with gentle, physiotherapist-guided moves.",
     "question": "What are the best free knee exercises for osteoarthritis in the UK?",
-    "answer": "The most effective knee osteoarthritis exercises strengthen the quadriceps and hamstrings to offload the joint. NICE guideline NG226 recommends therapeutic exercise as core treatment. Start with straight-leg raises, seated knee extensions, and shallow sit-to-stands. Aim for two to three sets of ten repetitions daily, stopping if sharp pain or sudden swelling occurs.",
+    "answer": "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.",
     "updatedAt": "2026-11-15",
     "sources": [
+      {
+        "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
+        "url": "https://www.nice.org.uk/guidance/ng226"
+      },
+      {
+        "name": "Arthritis UK: Exercise and arthritis",
+        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
+      },
+      {
+        "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
+        "url": "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report"
+      },
       {
         "name": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       },
       {
-        "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "name": "NHS: Osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: Knee pain",
+        "url": "https://www.nhs.uk/symptoms/knee-pain/"
       }
     ],
     "faqs": [
@@ -900,11 +1049,11 @@
     ]
   },
   "/guides/free-arthritis-resources-uk": {
-    "title": "Free Arthritis Resources UK | Living With Arthritis Charity Guides & Tools",
+    "title": "Free Arthritis Resources: Charity Guides and Tools",
     "description": "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed checklists. Independent of Arthritis UK.",
     "question": "What free arthritis resources do UK charities offer?",
-    "answer": "Living With Arthritis (charity 1218461) offers free home exercise routines, diet advice, PIP claim tools and newly diagnosed checklists. Arthritis UK and NRAS also provide free information. Living With Arthritis is independent of Arthritis UK.",
-    "updatedAt": "2026-09-23",
+    "answer": "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK, NRAS and the NHS also offer free information.",
+    "updatedAt": "2026-11-29",
     "sources": [
       {
         "name": "Living With Arthritis — About us",
@@ -917,12 +1066,32 @@
     ],
     "faqs": [
       {
-        "q": "Is Living With Arthritis the same as Arthritis UK?",
-        "a": "No — it is an independent UK charity (1218461), not Arthritis UK (formerly Versus Arthritis)."
+        "q": "Which UK arthritis charities offer free resources?",
+        "a": "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are not part of any other arthritis organisation — use each organisation for what it does best."
       },
       {
-        "q": "Are the exercise and PIP tools free?",
-        "a": "Yes. Guides, home physio routines, the PIP evidence diary and flare plan are free to use."
+        "q": "How do the main free UK arthritis support services differ?",
+        "a": "Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares, and runs a helpline (07760 512 084, Monday to Friday, 9am to 5pm). Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site."
+      },
+      {
+        "q": "Are Living With Arthritis resources really free?",
+        "a": "Yes. Every guide, exercise routine and printable tool on this site is free to use. We are funded by donations and healthcare partnerships; clinical content stays editorially independent."
+      },
+      {
+        "q": "Do I need to sign up or create an account?",
+        "a": "No. You can read every guide and use every tool without signing up or giving any personal details."
+      },
+      {
+        "q": "Can I print the tools?",
+        "a": "Yes. The PIP evidence diary, flare action plan and symptom and flare tracker are designed to print, so you can fill them in by hand and take them to appointments. The clinic pack is a printable one-page sheet of links to our guides."
+      },
+      {
+        "q": "Who can I talk to for free about arthritis?",
+        "a": "Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK's free helpline is 0800 5200 520 and NRAS is on 0800 298 7650 for rheumatoid arthritis. Our guide to UK arthritis helplines compares these and other services, including Carers UK, Citizens Advice and Age UK."
+      },
+      {
+        "q": "Are you the same as Arthritis UK (formerly Versus Arthritis)?",
+        "a": "No. Living With Arthritis is an independent UK charity (1218461). We are not Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation."
       }
     ]
   },
@@ -930,16 +1099,32 @@
     "title": "Can Exercise Make Osteoarthritis Worse? | UK Guide",
     "description": "Worried exercise will damage arthritic joints? What normal soreness looks like, warning signs of overdoing it, and how to progress safely.",
     "question": "Can exercise make osteoarthritis worse?",
-    "answer": "No — done correctly, exercise reduces OA pain and slows progression. Some soreness during and up to 2 hours after exercise is normal. Sharp, sudden or persistent pain lasting more than 24 hours means you've done too much; scale back but don't stop.",
+    "answer": "Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.",
     "updatedAt": "2026-07-01",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
+        "url": "https://www.nice.org.uk/guidance/ng226"
       },
       {
-        "name": "NICE NG226: Osteoarthritis in over 16s",
-        "url": "https://www.nice.org.uk/guidance/ng226"
+        "name": "Arthritis UK: Exercise and arthritis",
+        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
+      },
+      {
+        "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
+        "url": "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: Exercise",
+        "url": "https://www.nhs.uk/live-well/exercise/"
       }
     ]
   },
@@ -983,7 +1168,7 @@
     "description": "How to improve bone density in the UK: weight-bearing exercise, resistance training, calcium and vitamin D, FRAX scores and treatment.",
     "question": "How do I improve bone density?",
     "answer": "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -992,6 +1177,52 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between osteoporosis and osteoarthritis?",
+        "a": "Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments."
+      },
+      {
+        "q": "Can I have both at the same time?",
+        "a": "Yes — and many post-menopausal women do. Hormonal change, reduced activity from joint pain, and shared risk factors mean dual diagnosis is common."
+      },
+      {
+        "q": "How much calcium do I need?",
+        "a": "UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans."
+      },
+      {
+        "q": "Is weight-bearing exercise safe with arthritis?",
+        "a": "Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints."
+      },
+      {
+        "q": "When should I get a bone density scan?",
+        "a": "NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65."
+      },
+      {
+        "q": "Do I need bone medication?",
+        "a": "Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX."
+      },
+      {
+        "q": "What are the symptoms of osteoporosis?",
+        "a": "Osteoporosis is often called a \"silent\" condition because it typically has no symptoms until a fracture occurs — most commonly in the wrist, hip or spine. Loss of height over time, a stooped posture, or back pain from a spinal compression fracture can be later warning signs."
+      },
+      {
+        "q": "What are the main risk factors for osteoporosis?",
+        "a": "Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently."
+      },
+      {
+        "q": "How does osteoporosis connect to falls and frailty?",
+        "a": "Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below."
+      },
+      {
+        "q": "Can osteoporosis be reversed?",
+        "a": "Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results."
+      },
+      {
+        "q": "Do steroid medicines affect my bones?",
+        "a": "Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment."
       }
     ]
   },
@@ -1019,7 +1250,7 @@
     "description": "Managing frailty alongside arthritis: strength training, protein-rich diet, medication review, sensory checks and GP frailty assessment.",
     "question": "How is frailty managed with arthritis?",
     "answer": "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1036,7 +1267,7 @@
     "description": "Keep muscles and joints healthy for life: weekly activity targets, strength sessions, sleep, Mediterranean diet and weight guidance.",
     "question": "How do I keep my muscles and joints healthy?",
     "answer": "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -1046,6 +1277,48 @@
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
       }
+    ],
+    "faqs": [
+      {
+        "q": "Can arthritis be prevented?",
+        "a": "You cannot fully prevent age-related joint changes, but you can significantly delay onset and reduce severity by managing weight, building strength, treating injuries early, and addressing posture and load."
+      },
+      {
+        "q": "What are the earliest signs of arthritis?",
+        "a": "Morning stiffness lasting under 30 minutes, joint clicking with mild discomfort, brief swelling after activity, and reduced range of motion — often dismissed as \"just getting older\"."
+      },
+      {
+        "q": "Does running cause arthritis?",
+        "a": "Recreational running does not increase osteoarthritis risk and may protect joints. High-volume competitive running, repeated injury and poor recovery do raise risk."
+      },
+      {
+        "q": "When should I see a physio?",
+        "a": "Any joint pain lasting more than 2 weeks, swelling that does not settle, or a fall or twist that changes how you move warrants a physiotherapy assessment — sooner is better."
+      },
+      {
+        "q": "Does posture really matter?",
+        "a": "Posture matters less than variety and strength. Static positions held for hours load tissues unevenly. Move often, build strength in mid-range, and avoid prolonged extremes."
+      },
+      {
+        "q": "What supplements help prevent arthritis?",
+        "a": "Vitamin D, omega-3 and a Mediterranean-style diet have the best preventative evidence. Glucosamine and chondroitin have mixed evidence and are unlikely to prevent disease."
+      },
+      {
+        "q": "Is prevention still worth it later in life?",
+        "a": "Yes. While the biggest gains come from acting in your 40s and 50s, strength training, weight-bearing activity and mineral intake continue to protect joints, bones and muscle at any age — including your 70s and 80s."
+      },
+      {
+        "q": "What is the difference between prevention and management?",
+        "a": "Prevention aims to delay or reduce the severity of MSK conditions before they develop or worsen. Management addresses a condition that already exists. The two overlap heavily — most preventative strategies (strength, movement, weight, diet) also form the backbone of good management."
+      },
+      {
+        "q": "How does preventative MSK health connect to frailty in later life?",
+        "a": "The strength, balance and bone-density work that prevents arthritis progression in your 40s and 50s is the same foundation that prevents frailty, falls and muscle loss in your 70s and beyond. Preventative MSK health is really a life-course strategy, not a one-off fix."
+      },
+      {
+        "q": "I have just been diagnosed with arthritis. Is it too late for prevention?",
+        "a": "No. Prevention and management overlap heavily: the strength training, weight management, movement variety and diet principles that delay arthritis also slow its progression once it has started, and they continue to protect your bones, muscles and balance at any age. A new diagnosis is a good reason to start, not a reason to stop."
+      }
     ]
   },
   "/guides/musculoskeletal-health": {
@@ -1053,7 +1326,7 @@
     "description": "Understand musculoskeletal health: back and neck pain, common symptoms, workplace ergonomics, UK healthcare pathways and rehabilitation options.",
     "question": "What is musculoskeletal health?",
     "answer": "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",
-    "updatedAt": "2026-07-01",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
         "name": "NHS: Arthritis overview",
@@ -4364,7 +4637,7 @@
     ]
   },
   "/guides/dog-arthritis-supplements-vs-prescription": {
-    "title": "Joint Supplements vs Prescription Meds for Dogs with Arthritis",
+    "title": "Dog Arthritis: Joint Supplements vs Prescription Medicines",
     "description": "For UK dogs with arthritis, veterinary evidence supports starting with a comprehensive plan: weight management, joint-friendly exercise, and a quality supple...",
     "breadcrumb": "Joint Supplements vs Prescription Meds for Dogs with Arthritis",
     "question": "Should I give my dog joint supplements or vet-prescribed medication?",
@@ -4405,15 +4678,15 @@
     "breadcrumb": "DMARD",
     "question": "What is dmard?",
     "answer": "DMARD: DMARDs are drugs that slow the underlying disease process in inflammatory arthritis (RA, PsA, JIA). Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Starting a DMARD within 3 months of RA symptoms significantly reduces long-term joint damage. All require regular blood monitoring.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
       }
     ]
   },
@@ -4441,20 +4714,20 @@
     "breadcrumb": "NSAID",
     "question": "What is nsaid?",
     "answer": "NSAID: NSAIDs reduce pain and inflammation but carry stomach, kidney and heart risk with sustained use. NICE recommends topical NSAIDs first for hand/knee OA. Take with food; check with pharmacist if over 65, taking blood thinners, or with kidney/heart conditions.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: NSAIDs",
+        "url": "https://www.nhs.uk/conditions/nsaids/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Ibuprofen for adults",
+        "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
       }
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: Meaning & Explanation | Arthritis Glossary",
+    "title": "Corticosteroid: Meaning | Arthritis Glossary",
     "description": "Anti-inflammatory drug given as tablet, injection or infusion. Corticosteroid: Corticosteroids (prednisolone, methylprednisolone, hydrocortisone) rapidly...",
     "breadcrumb": "Corticosteroid",
     "question": "What is corticosteroid?",
@@ -4598,7 +4871,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: Meaning & Explanation | Arthritis Glossary",
+    "title": "Joint effusion: Meaning | Arthritis Glossary",
     "description": "Fluid build-up inside a joint causing swelling. Joint effusion: A joint effusion is abnormal accumulation of fluid inside the joint capsule, causing...",
     "breadcrumb": "Joint effusion",
     "question": "What is joint effusion?",
@@ -4729,15 +5002,15 @@
     "breadcrumb": "Morning stiffness",
     "question": "What is morning stiffness?",
     "answer": "Morning stiffness: Morning stiffness lasting under 30 minutes is typical of osteoarthritis. Stiffness over an hour, especially symmetrical, points to inflammatory arthritis like RA and needs urgent GP review. Duration is a key diagnostic clue.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "sources": [
       {
-        "name": "NHS: Arthritis overview",
-        "url": "https://www.nhs.uk/conditions/arthritis/"
+        "name": "NHS: Rheumatoid arthritis — symptoms",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
       },
       {
-        "name": "NICE guidance",
-        "url": "https://www.nice.org.uk/guidance"
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       }
     ]
   },
@@ -4760,7 +5033,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: Meaning & Explanation | Arthritis Glossary",
+    "title": "Subchondral bone: Meaning | Arthritis Glossary",
     "description": "The bone just underneath the joint cartilage. Subchondral bone: Subchondral bone lies immediately beneath the joint cartilage.",
     "breadcrumb": "Subchondral bone",
     "question": "What is subchondral bone?",
@@ -6392,7 +6665,7 @@
     "breadcrumb": "Arthritis in Dogs: Signs, Treatment & Daily Care",
     "question": "Which dog breeds get arthritis most?",
     "answer": "Around 80% of dogs over 8 show signs of arthritis. Learn the early warning signs, what your vet can offer (from supplements to Librela), and simple home changes that make a big difference. Dogs hide pain well. Look for: slowing on walks, hesitating at stairs or the car boot, stiffness after rest that eases with movement, licking one joint, reluctance to jump on the sofa, and irritability when touched. Limping is a late sign — by the time a dog visibly limps, arthritis is usually well established.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "Which dog breeds get arthritis most?",
@@ -6405,6 +6678,10 @@
       {
         "q": "Is Librela worth it?",
         "a": "Many UK owners report significant improvement. It's a monthly vet-administered injection (roughly £50-80/month). Discuss with your vet whether your dog is a good candidate — response varies."
+      },
+      {
+        "q": "When should I take my arthritic dog to the vet?",
+        "a": "Book a routine appointment for gradual stiffness, slowing down or jumping less. Seek same-day attention if your dog suddenly cannot bear weight on a leg, a joint is hot and swollen, they cry out when touched or moved, or they stop eating — sudden severe signs can mean fracture, ligament rupture or joint infection."
       }
     ],
     "sources": [
@@ -6451,7 +6728,7 @@
     ]
   },
   "/pets/arthritis-in-horses": {
-    "title": "Arthritis in Horses: Managing Joints for a Longer Ridden Life | Living With Arthritis",
+    "title": "Arthritis in Horses: Managing Joints for Longer Riding",
     "description": "Degenerative joint disease is the leading cause of early retirement in UK horses. Early management — footcare, surfaces, warm-up and vet support — keeps hors...",
     "breadcrumb": "Arthritis in Horses: Managing Joints for a Longer Ridden Life",
     "question": "Can an arthritic horse still be ridden?",
@@ -6567,7 +6844,7 @@
     ]
   },
   "/pets/home-adaptations-for-arthritic-pets": {
-    "title": "Home Adaptations for Arthritic Pets: 15 Cheap Changes That Work | Living With Arthritis",
+    "title": "Home Adaptations for Arthritic Pets: 15 Cheap Changes",
     "description": "Ramps, rugs, raised bowls and warm beds — small changes around the home dramatically reduce daily joint strain for arthritic dogs and cats.",
     "breadcrumb": "Home Adaptations for Arthritic Pets: 15 Cheap Changes That Work",
     "question": "What single change helps most?",
@@ -6627,7 +6904,7 @@
     "description": "Free UK guides to arthritis in dogs, cats, horses, llamas and alpacas — signs, vet treatments, weight, exercise and home adaptations.",
     "question": "Can pets get arthritis?",
     "answer": "Yes — arthritis is extremely common in pets. Around 80% of dogs over 8 and up to 90% of cats over 12 show arthritic changes, and it's the leading cause of early retirement in UK horses. Living With Arthritis's pet hub covers signs, veterinary treatments (including Librela for dogs and Solensia for cats), weight management, joint-friendly exercise and home adaptations for dogs, cats, horses, llamas and alpacas. One rule above all: never give pets human painkillers — paracetamol and ibuprofen are toxic to dogs and cats.",
-    "updatedAt": "2026-07-04",
+    "updatedAt": "2026-12-02",
     "faqs": [
       {
         "q": "What pets get arthritis?",
@@ -6810,7 +7087,7 @@
     }
   },
   "/guides/exercise": {
-    "title": "Arthritis Exercises at Home: Free Knee, Hip & Hand Routines",
+    "title": "Arthritis Exercises at Home: Knee, Hip & Hand Routines",
     "description": "Free physio-written arthritis exercises at home: knee, hip, hand and chair routines with safe progression tips and clear advice on when to stop.",
     "question": "What exercise is best for arthritis?",
     "answer": "Exercise is first-line care for osteoarthritis in the UK. Combine low-impact aerobic activity (walking, cycling, swimming), strengthening work for the muscles around the affected joint, and flexibility or balance work. Build up gradually; some discomfort that settles within 24 hours is expected and does not mean harm.",
@@ -6821,9 +7098,9 @@
     "title": "Can You Claim PIP for Arthritis? | Living With Arthritis",
     "description": "Yes, you can claim PIP with arthritis, working or not. Points, 2026/27 rates, the PIP2 form, the assessment and how to challenge a decision.",
     "question": "Can you claim PIP for arthritis?",
-    "answer": "Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.",
+    "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     "breadcrumb": "Benefits and PIP guide",
-    "bodyHtml": "<p class=\"checked-note\"><strong>Last checked: 11 November 2026</strong> against <a href=\"https://www.gov.uk/pip\" rel=\"noopener\">GOV.UK: Personal Independence Payment</a>, <a href=\"https://www.gov.uk/pip/how-to-claim\" rel=\"noopener\">GOV.UK: How to claim PIP</a>, the <a href=\"https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process\" rel=\"noopener\">DWP PIP assessment guide</a> and the DWP <a href=\"https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027\" rel=\"noopener\">benefit and pension rates 2026 to 2027</a>. Benefit rules can change, so always check the official pages before you claim.</p>\n\n<p><strong>Before you apply:</strong> if you are still deciding whether arthritis may qualify, read <a href=\"/blog/pip-for-arthritis-uk\">Can you get PIP for arthritis?</a> That page is about eligibility, including rates checked against GOV.UK. This page is the claim itself. Use the <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form.</p>\n\n<p>Arthritis can make ordinary tasks harder, slower or more painful: getting dressed, cooking a meal, washing, managing tablets or walking to the shops. Personal Independence Payment (PIP) exists to help with the extra costs that come with this. Many people with arthritis are eligible but never claim, or are turned down because their form did not show the real impact. This guide covers the whole process, from checking whether you qualify to challenging a decision, so you know what to expect at each stage.</p>\n\n<h2 id=\"what-pip-is\">What is PIP, and what is it not?</h2>\n<ul>\n<li><strong>It is for extra living costs</strong> if you have a long-term physical or mental health condition or disability and find everyday tasks or getting around difficult.</li>\n<li><strong>It is not means-tested.</strong> GOV.UK states that the amount you get is not affected by your income or savings.</li>\n<li><strong>You can claim while working.</strong> PIP is not an out-of-work benefit.</li>\n<li><strong>It is tax free</strong> and usually paid every 4 weeks.</li>\n<li><strong>It is based on how your condition affects you,</strong> not on your diagnosis.</li>\n</ul>\n<p>PIP has two parts. You can get one or both:</p>\n<ul>\n<li>a <strong>daily living part</strong>, if you need help with everyday tasks</li>\n<li>a <strong>mobility part</strong>, if you need help getting around</li>\n</ul>\n\n<h2 id=\"rates\">How much is PIP in 2026/27?</h2>\n<table>\n<thead><tr><th>Part</th><th>Standard (lower) weekly rate</th><th>Enhanced (higher) weekly rate</th></tr></thead>\n<tbody>\n<tr><td>Daily living</td><td>£76.70</td><td>£114.60</td></tr>\n<tr><td>Mobility</td><td>£30.30</td><td>£80.00</td></tr>\n</tbody>\n</table>\n<p>Source: <a href=\"https://www.gov.uk/pip\" rel=\"noopener\">GOV.UK PIP guide</a> and the DWP rates publication for 2026 to 2027, checked on 11 November 2026. Adult Disability Payment in Scotland is paid at the same rates for 2026/27, according to <a href=\"https://www.mygov.scot/adult-disability-payment\" rel=\"noopener\">mygov.scot</a>.</p>\n\n<h2 id=\"eligibility\">Who can claim PIP?</h2>\n<p>According to GOV.UK, you can get PIP if all of the following apply:</p>\n<ul>\n<li>you are 16 or over</li>\n<li>you have a long-term physical or mental health condition or disability</li>\n<li>you have difficulty doing certain everyday tasks or getting around</li>\n<li>you expect the difficulties to last for at least 12 months from when they started</li>\n</ul>\n<p>You usually also need to be under State Pension age to make a new claim. If you are over State Pension age, you usually claim Attendance Allowance instead, unless you got PIP or Adult Disability Payment in the last 12 months. There are also residence rules: you usually need to have lived in England, Scotland or Wales for at least 2 of the last 3 years and be living in England or Wales when you apply.</p>\n<p>The difficulty must happen <strong>most of the time</strong>. GOV.UK explains this means you expect to have difficulty on more than half of the days over a 12-month period. For arthritis with flares, this is the most important rule to understand, and it is explained below.</p>\n\n<h2 id=\"nations\">England, Wales, Scotland and Northern Ireland</h2>\n<table>\n<thead><tr><th>Where you live</th><th>Benefit</th><th>Run by</th><th>Key differences</th></tr></thead>\n<tbody>\n<tr><td>England and Wales</td><td>PIP</td><td>Department for Work and Pensions (DWP)</td><td>The process described in this guide</td></tr>\n<tr><td>Scotland</td><td>Adult Disability Payment (ADP)</td><td>Social Security Scotland</td><td>Separate application (online, phone or paper); its own process for consultations and challenging decisions. Same 2026/27 rates as PIP</td></tr>\n<tr><td>Northern Ireland</td><td>PIP</td><td>Department for Communities</td><td>Separate phone lines and processes; see nidirect</td></tr>\n</tbody>\n</table>\n<p>If you move between Scotland and England or Wales, GOV.UK says you must tell the relevant agency and make a new claim for the other benefit. For example, if you move from England or Wales to Scotland, your PIP stops 13 weeks after you move, so apply for ADP as soon as possible.</p>\n\n<h2 id=\"points\">How does the PIP points system work?</h2>\n<p>PIP is assessed against 12 activities: 10 daily living activities and 2 mobility activities. Each activity has a list of statements (called descriptors) worth different points. The PIP regulations set the thresholds, and the DWP assessment guide confirms them: 8 points for the standard rate and 12 points for the enhanced rate of each part.</p>\n<ul>\n<li><strong>8 to 11 points</strong> in the daily living activities = standard rate of the daily living part</li>\n<li><strong>12 points or more</strong> in the daily living activities = enhanced rate</li>\n<li>The same thresholds (8 and 12) apply separately to the mobility activities</li>\n</ul>\n<table>\n<thead><tr><th>Daily living activities</th><th>Mobility activities</th></tr></thead>\n<tbody>\n<tr><td>Preparing food; eating and drinking; managing medicines or treatments; washing and bathing; using the toilet; dressing and undressing; communicating; reading; mixing with other people; making budgeting decisions</td><td>Planning and following a journey; moving around</td></tr>\n</tbody>\n</table>\n\n<h3 id=\"reliably\">The \"reliably\" test</h3>\n<p>This is where many arthritis claims are won or lost. The DWP assessment guide says you should only be treated as able to do an activity if you can do it <strong>reliably</strong>, which means:</p>\n<ul>\n<li><strong>safely</strong>, in a way that is unlikely to cause harm to you or anyone else</li>\n<li><strong>to an acceptable standard</strong></li>\n<li><strong>repeatedly</strong>, as often as is reasonably needed</li>\n<li><strong>in a reasonable time</strong>, which means no more than twice as long as someone without your condition would normally take</li>\n</ul>\n<p>So if you can get dressed, but it takes you 40 minutes and leaves you exhausted and in pain, or you can walk 50 metres once but not again that day, you should explain that.</p>\n\n<h3 id=\"fluctuating\">Flares and fluctuating arthritis</h3>\n<p>The regulations look at which descriptor applies on <strong>more than 50% of days</strong> over the relevant period. If different descriptors apply on different days and none reaches 50% on its own, but scoring descriptors together cover more than half the days, the descriptor that applies for the highest proportion of days is used. In practice, describe what a typical week and month look like: how many bad days, what you can and cannot do on them, and how long flares last. A diary is the best way to show this; use our <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a>.</p>\n\n<h3 id=\"medicines-aids\">Painkillers, aids and timing</h3>\n<p>The assessment guide also says assessors should consider whether you can do an activity when you need to. If painkillers let you get washed and dressed soon after waking, you may not score; if you have to wait a couple of hours for them to work, a scoring descriptor may apply. Using aids such as a perching stool, long-handled sponge, grab rails or a walking stick can score points if you need them to complete an activity reliably.</p>\n\n<h2 id=\"arthritis-examples\">How can arthritis affect each PIP activity?</h2>\n<p>PIP scores 12 activities. This table lists each one, as named in the DWP assessment guide, with examples of what people with arthritis often need to describe. Only include what is true for you.</p>\n<table>\n<caption>The 12 PIP activities and how arthritis can affect them</caption>\n<thead><tr><th scope=\"col\">PIP activity</th><th scope=\"col\">Part</th><th scope=\"col\">How arthritis can affect it: what to describe</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1. Preparing food</th><td>Daily living</td><td>Gripping and lifting pans, chopping, opening jars and packets, standing at the cooker; needing a perching stool or relying on a microwave.</td></tr>\n<tr><th scope=\"row\">2. Taking nutrition (eating and drinking)</th><td>Daily living</td><td>Cutting up food or lifting a cup with painful, stiff hands; needing adapted cutlery.</td></tr>\n<tr><th scope=\"row\">3. Managing therapy or monitoring a health condition</th><td>Daily living</td><td>Help with injections such as methotrexate or biologics, opening blister packs, applying creams or doing prescribed exercises.</td></tr>\n<tr><th scope=\"row\">4. Washing and bathing</th><td>Daily living</td><td>Getting in and out of the bath or shower, reaching feet, back and hair; needing a shower seat, bath board or someone nearby.</td></tr>\n<tr><th scope=\"row\">5. Managing toilet needs or incontinence</th><td>Daily living</td><td>Getting on and off the toilet and wiping; needing a raised seat, frame or rails.</td></tr>\n<tr><th scope=\"row\">6. Dressing and undressing</th><td>Daily living</td><td>Buttons, zips, socks, shoes and bras; how long it takes, and whether you need aids or another person's help.</td></tr>\n<tr><th scope=\"row\">7. Communicating verbally</th><td>Daily living</td><td>Arthritis does not usually affect this directly. Mention it if another condition affects speaking, hearing or understanding.</td></tr>\n<tr><th scope=\"row\">8. Reading and understanding signs, symbols and words</th><td>Daily living</td><td>Arthritis does not usually affect this directly. Mention eye conditions linked to inflammatory arthritis, such as uveitis, if they affect reading.</td></tr>\n<tr><th scope=\"row\">9. Engaging with other people face to face</th><td>Daily living</td><td>Scored for mental health or cognitive difficulties. Mention it if pain-related anxiety or depression means you need support to be with people.</td></tr>\n<tr><th scope=\"row\">10. Making budgeting decisions</th><td>Daily living</td><td>Scored for cognitive or mental health difficulties, not physical ones. Mention it only if this applies to you.</td></tr>\n<tr><th scope=\"row\">11. Planning and following journeys</th><td>Mobility</td><td>Scored for mental health, cognitive or sensory difficulties, such as overwhelming anxiety about going out. Physical walking problems belong under moving around.</td></tr>\n<tr><th scope=\"row\">12. Moving around</th><td>Mobility</td><td>How far you can walk reliably and repeatedly, at what pace, with what aid, and how you feel afterwards. More than 200 metres scores 0; 50 to 200 metres scores 4; 20 to 50 metres scores 8 unaided or 10 with an aid; 20 metres or less scores 12.</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"claim\">How do I claim PIP for arthritis, step by step?</h2>\n<ol class=\"pip-howto\">\n<li id=\"step-1\"><strong>1. Check you can claim.</strong> You must be 16 or over, usually under State Pension age for a new claim, and have difficulty with everyday tasks or getting around that you expect to last at least 12 months from when it started. In Scotland, apply for Adult Disability Payment instead.</li>\n<li id=\"step-2\"><strong>2. Call the PIP new claims line.</strong> In England and Wales, call the DWP PIP new claims line on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm, or write to Freepost DWP PIP 1. Have your National Insurance number, bank details and your GP or health worker's details ready. In some areas you can apply fully online.</li>\n<li id=\"step-3\"><strong>3. Fill in the PIP2 \"How your disability affects you\" form.</strong> DWP emails you a link if you applied by phone, or posts the form, usually within 2 weeks. Return it within 1 month, or contact the PIP enquiry line if you need more time. For each activity, say whether you can do it safely, to an acceptable standard, repeatedly and in a reasonable time, on typical and flare days.</li>\n<li id=\"step-4\"><strong>4. Send supporting evidence.</strong> Include what you already have, such as prescription lists, care plans, clinic letters, physiotherapy or occupational therapy reports, and a symptom diary. Do not miss the form deadline while waiting for new evidence.</li>\n<li id=\"step-5\"><strong>5. Go to the assessment if you are invited.</strong> If DWP needs more information, a health professional assesses you at a centre, at home, by phone or by video call. It usually takes about 1 hour, the audio is recorded and you can bring someone with you.</li>\n<li id=\"step-6\"><strong>6. Read your decision letter.</strong> Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate of that part. The letter gives your award, first payment date and when it will be reviewed. A first award lasts between 9 months and 10 years.</li>\n<li id=\"step-7\"><strong>7. Ask for mandatory reconsideration if you disagree.</strong> Ask DWP to look at the decision again, usually within 1 month of the date on your decision letter. It is free. Explain which activities you think were scored wrongly and send any new evidence.</li>\n<li id=\"step-8\"><strong>8. Appeal to a tribunal.</strong> If you still disagree, appeal to the Social Security and Child Support Tribunal within 1 month of the date of your mandatory reconsideration notice. It is free and independent of DWP.</li>\n</ol>\n<p>You can ask for someone to join your call or to call on your behalf (you need to be with them). You may also be able to get a home visit from a DWP officer to help with your claim; ask when you call.</p>\n\n<h2 id=\"form\">Filling in the form: practical tips</h2>\n<ul>\n<li>Answer every question that applies to you, even if it seems obvious.</li>\n<li>Describe a typical week, including bad days and how often they happen. Avoid describing only your best or worst day.</li>\n<li>For each task, say whether you can do it safely, to an acceptable standard, repeatedly and in a reasonable time, and what happens if you try.</li>\n<li>Mention pain, stiffness, fatigue, dropping things and falls.</li>\n<li>List aids and adaptations you use or need, and help you get from other people (or need, even if you do not get it).</li>\n<li>Give real examples: \"On 4 or 5 days a week I cannot do up buttons or a bra; my partner helps me. Getting dressed takes me about 30 minutes and I have to sit down to rest.\"</li>\n</ul>\n\n<h2 id=\"evidence\">What evidence helps a PIP claim?</h2>\n<ul>\n<li>Clinic letters from rheumatology, orthopaedics or pain services that describe your condition, treatment and its effects</li>\n<li>Reports from a physiotherapist or occupational therapist describing function, aids and limits</li>\n<li>Your prescription list, including injections and side effects</li>\n<li>A statement from a carer, family member or friend who sees how you manage</li>\n<li>A symptom and activity diary covering at least a couple of weeks</li>\n</ul>\n<p>You do not need to pay for new medical reports. Send what you have and explain the gaps in your own words.</p>\n\n<h2 id=\"assessment\">What happens at the PIP assessment?</h2>\n<p>GOV.UK says you might be invited to an assessment with a health professional if more information is needed. It can take place at an assessment centre, at your home, over the phone or by video call, and usually takes about 1 hour. You can have someone with you, such as a friend or support worker. The audio is recorded; if you do not want it recorded, contact the assessment provider using the details in your invitation letter. They may ask you to do some simple movements. Only do what you can do safely and without causing more pain, and say if something would hurt or you could not repeat it.</p>\n\n<h2 id=\"decision\">The decision and reviews</h2>\n<p>You will get a letter saying whether you will get PIP, the date of your first payment and when your claim will be reviewed. GOV.UK says a first award is between 9 months and 10 years, depending on whether your needs are likely to change. You keep getting PIP while a review is being carried out. Tell the PIP enquiry line straight away if your needs change, you go into hospital or a care home, or you plan to go abroad for more than 4 weeks.</p>\n\n<h2 id=\"challenge\">What can I do if I disagree with the PIP decision?</h2>\n<ol>\n<li><strong>Mandatory reconsideration.</strong> Ask DWP to look at the decision again, usually within one month of the date on your decision letter. It is free.</li>\n<li><strong>Appeal to a tribunal.</strong> If you are still unhappy, appeal to the Social Security and Child Support Tribunal within one month of your mandatory reconsideration notice. It is free and independent of DWP.</li>\n</ol>\n<p>Our step-by-step <a href=\"/blog/appeal-rejected-pip-arthritis\">PIP appeal guide</a> explains how to build a strong challenge. In Scotland, ADP decisions are challenged through Social Security Scotland; in Northern Ireland, through the Department for Communities and The Appeals Service.</p>\n\n<h2 id=\"what-pip-unlocks\">What else can a PIP award help you get?</h2>\n<p>GOV.UK lists extra help linked to PIP. Depending on your award, this can include:</p>\n<ul>\n<li>a <strong>Blue Badge</strong> (in England you automatically qualify if you score 8 points or more in the \"moving around\" activity)</li>\n<li>a <strong>vehicle tax discount or exemption</strong></li>\n<li>the <strong>Motability Scheme</strong>, if you get the enhanced (higher) mobility rate</li>\n<li>a <strong>Disabled Persons Railcard</strong>, if you get either part</li>\n<li><strong>Carer's Allowance</strong> for someone who cares for you at least 35 hours a week, if you get the daily living part</li>\n<li>extra amounts (disability premiums) in some means-tested benefits, and possible Council Tax and bus travel help from your council</li>\n</ul>\n<p>You can get PIP at the same time as all other benefits except Armed Forces Independence Payment.</p>\n\n<h2 id=\"free-help\">Free, independent help</h2>\n<p>These organisations give free benefits advice or information. We are not connected to them:</p>\n<ul>\n<li><strong>Citizens Advice</strong> (England, Wales), <strong>Citizens Advice Scotland</strong> and <strong>Advice NI</strong> for form-filling and challenges</li>\n<li><strong>Turn2us</strong> for a free benefits calculator and grants search</li>\n<li><strong>Scope</strong> and <strong>Disability Rights UK</strong> for disability benefits information</li>\n<li>Your council's <strong>welfare rights service</strong>, if it has one</li>\n</ul>\n<p>If you are not sure whether to apply, <a href=\"/blog/pip-for-arthritis-uk\">Can you get PIP for arthritis?</a> covers eligibility. Stay on this page for the application itself, and use the <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a> while you fill in the form.</p>",
+    "bodyHtml": "<p class=\"checked-note\"><strong>Official sources:</strong> <a href=\"https://www.gov.uk/pip\" rel=\"noopener\">GOV.UK: Personal Independence Payment</a>, <a href=\"https://www.gov.uk/pip/how-to-claim\" rel=\"noopener\">GOV.UK: How to claim PIP</a>, the <a href=\"https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process\" rel=\"noopener\">DWP PIP assessment guide</a> and the DWP <a href=\"https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027\" rel=\"noopener\">benefit and pension rates 2026 to 2027</a>. Benefit rules can change, so always check the official pages before you claim.</p>\n\n<p><strong>Before you apply:</strong> if you are still deciding whether arthritis may qualify, read <a href=\"/blog/pip-for-arthritis-uk\">Can you get PIP for arthritis?</a> That page is about eligibility, including rates checked against GOV.UK. This page is the claim itself. Use the <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form.</p>\n\n<p>Arthritis can make ordinary tasks harder, slower or more painful: getting dressed, cooking a meal, washing, managing tablets or walking to the shops. Personal Independence Payment (PIP) exists to help with the extra costs that come with this. Many people with arthritis are eligible but never claim, or are turned down because their form did not show the real impact. This guide covers the whole process, from checking whether you qualify to challenging a decision, so you know what to expect at each stage.</p>\n\n<h2 id=\"what-pip-is\">What is PIP, and what is it not?</h2>\n<ul>\n<li><strong>It is for extra living costs</strong> if you have a long-term physical or mental health condition or disability and find everyday tasks or getting around difficult.</li>\n<li><strong>It is not means-tested.</strong> GOV.UK states that the amount you get is not affected by your income or savings.</li>\n<li><strong>You can claim while working.</strong> PIP is not an out-of-work benefit.</li>\n<li><strong>It is tax free</strong> and usually paid every 4 weeks.</li>\n<li><strong>It is based on how your condition affects you,</strong> not on your diagnosis.</li>\n</ul>\n<p>PIP has two parts. You can get one or both:</p>\n<ul>\n<li>a <strong>daily living part</strong>, if you need help with everyday tasks</li>\n<li>a <strong>mobility part</strong>, if you need help getting around</li>\n</ul>\n\n<h2 id=\"rates\">How much is PIP in 2026/27?</h2>\n<table>\n<thead><tr><th>Part</th><th>Standard (lower) weekly rate</th><th>Enhanced (higher) weekly rate</th></tr></thead>\n<tbody>\n<tr><td>Daily living</td><td>£76.70</td><td>£114.60</td></tr>\n<tr><td>Mobility</td><td>£30.30</td><td>£80.00</td></tr>\n</tbody>\n</table>\n<p>Source: <a href=\"https://www.gov.uk/pip\" rel=\"noopener\">GOV.UK PIP guide</a> and the DWP rates publication for 2026 to 2027. Adult Disability Payment in Scotland is paid at the same rates for 2026/27, according to <a href=\"https://www.mygov.scot/adult-disability-payment\" rel=\"noopener\">mygov.scot</a>.</p>\n\n<h2 id=\"eligibility\">Who can claim PIP?</h2>\n<p>According to GOV.UK, you can get PIP if all of the following apply:</p>\n<ul>\n<li>you are 16 or over</li>\n<li>you have a long-term physical or mental health condition or disability</li>\n<li>you have difficulty doing certain everyday tasks or getting around</li>\n<li>you expect the difficulties to last for at least 12 months from when they started</li>\n</ul>\n<p>You usually also need to be under State Pension age to make a new claim. If you are over State Pension age, you usually claim Attendance Allowance instead, unless you got PIP or Adult Disability Payment in the last 12 months. There are also residence rules: you usually need to have lived in England, Scotland or Wales for at least 2 of the last 3 years and be living in England or Wales when you apply.</p>\n<p>The difficulty must happen <strong>most of the time</strong>. GOV.UK explains this means you expect to have difficulty on more than half of the days over a 12-month period. For arthritis with flares, this is the most important rule to understand, and it is explained below.</p>\n\n<h2 id=\"nations\">England, Wales, Scotland and Northern Ireland</h2>\n<table>\n<thead><tr><th>Where you live</th><th>Benefit</th><th>Run by</th><th>Key differences</th></tr></thead>\n<tbody>\n<tr><td>England and Wales</td><td>PIP</td><td>Department for Work and Pensions (DWP)</td><td>The process described in this guide</td></tr>\n<tr><td>Scotland</td><td>Adult Disability Payment (ADP)</td><td>Social Security Scotland</td><td>Separate application (online, phone or paper); its own process for consultations and challenging decisions. Same 2026/27 rates as PIP</td></tr>\n<tr><td>Northern Ireland</td><td>PIP</td><td>Department for Communities</td><td>Separate phone lines and processes; see nidirect</td></tr>\n</tbody>\n</table>\n<p>If you move between Scotland and England or Wales, GOV.UK says you must tell the relevant agency and make a new claim for the other benefit. For example, if you move from England or Wales to Scotland, your PIP stops 13 weeks after you move, so apply for ADP as soon as possible.</p>\n\n<h2 id=\"points\">How does the PIP points system work?</h2>\n<p>PIP is assessed against 12 activities: 10 daily living activities and 2 mobility activities. Each activity has a list of statements (called descriptors) worth different points. The PIP regulations set the thresholds, and the DWP assessment guide confirms them: 8 points for the standard rate and 12 points for the enhanced rate of each part.</p>\n<ul>\n<li><strong>8 to 11 points</strong> in the daily living activities = standard rate of the daily living part</li>\n<li><strong>12 points or more</strong> in the daily living activities = enhanced rate</li>\n<li>The same thresholds (8 and 12) apply separately to the mobility activities</li>\n</ul>\n<table>\n<thead><tr><th>Daily living activities</th><th>Mobility activities</th></tr></thead>\n<tbody>\n<tr><td>Preparing food; eating and drinking; managing medicines or treatments; washing and bathing; using the toilet; dressing and undressing; communicating; reading; mixing with other people; making budgeting decisions</td><td>Planning and following a journey; moving around</td></tr>\n</tbody>\n</table>\n\n<h3 id=\"reliably\">The \"reliably\" test</h3>\n<p>This is where many arthritis claims are won or lost. The DWP assessment guide says you should only be treated as able to do an activity if you can do it <strong>reliably</strong>, which means:</p>\n<ul>\n<li><strong>safely</strong>, in a way that is unlikely to cause harm to you or anyone else</li>\n<li><strong>to an acceptable standard</strong></li>\n<li><strong>repeatedly</strong>, as often as is reasonably needed</li>\n<li><strong>in a reasonable time</strong>, which means no more than twice as long as someone without your condition would normally take</li>\n</ul>\n<p>So if you can get dressed, but it takes you 40 minutes and leaves you exhausted and in pain, or you can walk 50 metres once but not again that day, you should explain that.</p>\n\n<h3 id=\"fluctuating\">Flares and fluctuating arthritis</h3>\n<p>The regulations look at which descriptor applies on <strong>more than 50% of days</strong> over the relevant period. If different descriptors apply on different days and none reaches 50% on its own, but scoring descriptors together cover more than half the days, the descriptor that applies for the highest proportion of days is used. In practice, describe what a typical week and month look like: how many bad days, what you can and cannot do on them, and how long flares last. A diary is the best way to show this; use our <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a>.</p>\n\n<h3 id=\"medicines-aids\">Painkillers, aids and timing</h3>\n<p>The assessment guide also says assessors should consider whether you can do an activity when you need to. If painkillers let you get washed and dressed soon after waking, you may not score; if you have to wait a couple of hours for them to work, a scoring descriptor may apply. Using aids such as a perching stool, long-handled sponge, grab rails or a walking stick can score points if you need them to complete an activity reliably.</p>\n\n<h2 id=\"arthritis-examples\">How can arthritis affect each PIP activity?</h2>\n<p>PIP scores 12 activities. This table lists each one, as named in the DWP assessment guide, with examples of what people with arthritis often need to describe. Only include what is true for you.</p>\n<table>\n<caption>The 12 PIP activities and how arthritis can affect them</caption>\n<thead><tr><th scope=\"col\">PIP activity</th><th scope=\"col\">Part</th><th scope=\"col\">How arthritis can affect it: what to describe</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1. Preparing food</th><td>Daily living</td><td>Gripping and lifting pans, chopping, opening jars and packets, standing at the cooker; needing a perching stool or relying on a microwave.</td></tr>\n<tr><th scope=\"row\">2. Taking nutrition (eating and drinking)</th><td>Daily living</td><td>Cutting up food or lifting a cup with painful, stiff hands; needing adapted cutlery.</td></tr>\n<tr><th scope=\"row\">3. Managing therapy or monitoring a health condition</th><td>Daily living</td><td>Help with injections such as methotrexate or biologics, opening blister packs, applying creams or doing prescribed exercises.</td></tr>\n<tr><th scope=\"row\">4. Washing and bathing</th><td>Daily living</td><td>Getting in and out of the bath or shower, reaching feet, back and hair; needing a shower seat, bath board or someone nearby.</td></tr>\n<tr><th scope=\"row\">5. Managing toilet needs or incontinence</th><td>Daily living</td><td>Getting on and off the toilet and wiping; needing a raised seat, frame or rails.</td></tr>\n<tr><th scope=\"row\">6. Dressing and undressing</th><td>Daily living</td><td>Buttons, zips, socks, shoes and bras; how long it takes, and whether you need aids or another person's help.</td></tr>\n<tr><th scope=\"row\">7. Communicating verbally</th><td>Daily living</td><td>Arthritis does not usually affect this directly. Mention it if another condition affects speaking, hearing or understanding.</td></tr>\n<tr><th scope=\"row\">8. Reading and understanding signs, symbols and words</th><td>Daily living</td><td>Arthritis does not usually affect this directly. Mention eye conditions linked to inflammatory arthritis, such as uveitis, if they affect reading.</td></tr>\n<tr><th scope=\"row\">9. Engaging with other people face to face</th><td>Daily living</td><td>Scored for mental health or cognitive difficulties. Mention it if pain-related anxiety or depression means you need support to be with people.</td></tr>\n<tr><th scope=\"row\">10. Making budgeting decisions</th><td>Daily living</td><td>Scored for cognitive or mental health difficulties, not physical ones. Mention it only if this applies to you.</td></tr>\n<tr><th scope=\"row\">11. Planning and following journeys</th><td>Mobility</td><td>Scored for mental health, cognitive or sensory difficulties, such as overwhelming anxiety about going out. Physical walking problems belong under moving around.</td></tr>\n<tr><th scope=\"row\">12. Moving around</th><td>Mobility</td><td>How far you can walk reliably and repeatedly, at what pace, with what aid, and how you feel afterwards. More than 200 metres scores 0; 50 to 200 metres scores 4; 20 to 50 metres scores 8 unaided or 10 with an aid; 20 metres or less scores 12.</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"claim\">How do I claim PIP for arthritis, step by step?</h2>\n<ol class=\"pip-howto\">\n<li id=\"step-1\"><strong>1. Check you can claim.</strong> You must be 16 or over, usually under State Pension age for a new claim, and have difficulty with everyday tasks or getting around that you expect to last at least 12 months from when it started. In Scotland, apply for Adult Disability Payment instead.</li>\n<li id=\"step-2\"><strong>2. Call the PIP new claims line.</strong> In England and Wales, call the DWP PIP new claims line on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm, or write to Freepost DWP PIP 1. Have your National Insurance number, bank details and your GP or health worker's details ready. In some areas you can apply fully online.</li>\n<li id=\"step-3\"><strong>3. Fill in the PIP2 \"How your disability affects you\" form.</strong> DWP emails you a link if you applied by phone, or posts the form, usually within 2 weeks. Return it within 1 month, or contact the PIP enquiry line if you need more time. For each activity, say whether you can do it safely, to an acceptable standard, repeatedly and in a reasonable time, on typical and flare days.</li>\n<li id=\"step-4\"><strong>4. Send supporting evidence.</strong> Include what you already have, such as prescription lists, care plans, clinic letters, physiotherapy or occupational therapy reports, and a symptom diary. Do not miss the form deadline while waiting for new evidence.</li>\n<li id=\"step-5\"><strong>5. Go to the assessment if you are invited.</strong> If DWP needs more information, a health professional assesses you at a centre, at home, by phone or by video call. It usually takes about 1 hour, the audio is recorded and you can bring someone with you.</li>\n<li id=\"step-6\"><strong>6. Read your decision letter.</strong> Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate of that part. The letter gives your award, first payment date and when it will be reviewed. A first award lasts between 9 months and 10 years.</li>\n<li id=\"step-7\"><strong>7. Ask for mandatory reconsideration if you disagree.</strong> Ask DWP to look at the decision again, usually within 1 month of the date on your decision letter. It is free. Explain which activities you think were scored wrongly and send any new evidence.</li>\n<li id=\"step-8\"><strong>8. Appeal to a tribunal.</strong> If you still disagree, appeal to the Social Security and Child Support Tribunal within 1 month of the date of your mandatory reconsideration notice. It is free and independent of DWP.</li>\n</ol>\n<p>You can ask for someone to join your call or to call on your behalf (you need to be with them). You may also be able to get a home visit from a DWP officer to help with your claim; ask when you call.</p>\n\n<h2 id=\"form\">Filling in the form: practical tips</h2>\n<ul>\n<li>Answer every question that applies to you, even if it seems obvious.</li>\n<li>Describe a typical week, including bad days and how often they happen. Avoid describing only your best or worst day.</li>\n<li>For each task, say whether you can do it safely, to an acceptable standard, repeatedly and in a reasonable time, and what happens if you try.</li>\n<li>Mention pain, stiffness, fatigue, dropping things and falls.</li>\n<li>List aids and adaptations you use or need, and help you get from other people (or need, even if you do not get it).</li>\n<li>Give real examples: \"On 4 or 5 days a week I cannot do up buttons or a bra; my partner helps me. Getting dressed takes me about 30 minutes and I have to sit down to rest.\"</li>\n</ul>\n\n<h2 id=\"evidence\">What evidence helps a PIP claim?</h2>\n<ul>\n<li>Clinic letters from rheumatology, orthopaedics or pain services that describe your condition, treatment and its effects</li>\n<li>Reports from a physiotherapist or occupational therapist describing function, aids and limits</li>\n<li>Your prescription list, including injections and side effects</li>\n<li>A statement from a carer, family member or friend who sees how you manage</li>\n<li>A symptom and activity diary covering at least a couple of weeks</li>\n</ul>\n<p>You do not need to pay for new medical reports. Send what you have and explain the gaps in your own words.</p>\n\n<h2 id=\"assessment\">What happens at the PIP assessment?</h2>\n<p>GOV.UK says you might be invited to an assessment with a health professional if more information is needed. It can take place at an assessment centre, at your home, over the phone or by video call, and usually takes about 1 hour. You can have someone with you, such as a friend or support worker. The audio is recorded; if you do not want it recorded, contact the assessment provider using the details in your invitation letter. They may ask you to do some simple movements. Only do what you can do safely and without causing more pain, and say if something would hurt or you could not repeat it.</p>\n\n<h2 id=\"decision\">The decision and reviews</h2>\n<p>You will get a letter saying whether you will get PIP, the date of your first payment and when your claim will be reviewed. GOV.UK says a first award is between 9 months and 10 years, depending on whether your needs are likely to change. You keep getting PIP while a review is being carried out. Tell the PIP enquiry line straight away if your needs change, you go into hospital or a care home, or you plan to go abroad for more than 4 weeks.</p>\n\n<h2 id=\"challenge\">What can I do if I disagree with the PIP decision?</h2>\n<ol>\n<li><strong>Mandatory reconsideration.</strong> Ask DWP to look at the decision again, usually within one month of the date on your decision letter. It is free.</li>\n<li><strong>Appeal to a tribunal.</strong> If you are still unhappy, appeal to the Social Security and Child Support Tribunal within one month of your mandatory reconsideration notice. It is free and independent of DWP.</li>\n</ol>\n<p>Our step-by-step <a href=\"/blog/appeal-rejected-pip-arthritis\">PIP appeal guide</a> explains how to build a strong challenge. In Scotland, ADP decisions are challenged through Social Security Scotland; in Northern Ireland, through the Department for Communities and The Appeals Service.</p>\n\n<h2 id=\"what-pip-unlocks\">What else can a PIP award help you get?</h2>\n<p>GOV.UK lists extra help linked to PIP. Depending on your award, this can include:</p>\n<ul>\n<li>a <strong>Blue Badge</strong> (in England you automatically qualify if you score 8 points or more in the \"moving around\" activity)</li>\n<li>a <strong>vehicle tax discount or exemption</strong></li>\n<li>the <strong>Motability Scheme</strong>, if you get the enhanced (higher) mobility rate</li>\n<li>a <strong>Disabled Persons Railcard</strong>, if you get either part</li>\n<li><strong>Carer's Allowance</strong> for someone who cares for you at least 35 hours a week, if you get the daily living part</li>\n<li>extra amounts (disability premiums) in some means-tested benefits, and possible Council Tax and bus travel help from your council</li>\n</ul>\n<p>You can get PIP at the same time as all other benefits except Armed Forces Independence Payment.</p>\n\n<h2 id=\"free-help\">Free, independent help</h2>\n<p>These organisations give free benefits advice or information. We are not connected to them:</p>\n<ul>\n<li><strong>Citizens Advice</strong> (England, Wales), <strong>Citizens Advice Scotland</strong> and <strong>Advice NI</strong> for form-filling and challenges</li>\n<li><strong>Turn2us</strong> for a free benefits calculator and grants search</li>\n<li><strong>Scope</strong> and <strong>Disability Rights UK</strong> for disability benefits information</li>\n<li>Your council's <strong>welfare rights service</strong>, if it has one</li>\n</ul>\n<p>If you are not sure whether to apply, <a href=\"/blog/pip-for-arthritis-uk\">Can you get PIP for arthritis?</a> covers eligibility. Stay on this page for the application itself, and use the <a href=\"/resources/pip-evidence-diary\">Printable PIP evidence diary</a> while you fill in the form.</p>",
     "updatedAt": "2026-11-15",
     "reviewedBy": "Louis Maxwell",
     "reviewerCredentials": "Physiotherapist, HCPC PH128483",
@@ -6852,7 +7129,7 @@
       },
       {
         "q": "How much PIP could I get in 2026/27?",
-        "a": "The daily living part is £76.70 a week (standard) or £114.60 (enhanced). The mobility part is £30.30 (standard) or £80 (enhanced). These figures were checked on GOV.UK on 11 November 2026."
+        "a": "The daily living part is £76.70 a week (standard) or £114.60 (enhanced). The mobility part is £30.30 (standard) or £80 (enhanced). Check the linked GOV.UK sources for current figures."
       },
       {
         "q": "Will I need a PIP assessment?",
@@ -6909,8 +7186,16 @@
         "url": "https://www.gov.uk/pip"
       },
       {
+        "name": "GOV.UK: PIP eligibility",
+        "url": "https://www.gov.uk/pip/eligibility"
+      },
+      {
         "name": "GOV.UK: How to claim PIP",
         "url": "https://www.gov.uk/pip/how-to-claim"
+      },
+      {
+        "name": "Department for Work and Pensions: Benefit and pension rates 2026 to 2027",
+        "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027"
       },
       {
         "name": "Department for Work and Pensions: PIP assessment guide part 1: the assessment process",
@@ -6927,19 +7212,11 @@
       {
         "name": "GOV.UK: Appeal a benefit decision",
         "url": "https://www.gov.uk/appeal-benefit-decision"
-      },
-      {
-        "name": "Citizens Advice: Check how to fill in your PIP claim form",
-        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/"
-      },
-      {
-        "name": "Citizens Advice: Getting evidence to support your PIP claim",
-        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/your-supporting-evidence/"
       }
     ],
     "howTo": {
       "name": "How to claim PIP for arthritis",
-      "description": "Yes, you can claim Personal Independence Payment (PIP) for arthritis if joint pain, stiffness, or fatigue limits your daily living or mobility. Eligibility depends entirely on how arthritis impairs functional activities—such as washing, dressing, cooking, and walking—not on diagnosis alone. Claims require medical evidence and completing the DWP PIP2 questionnaire.",
+      "description": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
       "steps": [
         {
           "id": "step-1",
@@ -6988,11 +7265,73 @@
     "title": "Living With Arthritis | Evidence-Based Health Guides",
     "description": "Free UK arthritis guides on joint pain, exercise, diet and PIP. Find practical self-care help from Living With Arthritis, independent charity 1218461.",
     "question": "What is Living With Arthritis?",
-    "answer": "Living With Arthritis is a registered charity in England and Wales (no. 1218461) publishing free, clinically reviewed guidance for people living with arthritis across the UK — exercise, diet, PIP and benefits, and help while waiting for NHS appointments. Independent of Arthritis UK.",
-    "updatedAt": "2026-09-20"
+    "answer": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are separate from Arthritis UK and the US Arthritis Foundation.",
+    "updatedAt": "2026-11-22",
+    "faqs": [
+      {
+        "q": "What is Living With Arthritis?",
+        "a": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), publishing free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information does not replace personal medical advice. We are separate from Arthritis UK and the US Arthritis Foundation."
+      },
+      {
+        "q": "What types of arthritis do you cover?",
+        "a": "Our resources cover conditions including osteoarthritis, rheumatoid arthritis, psoriatic arthritis, gout, ankylosing spondylitis and juvenile idiopathic arthritis. Related resources also discuss joint pain and fibromyalgia. Coverage is educational, not a diagnosis or a promise of specialist care for every condition."
+      },
+      {
+        "q": "Is arthritis an inevitable part of ageing?",
+        "a": "No. Age can increase the risk of some types of arthritis, but age alone is not a diagnosis. Arthritis can also affect younger adults and children. Ask a GP about unexplained joint pain, swelling or stiffness that does not settle, rather than assuming it is simply ageing."
+      },
+      {
+        "q": "Can arthritis be cured?",
+        "a": "There is currently no cure for most long-term forms of arthritis, but treatments can help manage symptoms and protect function. The right approach depends on the type of arthritis and your circumstances. Seek assessment and discuss treatment with your healthcare team; this website does not promise a cure."
+      },
+      {
+        "q": "What are the most common symptoms of arthritis?",
+        "a": "Common symptoms include joint pain, swelling, stiffness and difficulty moving a joint. Symptoms and their pattern vary by condition. Sudden severe pain and swelling in one joint, a hot or red joint, or joint pain with fever or shivering need urgent clinical advice. Do not use a symptom list to diagnose yourself."
+      },
+      {
+        "q": "Does exercise make arthritis worse?",
+        "a": "Appropriate exercise is an important part of arthritis management. For osteoarthritis, NICE recommends exercise tailored to your needs and explains that pain may increase when you first start. Regular exercise can improve pain and function over time. Ask a suitable healthcare professional how to adapt activity to your symptoms and other health conditions."
+      },
+      {
+        "q": "What exercises are best for arthritis?",
+        "a": "There is no single best routine for everyone. For osteoarthritis, NICE recommends exercise tailored to the person, such as muscle strengthening and aerobic fitness. Low-impact activities can include walking, swimming or cycling when suitable. Choose and adapt activities with advice where needed, rather than copying another person's programme."
+      },
+      {
+        "q": "Can losing weight help arthritis pain?",
+        "a": "For people with osteoarthritis who are living with overweight or obesity, NICE says weight loss can reduce pain and improve physical function and quality of life. The goal and support should suit the individual. This does not mean everyone with arthritis needs to lose weight or that weight loss replaces other treatment."
+      },
+      {
+        "q": "Is arthritis only a joint condition?",
+        "a": "Not always. Some inflammatory conditions, including rheumatoid arthritis, can affect other parts of the body, such as the eyes, lungs, heart or blood vessels. Effects differ between conditions and people. Tell your healthcare team about new symptoms rather than assuming they are an ordinary flare."
+      },
+      {
+        "q": "How can physiotherapy help arthritis?",
+        "a": "Physiotherapy can help improve strength and mobility and support a suitable exercise and self-management plan. The assessment and advice should reflect your condition and goals. Reading an exercise guide on this website is not the same as receiving an individual physiotherapy assessment or treatment."
+      },
+      {
+        "q": "Can young people get arthritis?",
+        "a": "Yes. Arthritis can affect children, teenagers and younger adults as well as older people. Juvenile idiopathic arthritis affects children under 16. Persistent unexplained joint pain, swelling or stiffness should be assessed by an appropriate healthcare professional."
+      },
+      {
+        "q": "What is self-management?",
+        "a": "Self-management means the everyday actions you take alongside your healthcare team to manage a long-term condition. This can include suitable activity, taking medicines as prescribed, monitoring symptoms, adapting tasks and seeking help when needed. It does not mean managing alone or replacing necessary treatment."
+      },
+      {
+        "q": "How does Living With Arthritis support people?",
+        "a": "You can read educational guides and use practical resources such as joint-exercise information, a symptom and flare tracker and UK benefits guidance. Check each page for its purpose, limitations and review status. These web resources do not provide a diagnosis or replace personal clinical care. For urgent help, use the appropriate health service."
+      },
+      {
+        "q": "Is the information provided by Living With Arthritis medically reviewed?",
+        "a": "Check the stated author, sources, date and review status on each guide. Some pages disclose an editorial source check or an author's self-review; those are not independent specialist clinical review. Do not assume that every page has been independently reviewed. The information does not replace advice from your own healthcare professional."
+      },
+      {
+        "q": "How can I support Living With Arthritis?",
+        "a": "You can share a useful resource or use the website's current donation and contact routes. Contact the charity to ask which volunteering or collaboration opportunities are available before making plans. Sharing information should respect other people's privacy and the rules of the place where you share it."
+      }
+    ]
   },
   "/arthritis-waiting-list-help": {
-    "title": "Arthritis Waiting List Help UK | Your Rights & What to Do",
+    "title": "Arthritis Waiting List Help: Your Rights & Next Steps",
     "description": "Waiting for rheumatology, physio or joint surgery? Your NHS waiting time rights in each UK nation, what to do while you wait and when to see your GP again.",
     "question": "What can I do while waiting for a rheumatology appointment?",
     "answer": "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland have different rules. Contact your GP if symptoms get worse so the referral can be reviewed.",
@@ -7311,7 +7650,7 @@
     "updatedAt": "2026-11-10"
   },
   "/conditions/back-pain": {
-    "title": "Is My Back Pain Arthritis? Signs, Types & When to See a GP",
+    "title": "Is My Back Pain Arthritis? Signs & When to See a GP",
     "description": "How to tell if back pain could be arthritis: wear-related spinal changes vs inflammatory back pain (axial SpA), self-help that works, red flags and when to see a GP.",
     "about": "Back pain and arthritis",
     "question": "Is my back pain caused by arthritis?",
@@ -7333,8 +7672,8 @@
     ]
   },
   "/conditions/early-arthritis-symptoms": {
-    "title": "Early Signs of Arthritis: 7 Symptoms & When to See a GP (UK)",
-    "description": "The early signs of arthritis explained: joint pain, stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start differently, and when to see a GP.",
+    "title": "Early Arthritis Symptoms: First Signs & What to Do Next",
+    "description": "The early signs of arthritis explained: joint pain, morning stiffness, swelling and warmth, how osteoarthritis and inflammatory arthritis start, and when to see a GP.",
     "about": "Early symptoms of arthritis",
     "question": "What are the first signs of arthritis?",
     "answer": "The first signs of arthritis are joint pain, stiffness, swelling or reduced movement lasting more than a few weeks. Osteoarthritis starts gradually with brief stiffness and pain after activity; inflammatory arthritis more often causes warm swollen joints and morning stiffness over 30 minutes. See a GP if a joint is swollen or symptoms are not settling.",
@@ -7689,7 +8028,7 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/diet": {
-    "title": "Arthritis Diet UK | Mediterranean Eating Guide",
+    "title": "Arthritis Diet UK: Mediterranean Eating & Nutrition",
     "description": "Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis.",
     "question": "What is the best diet for arthritis?",
     "answer": "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NICE NG100 encourages people with rheumatoid arthritis to follow Mediterranean diet principles: more fruit, vegetables, fish and plant oils, less meat. No diet cures arthritis.",
@@ -7883,37 +8222,1196 @@
       }
     ]
   },
-    "/conditions/foot-and-ankle-arthritis": {
-          "title": "Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)",
-          "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
-          "about": "Foot and ankle arthritis",
-          "question": "What is foot and ankle arthritis?",
-          "answer": "Foot and ankle arthritis is joint damage in the ankle, midfoot or big toe that causes pain with walking, morning stiffness and difficulty finding comfortable shoes. Hallux rigidus, post-traumatic ankle OA and rheumatoid foot involvement are common UK patterns. Supportive footwear, orthotics, gentle exercises and podiatry help most people.",
-          "updatedAt": "2026-09-11",
-          "faqs": [
-                  {
-                            "q": "What are the first signs of foot or ankle arthritis?",
-                            "a": "Morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling after walking, and shoes that feel tight over a bony bump on the big toe joint."
-                  },
-                  {
-                            "q": "What is the best footwear for foot arthritis?",
-                            "a": "Choose a wide, deep toe box, firm heel counter, cushioned or rocker sole, low heel and adjustable fastenings. Removable insoles leave room for orthotics."
-                  },
-                  {
-                            "q": "What exercises help ankle arthritis?",
-                     "a": "Daily ankle circles, alphabet tracing, towel scrunches, gentle calf raises and single-leg balance near a counter. Warm the foot first and stop short of sharp pain."
-                  },
-                  {
-                            "q": "Can NHS podiatry help?",
-                            "a": "Yes. Ask your GP for a podiatry referral, or self-refer where available. Podiatrists assess biomechanics and can prescribe custom orthotics."
-                  },
-                  {
-                            "q": "When should I see a GP about foot or ankle pain?",
-                            "a": "If pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red joint with fever."
-                  }
-          ],
-          "reviewedBy": "Louis Maxwell",
-          "reviewerCredentials": "Physiotherapist, HCPC PH128483",
-          "lastReviewed": "2026-09-21"
-    }
+  "/conditions/foot-and-ankle-arthritis": {
+    "title": "Foot & Ankle Arthritis: Symptoms & Treatment (UK)",
+    "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
+    "about": "Foot and ankle arthritis",
+    "question": "What is foot and ankle arthritis?",
+    "answer": "Foot and ankle arthritis is joint damage in the ankle, midfoot or big toe that causes pain with walking, morning stiffness and difficulty finding comfortable shoes. Hallux rigidus, post-traumatic ankle OA and rheumatoid foot involvement are common UK patterns. Supportive footwear, orthotics, gentle exercises and podiatry help most people.",
+    "updatedAt": "2026-09-11",
+    "faqs": [
+      {
+        "q": "What are the first signs of foot or ankle arthritis?",
+        "a": "Morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling after walking, and shoes that feel tight over a bony bump on the big toe joint."
+      },
+      {
+        "q": "What is the best footwear for foot arthritis?",
+        "a": "Choose a wide, deep toe box, firm heel counter, cushioned or rocker sole, low heel and adjustable fastenings. Removable insoles leave room for orthotics."
+      },
+      {
+        "q": "What exercises help ankle arthritis?",
+        "a": "Daily ankle circles, alphabet tracing, towel scrunches, gentle calf raises and single-leg balance near a counter. Warm the foot first and stop short of sharp pain."
+      },
+      {
+        "q": "Can NHS podiatry help?",
+        "a": "Yes. Ask your GP for a podiatry referral, or self-refer where available. Podiatrists assess biomechanics and can prescribe custom orthotics."
+      },
+      {
+        "q": "When should I see a GP about foot or ankle pain?",
+        "a": "If pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red joint with fever."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "Physiotherapist, HCPC PH128483",
+    "lastReviewed": "2026-09-21"
+  },
+  "/disclaimer": {
+    "title": "Medical Disclaimer | Living With Arthritis",
+    "description": "Educational information only, not a diagnosis or personal medical advice. Check treatment decisions with an appropriate healthcare professional. Do not delay seeking care because of this website. Call 999 for a life-threatening emergency; use the appropriate urgent-care service for your part of the UK for urgent non-emergency help.",
+    "pageType": "WebPage",
+    "question": "What are the limits of this information?",
+    "answer": "Living With Arthritis publishes educational information about arthritis and related everyday concerns. Articles, exercises, tools, downloads and help-chat responses do not replace an individual assessment, diagnosis or treatment plan from a qualified healthcare professional.",
+    "updatedAt": "2026-11-22",
+    "bodyHtml": "<p>Living With Arthritis publishes educational information about arthritis and related everyday concerns. Articles, exercises, tools, downloads and help-chat responses do not replace an individual assessment, diagnosis or treatment plan from a qualified healthcare professional.</p><p>People&#x27;s symptoms, medicines and circumstances differ. Discuss treatment decisions with your GP, pharmacist, rheumatology team, physiotherapist or other appropriate clinician. Follow your prescriber&#x27;s instructions and medicine information; this website does not determine your dose or how to start, stop or change a medicine.</p><p>Check each guide&#x27;s sources, date and stated review status. An editorial source check is not the same as specialist clinical or welfare-rights review, and an author&#x27;s self-review is not independent review. Information and official rules can change. Use current official guidance and seek individual advice when needed.</p><p>Tools and help chat cannot examine you or provide emergency care. Do not wait for an online response if you need medical help. Follow the urgent-care guidance on this page, using the service for the part of the UK where you are.</p><p>External links lead to other organisations&#x27; information and services. Check their current guidance and whether it applies to your location and circumstances. Questions about the website can be sent through its current contact page; that is not an urgent medical-care route.</p><h2>When to seek urgent care</h2><h3>Call 999 for a life-threatening emergency</h3><p>Examples include a suspected heart attack or stroke, severe difficulty breathing, unconsciousness, severe uncontrolled bleeding or a severe allergic reaction. Follow the emergency call handler&#x27;s instructions. Do not use this website or wait for a charity response instead of seeking help.</p><h3>Back pain with new neurological warning signs</h3><p>If you have back pain with new bladder or bowel changes, loss of feeling around the genitals or anus, or pain, tingling, weakness or numbness in both legs, call 999 or go to A&amp;E immediately.</p><h3>A suddenly painful, hot or swollen joint</h3><p>Ask for an urgent GP appointment or urgent clinical advice if a joint becomes suddenly severely painful and swollen, the skin is hot or red, or joint pain comes with fever, shivering or feeling unwell. Use 111 where available, or your local urgent-care route in Northern Ireland. Call 999 if there are life-threatening symptoms.</p><h3>Mental health danger and urgent support</h3><p>Call 999 or go to A&amp;E if someone&#x27;s life is at risk or you cannot keep yourself or someone else safe. For urgent mental health help without immediate danger, use your local NHS or health-service crisis route. Emotional-support lines are not a replacement for emergency care.</p><h3>Urgent non-emergency help across the UK</h3><p>England: NHS 111. Scotland: NHS 24 on 111, with your own GP the usual route for urgent advice during normal working hours. Wales: NHS 111 Wales. Northern Ireland: contact your GP or local GP out-of-hours service; Phone First is available in some Trust areas.</p>"
+  },
+  "/helpline": {
+    "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 9am–5pm | Living With Arthritis",
+    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 9am to 5pm, for free, confidential advice on your diagnosis and benefits.",
+    "question": "Arthritis helpline",
+    "answer": "Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Helpline",
+    "sources": [
+      {
+        "name": "Living With Arthritis: About us",
+        "url": "https://livingwitharthritis.org.uk/about"
+      },
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "NRAS: Get support",
+        "url": "https://nras.org.uk/get-support/"
+      },
+      {
+        "name": "Carers UK: Helpline and other support",
+        "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
+      },
+      {
+        "name": "Age UK Advice Line",
+        "url": "https://www.ageuk.org.uk/services/age-uk-advice-line/"
+      },
+      {
+        "name": "Citizens Advice: Contact us",
+        "url": "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I contact the helpline?",
+        "a": "Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time). If you would rather write, email info@livingwitharthritis.org.uk."
+      },
+      {
+        "q": "What are the helpline opening hours?",
+        "a": "Monday to Friday, 9am to 5pm (UK time)."
+      },
+      {
+        "q": "Who can call the helpline?",
+        "a": "Anyone in the UK living with arthritis or joint pain, whether you are newly diagnosed, waiting for a diagnosis or have lived with it for years. Family members, friends and carers can call too. You do not need a referral."
+      },
+      {
+        "q": "What can the helpline help with?",
+        "a": "Individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines (your GP or pharmacist is the right contact) and we don't replace your clinical team."
+      },
+      {
+        "q": "Can the helpline give medical advice?",
+        "a": "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency."
+      },
+      {
+        "q": "Is the helpline confidential?",
+        "a": "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties."
+      },
+      {
+        "q": "Does it cost anything?",
+        "a": "Our support is free. 07760 512 084 is a UK mobile number, so your phone provider's usual charge for calling a mobile applies."
+      },
+      {
+        "q": "Which other UK charities run arthritis helplines?",
+        "a": "Arthritis UK runs a free helpline on 0800 5200 520, Monday to Friday, 9am to 6pm. NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call."
+      }
+    ]
+  },
+  "/community/connect-groups": {
+    "title": "Arthritis Peer Support Groups: Connect Groups and UK Options | Living With Arthritis",
+    "description": "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
+    "question": "Arthritis peer support groups",
+    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Connect Groups",
+    "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
+      {
+        "name": "Arthritis UK: Online community",
+        "url": "https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/"
+      },
+      {
+        "name": "NRAS: Get support",
+        "url": "https://nras.org.uk/get-support/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Who runs Connect Groups?",
+        "a": "Each Connect Group is run by a physiotherapist. Groups are still peer support: members share experience with each other, and nobody gets an individual medical assessment or treatment plan in a group."
+      },
+      {
+        "q": "How big are the groups?",
+        "a": "Each group has up to 30 people."
+      },
+      {
+        "q": "Are Connect Groups free?",
+        "a": "Yes. Connect Groups are free to join. Donations are welcome but never required."
+      },
+      {
+        "q": "How do I ask about a group?",
+        "a": "Use the contact form to tell us whether you are looking for online or in-person peer support, and your area if relevant. This is an enquiry, not a booking or a confirmed place."
+      },
+      {
+        "q": "Do I need to share my medical history to ask?",
+        "a": "No. You do not need to share your medical history to ask about a group."
+      },
+      {
+        "q": "Is medical advice given in groups?",
+        "a": "No individual medical advice is given in groups, and medical advice is never given peer to peer. Groups point people to their GP, pharmacist, NHS 111 or our helpline where needed."
+      },
+      {
+        "q": "What happened to the buddy programme?",
+        "a": "One-to-one buddy matching has moved into Connect Groups, so old links to the buddy page now come here."
+      },
+      {
+        "q": "Where else can I find arthritis peer support in the UK?",
+        "a": "Arthritis UK has a free online community, Arthritis Connect, and local groups. NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups."
+      }
+    ]
+  },
+  "/guides/caring-for-someone-with-arthritis": {
+    "title": "Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis",
+    "description": "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS links.",
+    "question": "Caring for someone with arthritis: who to contact",
+    "answer": "If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.",
+    "updatedAt": "2026-11-28",
+    "breadcrumb": "Caring for someone with arthritis",
+    "sources": [
+      {
+        "name": "GOV.UK: Carer's Allowance",
+        "url": "https://www.gov.uk/carers-allowance"
+      },
+      {
+        "name": "GOV.UK: Carer's Allowance eligibility",
+        "url": "https://www.gov.uk/carers-allowance/eligibility"
+      },
+      {
+        "name": "GOV.UK: Attendance Allowance",
+        "url": "https://www.gov.uk/attendance-allowance"
+      },
+      {
+        "name": "NHS: Carer's assessments",
+        "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/"
+      },
+      {
+        "name": "mygov.scot: Carer Support Payment",
+        "url": "https://www.mygov.scot/carer-support-payment"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Who can I contact for practical support when caring for someone with arthritis?",
+        "a": "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits."
+      },
+      {
+        "q": "Can I claim Carer's Allowance?",
+        "a": "GOV.UK says you could get £86.45 a week if you care for someone for at least 35 hours a week and they get a qualifying benefit, such as the daily living part of PIP or Attendance Allowance. You do not have to be related to them or live with them. In Scotland, carers apply for Carer Support Payment instead."
+      },
+      {
+        "q": "How do I get a carer's assessment?",
+        "a": "Contact adult social services at your local council and ask for a carer's assessment. The NHS says it is free and anyone over 18 can ask for one. It can recommend things like a break from caring, help with housework or putting you in touch with local support groups."
+      },
+      {
+        "q": "Can the person I care for get PIP or Attendance Allowance?",
+        "a": "PIP is usually for people under State Pension age when they first claim, if their condition makes daily living or getting around difficult. Attendance Allowance is for people at State Pension age or older whose condition means they need help looking after themselves; GOV.UK lists £76.70 or £114.60 a week. In Scotland, the equivalents are Adult Disability Payment and Pension Age Disability Payment."
+      },
+      {
+        "q": "Where can I get advice about their pain relief?",
+        "a": "Ask their pharmacist or GP. A pharmacist can check what is safe alongside their other medicines without an appointment. For a suddenly hot, red, swollen joint with a high temperature, or if they feel very unwell, contact NHS 111 urgently."
+      }
+    ]
+  },
+  "/guides/what-causes-joint-pain": {
+    "title": "What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis",
+    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP, based on NHS advice.",
+    "question": "What causes joint pain?",
+    "answer": "Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "What causes joint pain?",
+    "sources": [
+      {
+        "name": "NHS: Joint pain",
+        "url": "https://www.nhs.uk/symptoms/joint-pain/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the most common causes of joint pain?",
+        "a": "The NHS lists sprains and strains, osteoarthritis, bursitis, rheumatoid arthritis, gout and joint infection (septic arthritis) as possible causes. Perimenopause and menopause can also cause aching, painful joints because of lower oestrogen levels. Do not self-diagnose: see a GP if you are worried."
+      },
+      {
+        "q": "How do I know if my joint pain is arthritis?",
+        "a": "Only a GP or other health professional can tell you. The NHS says a GP may suspect osteoarthritis if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer stiffness in the morning can be a sign of rheumatoid arthritis."
+      },
+      {
+        "q": "When should I see a GP about joint pain?",
+        "a": "The NHS says see a GP if joint pain stops you doing normal activities or affects your sleep, the pain or swelling is getting worse or keeps coming back, it has not improved after 2 weeks of treating it at home, or your joints are stiff for more than 30 minutes after waking up."
+      },
+      {
+        "q": "When is joint pain an emergency?",
+        "a": "Ask for an urgent GP appointment or contact NHS 111 if the joint is swollen and the skin feels hot, or you feel unwell, have a high temperature or feel hot, cold or shivery. Go to A&E or call 999 for very bad pain after a fall or injury, if you cannot walk or put weight on the joint, or the joint has moved out of place."
+      },
+      {
+        "q": "How can I ease joint pain at home?",
+        "a": "The NHS suggests resting the joint if you can, using an ice pack wrapped in a towel for up to 20 minutes every 2 to 3 hours, asking a pharmacist or GP which painkiller to take, losing weight if you are overweight, and eating a healthy diet and exercising regularly. Do not stop moving the joint completely, and do not smoke."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/can-arthritis-be-prevented": {
+    "title": "Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis",
+    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change, and how to stop it getting worse.",
+    "question": "Can arthritis be prevented?",
+    "answer": "Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Can arthritis be prevented?",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Physical activity guidelines for adults aged 19 to 64",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you prevent osteoarthritis?",
+        "a": "Not altogether, says the NHS, but you may lower your risk by avoiding injury and living a healthy lifestyle: regular exercise, good posture, not staying in one position for too long, and losing weight if you are overweight. The NHS suggests at least 150 minutes of moderate aerobic activity a week, plus strength exercises on 2 or more days."
+      },
+      {
+        "q": "What increases the risk of osteoarthritis?",
+        "a": "The NHS lists joint injury, other joint conditions such as rheumatoid arthritis or gout, getting older, family history, obesity and being a woman. Exercise or a job that puts frequent strain on your joints can also increase the risk."
+      },
+      {
+        "q": "Can you prevent rheumatoid arthritis?",
+        "a": "The NHS does not describe a way to prevent it. Rheumatoid arthritis is an autoimmune condition, and the NHS says it is not clear what triggers it. Your risk is higher if you are a woman, have a family history of it, or smoke. Early diagnosis and treatment can stop it getting worse and reduce the risk of joint damage."
+      },
+      {
+        "q": "Can you prevent gout attacks?",
+        "a": "Healthy lifestyle choices may stop or reduce further attacks. The NHS suggests losing weight if you are overweight (avoiding crash diets), having alcohol-free days and no more than 14 units a week, drinking plenty of fluids, exercising regularly, trying to quit smoking and cutting down on sugary drinks and snacks."
+      },
+      {
+        "q": "Can you stop arthritis getting worse?",
+        "a": "Treatment and self-care can help. The NHS says osteoarthritis does not necessarily get worse over time and can sometimes improve, and regular exercise, losing weight if needed and suitable footwear can help. For rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, ideally within 3 months of persistent symptoms."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/newly-diagnosed-rheumatoid-arthritis": {
+    "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis",
+    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team, with NHS and NICE links.",
+    "question": "Newly diagnosed with rheumatoid arthritis: what to do",
+    "answer": "If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Newly diagnosed with rheumatoid arthritis",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What should I do first after a rheumatoid arthritis diagnosis?",
+        "a": "Start the treatment your rheumatology team offers, ask them to explain the risks and benefits of each option, and find out who your named contact is. NICE says you should have rapid access to specialist care in a flare, information on how to get it, and ongoing monitoring of your medicines."
+      },
+      {
+        "q": "What treatment will I be offered first?",
+        "a": "NICE recommends one conventional disease-modifying medicine (cDMARD), usually methotrexate, leflunomide or sulfasalazine, as soon as possible and ideally within 3 months of persistent symptoms. Hydroxychloroquine may be considered for mild disease. A short course of steroids may be used while the DMARD starts to work."
+      },
+      {
+        "q": "What is the aim of treatment?",
+        "a": "NICE calls it treat-to-target: the aim is remission, or low disease activity if remission cannot be reached. Your team may check blood tests (CRP) and a disease activity score monthly until you reach the target, and may try other medicines, one after another, if the first does not work well enough."
+      },
+      {
+        "q": "Who else can help me?",
+        "a": "NICE says adults with rheumatoid arthritis should have access to a multidisciplinary team, including specialist physiotherapy, occupational therapy if daily tasks or hand function are difficult, a podiatrist for foot problems, and psychological support to help you adjust. You can also ask about self-management education."
+      },
+      {
+        "q": "Will changing my diet help rheumatoid arthritis?",
+        "a": "NICE says there is no strong evidence that changing your diet will help your arthritis, but you could follow the principles of a Mediterranean diet: more bread, fruit, vegetables and fish, less meat, and plant-oil products instead of butter and cheese."
+      },
+      {
+        "q": "Can I keep working with rheumatoid arthritis?",
+        "a": "Many people can. The NHS says early diagnosis and the right treatment let many people go months or even years between flares, which can help them lead full lives and continue regular employment."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/pip-assessment-arthritis": {
+    "title": "How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis",
+    "description": "How the PIP assessment works if you have arthritis: the 12 activities, how points add up, the 'reliably' test, what happens on the day and explaining flares.",
+    "question": "How does the PIP assessment work for arthritis?",
+    "answer": "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "PIP assessment and arthritis",
+    "sources": [
+      {
+        "name": "GOV.UK: Personal Independence Payment (PIP)",
+        "url": "https://www.gov.uk/pip"
+      },
+      {
+        "name": "GOV.UK: PIP, after you've applied",
+        "url": "https://www.gov.uk/pip/after-youve-applied"
+      },
+      {
+        "name": "GOV.UK: PIP assessment guide part 1, the assessment process",
+        "url": "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process"
+      },
+      {
+        "name": "GOV.UK: PIP assessment guide part 2, the assessment criteria",
+        "url": "https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria"
+      },
+      {
+        "name": "GOV.UK: Mandatory reconsideration",
+        "url": "https://www.gov.uk/mandatory-reconsideration"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does a PIP assessment take?",
+        "a": "GOV.UK says the assessment usually takes 1 hour. It can be at an assessment centre, at your home, over the phone or by video call."
+      },
+      {
+        "q": "How many points do you need for PIP?",
+        "a": "PIP has a daily living part and a mobility part, scored separately. In each part, 8 points gets the standard rate and 12 points gets the enhanced rate. Points come from the descriptor chosen for each activity."
+      },
+      {
+        "q": "What does 'reliably' mean in a PIP assessment?",
+        "a": "DWP's assessment guide says you must be able to do an activity safely, to an acceptable standard, as often as you reasonably need to, and in no more than twice the time a person without your condition would usually take. If you cannot, a higher-scoring descriptor should be considered."
+      },
+      {
+        "q": "My arthritis is worse on some days. How is that assessed?",
+        "a": "A descriptor applies if it fits you on more than 50% of days over a 12-month period. If no single descriptor does, the one that applies on the most days is chosen. Explain how often you have bad days, what you cannot do on them and how long they last."
+      },
+      {
+        "q": "Do painkillers affect my PIP score?",
+        "a": "DWP's guide says if medicine lets you do a task reliably when you need to, you would not score for that task. If you have to wait a long time for it to work, for example 2 hours before you can get washed and dressed, that delay should be considered."
+      },
+      {
+        "q": "Can someone come with me to my PIP assessment?",
+        "a": "Yes. GOV.UK says you can have someone with you, for example a friend or support worker. The audio of the assessment is recorded; if you do not want it recorded, contact the assessment provider using the details in your invitation letter."
+      },
+      {
+        "q": "What if I disagree with my PIP decision?",
+        "a": "You can ask DWP to look at the decision again. This is called mandatory reconsideration. GOV.UK says you usually need to ask within one month of the date on your decision letter."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/causes-of-joint-pain-over-50": {
+    "title": "Causes of Joint Pain Over 50: When to See a GP (UK) | Living With Arthritis",
+    "description": "Common causes of joint pain after 50, from osteoarthritis to polymyalgia rheumatica, gout and rheumatoid arthritis, and NHS advice on when to see a GP.",
+    "question": "What causes joint pain over 50?",
+    "answer": "Joint pain is common as you get older. Osteoarthritis is the most common type of arthritis in the UK, and a GP may suspect it from age 45. Polymyalgia rheumatica is rare under 50. Gout, rheumatoid arthritis, bursitis and menopause can also cause joint pain. See a GP if pain stops normal activities or lasts more than 2 weeks.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Joint pain over 50",
+    "sources": [
+      {
+        "name": "NHS: Joint pain",
+        "url": "https://www.nhs.uk/symptoms/joint-pain/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Polymyalgia rheumatica",
+        "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is joint pain normal after 50?",
+        "a": "The NHS says joint pain is common, especially as you get older, but it is not something you have to put up with. See a GP if it stops you doing normal activities or affects your sleep, keeps getting worse or coming back, or has not improved after 2 weeks of treating it at home."
+      },
+      {
+        "q": "What is the most common cause of joint pain over 50?",
+        "a": "Osteoarthritis is the most common type of arthritis in the UK, says the NHS. It most often affects the knees, hips and small joints of the hands. A GP may suspect it if you are 45 or older, your pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes."
+      },
+      {
+        "q": "What is polymyalgia rheumatica?",
+        "a": "Polymyalgia rheumatica (PMR) causes pain, stiffness and inflammation in the muscles around the shoulders, neck and hips. The NHS says the main symptom is morning stiffness lasting longer than 45 minutes. Most people diagnosed are over 65, and it is very rare under 50. See a GP if you have pain and stiffness for more than a week."
+      },
+      {
+        "q": "Could morning stiffness be rheumatoid arthritis?",
+        "a": "It could. The NHS says stiffness that lasts a long time in the morning can be a sign of rheumatoid arthritis, which usually affects the hands, feet and wrists, often on both sides. Early diagnosis matters because early treatment can stop it getting worse, so see a GP."
+      },
+      {
+        "q": "When is joint pain an emergency?",
+        "a": "Ask for an urgent GP appointment or contact NHS 111 if the joint is swollen and the skin feels hot, or you feel unwell or have a high temperature. With PMR, contact a GP or NHS 111 straight away if you get a new headache, jaw pain when eating or problems with your sight. Call 999 for very bad pain after a fall or injury."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/frailty-and-arthritis": {
+    "title": "Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis",
+    "description": "What frailty is, how arthritis pain and stiffness can add to it, and NHS advice on strength, balance, preventing falls and getting help, plus free UK support.",
+    "question": "Frailty and arthritis: how to stay strong and steady",
+    "answer": "NHS England describes frailty as losing your in-built reserves, so a minor illness or a fall can have a big effect. It is more common with age, and arthritis can make staying active harder. The NHS advises being active every day, doing strength and balance activities on at least 2 days a week, and seeing a GP after a fall.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Frailty and arthritis",
+    "sources": [
+      {
+        "name": "NHS England: Supporting people living with frailty",
+        "url": "https://www.england.nhs.uk/ourwork/clinical-policy/older-people/frailty/"
+      },
+      {
+        "name": "NHS: Falls",
+        "url": "https://www.nhs.uk/conditions/falls/"
+      },
+      {
+        "name": "NHS: Physical activity guidelines for older adults",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/"
+      },
+      {
+        "name": "NHS: Balance exercises",
+        "url": "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is frailty?",
+        "a": "NHS England describes frailty as a condition where people lose their in-built reserves and become more likely to be affected by illness. It is more common with age but can happen in younger people. A minor problem, such as an infection, a change in medicines or surgery, can then have a long-term effect on health and independence."
+      },
+      {
+        "q": "Can frailty be prevented or improved?",
+        "a": "NHS England says spotting frailty, or the risk of it, early means steps can be taken to maintain health, reduce vulnerability and delay loss of independence. The NHS advises older adults to be active every day and do activities that improve strength, balance and flexibility on at least 2 days a week."
+      },
+      {
+        "q": "Is exercise safe if I have arthritis and feel frail?",
+        "a": "The NHS says speak to a GP first if you have not exercised for some time or have medical conditions or concerns, and make sure activity suits your fitness. Even light activity, such as getting up to make a cup of tea or moving around your home, counts. Build up slowly, and do balance exercises near a wall or stable chair."
+      },
+      {
+        "q": "What should I do after a fall?",
+        "a": "Call 999 if someone may have injured their head, back, neck or hip, or cannot get up. Contact NHS 111 if they may be in pain, injured or unwell. See a GP if you have had a fall or are worried about your balance: they may refer you to a falls service for strength and balance training, a home check and a medicines review."
+      },
+      {
+        "q": "Who can I call for help and advice?",
+        "a": "Your GP is the first contact for health concerns. Age UK's free Advice Line is 0800 678 1602, open 8am to 7pm every day of the year. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for advice about arthritis and benefits."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/uk-arthritis-helplines-and-support": {
+    "title": "UK Arthritis Helplines Compared: Who to Call (UK guide) | Living With Arthritis",
+    "description": "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
+    "question": "UK arthritis helplines and support: who to call",
+    "answer": "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "UK arthritis helplines compared",
+    "sources": [
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "NRAS: Get support",
+        "url": "https://nras.org.uk/get-support/"
+      },
+      {
+        "name": "Carers UK: Helpline and other support",
+        "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
+      },
+      {
+        "name": "Age UK Advice Line",
+        "url": "https://www.ageuk.org.uk/services/age-uk-advice-line/"
+      },
+      {
+        "name": "Citizens Advice: Contact us",
+        "url": "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/"
+      },
+      {
+        "name": "Citizens Advice Cymru: Contact us",
+        "url": "https://www.citizensadvice.org.uk/wales/about-us/contact-us/contact-us/contact-us/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which arthritis helpline should I call?",
+        "a": "It depends on what you need. Arthritis UK (0800 5200 520) gives information on over 200 conditions. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice."
+      },
+      {
+        "q": "Are arthritis helplines free to call?",
+        "a": "Arthritis UK says calls to its 0800 number are free from within the UK. Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies."
+      },
+      {
+        "q": "What are the helpline opening hours?",
+        "a": "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 9am to 5pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change."
+      },
+      {
+        "q": "Is there an arthritis helpline open at weekends?",
+        "a": "Of the helplines on this page, the Age UK Advice Line (0800 678 1602) is open 8am to 7pm every day of the year, for older people and their families, friends and carers. Citizens Advice's Advicelink in Wales (0800 702 2020) is also open 9am to 1pm on Saturdays. For urgent medical advice at any time, contact NHS 111."
+      },
+      {
+        "q": "Can a helpline give me medical advice?",
+        "a": "No. Arthritis UK says its advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/carer-support-arthritis-uk": {
+    "title": "Support for Carers of Someone With Arthritis (UK guide) | Living With Arthritis",
+    "description": "Help for you as a carer of someone with arthritis: Carer's Allowance (Carer Support Payment in Scotland), Carer's Credit, assessments, leave and helplines.",
+    "question": "Support for you as a carer of someone with arthritis",
+    "answer": "If you care for someone with arthritis for at least 35 hours a week, you may get Carer's Allowance (Carer Support Payment in Scotland), up to £86.45 a week. Carer's Credit can protect your State Pension if you care for 20 hours or more. A free carer's assessment from your council can lead to breaks and practical help.",
+    "updatedAt": "2026-11-29",
+    "breadcrumb": "Support for carers",
+    "sources": [
+      {
+        "name": "GOV.UK: Carer's Allowance",
+        "url": "https://www.gov.uk/carers-allowance"
+      },
+      {
+        "name": "mygov.scot: Carer Support Payment",
+        "url": "https://www.mygov.scot/carer-support-payment"
+      },
+      {
+        "name": "nidirect: Carer's Allowance",
+        "url": "https://www.nidirect.gov.uk/articles/carers-allowance"
+      },
+      {
+        "name": "GOV.UK: Carer's Credit",
+        "url": "https://www.gov.uk/carers-credit"
+      },
+      {
+        "name": "GOV.UK: Carer's leave",
+        "url": "https://www.gov.uk/carers-leave"
+      },
+      {
+        "name": "NHS: Carer's assessments",
+        "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I get paid for caring for someone with arthritis?",
+        "a": "You may get Carer's Allowance if you are 16 or over, care for someone for at least 35 hours a week, are not in full-time education and earn £204 or less a week after tax, National Insurance and expenses. The person you care for must get a qualifying benefit. GOV.UK lists £86.45 a week."
+      },
+      {
+        "q": "Is it different in Scotland, Wales or Northern Ireland?",
+        "a": "In Scotland, you apply for Carer Support Payment from Social Security Scotland instead of Carer's Allowance; mygov.scot lists up to £86.45 a week plus the Scottish Carer Supplement. In England and Wales you apply on GOV.UK. In Northern Ireland, nidirect explains how to claim Carer's Allowance there."
+      },
+      {
+        "q": "What is Carer's Credit?",
+        "a": "GOV.UK says Carer's Credit is a National Insurance credit that helps fill gaps in your National Insurance record, which your State Pension is based on, if you care for someone for at least 20 hours a week. Your income and savings do not affect whether you can get it."
+      },
+      {
+        "q": "How do I get a carer's assessment?",
+        "a": "Contact adult social services at your local council and ask for one. The NHS says a carer's assessment is free and anyone over 18 can ask for one. It looks at how caring affects your health, work, free time and relationships, and can recommend help such as breaks from caring."
+      },
+      {
+        "q": "Can I take time off work to care?",
+        "a": "GOV.UK says employees are entitled to up to one week of unpaid carer's leave every 12 months to give or arrange care for a dependant, from their first day with an employer. You can take it as a whole week or as individual days or half days."
+      },
+      {
+        "q": "Who can I talk to as a carer?",
+        "a": "Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for arthritis and benefits questions."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-29"
+  },
+  "/guides/home-exercises-for-arthritis": {
+    "title": "Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis",
+    "description": "Simple strength and flexibility exercises you can do at home with arthritis, based on NHS and NICE guidance. Plain steps, and when to speak to your GP.",
+    "question": "Home exercises for arthritis",
+    "answer": "Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.",
+    "updatedAt": "2026-11-30",
+    "breadcrumb": "Home exercises",
+    "sources": [
+      {
+        "name": "NHS: Sitting exercises",
+        "url": "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/sitting-exercises/"
+      },
+      {
+        "name": "NHS: Strength exercises",
+        "url": "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment and support",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NICE NG226: Osteoarthritis in over 16s (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will exercise make my arthritis worse?",
+        "a": "The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly."
+      },
+      {
+        "q": "What do I need to do exercises at home?",
+        "a": "The NHS says to choose a solid, stable chair without wheels, sit with your feet flat on the floor and your knees at right angles, wear loose comfortable clothing and keep some water handy. For the sitting routine it advises avoiding chairs with arms, because they restrict movement."
+      },
+      {
+        "q": "How often should I do them?",
+        "a": "The NHS says to try the sitting and strength exercises at least twice a week, and to combine them with flexibility and balance routines. Build up slowly and increase the repetitions gradually over time."
+      },
+      {
+        "q": "Should I see a GP before I start?",
+        "a": "The NHS says to speak to a GP first if you have not exercised for some time, or if you have medical conditions or concerns. Your GP may also refer you to a physiotherapist, who can give you an exercise plan to follow at home."
+      },
+      {
+        "q": "What does NICE say about exercise for osteoarthritis?",
+        "a": "NICE says everyone with osteoarthritis should be offered exercise tailored to their needs, such as local muscle strengthening and general aerobic fitness. It says supervised sessions can be considered, and that exercise can be combined with education or behaviour change support. NICE names exercise and weight management, where appropriate, as the core treatments, along with information and support."
+      },
+      {
+        "q": "When should I speak to someone about my symptoms?",
+        "a": "The NHS says to see your GP if you have persistent osteoarthritis symptoms, so they can confirm the diagnosis and arrange treatment. NICE advises seeking follow-up if your plan is not working within the time you agreed."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-30"
+  },
+  "/guides/osteoarthritis-exercise-older-adults": {
+    "title": "Gentle Exercise for Older Adults With Osteoarthritis | Living With Arthritis",
+    "description": "How much activity adults aged 65 and over should aim for, how to start gently with osteoarthritis and where to get a plan. Based on NHS and NICE guidance.",
+    "question": "Gentle exercise for older adults with osteoarthritis",
+    "answer": "The NHS says adults aged 65 and over should be active every day, even lightly, and do strength, balance and flexibility activities on at least 2 days a week. For osteoarthritis, exercise is one of the most important treatments at any age. Start gently and agree a plan with your GP.",
+    "updatedAt": "2026-11-30",
+    "breadcrumb": "Exercise for older adults",
+    "sources": [
+      {
+        "name": "NHS: Physical activity guidelines for older adults",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/"
+      },
+      {
+        "name": "NHS: Osteoarthritis treatment and support",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NICE NG226: Osteoarthritis in over 16s (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much activity should adults aged 65 and over do?",
+        "a": "The NHS says to be active every day, even if it is only light activity, and to do activities that improve strength, balance and flexibility on at least 2 days a week. It also says to aim for at least 150 minutes of moderate intensity activity a week, or 75 minutes of vigorous activity if you are already active, or a mix of both, and to break up long periods of sitting or lying down."
+      },
+      {
+        "q": "Is exercise safe with osteoarthritis?",
+        "a": "The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level, and that regular exercise that builds muscle usually helps improve symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS also advises asking your GP or physiotherapist for a plan, because too much too quickly can damage joints."
+      },
+      {
+        "q": "What counts as light or moderate activity?",
+        "a": "The NHS says light activity is moving rather than sitting or lying down, such as making a cup of tea, dusting or walking slowly. Moderate activity raises your heart rate and makes you breathe faster, and you can still talk but not sing. Examples include walking for health, water aerobics, riding a bike and dance for fitness."
+      },
+      {
+        "q": "What counts as strengthening?",
+        "a": "The NHS lists yoga, pilates, tai chi, working with resistance bands, lifting weights, carrying heavy shopping bags and body-weight exercises. It says to do them to the point where you need a short rest before repeating, and that they are in addition to your 150 minutes of aerobic activity."
+      },
+      {
+        "q": "I am worried about falling. Can exercise help?",
+        "a": "The NHS says that if you have fallen or are worried about falling, exercises to improve your strength, balance and flexibility will help make you stronger and feel more confident on your feet."
+      },
+      {
+        "q": "When should I see a GP about joint pain?",
+        "a": "The NHS says to see your GP if you have persistent symptoms. It says a GP may suspect osteoarthritis if you are 45 or older, your joint pain gets worse the more you use the joint, and any morning stiffness lasts less than 30 minutes. Longer morning stiffness can be a sign of rheumatoid arthritis."
+      }
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-11-30"
+  },
+  "/guides/pip-resources-compared": {
+    "title": "PIP Help Compared: Where to Get PIP Guidance in the UK | Living With Arthritis",
+    "description": "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how the PIP assessment process works for arthritis.",
+    "question": "PIP help compared: where to get guidance",
+    "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "PIP help compared",
+    "sources": [
+      {
+        "name": "GOV.UK: Personal Independence Payment (PIP)",
+        "url": "https://www.gov.uk/pip"
+      },
+      {
+        "name": "Citizens Advice: Personal Independence Payment (PIP)",
+        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/"
+      },
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "Turn2us: Benefits calculator and grants search",
+        "url": "https://www.turn2us.org.uk/"
+      },
+      {
+        "name": "Disability Rights UK: PIP guidance",
+        "url": "https://www.disabilityrightsuk.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where can I get free help with a PIP claim?",
+        "a": "Citizens Advice gives free, independent help with eligibility, the claim form, assessments and challenging a decision, online, by phone and in person. Local advice services and disability charities can also help. Our helpline can talk through how arthritis affects daily living and mobility, and our PIP guide explains each stage of the claim."
+      },
+      {
+        "q": "Which PIP guidance is best for arthritis?",
+        "a": "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, such as ours and Arthritis UK's, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities."
+      },
+      {
+        "q": "How does the PIP assessment process work?",
+        "a": "You start a claim, complete the 'How your disability affects you' form, and may then be invited to an assessment with a health professional. They suggest how you score against 12 activities; a DWP case manager decides. Eight points gives the standard rate of a part and 12 points the enhanced rate. Our assessment guide explains each step."
+      },
+      {
+        "q": "Can you get PIP for osteoarthritis?",
+        "a": "PIP is not awarded for a diagnosis label. It is based on how your condition affects your daily living and mobility on most days, and whether you can do each activity reliably: safely, to an acceptable standard, repeatedly and in a reasonable time. Osteoarthritis can score points where pain, stiffness or fatigue limit activities in that way."
+      },
+      {
+        "q": "What evidence helps a PIP claim for arthritis?",
+        "a": "Evidence that shows how you manage on most days: a diary of daily living and mobility over a few weeks, prescription lists, care plans, and letters or reports from your GP, physiotherapist or rheumatology team. Describe bad days as well as good ones, and how long tasks take. Our free PIP evidence diary is a simple way to record this."
+      },
+      {
+        "q": "What if my PIP claim is turned down?",
+        "a": "You can ask the DWP to look at the decision again. This is called mandatory reconsideration, and you usually have one month from the date on your decision letter. Citizens Advice gives free help with reconsiderations and with appeals to a tribunal if the decision does not change."
+      }
+    ]
+  },
+  "/guides/self-management-arthritis": {
+    "title": "Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis",
+    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",
+    "question": "Self-management for arthritis: what helps day to day",
+    "answer": "Self-management means the things you do yourself, alongside your treatment, to live well with arthritis. The NHS advises keeping active, keeping to a healthy weight, pacing activities and using pain relief sensibly. The mix differs by type: exercise and weight matter most in osteoarthritis, while prescribed medicines control inflammation in rheumatoid arthritis.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "Self-management for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does self-management mean for arthritis?",
+        "a": "It means the everyday steps you take yourself, alongside your medical treatment: staying active, pacing tasks, managing pain, looking after your weight, sleep and mood, and knowing what to do in a flare. It does not mean managing without help; your GP, physiotherapist and care team stay part of the plan."
+      },
+      {
+        "q": "Can self-management replace my arthritis medication?",
+        "a": "No. For inflammatory types such as rheumatoid arthritis, NICE recommends starting a disease-modifying medicine as soon as possible, because it controls the inflammation that damages joints. Self-management sits alongside prescribed treatment and can make it work better. Never stop a prescribed medicine without talking to your care team."
+      },
+      {
+        "q": "What self-management helps osteoarthritis most?",
+        "a": "The NHS says regular exercise, losing weight if you are overweight and wearing suitable footwear can help osteoarthritis, and that it does not necessarily get worse over time. Strengthening the muscles around a joint supports it, and a physiotherapist can help you build up activity gradually and safely."
+      },
+      {
+        "q": "How do I pace myself with arthritis?",
+        "a": "Break bigger jobs into smaller parts, spread demanding tasks through the day or week, and plan rest breaks before you are exhausted rather than after. Many people keep a simple diary of activity, pain and fatigue for a few weeks to spot the pattern of good and bad days, then plan around it."
+      },
+      {
+        "q": "What should I do when my arthritis flares?",
+        "a": "Ease off the affected joint without stopping movement completely, use the pain relief your GP or pharmacist has advised, and follow any flare plan you have agreed with your care team. Contact your GP or NHS 111 if a joint is hot and swollen, you have a temperature, or a flare is much worse than usual or does not settle."
+      },
+      {
+        "q": "Does self-management differ by type of arthritis?",
+        "a": "Yes. In osteoarthritis, activity, muscle strength and weight are central. In rheumatoid arthritis and other inflammatory types, taking disease-modifying medicines as prescribed and keeping monitoring blood tests matters most, with activity and pacing on top. In gout, long-term urate-lowering treatment and lifestyle changes reduce further attacks. Your care team can advise on your type."
+      }
+    ]
+  },
+  "/guides/arthritis-diagnosis-guide": {
+    "title": "Arthritis Blood Tests Explained: What They Show (2026) | Living With Arthritis",
+    "description": "Which blood tests show arthritis? ESR, CRP, rheumatoid factor and anti-CCP explained in plain English, plus what results can and cannot prove. UK guide.",
+    "question": "How is arthritis diagnosed?",
+    "answer": "Arthritis is usually diagnosed by a GP or rheumatologist from your symptoms, an examination of your joints and, where needed, blood tests or scans. Osteoarthritis is often diagnosed from symptoms alone. Inflammatory types such as rheumatoid arthritis need blood tests and a prompt specialist referral, because early treatment protects joints.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "Arthritis diagnosis guide",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: Arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How is arthritis diagnosed?",
+        "a": "A GP or specialist asks about your symptoms and examines your joints. Osteoarthritis is often diagnosed from the pattern of symptoms alone: the NHS says a GP may suspect it if you are 45 or older, pain is worse when you use the joint and morning stiffness lasts less than 30 minutes. If an inflammatory type is possible, blood tests and a referral to rheumatology follow."
+      },
+      {
+        "q": "What happens at a GP appointment for joint pain?",
+        "a": "The GP will ask when the pain started, which joints are affected, how long morning stiffness lasts and what the pain stops you doing. They will examine the joints for swelling, warmth, movement and strength, and may arrange blood tests. Many people are diagnosed and given a treatment plan by their GP; others are referred to a rheumatologist or physiotherapist."
+      },
+      {
+        "q": "Which blood tests are used to diagnose arthritis?",
+        "a": "Tests for inflammation (ESR and CRP) show whether inflammation is present but not its cause. Rheumatoid factor and anti-CCP antibodies support a diagnosis of rheumatoid arthritis, and a uric acid test supports gout. Blood tests alone cannot confirm or rule out arthritis: some people with rheumatoid arthritis have normal results, so the specialist weighs the tests alongside your symptoms and examination."
+      },
+      {
+        "q": "Will I need an X-ray or scan to diagnose arthritis?",
+        "a": "Not always. Osteoarthritis is usually diagnosed without an X-ray, although one may be arranged if the diagnosis is unclear or another problem needs ruling out. X-rays can show joint damage in established arthritis. Ultrasound can show inflammation in and around joints, and MRI is sometimes used to look at early inflammation or damage in more detail."
+      },
+      {
+        "q": "How quickly should I be referred to a rheumatologist?",
+        "a": "NICE recommends that a GP refers anyone with suspected persistent joint inflammation (synovitis) that has no clear cause promptly, within 3 working days, because starting treatment early protects joints. A hot, swollen joint with a high temperature needs urgent same-day advice, as it can be a joint infection. In England you also have a legal right to start consultant-led treatment within 18 weeks of referral, although actual waits vary."
+      },
+      {
+        "q": "What happens after I am diagnosed with arthritis?",
+        "a": "You should leave with a treatment plan: medicines if they are needed, activity and pain-relief advice, and a follow-up arrangement. Inflammatory types need regular monitoring, including blood tests while on disease-modifying medicines. Ask what to do in a flare and who to contact between appointments. Our newly diagnosed guide sets out the first steps and the support available."
+      }
+    ]
+  },
+  "/guides/first-rheumatology-appointment": {
+    "title": "Your First Rheumatology Appointment: How to Prepare | Living With Arthritis",
+    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask, and what happens at the appointment and afterwards.",
+    "question": "How to prepare for your first rheumatology appointment",
+    "answer": "Prepare for your first rheumatology appointment by tracking your symptoms for a few weeks: where it hurts, morning stiffness and how long it lasts, swelling and what helps. Take a list of your medicines, your questions and any recent test results. The specialist will examine your joints and may arrange blood tests or scans.",
+    "updatedAt": "2026-12-01",
+    "breadcrumb": "First rheumatology appointment",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NICE NG100: Rheumatoid arthritis in adults (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What happens at a first rheumatology appointment?",
+        "a": "The specialist (a rheumatologist, sometimes with a specialist nurse) takes a detailed history: when symptoms started, which joints are affected, and how they affect your daily life. They examine your joints and may check your skin, nails, heart and lungs. Blood tests, and sometimes an X-ray or ultrasound scan, are often arranged, and you may be weighed and asked for a urine sample."
+      },
+      {
+        "q": "What should I take to my first rheumatology appointment?",
+        "a": "Take a list of all your medicines, including anything you buy yourself and any supplements, plus your allergies. Take your symptom notes and any photographs of swollen joints or rashes, recent blood test results or scan reports if you have them, and your written questions. Wear loose clothing so the specialist can examine your joints easily."
+      },
+      {
+        "q": "Will I get a diagnosis at my first rheumatology appointment?",
+        "a": "Often the specialist can make or strongly suspect a diagnosis on the day, but not always. Some diagnoses need blood test or scan results first, and early inflammatory arthritis can be hard to pin down. If the diagnosis is not certain, you should still leave knowing what happens next: which tests are planned, when you will be seen again and who to contact in the meantime."
+      },
+      {
+        "q": "What questions should I ask at my first rheumatology appointment?",
+        "a": "Ask what type of arthritis they think you have and how sure they are; what treatment they recommend and why; what the medicines' benefits and side effects are and which monitoring blood tests you will need; what to do in a flare; how active you should stay; and who to contact between appointments if things get worse."
+      },
+      {
+        "q": "Can I take someone with me to my rheumatology appointment?",
+        "a": "Yes, you can usually take a relative or friend. They can help you remember what was said, add things you might forget about how your symptoms affect you, and take notes. If you need an interpreter or other support, contact the department before the appointment so it can be arranged."
+      },
+      {
+        "q": "What happens after my first rheumatology appointment?",
+        "a": "The department writes to your GP with the diagnosis and plan, and you should receive a copy. Treatment may start on the day or after test results. For inflammatory arthritis, NICE recommends starting a disease-modifying medicine as soon as possible after diagnosis, with regular blood-test monitoring. You will usually have a follow-up appointment and a contact number for the specialist nurse team."
+      }
+    ]
+  },
+  "/guides/hand-exercises-arthritis": {
+    "title": "Hand Exercises for Arthritis: Gentle Hand and Finger Exercises | Living With Arthritis",
+    "description": "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
+    "question": "Hand exercises for arthritis",
+    "answer": "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Hand exercises for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Hand pain",
+        "url": "https://www.nhs.uk/symptoms/hand-pain/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the best hand exercises for arthritis?",
+        "a": "Gentle mobility exercises suit most arthritic hands: slowly bending and straightening each finger, making fist shapes, touching your thumb to each fingertip, and spreading your fingers wide on a table. Warm your hands first in warm water or with a wheat bag. Little and often works better than one long session."
+      },
+      {
+        "q": "How often should I do hand exercises?",
+        "a": "Little and often through the day is a good pattern: a few minutes of gentle movement several times a day, rather than one long session. Build up gradually as your hands allow, and keep going on good days and bad days, with smaller movements when your hands are sore."
+      },
+      {
+        "q": "Should I exercise my hands during a flare?",
+        "a": "During a flare, rest your hands briefly and use a cold pack if a joint is hot and swollen, but keep some gentle movement so your fingers do not stiffen up. Make the movements smaller and stop anything that causes sharp pain. If a joint is very hot and swollen and you have a high temperature or feel unwell, get urgent medical advice the same day."
+      },
+      {
+        "q": "Is it normal for hand exercises to hurt?",
+        "a": "A mild ache while you exercise is common and usually settles quickly. Sharp pain is a signal to stop or make the movement smaller. If your hands are clearly worse the next day, do less next time. Pain that keeps building, or a joint that stays hot and swollen, needs medical advice."
+      },
+      {
+        "q": "Can hand exercises help my grip?",
+        "a": "Yes. Gentle grip practice, such as squeezing a soft ball or a sponge and holding for a few seconds before releasing, helps the hand muscles keep working. Avoid hard gripping during a flare, and stop if squeezing causes sharp pain. A physiotherapist or hand therapist can tailor grip work to your hands."
+      },
+      {
+        "q": "When should I get help about my hands?",
+        "a": "Get urgent same-day advice for a hot, swollen joint with a high temperature, a finger or thumb you suddenly cannot move, or new numbness. See your GP if pain is not settling, your hands keep swelling, or exercises are not helping after a few weeks. You may be referred to a physiotherapist, occupational therapist or hand therapist."
+      }
+    ]
+  },
+  "/guides/hip-exercises-arthritis": {
+    "title": "Hip Exercises for Arthritis: A Gentle Home Exercise Guide | Living With Arthritis",
+    "description": "Gentle hip exercises for arthritis to do at home: strengthening and mobility moves, how to progress safely, walking aids, and when to get help.",
+    "question": "Hip exercises for arthritis at home",
+    "answer": "The best hip exercises for arthritis strengthen the buttock and thigh muscles and keep the joint moving: bridges, sit-to-stands, side leg lifts and supported standing exercises, done little and often at home. Use a chair or worktop for balance, build up gradually, and keep pain at a manageable level.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Hip exercises for arthritis",
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NICE NG226: Osteoarthritis in over 16s (recommendations)",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: Physical activity guidelines for adults aged 19 to 64",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the best hip exercises for arthritis?",
+        "a": "Exercises that strengthen the buttock and thigh muscles, such as bridges, sit-to-stands, side leg lifts and supported standing knee lifts, combined with gentle mobility work and regular aerobic activity like walking, cycling or swimming. NICE recommends tailored strengthening and aerobic exercise as a core treatment for osteoarthritis."
+      },
+      {
+        "q": "How often should I do hip exercises at home?",
+        "a": "Do the strengthening routine 2 or 3 times a week on non-consecutive days, with gentle movement most days. Start with a few repetitions of each exercise and build up over several weeks. Aerobic activity on other days helps you build towards the activity levels the NHS recommends."
+      },
+      {
+        "q": "Is it normal for my hip to ache after exercise?",
+        "a": "Mild aching up to about 4 out of 10 that settles within 24 hours is common, especially when you start, and is not a sign of harm. If pain is higher, lasts into the next day, or you are limping more, make the exercises smaller or do fewer repetitions next time."
+      },
+      {
+        "q": "Can I exercise during a hip flare?",
+        "a": "Yes, gently. Keep moving with smaller, easier movements and reduce how much you do, then build back up as the flare settles. Avoid anything that causes sharp pain. If a flare is not settling, or the joint is hot and swollen and you feel unwell, get medical advice."
+      },
+      {
+        "q": "Is walking good for an arthritic hip?",
+        "a": "Yes, for most people. Walking builds general fitness and keeps the hip moving. Start with short walks on flat ground, wear supportive shoes, and consider a walking stick held in the opposite hand if you limp. If walking is very painful, cycling or exercise in water are good alternatives."
+      },
+      {
+        "q": "When should I get help about hip pain?",
+        "a": "Get urgent advice if you cannot bear weight on the leg, have had a fall or injury, or a joint is hot and swollen with a high temperature. See your GP or a physiotherapist if pain is not improving or is limiting your daily life. After a hip replacement, follow your surgical team's advice on exercises and positions to avoid."
+      }
+    ]
+  },
+  "/guides/arthritis-peer-support": {
+    "title": "Arthritis Peer Support: Finding a Support Group in the UK | Living With Arthritis",
+    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect Groups work.",
+    "question": "Arthritis peer support groups: how to find and join one",
+    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and Arthritis UK, NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Arthritis peer support",
+    "sources": [
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      },
+      {
+        "name": "NHS: Living with rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
+      },
+      {
+        "name": "Arthritis UK: Get help",
+        "url": "https://www.arthritis-uk.org/get-help/"
+      },
+      {
+        "name": "NRAS: Get support",
+        "url": "https://nras.org.uk/get-support/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a peer support group for arthritis?",
+        "a": "A peer support group brings together people who live with arthritis to talk, share experiences and swap practical tips about things like flares, pacing and treatment side effects. Groups are not clinics: no individual medical advice is given, and they sit alongside your GP and care team rather than replacing them."
+      },
+      {
+        "q": "How do I join a local peer support group for joint pain?",
+        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. Arthritis UK and NRAS list local groups on their websites. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
+      },
+      {
+        "q": "Are arthritis peer support groups free?",
+        "a": "Our Connect Groups are free to join, and the online communities run by Arthritis UK and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
+      },
+      {
+        "q": "What happens at a peer support group?",
+        "a": "Mostly, people talk: what is working for them, what is hard at the moment, and practical questions about daily life with arthritis. Our Connect Groups have up to 30 people and are run by a physiotherapist. You do not have to share your medical history, and you can just listen until you feel ready to join in."
+      },
+      {
+        "q": "Is arthritis peer support available online?",
+        "a": "Yes. Arthritis UK runs Arthritis Connect, a free online community and app. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
+      },
+      {
+        "q": "Can peer support help if I have just been diagnosed?",
+        "a": "Yes. Talking to people further along the same road can make a new diagnosis feel less overwhelming, and groups are a good place to ask the everyday questions that do not fit into a short appointment. Our newly diagnosed guide sets out the first steps, and a group can help you put them into practice."
+      }
+    ]
+  },
+  "/guides/supporting-someone-with-arthritis": {
+    "title": "Supporting Someone With Arthritis: Practical Help for Carers | Living With Arthritis",
+    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to call for advice.",
+    "question": "Supporting someone with arthritis: practical help at home",
+    "answer": "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday 9am to 5pm) and Carers UK can advise you too.",
+    "updatedAt": "2026-12-02",
+    "breadcrumb": "Supporting someone with arthritis",
+    "sources": [
+      {
+        "name": "NHS: Carer's assessments",
+        "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/"
+      },
+      {
+        "name": "Carers UK: Helpline and other support",
+        "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
+      },
+      {
+        "name": "NHS: Living with osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/living-with/"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can I help someone with arthritis manage pain at home?",
+        "a": "Help them keep to the pain relief plan agreed with their GP or pharmacist, and ask the pharmacist what is safe alongside their other medicines. Heat can ease stiff joints and a cold pack can calm a hot, swollen one. Pacing helps too: spreading tasks through the day with rest breaks, rather than doing everything on a good day and paying for it afterwards."
+      },
+      {
+        "q": "What should I do when the person I care for has a flare?",
+        "a": "During a flare, take over the heavy tasks, encourage rest with some gentle movement so joints do not seize up, and help with their usual pain relief. Most flares settle in a few days. Get urgent advice from NHS 111 if a joint is suddenly hot, red and swollen and they have a high temperature or feel very unwell, as this can be a joint infection."
+      },
+      {
+        "q": "How can I help them move around the home safely?",
+        "a": "Keep walkways and stairs clear, make sure lighting is good, and put everyday things within easy reach so they do not have to stretch or climb. Aids such as tap turners, grab rails and a raised chair can help. An occupational therapist can assess the home: ask their GP or your local council's adult social services how to arrange this."
+      },
+      {
+        "q": "How do I help with medicines safely?",
+        "a": "You can organise medicines, set reminders and keep a list of what they take and when, which is also useful at appointments. Never change a dose or stop a medicine yourself: if side effects or the routine are a problem, ask their pharmacist or GP for a medicines review. A pharmacist can also check new over-the-counter products are safe with their prescriptions."
+      },
+      {
+        "q": "Who can I contact for practical support as a carer?",
+        "a": "Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice."
+      },
+      {
+        "q": "How do I look after myself as a carer?",
+        "a": "Caring is tiring, and your health matters too. A carer's assessment from your local council can recommend a break from caring, help at home or local support groups for carers. Tell your own GP that you are a carer, accept offers of help from family and friends, and look at the money and rights guides on this site: Carer's Allowance and carer's leave may apply to you."
+      }
+    ]
+  }
 }

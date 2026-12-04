@@ -3,6 +3,8 @@
 // the first HTML response so /conditions/:slug/:subpage is not an empty
 // SPA shell (the same Soft 404 pattern as blog posts).
 
+import childSafety from "../src/data/childArthritisSafety.json";
+import { childSafetyBodyHtml } from "./lib/child-safety.mjs";
 import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
@@ -13,9 +15,10 @@ import {
 } from "../src/data/conditionSubpages";
 import { conditionBySlug } from "../src/data/exerciseConditionRecommendations";
 import { buildSubpageFaqs } from "../src/data/conditionSubpageFaqs";
+import { revisedSinceReview } from "../src/lib/routeSchema.ts";
 import {
-  conditionSubpageTitle,
-  conditionSubpageDescription,
+  conditionSubpageTitleFor,
+  conditionSubpageDescriptionFor,
 } from "../src/data/conditionSubpageMeta";
 
 const OUT = resolve("scripts/condition-head-data.json");
@@ -27,12 +30,12 @@ function esc(value: string): string {
     .replace(/>/g, "&gt;");
 }
 
-function pageTitle(name: string, subpage: SubpageSlug): string {
-  return conditionSubpageTitle(name, subpage);
+function pageTitle(slug: string, name: string, subpage: SubpageSlug): string {
+  return conditionSubpageTitleFor(slug, name, subpage);
 }
 
-function pageDescription(name: string, subpage: SubpageSlug): string {
-  return conditionSubpageDescription(name, subpage);
+function pageDescription(slug: string, name: string, subpage: SubpageSlug): string {
+  return conditionSubpageDescriptionFor(slug, name, subpage);
 }
 
 function extraSectionsHtml(
@@ -63,11 +66,24 @@ function bodyHtml(
 ): string {
   const extra = extraSectionsHtml(content);
   if (subpage === "symptoms" && "commonSymptoms" in content) {
+    const table = content.table
+      ? `<table><caption>${esc(content.table.caption)}</caption><thead><tr>${content.table.headers
+          .map((h) => `<th scope="col">${esc(h)}</th>`)
+          .join("")}</tr></thead><tbody>${content.table.rows
+          .map(
+            (row) =>
+              `<tr>${row
+                .map((cell, i) => (i === 0 ? `<th scope="row">${esc(cell)}</th>` : `<td>${esc(cell)}</td>`))
+                .join("")}</tr>`,
+          )
+          .join("")}</tbody></table>`
+      : "";
     return [
       `<p>${esc(content.intro)}</p>`,
-      `<h2>Common symptoms of ${esc(name.toLowerCase())}</h2>`,
+      `<h2>${esc(content.symptomsHeading ?? `Common symptoms of ${name.toLowerCase()}`)}</h2>`,
       `<ul>${content.commonSymptoms.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>`,
-      `<h2>When to see your GP</h2>`,
+      table,
+      `<h2>${esc(content.gpHeading ?? "When to see your GP")}</h2>`,
       `<p>${esc(content.whenToSeeGP)}</p>`,
       extra,
     ].join("");
@@ -114,6 +130,10 @@ const data: Record<
     about: string;
     bodyHtml: string;
     faqs: { q: string; a: string }[];
+    reviewStatus?: string;
+    summaryReviewNote?: string;
+    sources?: {name: string; url: string}[];
+    keyTakeaways?: string[];
   }
 > = {};
 
@@ -125,17 +145,23 @@ for (const [slug, pages] of Object.entries(conditionSubpages)) {
     const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, slug);
     const route = `/conditions/${slug}/${subpage}`;
     data[route] = {
-      title: `${pageTitle(cond.name, subpage)} | Living With Arthritis`.slice(
+      title: `${pageTitle(slug, cond.name, subpage)} | Living With Arthritis`.slice(
         0,
         115,
       ),
-      description: pageDescription(cond.name, subpage),
+      description: pageDescription(slug, cond.name, subpage),
       question: sub.headline,
-      answer: sub.intro,
+      answer: "quickAnswer" in sub && sub.quickAnswer ? sub.quickAnswer : sub.intro,
       breadcrumb: sub.headline,
       about: cond.name,
-      bodyHtml: bodyHtml(cond.name, subpage, sub),
+      bodyHtml: (slug === "juvenile-arthritis" ? childSafetyBodyHtml() : "") + bodyHtml(cond.name, subpage, sub),
+      ...(slug === "juvenile-arthritis" ? {reviewStatus: "pending", summaryReviewNote: childSafety.pending, sources: childSafety.sources.map(s => ({name: s.label, url: s.url}))}
+        : revisedSinceReview(route) ? {reviewStatus: "pending", summaryReviewNote: `Editorial safety update: ${revisedSinceReview(route)}. Awaiting separate clinical review. Earlier review dates do not attest to this revision.`}
+        : {}),
       faqs: faqs.map((f) => ({ q: f.question, a: f.answer })),
+      ...("keyTakeaways" in sub && (sub.keyTakeaways?.length ?? 0) >= 3
+        ? { keyTakeaways: sub.keyTakeaways }
+        : {}),
     };
   }
 }

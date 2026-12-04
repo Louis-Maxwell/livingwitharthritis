@@ -17,6 +17,7 @@ const FAQS = [
   { q: 'Is prevention still worth it later in life?', a: 'Yes. While the biggest gains come from acting in your 40s and 50s, strength training, weight-bearing activity and mineral intake continue to protect joints, bones and muscle at any age — including your 70s and 80s.' },
   { q: 'What is the difference between prevention and management?', a: 'Prevention aims to delay or reduce the severity of MSK conditions before they develop or worsen. Management addresses a condition that already exists. The two overlap heavily — most preventative strategies (strength, movement, weight, diet) also form the backbone of good management.' },
   { q: 'How does preventative MSK health connect to frailty in later life?', a: 'The strength, balance and bone-density work that prevents arthritis progression in your 40s and 50s is the same foundation that prevents frailty, falls and muscle loss in your 70s and beyond. Preventative MSK health is really a life-course strategy, not a one-off fix.' },
+  { q: 'I have just been diagnosed with arthritis. Is it too late for prevention?', a: 'No. Prevention and management overlap heavily: the strength training, weight management, movement variety and diet principles that delay arthritis also slow its progression once it has started, and they continue to protect your bones, muscles and balance at any age. A new diagnosis is a good reason to start, not a reason to stop.' },
 ];
 
 export default function PreventativeMSKHealth() {
@@ -27,7 +28,7 @@ export default function PreventativeMSKHealth() {
       description: 'How adults aged 40–60 can prevent arthritis progression. Early signs, posture, load management, and when to seek a physio.',
       author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/preventative-msk-health',
     };
     const faq = {
@@ -74,7 +75,7 @@ export default function PreventativeMSKHealth() {
 
       <section id="prevention-vs-management" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">2. Prevention vs management: what's the difference?</h2>
-        <p className="leading-relaxed">Prevention aims to delay or reduce the severity of a condition before it develops or worsens. Management addresses a condition that already exists. In practice the two overlap heavily — the same strength training, weight management, movement variety and diet principles that prevent MSK problems are also the backbone of managing them once they've started. This is why our guides on exercise and diet apply whether you're trying to stay ahead of a problem or already living with one.</p>
+        <p className="leading-relaxed">Prevention aims to delay or reduce the severity of a condition before it develops or worsens. Management addresses a condition that already exists. In practice the two overlap heavily — the same strength training, weight management, movement variety and diet principles that prevent MSK problems are also the backbone of managing them once they've started. This is why our guides on exercise and diet apply whether you're trying to stay ahead of a problem or already living with one. If you have recently been diagnosed, our <Link to="/guides/self-management-arthritis" className="text-primary underline">self-management guide</Link> shows how those same principles work day to day.</p>
       </section>
 
       <section id="posture" className="mb-12">
@@ -107,6 +108,7 @@ export default function PreventativeMSKHealth() {
           <li><strong>GP:</strong> swelling, redness, hot joint, prolonged morning stiffness over an hour, fatigue with joint pain</li>
           <li><strong>Specialist:</strong> suspected inflammatory arthritis, family history, multiple small joints affected</li>
         </ul>
+        <p className="leading-relaxed mt-4">If you are waiting for tests or a first appointment, our <Link to="/guides/arthritis-diagnosis-guide" className="text-primary underline">arthritis diagnosis guide</Link> explains how arthritis is diagnosed, and <Link to="/guides/first-rheumatology-appointment" className="text-primary underline">your first rheumatology appointment</Link> explains what to expect and how to prepare.</p>
       </section>
 
       <section id="life-course" className="mb-12 bg-muted/30 p-6 rounded-lg">
@@ -124,6 +126,8 @@ export default function PreventativeMSKHealth() {
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">
         <h2 className="text-2xl font-bold mb-4">Related guides</h2>
         <ul className="space-y-2">
+          <li><Link to="/guides/can-arthritis-be-prevented" className="text-primary underline">Can arthritis be prevented?</Link></li>
+          <li><Link to="/guides/what-causes-joint-pain" className="text-primary underline">What causes joint pain?</Link></li>
           <li><Link to="/guides/musculoskeletal-health" className="text-primary underline">Musculoskeletal health</Link></li>
           <li><Link to="/living-with-arthritis" className="text-primary underline">Living with arthritis</Link></li>
           <li><Link to="/guides/diet" className="text-primary underline">Anti-inflammatory diet</Link></li>

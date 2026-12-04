@@ -28,6 +28,33 @@ export function routePatterns(paths) {
   return [...out].sort();
 }
 
+/**
+ * Exact prerendered paths plus app-only prefixes. Used instead of
+ * `/blog/:slug` wildcards so unknown slugs are noindexed on the SPA shell.
+ */
+export function knownPathPatterns(exactPaths, spaPrefixes = []) {
+  const out = new Set();
+  for (const p of exactPaths || []) {
+    if (!p || p === '*' || p === '/') continue;
+    const normalised = String(p).replace(/\/+$/, '') || '/';
+    const src = normalised
+      .split('/')
+      .map((seg) => seg.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      .join('/');
+    out.add(`^${src}/?$`);
+  }
+  for (const p of spaPrefixes || []) {
+    if (!p) continue;
+    const normalised = String(p).replace(/\/+$/, '') || '/';
+    const src = normalised
+      .split('/')
+      .map((seg) => seg.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      .join('/');
+    out.add(`^${src}(?:/.*)?$`);
+  }
+  return [...out].sort();
+}
+
 export function buildFallbackScript(patterns) {
   return `<script id="fallback-noindex">(function(){try{var p=location.pathname;if(p==="/"||p==="/index.html")return;var r=${JSON.stringify(patterns).replace(/</g, '\\u003c')};for(var i=0;i<r.length;i++){if(new RegExp(r[i]).test(p))return;}var h=document.head,m=h.querySelectorAll('meta[name="robots"],meta[name="googlebot"],link[rel="canonical"]');for(var j=0;j<m.length;j++)m[j].parentNode.removeChild(m[j]);var n=document.createElement("meta");n.name="robots";n.content="noindex, follow";h.appendChild(n);}catch(e){}})();</script>`;
 }

@@ -30,7 +30,7 @@ const URL = `${BASE}${PATH}`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  name: "Understanding Pain – UK Arthritis Guide",
+  name: "Understanding Pain – Arthritis Guide for the UK",
   description:
     "Learn about pain types — inflammatory, mechanical, focal, systemic, bilateral, fibromyalgia, acute, chronic and neuropathic — and how to talk about pain with your GP.",
   url: URL,
@@ -484,6 +484,12 @@ const UnderstandingPain = () => (
       >
         <p className="text-sm font-semibold text-foreground m-0 mb-3">Related help</p>
         <ul className="text-sm text-muted-foreground space-y-2 m-0 list-disc list-inside">
+          <li>
+            <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">
+              What causes joint pain?
+            </Link>{" "}
+            — common causes and when to get help
+          </li>
           <li>
             <Link to="/guides/arthritis-pain-relief" className="text-primary underline underline-offset-2">
               Arthritis pain relief

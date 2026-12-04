@@ -164,6 +164,16 @@ const data: ConditionPageData = {
       answer:
         "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune).",
     },
+    {
+      question: "Which drinks make gout worse?",
+      answer:
+        "Beer and spirits are the drinks most often linked to attacks, because alcohol raises uric acid and slows its removal. Sugary fizzy drinks also raise uric acid. Water is the safest everyday choice, and staying well hydrated helps your kidneys clear urate.",
+    },
+    {
+      question: "What should I do during a gout attack?",
+      answer:
+        "Rest the joint, apply a wrapped cold pack, and contact your GP promptly — an NSAID, colchicine or a short steroid course may be offered. Keep taking any prescribed urate-lowering medicine unless your clinician tells you to stop.",
+    },
   ],
   sources: [
     {
@@ -180,6 +190,16 @@ const data: ConditionPageData = {
       label: "Gout symptoms",
       to: "/conditions/gout/symptoms",
       desc: "Early signs of a gout attack, big-toe pain, and when to see a GP",
+    },
+    {
+      label: "Arthritis and alcohol",
+      to: "/blog/arthritis-and-alcohol-uk",
+      desc: "What drinking does to uric acid, joints and medicines",
+    },
+    {
+      label: "Self-management for arthritis",
+      to: "/guides/self-management-arthritis",
+      desc: "Daily habits and flare planning that support treatment",
     },
     {
       label: "Febuxostat for gout",

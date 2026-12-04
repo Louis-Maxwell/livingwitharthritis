@@ -1,5 +1,7 @@
+import technical from "../data/priorityPageTechnical.json" with { type: "json" };
 import records from "../data/reviewRecords.json" with { type: "json" };
 import libraryStatus from "../data/libraryReviewStatus.json" with { type: "json" };
+import revisedSince from "../data/revisedSinceReview.json" with { type: "json" };
 import { conditionSubpages } from "../data/conditionSubpages.ts";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -31,7 +33,17 @@ export function medicalEntityForRoute(route: string, fallback = "Arthritis infor
   };
 }
 
+/** Revision date when a page changed after its review record (see revisedSinceReview.json). */
+export function revisedSinceReview(route: string): string | undefined {
+  for (const [key, date] of Object.entries(revisedSince as Record<string, string>)) {
+    if (key.startsWith("_")) continue;
+    if (key.endsWith("/*") ? route.startsWith(key.slice(0, -1)) : route === key) return date;
+  }
+  return undefined;
+}
+
 export function recordedRouteReview(route: string): string | undefined {
+  if (revisedSinceReview(route)) return undefined;
   const direct = (records.pages as Record<string, string>)[route];
   if (direct) return direct;
   const m = /^\/conditions\/([^/]+)\/(symptoms|treatment|exercises|diet)$/.exec(route);
@@ -47,7 +59,8 @@ export function recordedRouteReview(route: string): string | undefined {
 type Node = Record<string, unknown>;
 /** Keep one page and one FAQ node after hydration, with recorded review only. */
 export function normaliseRouteSchemaEntries(entries: unknown[], route: string, preferred: boolean[] = []): unknown[] {
-  const normaliseMedical = /^\/(conditions|library|exercises)(\/|$)/.test(route) || route === "/guides/benefits-pip";
+  const technicalMeta = (technical as Record<string, {title:string;updatedAt:string}>)[route];
+  const normaliseMedical = Boolean(technicalMeta) || /^\/(conditions|library|exercises)(\/|$)/.test(route) || route === "/guides/benefits-pip";
   const review = recordedRouteReview(route);
   let pageSeen = false;
   let faqSeen = false;
@@ -70,7 +83,8 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
       pageSeen = true;
       node["@id"] = `${BASE}${route}#webpage`;
       node.url = `${BASE}${route}`;
-      node["@type"] = route === "/guides/benefits-pip" ? "WebPage" : "MedicalWebPage";
+      node["@type"] = ["/guides/benefits-pip", "/resources/pip-evidence-diary"].includes(route) ? "WebPage" : "MedicalWebPage";
+      if (technicalMeta) { node.name = technicalMeta.title; node.dateModified = technicalMeta.updatedAt; delete node.datePublished; }
       const entity = medicalEntityForRoute(route, String((node.about as Node)?.name || node.headline || node.name || "Arthritis information"));
       if (entity) node.about = { ...((node.about && typeof node.about === "object" && !Array.isArray(node.about)) ? node.about as Node : {}), ...entity };
       delete node.reviewedBy;
@@ -90,4 +104,4 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
     .sort((a, b) => Number(Boolean(preferred[b.index])) - Number(Boolean(preferred[a.index])))
     .forEach(({ value, index }) => { output[index] = visit(value); });
   return output;
-                                                          }
+}

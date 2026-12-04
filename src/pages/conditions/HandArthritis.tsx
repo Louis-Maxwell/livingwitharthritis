@@ -35,7 +35,7 @@ const jsonLd = {
   "url": URL,
   "inLanguage": "en-GB",
   "datePublished": "2025-06-01",
-  "dateModified": "2026-05-13",
+  "dateModified": "2026-12-02",
   "author": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE },
   "publisher": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE, "logo": { "@type": "ImageObject", "url": `${BASE}/og/landing-share.png` } },
   "about": {
@@ -68,7 +68,8 @@ const faqLd = {
     /* Added 2026-07-28; covered by Louis Maxwell's clinical review of all site content (recorded 23 and 26 Oct 2026, HCPC PH128483). Deliberately broader than the
        existing "first signs" FAQ above (which covers only early signs)
        to avoid near-duplicate content. */
-    { "@type": "Question", "name": "What are the signs of arthritis in hands?", "acceptedAnswer": { "@type": "Answer", "text": "Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved." } }
+    { "@type": "Question", "name": "What are the signs of arthritis in hands?", "acceptedAnswer": { "@type": "Answer", "text": "Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved." } },
+    { "@type": "Question", "name": "Where can I find a step-by-step hand exercise routine?", "acceptedAnswer": { "@type": "Answer", "text": "Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain." } }
   ]
 };
 
@@ -218,7 +219,7 @@ const HandArthritis = () => (
         </motion.div>
 
         <Section icon={Dumbbell} title="What are the best exercises for hand arthritis?">
-          <p>A short daily routine maintains range of motion and grip strength better than any supplement. Aim for 5 minutes, twice a day, in a warm room or after a warm shower.</p>
+          <p>A short daily routine maintains range of motion and grip strength better than any supplement. Aim for 5 minutes, twice a day, in a warm room or after a warm shower. Our <Link to="/guides/hand-exercises-arthritis" className="text-primary underline">step-by-step hand exercises guide</Link> walks through the full routine with pacing advice.</p>
           <h3>Range of motion</h3>
           <ul>
             <li><strong>Fist-to-fan</strong> — close into a soft fist, then fully open. 10 reps each hand.</li>
@@ -293,6 +294,7 @@ const HandArthritis = () => (
             {
               title: "Exercises & movement",
               links: [
+                { label: "Hand exercises for arthritis (home guide)", to: "/guides/hand-exercises-arthritis" },
                 { label: "Hand & finger exercises", to: "/exercises" },
                 { label: "Tai Chi for joint health", to: "/exercises/tai-chi-for-balance" },
                 { label: "Exercises to avoid", to: "/guides/exercise" },
@@ -320,6 +322,7 @@ const HandArthritis = () => (
               title: "Support",
               links: [
                 { label: "Managing flare-ups", to: "/arthritis-flare-ups" },
+                { label: "Self-management for arthritis", to: "/guides/self-management-arthritis" },
                 { label: "Help while waiting for care", to: "/arthritis-waiting-list-help" },
                 { label: "Self-help tool", to: "/self-help" },
               ],

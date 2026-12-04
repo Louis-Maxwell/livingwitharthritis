@@ -1,11 +1,12 @@
 ﻿import { useParams, Navigate, Link } from "react-router-dom";
+import ChildArthritisSafety from "@/components/conditions/ChildArthritisSafety";
 import REVIEW_RECORDS from "@/data/reviewRecords.json";
 import { useEffect } from "react";
 import Header from "@/components/Header";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import Footer from "@/components/Footer";
 import SeoHead from "@/components/SeoHead";
-import { conditionSubpageTitle, conditionSubpageDescription } from "@/data/conditionSubpageMeta";
+import { conditionSubpageTitleFor, conditionSubpageDescriptionFor } from "@/data/conditionSubpageMeta";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import SocialShareButtons from "@/components/SocialShareButtons";
 import NextReadStrip from "@/components/NextReadStrip";
@@ -20,6 +21,13 @@ import {
 } from "@/data/conditionSubpages";
 import { conditionBySlug } from "@/data/exerciseConditionRecommendations";
 import { buildSubpageFaqs } from "@/data/conditionSubpageFaqs";
+import geoPageSchema from "@/data/geo-page-schema.json";
+import AnswerBox from "@/components/seo/AnswerBox";
+import KeyTakeaways from "@/components/article/KeyTakeaways";
+import GeoPageActions from "@/components/geo/GeoPageActions";
+import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import { revisedSinceReview } from "@/lib/routeSchema";
+import ArticleCitations from "@/components/blog/ArticleCitations";
 import {
   Activity,
   Stethoscope,
@@ -33,6 +41,33 @@ import {
 
 const BASE = "https://livingwitharthritis.org.uk";
 
+type GeoSchemaEntry = {
+  about?: Record<string, unknown> | Record<string, unknown>[];
+  reviewedBy?: string;
+  lastReviewed?: string;
+  dateModified?: string;
+  citations?: { name: string; url: string }[];
+};
+const GEO_SCHEMA = geoPageSchema as unknown as Record<string, GeoSchemaEntry>;
+
+/**
+ * The one date source for a subpage edition: the geo schema entry when it
+ * carries one, otherwise the recorded condition-subpage review date.
+ * Juvenile arthritis has its own recorded edition date. Only real,
+ * recorded dates are ever used — never "today".
+ */
+function subpageDateModified(path: string, condSlug: string): string {
+  return GEO_SCHEMA[path]?.dateModified
+    ?? (condSlug === "juvenile-arthritis" ? "2026-11-24" : REVIEW_RECORDS.conditionSubpage);
+}
+
+const formatGbDate = (iso: string) =>
+  new Date(`${iso}T00:00:00`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+
 const isSubpage = (v: string | undefined): v is SubpageSlug =>
   !!v && (subpageSlugs as readonly string[]).includes(v);
 
@@ -43,12 +78,12 @@ const subpageIcon: Record<SubpageSlug, typeof Activity> = {
   diet: Apple,
 };
 
-function subpageTitle(condName: string, subpage: SubpageSlug): string {
-  return conditionSubpageTitle(condName, subpage);
+function subpageTitle(condSlug: string, condName: string, subpage: SubpageSlug): string {
+  return conditionSubpageTitleFor(condSlug, condName, subpage);
 }
 
-function subpageDescription(condName: string, subpage: SubpageSlug): string {
-  return conditionSubpageDescription(condName, subpage);
+function subpageDescription(condSlug: string, condName: string, subpage: SubpageSlug): string {
+  return conditionSubpageDescriptionFor(condSlug, condName, subpage);
 }
 
 /**
@@ -70,9 +105,9 @@ const ConditionSubpagePage = () => {
     const path = `/conditions/${cond.slug}/${subpage}`;
     const url = `${BASE}${path}`;
     const subLabel = subpageLabel[subpage];
-    const title = subpageTitle(cond.name, subpage);
-    const description = subpageDescription(cond.name, subpage);
-    const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, cond.slug);
+    const title = subpageTitle(cond.slug, cond.name, subpage);
+    const description = subpageDescription(cond.slug, cond.name, subpage);
+    const geo = GEO_SCHEMA[path];
 
     const medicalLd = {
       "@context": "https://schema.org",
@@ -81,7 +116,7 @@ const ConditionSubpagePage = () => {
       description,
       url,
       inLanguage: "en-GB",
-      about: {
+      about: geo?.about ?? {
         "@type": "MedicalCondition",
         name: cond.name,
         url: cond.hasConditionPage ? `${BASE}/conditions/${cond.slug}` : undefined,
@@ -91,30 +126,63 @@ const ConditionSubpagePage = () => {
         audienceType: "Patient",
         geographicArea: { "@type": "Country", name: "United Kingdom" },
       },
-      dateModified: new Date().toISOString().slice(0, 10),
+      // Only real dates: never stamp "today" as the modified date.
+      dateModified: subpageDateModified(path, cond.slug),
+      // reviewedBy is only attached when the review record covers this edition.
+      ...(geo?.reviewedBy === "maxwell"
+        ? { reviewedBy: LOUIS_MAXWELL_REF, ...(geo.lastReviewed ? { lastReviewed: geo.lastReviewed } : {}) }
+        : {}),
+      ...(geo?.citations?.length
+        ? { citation: geo.citations.map((c) => ({ "@type": "CreativeWork", name: c.name, url: c.url })) }
+        : {}),
+    };
+    // An Article node alongside the MedicalWebPage one, so article-level
+    // extractors see a headline, the organisation as author and the same
+    // recorded modified date. Dates come only from subpageDateModified.
+    const articleLd = {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: title,
+      description,
+      url,
+      inLanguage: "en-GB",
+      dateModified: medicalLd.dateModified,
+      // Person entry for the named clinical reviewer, under the same gate as
+      // the MedicalWebPage node above: attached only where the review record
+      // covers this edition, so article extractors see who reviewed it.
+      ...(geo?.reviewedBy === "maxwell"
+        ? { reviewedBy: LOUIS_MAXWELL_REF, ...(geo.lastReviewed ? { lastReviewed: geo.lastReviewed } : {}) }
+        : {}),
+      author: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
+      publisher: { "@type": "Organization", name: "Living With Arthritis", url: BASE },
     };
     // BreadcrumbList intentionally not emitted here — <PageBreadcrumb> below covers it.
     // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
-    const s = document.createElement("script");
-    s.type = "application/ld+json";
-    s.text = JSON.stringify(medicalLd);
-    document.head.appendChild(s);
-    return () => s.remove();
+    const nodes = [medicalLd, articleLd].map((ld) => {
+      const s = document.createElement("script");
+      s.type = "application/ld+json";
+      s.text = JSON.stringify(ld);
+      document.head.appendChild(s);
+      return s;
+    });
+    return () => nodes.forEach((n) => n.remove());
   }, [condition, subpage]);
 
   if (!isSubpage(subpage)) return <Navigate to="/conditions/arthritis" replace />;
   const cond = condition ? conditionBySlug.get(condition) : undefined;
   const content = condition ? conditionSubpages[condition] : undefined;
+  const pendingRevision = condition ? revisedSinceReview(`/conditions/${condition}/${subpage}`) : undefined;
   if (!cond || !content) {
     return <Navigate to={cond?.hasConditionPage ? `/conditions/${cond.slug}` : "/conditions/arthritis"} replace />;
   }
 
   const sub = content[subpage];
   const path = `/conditions/${cond.slug}/${subpage}`;
+  const dateModified = subpageDateModified(path, cond.slug);
   const subLabel = subpageLabel[subpage];
   const lcName = cond.name.toLowerCase();
-  const title = subpageTitle(cond.name, subpage);
-  const description = subpageDescription(cond.name, subpage);
+  const title = subpageTitle(cond.slug, cond.name, subpage);
+  const description = subpageDescription(cond.slug, cond.name, subpage);
   const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, cond.slug);
 
   const Icon = subpageIcon[subpage];
@@ -141,7 +209,7 @@ const ConditionSubpagePage = () => {
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-10 max-w-4xl">
         {/* Hero */}
         <header className="mb-10">
-          <div className="flex items-center gap-2 text-primary mb-3">
+          <div className={`flex items-center gap-2 mb-3 ${cond.slug === "juvenile-arthritis" ? "text-foreground" : "text-primary"}`}>
             <Icon className="w-5 h-5" />
             <span className="text-sm font-medium">
               {cond.name} • {subLabel}
@@ -151,14 +219,28 @@ const ConditionSubpagePage = () => {
             {sub.headline}
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">{sub.intro}</p>
+          <p className="text-sm text-muted-foreground mt-4">
+            By Living With Arthritis · Last updated{" "}
+            <time dateTime={dateModified}>{formatGbDate(dateModified)}</time>
+          </p>
         </header>
+
+        {cond.slug === "juvenile-arthritis" && <ChildArthritisSafety />}
+        {"quickAnswer" in sub && sub.quickAnswer && (
+          <AnswerBox question={`What is ${lcName} and what are the main symptoms?`}>
+            <p>{sub.quickAnswer}</p>
+          </AnswerBox>
+        )}
+        {"keyTakeaways" in sub && (sub.keyTakeaways?.length ?? 0) >= 3 && (
+          <KeyTakeaways html="" title={sub.headline} items={sub.keyTakeaways} heading="Key takeaways" />
+        )}
 
         {/* Subpage-specific content */}
         {subpage === "symptoms" && (
           <>
             <section className="mb-10">
               <h2 className="text-xl font-semibold text-foreground mb-4">
-                Common symptoms of {cond.name.toLowerCase()}
+                {(sub as typeof content.symptoms).symptomsHeading ?? `Common symptoms of ${cond.name.toLowerCase()}`}
               </h2>
               <ul className="space-y-2">
                 {(sub as typeof content.symptoms).commonSymptoms.map((s, i) => (
@@ -169,10 +251,41 @@ const ConditionSubpagePage = () => {
                 ))}
               </ul>
             </section>
+            {(sub as typeof content.symptoms).table && (
+              <section className="mb-10">
+                <div className="overflow-x-auto rounded-xl border border-border">
+                  <table className="w-full text-sm text-left">
+                    <caption className="caption-top px-4 py-3 text-left font-semibold text-foreground">
+                      {(sub as typeof content.symptoms).table!.caption}
+                    </caption>
+                    <thead className="bg-muted/50">
+                      <tr>
+                        {(sub as typeof content.symptoms).table!.headers.map((h) => (
+                          <th key={h} scope="col" className="px-4 py-3 font-semibold text-foreground">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {(sub as typeof content.symptoms).table!.rows.map((row) => (
+                        <tr key={row[0]} className="border-t border-border align-top">
+                          {row.map((cell, ci) =>
+                            ci === 0 ? (
+                              <th key={ci} scope="row" className="px-4 py-3 font-medium text-foreground">{cell}</th>
+                            ) : (
+                              <td key={ci} className="px-4 py-3 text-foreground/85">{cell}</td>
+                            ),
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
             <section className="mb-10 bg-destructive/5 border border-destructive/20 rounded-xl p-5 flex gap-3">
               <AlertTriangle className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
               <div>
-                <h2 className="font-semibold text-foreground mb-1">When to see your GP</h2>
+                <h2 className="font-semibold text-foreground mb-1">{(sub as typeof content.symptoms).gpHeading ?? "When to see your GP"}</h2>
                 <p className="text-sm text-foreground">{(sub as typeof content.symptoms).whenToSeeGP}</p>
               </div>
             </section>
@@ -212,7 +325,7 @@ const ConditionSubpagePage = () => {
               to="/guides/exercise"
               className="inline-flex items-center gap-2 text-primary font-medium hover:underline"
             >
-              See joint-by-joint exercise guides for {cond.shortName} <ArrowRight className="w-4 h-4" />
+              {cond.slug === "juvenile-arthritis" ? "General exercise information, not a child-specific programme" : <>See joint-by-joint exercise guides for {cond.shortName}</>} <ArrowRight className="w-4 h-4" />
             </Link>
           </section>
         )}
@@ -267,6 +380,8 @@ const ConditionSubpagePage = () => {
               )}
             </section>
           ))}
+
+        <GeoPageActions path={path} title={sub.headline} />
 
         {/* People also ask — long-tail question keywords + FAQPage schema */}
         <section className="mb-10">
@@ -341,7 +456,12 @@ const ConditionSubpagePage = () => {
         <SocialShareButtons title={title} slug={`conditions/${cond.slug}/${subpage}`} />
 
         <div className="mt-8 space-y-6">
-          <EducationalDisclaimerBox lastReviewed={REVIEW_RECORDS.conditionSubpage} />
+          {GEO_SCHEMA[path]?.citations?.length ? (
+            <ArticleCitations
+              citations={GEO_SCHEMA[path].citations!.map((c) => ({ label: c.name, url: c.url }))}
+            />
+          ) : null}
+          <EducationalDisclaimerBox lastReviewed={pendingRevision ? undefined : REVIEW_RECORDS.conditionSubpage} reviewStatus={pendingRevision ? "pending" : "reviewed"} pendingText={`Editorial safety update: ${pendingRevision ?? "24 November 2026"}. Awaiting separate clinical review. Earlier review dates do not attest to this revision.`} />
           <TopicClusterNav path={path} />
           <MedicalDisclaimerStrip variant="short" />
         </div>

@@ -82,7 +82,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const FootAndAnkleArthritis = () => (
   <>
     <Helmet>
-      <title>Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)</title>
+      <title>Foot & Ankle Arthritis: Symptoms & Treatment (UK)</title>
       <meta name="description" content="UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist." />
       <meta name="keywords" content="foot arthritis, ankle arthritis, hallux rigidus, big toe arthritis, midfoot arthritis, ankle osteoarthritis, rheumatoid foot, arthritis footwear UK, ankle exercises arthritis" />
       <meta property="og:title" content="Foot & Ankle Arthritis – Symptoms, Footwear & Exercises" />

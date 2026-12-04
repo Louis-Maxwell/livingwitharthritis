@@ -53,9 +53,33 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   },
 
   {
+    path: "/conditions/arthritis",
+    title: "What is arthritis?",
+    description: "Types, symptoms, diagnosis and treatment — start with the main arthritis overview.",
+    cluster: "condition",
+  },
+  {
     path: "/guides/understanding-pain",
     title: "Understanding pain",
     description: "Pain types explained — inflammatory, mechanical, neuropathic and more — plus questions for your GP.",
+    cluster: "condition",
+  },
+  {
+    path: "/guides/what-causes-joint-pain",
+    title: "What causes joint pain?",
+    description: "Common causes of joint pain, how to ease it at home and when to see a GP or get urgent help, based on NHS advice.",
+    cluster: "condition",
+  },
+  {
+    path: "/guides/can-arthritis-be-prevented",
+    title: "Can arthritis be prevented?",
+    description: "What lowers your risk of osteoarthritis, rheumatoid arthritis and gout, and how to stop arthritis getting worse.",
+    cluster: "condition",
+  },
+  {
+    path: "/guides/causes-of-joint-pain-over-50",
+    title: "Causes of joint pain over 50",
+    description: "Osteoarthritis, polymyalgia rheumatica, gout and more, and when to see a GP, based on NHS advice.",
     cluster: "condition",
   },
 
@@ -76,6 +100,18 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     path: "/guides/hip-exercises-for-osteoarthritis",
     title: "Hip exercises for osteoarthritis",
     description: "A safe, physio-aligned hip OA routine with warm-up, strength work and progression.",
+    cluster: "msk",
+  },
+  {
+    path: "/guides/hand-exercises-arthritis",
+    title: "Hand exercises for arthritis",
+    description: "Gentle hand and finger exercises for arthritis: a home routine, a flare plan and when to get help.",
+    cluster: "msk",
+  },
+  {
+    path: "/guides/hip-exercises-arthritis",
+    title: "Hip exercises for arthritis",
+    description: "Gentle hip exercises to do at home: strengthening and mobility moves, safe progression and walking aids.",
     cluster: "msk",
   },
   {
@@ -137,6 +173,54 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/newly-diagnosed-rheumatoid-arthritis",
+    title: "Newly diagnosed with rheumatoid arthritis",
+    description: "First steps, the treatment NICE recommends and who can help after a rheumatoid arthritis diagnosis.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/arthritis-diagnosis-guide",
+    title: "Arthritis diagnosis guide",
+    description: "How arthritis is diagnosed in the UK: the GP appointment, referral to rheumatology, blood tests and scans explained, and typical timescales.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/first-rheumatology-appointment",
+    title: "Your first rheumatology appointment",
+    description: "How to prepare: what to track and photograph, what to take, the questions to ask and what happens on the day.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/frailty-and-arthritis",
+    title: "Frailty and arthritis",
+    description: "What frailty is and NHS advice on strength, balance and preventing falls when you have arthritis.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/uk-arthritis-helplines-and-support",
+    title: "UK arthritis helplines compared",
+    description: "Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK: numbers, hours and who to call.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/carer-support-arthritis-uk",
+    title: "Support for carers",
+    description: "Carer's Allowance, Carer Support Payment in Scotland, Carer's Credit, carer's assessments and carer's leave.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/home-exercises-for-arthritis",
+    title: "Home exercises for arthritis",
+    description: "Gentle NHS sitting and strength routines you can do at home, with repetitions and when to speak to a GP.",
+    cluster: "msk",
+  },
+  {
+    path: "/guides/osteoarthritis-exercise-older-adults",
+    title: "Exercise for older adults with osteoarthritis",
+    description: "NHS activity targets for adults aged 65 and over and how to start gently with osteoarthritis.",
+    cluster: "msk",
+  },
+  {
     path: "/guides/frailty-management-hub",
     title: "Frailty management",
     description: "A coordinated plan for older adults living with frailty.",
@@ -155,6 +239,42 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
     cluster: "support",
   },
   {
+    path: "/guides/pip-assessment-arthritis",
+    title: "How the PIP assessment works",
+    description: "The 12 activities, how points add up, the 'reliably' test and how to explain arthritis that comes and goes.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/pip-resources-compared",
+    title: "PIP help compared",
+    description: "The main sources of free PIP guidance compared: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/self-management-arthritis",
+    title: "Self-management for arthritis",
+    description: "Keeping active, pacing, pain, weight, sleep and flare plans: the day-to-day techniques that help alongside treatment.",
+    cluster: "lifestyle",
+  },
+  {
+    path: "/guides/caring-for-someone-with-arthritis",
+    title: "Caring for someone with arthritis",
+    description: "Who to contact as a carer in the UK: benefits, carer's assessments, medical questions and peer support.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/arthritis-peer-support",
+    title: "Arthritis peer support",
+    description: "Finding and joining peer support groups for joint pain: local groups, online communities and our Connect Groups.",
+    cluster: "support",
+  },
+  {
+    path: "/guides/supporting-someone-with-arthritis",
+    title: "Supporting someone with arthritis",
+    description: "Practical help for carers at home: pain relief, flares, medicines, moving around safely and who to call.",
+    cluster: "support",
+  },
+  {
     path: "/guides/free-arthritis-resources-uk",
     title: "Free arthritis resources UK",
     description: "Free Living With Arthritis guides, home physio routines, PIP diary and flare tools — charity 1218461.",
@@ -162,7 +282,7 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   },
   {
     path: "/guides/uk-arthritis",
-    title: "UK arthritis guide",
+    title: "Arthritis guide for the UK",
     description: "Pathways, services and the realities of UK care.",
     cluster: "support",
   },

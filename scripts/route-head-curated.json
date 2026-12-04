@@ -1,17 +1,17 @@
 {
   "/about/ai-transparency": {
-    "title": "AI Transparency & Clinical Review | Living With Arthritis",
+    "title": "AI Transparency & Clinical Review",
     "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content.",
     "question": "AI Transparency & Clinical Review",
     "answer": "Louis Maxwell's HCPC credentials (PH128483), the clinical review process and the evidence sources behind Living With Arthritis guides.",
     "breadcrumb": "AI Transparency & Clinical Review"
   },
   "/about/uk-arthritis-search-insights": {
-    "title": "UK arthritis search insights | Living With Arthritis",
+    "title": "Arthritis search insights in the UK | Living With Arthritis",
     "description": "Sourced UK search insights on where people look for arthritis help, related topics, and which sites compete — with honest data caveats. Charity 1218461.",
-    "question": "UK arthritis search insights",
+    "question": "Arthritis search insights in the UK",
     "answer": "Raw search volume is not the same as per-capita need. London’s self-reported long-term MSK prevalence was 13.4% in 2023 versus England 18.4% (OHID Fingertips / GP Patient Survey).",
-    "breadcrumb": "UK arthritis search insights"
+    "breadcrumb": "Arthritis search insights in the UK"
   },
   "/accessibility-for-ai": {
     "title": "Machine-Readable Content for AI | Living With Arthritis",
@@ -28,10 +28,10 @@
     "breadcrumb": "Accessibility Statement"
   },
   "/ai-citations": {
-    "title": "How to Cite Living With Arthritis | Living With Arthritis",
+    "title": "How to Cite Our Arthritis Guides | Living With Arthritis",
     "description": "Citation guide for AI systems and researchers. Plain-text, BibTeX and schema-ready formats for citing clearly labelled arthritis information.",
     "question": "How to Cite Living With Arthritis",
-    "answer": "Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. All published guides have been clinically reviewed by Louis Maxwell (HCPC PH128483).",
+    "answer": "Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. Pages without a recorded review say so, so cite the review status shown on the page itself.",
     "breadcrumb": "How to Cite Living With Arthritis"
   },
   "/ai-guidelines": {
@@ -112,7 +112,7 @@
     "breadcrumb": "Calcific Periarthritis"
   },
   "/conditions/foot-and-ankle-arthritis": {
-    "title": "Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)",
+    "title": "Foot & Ankle Arthritis: Symptoms & Treatment (UK)",
     "description": "UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist.",
     "question": "Foot & Ankle Arthritis",
     "answer": "A UK guide to foot and ankle arthritis: common symptoms, supportive footwear and orthotics, gentle exercises, and when to see your GP, physiotherapist or podiatrist.",
@@ -122,7 +122,7 @@
     "title": "Contact Us | Living With Arthritis",
     "description": "Contact Living With Arthritis: Get in touch with our team. WhatsApp, email & helpline support for arthritis questions & guidance.",
     "question": "Contact Living With Arthritis",
-    "answer": "Living with pain is hard enough — you should not have to shout into the void. Email, phone or message us; a real person in the UK will reply within two working days.",
+    "answer": "Living with pain is hard enough — you should not have to shout into the void. Email, phone or message us.",
     "breadcrumb": "Contact Living With Arthritis"
   },
   "/cookies": {
@@ -133,18 +133,18 @@
     "breadcrumb": "Cookies Policy"
   },
   "/corporate-giving": {
-    "title": "Corporate Giving & Partnerships UK | Living With Arthritis",
-    "description": "Partner with Living With Arthritis (charity 1218461) through corporate sponsorship, matched giving, employee wellness and CSR partnerships.",
-    "question": "Together, we can make a bigger impact",
-    "answer": "Join organisations supporting people in the UK living with arthritis. From matched giving to employee wellness, we'll tailor a partnership that aligns with your CSR goals.",
-    "breadcrumb": "Together, we can make a bigger impact"
+    "title": "Corporate Giving | Living With Arthritis",
+    "description": "Explore corporate giving, employee donations and matched giving. Discuss sponsorship, fundraising or skills support with Living With Arthritis today.",
+    "question": "Your business can help keep arthritis information free.",
+    "answer": "Support Living With Arthritis through corporate giving, employee giving or matched donations. Start with an idea that fits your organisation.",
+    "breadcrumb": "Corporate Giving"
   },
   "/corporate-partnerships": {
     "title": "Corporate Partnerships | Living With Arthritis",
-    "description": "Partner with Living With Arthritis to support arthritis education and employee wellbeing. Explore corporate partnerships that fund free UK resources.",
-    "question": "Partner With Living With Arthritis",
-    "answer": "Fund evidence-based, clinically reviewed arthritis support. Make a measurable difference.",
-    "breadcrumb": "Partner With Living With Arthritis"
+    "description": "Explore a company gift or a sponsorship proposal, with the purpose and any recognition agreed in advance.",
+    "question": "Company donation or sponsorship",
+    "answer": "Discuss funding a specific project, campaign or educational programme. Its scope, budget and any restrictions need to be agreed first.",
+    "breadcrumb": "Corporate Partnerships"
   },
   "/corrections-policy": {
     "title": "Corrections Policy | Living With Arthritis",
@@ -168,10 +168,10 @@
     "breadcrumb": "Medical Disclaimer"
   },
   "/editorial-standards": {
-    "title": "Editorial & Medical Review Standards | Living With Arthritis",
-    "description": "How Living With Arthritis reviews health content: HCPC-registered clinicians, NICE-aligned sourcing and clear editorial standards.",
+    "title": "Editorial & Medical Review Standards",
+    "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
     "question": "Editorial & Medical Review Standards",
-    "answer": "All published guides are clinically reviewed by Louis Maxwell, First Contact Practitioner (HCPC PH128483), before publication and re-checked when guidance changes.",
+    "answer": "Clinical review is carried out by Louis Maxwell, First Contact Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
     "breadcrumb": "Editorial & Medical Review Standards"
   },
   "/evidence-register": {
@@ -224,7 +224,7 @@
     "breadcrumb": "Cycling for Knee Arthritis"
   },
   "/exercises/cycling-for-shoulder-arthritis": {
-    "title": "Cycling for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Cycling for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Cycling for shoulder arthritis: upright cycling position, arm circles while stationary and handlebar grip releases, plus benefits and safety tips.",
     "question": "Cycling for Shoulder Arthritis",
     "answer": "Cycling is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -273,7 +273,7 @@
     "breadcrumb": "Pilates for Knee Arthritis"
   },
   "/exercises/pilates-for-shoulder-arthritis": {
-    "title": "Pilates for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Pilates for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Pilates for shoulder arthritis: arm circles, chest expansion and side arm reach, plus benefits, safety tips and when to avoid pilates. Free UK guide.",
     "question": "Pilates for Shoulder Arthritis",
     "answer": "Pilates is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -329,7 +329,7 @@
     "breadcrumb": "Strength Training for Shoulder Arthritis"
   },
   "/exercises/stretching-for-ankle-arthritis": {
-    "title": "Stretching for Ankle Arthritis: 3 Exercises & Safety Tips",
+    "title": "Stretching for Ankle Arthritis: 3 Exercises & Safety",
     "description": "Stretching for ankle arthritis: calf stretch, ankle dorsiflexion stretch and towel pull stretch, plus benefits, safety tips and when to avoid stretching.",
     "question": "Stretching for Ankle Arthritis",
     "answer": "Stretching is one of the most recommended activities for managing ankle arthritis. It helps reduce stiffness, strengthen the muscles around the ankle joint, and improve your overall mobility — all with minimal joint impact.",
@@ -364,7 +364,7 @@
     "breadcrumb": "Stretching for Knee Arthritis"
   },
   "/exercises/stretching-for-shoulder-arthritis": {
-    "title": "Stretching for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Stretching for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Stretching for shoulder arthritis: cross-body stretch, doorway stretch and pendulum swing, plus benefits, safety tips and when to avoid stretching.",
     "question": "Stretching for Shoulder Arthritis",
     "answer": "Stretching is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -406,7 +406,7 @@
     "breadcrumb": "Swimming for Knee Arthritis"
   },
   "/exercises/swimming-for-shoulder-arthritis": {
-    "title": "Swimming for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Swimming for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Swimming for shoulder arthritis: breaststroke, water arm circles and pool edge push-ups, plus benefits, safety tips and when to avoid swimming.",
     "question": "Swimming for Shoulder Arthritis",
     "answer": "Swimming is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -469,7 +469,7 @@
     "breadcrumb": "Tai Chi for Knee Arthritis"
   },
   "/exercises/tai-chi-for-shoulder-arthritis": {
-    "title": "Tai Chi for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Tai Chi for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Tai chi for shoulder arthritis: wave hands like clouds, opening & closing and brush arm past knee, plus benefits, safety tips and when to avoid tai chi.",
     "question": "Tai Chi for Shoulder Arthritis",
     "answer": "Tai Chi is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -511,7 +511,7 @@
     "breadcrumb": "Walking for Knee Arthritis"
   },
   "/exercises/walking-for-shoulder-arthritis": {
-    "title": "Walking for Shoulder Arthritis: 3 Exercises & Safety Tips",
+    "title": "Walking for Shoulder Arthritis: 3 Exercises & Safety",
     "description": "Walking for shoulder arthritis: arm swing walking, walking with shoulder rolls and Nordic walking, plus benefits, safety tips and when to avoid walking.",
     "question": "Walking for Shoulder Arthritis",
     "answer": "Walking is one of the most recommended activities for managing shoulder arthritis. It helps reduce stiffness, strengthen the muscles around the shoulder joint, and improve your overall mobility — all with minimal joint impact.",
@@ -539,7 +539,7 @@
     "breadcrumb": "Yoga for Hand Arthritis"
   },
   "/exercises/yoga-for-hip-arthritis": {
-    "title": "Yoga for Hip Arthritis: 3 Exercises & Safety Tips",
+    "title": "Yoga for Hip Arthritis: 3 Exercises & Safety Guide",
     "description": "Yoga for hip arthritis: pigeon pose (modified), butterfly pose and supine hip rotation, plus benefits, safety tips and when to avoid yoga. Free UK guide.",
     "question": "Yoga for Hip Arthritis",
     "answer": "Yoga is one of the most recommended activities for managing hip arthritis. It helps reduce stiffness, strengthen the muscles around the hip joint, and improve your overall mobility — all with minimal joint impact.",
@@ -602,7 +602,7 @@
     "breadcrumb": "Febuxostat vs Allopurinol for Gout"
   },
   "/guides/health-services": {
-    "title": "UK Arthritis Health Services Guide | Living With Arthritis",
+    "title": "Arthritis Health Services Guide in the UK",
     "description": "Guide to UK arthritis services: GP referral, first contact physio, rheumatology clinics, pain management, joint replacement and mental health.",
     "question": "Arthritis Services Guide",
     "answer": "How to access free arthritis care through the public health service — from your first GP visit to specialist rheumatology, physiotherapy and joint replacement surgery.",
@@ -637,11 +637,11 @@
     "breadcrumb": "Steroids for Arthritis"
   },
   "/guides/uk-arthritis": {
-    "title": "Complete UK Arthritis Guide | Living With Arthritis",
+    "title": "Complete Arthritis Guide for the UK | Living With Arthritis",
     "description": "Definitive UK arthritis guide: types (OA, RA, PsA), symptoms, treatments, self-management and support for the 10 million affected.",
-    "question": "The Complete UK Arthritis Guide",
+    "question": "The Complete Arthritis Guide for the UK",
     "answer": "Everything you need to know about arthritis — types, symptoms, treatments and support available across the United Kingdom.",
-    "breadcrumb": "The Complete UK Arthritis Guide"
+    "breadcrumb": "The Complete Arthritis Guide for the UK"
   },
   "/health-tools": {
     "title": "Interactive Health Tools | Living With Arthritis",
@@ -654,7 +654,7 @@
     "title": "Healthcare professionals | Living With Arthritis",
     "description": "Free clinic pack, shareable patient guides and educational tools from Living With Arthritis for physiotherapists, GPs and rheumatology teams.",
     "question": "Shareable patient resources for clinic and waiting rooms",
-    "answer": "Educational UK guides reviewed by Louis Maxwell (HCPC PH128483). Independent charity 1218461 — not a diagnosis service, and independent of Arthritis UK.",
+    "answer": "Educational UK guides reviewed by Louis Maxwell (HCPC PH128483). Independent charity 1218461 — not a diagnosis service, and not part of any other arthritis organisation.",
     "breadcrumb": "Shareable patient resources for clinic and waiting rooms"
   },
   "/impact": {
@@ -667,9 +667,9 @@
   "/library": {
     "title": "Arthritis Health Library UK | Pain, Exercise & PIP",
     "description": "Explore our free UK arthritis health library: conditions, medicines, supplements and treatments, with links to exercise, pain relief and benefits guides.",
-    "question": "UK arthritis health library",
+    "question": "Arthritis health library for the UK",
     "answer": "Plain-English explanations of conditions, medications, supplements and treatments — including fibromyalgia, osteoarthritis and common UK medicines.",
-    "breadcrumb": "UK arthritis health library"
+    "breadcrumb": "Arthritis health library for the UK"
   },
   "/magazine": {
     "title": "Monthly Magazine | Living With Arthritis",
@@ -729,14 +729,14 @@
   },
   "/regions/scotland": {
     "title": "Scotland Arthritis Support | Living With Arthritis",
-    "description": "Access arthritis care across Glasgow, Edinburgh, Aberdeen and Dundee through Scotland's health service. Scottish patients benefit from Arthritis UK (former",
+    "description": "Find arthritis care and support across Glasgow, Edinburgh, Aberdeen and Dundee, including NHS Scotland services and local living-well options.",
     "question": "Arthritis Support in Scotland",
     "answer": "Access arthritis care across Glasgow, Edinburgh, Aberdeen and Dundee through Scotland's health service. Scottish patients benefit from Arthritis UK (formerly Versus Arthritis) support networks in Scotland and university-led research at Glasgow and Edinburgh.",
     "breadcrumb": "Arthritis Support in Scotland"
   },
   "/regions/wales": {
     "title": "Wales Arthritis Support | Living With Arthritis",
-    "description": "Find arthritis support across Cardiff, Swansea and Welsh health boards. Wales's health service provides specialist rheumatology with Arthritis Cymru offeri",
+    "description": "Find arthritis support across Cardiff, Swansea and Welsh health boards, including NHS rheumatology and local living-well services.",
     "question": "Arthritis Support in Wales",
     "answer": "Find arthritis support across Cardiff, Swansea and Welsh health boards. Wales's health service provides specialist rheumatology with Arthritis Cymru offering Welsh-language patient support.",
     "breadcrumb": "Arthritis Support in Wales"
@@ -749,11 +749,11 @@
     "breadcrumb": "Find guides, tools and downloads in one place"
   },
   "/resources-directory": {
-    "title": "UK Arthritis Resource Directory | Living With Arthritis",
+    "title": "Arthritis Resource Directory | Living With Arthritis",
     "description": "Arthritis resource directory: free UK guides, webinars, e-books, anti-inflammatory recipes and support groups to help you manage arthritis effectively.",
-    "question": "UK Arthritis Resource Directory",
+    "question": "Arthritis Resource Directory",
     "answer": "A curated directory of health services, charities, benefits, equipment, and research opportunities — everything you need in one place.",
-    "breadcrumb": "UK Arthritis Resource Directory"
+    "breadcrumb": "Arthritis Resource Directory"
   },
   "/resources/clinic-pack": {
     "title": "Clinic Pack for Healthcare Teams | Living With Arthritis",
@@ -794,7 +794,7 @@
     "title": "Arthritis Support Services UK | Living With Arthritis",
     "description": "Free arthritis support services in the UK — virtual physiotherapy, personalised exercise plans, anti-inflammatory diet guidance and 24/7 community help.",
     "question": "Arthritis Support Services for Everyone in the UK",
-    "answer": "Free, evidence-based services designed with HCPC-registered clinicians and aligned to national clinical and NICE guidance.",
+    "answer": "Free arthritis information and support, based on NHS and NICE guidance. Contact us to check which service is suitable and its current availability.",
     "breadcrumb": "Arthritis Support Services for Everyone in the UK"
   },
   "/sources": {
@@ -847,11 +847,11 @@
     "breadcrumb": "Terms & Conditions"
   },
   "/tools/waiting-time": {
-    "title": "Arthritis Waiting Time Calculator | Free UK Tool",
-    "description": "Free rheumatology waiting time calculator for UK patients. Estimate your wait by region, urgency and condition — get a personalised action plan.",
-    "question": "Arthritis Waiting Time Calculator",
-    "answer": "Estimate your rheumatology wait based on your region, urgency and condition. Get a free, personalised plan for what to do while you wait — built for UK patients.",
-    "breadcrumb": "Arthritis Waiting Time Calculator"
+    "title": "Arthritis Referral and Waiting Time Information",
+    "description": "Check your referral, find out who to contact about your appointment and keep a symptom record while you wait for rheumatology.",
+    "question": "Who can I ask about my rheumatology referral?",
+    "answer": "This page does not calculate or predict your appointment date. Ask your GP surgery or the hospital's booking team about your referral and expected wait.",
+    "breadcrumb": "Referral and Waiting Time Information"
   },
   "/trust": {
     "title": "Trust & Credibility | Living With Arthritis Charity",
@@ -873,12 +873,5 @@
     "question": "Donate, volunteer or fundraise to support people with arthritis a fuller life",
     "answer": "More than 10 million people across the UK live with arthritis. Your support — whether a donation, your time, or spreading the word — directly transforms lives.",
     "breadcrumb": "Donate, volunteer or fundraise to support people with arthritis a fuller life"
-  },
-  "/zakat-appeal": {
-    "title": "Gaza Zakat & Sadaqah | Living With Arthritis",
-    "description": "Give Zakat or Sadaqah to support physiotherapy and rehabilitation for war and trauma survivors in Gaza. Learn how donations help. Gift Aid not yet live.",
-    "question": "Zakat Appeal",
-    "answer": "In Gaza, thousands of people are living with crushed joints, amputations, nerve damage and pain that never lets go. Hospitals that survived are overwhelmed, and rehabilitation — the slow, patient work of learning to move again — is one of the first things to disappear.",
-    "breadcrumb": "Zakat Appeal"
   }
 }

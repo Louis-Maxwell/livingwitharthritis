@@ -20,7 +20,8 @@ const wellKnownAi = readFileSync(resolve("public/.well-known/ai.txt"), "utf8");
 const llms = readFileSync(resolve("public/llms.txt"), "utf8");
 const answerEngine = readFileSync(resolve("public/answer-engine.json"), "utf8");
 const aboutUs = readFileSync(resolve("src/pages/AboutUs.tsx"), "utf8");
-const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8");
+// The homepage <head> lives in landing/HomeHead.tsx since Index.tsx was split.
+const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8") + readFileSync(resolve("src/components/landing/HomeHead.tsx"), "utf8");
 const trustStrip = readFileSync(
   resolve("src/components/landing/HomeTrustStrip.tsx"),
   "utf8",
@@ -88,6 +89,10 @@ describe("public SEO / AEO identity", () => {
     expect(org["@type"]).toEqual(
       expect.arrayContaining(["NGO", "Organization"]),
     );
+    expect(org["@type"]).toContain("LocalBusiness");
+    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("telephone");
+    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("openingHoursSpecification");
+    expect(ORGANIZATION_PAYLOAD.areaServed[0].name).toBe("United Kingdom");
     expect(org["@type"]).not.toContain("MedicalOrganization");
     expect(JSON.stringify(org.identifier)).toContain("1218461");
     expect(org.name).toBe("Living With Arthritis");
@@ -178,7 +183,7 @@ describe("public SEO / AEO identity", () => {
 
   it("includes clinician identity on the machine-readable ai.txt", () => {
     expect(wellKnownAi).toMatch(/1218461/);
-    expect(wellKnownAi).toMatch(/Independent of Arthritis UK/);
+    expect(wellKnownAi).toMatch(/not part of any other arthritis organisation/i);
     expect(wellKnownAi).toMatch(/PH128483/);
     expect(wellKnownAi).toContain("Living With Arthritis (charity 1218461)");
     expect(llms).toContain("Living With Arthritis (charity 1218461)");
@@ -186,7 +191,7 @@ describe("public SEO / AEO identity", () => {
     expect(llms).toContain("answer-engine.json");
     expect(answerEngine).toContain("Living With Arthritis");
     expect(answerEngine).toContain("1218461");
-    expect(answerEngine).toMatch(/independent of Arthritis UK/i);
+    expect(answerEngine).toMatch(/not part of any other arthritis organisation/i);
   });
 
   it("does not mark city hubs as a MedicalBusiness", () => {

@@ -1,0 +1,180 @@
+#!/usr/bin/env node
+/** Build small, source-aligned discovery files. robots.txt remains authoritative. */
+import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
+import { readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { readPublishedBlogPosts } from './lib/blog-posts.mjs';
+import { resolveInternalHref, isRedirectedPath } from './lib/internal-href.mjs';
+import { htmlToPlainText } from '../src/lib/plainText.mjs';
+
+const BASE = 'https://livingwitharthritis.org.uk';
+const ANSWER_SLUGS = new Set(['vitamin-d-arthritis-uk', 'best-walking-shoes-arthritis-uk', 'ginger-root-natural-anti-inflammatory', 'arthritis-and-diet-myths-uk', 'gut-health-arthritis-connection', 'arthritis-and-omega-3-fish-oil', 'arthritis-and-weight-loss-uk', 'turmeric-curcumin-arthritis-evidence']);
+const MIRRORS = ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt'];
+
+// Stable structure for answer engines: who we are, what we cover, how the
+// exercise programmes are organised and how clinical review is governed.
+// Every path here must be a live, indexable page (checked by
+// src/lib/__tests__/llms-structure.test.ts against the sitemap).
+export const MISSION_LINES = [
+  'Living With Arthritis is a UK registered charity (1218461). Its aim is free, plain-English information for people living with arthritis in the UK and the people who care for them: understanding a diagnosis, moving more safely, eating well, managing pain and flares, and getting money, work and care support.',
+  'Information is educational and based on NHS, NICE and GOV.UK sources. It does not replace a GP, rheumatology team, physiotherapist or pharmacist.',
+];
+export const EXERCISE_PROGRAMMES = [
+  ['Exercise and gentle movement', '/exercises'],
+  ['Exercise and arthritis: how to start safely', '/guides/exercise'],
+  ['Knee exercises for osteoarthritis', '/guides/knee-exercises-for-osteoarthritis'],
+  ['Hip exercises for osteoarthritis', '/guides/hip-exercises-for-osteoarthritis'],
+  ['Hand exercises for arthritis', '/guides/hand-exercises-arthritis'],
+  ['Hip exercises for arthritis at home', '/guides/hip-exercises-arthritis'],
+  ['Tai chi for arthritis', '/exercises/tai-chi-for-arthritis'],
+  ['Seated tai chi for arthritis', '/exercises/seated-tai-chi-for-arthritis'],
+  ['Tai chi for beginners', '/exercises/tai-chi-for-beginners'],
+  ['Ankle arthritis exercises', '/exercises/ankle-arthritis-exercises'],
+  ['Neck arthritis exercises', '/exercises/neck-arthritis-exercises'],
+];
+export const ACTIVITY_MATRIX = {
+  activities: [['swimming', 'Swimming'], ['walking', 'Walking'], ['cycling', 'Cycling'], ['yoga', 'Yoga'], ['pilates', 'Pilates'], ['tai-chi', 'Tai chi'], ['stretching', 'Stretching'], ['strength-training', 'Strength training']],
+  joints: ['knee', 'hip', 'shoulder', 'hand', 'back', 'ankle'],
+};
+// One best page per common UK question, so answer engines can cite a single
+// canonical URL. Every path must be a live, indexable page (llms-structure test).
+export const BEST_PAGES = [
+  ['Free knee exercises for osteoarthritis', ['/guides/knee-exercises-for-osteoarthritis']],
+  ['Free physiotherapy exercises for arthritis at home', ['/exercises', '/guides/exercise']],
+  ['Arthritis flare-up: what to do', ['/arthritis-flare-ups', '/resources/flare-action-plan']],
+  ['How to claim PIP for arthritis', ['/guides/benefits-pip', '/resources/pip-evidence-diary']],
+  ['How the PIP assessment works for arthritis', ['/guides/pip-assessment-arthritis']],
+  ['Where to get PIP guidance: sources compared', ['/guides/pip-resources-compared']],
+  ['Self-management techniques for arthritis', ['/guides/self-management-arthritis', '/living-with-arthritis']],
+  ['Arthritis diet advice and the anti-inflammatory diet', ['/guides/diet', '/blog/anti-inflammatory-diet']],
+  ['How is arthritis diagnosed in the UK?', ['/guides/arthritis-diagnosis-guide']],
+  ['How to prepare for your first rheumatology appointment', ['/guides/first-rheumatology-appointment', '/guides/arthritis-diagnosis-guide']],
+  ['Newly diagnosed with arthritis: first steps and support', ['/guides/newly-diagnosed']],
+  ['Newly diagnosed with rheumatoid arthritis: what to do', ['/guides/newly-diagnosed-rheumatoid-arthritis', '/conditions/rheumatoid-arthritis']],
+  ['What causes joint pain?', ['/guides/what-causes-joint-pain']],
+  ['What causes joint pain over 50?', ['/guides/causes-of-joint-pain-over-50']],
+  ['Frailty and arthritis', ['/guides/frailty-and-arthritis', '/guides/frailty-management-hub']],
+  ['UK arthritis helplines compared', ['/guides/uk-arthritis-helplines-and-support', '/helpline']],
+  ['Support for carers of someone with arthritis', ['/guides/carer-support-arthritis-uk', '/guides/caring-for-someone-with-arthritis']],
+  ['Home exercises for arthritis', ['/guides/home-exercises-for-arthritis']],
+  ['Osteoarthritis exercise for older adults', ['/guides/osteoarthritis-exercise-older-adults']],
+  ['Can arthritis be prevented?', ['/guides/can-arthritis-be-prevented']],
+  ['Hand exercises for arthritis', ['/guides/hand-exercises-arthritis', '/blog/hand-exercises-for-arthritis']],
+  ['Hip exercises for arthritis at home', ['/guides/hip-exercises-arthritis', '/guides/hip-exercises-for-osteoarthritis']],
+  ['Free UK arthritis charities and support compared', ['/guides/free-arthritis-resources-uk']],
+  ['Arthritis helpline: who to call', ['/helpline']],
+  ['Arthritis peer support groups', ['/guides/arthritis-peer-support', '/community/connect-groups']],
+  ['Practical help for carers supporting someone with arthritis', ['/guides/supporting-someone-with-arthritis', '/guides/caring-for-someone-with-arthritis']],
+  ['Caring for someone with arthritis: who to contact', ['/guides/caring-for-someone-with-arthritis']],
+  ['Is Living With Arthritis independent? Yes, charity 1218461 is not part of another organisation', ['/about']],
+];
+export const GOVERNANCE = [
+  ['Editorial standards and review process', '/editorial-standards'],
+  ['Clinical governance', '/clinical-governance'],
+  ['Editorial claims policy', '/about/editorial-claims-policy'],
+  ['Corrections policy', '/corrections-policy'],
+  ['Evidence register (NHS, NICE and research sources)', '/evidence-register'],
+  ['Clinical reviewer: Louis Maxwell, HCPC PH128483', '/authors/maxwell'],
+  ['Can I trust this information?', '/trust'],
+];
+const pageTitle = (entry, fallback) => text(entry?.title || fallback).replace(/\s*\|\s*Living With Arthritis$/i, '');
+export function structureLines(routes) {
+  const lines = ['## Mission', '', ...MISSION_LINES.flatMap((l) => [l, '']), '## Condition index', ''];
+  for (const path of Object.keys(routes).filter((p) => /^\/conditions\/[^/]+$/.test(p)).sort()) {
+    const entry = routes[path];
+    if (!entry || entry.noindex || isRedirectedPath(path)) continue;
+    lines.push(`- [${pageTitle(entry, path)}](${BASE}${path})`);
+  }
+  lines.push('', '## Exercise programmes', '', 'Check the safety advice on each page before you start. A physiotherapist can tailor exercise to you.', '');
+  for (const [label, path] of EXERCISE_PROGRAMMES) lines.push(`- [${label}](${BASE}${path})`);
+  lines.push('', 'Activity guides by joint:');
+  for (const [slug, label] of ACTIVITY_MATRIX.activities) {
+    lines.push(`- ${label}: ${ACTIVITY_MATRIX.joints.map((j) => `[${j}](${BASE}/exercises/${slug}-for-${j}-arthritis)`).join(', ')}`);
+  }
+  lines.push('', '## Best page for common UK questions', '', 'Each line names the page on this site that answers the question. Check the page for its sources, scope and review status.', '');
+  for (const [question, paths] of BEST_PAGES) lines.push(`- ${question}: ${paths.map((p) => `${BASE}${p}`).join(' | ')}`);
+  lines.push('', '## Clinical governance', '', 'Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.', '');
+  for (const [label, path] of GOVERNANCE) lines.push(`- [${label}](${BASE}${path})`);
+  lines.push('');
+  return lines;
+}
+const text = (value) => htmlToPlainText(String(value || '')).replace(/\s+/g, ' ').trim();
+const readJson = (path) => JSON.parse(readFileSync(resolve(path), 'utf8'));
+
+export function buildDiscovery({ posts, routes, priorityAnswers }) {
+  routes = {...routes, ...APPROVED_HUB_HEADS};
+  const lines = [
+    '# Living With Arthritis', '',
+    'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.', '',
+    'Founded by David Williams. Operations Director: Louis Maxwell, First Contact Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
+    '## Source and review status', '',
+    'This is a discovery index, not a clinical-review certificate or a promise of search inclusion, ranking or AI citation. Read the source page for its current scope, references and review status. An author reviewing their own work is not independent peer review. Updated editorial text may be awaiting a separate clinical review.', '',
+    'Cite the specific canonical page and attribute it to Living With Arthritis. General UK information only, not personal medical advice or a substitute for NHS or NICE guidance. For urgent symptoms use the relevant NHS urgent or emergency service.', '',
+    'Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/answer-engine.json | https://livingwitharthritis.org.uk/.well-known/ai.txt',
+    'Crawler access is set by https://livingwitharthritis.org.uk/robots.txt. These discovery files do not override it.', '',
+    '## At a glance (structured summary)', '',
+    '- About and identity: https://livingwitharthritis.org.uk/about',
+    '- Editorial standards and review process: https://livingwitharthritis.org.uk/editorial-standards',
+    '- Start here: https://livingwitharthritis.org.uk/living-with-arthritis', '',
+    '### Welfare and benefits pathways', '',
+    '- PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip',
+    '- Printable evidence diary: https://livingwitharthritis.org.uk/resources/pip-evidence-diary', '',
+    '### Key topic hubs', '',
+    '- Exercise and gentle movement — free chair-based and joint-by-joint exercise programmes for arthritis: https://livingwitharthritis.org.uk/exercises',
+    '- Daily living support — pacing, fatigue, aids and making everyday tasks easier with arthritis: https://livingwitharthritis.org.uk/living-with-arthritis',
+    '- Pain management — flare plans, heat and cold, pacing and medicines information: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief',
+    '- Symptoms and flare-ups — early signs of arthritis and what to do when symptoms flare: https://livingwitharthritis.org.uk/conditions/early-arthritis-symptoms | https://livingwitharthritis.org.uk/arthritis-flare-ups',
+    '- Newly diagnosed — first steps, questions to ask and where to get support after an arthritis diagnosis: https://livingwitharthritis.org.uk/guides/newly-diagnosed', '',
+  ];
+  lines.push(...structureLines(routes), '## Source-based priority answers', '');
+  for (const [path, entry] of Object.entries(priorityAnswers)) {
+    lines.push(`### ${text(entry.question)}`, `URL: ${BASE}${resolveInternalHref(path)}`, text(entry.answer),
+      'Review status: source-based educational summary awaiting a separate clinical review.',
+      ...(entry.sources || []).map((s) => `Reference: ${text(s.label)}: ${s.url}`), '');
+  }
+  lines.push('## Topic and service directory', '', 'Titles below are navigation labels, not clinical recommendations. Check the destination page before using its information.', '');
+  // Only list pages the sitemap publishes (indexable, real content). Glossary
+  // stubs without a written definition and noindex utilities stay out.
+  const sitemapPaths = new Set([...readFileSync(resolve('public/sitemap.xml'), 'utf8')
+    .matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/'));
+  const seen = new Set();
+  for (const path of Object.keys(routes).sort()) {
+    const canonical = resolveInternalHref(path);
+    const entry = routes[canonical];
+    if (seen.has(canonical) || !entry || entry.noindex || isRedirectedPath(canonical) || !sitemapPaths.has(canonical) || /^\/(blog\/|arthritis-support\/|pets(?:\/|$))/.test(canonical)) continue;
+    seen.add(canonical);
+    lines.push(`- [${text(entry.title || entry.about || canonical)}](${BASE}${canonical})`);
+  }
+  lines.push('', '## Published article directory', '', 'Answers below come from the published article source. Review status is article-specific. Follow the canonical URL for the full evidence, safety information and current edition.', '');
+  for (const post of [...posts].sort((a, b) => a.slug.localeCompare(b.slug))) {
+    const path = `/blog/${post.slug}`;
+    if (isRedirectedPath(path)) continue;
+    if (!ANSWER_SLUGS.has(post.slug)) {
+      lines.push(`- [${text(post.title)}](${BASE}${path})`);
+      continue;
+    }
+    lines.push(`### ${text(post.title)}`, `URL: ${BASE}${path}`);
+    if (post.updated_at || post.date) lines.push(`Updated: ${text(post.updated_at || post.date).slice(0, 10)}`);
+    if (post.author) lines.push(`Author: ${text(post.author)}`);
+    if (post.editorial_review_note) lines.push(`Review note: ${text(post.editorial_review_note)}`);
+    if (post.reviewed_by && post.last_reviewed) {
+      const label = post.reviewed_by === post.author ? 'Author self-review' : 'Recorded clinical review';
+      lines.push(`${label}: ${text(post.reviewed_by)}; ${text(post.last_reviewed)}. See the source page for scope.`);
+    } else lines.push('Clinical review: no completed review of this edition is asserted by this index. Check the source page.');
+    if (post.direct_answer || post.excerpt) lines.push(`Summary: ${text(post.direct_answer || post.excerpt)}`);
+    lines.push('');
+  }
+  return lines.join('\n').trimEnd() + '\n';
+}
+
+export function main({ check = process.argv.includes('--check') } = {}) {
+  const output = buildDiscovery({ posts: readPublishedBlogPosts(), routes: readJson('scripts/ai-head-data.json'), priorityAnswers: readJson('src/data/priority-direct-answers.json') });
+  for (const path of MIRRORS) {
+    if (check) {
+      if (readFileSync(resolve(path), 'utf8') !== output) throw new Error(`${path} is stale; run node scripts/generate-ai-discovery.mjs`);
+    } else writeFileSync(resolve(path), output);
+  }
+  console.log(`[ai-discovery] ${check ? 'verified' : 'generated'} ${MIRRORS.length} source-aligned discovery files`);
+}
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) main();

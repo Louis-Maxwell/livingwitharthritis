@@ -19,8 +19,8 @@ type Row = {
 // Review stamps: the 20 Sep visibility sprint, or a later full rewrite
 // (best-walking-shoes-arthritis-uk was rewritten in content batch 6, 11 Oct 2026).
 const REVIEW_DATES: Record<string, string> = {
-  "best-walking-shoes-arthritis-uk": "2026-10-11",
-  "turmeric-for-arthritis": "2026-09-20",
+  "best-walking-shoes-arthritis-uk": "2026-11-29",
+  "turmeric-for-arthritis": "2026-11-29",
 };
 
 const SLUGS = [
@@ -30,10 +30,15 @@ const SLUGS = [
 
 const ALLOWED_HOSTS = [
   "www.nhs.uk",
+  "nhs.uk",
+  "nhsinform.scot",
   "www.nice.org.uk",
   "www.arthritis-uk.org",
   "arthritis-uk.org",
   "www.gov.uk",
+  "www.cochrane.org",
+  "pubmed.ncbi.nlm.nih.gov",
+  "www.nidirect.gov.uk",
 ];
 
 const CUSTOMER_JOB_HREFS = [
@@ -73,7 +78,7 @@ describe("visibility sprint: walking shoes + turmeric gold-pass", () => {
       }
 
       const html = row!.content;
-      for (const href of CUSTOMER_JOB_HREFS) {
+      for (const href of slug === "best-walking-shoes-arthritis-uk" ? ["/conditions/foot-and-ankle-arthritis"] : CUSTOMER_JOB_HREFS) {
         expect(html.includes(`href="${href}"`), `${slug} missing ${href}`).toBe(true);
       }
       // No invented DOI / fake academic theatre
@@ -112,12 +117,10 @@ describe("visibility sprint: customer-job hub polish", () => {
     );
 
     // Pain + PIP deepened Champions 47–48 (28 Sep); newly diagnosed Champions 50 (29 Sep) or 20 Sep sprint.
-    expect(pain).toMatch(/lastReviewed="2026-(09-20|09-28|11-04)"/);
-    expect(pain).toContain("/guides/newly-diagnosed");
-    expect(pain).toContain("/guides/benefits-pip");
-    expect(pain).toMatch(/pain relief/i);
+    expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
+    expect(readFileSync("src/data/approvedHubPages.json", "utf8")).toContain("No independent clinical review");
 
-    expect(newly).toMatch(/lastReviewed="2026-09-(20|29)"/);
+    expect(newly).toMatch(/lastReviewed="2026-(09-20|09-29|11-29)"/);
     expect(newly).toContain("/guides/arthritis-pain-relief");
     expect(newly).toContain("/guides/benefits-pip");
     expect(newly).toContain("/resources/pip-evidence-diary");

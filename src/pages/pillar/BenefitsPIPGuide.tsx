@@ -14,6 +14,7 @@ import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { FIN_DIR_HTML } from "@/data/benefitsGuides/financialHelpDirectoryContent";
@@ -94,13 +95,13 @@ export default function BenefitsPIPGuide() {
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/benefits-pip" />
       <meta property="og:site_name" content="Living With Arthritis" />
       <meta property="og:locale" content="en_GB" />
-      <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+      <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-benefits-pip.png" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={PIP_GUIDE_META_TITLE} />
       <meta name="twitter:description" content={PIP_GUIDE_DESCRIPTION} />
-      <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+      <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-benefits-pip.png" />
       <script type="application/ld+json">{JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -152,10 +153,11 @@ export default function BenefitsPIPGuide() {
             <ul className="space-y-2 text-sm text-muted-foreground m-0 pl-5 list-disc">
               <li><strong>Thinking about claiming:</strong> check <a href="#eligibility" className="text-primary underline">who can claim</a> and <a href="#points" className="text-primary underline">how the points work</a>, then start a week of notes in the <Link to="/resources/pip-evidence-diary" className="text-primary underline">PIP evidence diary</Link>. In Scotland, new claims are for Adult Disability Payment instead (see <a href="#nations" className="text-primary underline">the nations section</a>).</li>
               <li><strong>Ready to claim:</strong> follow the <a href="#claim" className="text-primary underline">step-by-step claim</a> and the <a href="#form" className="text-primary underline">form tips</a>.</li>
-              <li><strong>Assessment coming up:</strong> read <a href="#assessment" className="text-primary underline">what happens at the assessment</a> and take your diary with you.</li>
+              <li><strong>Assessment coming up:</strong> read <a href="#assessment" className="text-primary underline">what happens at the assessment</a>, our step-by-step guide to <Link to="/guides/pip-assessment-arthritis" className="text-primary underline">how the PIP assessment works for arthritis</Link>, and take your diary with you.</li>
               <li><strong>Turned down or awarded less than you expected:</strong> see <a href="#challenge" className="text-primary underline">how to challenge the decision</a>. Time limits apply, so act soon.</li>
               <li><strong>Over State Pension age:</strong> new PIP claims usually need you to be under State Pension age. Read our <Link to="/blog/attendance-allowance-arthritis-frailty-uk" className="text-primary underline">Attendance Allowance guide</Link> instead.</li>
               <li><strong>Caring for someone with arthritis:</strong> see <Link to="/blog/carers-allowance-help-if-you-care-for-someone" className="text-primary underline">Carer's Allowance</Link> and get <a href="#free-help" className="text-primary underline">free, independent help</a> with the claim.</li>
+              <li><strong>Not sure where to get help:</strong> compare the main sources of free PIP guidance — Citizens Advice, Arthritis UK, Turn2us, Disability Rights UK and us — in <Link to="/guides/pip-resources-compared" className="text-primary underline">PIP help compared</Link>.</li>
             </ul>
             <p className="text-xs text-muted-foreground mt-4 mb-0">This guide is general information, not benefits advice. A free adviser, such as Citizens Advice, can look at your own situation.</p>
           </section>
@@ -177,6 +179,7 @@ export default function BenefitsPIPGuide() {
           </div>
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/benefits-pip" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
+          <GeoPageActions path="/guides/benefits-pip" title="How to claim PIP for arthritis: step-by-step guide" />
           <section id="benefits-pip-faq" className="mt-16 pt-8 border-t border-border/30">
             <h2 className="font-display font-bold text-2xl mb-6">Frequently asked questions</h2>
             <FaqAccordion
@@ -195,7 +198,7 @@ export default function BenefitsPIPGuide() {
               </Link>
               <Link to="/guides/uk-arthritis" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">Start from →</p>
-                <p className="font-bold text-foreground">Complete UK Arthritis Guide</p>
+                <p className="font-bold text-foreground">Complete Arthritis Guide for the UK</p>
               </Link>
             </div>
           </div>
@@ -211,4 +214,3 @@ export default function BenefitsPIPGuide() {
     </>
   );
 }
-

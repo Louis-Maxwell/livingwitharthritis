@@ -18,6 +18,13 @@ export const CONTACT_PHONE_TEL = "07760512084";
 export const CONTACT_PHONE_INTL = "+44 7760 512084";
 export const CONTACT_PHONE_E164 = "+447760512084";
 
+/**
+ * Helpline opening hours, confirmed by Louis Maxwell (Operations Director)
+ * on 29 November 2026. UK time.
+ */
+export const HELPLINE_HOURS = "Monday to Friday, 9am to 5pm (UK time)";
+export const HELPLINE_HOURS_SHORT = "Monday to Friday, 9am to 5pm";
+
 /** Postal address intentionally omitted — new registered address pending. */
 export const CONTACT_ADDRESS = "";
 

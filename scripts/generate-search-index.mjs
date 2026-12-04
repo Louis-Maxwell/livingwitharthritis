@@ -88,6 +88,7 @@ for (const item of [...HUB, ...guideItems, ...blogItems, ...keywordPages]) {
   items.push({ ...item, keywords: [...(item.keywords || []), ...(aliases[item.href] || [])] });
 }
 
-const out = { generatedAt: new Date().toISOString(), version: 1, items };
+// No wall-clock stamp: identical inputs must give a byte-identical file.
+const out = { version: 1, items };
 writeFileSync(resolve("public/search-index.json"), JSON.stringify(out));
 console.log(`[search-index] wrote ${items.length} items -> public/search-index.json`);

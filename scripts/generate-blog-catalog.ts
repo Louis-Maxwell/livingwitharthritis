@@ -39,6 +39,11 @@ import {
 
 /** Smallest plausible real cover image; anything below is a blank placeholder. */
 export const MIN_COVER_BYTES = 2048;
+
+export function hasWebpContainerHeader(bytes: Uint8Array): boolean {
+  const data = Buffer.from(bytes);
+  return data.length >= 12 && data.subarray(0, 4).toString() === "RIFF" && data.subarray(8, 12).toString() === "WEBP";
+}
 export const COVER_MAP_PATH = "src/data/blog-cover-map.generated.json";
 export const CONTENT_STATS_PATH = "src/data/contentStats.generated.json";
 export const MOST_READ_PATH = "src/data/blogMostRead.generated.json";
@@ -51,6 +56,12 @@ export interface BlogCatalogArtifacts {
   mostRead: { slug: string; title: string }[];
   reviewIndex: { lastReviewed: Record<string, string | null> };
   errors: string[];
+}
+
+/** RIFF....WEBP header check, so a truncated or renamed file fails the build. */
+function isWebp(path: string): boolean {
+  const head = readFileSync(path).subarray(0, 12);
+  return head.subarray(0, 4).toString() === "RIFF" && head.subarray(8, 12).toString() === "WEBP";
 }
 
 export function toBlogMeta(post: BlogPost): BlogMeta {
@@ -90,10 +101,18 @@ export function buildBlogCatalogArtifacts(root = process.cwd()): BlogCatalogArti
     else seenTitle.set(t, p.slug);
     if (!existsSync(resolve(root, "public/openverse", p.cover))) {
       errors.push(`${p.slug}: cover file public/openverse/${p.cover} does not exist`);
+    } else if (/\.webp$/i.test(p.cover) && !isWebp(resolve(root, "public/openverse", p.cover))) {
+      errors.push(`${p.slug}: cover file public/openverse/${p.cover} is not a valid WebP image`);
     } else if (statSync(resolve(root, "public/openverse", p.cover)).size < MIN_COVER_BYTES) {
       // 1x1 placeholder webps load "successfully" so the card's onError fallback never fires
       // and the card renders blank. Every published cover must be a real picture.
       errors.push(`${p.slug}: cover file public/openverse/${p.cover} is a placeholder (< ${MIN_COVER_BYTES} bytes)`);
+    }
+    if (existsSync(resolve(root, "public/openverse", p.cover)) && p.cover.endsWith(".webp")) {
+      const bytes = readFileSync(resolve(root, "public/openverse", p.cover));
+      if (!hasWebpContainerHeader(bytes)) {
+        errors.push(`${p.slug}: cover is not a valid WebP container`);
+      }
     }
     for (const issue of checkGuideImages(p.slug, p.cover, p.content ?? "", (pp) => existsSync(resolve(root, "public", `.${pp}`)))) {
       errors.push(`${p.slug}: image ${issue.problem} ${issue.src}`);
@@ -129,6 +148,7 @@ export function serializeArtifacts(a: BlogCatalogArtifacts): Record<string, stri
     [BLOG_CATALOG_PATH]: `${JSON.stringify(a.catalog, null, 1)}\n`,
     [COVER_MAP_PATH]: `${JSON.stringify(a.coverMap, null, 2)}\n`,
     [CONTENT_STATS_PATH]: `${JSON.stringify(a.contentStats, null, 2)}\n`,
+    ["src/data/blogTitles.generated.json"]: `${JSON.stringify(Object.fromEntries(a.catalog.map((row) => [row.slug, row.title])), null, 1)}\n`,
     [MOST_READ_PATH]: `${JSON.stringify(a.mostRead, null, 2)}\n`,
     [REVIEW_INDEX_PATH]: `${JSON.stringify(a.reviewIndex, null, 1)}\n`,
   };

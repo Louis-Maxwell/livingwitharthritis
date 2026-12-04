@@ -1,0 +1,61 @@
+# Weekly OpenSSF Scorecard analysis: scores the repo's supply-chain
+# security posture (branch protection, pinned dependencies, dangerous
+# workflow patterns, code review, and more) and publishes the results to
+# the repo's code scanning tab and the OpenSSF Scorecard dashboard.
+#
+# Together, the workflows now cover:
+#   - Gitleaks          -> leaked secrets in commits
+#   - Dependabot        -> vulnerable dependency versions
+#   - CodeQL            -> vulnerable patterns in your own code
+#   - Dependency Review -> vulnerable dependencies a PR would add
+#   - Scorecard (this)  -> supply-chain security best-practice posture
+
+name: OpenSSF Scorecard
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * 6" # Saturdays 05:00 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scorecard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analysis:
+    name: Scorecard analysis
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      security-events: write
+      id-token: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Run Scorecard analysis
+        uses: ossf/scorecard-action@v2
+        with:
+          results_file: results.sarif
+          results_format: sarif
+          publish_results: true
+
+      - name: Upload Scorecard SARIF artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: scorecard-results
+          path: results.sarif
+          retention-days: 5
+
+      - name: Upload Scorecard results to code scanning
+        uses: github/codeql-action/upload-sarif@v4
+        with:
+          sarif_file: results.sarif

@@ -1,3 +1,5 @@
+import { trackEvent } from "@/lib/analytics";
+
 /**
  * Centralized Social Media Configuration
  * Single source of truth for all social platform links and metadata
@@ -33,6 +35,10 @@ export interface SocialLink {
  * asset_id 862105853655104 = "Living With Arthritis" page (6K followers, linked Instagram). */
 export const FACEBOOK_PAGE_ID = '862105853655104';
 export const FACEBOOK_PAGE_URL = `https://www.facebook.com/profile.php?id=${FACEBOOK_PAGE_ID}`;
+
+/** Free Facebook support group run by the charity. A group, not a profile, so it
+ * is linked from the footer but kept out of the schema sameAs list. */
+export const FACEBOOK_GROUP_URL = 'https://www.facebook.com/groups/1089611276848908/';
 
 /**
  * All social media profiles for Living With Arthritis
@@ -208,20 +214,13 @@ export const getSchemaOrgSameAs = (): string[] => {
  * Track social media clicks (analytics)
  */
 export const trackSocialMediaClick = (platform: SocialPlatform, source: string = 'unknown'): void => {
-  if (typeof window === 'undefined') return;
-
-  try {
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', 'social_media_click', {
-        platform,
-        source,
-        event_category: 'engagement',
-        event_label: `social_${platform}`,
-      });
-    }
-  } catch (e) {
-    // Silently fail if analytics not available
-  }
+  const link = SOCIAL_LINKS[platform];
+  trackEvent("social_media_click", {
+    platform: platform === "twitter" ? "x" : platform,
+    link_location: source === "footer" ? "footer_connect" : source === "header" ? "site_header" : "other",
+    target_url: platform === "email" ? undefined : link?.url,
+    interaction_type: "intent",
+  });
 };
 
 /**

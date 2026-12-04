@@ -1,4 +1,5 @@
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import { trackEvent } from "@/lib/analytics";
 import { Helmet } from "react-helmet-async";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
@@ -20,8 +21,60 @@ import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import { NEWLY_DIAGNOSED_SUPPORT_FAQ } from "@/data/answerGuides";
 
 const BASE = "https://livingwitharthritis.org.uk";
+
+const linkCls = "text-primary underline underline-offset-2";
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+
+/** Who to contact in the first weeks. Numbers and hours checked on each organisation's own site, 29 Nov 2026. */
+const FIRST_WEEKS_SUPPORT: { need: string; who: React.ReactNode }[] = [
+  { need: "Questions about your diagnosis or treatment plan", who: <>Your GP, or your rheumatology team if you have been referred.</> },
+  { need: "Questions about medicines", who: <>Your pharmacist or GP. A pharmacist can check what is safe with your other medicines.</> },
+  { need: "Physiotherapy", who: <>In many areas you can refer yourself to NHS musculoskeletal (MSK) services. See our guide to <Link to="/guides/physio-self-referral-vs-gp-referral" className={linkCls}>physio self-referral</Link>.</> },
+  { need: "Urgent advice", who: <>NHS 111. Call 999 in an emergency.</> },
+  { need: "Talking it through, benefits and finding information", who: <>Our <Link to="/helpline" className={linkCls}>helpline</Link> on 07760 512 084, Monday to Friday, 9am to 5pm.</> },
+  { need: "Arthritis information from another charity", who: <><a href="https://www.arthritis-uk.org/get-help/" {...ext} className={linkCls}>Arthritis UK</a> on 0800 5200 520, Monday to Friday, 9am to 6pm.</> },
+  { need: "Rheumatoid arthritis", who: <><a href="https://nras.org.uk/get-support/" {...ext} className={linkCls}>NRAS</a> on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm.</> },
+  { need: "Meeting others with arthritis", who: <>Our <Link to="/community/connect-groups" className={linkCls}>Connect Groups</Link>, run by a physiotherapist.</> },
+  { need: "Money and benefits", who: <>Our <Link to="/guides/benefits-pip" className={linkCls}>PIP guide</Link>, or <a href="https://www.citizensadvice.org.uk/benefits/" {...ext} className={linkCls}>Citizens Advice</a> for free advice.</> },
+];
+
+const FOUR_WEEK_CHECKLIST: { week: string; items: string[] }[] = [
+  {
+    week: "Week 1: understand your diagnosis",
+    items: [
+      "Write down the type of arthritis you have been told you have, and any tests still to come.",
+      "Ask your GP or care team for written information or the NHS page for your condition.",
+      "Make a list of your medicines and ask your pharmacist about anything you are unsure of.",
+    ],
+  },
+  {
+    week: "Week 2: start tracking",
+    items: [
+      "Keep a short daily note of pain, stiffness, sleep and what you could and could not do.",
+      "Note how long morning stiffness lasts.",
+      "Write down questions for your next appointment.",
+    ],
+  },
+  {
+    week: "Week 3: gentle movement and support",
+    items: [
+      "Try a little gentle movement most days, at a level that feels manageable, and build up slowly.",
+      "Check whether you can refer yourself to NHS physiotherapy in your area.",
+      "Tell someone you trust how you are feeling, or call a helpline.",
+    ],
+  },
+  {
+    week: "Week 4: plan ahead",
+    items: [
+      "Agree with your care team what to do if your symptoms flare, and write it down.",
+      "If daily tasks or work are harder, read about PIP and Access to Work.",
+      "Book any follow-up appointments and take your notes and questions with you.",
+    ],
+  },
+];
 const SLUG = "guides/newly-diagnosed";
 
 interface Section {
@@ -130,7 +183,8 @@ const SECTIONS: Section[] = [
 ];
 
 const FAQS: { q: string; a: string }[] = [
-  { q: "I've just been newly diagnosed with rheumatoid arthritis in the UK — what are the first steps?", a: "Confirm the diagnosis letter and blood results, ask how urgently you will see rheumatology, start any prescribed DMARD monitoring (blood tests matter), keep a short symptom diary, and use trusted UK sources such as NHS rheumatoid arthritis pages and NRAS (nras.org.uk) for RA-specific support. Living With Arthritis (charity 1218461) is independent of Arthritis UK and publishes free checklists like this one." },
+  { q: NEWLY_DIAGNOSED_SUPPORT_FAQ.question, a: NEWLY_DIAGNOSED_SUPPORT_FAQ.answer },
+  { q: "I've just been newly diagnosed with rheumatoid arthritis in the UK — what are the first steps?", a: "Confirm the diagnosis letter and blood results, ask how urgently you will see rheumatology, start any prescribed DMARD monitoring (blood tests matter), keep a short symptom diary, and use trusted UK sources such as NHS rheumatoid arthritis pages and NRAS (nras.org.uk) for RA-specific support. Living With Arthritis (charity 1218461) is not part of any other arthritis organisation and publishes free checklists like this one." },
   { q: "Should I contact NRAS or Arthritis UK after an RA diagnosis?", a: "NRAS (National Rheumatoid Arthritis Society) specialises in rheumatoid arthritis and is a strong partner for RA-specific information and support. Arthritis UK (formerly Versus Arthritis) covers many arthritis types. Living With Arthritis is a separate UK charity — we link to NRAS and NHS as trusted partners, not as the same organisation." },
   { q: "How soon should treatment start after a new RA diagnosis?", a: "NICE guidance emphasises early treatment for rheumatoid arthritis. Ask your rheumatology team about DMARDs, bridging steroids if used, blood-test monitoring, and what to do if you flare before your next appointment. Do not stop prescribed medicines without clinical advice." },
 
@@ -143,7 +197,7 @@ const FAQS: { q: string; a: string }[] = [
   { q: "What about supplements?", a: "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications." },
   { q: "When should I call my team between appointments?", a: "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong." },
   { q: "Can I claim any benefits?", a: "If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process." },
-  { q: "How do I find other people with arthritis?", a: "Our free Connect Groups are facilitated peer communities — online and in-person, by condition or life stage. Sharing the experience with people who get it makes a real difference to wellbeing and outcomes." },
+  { q: "How do I find other people with arthritis?", a: "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis." },
 ];
 
 export default function NewlyDiagnosed() {
@@ -181,7 +235,7 @@ export default function NewlyDiagnosed() {
           name: "Louis Maxwell",
           jobTitle: "HCPC-registered First Contact Practitioner (PH128483)",
         },
-        lastReviewed: "2026-09-29",
+        lastReviewed: "2026-11-29",
         reviewedBy: { ...LOUIS_MAXWELL_REF },
       },
       // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
@@ -220,14 +274,7 @@ export default function NewlyDiagnosed() {
   }, [activeId]);
 
   const handlePrint = () => {
-    try {
-      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.(
-        "event",
-        "print_newly_diagnosed",
-      );
-    } catch {
-      /* no-op */
-    }
+    trackEvent("print_newly_diagnosed");
     window.print();
   };
 
@@ -324,7 +371,7 @@ export default function NewlyDiagnosed() {
             <GpPrepSheet />
             <WhatsAppShare path="/guides/newly-diagnosed" title="Newly diagnosed with arthritis" />
             <p className="speakable-intro text-base md:text-lg text-muted-foreground leading-relaxed">
-              Just diagnosed with arthritis or rheumatoid arthritis (RA) in the UK? Start here: confirm the type, prepare your rheumatology visit, begin prescribed care when offered, then add paced movement and practical support — educational checklist, not personal medical advice. We are Living With Arthritis (charity 1218461), independent of Arthritis UK.
+              Just diagnosed with arthritis or rheumatoid arthritis (RA) in the UK? Start here: confirm the type, prepare your rheumatology visit, begin prescribed care when offered, then add paced movement and practical support — educational checklist, not personal medical advice. We are Living With Arthritis (charity 1218461), not part of any other arthritis organisation.
 
             </p>
           </header>
@@ -335,14 +382,15 @@ export default function NewlyDiagnosed() {
             className="border-l-4 border-primary bg-accent/40 p-5 md:p-6 rounded-r-lg mb-6"
           >
             <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
-              In one paragraph
+              Quick answer
             </p>
             <p className="text-base md:text-lg text-foreground leading-relaxed">
               After an arthritis diagnosis, the first 4–6 weeks are about
               gathering information, preparing for your specialist appointment,
               starting any prescribed treatment, and making one or two small
-              lifestyle changes (movement, diet, sleep). Most people with
-              modern treatment stay independent and active for life.
+              lifestyle changes (movement, diet, sleep). You do not have to do
+              it alone: your GP, pharmacist and free helplines can help, and
+              the four-week checklist below breaks it into small steps.
             </p>
           </aside>
 
@@ -522,6 +570,72 @@ export default function NewlyDiagnosed() {
             );
           })}
 
+          <section id="support-available" aria-labelledby="support-available-heading" className="my-12 scroll-mt-20">
+            <h2 id="support-available-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              {NEWLY_DIAGNOSED_SUPPORT_FAQ.question}
+            </h2>
+            <p className="text-base md:text-lg text-foreground/90 leading-relaxed mb-4">{NEWLY_DIAGNOSED_SUPPORT_FAQ.answer}</p>
+            <ul className="list-disc pl-5 space-y-2 text-foreground">
+              <li>Rheumatoid arthritis: read <Link to="/guides/newly-diagnosed-rheumatoid-arthritis" className="text-primary underline underline-offset-2">what to do after a rheumatoid arthritis diagnosis</Link>, based on NICE NG100.</li>
+              <li>Talk to someone: our <Link to="/helpline" className="text-primary underline underline-offset-2">helpline</Link>, or compare <Link to="/guides/free-arthritis-resources-uk" className="text-primary underline underline-offset-2">free UK arthritis charities and helplines</Link>.</li>
+              <li>Meet others: <Link to="/community/connect-groups" className="text-primary underline underline-offset-2">Connect Groups</Link> peer support, or read <Link to="/guides/arthritis-peer-support" className="text-primary underline underline-offset-2">how to find and join a peer support group</Link>.</li>
+              <li>Money: our <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">PIP guide</Link> and free <Link to="/resources/pip-evidence-diary" className="text-primary underline underline-offset-2">PIP evidence diary</Link>.</li>
+              <li>Family and carers: <Link to="/guides/caring-for-someone-with-arthritis" className="text-primary underline underline-offset-2">caring for someone with arthritis</Link>.</li>
+              <li>Not sure what is causing your pain? Read <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">what causes joint pain</Link>.</li>
+              <li>Still waiting for tests or answers? Read <Link to="/guides/arthritis-diagnosis-guide" className="text-primary underline underline-offset-2">how arthritis is diagnosed</Link>, including referral and the blood tests explained.</li>
+              <li>First specialist appointment coming up? Read <Link to="/guides/first-rheumatology-appointment" className="text-primary underline underline-offset-2">how to prepare for your first rheumatology appointment</Link>.</li>
+            </ul>
+            <p className="text-sm text-muted-foreground mt-4">
+              Sources: <a href="https://www.nhs.uk/conditions/arthritis/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">NHS: Arthritis</a> (MSK self-referral). Charity helpline numbers as published on each charity&apos;s own website, checked 28 November 2026.
+            </p>
+          </section>
+
+          <section id="first-weeks-support" aria-labelledby="first-weeks-support-heading" className="my-12 scroll-mt-20">
+            <h2 id="first-weeks-support-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              Support in the first weeks: who to contact
+            </h2>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm md:text-base border-collapse">
+                <thead>
+                  <tr className="border-b border-border text-left">
+                    <th scope="col" className="py-2 pr-4">What you need</th>
+                    <th scope="col" className="py-2">Who to contact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {FIRST_WEEKS_SUPPORT.map((row) => (
+                    <tr key={row.need} className="border-b border-border/50 align-top">
+                      <th scope="row" className="py-2 pr-4 font-semibold text-left">{row.need}</th>
+                      <td className="py-2">{row.who}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-muted-foreground mt-3">
+              Phone numbers and hours were read on each organisation&apos;s own website on 29 November 2026. Hours can change, so check before you call.
+            </p>
+          </section>
+
+          <section id="four-week-checklist" aria-labelledby="four-week-checklist-heading" className="my-12 scroll-mt-20">
+            <h2 id="four-week-checklist-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
+              Your first four weeks: a simple checklist
+            </h2>
+            <p className="text-base text-muted-foreground leading-relaxed mb-6">
+              There is no set timetable, and your own care team&apos;s plan comes first. This is a practical way to spread the first steps out so nothing gets missed.
+            </p>
+            <ol className="grid gap-4 md:grid-cols-2 list-none p-0">
+              {FOUR_WEEK_CHECKLIST.map((w) => (
+                <li key={w.week} className="rounded-xl border border-border bg-card p-5">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-primary mb-3">{w.week}</h3>
+                  <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-foreground">
+                    {w.items.map((item) => <li key={item}>{item}</li>)}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+          </section>
+
           <RecommendedNextStep path="/guides/newly-diagnosed" placement="mid" />
           {/* FAQ */}
           <section
@@ -540,7 +654,7 @@ export default function NewlyDiagnosed() {
             />
           </section>
 
-          <EducationalDisclaimerBox lastReviewed="2026-09-29" />
+          <EducationalDisclaimerBox lastReviewed="2026-11-29" />
           <TopicClusterNav path="/guides/newly-diagnosed" />
 
           {/* Related */}

@@ -44,6 +44,28 @@ const data: ConditionPageData = {
     "<strong>Environmental triggers</strong> — UV light, infections, certain medications, stress",
     "Smoking worsens disease activity",
   ],
+  diagnosis: (
+    <>
+      <p>
+        There is no single test for lupus. Diagnosis combines your symptoms
+        and examination with blood and urine tests, usually confirmed by a
+        rheumatologist.
+      </p>
+      <h3>Tests that help</h3>
+      <p>
+        A GP can start with a full blood count, kidney and liver function,
+        urine protein, inflammation markers (ESR or CRP) and an ANA screen.
+        Rheumatology may add anti-dsDNA, ENA, complement and antiphospholipid
+        antibodies. A positive ANA alone is not a diagnosis — the clinical
+        picture has to match.
+      </p>
+      <p>
+        Lupus symptoms can come and go, so evidence helps. Keep a photograph
+        of any rash and a short diary of joint pain and fatigue to take to
+        your first specialist appointment.
+      </p>
+    </>
+  ),
   treatments: [
     "<strong>Hydroxychloroquine</strong> — first-line for most people, reduces flares and protects organs",
     "<strong>Steroids</strong> (low-dose long-term or short bursts during flares)",
@@ -110,8 +132,23 @@ const data: ConditionPageData = {
       answer:
         "Yes. Pregnancy in lupus needs to be planned with your rheumatology and obstetric team, ideally during a period of stable disease, with medications reviewed in advance.",
     },
+    {
+      question: "How is lupus diagnosed?",
+      answer:
+        "There is no single test. A GP can start blood and urine tests, including an ANA screen, and refer you to rheumatology. Specialists may add anti-dsDNA, ENA, complement and antiphospholipid antibodies. A positive ANA alone does not mean you have lupus — your symptoms have to match.",
+    },
   ],
   related: [
+    {
+      label: "Your first rheumatology appointment",
+      to: "/guides/first-rheumatology-appointment",
+      desc: "What to expect and how to prepare",
+    },
+    {
+      label: "Self-management for arthritis",
+      to: "/guides/self-management-arthritis",
+      desc: "Pacing, sleep and flare planning you can start today",
+    },
     {
       label: "Rheumatoid arthritis",
       to: "/conditions/rheumatoid-arthritis",

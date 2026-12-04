@@ -48,6 +48,14 @@ jobs:
       - name: Generate current content surfaces
         run: npm run content:generate
 
+      - name: Fail on generated-file drift
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::npm run content:generate changed committed files. Run it locally and commit the output."
+            git status --short | head -50
+            exit 1
+          fi
+
       - name: Typecheck
         run: npm run typecheck
 

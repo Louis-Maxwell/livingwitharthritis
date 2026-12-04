@@ -106,14 +106,14 @@ const RheumatoidArthritis = () => (
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
       <meta property="og:site_name" content="Living With Arthritis" />
-      <meta property="og:image" content={`${BASE}/images/og-rheumatoid-arthritis.webp`} />
+      <meta property="og:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment" />
       <meta name="twitter:description" content="Rheumatoid arthritis treatment: Inflammatory arthritis guide covering medications, flare management & achieving remission. Expert care plan." />
-      <meta name="twitter:image" content={`${BASE}/images/og-rheumatoid-arthritis.webp`} />
+      <meta name="twitter:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta name="geo.region" content="GB" />
       <link rel="alternate" hrefLang="en-GB" href={`${BASE}/conditions/rheumatoid-arthritis`} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -330,6 +330,8 @@ const RheumatoidArthritis = () => (
               title: "Flare-ups & support",
               links: [
                 { label: "Managing arthritis flare-ups", to: "/arthritis-flare-ups" },
+                { label: "How rheumatoid arthritis is diagnosed", to: "/guides/arthritis-diagnosis-guide" },
+                { label: "Your first rheumatology appointment", to: "/guides/first-rheumatology-appointment" },
                 { label: "Help while waiting for rheumatology", to: "/arthritis-waiting-list-help" },
                 { label: "Community & peer support", to: "/community" },
                 { label: "Browse the Advice Hub", to: "/blog-hub" },
@@ -388,9 +390,9 @@ const RheumatoidArthritis = () => (
               },
               {
                 to: "/tools/waiting-time",
-                eyebrow: "Free tool",
-                title: "rheumatology waiting time",
-                description: "Early RA referral matters — estimate your local 2026 wait and act fast.",
+                eyebrow: "Referral information",
+                title: "Rheumatology referral information",
+                description: "Check your referral and find out who to contact while you wait.",
                 readTime: "2 min",
                 icon: Timer,
                 tint: "bg-tint-sky",

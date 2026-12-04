@@ -20,7 +20,7 @@ describe("Tony Jung checklist polish — 24 Sep evening (code-side)", () => {
       "src/pages/guides/UnderstandingPain.tsx",
     ];
     for (const file of mustHavePageBreadcrumb) {
-      const src = read(file);
+      const src = read(file) + (file === "src/pages/ExerciseHub.tsx" ? read("src/pages/ApprovedArthritisHub.tsx") : "");
       expect(src, `${file} should import/use PageBreadcrumb`).toMatch(
         /PageBreadcrumb/,
       );

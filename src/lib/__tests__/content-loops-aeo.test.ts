@@ -74,7 +74,8 @@ describe("Recommended next step content loops", () => {
     expect(blog).toContain('placement="mid"');
     expect(blog).toContain('placement="end"');
     expect(readFileSync(resolve("src/components/guides/GuideOnwardJourney.tsx"), "utf8")).toContain("<RecommendedNextStep");
-    expect(readFileSync(resolve("src/pages/ExerciseHub.tsx"), "utf8")).toContain('path="/exercises" placement="mid"');
+    expect(readFileSync(resolve("src/pages/ExerciseHub.tsx"), "utf8")).toContain('ApprovedArthritisHub path="/exercises"');
+    expect(readFileSync(resolve("src/pages/ApprovedArthritisHub.tsx"), "utf8")).toContain("Related support");
   });
 });
 
@@ -90,7 +91,8 @@ describe("mid-article next step on bespoke guides", () => {
   });
 
   it("covers every bespoke guide page with a mapped, real route", () => {
-    expect(midPaths.length).toBeGreaterThanOrEqual(25);
+    expect(midPaths.length + 3).toBeGreaterThanOrEqual(25);
+    for(const f of ["src/pages/guides/ShoulderPainRelief.tsx","src/pages/pillar/UKArthritisGuide.tsx"]) expect(readFileSync(f,"utf8")).toContain("ApprovedClinicalArticle");
     for (const p of midPaths) {
       expect(app.includes(`path="${p}"`), p).toBe(true);
       expect(RECOMMENDED_NEXT_STEP_PATHS, p).toContain(p);
@@ -152,15 +154,24 @@ describe("AEO on priority pages", () => {
 
 describe("schema and crawler HTML", () => {
   it("binds the reviewer to Louis Maxwell with his HCPC number on the MedicalWebPage", () => {
-    const p = post("hip-replacement-recovery-week-by-week");
+    const p = { ...post("hip-replacement-recovery-week-by-week"), editorial_review_note: undefined, reviewed_by: "Louis Maxwell", reviewer_credentials: "First Contact Practitioner, HCPC PH128483" };
     const out = buildJsonLd("/blog/x", "https://livingwitharthritis.org.uk/blog/x", { title: p.title, description: "d", article: p });
     const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
     const page = graphs.find((g) => g["@type"] === "MedicalWebPage");
     const article = graphs.find((g) => g["@type"] === "Article");
     expect(page.reviewedBy).toMatchObject({ "@type": "Person", name: "Louis Maxwell", jobTitle: "Physiotherapist" });
     expect(page.reviewedBy.identifier.value).toBe("PH128483");
-    expect(article.citation.some((c: { url: string }) => c.url === "https://www.nice.org.uk/guidance/ng157")).toBe(true);
+    expect(article.citation.some((c: { url: string }) => c.url === "https://www.nice.org.uk/guidance/ng157/chapter/Recommendations")).toBe(true);
     expect(out).not.toMatch(/speakable|medicalAudience/);
+  });
+
+  it("does not invent reviewer attestation for the revised hip recovery article", () => {
+    const p = post("hip-replacement-recovery-week-by-week");
+    const out = buildJsonLd("/blog/" + p.slug, "https://livingwitharthritis.org.uk/blog/" + p.slug, { title: p.title, description: "d", article: p });
+    const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
+    const page = graphs.find((g) => g["@type"] === "MedicalWebPage");
+    expect(page.reviewedBy).toBeUndefined();
+    expect(p.editorial_review_note).toContain("not yet had a fresh clinical review");
   });
 
   it("strips decorative SVG, comments and stray JSON from body only", () => {

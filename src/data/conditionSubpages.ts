@@ -19,10 +19,26 @@ export interface ExtraSection {
   bullets?: string[];
 }
 
+export interface SummaryTable {
+  caption: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface SymptomsContent {
   headline: string;
   intro: string;
+  /** Optional 45–65 word plain answer shown straight under the H1. */
+  quickAnswer?: string;
+  /** Optional 3–4 factual takeaways shown under the quick answer. */
+  keyTakeaways?: string[];
+  /** Optional question-style heading for the symptom list. */
+  symptomsHeading?: string;
+  /** Optional question-style heading for the GP advice section. */
+  gpHeading?: string;
   commonSymptoms: string[];
+  /** Optional at-a-glance table rendered after the symptom list. */
+  table?: SummaryTable;
   whenToSeeGP: string;
   extraSections?: ExtraSection[];
 }
@@ -442,7 +458,7 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
       intro:
         "Juvenile idiopathic arthritis can cause persistent joint pain, swelling, stiffness or changes in how a child moves. Inflammation can affect joint function and interfere with everyday play and activities. Arrange a GP assessment for a child with joint problems rather than assuming they are ordinary growing pains.",
       commonSymptoms: [
-        "Joint pain, swelling, or warmth lasting more than six weeks",
+        "Joint pain, swelling or warmth: seek assessment rather than waiting six weeks",
         "Morning stiffness or a limp on waking",
         "A reluctance to use a particular limb or joint",
         "Unexplained fevers, rashes, or fatigue (in systemic JIA)",
@@ -450,15 +466,15 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         "Growth delay or limb-length differences in long-standing disease",
       ],
       whenToSeeGP:
-        "See your GP if your child has joint swelling, persistent limp, or stiffness on waking that hasn't settled in a few weeks. Early referral to paediatric rheumatology is important.",
+        "Arrange a GP assessment for a child with joint problems or an unexplained limp. Do not wait a few weeks or use the six-week JIA classification period as a waiting rule. Follow the emergency and eye advice above when relevant.",
     },
     treatment: {
       headline: "Juvenile arthritis treatment",
       intro:
         "Juvenile arthritis treatment is planned by a paediatric rheumatology team and may include medicines, physiotherapy and practical support. Controlling inflammation helps protect joint function while a child grows and develops. Follow the individual treatment and monitoring plan, and discuss changes in symptoms or activity with the team.",
       approaches: [
-        { name: "Methotrexate", description: "First-line DMARD for most subtypes of JIA." },
-        { name: "Biologic therapies", description: "Anti-TNF and other biologics for moderate-to-severe disease." },
+        { name: "Individual medicine plan", description: "The paediatric rheumatology team chooses treatment for the child and arranges monitoring. Do not use adult doses or change treatment from this page." },
+        { name: "Specialist follow-up", description: "Review symptoms, treatment effects and any new concerns with the child's team." },
         { name: "Steroid joint injections", description: "Targeted treatment for individual swollen joints." },
         { name: "NSAIDs", description: "Used for symptom control alongside disease-modifying treatment." },
         { name: "Paediatric physiotherapy", description: "Maintains range of motion and supports normal physical development." },
@@ -466,7 +482,7 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
       ],
     },
     exercises: {
-      headline: "Best exercises for juvenile arthritis",
+      headline: "Activity and exercise for a child with JIA",
       intro:
         "Children with juvenile arthritis can benefit from activity adapted to their symptoms, abilities and treatment plan. Suitable movement helps maintain joint mobility and muscle strength while supporting participation in play. Ask the paediatric physiotherapy team about appropriate activities and how to adjust them when symptoms change.",
       keyBenefits: [
@@ -483,7 +499,7 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         "Children with juvenile arthritis need a varied, age-appropriate diet rather than restrictive arthritis diets or unverified supplements. Adequate energy and nutrients support growth, muscle function and bone health during treatment. Discuss poor appetite, weight changes or supplement questions with the paediatric team or a registered dietitian.",
       foodsToFavor: [
         "Calcium-rich foods (dairy or fortified alternatives) every day",
-        "Oily fish for omega-3s and vitamin D",
+        "Age-appropriate foods and portions, with advice from the paediatric team",
         "Variety of fruit and vegetables",
         "Wholegrains and pulses",
         "Lean protein for growth and muscle development",
@@ -491,7 +507,7 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
       foodsToLimit: [
         "Sugary drinks and ultra-processed snacks",
         "Excess fast food",
-        "Foods that personally trigger flares",
+        "Do not remove food groups or start a supplement without paediatric or dietitian advice",
       ],
     },
   },
@@ -864,21 +880,43 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
     },
   },
 
+  // PMR symptoms checked 10 Nov 2026 against NHS (overview, diagnosis,
+  // temporal arteritis) and NICE CKS: polymyalgia rheumatica.
   "polymyalgia-rheumatica": {
     symptoms: {
       headline: "Polymyalgia rheumatica symptoms",
       intro:
-        "Polymyalgia rheumatica causes shoulder, neck and hip pain with prolonged morning stiffness, usually in older adults. Inflammation affects tissues around these areas, but other conditions can cause similar symptoms. See a GP for persistent symptoms; new headache, jaw pain or visual changes need immediate GP or NHS 111 advice.",
-      commonSymptoms: [
-        "Bilateral shoulder and hip-girdle stiffness, worst in the morning",
-        "Morning stiffness lasting more than 45 minutes",
-        "Difficulty getting out of bed, rising from a chair, or raising arms",
-        "Aching across the upper arms, thighs, and buttocks",
-        "Tiredness, low mood, and a general feeling of being unwell",
-        "Possible mild fever or weight loss in some cases",
+        "Polymyalgia rheumatica (PMR) is an inflammatory condition causing pain and stiffness in the muscles around the shoulders, neck and hips. It is very rare before the age of 50, most people diagnosed are over 65, and it is more common in women than men.",
+      quickAnswer:
+        "Polymyalgia rheumatica (PMR) causes pain and stiffness in the muscles around the shoulders, neck and hips. The main symptom is morning stiffness that lasts longer than 45 minutes. It is very rare before 50 and most people diagnosed are over 65. A GP looks at your symptoms, blood tests for inflammation and rules out other conditions. Prednisolone, a steroid, is the main treatment.",
+      keyTakeaways: [
+        "The main symptom is muscle stiffness in the morning that lasts longer than 45 minutes, usually around both shoulders, the neck and the hips.",
+        "See a GP if pain and stiffness last more than a week. There is no single test, so diagnosis uses symptoms, blood tests and ruling out other conditions.",
+        "Up to 1 in 5 people with PMR develop temporal arteritis. A new headache, jaw pain when eating or sight problems need an urgent GP appointment or NHS 111.",
+        "Prednisolone usually eases symptoms quickly. Most people need it for 12 months to 2 years, with the dose reduced gradually.",
       ],
+      symptomsHeading: "What are the symptoms of polymyalgia rheumatica?",
+      gpHeading: "When should I see a GP about PMR symptoms?",
+      commonSymptoms: [
+        "Pain and stiffness around both shoulders, the neck and the hips, worst in the morning",
+        "Morning stiffness lasting longer than 45 minutes",
+        "Difficulty getting out of bed, rising from a chair, dressing or raising your arms",
+        "Extreme tiredness, low mood and a general feeling of being unwell",
+        "Loss of appetite and weight loss",
+        "A mild fever in some people",
+      ],
+      table: {
+        caption: "Polymyalgia rheumatica at a glance: what is typical and what to do",
+        headers: ["Symptom or sign", "What is typical in PMR", "What to do"],
+        rows: [
+          ["Morning stiffness", "Lasts longer than 45 minutes, around the shoulders, neck and hips", "See a GP if pain and stiffness last more than a week"],
+          ["How you feel generally", "Extreme tiredness, loss of appetite, weight loss or low mood; sometimes a mild fever", "Mention all of these to your GP, not just the joint pain"],
+          ["Headache, scalp or temple tenderness, jaw pain when chewing, or sight problems", "Possible temporal arteritis (giant cell arteritis), which affects up to 1 in 5 people with PMR", "Ask for an urgent GP appointment or contact NHS 111"],
+          ["Response to steroid tablets", "Many symptoms ease within a few days of starting prednisolone", "Tell your GP if you do not feel clearly better within a week"],
+        ],
+      },
       whenToSeeGP:
-        "See your GP promptly if you're over 50 and develop new bilateral shoulder and hip stiffness lasting more than two weeks. Urgent review is needed if you also have new severe headache or vision changes (possible giant cell arteritis).",
+        "See a GP if you have pain and stiffness for more than a week, especially if you are over 50 and it affects both shoulders or hips. Ask for an urgent GP appointment or contact NHS 111 if you also have a new headache, tenderness at your temples or scalp, jaw pain when eating or talking, or problems with your sight, as these can be signs of temporal arteritis (giant cell arteritis).",
     },
     treatment: {
       headline: "Polymyalgia rheumatica treatment",

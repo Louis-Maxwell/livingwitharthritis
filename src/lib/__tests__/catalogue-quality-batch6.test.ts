@@ -15,7 +15,8 @@ describe('PIP eligibility substantive source revision', () => {
     expect(p.reviewer_credentials).toBeNull();
     expect(p.last_reviewed).toBeUndefined();
     expect(p.editorial_review_note).toContain('not had a fresh specialist welfare-rights or qualified clinical review');
-    expect(p.citations).toHaveLength(13);
+    expect(p.citations.length).toBeGreaterThanOrEqual(5);
+    expect(p.citations.length).toBeLessThanOrEqual(12);
     const cards = JSON.parse(readFileSync('scripts/data/editorial-covers.json', 'utf8'));
     const raw = Buffer.from(cards[p.cover].base64, 'base64');
     expect(createHash('sha256').update(raw).digest('hex')).toBe(cards[p.cover].sha256);

@@ -69,7 +69,7 @@ if (robotsText) {
 }
 
 // --- llms.txt and both ai.txt surfaces: required identity strings ----
-const requiredStrings = ['1218461', 'independent of Arthritis UK', 'PH128483'];
+const requiredStrings = ['1218461', 'not part of any other arthritis organisation', 'PH128483'];
 for (const key of ['llms', 'ai', 'wellKnownAi', 'answerEngine']) {
   const text = contents[key];
   if (!text) continue; // missing-file failure already recorded

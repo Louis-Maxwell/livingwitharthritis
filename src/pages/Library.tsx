@@ -92,7 +92,7 @@ const Library = () => {
               Knowledge Base
             </span>
           }
-          title="UK arthritis health library"
+          title="Arthritis health library for the UK"
           subtitle="Plain-English explanations of conditions, medications, supplements and treatments — including fibromyalgia, osteoarthritis and common UK medicines."
         />
 

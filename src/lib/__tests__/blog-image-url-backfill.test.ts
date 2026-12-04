@@ -44,7 +44,7 @@ describe("published blog covers (single source: post.cover)", () => {
   it("keeps the partner sample cover on disk and in the catalog", () => {
     const slug = "supporting-a-partner-with-arthritis-strategies";
     const file = map[slug];
-    expect(file).toBe("lwa-supporting-a-partner-with-arthritis-strategies.webp");
+    expect(file).toBe("lwa-title-supporting-a-partner-with-arthritis-strategies.webp");
     expect(existsSync(join(OPENVERSE_DIR, file))).toBe(true);
     expect(getBlogMeta(slug)?.image_url).toBe(`/openverse/${file}`);
   });

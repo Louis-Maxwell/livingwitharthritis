@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /// <reference types="node" />
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -23,6 +24,13 @@ describe("host + client SEO redirects", () => {
       expect(head?.noindex).toBe(true);
       expect(head?.title).toContain("Page not found");
     }
+  });
+
+  it("redirects wrong-prefix blog URLs to the canonical guide or condition page", () => {
+    expect(resolveSeoRedirect("/blog/can-exercise-make-osteoarthritis-worse")).toBe(
+      "/guides/can-exercise-make-osteoarthritis-worse",
+    );
+    expect(exactRedirectPathSet().has("/blog/can-exercise-make-osteoarthritis-worse")).toBe(true);
   });
 
   it("maps the live GSC soft-404s onto real pages", () => {

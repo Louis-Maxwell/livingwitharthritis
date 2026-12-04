@@ -1,0 +1,5 @@
+{
+  "_comment": "Pages whose visible copy changed after their review record. The older review does not attest to the new edition, so no reviewer or review date is claimed (static head, runtime JSON-LD or badge) until a fresh review is recorded in reviewRecords.json and the entry is removed here. A trailing /* matches every page under that path. Value = date of the unreviewed revision, shown to readers.",
+  "/conditions/polymyalgia-rheumatica/symptoms": "10 November 2026",
+  "/conditions/juvenile-arthritis/*": "24 November 2026"
+}

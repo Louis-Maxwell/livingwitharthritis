@@ -18,6 +18,47 @@ export interface GlossaryEntry {
 }
 
 export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
+  "etanercept": {
+  "label": "Etanercept",
+  "short": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
+  "body": "Etanercept is a biological disease-modifying anti-rheumatic drug (DMARD). For rheumatoid arthritis it may be offered when other treatment has not controlled the disease adequately. It acts on the immune system to reduce inflammation and is given by injection. Like other biological treatments, it can increase the risk of infection, so specialist screening and follow-up are important. Your rheumatology team will explain whether it is suitable and what to do if you become unwell. Follow your own prescription and team advice rather than changing treatment from this definition.",
+  "related": [
+    "dmard",
+    "biologic",
+    "adalimumab"
+  ],
+  "sources": [
+    {
+      "name": "NHS: Rheumatoid arthritis treatment",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+    }
+  ],
+  "editorialUpdatedAt": "2026-11-26",
+  "reviewNote": "Editorial draft checked against the linked NHS sources. Pending Maxwell’s final clinical review; no independent clinical review is claimed."
+},
+  "adalimumab": {
+  "label": "Adalimumab",
+  "short": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
+  "body": "Adalimumab is a biological disease-modifying anti-rheumatic drug (DMARD) prescribed by a specialist. It acts on the immune system to reduce inflammation in conditions including rheumatoid arthritis. It is given by injection under the skin. It can increase the risk of infection. Your specialist will arrange safety checks and explain monitoring and what to do if you become unwell. Different brands are available; follow the instructions for your prescribed product and do not change treatment from this definition.",
+  "related": [
+    "dmard",
+    "biologic",
+    "etanercept"
+  ],
+  "sources": [
+    {
+      "name": "NHS: Adalimumab",
+      "url": "https://www.nhs.uk/medicines/adalimumab/"
+    },
+    {
+      "name": "NHS: Rheumatoid arthritis treatment",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+    }
+  ],
+  "editorialUpdatedAt": "2026-11-26",
+  "reviewNote": "Editorial draft checked against the linked NHS sources. Pending Maxwell\u2019s final clinical review; no independent clinical review is claimed."
+},
+
   "facet-joint-injection": {
     "label": "Facet joint injection",
     "short": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
@@ -286,8 +327,15 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     short:
       "Disease-modifying anti-rheumatic drug — slows autoimmune arthritis damage rather than just easing pain.",
     body:
-      "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by an UK healthcare rheumatologist, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.",
+      "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by a specialist rheumatology team, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.",
     related: ["biologic", "nsaid", "remission", "flare"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: Rheumatoid arthritis — treatment", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/" },
+      { name: "NHS: Rheumatoid arthritis", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/" },
+    ],
   },
   biologic: {
     label: "Biologic",
@@ -304,6 +352,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     body:
       "NSAID stands for Non-Steroidal Anti-Inflammatory Drug. This family — ibuprofen, naproxen, diclofenac, etoricoxib and others — reduces pain, swelling and stiffness by blocking COX enzymes that produce inflammatory prostaglandins. NSAIDs are widely used in osteoarthritis, gout flares and inflammatory arthritis, either as tablets, topical gels or by injection. Because they can irritate the stomach and raise blood-pressure or kidney-injury risk, UK guidance recommends the lowest effective dose for the shortest time, often with a stomach-protecting drug (PPI) for people over 45 or on long courses.",
     related: ["corticosteroid", "dmard", "flare"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: NSAIDs", url: "https://www.nhs.uk/conditions/nsaids/" },
+      { name: "NHS: Ibuprofen for adults", url: "https://www.nhs.uk/medicines/ibuprofen-for-adults/" },
+    ],
   },
   corticosteroid: {
     label: "Corticosteroid",
@@ -432,6 +487,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     body:
       "Morning stiffness is stiffness in joints on first waking or after long rest. Inflammatory arthritis (rheumatoid, psoriatic, ankylosing spondylitis, polymyalgia rheumatica) typically causes prolonged stiffness of over 30–60 minutes that improves with movement. Osteoarthritis stiffness is usually shorter — less than 30 minutes — and tends to return after activity. Clinicians ask about duration and pattern because it is one of the most useful clues when deciding which type of arthritis is likely.",
     related: ["flare", "remission", "crepitus"],
+    editorialUpdatedAt: "2026-12-02",
+    reviewNote:
+      "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    sources: [
+      { name: "NHS: Rheumatoid arthritis — symptoms", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/" },
+      { name: "NHS: Osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/" },
+    ],
   },
   osteophyte: {
     label: "Osteophyte",
@@ -501,4 +563,4 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
 
 export function getGlossaryEntry(slug: string): GlossaryEntry | undefined {
   return GLOSSARY_CONTENT[slug];
-    }
+}

@@ -6,6 +6,7 @@ import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
   last_reviewed?: string;
+  editorial_review_note?: string;
   reviewStatus?: string;
   reviewed_by?: string | null;
   reviewer_credentials?: string | null;
@@ -41,7 +42,7 @@ const cases: Array<{
       "https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/",
       "https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing",
       "https://www.nice.org.uk/guidance/ng100",
-      "https://nras.org.uk/resource/methotrexate/",
+      "https://bnf.nice.org.uk/drugs/methotrexate/",
       "https://yellowcard.mhra.gov.uk/",
     ],
     links: [
@@ -69,7 +70,7 @@ const cases: Array<{
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/",
       "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
-      "https://nras.org.uk/resource/what-is-ra/",
+      "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/",
     ],
     links: [
       "/guides/newly-diagnosed",
@@ -92,7 +93,7 @@ const cases: Array<{
     cites: [
       "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
       "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/",
-      "https://nras.org.uk/resource/monitoring-ra/",
+      "https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/",
       "https://yellowcard.mhra.gov.uk/",
     ],
     links: [
@@ -112,13 +113,25 @@ const cases: Array<{
 
 describe("GSC Champions 94–96 (22 Oct): methotrexate in later life + RA first months + RA monitoring", () => {
   for (const c of cases) {
-    it(`${c.name} blog is clinically reviewed by Louis Maxwell with CTR meta, UK cites and customer-job links`, () => {
+    it(`${c.name} blog preserves honest review provenance, CTR meta, UK cites and customer-job links`, () => {
       const raw = read(c.slug);
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
-      expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(json.reviewed_by).toMatch(/Louis Maxwell/);
-      expect(json.reviewer_credentials).toMatch(/PH128483/);
+      const limitedSafetyCorrection = ["late-onset-ra-frailty-first-months-uk", "ra-monitoring-older-frail-adults-uk"].includes(c.slug);
+      if (limitedSafetyCorrection) {
+        expect(json).not.toHaveProperty("last_reviewed");
+        expect(json.reviewed_by).toBeNull();
+        expect(json.reviewer_credentials).toBeNull();
+        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json.editorial_review_note).toContain("limited correction");
+        expect(json.content).not.toContain("Reviewed by Louis Maxwell");
+        expect(json.content).toMatch(/Call 999|call 999/);
+        expect((json.citations || []).some(x => x.url === "https://www.nhs.uk/conditions/confusion/")).toBe(true);
+      } else {
+        expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        expect(json.reviewed_by).toMatch(/Louis Maxwell/);
+        expect(json.reviewer_credentials).toMatch(/PH128483/);
+      }
             expect(json.content).not.toMatch(/Pending clinical review/i);
       expect(json.category).toBe(c.category);
       expect(json.meta_title).toMatch(c.title);

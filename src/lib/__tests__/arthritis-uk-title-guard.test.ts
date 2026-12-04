@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /**
  * Guard: our titles and names must never read like "Arthritis UK" (the other charity).
  *

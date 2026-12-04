@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -41,8 +42,27 @@ describe("Content-Security-Policy", () => {
     expect(allows(meta, "connect-src", NEWSLETTER_FORMSUBMIT_URL)).toBe(true);
     expect(allows(meta, "script-src", "https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9")).toBe(true);
     expect(allows(meta, "script-src", "https://app.evarist.ai/script.js")).toBe(true);
+    expect(allows(meta, "script-src", "https://cdn.weglot.com/weglot.min.js")).toBe(true);
+    expect(allows(meta, "connect-src", "https://api.weglot.com/translate")).toBe(true);
     expect(allows(meta, "connect-src", "https://region1.google-analytics.com/g/collect")).toBe(true);
     expect(allows(meta, "frame-src", "https://www.google.com/maps/embed?pb=x")).toBe(true);
+  });
+
+  it("allows the renamed Evarist ingestion host without broadening script or unrelated origin access", () => {
+    for (const policy of [meta, directives(headerCsp)]) {
+      expect(allows(policy, "connect-src", "https://in.shopiens.ai/?site=11C6BZx6hg")).toBe(true);
+      expect(allows(policy, "connect-src", "https://other.shopiens.ai/")).toBe(false);
+      expect(allows(policy, "connect-src", "https://in.shopiens.ai.evil.test/")).toBe(false);
+      expect(allows(policy, "script-src", "https://in.shopiens.ai/script.js")).toBe(false);
+    }
+  });
+
+  it("allows the consent-gated privacy player but no YouTube scripts or connections in the parent", () => {
+    for (const policy of [meta, directives(headerCsp)]) {
+      expect(allows(policy, "frame-src", "https://www.youtube-nocookie.com/embed/i5scWVhB-ZY")).toBe(true);
+      expect(allows(policy, "frame-src", "https://www.youtube.com/embed/i5scWVhB-ZY")).toBe(false);
+      expect(allows(policy, "script-src", "https://www.youtube.com/iframe_api")).toBe(false);
+    }
   });
 
   it("requires hardened baseline directives and disallows unsafe eval", () => {
@@ -85,7 +105,7 @@ describe("Content-Security-Policy", () => {
       }
     }
     const classicSources = scripts.filter(({ attrs }) => /src=["']\/security\//.test(attrs));
-    expect(classicSources).toHaveLength(4);
+    expect(classicSources).toHaveLength(5);
     for (const { attrs } of classicSources) {
       const scriptPath = attrs.match(/src=["'](\/security\/[^"']+)/)?.[1];
       expect(scriptPath).toBeTruthy();

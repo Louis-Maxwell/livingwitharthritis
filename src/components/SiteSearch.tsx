@@ -47,7 +47,6 @@ const headIndex: SearchItem[] = [
   { label: "Community Hub", href: "/community", category: "Pages", icon: FileText },
   { label: "Blog", href: "/blog", category: "Pages", icon: FileText },
   { label: "Health Tools", href: "/health-tools", category: "Pages", icon: Dumbbell },
-  { label: "Zakat Appeal", href: "/zakat-appeal", category: "Pages", icon: FileText },
   { label: "Osteoarthritis", href: "/conditions/osteoarthritis", category: "Conditions", icon: Stethoscope },
   { label: "Rheumatoid Arthritis", href: "/conditions/rheumatoid-arthritis", category: "Conditions", icon: Stethoscope },
   { label: "Psoriatic Arthritis", href: "/conditions/psoriatic-arthritis", category: "Conditions", icon: Stethoscope },

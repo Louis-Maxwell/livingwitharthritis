@@ -1,4 +1,5 @@
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
+import { trackFaqToggle } from "@/lib/analytics";
 import AnswerBox from "@/components/seo/AnswerBox";
 import { hasPriorityDirectAnswer } from "@/lib/priorityDirectAnswer";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -10,6 +11,9 @@ import KeyTakeaways from "@/components/article/KeyTakeaways";
 interface AeoEnhancementProps {
   /** Route path used to look up AEO data, e.g. "/conditions/osteoarthritis". */
   route: string;
+  /** Host emits the combined FAQ graph when false. Visible copy is unchanged. */
+  injectSchema?: boolean;
+  hideReviewBadge?: boolean;
   /** Optional inline overrides. */
   question?: string;
   answer?: string;
@@ -32,6 +36,7 @@ interface AeoEnhancementProps {
  */
 export default function AeoEnhancement(props: AeoEnhancementProps) {
   const configured = getPageAeo(props.route);
+  const openFaq = useRef({ route: props.route, value: "" });
   const hasPriorityAnswer = hasPriorityDirectAnswer(props.route);
   const question = props.question ?? configured?.question;
   const answer = props.answer ?? configured?.answer;
@@ -43,7 +48,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
 
   // Inject FAQPage JSON-LD when FAQs are present
   useEffect(() => {
-    if (!faqs.length) return;
+    if (props.injectSchema === false || !faqs.length) return;
     const pageUrl = `https://livingwitharthritis.org.uk${props.route.startsWith("/") ? props.route : `/${props.route}`}`;
     const script = document.createElement("script");
     script.type = "application/ld+json";
@@ -67,7 +72,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
     return () => {
       script.remove();
     };
-  }, [props.route, faqs]);
+  }, [props.route, props.injectSchema, faqs]);
 
   if (!question && !answer && !faqs.length && !synonyms.length) return null;
 
@@ -79,7 +84,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
         </AnswerBox>
       )}
       {!hasPriorityAnswer && question && answer && takeaways.length >= 3 && (
-        <KeyTakeaways html="" title={question} items={takeaways} heading="Key clinical takeaways" />
+        <KeyTakeaways html="" title={question} items={takeaways} heading={configured?.takeawaysHeading ?? "Key clinical takeaways"} />
       )}
 
       {synonyms.length > 0 && (
@@ -97,7 +102,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
       )}
 
       {!hasPriorityAnswer && <div className="flex flex-wrap items-center gap-2 text-xs">
-        {reviewer && !/clinical team/i.test(reviewer) && (
+        {!props.hideReviewBadge && reviewer && !/clinical team/i.test(reviewer) && (
           <Badge variant="outline" className="gap-1.5 border-primary/30 text-foreground">
             <ShieldCheck className="h-3 w-3 text-primary" />
             Medically reviewed · {reviewer}
@@ -112,7 +117,13 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
       {faqs.length > 0 && (
         <div className="rounded-xl bg-white p-6">
           <h2 className="text-xl font-bold text-foreground mb-4">Frequently asked questions</h2>
-          <Accordion type="single" collapsible className="w-full">
+          <Accordion key={props.route} type="single" collapsible className="w-full" onValueChange={(value) => {
+            const previous = openFaq.current.route === props.route ? openFaq.current.value : "";
+            if (previous === value) return;
+            if (previous) trackFaqToggle(`${props.route}:${previous}`, false);
+            if (value) trackFaqToggle(`${props.route}:${value}`, true);
+            openFaq.current = { route: props.route, value };
+          }}>
             {faqs.map((f, i) => (
               <AccordionItem key={i} value={`faq-${i}`}>
                 <AccordionTrigger className="text-left text-base font-semibold">{f.q}</AccordionTrigger>
