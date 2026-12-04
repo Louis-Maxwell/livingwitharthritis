@@ -28,7 +28,7 @@ describe('exact LWA identity clauses', () => {
       expect(outside(result)).toEqual(outside(post));
       expect(JSON.stringify(result).match(/https?:[^\s"<>]+/g)).toEqual(JSON.stringify(post).match(/https?:[^\s"<>]+/g));
     }
-    expect(changed).toBe(308);
+    expect(changed).toBe(309);
   });
 
   it('keeps static HTML and embedded runtime payload aligned', () => {

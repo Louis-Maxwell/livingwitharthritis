@@ -2131,3 +2131,6 @@
 /blog/what-do-physiotherapists-and-occupational-therapists-do-for-arthritis /faq/what-do-physiotherapists-and-occupational-therapists-do-for-arthritis 301
 /blog/what-is-ankylosing-spondylitis /faq/what-is-ankylosing-spondylitis 301
 /blog/do-you-need-an-xray-to-diagnose-arthritis /faq/do-you-need-an-xray-to-diagnose-arthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/what-to-do-after-exercise-arthritis-pain-flares /blog/what-to-do-after-exercise-arthritis-pain-flares 301
