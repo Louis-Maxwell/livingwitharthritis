@@ -1,0 +1,70 @@
+name: apply-spot
+on:
+  push:
+    branches: [ui/spotlight-to-blog]
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'icon bootstrap'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          cat > /tmp/x.patch <<'PATCH_END'
+          diff --git a/scripts/inject-canonicals.mjs b/scripts/inject-canonicals.mjs
+          index 7d40948..69440f9 100644
+          --- a/scripts/inject-canonicals.mjs
+          +++ b/scripts/inject-canonicals.mjs
+          @@ -1127,16 +1127,11 @@ function writeRouteFiles() {
+               return;
+             }
+             // collectRoutes excludes the root: enrich its English signals separately.
+          -  // Homepage: append its hub spotlight to the static main body only.
+          -  const rootSpot = withHubSpotlight("/", { bodyHtml: "" });
+             const rootData = {
+               title: 'Living With Arthritis: Pain Relief & Flare-Up Help',
+               description: 'Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461.',
+             };
+             let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
+          -  if (rootSpot?.bodyHtml && rootHtml.includes("</main>")) {
+          -    rootHtml = rootHtml.replace("</main>", `<section aria-label="Popular practical guides">${rootSpot.bodyHtml}</section></main>`);
+          -  }
+             writeFileAtomicSync(SRC, rootHtml);
+             const routes = collectRoutes();
+             let written = 0;
+          diff --git a/src/components/HubSpotlight.tsx b/src/components/HubSpotlight.tsx
+          index 8af5651..82f14f3 100644
+          --- a/src/components/HubSpotlight.tsx
+          +++ b/src/components/HubSpotlight.tsx
+          @@ -19,7 +19,7 @@ const HubSpotlight = () => {
+             const spot = DATA[route];
+             if (!spot) return null;
+
+          -  if (route === "/") {
+          +  if (route === "/blog") {
+               return (
+                 <nav aria-labelledby="hub-spotlight-heading" className="container mx-auto px-4 py-10 sm:py-14">
+                   <h2 id="hub-spotlight-heading" className="mb-6 text-2xl font-semibold tracking-tight sm:text-3xl">{spot.heading}</h2>
+          diff --git a/src/data/hub-spotlight.json b/src/data/hub-spotlight.json
+          index 42107e6..2f40686 100644
+          --- a/src/data/hub-spotlight.json
+          +++ b/src/data/hub-spotlight.json
+          @@ -1098,7 +1098,7 @@
+              }
+             ]
+            },
+          - "/": {
+          + "/blog": {
+             "heading": "Popular practical guides",
+             "links": [
+              {
+          PATCH_END
+          git apply /tmp/x.patch
+          git rm -q -f .github/workflows/icon-apply-spot.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Move Popular practical guides from the homepage to the blog index"
+          git push origin ui/spotlight-to-blog
