@@ -11342,6 +11342,26 @@ Reference: GOV.UK: Access to Work — https://www.gov.uk/access-to-work
 Reference: GOV.UK: Make a claim to an employment tribunal — https://www.gov.uk/employment-tribunals
 Reference: nidirect: Disability discrimination law – employment rights — https://www.nidirect.gov.uk/articles/disability-discrimination-law-employment-rights
 
+## Worst Drinks for Arthritis Inflammation
+URL: https://livingwitharthritis.org.uk/blog/worst-drinks-for-arthritis-inflammation
+Last updated: 2026-12-02
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 2 December 2026. This article has not yet had a clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Worst Drinks for Arthritis Inflammation
+A: There is no single drink that causes every type of arthritis to flare, but some drinks are worth limiting, particularly if you have gout. Alcohol (especially beer and spirits) and sugar-sweetened drinks containing fructose are linked with higher uric-acid levels and a greater risk of gout attacks in some people. The evidence is strongest for gout: these drinks are not proven direct triggers of rheumatoid arthritis or osteoarthritis in everyone.
+> [!NOTE]
+> Alcohol and sugar-sweetened drinks are particularly relevant to gout risk; beer and spirits deserve special attention.
+> [!NOTE]
+> Sugary drinks may contribute to excess calorie intake, but they are not proven to directly cause every type of arthritis inflammation.
+> [!NOTE]
+> Water and unsweetened drinks are useful everyday swaps.
+> [!NOTE]
+> Diet can support arthritis care, but it does not replace prescribed medication or clinical treatment.
+Reference: NHS – Gout — https://www.nhs.uk/conditions/gout/
+Reference: NICE Guideline NG219 – Gout: diagnosis and management — https://www.nice.org.uk/guidance/ng219
+Reference: Arthritis Foundation – Gout — https://www.arthritis.org/
+
 ## Wound care when reaching is hard with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/wound-care-reaching-arthritis-frailty-uk
 Last updated: 2026-11-20
