@@ -50,7 +50,7 @@ export default function EditorialStandards() {
   return (
     <>
       <Helmet>
-        <title>Editorial {'&'} Medical Review Standards | Living With Arthritis</title>
+        <title>Editorial {'&'} Medical Review Standards</title>
         <meta
           name="description"
           content="How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards."

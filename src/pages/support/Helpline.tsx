@@ -52,7 +52,9 @@ export default function Helpline() {
 
       <h2>Other free UK helplines</h2>
       <p>These numbers and hours were read on each organisation&apos;s own website on 29 November 2026.</p>
-      <table>
+      {/* Directory of other organisations: names, numbers and hours must stay in
+          English, and Weglot re-translation of this block was burning the word budget. */}
+      <table data-wg-notranslate="true">
         <thead>
           <tr><th scope="col">Organisation</th><th scope="col">Helps with</th><th scope="col">Phone and hours</th></tr>
         </thead>

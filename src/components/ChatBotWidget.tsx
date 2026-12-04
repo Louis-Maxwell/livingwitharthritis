@@ -2,7 +2,7 @@ import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useRef, useState, Suspense } from "react";
 import { useEscapeToClose, useExclusiveOverlay } from "@/hooks/useExclusiveOverlay";
 import ErrorBoundary from "@/components/ErrorBoundary";
-import { X, MessageCircle } from "lucide-react";
+import { X } from "lucide-react";
 
 // Only load ChatBot (and its react-markdown dependency) when user opens the widget
 const ChatBot = lazyWithRetry(() => import("@/components/ChatBot").then(m => ({ default: m.ChatBot })));
@@ -29,7 +29,7 @@ export default function ChatBotWidget() {
         {open ? (
           <X className="h-6 w-6 motion-safe:animate-in motion-safe:spin-in-90 motion-safe:duration-150" aria-hidden="true" />
         ) : (
-          <MessageCircle className="h-7 w-7 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
+          <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
         )}
         {/* Visual hint on hover/focus; the accessible name comes from aria-label. */}
         <span

@@ -198,5 +198,45 @@
   "/guides/musculoskeletal-health": {
     "modified": "2026-12-02",
     "change": "Freshness batch 1: added a 'when joint pain could be arthritis' next-steps section linking the diagnosis, first rheumatology, self-management and peer-support guides; added an arthritis-warning-signs FAQ; corrected duplicated wording in the self-referral FAQ; replaced the runtime-generated dateModified with the real revision date. Editorial refresh only; lastReviewed unchanged."
+  },
+  "/guides/bone-density-osteoporosis": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: added a 'Steroids and bone protection' section (bisphosphonates glossary link and the site's steroids-and-bone-protection blog guide) and a matching FAQ on steroids and bone protection, drawn from the page's existing screening and risk-factor content; replaced the runtime-generated Article dateModified with the real revision date. Editorial refresh only; no clinical review date changed."
+  },
+  "/guides/frailty-management-hub": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: added a carer-support FAQ and links to the supporting-someone-with-arthritis and arthritis-peer-support guides, drawn from the page's existing help and family content; replaced the runtime-generated dateModified with the real revision date. Editorial refresh only; no clinical review date changed, and the page's deliberate no-runtime-FAQ-schema stance (NICE safety overrides) is preserved."
+  },
+  "/guides/preventative-msk-health": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: added a newly-diagnosed FAQ built from the page's prevention-vs-management content, a self-management link in that section, and diagnosis-guide and first-rheumatology-appointment links in the when-to-seek-help section; replaced the runtime-generated dateModified with the real revision date. Editorial refresh only; no clinical review date changed."
+  },
+  "/about/ai-transparency": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: corrected the data and privacy statement, which still claimed Google Analytics was the only tracking — analytics (Google Analytics, Evarist and Searchable Analytics) are now described as consent-gated, matching the privacy policy. Editorial refresh only; the page's clinical lastReviewed date is unchanged."
+  },
+  "/sources": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: corrected the NICE NG226 title to 'Osteoarthritis in over 16s: diagnosis and management' and added the NICE NG56 multimorbidity guideline cited by the frailty hub; Article dateModified updated to the real revision date. Editorial refresh only."
+  },
+  "/pets": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: the hub's two structured-data FAQs (which pets get arthritis; human painkillers) are now also rendered visibly on the page via the shared FAQ accordion. Editorial refresh only."
+  },
+  "/pets/arthritis-in-dogs": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: added a 'When to see the vet' section and a matching FAQ drawn from the site's own pet red-flags guide, and curated related navigation (vet red flags, pet weight, senior pet exercise, dog supplements vs prescription). Editorial refresh only."
+  },
+  "/glossary/dmard": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: corrected a wording error ('an UK healthcare rheumatologist') and brought the entry up to the site's source-checked standard — NHS sources added (RA treatment and RA pages, checked 2026-12-02), editorial update date and pending-review note added. No clinical review claimed."
+  },
+  "/glossary/nsaid": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: brought the entry up to the site's source-checked standard — NHS sources added (NHS NSAIDs and ibuprofen-for-adults pages, checked 2026-12-02), editorial update date and pending-review note added. Definition text verified against those sources; no clinical review claimed."
+  },
+  "/glossary/morning-stiffness": {
+    "modified": "2026-12-02",
+    "change": "Freshness batch 2: brought the entry up to the site's source-checked standard — NHS sources added (RA symptoms and osteoarthritis pages, which state the same under/over-30-minutes distinction, checked 2026-12-02), editorial update date and pending-review note added. No clinical review claimed."
   }
 }

@@ -12,6 +12,7 @@ const FAQS = [
   { q: 'How is frailty measured?', a: 'Clinicians use tools such as the Clinical Frailty Scale, gait speed (<0.8 m/s), grip strength and the Fried phenotype (weakness, slowness, exhaustion, low activity, weight loss).' },
   { q: 'What exercise is safest for frail older adults?', a: 'Supervised seated strength work, sit-to-stand repetitions, resistance bands and balance drills — progressed gradually. Avoid high-impact loading until strength returns.' },
   { q: 'When should I ask for help?', a: 'Speak to your GP if you notice unintentional weight loss, more than one fall in 12 months, exhaustion, or struggling with daily tasks like dressing or shopping.' },
+  { q: 'I am caring for someone with frailty and arthritis — where can I get support?', a: 'Start with their GP, who can advise on assessment and local support, including community physiotherapy, falls clinics and social prescribing. Our guide to supporting someone with arthritis covers the practical side of caring — pacing, pain relief routines and looking after your own health as a carer.' },
 ];
 
 export default function FrailtyManagementHub() {
@@ -22,7 +23,7 @@ export default function FrailtyManagementHub() {
       description: 'Evidence-based guide to assessing frailty and supporting function in adults with arthritis. Strength, nutrition, mood, cognition and social pillars.',
       author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/frailty-management-hub',
     };
     const breadcrumb = buildBreadcrumb([
@@ -102,6 +103,7 @@ export default function FrailtyManagementHub() {
         <h2 className="text-2xl font-bold mb-4">6. What families are looking for</h2>
         <p className="mb-4 leading-relaxed">Many adult children begin researching frailty after a parent has a fall, loses weight or struggles with day-to-day tasks. Support should be tailored to the person and may involve activity, nutrition, home safety and practical help.</p>
         <p className="leading-relaxed mb-4">Your GP can advise on assessment and suitable local support. The plan should reflect the person's needs and preferences.</p>
+        <p className="leading-relaxed mb-4">If you are the one providing day-to-day support, read our guide to <Link to="/guides/supporting-someone-with-arthritis" className="text-primary underline">supporting someone with arthritis</Link> — it covers practical help, pain-relief routines and looking after your own health as a carer.</p>
         <h3 className="text-xl font-bold mt-6 mb-3">Common frailty solutions</h3>
         <ul className="list-disc pl-6 space-y-2">
           <li>Nutrition support if assessment identifies a need</li>
@@ -122,6 +124,7 @@ export default function FrailtyManagementHub() {
           <li><Link to="/guides/sarcopenia-muscle-loss" className="text-primary underline">Sarcopenia &amp; muscle loss</Link></li>
           <li><Link to="/guides/fall-prevention-older-adults" className="text-primary underline">Fall prevention for older adults</Link></li>
           <li><Link to="/guides/bone-density-osteoporosis" className="text-primary underline">Bone density &amp; osteoporosis</Link></li>
+          <li><Link to="/guides/arthritis-peer-support" className="text-primary underline">Arthritis peer support</Link></li>
           <li><Link to="/conditions/osteoarthritis" className="text-primary underline">Osteoarthritis guide</Link></li>
         </ul>
       </section>

@@ -360,7 +360,7 @@ Reference: NRAS: Get support — https://nras.org.uk/get-support/
 
 ## Ankylosing Spondylitis (axSpA): Signs & Treatment (UK)
 URL: https://livingwitharthritis.org.uk/conditions/ankylosing-spondylitis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is ankylosing spondylitis?
 A: Ankylosing spondylitis (AS), or axial spondyloarthritis, is a long-term inflammatory arthritis mainly affecting the spine and sacroiliac joints. It typically starts in the late teens or twenties with gradual lower back pain and morning stiffness that improves with movement. Daily exercise, physio and biologic drugs keep the spine flexible.
@@ -376,6 +376,8 @@ Q: What is the HLA-B27 test?
 A: A blood test that checks for the HLA-B27 gene, found in around 90% of UK people with AS. A positive test alone doesn't diagnose AS — it's used alongside symptoms and MRI scans.
 Q: Should I exercise if my back hurts?
 A: Yes — gentle, regular movement is the single most important treatment for AS. Pain that eases with activity is typical. A physiotherapist can build a safe, progressive programme.
+Q: How is ankylosing spondylitis diagnosed?
+A: There is no single test. Your GP looks at the pattern of symptoms, then blood tests (including inflammation markers and HLA-B27) and scans. An MRI can show inflammation before an X-ray shows damage. If axSpA is suspected, you are referred to rheumatology.
 Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -408,7 +410,7 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 
 ## Elbow Arthritis UK | Causes, Treatment & Exercises
 URL: https://livingwitharthritis.org.uk/conditions/elbow-arthritis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is elbow arthritis?
 A: Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.
@@ -422,12 +424,14 @@ Q: Should I see a GP about elbow pain?
 A: See your GP if elbow pain lasts more than six weeks, wakes you at night, locks or catches, or is accompanied by tingling into the ring and little fingers — that pattern can indicate ulnar nerve irritation that benefits from early treatment.
 Q: Can elbow arthritis be cured?
 A: Arthritis itself isn't cured, but most people manage symptoms well with exercise, activity modification, topical NSAIDs and occasional corticosteroid injections. Elbow replacement is reserved for severe pain or loss of function and gives good relief in around 85% of cases.
+Q: What happens after my GP refers me for elbow arthritis?
+A: Most people are referred first to physiotherapy or a musculoskeletal (MSK) service for assessment and a graded exercise plan. If inflammatory arthritis is suspected, the referral goes to rheumatology instead. Bring a list of your symptoms, how long they have lasted, and the medicines you take.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
 ## Fibromyalgia: Symptoms & Management | UK Guide
 URL: https://livingwitharthritis.org.uk/conditions/fibromyalgia
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is fibromyalgia?
 A: Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. NICE recommends graded exercise, CBT and paced activity as first-line management.
@@ -441,6 +445,8 @@ Q: Can fibromyalgia be cured?
 A: There is no cure, but with self-management, exercise, medication and CBT, many people significantly reduce symptoms and stay in work and family life.
 Q: Does fibromyalgia get worse over time?
 A: Fibromyalgia is not progressive — it doesn't damage tissue. Symptoms fluctuate, often worsening with stress, poor sleep or overdoing activity, and easing with steady self-management.
+Q: What should I track before a fibromyalgia appointment?
+A: Note where the pain is, how well you are sleeping, your energy levels and what makes symptoms better or worse. There is no single test for fibromyalgia, so this pattern helps your GP rule out other causes and make the diagnosis.
 Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -463,7 +469,7 @@ A: If pain lasts more than a few weeks, limits walking, comes with warm swelling
 
 ## Gout: Symptoms, Triggers, Diet & Treatment (UK Guide)
 URL: https://livingwitharthritis.org.uk/conditions/gout
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is gout?
 A: Gout is a type of inflammatory arthritis caused by high uric acid crystallising inside joints — usually the big toe — triggering sudden severe pain, redness and swelling. UK guidelines recommend urate-lowering therapy (allopurinol) after a second attack to prevent joint damage. Diet and alcohol adjustments help.
@@ -481,12 +487,16 @@ Q: How long does a gout attack last?
 A: An untreated attack peaks at 24 hours and usually settles within 3 to 10 days. NSAIDs or colchicine started early can shorten and ease attacks.
 Q: Is gout the same as arthritis?
 A: Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune).
+Q: Which drinks make gout worse?
+A: Beer and spirits are the drinks most often linked to attacks, because alcohol raises uric acid and slows its removal. Sugary fizzy drinks also raise uric acid. Water is the safest everyday choice, and staying well hydrated helps your kidneys clear urate.
+Q: What should I do during a gout attack?
+A: Rest the joint, apply a wrapped cold pack, and contact your GP promptly — an NSAID, colchicine or a short steroid course may be offered. Keep taking any prescribed urate-lowering medicine unless your clinician tells you to stop.
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
 ## Hand Arthritis: Symptoms, Exercises & Daily Tips (UK)
 URL: https://livingwitharthritis.org.uk/conditions/hand-arthritis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is hand arthritis?
 A: Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.
@@ -500,6 +510,10 @@ Q: Are the bony lumps on my fingers permanent?
 A: Heberden's and Bouchard's nodes are bone changes and don't shrink, but the pain associated with their formation usually settles within 1–2 years. The remaining stiffness can be managed with exercise.
 Q: When is hand surgery needed?
 A: Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months.
+Q: What are the signs of arthritis in hands?
+A: Beyond the early stiffness and thumb-base ache, hand arthritis signs include visible swelling around finger joints, reduced grip strength (struggling with jars, taps or buttons), joints that feel warm to the touch during a flare, a grating or crackling sensation (crepitus) on movement, and — over time — joints that gradually change shape or angle. Not everyone gets every sign, and how quickly they appear varies by the type of arthritis involved.
+Q: Where can I find a step-by-step hand exercise routine?
+A: Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
@@ -531,7 +545,7 @@ Reference: NICE CKS: Osteoarthritis — https://cks.nice.org.uk/topics/osteoarth
 
 ## Juvenile Arthritis (JIA) in Children | UK Guide
 URL: https://livingwitharthritis.org.uk/conditions/juvenile-arthritis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is juvenile arthritis?
 A: Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. Early paediatric rheumatology care and DMARDs help most children live active lives.
@@ -545,6 +559,8 @@ Q: Why does my child need eye checks?
 A: JIA can cause silent eye inflammation (uveitis) that, if missed, can damage sight. Regular slit-lamp checks by an ophthalmologist are essential.
 Q: Can my child still play sport?
 A: Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff.
+Q: How is JIA diagnosed?
+A: Your GP assesses joint problems or an unexplained limp and can refer your child to a paediatric rheumatology team. The team examines the joints, asks about fevers, rashes and tiredness, and arranges tests, follow-up and regular eye screening. Do not wait for symptoms to last a set number of weeks before seeking assessment.
 Reference: NHS: Arthritis in children (NHS) — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -569,7 +585,7 @@ Reference: NICE NG226: exercise and weight management — https://www.nice.org.u
 
 ## Lupus (SLE): Symptoms & Treatment | UK Guide
 URL: https://livingwitharthritis.org.uk/conditions/lupus
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is lupus?
 A: Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment.
@@ -583,6 +599,8 @@ Q: Why is sun protection so important with lupus?
 A: UV light can trigger lupus flares — both skin rashes and internal symptoms. Daily SPF 50, UV-protective clothing and hats are essential, even on cloudy UK days.
 Q: Can people with lupus have children?
 A: Yes. Pregnancy in lupus needs to be planned with your rheumatology and obstetric team, ideally during a period of stable disease, with medications reviewed in advance.
+Q: How is lupus diagnosed?
+A: There is no single test. A GP can start blood and urine tests, including an ANA screen, and refer you to rheumatology. Specialists may add anti-dsDNA, ENA, complement and antiphospholipid antibodies. A positive ANA alone does not mean you have lupus — your symptoms have to match.
 Reference: NHS: Lupus — https://www.nhs.uk/conditions/lupus/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
@@ -615,7 +633,7 @@ Reference: NHS: PMR treatment — https://www.nhs.uk/conditions/polymyalgia-rheu
 
 ## Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)
 URL: https://livingwitharthritis.org.uk/conditions/psoriatic-arthritis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is psoriatic arthritis?
 A: Psoriatic arthritis (PsA) is an inflammatory arthritis that affects around 1 in 5 people with psoriasis. It causes joint pain, swelling and stiffness — often in fingers, toes, lower back or knees — plus nail changes and skin plaques. Early diagnosis and DMARDs or biologics prevent joint damage.
@@ -623,12 +641,16 @@ Q: Can you have PsA without psoriasis?
 A: Yes, about 15% of people develop joint symptoms before skin symptoms. Family history and nail pitting are clues.
 Q: Is psoriatic arthritis worse than rheumatoid arthritis?
 A: Both can cause serious joint damage. PsA has more variable patterns; RA is usually more symmetrical. Outcomes depend on early treatment.
+Q: What are the early signs of psoriatic arthritis?
+A: Early signs include swollen, painful joints (especially fingers and toes), morning stiffness, nail pitting or separation, heel or sole pain (enthesitis), and 'sausage-like' swelling of entire fingers or toes (dactylitis).
+Q: How is psoriatic arthritis treated?
+A: Treatment involves NSAIDs for mild symptoms, DMARDs (methotrexate) for moderate disease, and biologic therapies (anti-TNF, IL-17, IL-23 inhibitors) for more severe cases. Physiotherapy, exercise, and weight management are also important.
 Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
 ## Reactive Arthritis: Causes & Recovery | UK Guide
 URL: https://livingwitharthritis.org.uk/conditions/reactive-arthritis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is reactive arthritis?
 A: Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months.
@@ -1864,7 +1886,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Musculoskeletal Health Guide | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/musculoskeletal-health
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is musculoskeletal health?
 A: Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.
@@ -2791,6 +2813,20 @@ Reference: NHS: herbal medicines and complementary therapies — https://www.nhs
 Reference: SPS: complementary products and conventional medicines — https://www.sps.nhs.uk/articles/managing-complementary-products-and-conventional-medicines/
 Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS: septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+
+## Anti-Inflammatory Shopping List for Arthritis in the UK
+URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-for-arthritis-uk
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Anti-Inflammatory Shopping List for Arthritis in the UK
+A: Although no food or shopping list can cure arthritis, eating a balanced diet rich in vegetables, fruit, wholegrains, healthy fats and oily fish may support general health and help manage some factors associated with inflammation.
+Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/
+Reference: NHS: Rheumatoid arthritis treatment and dietary advice — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
+Reference: British Nutrition Foundation: Arthritis and nutrition — https://www.nutrition.org.uk/health-conditions/arthritis-and-nutrition/
+Reference: British Heart Foundation: Anti-inflammatory diet — https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/anti-inflammatory-diet
 
 ## An Anti-Inflammatory Shopping List for UK Supermarkets
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-uk
@@ -4369,6 +4405,22 @@ Reference: NHS: Side effects of prednisolone (thinner bones) — https://www.nhs
 Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
+## Budget-Friendly Arthritis Diet Plan for UK Families
+URL: https://livingwitharthritis.org.uk/blog/budget-friendly-arthritis-diet-plan-uk-families
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Budget-Friendly Arthritis Diet Plan for UK Families
+A: Eating well when you have arthritis does not have to be expensive. UK families can build balanced meals using everyday supermarket foods such as oats, eggs, frozen vegetables, tinned beans, lentils, seasonal fruit and wholemeal bread.
+Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/
+Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
+Reference: NHS: Rheumatoid arthritis treatment and dietary advice — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: British Nutrition Foundation: Eating healthily on a budget — https://www.nutrition.org.uk/putting-it-into-practice/food-and-nutrition-on-a-budget/
+Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: NHS Healthier Families: Dinner recipes — https://www.nhs.uk/healthier-families/recipes/
+Reference: MoneyHelper: Cheap healthy meals and eating healthily on a budget — https://www.moneyhelper.org.uk/en/blog/everyday-money/cheap-healthy-meals-healthy-eating-on-a-budget
+
 ## Building Strength and Resilience: Exercise for Frailty Prevention
 URL: https://livingwitharthritis.org.uk/blog/building-strength-resilience-exercise-frailty-prevention
 Last updated: 2026-09-05
@@ -4671,6 +4723,20 @@ Reference: NHS: Side effects of methotrexate — https://www.nhs.uk/medicines/me
 Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
 Reference: Dorset MSK: Hand osteoarthritis and heat precautions — https://www.mskdorset.nhs.uk/hand-and-wrist-pain/hand-and-wrist-pain-osteoarthritis-of-the-hand/
 Reference: Dixon et al., 2019: Weather and pain — https://www.nature.com/articles/s41746-019-0180-3
+
+## Collagen for Arthritis: Evidence, Benefits and Limits
+URL: https://livingwitharthritis.org.uk/blog/collagen-for-arthritis
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Collagen for Arthritis: Evidence, Benefits and Limits
+A: Collagen may offer modest symptom relief for some people, but it has not been proven to rebuild damaged cartilage, reverse arthritis or replace established treatment.
+Reference: Efficacy and safety of collagen derivatives for osteoarthritis: a trial-sequential meta-analysis (2024) — https://pubmed.ncbi.nlm.nih.gov/38218227/
+Reference: Effect of collagen supplementation on knee osteoarthritis: an updated systematic review and meta-analysis (2025) — https://pubmed.ncbi.nlm.nih.gov/39212129/
+Reference: Arthritis UK: Collagen supplements for joint pain — https://www.arthritis-uk.org/
+Reference: Arthritis Foundation: Are collagen supplements helpful for arthritis? — https://www.arthritis.org/health-wellness/treatment/complementary-therapies/supplements-and-vitamins/can-collagen-supplements-help-arthritis
+Reference: MedlinePlus: Collagen peptides — https://medlineplus.gov/druginfo/natural/1606.html
 
 ## Commodes at night for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/commode-night-arthritis-frailty-uk
@@ -5259,6 +5325,20 @@ Q: Early Signs of Gout in the Big Toe UK
 A: Early gout in the big toe: intense pain developing over 6-12 hours, joint becomes exquisitely tender (even sheet weight intolerable), swells, turns red and hot. See GP urgently — prescription NSAIDs or colchicine reduce severity. Apply ice, rest, elevate, drink plenty of water.
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
+
+## Easy Meals for Arthritis When Your Hands Hurt
+URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Easy Meals for Arthritis When Your Hands Hurt
+A: Easy meals for arthritis when your hands hurt: quick meal ideas, five simple recipes, convenient ingredients, a seven-day plan and kitchen aids that reduce strain on sore hands.
+Reference: Arthritis UK: Adaptations in the kitchen — https://www.arthritis-uk.org/
+Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: NHS: 5 A Day — https://www.nhs.uk/live-well/eat-well/5-a-day/
+Reference: Food Standards Agency: Chilling, freezing and defrosting food safely — https://www.food.gov.uk/safety-hygiene/chilling
+Reference: GOV.UK: Food safety and hygiene guidance — https://www.gov.uk/food-safety-your-responsibilities
 
 ## Elbow Arthritis: Exercises and Pain Relief Guide
 URL: https://livingwitharthritis.org.uk/blog/elbow-arthritis-exercises-and-pain-relief-guide
@@ -7894,6 +7974,20 @@ A: Lymphoedema is long-term swelling caused by a problem with the lymphatic syst
 Reference: NHS: Lymphoedema — https://www.nhs.uk/conditions/lymphoedema/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
+## Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
+URL: https://livingwitharthritis.org.uk/blog/magnesium-for-arthritis
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
+A: Magnesium is an essential mineral that supports normal muscle and nerve function, energy production and bone health. Although magnesium deficiency can contribute to muscle cramps and weakness, there is insufficient evidence that magnesium supplements treat arthritis or joint pain.
+Reference: NHS: Magnesium and other vitamins and minerals — https://www.nhs.uk/conditions/vitamins-and-minerals/others/
+Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
+Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+
 ## Night-Time Joint Pain: A Survival Guide for Arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/manage-arthritis-pain-flare-ups-night
 Last updated: 2026-11-26
@@ -8002,6 +8096,18 @@ Reference: GOV.UK: PIP — https://www.gov.uk/pip
 Reference: Food Standards Agency: Chilling — https://www.food.gov.uk/safety-hygiene/chilling
 Reference: NHS: Occupational therapy — https://www.nhs.uk/conditions/occupational-therapy/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## Meal Prep Ideas for People with Arthritis
+URL: https://livingwitharthritis.org.uk/blog/meal-prep-ideas-for-people-with-arthritis
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Meal Prep Ideas for People with Arthritis
+A: Meal prep ideas for people with arthritis: easy recipes, batch cooking, a seven-day plan, kitchen adaptations and safe storage tips that make everyday cooking easier on painful or tiring days.
+Reference: Arthritis UK: Adaptations in the kitchen — https://www.arthritis-uk.org/
+Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
+Reference: Food Standards Agency: Cooking your food and using leftovers — https://www.food.gov.uk/safety-hygiene/chilling
 
 ## Travelling Abroad With Arthritis Medication: A UK Checklist
 URL: https://livingwitharthritis.org.uk/blog/medication-management-travel-arthritis
@@ -10833,6 +10939,20 @@ Reference: NICE NG249: Falls — assessment and prevention in older people — h
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Vision loss — https://www.nhs.uk/conditions/vision-loss/
 Reference: NHS: Floaters and flashes in the eyes — https://www.nhs.uk/conditions/floaters-and-flashes-in-the-eyes/
+
+## Vitamin D and Arthritis: Why It Matters in the UK
+URL: https://livingwitharthritis.org.uk/blog/vitamin-d-and-arthritis-why-it-matters-uk
+Last updated: 2026-12-03
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Vitamin D and Arthritis: Why It Matters in the UK
+A: Vitamin D is essential for healthy bones and muscles because it helps the body absorb calcium and phosphate. Correcting a deficiency matters for general musculoskeletal health, but vitamin D is not a cure or established treatment for arthritis.
+Reference: NICE: Vitamin D supplement use in specific population groups (PH56) — https://www.nice.org.uk/guidance/ph56
+Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+Reference: NHS: Food for strong bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
+Reference: GOV.UK: Vitamin D deficiency migrant health guide — https://www.gov.uk/guidance/vitamin-d-deficiency-migrant-health-guide
+Reference: NHS: About colecalciferol — https://www.nhs.uk/medicines/colecalciferol/
 
 ## Vitamin D and falls with arthritis: what it can and cannot do (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/vitamin-d-and-falls-arthritis-uk
