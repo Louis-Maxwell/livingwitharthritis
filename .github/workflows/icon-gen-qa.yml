@@ -1,0 +1,29 @@
+name: gen-qa
+on:
+  push:
+    branches: [content/search-question-answers]
+jobs:
+  gen:
+    if: github.event.head_commit.message == 'icon gen'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - run: npm run content:generate
+      - name: commit
+        run: |
+          git rm -q -f .github/workflows/icon-gen-qa.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Regenerate content surfaces (catalog, head data, sitemap, rss)"
+          git push origin content/search-question-answers
