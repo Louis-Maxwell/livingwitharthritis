@@ -1,0 +1,37 @@
+name: apply-qa
+on:
+  push:
+    branches: [content/search-question-answers]
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'icon bootstrap'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          cat > /tmp/plan.json <<'PLAN_END'
+          {"src/content/blog/posts/disability-rights-workplace-arthritis.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>Is arthritis classed as a disability?</h3>\n<p>It can be. Under the Equality Act 2010 you are disabled if you have a physical or mental impairment that has a substantial and long-term negative effect on your ability to do normal daily activities. Substantial means more than minor or trivial. Long-term means 12 months or more. GOV.UK notes there are special rules for recurring or fluctuating conditions, and gives arthritis as an example. So it depends on how arthritis affects you, not on the type. The Equality Act does not apply in Northern Ireland, which has its own law.</p>\n", "cits": [{"label": "GOV.UK: Definition of disability under the Equality Act 2010", "url": "https://www.gov.uk/definition-of-disability-under-equality-act-2010", "publisher": "GOV.UK"}]}, "src/content/blog/posts/glucosamine-vs-collagen.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>Is glucosamine recommended for arthritis?</h3>\n<p>NICE does not recommend glucosamine for osteoarthritis, and the NHS says GPs no longer prescribe glucosamine or chondroitin because there is no strong evidence they work. If you are on methotrexate or other arthritis medicines, ask your pharmacist before taking any supplement.</p>\n", "cits": []}, "src/content/blog/posts/pip-for-arthritis-uk.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>Can you get PIP for arthritis?</h3>\n<p>Yes, you can. PIP is not awarded for a diagnosis. GOV.UK says it can help with extra living costs if you have a long-term physical or mental health condition and have difficulty with certain everyday tasks or getting around because of it. What counts is how your arthritis affects you, so osteoarthritis, rheumatoid arthritis and psoriatic arthritis can all qualify, in any joint, including the hands and knees. You can get PIP while working or with savings. In Scotland you apply for Adult Disability Payment instead.</p>\n<h3>How is PIP assessed for arthritis?</h3>\n<p>The assessment looks at everyday tasks (daily living) and getting around (mobility). For each task the assessor considers whether you can do it safely, how long it takes, and whether you need help from a person or equipment. You must have difficulty most of the time, which GOV.UK defines as more than half the days over a 12-month period. A symptom diary can help show how your arthritis varies.</p>\n", "cits": []}, "src/content/blog/posts/pip-osteoarthritis-both-knees.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>Can you claim PIP for osteoarthritis?</h3>\n<p>Yes, osteoarthritis can qualify. PIP is not awarded for a diagnosis. GOV.UK says it can help with extra living costs if you have a long-term physical or mental health condition and have difficulty with certain everyday tasks or getting around because of it. What counts is how osteoarthritis affects you. You can get PIP while working or with savings. In Scotland you apply for Adult Disability Payment instead.</p>\n<h3>Can you claim DLA for osteoarthritis?</h3>\n<p>For most adults, Disability Living Allowance has been replaced by PIP. GOV.UK says you keep getting DLA only if you are under 16 or were born on or before 8 April 1948, so most adults with osteoarthritis would claim PIP instead (Adult Disability Payment in Scotland).</p>\n", "cits": [{"label": "GOV.UK: What PIP is for", "url": "https://www.gov.uk/pip", "publisher": "GOV.UK"}]}, "src/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>What happens at a first rheumatology appointment?</h3>\n<p>A rheumatologist asks about your symptoms and history, examines your joints and may arrange blood tests, X-rays or scans. NICE says adults with suspected persistent joint swelling of unknown cause should be referred for a specialist opinion, and urgently if small joints of the hands or feet are affected, more than one joint is affected, or symptoms have gone on 3 months or more before seeking advice. Bring a list of symptoms, medicines and questions.</p>\n", "cits": [{"label": "NICE NG100: rheumatoid arthritis in adults", "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations", "publisher": "NICE"}]}, "src/content/blog/posts/turmeric-and-methotrexate-interaction.json": {"block": "<h2>Quick answers to common questions</h2>\n<h3>Can you take turmeric with methotrexate?</h3>\n<p>The NHS does not name turmeric, but it says some medicines, remedies and supplements may not mix well with methotrexate, and to tell your doctor about any herbal remedies, vitamins or supplements before you start. So check with your rheumatology team or pharmacist before adding turmeric, and do not stop or change methotrexate yourself.</p>\n", "cits": [{"label": "NHS: methotrexate common questions", "url": "https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/", "publisher": "NHS"}]}}
+          PLAN_END
+          cat > /tmp/apply.py <<'PY_END'
+          import json,re
+          plan=json.load(open("/tmp/plan.json"))
+          for f,v in plan.items():
+              d=json.load(open(f)); c=d["content"]
+              m=re.search(r"<h2[^>]*>\s*Continue (reading|with related help)",c)
+              c=c[:m.start()]+v["block"]+c[m.start():] if m else c.rstrip()+"\n"+v["block"]
+              d["content"]=c
+              urls={x["url"] for x in d.get("citations",[])}
+              d["citations"]=d.get("citations",[])+[x for x in v["cits"] if x["url"] not in urls]
+              d["updated_at"]="2026-12-04"
+              json.dump(d,open(f,"w"),indent=2,ensure_ascii=False); open(f,"a").write("\n")
+          PY_END
+          python3 /tmp/apply.py
+          git rm -q -f .github/workflows/icon-apply-qa.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Add sourced question-and-answer blocks to pages ranking for question queries"
+          git push origin content/search-question-answers
