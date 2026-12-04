@@ -1,0 +1,105 @@
+name: apply-art16
+on:
+  push:
+    branches: [content/article-pdfs]
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'icon bootstrap'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          cat > /tmp/x.patch <<'PATCH_END'
+          diff --git a/src/pages/ResourceCentre.tsx b/src/pages/ResourceCentre.tsx
+          index 2ac5dc4..4f0e73b 100644
+          --- a/src/pages/ResourceCentre.tsx
+          +++ b/src/pages/ResourceCentre.tsx
+          @@ -118,6 +118,28 @@ export default function ResourceCentre() {
+                         <li><a href="/downloads/shoulder-osteoarthritis-frailty-washing-dressing.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Shoulder osteoarthritis and frailty: washing and dressing (PDF, 11 pages)</a><p className="mt-2 text-sm text-muted-foreground">Practical ways to make washing and dressing safer, easier and more comfortable.</p></li>
+                       </ul>
+                     </section>
+          +          <section aria-labelledby="article-pdfs-title">
+          +            <h2 id="article-pdfs-title" className="font-display text-xl md:text-2xl font-bold text-foreground">Article guides to download</h2>
+          +            <p className="mt-3 text-muted-foreground">PDF versions of popular articles. General information, not personal medical advice.</p>
+          +            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+          +              <li><a href="/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Knee arthritis exercises: what to do and what to avoid (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/best-exercises-for-arthritis-safe-movements.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Best exercises for arthritis: safe movements for painful joints (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/walking-with-arthritis-good-or-bad-for-joint-pain.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Walking with arthritis: is it good or bad for joint pain? (PDF, 8 pages)</a></li>
+          +              <li><a href="/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Arthritis in the hands: symptoms, exercises and daily tips (PDF, 10 pages)</a></li>
+          +              <li><a href="/downloads/arthritis-pain-management-what-helps-day-to-day.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Arthritis pain management: what actually helps day to day? (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/arthritis-in-the-knees-symptoms-treatment-self-care.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Arthritis in the knees: symptoms, treatment and self-care (PDF, 10 pages)</a></li>
+          +              <li><a href="/downloads/foods-to-avoid-with-arthritis.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Foods to avoid with arthritis: a practical guide (PDF, 7 pages)</a></li>
+          +              <li><a href="/downloads/morning-stiffness-with-arthritis-why-it-happens.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Morning stiffness with arthritis: why it happens and what helps (PDF, 11 pages)</a></li>
+          +              <li><a href="/downloads/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Early signs of arthritis: when joint pain should not be ignored (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/exercise-with-arthritis-without-making-pain-worse.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">How to exercise with arthritis without making pain worse (PDF, 10 pages)</a></li>
+          +              <li><a href="/downloads/osteoarthritis-vs-rheumatoid-arthritis-difference.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Osteoarthritis vs rheumatoid arthritis: what is the difference? (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/manage-arthritis-flare-ups-at-home.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">How to manage arthritis flare-ups at home (PDF, 6 pages)</a></li>
+          +              <li><a href="/downloads/what-causes-arthritis-pain-to-get-worse.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">What causes arthritis pain to get worse? (PDF, 7 pages)</a></li>
+          +              <li><a href="/downloads/best-anti-inflammatory-foods-for-arthritis.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Best anti-inflammatory foods for arthritis: what should you eat? (PDF, 7 pages)</a></li>
+          +              <li><a href="/downloads/can-physiotherapy-help-arthritis.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Can physiotherapy help arthritis? A patient guide (PDF, 8 pages)</a></li>
+          +              <li><a href="/downloads/arthritis-in-the-hips-pain-relief-exercises-mobility.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Arthritis in the hips: pain relief, exercises and mobility tips (PDF, 12 pages)</a></li>
+          +            </ul>
+          +          </section>
+                     {GROUPS.map((group) => {
+                       const headingId = `rc-${group.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+                       return (
+          PATCH_END
+          git apply /tmp/x.patch
+          mkdir -p public/downloads
+          curl -fsSL -o public/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf "https://drive.usercontent.google.com/download?id=1kaXoUonrat_XNsYc1-Rv6KWPy5nrG1dg&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf)" = "%PDF"
+          echo "54fdee3738c5ee7b6eac3c5588ecb8a204cc471e998f2f2fa64ac00c9aa9a48d  public/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/best-exercises-for-arthritis-safe-movements.pdf "https://drive.usercontent.google.com/download?id=1mqm6cM12JLu3R9VUB6qBSv8XvZf7XAS2&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/best-exercises-for-arthritis-safe-movements.pdf)" = "%PDF"
+          echo "e7be1f756a61b90576b530e12becfeccc1541d6e1d7cea4095d56a520e5efb8e  public/downloads/best-exercises-for-arthritis-safe-movements.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/walking-with-arthritis-good-or-bad-for-joint-pain.pdf "https://drive.usercontent.google.com/download?id=1FxGvhcn_2u7HapLy7z3P82ctjLPg12ai&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/walking-with-arthritis-good-or-bad-for-joint-pain.pdf)" = "%PDF"
+          echo "532e8f3ba2e676ce61bebdea1c06c5579cda9ce169a981dc1db6415d0cb2a45c  public/downloads/walking-with-arthritis-good-or-bad-for-joint-pain.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf "https://drive.usercontent.google.com/download?id=1iSnFb5OJ1XEaH0dmg1huhbsXbFqUGNet&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf)" = "%PDF"
+          echo "3f2913e5191a6a07a00c3cc534cd4578f68033d97a467bd07eac18526479ca55  public/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/arthritis-pain-management-what-helps-day-to-day.pdf "https://drive.usercontent.google.com/download?id=1JC_LBk4pyMUlY_3pAUHV96M5CEMSDA3u&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/arthritis-pain-management-what-helps-day-to-day.pdf)" = "%PDF"
+          echo "ef5dbecbe1cb5310b64cd357d8f3f20c651f1099c9679dddecb5cbf39ea166fe  public/downloads/arthritis-pain-management-what-helps-day-to-day.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/arthritis-in-the-knees-symptoms-treatment-self-care.pdf "https://drive.usercontent.google.com/download?id=1nVPOkQanUMIB_L_SQ6Mk4oDsm-cRc2o9&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/arthritis-in-the-knees-symptoms-treatment-self-care.pdf)" = "%PDF"
+          echo "c8dca6f3f85aac252d07835a5c0ca130b91999174f398f53a14005e190b89eff  public/downloads/arthritis-in-the-knees-symptoms-treatment-self-care.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/foods-to-avoid-with-arthritis.pdf "https://drive.usercontent.google.com/download?id=1KaiH8xpTUNvBNNSSTSWn-56qw77abYs5&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/foods-to-avoid-with-arthritis.pdf)" = "%PDF"
+          echo "cae308841add9fa2b0cbce2563477e304c5762e0421ec989e754d0511b9a7ee1  public/downloads/foods-to-avoid-with-arthritis.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/morning-stiffness-with-arthritis-why-it-happens.pdf "https://drive.usercontent.google.com/download?id=1V9Omf9JpoRhDXE126_6Z7WvKw2KgN9Ht&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/morning-stiffness-with-arthritis-why-it-happens.pdf)" = "%PDF"
+          echo "bd17d591e35a72e735ce2d34b96cb1e08c5cfe69c38ca42aa5a6317abd3fdc21  public/downloads/morning-stiffness-with-arthritis-why-it-happens.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored.pdf "https://drive.usercontent.google.com/download?id=1WpaHX4j_6t82YlacSVlqJpAZZbIaOOyX&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored.pdf)" = "%PDF"
+          echo "edd4dc768b753d73737bb5fe5876d4e41ad2e94d330aeafc7d793ee49e676e72  public/downloads/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/exercise-with-arthritis-without-making-pain-worse.pdf "https://drive.usercontent.google.com/download?id=1VRulEX-zDfX_NOthn1vzxQ1yhPYBhMZJ&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/exercise-with-arthritis-without-making-pain-worse.pdf)" = "%PDF"
+          echo "080daecb3d221d8425218c68cb4af12569ad276ac59c37b55d92934895d4261d  public/downloads/exercise-with-arthritis-without-making-pain-worse.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/osteoarthritis-vs-rheumatoid-arthritis-difference.pdf "https://drive.usercontent.google.com/download?id=1XklvOAjZ5m-jn-h6uw7_hFEXCi_EuUwc&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/osteoarthritis-vs-rheumatoid-arthritis-difference.pdf)" = "%PDF"
+          echo "4fd70d08f5ee38370af40f0501b42e0998e17e25369442ba0446b590b118e2fd  public/downloads/osteoarthritis-vs-rheumatoid-arthritis-difference.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/manage-arthritis-flare-ups-at-home.pdf "https://drive.usercontent.google.com/download?id=1kP87w2FL9m8ZssXD3c_sbBM5MqMd0jKC&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/manage-arthritis-flare-ups-at-home.pdf)" = "%PDF"
+          echo "bdcf5749b215a06c6cb924f429a6bc3133d5f99ca5e49f5d676e8aa5cff090f3  public/downloads/manage-arthritis-flare-ups-at-home.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/what-causes-arthritis-pain-to-get-worse.pdf "https://drive.usercontent.google.com/download?id=1J4bvHeH7_xZjdw7hwhRB0RAJaOYHea76&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/what-causes-arthritis-pain-to-get-worse.pdf)" = "%PDF"
+          echo "6894dcf05cfd58779fafeb9bcde2eab36c61bde82e72aeaad1d13fa1b8834030  public/downloads/what-causes-arthritis-pain-to-get-worse.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/best-anti-inflammatory-foods-for-arthritis.pdf "https://drive.usercontent.google.com/download?id=1c9TsjdBmVqAo5aXGoT8i6wBj2fwnr9tp&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/best-anti-inflammatory-foods-for-arthritis.pdf)" = "%PDF"
+          echo "be6a76230e19c5e37bb73b5b225a8b1abb7d90213389b611a0ea0fbddf9667b9  public/downloads/best-anti-inflammatory-foods-for-arthritis.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/can-physiotherapy-help-arthritis.pdf "https://drive.usercontent.google.com/download?id=1Nin87WgxOKA7tyCZj47J_V65P47PTq4z&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/can-physiotherapy-help-arthritis.pdf)" = "%PDF"
+          echo "b552fae852b226347cf61c608503301cf9e8102806ec5c828dc2e1c07f6ddbf3  public/downloads/can-physiotherapy-help-arthritis.pdf" | sha256sum -c -
+          curl -fsSL -o public/downloads/arthritis-in-the-hips-pain-relief-exercises-mobility.pdf "https://drive.usercontent.google.com/download?id=1LnZR7OYBH52jtSOX1Ypyzx0YwWN7uOlE&export=download&confirm=t"
+          test "$(head -c 4 public/downloads/arthritis-in-the-hips-pain-relief-exercises-mobility.pdf)" = "%PDF"
+          echo "6e4f8f4b74135fc3c7e4a20e8d8610e8b0588e35c9dc658be1c49056ad8a12de  public/downloads/arthritis-in-the-hips-pain-relief-exercises-mobility.pdf" | sha256sum -c -
+          git rm -q -f .github/workflows/icon-apply-art16.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Add sixteen article PDFs to downloads and link them from the Resource Centre"
+          git push origin content/article-pdfs
