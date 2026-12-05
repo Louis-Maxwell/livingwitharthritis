@@ -9563,6 +9563,81 @@
       "statusCode": 301
     },
     {
+      "source": "/arthritis-guidance-written-for-your-situation",
+      "destination": "/blog/arthritis-guidance-written-for-your-situation",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-arthritis-information-resources-online",
+      "destination": "/blog/best-arthritis-information-resources-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/evidence-based-guides-arthritis-pain-relief-options",
+      "destination": "/blog/evidence-based-guides-arthritis-pain-relief-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/evidence-based-resources-frailty",
+      "destination": "/blog/evidence-based-resources-frailty",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides-arthritis-benefits-financial-support",
+      "destination": "/blog/guides-arthritis-benefits-financial-support",
+      "statusCode": 301
+    },
+    {
+      "source": "/online-guides-arthritis-treatments-plain-english",
+      "destination": "/blog/online-guides-arthritis-treatments-plain-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/practical-everyday-tips-arthritis",
+      "destination": "/blog/practical-everyday-tips-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/reliable-websites-arthritis-pain-guidance",
+      "destination": "/blog/reliable-websites-arthritis-pain-guidance",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-understanding-arthritis-symptoms",
+      "destination": "/blog/resources-understanding-arthritis-symptoms",
+      "statusCode": 301
+    },
+    {
+      "source": "/safe-arthritis-exercises-at-home",
+      "destination": "/blog/safe-arthritis-exercises-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/site-for-arthritis-exercise-pain-benefits-guidance",
+      "destination": "/blog/site-for-arthritis-exercise-pain-benefits-guidance",
+      "statusCode": 301
+    },
+    {
+      "source": "/step-by-step-arthritis-pain-relief-advice",
+      "destination": "/blog/step-by-step-arthritis-pain-relief-advice",
+      "statusCode": 301
+    },
+    {
+      "source": "/trustworthy-arthritis-self-management-guides",
+      "destination": "/blog/trustworthy-arthritis-self-management-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-specific-daily-living-advice-resource",
+      "destination": "/blog/uk-specific-daily-living-advice-resource",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-to-read-if-nobody-understands-your-arthritis",
+      "destination": "/blog/what-to-read-if-nobody-understands-your-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
