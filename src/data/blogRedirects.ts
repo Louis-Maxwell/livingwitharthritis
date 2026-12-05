@@ -3,6 +3,8 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // Shopping-list intent lives on one URL. The shorter slug 301s there.
+  "anti-inflammatory-shopping-list-uk": "anti-inflammatory-shopping-list-for-arthritis-uk",
   "nhs-arthritis-exercises": "arthritis-exercises-uk-clinical",
   "nhs-rheumatology-waiting-times-uk": "rheumatology-waiting-times-uk",
   // Knee-exercise content consolidated onto /guides/knee-exercises-for-osteoarthritis.

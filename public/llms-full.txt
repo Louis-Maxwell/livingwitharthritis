@@ -1335,7 +1335,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Can You Claim PIP for Arthritis? | Living With Arthritis
+## PIP for Arthritis: Who Qualifies and How to Claim (2026)
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -2948,7 +2948,7 @@ Reference: British Nutrition Foundation: Arthritis and nutrition — https://www
 Reference: British Heart Foundation: Anti-inflammatory diet — https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/anti-inflammatory-diet
 
 ## An Anti-Inflammatory Shopping List for UK Supermarkets
-URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-uk
+URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-for-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)

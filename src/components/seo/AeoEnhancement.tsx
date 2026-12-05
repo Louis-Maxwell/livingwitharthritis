@@ -44,7 +44,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
   const reviewer = props.reviewer ?? configured?.reviewer;
   const takeaways = configured?.takeaways ?? [];
   const synonyms = props.synonyms ?? configured?.synonyms ?? [];
-  const updatedAt = props.updatedAt ?? configured?.updatedAt ?? "2026-07-01";
+  const updatedAt = props.updatedAt ?? configured?.updatedAt;
 
   // Inject FAQPage JSON-LD when FAQs are present
   useEffect(() => {
@@ -101,8 +101,8 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
         </div>
       )}
 
-      {!hasPriorityAnswer && <div className="flex flex-wrap items-center gap-2 text-xs">
-        {!props.hideReviewBadge && reviewer && !/clinical team/i.test(reviewer) && (
+      {updatedAt && <div className="flex flex-wrap items-center gap-2 text-xs">
+        {!hasPriorityAnswer && !props.hideReviewBadge && reviewer && !/clinical team/i.test(reviewer) && (
           <Badge variant="outline" className="gap-1.5 border-primary/30 text-foreground">
             <ShieldCheck className="h-3 w-3 text-primary" />
             Medically reviewed · {reviewer}

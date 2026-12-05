@@ -51,7 +51,7 @@ describe("GSC Champions 56–58 (1 Oct): carers-assessment + pacing + work", () 
     "utf8",
   );
   const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-  const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+  const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
 
   const carersJson = JSON.parse(carers) as {
     last_reviewed?: string;

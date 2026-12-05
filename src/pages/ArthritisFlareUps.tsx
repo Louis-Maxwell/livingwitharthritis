@@ -27,6 +27,7 @@ import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AnswerBox from "@/components/seo/AnswerBox";
+import KeyFactsTable from "@/components/seo/KeyFactsTable";
 
 const defined = (v: string) => `hsl(var(${v}))`;
 
@@ -93,7 +94,7 @@ export default function ArthritisFlareUps() {
     const script = document.createElement("script");
     script.type = "application/ld+json";
     script.id = "flare-combined-faq";
-    script.text = JSON.stringify({"@context":"https://schema.org", "@type":"FAQPage", "@id":"https://livingwitharthritis.org.uk/arthritis-flare-ups#faq", mainEntity:PRIORITY_FAQS["/arthritis-flare-ups"].map(f => ({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))});
+    script.text = JSON.stringify({"@context":"https://schema.org", "@type":"FAQPage", "@id":"https://livingwitharthritis.org.uk/arthritis-flare-ups#faq", mainEntity:faqs.map(f => ({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))});
     document.head.appendChild(script);
     return () => script.remove();
   }, []);
@@ -153,10 +154,25 @@ export default function ArthritisFlareUps() {
           ))}
         </nav>
       </PageHero>
-      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><p className="mt-4 text-sm text-muted-foreground">{TECHNICAL["/arthritis-flare-ups"].note}</p><div className="mt-2"><PublisherLine /></div><AeoEnhancement route="/arthritis-flare-ups" updatedAt={TECHNICAL["/arthritis-flare-ups"].updatedAt} injectSchema={false} hideReviewBadge /></div>
+      <div className="container mx-auto px-6 md:px-10 max-w-3xl"><p className="mt-4 text-sm text-muted-foreground">{TECHNICAL["/arthritis-flare-ups"].note}</p><div className="mt-2"><PublisherLine /></div><AeoEnhancement route="/arthritis-flare-ups" updatedAt={TECHNICAL["/arthritis-flare-ups"].updatedAt} injectSchema={false} hideReviewBadge faqs={[]} /></div>
 
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-8">
-        <p className="speakable-intro text-muted-foreground text-base leading-relaxed mb-6">Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.</p>
+        <p className="answer-first speakable-intro text-muted-foreground text-base leading-relaxed mb-6">Get urgent help if a joint becomes suddenly very painful, swollen or hard to move. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without a fever. Follow your own plan only for a familiar flare.</p>
+        <KeyFactsTable
+          caption="Flare-ups: key facts"
+          rows={[
+            { fact: "Urgent signs", detail: "A joint that is suddenly very painful, hot, swollen, a different colour, or hard to move needs same-day help." },
+            { fact: "Who to contact", detail: "Ask for an urgent GP appointment or contact NHS 111. Call 999 for chest pain, severe breathing difficulty or a serious injury." },
+            { fact: "Fever", detail: "A joint infection can occur without a fever. Do not wait for a temperature." },
+            { fact: "Familiar flares", detail: "If this matches your usual flare and there are no urgent signs, follow the plan you agreed with your team." },
+            { fact: "Medicines", detail: "Do not start, stop or combine medicines because of this page. Ask a pharmacist or your clinical team." },
+            { fact: "Movement", detail: "Gentle movement may be possible in a familiar flare. Do not exercise a new hot, swollen joint." },
+          ]}
+          sources={[
+            { href: "https://www.nhs.uk/conditions/arthritis/", label: "NHS: arthritis" },
+            { href: "https://www.nhs.uk/conditions/rheumatoid-arthritis/", label: "NHS: rheumatoid arthritis" },
+          ]}
+        />
         <div className="mb-8 rounded-2xl border border-primary/25 bg-primary/5 p-5 print:hidden">
           <p className="text-sm font-semibold text-foreground m-0 mb-2">Need a short checklist right now?</p>
           <p className="text-sm text-muted-foreground m-0 mb-3">

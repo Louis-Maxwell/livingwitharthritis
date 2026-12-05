@@ -11,6 +11,8 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_SUPPLEMENTS } from "@/data/clinical/ukCitations";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
+import KeyFactsTable, { QuestionHeadings } from "@/components/seo/KeyFactsTable";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/supplements`;
@@ -175,6 +177,26 @@ export default function SupplementsHub() {
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Arthritis supplements: what actually works
             </h1>
+            <p className="answer-first text-lg text-muted-foreground leading-relaxed mb-4">
+              No supplement cures arthritis or replaces prescribed treatment. NICE says not to offer glucosamine for osteoarthritis, because there is no strong evidence it helps. Ask a pharmacist before you buy one, especially if you take other medicines.
+            </p>
+            <KeyFactsTable
+              caption="Supplements: key facts"
+              rows={[
+                { fact: "Role", detail: "Supplements are not a treatment for the disease and do not replace exercise, weight advice or prescribed medicines." },
+                { fact: "Glucosamine", detail: "NICE NG226 says not to offer glucosamine for osteoarthritis. If you already take it, there is no strong evidence of benefit." },
+                { fact: "Safety", detail: "Food supplements are not licensed like medicines. They can interact with prescriptions, including blood thinners." },
+                { fact: "Vitamin D", detail: "The NHS advises adults to consider 10 micrograms a day in autumn and winter for bone and muscle health. That is not an arthritis treatment." },
+                { fact: "Turmeric", detail: "A cooking spice is not the same as a concentrated supplement. Stop and get advice if your skin or eyes turn yellow." },
+                { fact: "Rheumatoid arthritis", detail: "Do not stop a DMARD or biologic because you are trying a supplement. Ask your rheumatology team first." },
+              ]}
+              sources={[
+                { href: "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations", label: "NICE NG226" },
+                { href: "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/", label: "NHS: vitamin D" },
+              ]}
+            />
+            <ClusterCanonicalNotice path="/supplements" />
+            <QuestionHeadings items={SUPPLEMENT_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
             <DirectAnswerCapsule route="/supplements" />
             <p className="text-lg text-muted-foreground leading-relaxed">
               The UK joint-supplement aisle is overwhelming. This hub links to every supplement

@@ -29,7 +29,7 @@ describe('source-aligned AI discovery', () => {
     const resources = read('src/data/freeResourcesFaqs.ts');
     expect(resources).toContain('Arthritis UK (formerly Versus Arthritis) and NRAS');
     expect(read('src/pages/guides/NewlyDiagnosed.tsx')).toContain('https://www.arthritis-uk.org/');
-    expect(read('public/llms.txt')).toContain('https://livingwitharthritis.org.uk/blog/free-arthritis-support-northern-ireland');
+    expect(read('public/llms-full.txt')).toContain('https://livingwitharthritis.org.uk/blog/free-arthritis-support-northern-ireland');
   });
   it('keeps the three discovery entry points identical and removes old review guarantees', () => {
     const text = read('public/llms.txt');
@@ -43,7 +43,7 @@ describe('source-aligned AI discovery', () => {
   });
 
   it('uses the latest published answers for corrected articles rather than stale manual summaries', () => {
-    const text = read('public/llms.txt');
+    const text = read('public/llms-full.txt');
     for (const slug of ['vitamin-d-arthritis-uk', 'turmeric-curcumin-arthritis-evidence', 'arthritis-and-omega-3-fish-oil', 'arthritis-and-weight-loss-uk']) {
       const post = JSON.parse(read(`src/content/blog/posts/${slug}.json`));
       expect(text).toContain(post.direct_answer);

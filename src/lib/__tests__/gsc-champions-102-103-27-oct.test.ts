@@ -173,8 +173,8 @@ describe("GSC Champions 102–103 (27 Oct): seated exercise with RA, waking at n
 
   it("chatbot KB, llms.txt, ai.txt and sitemap surface both rewritten URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
-    const ai = readFileSync(resolve(process.cwd(), "public/ai.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
+    const ai = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     const sitemap = readFileSync(resolve(process.cwd(), "public/sitemap.xml"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);

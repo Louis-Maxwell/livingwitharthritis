@@ -321,39 +321,52 @@
     "change": "Replace page clinical copy and FAQ. Remove the old secondary prevalence number; preserve navigation and existing useful tools.",
     "sections": [
       {
-        "heading": "Quick answer",
+        "heading": "What is osteoarthritis?",
         "paragraphs": [
-          "Osteoarthritis affects the tissues of a joint and can cause pain, stiffness and difficulty with movement. It commonly affects knees, hips and hands. Treatment is tailored to your needs; exercise and, where relevant, weight management are central parts of care. Medicines, aids or surgery may be considered when appropriate."
+          "Osteoarthritis is a condition of the whole joint, not only thinning of the cartilage. The NHS describes pain, stiffness and difficulty moving the affected joint. It often involves the knees, hips and the small joints of the hands, and it can also affect the spine, feet and other joints.",
+          "Symptoms can come and go, and they can change how you walk, work, sleep and do ordinary tasks. Osteoarthritis is different from rheumatoid arthritis, which is an autoimmune condition. This page is general information from NHS and NICE sources. It is not a diagnosis or a personal treatment plan."
         ]
       },
       {
-        "heading": "Recognising symptoms",
+        "heading": "What are the symptoms of osteoarthritis?",
         "paragraphs": [
-          "Pain and stiffness vary from person to person. Symptoms may affect activity, work or everyday tasks, but pain alone does not confirm osteoarthritis. Ask a GP about persistent or worrying joint symptoms. A sudden very painful, hot or swollen joint needs urgent assessment rather than assuming it is your usual arthritis."
+          "Common symptoms are joint pain, stiffness, swelling and a grating feeling when the joint moves. Pain often builds with use and eases with rest. Stiffness is often worst after sitting or lying still.",
+          "The NHS also describes joints that give way, look knobbly, or make everyday activities such as stairs, opening jars or walking harder. Pain in one joint does not prove that every painful joint is osteoarthritis. Note which joints hurt, what you were doing, and how long stiffness lasts, and take that note to your GP."
         ]
       },
       {
-        "heading": "How it is assessed",
+        "heading": "How is osteoarthritis diagnosed?",
         "paragraphs": [
-          "NICE says osteoarthritis can usually be diagnosed clinically in people aged 45 or over who have activity-related joint pain and either no morning stiffness or stiffness lasting no more than 30 minutes. Imaging is not routinely needed for diagnosis unless there are atypical features or another diagnosis is suspected. Your clinician decides what applies to you."
+          "NICE NG226 says osteoarthritis can usually be diagnosed clinically, without an X-ray, in people aged 45 or over who have activity-related joint pain and either no morning stiffness or morning stiffness lasting no more than 30 minutes.",
+          "Imaging or blood tests may still be used if the symptoms are unusual, another condition is possible, or surgery is being considered. Your clinician decides which tests, if any, apply to you. An X-ray that looks mild does not rule out troublesome pain, and a more severe X-ray does not by itself decide that you need an operation."
         ]
       },
       {
-        "heading": "Treatment starts with an individual plan",
+        "heading": "What does NICE recommend for osteoarthritis?",
         "paragraphs": [
-          "NICE recommends tailored therapeutic exercise, including local muscle strengthening and general aerobic fitness. Some discomfort can occur when starting, but an appropriate regular programme can improve pain, function and quality of life over time. Ask for help adapting activity if you are unsure. If living with overweight or obesity, supported weight management can help symptoms and function."
+          "NICE recommends therapeutic exercise tailored to you, including local muscle strengthening and general aerobic fitness, as a core treatment. Starting can make a joint uncomfortable. Over time, a regular programme can reduce pain and improve function and quality of life.",
+          "If you are living with overweight or obesity, NICE says to explain that weight loss improves quality of life and physical function, and reduces pain. Any amount of weight loss is likely to help, and losing 10% of body weight is likely to be better than 5%. Ask your GP about NHS weight-management support. Information that helps you understand the condition is part of care, alongside the exercise plan."
         ]
       },
       {
-        "heading": "Medicines and other options",
+        "heading": "Which medicines does NICE mention?",
         "paragraphs": [
-          "If medicine is needed, the choice depends on the joint, other health conditions and other medicines. NICE recommends a topical NSAID for knee osteoarthritis and considers it for other joints. Oral NSAIDs require an individual risk assessment. Do not select a medicine or dose from this summary; ask a pharmacist or clinician. Aids, physiotherapy and, in some cases, joint-replacement assessment may be discussed."
+          "Medicines are used alongside exercise, not instead of it. NICE says to offer a topical non-steroidal anti-inflammatory drug for knee osteoarthritis and to consider one for other joints. If a topical treatment is unsuitable or does not help, a clinician may consider an oral anti-inflammatory after looking at your other conditions and medicines, together with a medicine to protect the stomach.",
+          "Use the lowest effective dose for the shortest time. NICE does not routinely offer paracetamol or weak opioids for osteoarthritis, and it says not to offer glucosamine or acupuncture. Do not start, stop or combine medicines from this page. Ask a pharmacist or your GP, and read the knee and hip exercise guides if you want a home routine to discuss with a physiotherapist."
         ]
       },
       {
-        "heading": "Where to go next",
+        "heading": "When should I get urgent help?",
         "paragraphs": [
-          "Use the arthritis overview to understand different diagnoses, the daily-living guide for practical adjustments, and the UK care guide to plan an appointment. This page does not use an older treatment-seeking estimate as a current count of everyone with osteoarthritis."
+          "Ask for an urgent GP appointment or contact NHS 111 if a joint becomes suddenly very painful, hot or swollen, or if you feel unwell with joint symptoms. A joint infection can occur without a fever, so do not wait for a temperature or assume it is your usual osteoarthritis.",
+          "Call 999 for chest pain, severe breathing difficulty, or a joint injury with a deformed limb or loss of feeling. For a milder increase in familiar pain, follow the plan you have agreed and contact your GP or physiotherapist if it is not settling."
+        ]
+      },
+      {
+        "heading": "What can I do day to day?",
+        "paragraphs": [
+          "Pace activities so you are not doing everything on a good day and nothing on a bad day. Supportive footwear, a walking aid if one has been recommended, and changes to how you sit, stand and lift can make tasks easier. An occupational therapist can advise on equipment.",
+          "Heat or a covered ice pack is used by many people for comfort. Stop if the skin becomes sore, and do not put ice directly on the skin. Keep up the exercise you have been shown. Ask for a review if pain is sharp, the joint gives way, or you are falling. The linked knee and hip exercise pages, and the pain-relief guide, go into those steps in more detail."
         ]
       }
     ],

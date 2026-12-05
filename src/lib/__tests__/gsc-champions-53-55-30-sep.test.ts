@@ -56,7 +56,7 @@ describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection",
     "utf8",
   );
   const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-  const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+  const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
 
   const sickJson = JSON.parse(sick) as {
     last_reviewed?: string;

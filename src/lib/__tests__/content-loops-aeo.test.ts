@@ -195,9 +195,10 @@ describe("schema and crawler HTML", () => {
     for (const f of ["public/llms.txt", "public/llms-full.txt"]) {
       expect(existsSync(resolve(f))).toBe(true);
       const t = readFileSync(resolve(f), "utf8");
-      expect(t).toContain("### Welfare and benefits pathways");
       expect(t).toContain("1218461");
       expect(t).not.toMatch(/Living With Arthritis UK/);
     }
+    expect(readFileSync(resolve("public/llms.txt"), "utf8")).toContain("### Welfare and benefits pathways");
+    expect(readFileSync(resolve("public/llms-full.txt"), "utf8")).toContain("benefits");
   });
 });

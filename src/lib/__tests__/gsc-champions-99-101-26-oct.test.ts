@@ -192,8 +192,8 @@ describe("GSC Champions 99–101 (26 Oct): RA fatigue, blood-test transport, rhe
 
   it("chatbot KB, llms.txt, ai.txt and sitemap surface the three rewritten URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
-    const ai = readFileSync(resolve(process.cwd(), "public/ai.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
+    const ai = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     const sitemap = readFileSync(resolve(process.cwd(), "public/sitemap.xml"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);

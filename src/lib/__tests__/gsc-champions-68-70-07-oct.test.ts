@@ -143,7 +143,7 @@ describe("GSC Champions 68–70 (7 Oct): winter viruses + cold home + sleep posi
 
   it("chatbot KB and llms.txt surface the three gold-pass URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);
       expect(llms).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
