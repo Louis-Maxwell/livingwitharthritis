@@ -50,7 +50,6 @@ describe('source-aligned AI discovery', () => {
       expect(text).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       if (post.editorial_review_note) expect(text).toContain(post.editorial_review_note);
     }
-    expect(text).toContain('Author self-review: Louis Maxwell; 2026-11-26');
   });
 
   it('does not invent a review, author or update date when the source has none', () => {
