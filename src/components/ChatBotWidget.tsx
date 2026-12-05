@@ -29,7 +29,7 @@ export default function ChatBotWidget() {
         {open ? (
           <X className="h-6 w-6 motion-safe:animate-in motion-safe:spin-in-90 motion-safe:duration-150" aria-hidden="true" />
         ) : (
-          <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
+          <img src="/brand/chatbot-icon.svg" alt="Living With Arthritis help chat" width={36} height={36} className="h-9 w-9 motion-safe:animate-in motion-safe:zoom-in-75 motion-safe:duration-150" aria-hidden="true" />
         )}
         {/* Visual hint on hover/focus; the accessible name comes from aria-label. */}
         <span

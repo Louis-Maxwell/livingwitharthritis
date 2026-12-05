@@ -379,7 +379,7 @@ export function ChatBot() {
               className="flex flex-col items-center text-center pt-6 pb-2"
             >
               <div className="h-14 w-14 rounded-2xl bg-primary/8 flex items-center justify-center mb-4">
-                <img src="/brand/chatbot-icon.svg" alt="" width={36} height={36} className="h-9 w-9" aria-hidden="true" />
+                <img src="/brand/chatbot-icon.svg" alt="Living With Arthritis help chat" width={36} height={36} className="h-9 w-9" aria-hidden="true" />
               </div>
 
               <p className="font-semibold text-lg text-foreground mb-1">How can I help?</p>
