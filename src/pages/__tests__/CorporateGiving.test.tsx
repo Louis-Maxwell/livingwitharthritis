@@ -20,6 +20,15 @@ beforeEach(() => {
   vi.mocked(submitContactInquiry).mockResolvedValue({ ok: false, via: 'mailto', mailtoOpened: true, message: 'Review your draft' });
 });
 describe('Corporate giving visitor journey', () => {
+  it('keeps heading levels sequential', () => {
+    renderPage();
+    const levels = screen.getAllByRole('heading').map((heading) => Number(heading.tagName.slice(1)));
+    for (let i = 1; i < levels.length; i += 1) {
+      expect(levels[i]).toBeLessThanOrEqual((levels[i - 1] ?? 1) + 1);
+    }
+    expect(screen.getByRole('heading', { name: 'Corporate Giving' }).tagName).toBe('H3');
+    expect(screen.getByRole('heading', { name: 'Company donation or sponsorship' }).tagName).toBe('H3');
+  });
   it('keeps real donation, guide, governance and privacy routes', () => {
     renderPage();
     expect(screen.getByRole('link', { name: 'Explore donation options' })).toHaveAttribute('href', '/donate');

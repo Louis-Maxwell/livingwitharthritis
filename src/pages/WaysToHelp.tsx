@@ -446,7 +446,7 @@ export default function WaysToHelp() {
                             <BIcon className="w-4.5 h-4.5 text-primary" />
                           </div>
                           <div>
-                            <h4 className="text-sm font-bold text-foreground">{benefit.title}</h4>
+                            <h3 className="text-sm font-bold text-foreground">{benefit.title}</h3>
                             <p className="text-xs text-muted-foreground">{benefit.desc}</p>
                           </div>
                         </div>

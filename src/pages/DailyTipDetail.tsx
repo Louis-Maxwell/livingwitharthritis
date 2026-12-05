@@ -182,9 +182,9 @@ const DailyTipDetail = () => {
               {/* Key Takeaways */}
               {!isTipsIndex && keyTakeaways.length > 0 && (
                 <div className="mb-12 p-6 md:p-8 rounded-2xl bg-primary/5 border border-primary/15">
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-primary mb-4 flex items-center gap-2">
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-primary mb-4 flex items-center gap-2">
                     <Heart className="w-4 h-4" /> Key Takeaways
-                  </h3>
+                  </h2>
                   <ul className="space-y-3">
                     {keyTakeaways.map((takeaway, i) => (
                       <li key={i} className="flex gap-3 items-start">

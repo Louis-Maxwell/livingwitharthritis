@@ -71,6 +71,8 @@ const FAQS = [
 ];
 
 const CONTENT = `
+<h2 id="what-an-x-ray-can-show">What an X-ray can show</h2>
+<p>An X-ray can show joint space narrowing, osteophytes (bony spurs) and subchondral sclerosis, which is denser bone just under the joint surface. Clinicians sometimes grade that appearance with the Kellgren-Lawrence scale. <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a>, which replaced CG177, says osteoarthritis can usually be diagnosed without imaging in people aged 45 or over who have activity-related joint pain and morning stiffness of no more than 30 minutes. How the X-ray looks often does not match how much pain you have. The <a href="https://www.nhs.uk/conditions/osteoarthritis/">NHS osteoarthritis page</a> describes diagnosis from your symptoms and an examination.</p>
 <h2 id="who-this-is-for">Who this routine is for</h2>
 <p>This routine is for adults with hip osteoarthritis (OA), or long-standing hip or groin pain that a GP or physiotherapist has said is likely to be OA. It suits people starting out, people on a physiotherapy waiting list, and people preparing for a hip replacement. It is general guidance, not a personal prescription. If a physiotherapist has given you exercises, do theirs first.</p>
 <p>Hip OA often shows up as pain in the groin, buttock or front of the thigh, sometimes spreading to the knee. Stiffness is common when you first get up or after sitting, and everyday tasks such as putting on socks, getting in and out of the car, or climbing stairs can become harder.</p>

@@ -146,6 +146,10 @@ const FAQS = [
 ];
 
 const CONTENT = `
+<h2 id="exercises-for-knee-arthritis">Exercises for knee arthritis</h2>
+<p>These exercises are for adults with knee osteoarthritis. Start with the short sequence, then use the fuller routine if it stays comfortable. Stop if the knee gives way or the pain is sharp.</p>
+<h2 id="what-an-x-ray-can-show">What an X-ray can show</h2>
+<p>An X-ray can show joint space narrowing, osteophytes (bony spurs) and subchondral sclerosis, which is denser bone just under the joint surface. Clinicians sometimes grade that appearance with the Kellgren-Lawrence scale. <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a>, which replaced CG177, says osteoarthritis can usually be diagnosed without imaging in people aged 45 or over who have activity-related joint pain and morning stiffness of no more than 30 minutes. How the X-ray looks often does not match how much pain you have. The <a href="https://www.nhs.uk/conditions/osteoarthritis/">NHS osteoarthritis page</a> describes diagnosis from your symptoms and an examination.</p>
 <h2 id="starter-sequence">A 3-move starter sequence</h2>
 <p>New to knee exercises or coming back after a flare? Start with these three moves, then build up to the full 8-move routine below.</p>
 <ol>

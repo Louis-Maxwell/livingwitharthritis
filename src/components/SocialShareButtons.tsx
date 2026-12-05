@@ -17,6 +17,14 @@ import { buildGroupShareText } from "@/lib/groupShareText";
 import { buildCanonicalBlogUrl } from "@/lib/blogShareUrl";
 import { buildShareLinks, canonicalPath, SITE_ORIGIN } from '@/lib/technicalSeo.mjs';
 
+function BlueskyIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <path fill="currentColor" d="M12 13.2c-1.1-2.1-4.1-6-6.8-8C3.9 4.2 3 4.8 3 6.2c0 .5.3 4.4.5 5 .7 2 3.3 2.7 5.6 2.5-3.3.5-6.1 1.9-6.1 4.3 0 2.9 2.6 4 4.8 4 3 0 4.7-1.9 5.2-3.4.5 1.5 2.2 3.4 5.2 3.4 2.2 0 4.8-1.1 4.8-4 0-2.4-2.8-3.8-6.1-4.3 2.3.2 4.9-.5 5.6-2.5.2-.6.5-4.5.5-5 0-1.4-.9-2-2.2-1  -2.7 2-5.7 5.9-6.8 8z" />
+    </svg>
+  );
+}
+
 interface SocialShareButtonsProps {
   title: string;
   slug?: string;
@@ -66,6 +74,11 @@ const SocialShareButtons = ({
       label: "X",
       icon: Twitter,
       href: `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`,
+    },
+    {
+      label: "Bluesky",
+      icon: BlueskyIcon,
+      href: `https://bsky.app/intent/compose?text=${encodeURIComponent(`${title} ${canonicalUrl}`)}`,
     },
     {
       label: 'Pinterest',
