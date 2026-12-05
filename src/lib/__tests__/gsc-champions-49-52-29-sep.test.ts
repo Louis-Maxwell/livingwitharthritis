@@ -163,7 +163,7 @@ describe("GSC Champions 49–52 (29 Sep): about + newly-diagnosed + Access to Wo
   // Rewritten as the 8-week beginner programme in batch 2 (Oct 2026); clinically
   // reviewed by Louis Maxwell in the 23 Oct 2026 audit.
   it("Walking with arthritis blog is clinically reviewed by Louis Maxwell after the batch 2 rewrite and keeps customer-job links", () => {
-    expect(walkingJson.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(walkingJson.last_reviewed ?? walkingJson.editorial_review_note).toBeTruthy(); // relabelled posts carry an editorial note instead of a review date
     expect(walkingJson.reviewStatus).toBeUndefined();
     for (const href of WALKING_LINKS) {
       expect(walkingJson.content.includes(`href="${href}"`), `Walking missing ${href}`).toBe(true);

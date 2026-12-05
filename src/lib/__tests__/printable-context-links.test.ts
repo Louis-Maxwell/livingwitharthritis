@@ -5,7 +5,7 @@ const slugs=['rheumatology-appointment-what-to-expect-uk','arthritis-pain-tracki
 describe('contextual links to existing blank records',()=>{
  it.each(slugs)('keeps honest guide review status and clearly labels the new sheets in %s',slug=>{
  const post=JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`,'utf8'));
- if(slug==='rheumatology-appointment-what-to-expect-uk'){
+ if(slug==='rheumatology-appointment-what-to-expect-uk'||slug==='emergency-arthritis-flare-checklist'){
  expect(post.last_reviewed).toBeUndefined();
  expect(post.reviewed_by).toBeNull();
  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');

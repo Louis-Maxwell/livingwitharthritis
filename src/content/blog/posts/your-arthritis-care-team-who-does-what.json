@@ -7,13 +7,12 @@
   "direct_answer": "Your arthritis care team may include your GP or a first contact practitioner, a rheumatologist, a rheumatology specialist nurse, a physiotherapist, an occupational therapist, a podiatrist and a pharmacist, plus others such as surgeons or psychologists when needed. Many areas let you refer yourself to physiotherapy, and rheumatology departments usually run an advice line for patients under their care.",
   "date": "2026-09-25",
   "updated_at": "2026-11-29T12:00:00.000Z",
-  "last_reviewed": "2026-10-23",
   "category": "Treatments & medicines",
   "cover": "lwa-title-your-arthritis-care-team-who-does-what.webp",
   "author": "Louis Maxwell",
   "author_credentials": "First Contact Practitioner, HCPC PH128483",
-  "reviewed_by": "Louis Maxwell",
-  "reviewer_credentials": "First Contact Practitioner, HCPC PH128483, CSP member",
+  "reviewed_by": null,
+  "reviewer_credentials": null,
   "keywords": "rheumatology team, arthritis care team, rheumatology nurse, first contact practitioner, physiotherapy self-referral, occupational therapy, podiatry",
   "display_order": 0,
   "is_published": true,
@@ -60,5 +59,6 @@
     "NHS pages explain how to access physiotherapy and occupational therapy, and when foot pain or mental health support may help.",
     "NICE NG100 covers rheumatoid arthritis management, including the wider team around medicines and monitoring.",
     "Ask who to contact between appointments if symptoms worsen."
-  ]
+  ],
+  "editorial_review_note": "Editorial update: 29 November 2026. This version has not yet had a fresh clinical review. Earlier review dates do not attest to this revision."
 }

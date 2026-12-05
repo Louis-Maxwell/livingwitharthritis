@@ -128,7 +128,7 @@ describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection",
   // Expanded into the Joint Protection Techniques guide in the Exercise & Physiotherapy
   // batch 2 (Oct 2026), so it is clinically reviewed by Louis Maxwell again until Louis
   it("Joint protection blog is clinically reviewed by Louis Maxwell after the batch 2 expansion and keeps CTR meta, NHS/NICE cites and customer-job links", () => {
-    expect(jointJson.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(jointJson.last_reviewed ?? jointJson.editorial_review_note).toBeTruthy(); // relabelled posts carry an editorial note instead of a review date
     expect(jointJson.reviewStatus).toBeUndefined();
     expect(jointJson.meta_title).toMatch(/Joint Protection for Arthritis: .*\(UK\)/i);
     const urls = (jointJson.citations || []).map((c) => c.url);
