@@ -12,7 +12,7 @@
   "keywords": "arthritis pain management, managing arthritis pain day to day, arthritis pain relief, pacing arthritis, heat or ice for arthritis, arthritis flare-up",
   "display_order": 6018,
   "image_url": "/openverse/arthritis-pain-management-day-by-day.webp",
-  "word_count": 1169,
+  "word_count": 1198,
   "reading_minutes": 6
  },
  {
@@ -381,8 +381,8 @@
   "keywords": "foot osteoarthritis, ankle osteoarthritis, indoor walking, footwear, podiatry, frailty, falls, UK",
   "display_order": 4995,
   "image_url": "/openverse/lwa-title-foot-ankle-osteoarthritis-frailty-indoor-walking-uk.webp",
-  "word_count": 2383,
-  "reading_minutes": 12
+  "word_count": 2415,
+  "reading_minutes": 13
  },
  {
   "slug": "neck-osteoarthritis-frailty-balance-looking-down-uk",
@@ -676,7 +676,7 @@
   "keywords": "spinal stenosis, spinal osteoarthritis, leg pain walking, rest stops, frailty, older people, UK",
   "display_order": 4967,
   "image_url": "/openverse/lwa-title-spinal-stenosis-oa-frailty-walking-stops-uk.webp",
-  "word_count": 2025,
+  "word_count": 2061,
   "reading_minutes": 11
  },
  {
@@ -825,7 +825,7 @@
   "keywords": "multimorbidity, several conditions, arthritis, frailty, polypharmacy, medicine review, care planning, UK",
   "display_order": 4954,
   "image_url": "/openverse/lwa-title-multimorbidity-arthritis-frailty-whole-picture-uk.webp",
-  "word_count": 2463,
+  "word_count": 2495,
   "reading_minutes": 13
  },
  {
@@ -1086,7 +1086,7 @@
   "keywords": "walking stick, walking frame, zimmer frame, rollator, arthritis, frailty, falls, UK",
   "display_order": 4930,
   "image_url": "/openverse/lwa-title-walking-stick-vs-frame-arthritis-frailty-uk.webp",
-  "word_count": 2073,
+  "word_count": 2112,
   "reading_minutes": 11
  },
  {
@@ -1169,7 +1169,7 @@
   "keywords": "constipation, opioids, codeine, pain medicines, frailty, arthritis, laxatives, older people, UK",
   "display_order": 4922,
   "image_url": "/openverse/lwa-title-constipation-pain-medicines-frailty-arthritis-uk.webp",
-  "word_count": 2270,
+  "word_count": 2302,
   "reading_minutes": 12
  },
  {
@@ -1336,7 +1336,7 @@
   "keywords": "stairlift, stairs, arthritis, frailty, home adaptations, occupational therapy, Disabled Facilities Grant, UK",
   "display_order": 4908,
   "image_url": "/openverse/lwa-title-stairlifts-arthritis-frailty-uk-home.webp",
-  "word_count": 2955,
+  "word_count": 2987,
   "reading_minutes": 15
  },
  {
@@ -1616,8 +1616,8 @@
   "keywords": "rural living, countryside, arthritis, frailty, transport, care, isolation, UK",
   "display_order": 4888,
   "image_url": "/openverse/lwa-title-rural-living-arthritis-frailty-uk.webp",
-  "word_count": 3172,
-  "reading_minutes": 16
+  "word_count": 3214,
+  "reading_minutes": 17
  },
  {
   "slug": "high-rise-flat-arthritis-frailty-lifts-uk",
@@ -1809,7 +1809,7 @@
   "keywords": "day centres, older people, arthritis, frailty, company, carers, respite, UK",
   "display_order": 4874,
   "image_url": "/openverse/lwa-title-day-centres-arthritis-frailty-uk.webp",
-  "word_count": 2371,
+  "word_count": 2391,
   "reading_minutes": 12
  },
  {
@@ -1841,7 +1841,7 @@
   "keywords": "pets, dog walking, falls, arthritis, frailty, companionship, UK",
   "display_order": 4871,
   "image_url": "/openverse/lwa-title-pets-arthritis-frailty-walking-dogs-uk.webp",
-  "word_count": 2518,
+  "word_count": 2554,
   "reading_minutes": 13
  },
  {
@@ -2088,7 +2088,7 @@
   "keywords": "anticholinergic burden, medicines review, older people, falls, confusion, arthritis, frailty, UK",
   "display_order": 4853,
   "image_url": "/openverse/lwa-title-anticholinergic-load-arthritis-frailty-uk.webp",
-  "word_count": 1450,
+  "word_count": 1484,
   "reading_minutes": 8
  },
  {
@@ -2120,7 +2120,7 @@
   "keywords": "respite care, carers, short breaks, carer's assessment, arthritis, frailty, UK",
   "display_order": 4851,
   "image_url": "/openverse/lwa-title-respite-care-arthritis-frailty-carers-uk.webp",
-  "word_count": 2456,
+  "word_count": 2495,
   "reading_minutes": 13
  },
  {
@@ -2170,7 +2170,7 @@
   "keywords": "999, NHS 111, urgent care, emergency, arthritis, frailty, hot swollen joint, falls, UK",
   "display_order": 4845,
   "image_url": "/openverse/lwa-title-nine-nine-nine-vs-111-arthritis-frailty-uk.webp",
-  "word_count": 2075,
+  "word_count": 2104,
   "reading_minutes": 11
  },
  {
@@ -2270,7 +2270,7 @@
   "keywords": "online shopping, groceries, arthritis, frailty, older people, priority delivery, easy open packaging, UK",
   "display_order": 4835,
   "image_url": "/openverse/lwa-title-shopping-online-arthritis-frailty-uk.webp",
-  "word_count": 2466,
+  "word_count": 2504,
   "reading_minutes": 13
  },
  {
@@ -2516,7 +2516,7 @@
   "keywords": "smart speaker, voice assistant, technology, reminders, arthritis, frailty, UK",
   "display_order": 4807,
   "image_url": "/openverse/lwa-title-smart-speakers-arthritis-frailty-uk.webp",
-  "word_count": 2207,
+  "word_count": 2219,
   "reading_minutes": 12
  },
  {
@@ -2548,7 +2548,7 @@
   "keywords": "repeat prescriptions, NHS App, pharmacy delivery, medicines review, arthritis, frailty, UK",
   "display_order": 4805,
   "image_url": "/openverse/lwa-title-repeat-prescriptions-arthritis-frailty-uk.webp",
-  "word_count": 2426,
+  "word_count": 2464,
   "reading_minutes": 13
  },
  {
@@ -2614,8 +2614,8 @@
   "keywords": "knee injections osteoarthritis, steroid injection knee, hyaluronic acid, frailty, older people, NICE, UK",
   "display_order": 4798,
   "image_url": "/openverse/lwa-title-injections-knee-frail-adults-uk.webp",
-  "word_count": 2584,
-  "reading_minutes": 13
+  "word_count": 2624,
+  "reading_minutes": 14
  },
  {
   "slug": "joint-replacement-decision-frailty-uk",
@@ -2695,7 +2695,7 @@
   "keywords": "lymphoedema, swollen legs, heavy limbs, cellulitis, compression, arthritis, frailty, older people, UK",
   "display_order": 4790,
   "image_url": "/openverse/lwa-title-lymphoedema-arthritis-frailty-uk.webp",
-  "word_count": 2233,
+  "word_count": 2262,
   "reading_minutes": 12
  },
  {
@@ -2809,7 +2809,7 @@
   "keywords": "hoist, moving and handling, carers, family, arthritis, frailty, occupational therapy, UK",
   "display_order": 4777,
   "image_url": "/openverse/lwa-title-hoist-conversations-family-carers-uk.webp",
-  "word_count": 2226,
+  "word_count": 2264,
   "reading_minutes": 12
  },
  {
@@ -2825,7 +2825,7 @@
   "keywords": "pressure cushion, pressure ulcers, pressure sores, sitting, arthritis, frailty, skin care, UK",
   "display_order": 4776,
   "image_url": "/openverse/lwa-title-pressure-cushion-arthritis-frailty-uk.webp",
-  "word_count": 2337,
+  "word_count": 2371,
   "reading_minutes": 12
  },
  {
@@ -2938,7 +2938,7 @@
   "keywords": "hand splint, night splint, hand osteoarthritis, thumb base, arthritis, frailty, hand therapy, UK",
   "display_order": 4763,
   "image_url": "/openverse/lwa-title-splints-night-hand-oa-frailty-uk.webp",
-  "word_count": 1895,
+  "word_count": 1929,
   "reading_minutes": 10
  },
  {
@@ -3003,7 +3003,7 @@
   "keywords": "exercise bike, pedal exerciser, osteoarthritis, frailty, knee, hip, low impact exercise, UK",
   "display_order": 4755,
   "image_url": "/openverse/lwa-title-static-bike-frail-osteoarthritis-uk.webp",
-  "word_count": 2554,
+  "word_count": 2589,
   "reading_minutes": 13
  },
  {
@@ -3067,8 +3067,8 @@
   "keywords": "arthritis exercise for beginners, beginner arthritis exercises, low impact exercise",
   "display_order": 2000,
   "image_url": "/openverse/commons-best-exercise-for-rheumatoid-arthritis-c26cdc.webp",
-  "word_count": 1377,
-  "reading_minutes": 7
+  "word_count": 1413,
+  "reading_minutes": 8
  },
  {
   "slug": "arthritis-exercise-programme",
@@ -3084,8 +3084,8 @@
   "display_order": 2000,
   "last_reviewed": "2026-10-29",
   "image_url": "/openverse/lwa-title-arthritis-exercise-programme.webp",
-  "word_count": 596,
-  "reading_minutes": 3
+  "word_count": 627,
+  "reading_minutes": 4
  },
  {
   "slug": "arthritis-health-guides",
@@ -3101,7 +3101,7 @@
   "display_order": 2000,
   "last_reviewed": "2026-10-29",
   "image_url": "/openverse/commons-reablement-team-arthritis-home-practice-uk-3ec3ac.webp",
-  "word_count": 202,
+  "word_count": 241,
   "reading_minutes": 2
  },
  {
@@ -3117,7 +3117,7 @@
   "keywords": "gentle exercises for arthritis, low impact arthritis exercise, arthritis mobility exercises",
   "display_order": 2000,
   "image_url": "/openverse/commons-yoga-for-arthritis-45851b.webp",
-  "word_count": 1729,
+  "word_count": 1754,
   "reading_minutes": 9
  },
  {
@@ -3133,8 +3133,8 @@
   "keywords": "what is arthritis, arthritis symptoms, types of arthritis",
   "display_order": 2000,
   "image_url": "/openverse/lwa-title-what-is-arthritis.webp",
-  "word_count": 1398,
-  "reading_minutes": 7
+  "word_count": 1423,
+  "reading_minutes": 8
  },
  {
   "slug": "arthritis-hows-life-living-with-arthritis",
@@ -3165,7 +3165,7 @@
   "keywords": "treatments, physiotherapy arthritis",
   "display_order": 1008,
   "image_url": "/openverse/lwa-title-physiotherapy-arthritis.webp",
-  "word_count": 1356,
+  "word_count": 1389,
   "reading_minutes": 7
  },
  {
@@ -3214,7 +3214,7 @@
   "keywords": "conditions, oa vs ra comparison",
   "display_order": 1005,
   "image_url": "/openverse/lwa-title-oa-vs-ra-comparison.webp",
-  "word_count": 1078,
+  "word_count": 1088,
   "reading_minutes": 6
  },
  {
@@ -3280,7 +3280,7 @@
   "keywords": "best foods for arthritis, foods that help arthritis, anti inflammatory foods evidence, foods for joint pain uk, oily fish arthritis, mediterranean diet foods",
   "display_order": 1002,
   "image_url": "/openverse/nutrition-10-mysore-special-fruit-salad-with-ice-cream.webp",
-  "word_count": 1449,
+  "word_count": 1481,
   "reading_minutes": 8
  },
  {
@@ -3329,7 +3329,7 @@
   "keywords": "foods that trigger arthritis, foods to avoid with arthritis, arthritis trigger foods, gout trigger foods, nightshades arthritis, foods that cause joint pain UK",
   "display_order": 1000,
   "image_url": "/openverse/cover-0436-mid-morning-salad-snack.webp",
-  "word_count": 1555,
+  "word_count": 1581,
   "reading_minutes": 8
  },
  {
@@ -3345,7 +3345,7 @@
   "keywords": "first 24 hours arthritis flare, what to do during an arthritis flare, arthritis flare at home, managing a flare up at home UK, arthritis flare first day",
   "display_order": 1000,
   "image_url": "/openverse/lwa-title-managing-arthritis-flare-ups-at-home.webp",
-  "word_count": 1267,
+  "word_count": 1307,
   "reading_minutes": 7
  },
  {
@@ -3412,7 +3412,7 @@
   "keywords": null,
   "display_order": 998,
   "image_url": "/openverse/nutrition-01-oliven-v1.webp",
-  "word_count": 1679,
+  "word_count": 1720,
   "reading_minutes": 9
  },
  {
@@ -3766,8 +3766,8 @@
   "keywords": "NHS arthritis exercises, arthritis exercises UK, joint pain exercises, physiotherapy arthritis, low impact exercise arthritis",
   "display_order": 982,
   "image_url": "/openverse/cover-0276-stretching-exercises.webp",
-  "word_count": 1175,
-  "reading_minutes": 6
+  "word_count": 1203,
+  "reading_minutes": 7
  },
  {
   "slug": "arthritis-flare-up-what-to-do",
@@ -3850,7 +3850,7 @@
   "keywords": "knee osteoarthritis, knee arthritis symptoms, knee arthritis exercises, knee osteoarthritis treatment UK, knee replacement",
   "display_order": 978,
   "image_url": "/openverse/lwa-title-lwa-archive-knee-osteoarthritis.webp",
-  "word_count": 1622,
+  "word_count": 1638,
   "reading_minutes": 9
  },
  {
@@ -3900,7 +3900,7 @@
   "keywords": "hand osteoarthritis, finger arthritis, thumb arthritis, Heberden's nodes, hand arthritis exercises",
   "display_order": 975,
   "image_url": "/openverse/commons-hand-osteoarthritis-779740.webp",
-  "word_count": 1495,
+  "word_count": 1526,
   "reading_minutes": 8
  },
  {
@@ -4068,8 +4068,8 @@
   "keywords": "",
   "display_order": 967,
   "image_url": "/openverse/lwa-title-swimming-for-arthritis.webp",
-  "word_count": 996,
-  "reading_minutes": 5
+  "word_count": 1026,
+  "reading_minutes": 6
  },
  {
   "slug": "lwa-archive-clicking-joints",
@@ -4101,7 +4101,7 @@
   "keywords": "tai chi arthritis UK, tai chi joint pain, tai chi beginners arthritis, tai chi balance, tai chi classes UK",
   "display_order": 966,
   "image_url": "/openverse/lwa-title-tai-chi-for-arthritis-uk.webp",
-  "word_count": 1237,
+  "word_count": 1258,
   "reading_minutes": 7
  },
  {
@@ -4250,8 +4250,8 @@
   "keywords": "arthritis diet myths, nightshades arthritis myth, apple cider vinegar arthritis, dairy arthritis myth, gluten arthritis, citrus arthritis, acid foods arthritis",
   "display_order": 958,
   "image_url": "/openverse/nutrition-04-healthy-meal-prep-with-fresh-salad-fruits-and-plan.webp",
-  "word_count": 786,
-  "reading_minutes": 4
+  "word_count": 823,
+  "reading_minutes": 5
  },
  {
   "slug": "hydrotherapy-pools-uk",
@@ -4266,7 +4266,7 @@
   "keywords": "hydrotherapy pools UK, warm water therapy arthritis, hydrotherapy near me UK, aqua therapy arthritis UK, NHS hydrotherapy",
   "display_order": 957,
   "image_url": "/openverse/lwa-title-hydrotherapy-pools-uk.webp",
-  "word_count": 1317,
+  "word_count": 1349,
   "reading_minutes": 7
  },
  {
@@ -4549,7 +4549,7 @@
   "keywords": "hip arthritis symptoms UK, hip osteoarthritis signs, hip pain causes, hip arthritis treatment UK, hip replacement NHS, groin pain arthritis",
   "display_order": 937,
   "image_url": "/openverse/lwa-title-hip-arthritis-symptoms-uk.webp",
-  "word_count": 1870,
+  "word_count": 1896,
   "reading_minutes": 10
  },
  {
@@ -5411,7 +5411,7 @@
   "keywords": "ginger arthritis, ginger osteoarthritis evidence, ginger supplement joint pain, ginger warfarin, ginger anti-inflammatory, ginger tea arthritis",
   "display_order": 210,
   "image_url": "/openverse/lwa-title-ginger-root-natural-anti-inflammatory.webp",
-  "word_count": 685,
+  "word_count": 703,
   "reading_minutes": 4
  },
  {
@@ -5713,8 +5713,8 @@
   "keywords": "Living well with arthritis as you age, Healthy habits for arthritis, arthritis and ageing, exercise for older adults with arthritis, healthy eating and arthritis, managing arthritis symptoms, sleep and joint pain",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-healthy-habits-living-well-arthritis-ageing-uk.webp",
-  "word_count": 1794,
-  "reading_minutes": 9
+  "word_count": 1833,
+  "reading_minutes": 10
  },
  {
   "slug": "anti-inflammatory-shopping-list-for-arthritis-uk",
@@ -5729,7 +5729,7 @@
   "keywords": "anti-inflammatory shopping list arthritis, anti-inflammatory diet uk, arthritis food guide, mediterranean diet arthritis, oily fish arthritis, arthritis meal plan uk",
   "display_order": 0,
   "image_url": "/openverse/commons-anti-inflammatory-diet-for-arthritis-651bea.webp",
-  "word_count": 1828,
+  "word_count": 1860,
   "reading_minutes": 10
  },
  {
@@ -5745,7 +5745,7 @@
   "keywords": "budget arthritis diet plan, arthritis-friendly diet uk families, cheap healthy meals arthritis, budget anti-inflammatory diet, low-cost arthritis recipes",
   "display_order": 0,
   "image_url": "/openverse/nutrition-02-healthy-meal-planning-with-fresh-fruits-and-vegeta.webp",
-  "word_count": 1648,
+  "word_count": 1680,
   "reading_minutes": 9
  },
  {
@@ -5761,7 +5761,7 @@
   "keywords": "collagen for arthritis, collagen supplements joint pain, hydrolysed collagen, undenatured type ii collagen, collagen osteoarthritis evidence, collagen safety",
   "display_order": 0,
   "image_url": "/openverse/cover-0466-virgie-s-peruvian-seafood-ceviche.webp",
-  "word_count": 1884,
+  "word_count": 1910,
   "reading_minutes": 10
  },
  {
@@ -5777,7 +5777,7 @@
   "keywords": "easy meals arthritis hands, cooking with arthritis, arthritis kitchen aids, simple recipes arthritis, arthritis-friendly meals uk",
   "display_order": 0,
   "image_url": "/openverse/commons-meals-on-wheels-stepney-128.webp",
-  "word_count": 2088,
+  "word_count": 2120,
   "reading_minutes": 11
  },
  {
@@ -5793,7 +5793,7 @@
   "keywords": "magnesium for arthritis, magnesium for joint pain, magnesium and muscle pain, magnesium supplements for arthritis, magnesium-rich foods, magnesium for muscle stiffness, magnesium and bone health",
   "display_order": 0,
   "image_url": "/openverse/lwa-medication-supplement-interactions-arthritis.webp",
-  "word_count": 1833,
+  "word_count": 1861,
   "reading_minutes": 10
  },
  {
@@ -5809,7 +5809,7 @@
   "keywords": "meal prep arthritis, batch cooking arthritis, easy meal preparation joint pain, arthritis kitchen tips, freezer meals arthritis",
   "display_order": 0,
   "image_url": "/openverse/cover-0467-lentil-salad-kci-1361.webp",
-  "word_count": 1756,
+  "word_count": 1789,
   "reading_minutes": 9
  },
  {
@@ -5825,8 +5825,8 @@
   "keywords": "vitamin d arthritis, vitamin d uk, vitamin d supplements, vitamin d deficiency joint pain, vitamin d foods, vitamin d winter uk",
   "display_order": 0,
   "image_url": "/openverse/cover-0342-walk-into-the-sunshine.webp",
-  "word_count": 2198,
-  "reading_minutes": 11
+  "word_count": 2229,
+  "reading_minutes": 12
  },
  {
   "slug": "what-to-do-after-exercise-arthritis-pain-flares",
@@ -5873,7 +5873,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/68-lwa-pdf29-arthritis-in-both-knees-daily-movement.webp",
-  "word_count": 1680,
+  "word_count": 1694,
   "reading_minutes": 9
  },
  {
@@ -5889,7 +5889,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/69-lwa-pdf29-arthritis-in-multiple-joints-what-it-could-mean.webp",
-  "word_count": 1626,
+  "word_count": 1649,
   "reading_minutes": 9
  },
  {
@@ -5905,7 +5905,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/82-lwa-pdf29-balance-exercises-older-adults-arthritis.webp",
-  "word_count": 1257,
+  "word_count": 1276,
   "reading_minutes": 7
  },
  {
@@ -5921,7 +5921,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/73-lwa-pdf29-bed-exercises-for-arthritis-pain-and-limited-mobility.webp",
-  "word_count": 1470,
+  "word_count": 1490,
   "reading_minutes": 8
  },
  {
@@ -5937,7 +5937,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/70-lwa-pdf29-chair-exercises-for-arthritis-at-home.webp",
-  "word_count": 1615,
+  "word_count": 1633,
   "reading_minutes": 9
  },
  {
@@ -5953,7 +5953,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/66-lwa-pdf29-elbow-arthritis-exercises-and-pain-relief-guide.webp",
-  "word_count": 2070,
+  "word_count": 2090,
   "reading_minutes": 11
  },
  {
@@ -5969,8 +5969,8 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/75-lwa-pdf29-hand-exercises-for-arthritis-simple-daily-routine.webp",
-  "word_count": 1398,
-  "reading_minutes": 7
+  "word_count": 1418,
+  "reading_minutes": 8
  },
  {
   "slug": "hip-mobility-exercises-for-arthritis",
@@ -5985,7 +5985,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/78-lwa-pdf29-hip-mobility-exercises-for-arthritis.webp",
-  "word_count": 1670,
+  "word_count": 1689,
   "reading_minutes": 9
  },
  {
@@ -6001,7 +6001,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/51-lwa-pdf29-jaw-arthritis-symptoms-eating-tips-and-treatment-options.webp",
-  "word_count": 2254,
+  "word_count": 2262,
   "reading_minutes": 12
  },
  {
@@ -6017,8 +6017,8 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/76-lwa-pdf29-knee-strengthening-exercises-for-arthritis.webp",
-  "word_count": 1592,
-  "reading_minutes": 8
+  "word_count": 1614,
+  "reading_minutes": 9
  },
  {
   "slug": "morning-exercises-for-arthritis-stiffness",
@@ -6033,7 +6033,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/72-lwa-pdf29-morning-exercises-for-arthritis-stiffness.webp",
-  "word_count": 1615,
+  "word_count": 1637,
   "reading_minutes": 9
  },
  {
@@ -6049,7 +6049,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/80-lwa-pdf29-shoulder-mobility-exercises-for-arthritis.webp",
-  "word_count": 1201,
+  "word_count": 1221,
   "reading_minutes": 7
  },
  {
@@ -6065,7 +6065,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/84-lwa-pdf29-strength-training-with-arthritis-is-it-safe.webp",
-  "word_count": 1542,
+  "word_count": 1578,
   "reading_minutes": 8
  },
  {
@@ -6081,8 +6081,8 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/83-lwa-pdf29-stretching-with-arthritis-safe-beginner-routine.webp",
-  "word_count": 1397,
-  "reading_minutes": 7
+  "word_count": 1419,
+  "reading_minutes": 8
  },
  {
   "slug": "swollen-joints-arthritis-or-something-else",
@@ -6097,7 +6097,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/71-lwa-pdf29-swollen-joints-arthritis-or-something-else.webp",
-  "word_count": 1619,
+  "word_count": 1654,
   "reading_minutes": 9
  },
  {
@@ -6113,7 +6113,7 @@
   "keywords": "",
   "display_order": 0,
   "image_url": "/openverse/18-lwa-pdf29-toe-arthritis-symptoms-causes-and-daily-management.webp",
-  "word_count": 1861,
+  "word_count": 1879,
   "reading_minutes": 10
  },
  {
@@ -6129,8 +6129,8 @@
   "keywords": null,
   "display_order": 0,
   "image_url": "/openverse/cover-0397-water-exercise.webp",
-  "word_count": 1798,
-  "reading_minutes": 9
+  "word_count": 1827,
+  "reading_minutes": 10
  },
  {
   "slug": "morning-stiffness-with-arthritis",
@@ -6146,7 +6146,7 @@
   "display_order": 0,
   "last_reviewed": "2026-11-17",
   "image_url": "/openverse/lwa-title-lwa-archive-morning-stiffness.webp",
-  "word_count": 1517,
+  "word_count": 1542,
   "reading_minutes": 8
  },
  {
@@ -6162,7 +6162,7 @@
   "keywords": null,
   "display_order": 0,
   "image_url": "/openverse/lwa-title-walking-with-arthritis.webp",
-  "word_count": 1635,
+  "word_count": 1665,
   "reading_minutes": 9
  },
  {
@@ -6178,7 +6178,7 @@
   "keywords": null,
   "display_order": 0,
   "image_url": "/openverse/lwa-title-what-makes-arthritis-pain-worse.webp",
-  "word_count": 1504,
+  "word_count": 1525,
   "reading_minutes": 8
  },
  {
@@ -7072,7 +7072,7 @@
   "keywords": "leflunomide, leflunomide blood tests, leflunomide side effects, leflunomide rash, leflunomide pregnancy, leflunomide washout",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-leflunomide-safety.webp",
-  "word_count": 1655,
+  "word_count": 1693,
   "reading_minutes": 9
  },
  {
@@ -7288,7 +7288,7 @@
   "keywords": "arthritis in older adults, arthritis and ageing, polymyalgia rheumatica, falls risk arthritis, elderly joint pain, gout older adults",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-arthritis-in-older-adults.webp",
-  "word_count": 1717,
+  "word_count": 1763,
   "reading_minutes": 9
  },
  {
@@ -8398,7 +8398,7 @@
   "keywords": "JAK inhibitors rheumatoid arthritis, MHRA JAK safety, tofacitinib baricitinib upadacitinib filgotinib, JAK blood tests",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-jak-inhibitors.webp",
-  "word_count": 1379,
+  "word_count": 1385,
   "reading_minutes": 7
  },
  {
@@ -8799,7 +8799,7 @@
   "keywords": "steroid injections vs tablets arthritis, joint injection prednisolone, steroid injection risks, steroid tablets taper, osteoarthritis steroid injection",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-steroid-routes.webp",
-  "word_count": 1405,
+  "word_count": 1434,
   "reading_minutes": 8
  },
  {
@@ -8950,7 +8950,7 @@
   "keywords": "alcohol arthritis, drinking with arthritis UK",
   "display_order": 0,
   "image_url": "/openverse/lwa-title-alcohol-arthritis-uk-guidance.webp",
-  "word_count": 1495,
+  "word_count": 1523,
   "reading_minutes": 8
  },
  {
