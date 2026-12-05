@@ -243,6 +243,54 @@ Clinical review: check the status displayed on the source page.
 Q: How does Living With Arthritis support its public claims?
 A: Public content counts reflect published guides, not people supported or clinical outcomes. Pages show whether clinical review is complete or pending. Review claims should have a named reviewer and a recorded date. Patient stories must come from real consenting contributors. Survey reports explain recruitment, dates, per-question response counts and limitations. Partnerships and endorsements are described only when agreed. An editorial update is not a clinical review.
 
+## Arthritis: types, symptoms, treatment and living well | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/arthritis
+Last updated: 2026-11-29
+Clinical review: check the status displayed on the source page.
+Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
+Q: Arthritis: types, symptoms, treatment and living well
+A: A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.
+Q: What is the difference between osteoarthritis and rheumatoid arthritis?
+A: Osteoarthritis is the most common type in the UK. It develops when the cartilage that cushions a joint breaks down, often in the knees, hips and small joints of the hands, and usually starts from the late 40s. Rheumatoid arthritis is an autoimmune condition, where the immune system attacks the lining of the joints. It usually affects the hands, feet and wrists and often causes longer morning stiffness. They are treated differently, so a proper diagnosis matters.
+Q: Is there a cure for arthritis?
+A: There is currently no cure for arthritis. There are treatments that help manage symptoms, and for some types, such as rheumatoid arthritis, early treatment can mean long periods between flares. Osteoarthritis does not necessarily get worse over time. Your team can explain what to expect for your type.
+Q: What are the early signs of arthritis?
+A: The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage.
+Q: What is the best treatment for arthritis?
+A: It depends on the type and on you. For osteoarthritis, NICE names therapeutic exercise and weight management where appropriate, with information and support, as the core treatments, with medicines used alongside. For rheumatoid arthritis, medicines called DMARDs are the main treatment, with physiotherapy and occupational therapy. Gout is treated with medicines for flares and long-term urate-lowering medicine. Your GP or specialist will advise.
+Q: Should I exercise when my joints hurt?
+A: Usually yes, in a way that suits you. NICE says regular exercise is beneficial for osteoarthritis even though pain may increase at first. Start gently, build up gradually, and reduce the amount rather than stopping if you flare. If pain is severe or much worse the next day, do less and ask a physiotherapist or GP for advice.
+Q: Can diet help arthritis?
+A: No specific diet cures arthritis, and for rheumatoid arthritis and gout there is no strong evidence that particular foods help. A healthy, balanced diet and a healthy weight are advised, and for osteoarthritis losing weight can reduce pain. People with rheumatoid arthritis can be encouraged to follow a Mediterranean-style diet. For gout, alcohol and excess weight can worsen flares.
+Q: Is it safe to use a hot or cold pack?
+A: The NHS says hot or cold packs can relieve osteoarthritis pain in some people, and NICE advises ice packs may help gout pain alongside medicine. Wrap packs in a cloth, keep sessions short, check your skin, and do not use heat on a joint that is hot, red and swollen. Get advice if you feel unwell or have a fever.
+Q: Can I get benefits for arthritis?
+A: You may be able to claim Personal Independence Payment if you are of working age and have difficulty with daily tasks or getting around, or Attendance Allowance if you are State Pension age or older and need help with personal care. In Scotland, Adult Disability Payment and Pension Age Disability Payment apply instead. Entitlement depends on how your condition affects you, not on the diagnosis.
+Reference: NHS: arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS: ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
+Reference: NHS: rheumatoid arthritis causes — https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/
+Reference: NICE NG226: osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NICE NG100: rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG65: spondyloarthritis — https://www.nice.org.uk/guidance/ng65/chapter/Recommendations
+Reference: NHS: rheumatoid arthritis diagnosis — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
+Reference: NHS: rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NICE NG219: gout — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS: osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/
+Reference: NHS: eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
+Reference: NICE NG193: chronic pain — https://www.nice.org.uk/guidance/ng193/chapter/Recommendations
+Reference: NHS: depression in adults — https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/
+Reference: GOV.UK: Access to Work — https://www.gov.uk/access-to-work
+Reference: GOV.UK: Personal Independence Payment (PIP) — https://www.gov.uk/pip
+Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: NHS: osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NHS: fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+
 ## Managing Arthritis Flare-Ups: What to Do (UK Guide)
 URL: https://livingwitharthritis.org.uk/arthritis-flare-ups
 Last updated: 2026-11-10
@@ -268,7 +316,7 @@ Clinical review: check the status displayed on the source page.
 Q: Where can I find arthritis support in my UK city?
 A: Use the Living With Arthritis city directory for rheumatology context, local links and condition guides across England, Scotland, Wales and Northern Ireland.
 
-## Arthritis Waiting List Help UK | Your Rights & What to Do
+## Arthritis Waiting List Help: Your Rights & Next Steps
 URL: https://livingwitharthritis.org.uk/arthritis-waiting-list-help
 Last updated: 2026-10-10
 Clinical review: check the status displayed on the source page.
@@ -388,7 +436,7 @@ Clinical review: check the status displayed on the source page.
 Q: What are the best exercises for ankylosing spondylitis?
 A: Daily spinal mobility plus low-impact cardio such as swimming are foundational for AS; treat movement as medicine and stop for sharp inflammatory pain.
 
-## Is My Back Pain Arthritis? Signs, Types & When to See a GP
+## Is My Back Pain Arthritis? Signs & When to See a GP
 URL: https://livingwitharthritis.org.uk/conditions/back-pain
 Last updated: 2026-11-03
 Clinical review: check the status displayed on the source page.
@@ -398,7 +446,7 @@ Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 Reference: NICE NG59: Low back pain and sciatica — https://www.nice.org.uk/guidance/ng59
 Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
 
-## Early Signs of Arthritis: 7 Symptoms & When to See a GP (UK)
+## Early Arthritis Symptoms: First Signs & What to Do Next
 URL: https://livingwitharthritis.org.uk/conditions/early-arthritis-symptoms
 Last updated: 2026-11-03
 Clinical review: check the status displayed on the source page.
@@ -450,7 +498,7 @@ A: Note where the pain is, how well you are sleeping, your energy levels and wha
 Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)
+## Foot & Ankle Arthritis: Symptoms & Treatment (UK)
 URL: https://livingwitharthritis.org.uk/conditions/foot-and-ankle-arthritis
 Last updated: 2026-09-11
 Clinical review: check the status displayed on the source page.
@@ -564,7 +612,7 @@ A: Your GP assesses joint problems or an unexplained limp and can refer your chi
 Reference: NHS: Arthritis in children (NHS) — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Knee Arthritis: Symptoms, Best Exercises & Treatment (UK)
+## Knee Arthritis: Symptoms, Exercises & Treatment (UK)
 URL: https://livingwitharthritis.org.uk/conditions/knee-arthritis
 Last updated: 2026-07-01
 Clinical review: check the status displayed on the source page.
@@ -631,7 +679,7 @@ Reference: NHS: Polymyalgia rheumatica — https://www.nhs.uk/conditions/polymya
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 Reference: NHS: PMR treatment — https://www.nhs.uk/conditions/polymyalgia-rheumatica/treatment/
 
-## Psoriatic Arthritis: Early Signs, Treatment & GP Help (UK)
+## Psoriatic Arthritis: Symptoms & Treatment (UK)
 URL: https://livingwitharthritis.org.uk/conditions/psoriatic-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
@@ -876,7 +924,7 @@ A: Codeine: Codeine is a weak opioid, often combined with paracetamol (co-codamo
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Corticosteroid: Meaning & Explanation | Arthritis Glossary
+## Corticosteroid: Meaning | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/corticosteroid
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
@@ -923,12 +971,12 @@ Reference: NICE guidance — https://www.nice.org.uk/guidance
 
 ## DMARD: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/dmard
-Last updated: 2026-07-04
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is dmard?
 A: DMARD: DMARDs are drugs that slow the underlying disease process in inflammatory arthritis (RA, PsA, JIA). Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Starting a DMARD within 3 months of RA symptoms significantly reduces long-term joint damage. All require regular blood monitoring.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
+Reference: NHS: Rheumatoid arthritis — treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
 ## Enthesitis: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/enthesitis
@@ -993,7 +1041,7 @@ A: Hydroxychloroquine: Hydroxychloroquine is a well-tolerated DMARD used in lupu
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Joint effusion: Meaning & Explanation | Arthritis Glossary
+## Joint effusion: Meaning | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/joint-effusion
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
@@ -1022,12 +1070,12 @@ Reference: NICE guidance — https://www.nice.org.uk/guidance
 
 ## Morning stiffness | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/morning-stiffness
-Last updated: 2026-07-04
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is morning stiffness?
 A: Morning stiffness: Morning stiffness lasting under 30 minutes is typical of osteoarthritis. Stiffness over an hour, especially symmetrical, points to inflammatory arthritis like RA and needs urgent GP review. Duration is a key diagnostic clue.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
+Reference: NHS: Rheumatoid arthritis — symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
 ## Musculoskeletal (MSK) | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/musculoskeletal
@@ -1049,12 +1097,12 @@ Reference: NICE guidance — https://www.nice.org.uk/guidance
 
 ## NSAID: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/nsaid
-Last updated: 2026-07-04
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: What is nsaid?
 A: NSAID: NSAIDs reduce pain and inflammation but carry stomach, kidney and heart risk with sustained use. NICE recommends topical NSAIDs first for hand/knee OA. Take with food; check with pharmacist if over 65, taking blood thinners, or with kidney/heart conditions.
-Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
-Reference: NICE guidance — https://www.nice.org.uk/guidance
+Reference: NHS: NSAIDs — https://www.nhs.uk/conditions/nsaids/
+Reference: NHS: Ibuprofen for adults — https://www.nhs.uk/medicines/ibuprofen-for-adults/
 
 ## Osteophyte: Meaning & Explanation | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/osteophyte
@@ -1146,7 +1194,7 @@ A: Seronegative: Seronegative arthritis means inflammatory joint disease without
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Subchondral bone: Meaning & Explanation | Arthritis Glossary
+## Subchondral bone: Meaning | Arthritis Glossary
 URL: https://livingwitharthritis.org.uk/glossary/subchondral
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
@@ -1197,7 +1245,7 @@ Clinical review: check the status displayed on the source page.
 Q: Where can I find UK arthritis guides?
 A: The Living With Arthritis guides hub collects practical pages on PIP and benefits, exercise, diet, pain relief and NHS care. Each guide is written for people in the United Kingdom and reviewed against current clinical guidance.
 
-## Arthritis Diagnosis: How Arthritis Is Diagnosed in the UK | Living With Arthritis
+## Arthritis Blood Tests Explained: What They Show (2026) | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide
 Last updated: 2026-12-01
 Clinical review: check the status displayed on the source page.
@@ -1354,10 +1402,32 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Improving Bone Density & Osteoporosis | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: How do I improve bone density?
 A: Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.
+Q: What is the difference between osteoporosis and osteoarthritis?
+A: Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments.
+Q: Can I have both at the same time?
+A: Yes — and many post-menopausal women do. Hormonal change, reduced activity from joint pain, and shared risk factors mean dual diagnosis is common.
+Q: How much calcium do I need?
+A: UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans.
+Q: Is weight-bearing exercise safe with arthritis?
+A: Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints.
+Q: When should I get a bone density scan?
+A: NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65.
+Q: Do I need bone medication?
+A: Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX.
+Q: What are the symptoms of osteoporosis?
+A: Osteoporosis is often called a "silent" condition because it typically has no symptoms until a fracture occurs — most commonly in the wrist, hip or spine. Loss of height over time, a stooped posture, or back pain from a spinal compression fracture can be later warning signs.
+Q: What are the main risk factors for osteoporosis?
+A: Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently.
+Q: How does osteoporosis connect to falls and frailty?
+A: Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below.
+Q: Can osteoporosis be reversed?
+A: Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results.
+Q: Do steroid medicines affect my bones?
+A: Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
@@ -1514,7 +1584,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Diet UK | Mediterranean Eating Guide
+## Arthritis Diet UK: Mediterranean Eating & Nutrition
 URL: https://livingwitharthritis.org.uk/guides/diet
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -1562,7 +1632,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Exercises at Home: Free Knee, Hip & Hand Routines
+## Arthritis Exercises at Home: Knee, Hip & Hand Routines
 URL: https://livingwitharthritis.org.uk/guides/exercise
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -1624,7 +1694,7 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
 ## Frailty Management With Arthritis | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/frailty-management-hub
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: How is frailty managed with arthritis?
 A: Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Ask your GP for a formal frailty (Clinical Frailty Scale) review.
@@ -2118,10 +2188,30 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Preventative Muscle & Joint Health | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/preventative-msk-health
-Last updated: 2026-07-01
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: How do I keep my muscles and joints healthy?
 A: The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.
+Q: Can arthritis be prevented?
+A: You cannot fully prevent age-related joint changes, but you can significantly delay onset and reduce severity by managing weight, building strength, treating injuries early, and addressing posture and load.
+Q: What are the earliest signs of arthritis?
+A: Morning stiffness lasting under 30 minutes, joint clicking with mild discomfort, brief swelling after activity, and reduced range of motion — often dismissed as "just getting older".
+Q: Does running cause arthritis?
+A: Recreational running does not increase osteoarthritis risk and may protect joints. High-volume competitive running, repeated injury and poor recovery do raise risk.
+Q: When should I see a physio?
+A: Any joint pain lasting more than 2 weeks, swelling that does not settle, or a fall or twist that changes how you move warrants a physiotherapy assessment — sooner is better.
+Q: Does posture really matter?
+A: Posture matters less than variety and strength. Static positions held for hours load tissues unevenly. Move often, build strength in mid-range, and avoid prolonged extremes.
+Q: What supplements help prevent arthritis?
+A: Vitamin D, omega-3 and a Mediterranean-style diet have the best preventative evidence. Glucosamine and chondroitin have mixed evidence and are unlikely to prevent disease.
+Q: Is prevention still worth it later in life?
+A: Yes. While the biggest gains come from acting in your 40s and 50s, strength training, weight-bearing activity and mineral intake continue to protect joints, bones and muscle at any age — including your 70s and 80s.
+Q: What is the difference between prevention and management?
+A: Prevention aims to delay or reduce the severity of MSK conditions before they develop or worsen. Management addresses a condition that already exists. The two overlap heavily — most preventative strategies (strength, movement, weight, diet) also form the backbone of good management.
+Q: How does preventative MSK health connect to frailty in later life?
+A: The strength, balance and bone-density work that prevents arthritis progression in your 40s and 50s is the same foundation that prevents frailty, falls and muscle loss in your 70s and beyond. Preventative MSK health is really a life-course strategy, not a one-off fix.
+Q: I have just been diagnosed with arthritis. Is it too late for prevention?
+A: No. Prevention and management overlap heavily: the strength training, weight management, movement variety and diet principles that delay arthritis also slow its progression once it has started, and they continue to protect your bones, muscles and balance at any age. A new diagnosis is a good reason to start, not a reason to stop.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
@@ -2490,6 +2580,7 @@ A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a First Contact 
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
+Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: Which sources does Living With Arthritis use?
 A: This page lists the clinical sources, guidelines and evidence used across Living With Arthritis, including NICE guidance, Cochrane reviews and the bibliography behind the educational guides.
@@ -2630,6 +2721,34 @@ Q: Who should avoid turmeric supplements?
 A: Talk to your GP before taking turmeric if you are pregnant, take blood thinners (warfarin, apixaban, aspirin), have gallstones or bile-duct problems, diabetes medication, or are due to have surgery within two weeks.
 Q: Turmeric vs ibuprofen for arthritis â which is better?
 A: For knee osteoarthritis, head-to-head trials show curcumin roughly matches ibuprofen or diclofenac for pain relief over 4â12 weeks, with fewer stomach and kidney side effects. It is slower to act. For short flares, NSAIDs still work faster.
+
+## Arthritis symptoms: signs, types and when to get help | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/symptoms
+Last updated: 2026-11-29
+Clinical review: check the status displayed on the source page.
+Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
+Q: Arthritis symptoms: signs, types and when to get help
+A: Plain-English guide to the symptoms of arthritis in the UK: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help, based on NICE and NHS guidance.
+Q: What are the early signs of arthritis?
+A: The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage.
+Q: When should I see a GP about joint pain?
+A: If your joint pain has lasted more than a few days without a clear reason, see a GP. Do not wait for it to become unbearable. In rheumatoid arthritis in particular, early diagnosis and treatment can reduce the risk of joint damage.
+Q: Is morning stiffness a sign of arthritis?
+A: In osteoarthritis, morning stiffness is either absent or short, lasting less than 30 minutes. Prolonged stiffness in the morning can be a sign of an inflammatory type such as rheumatoid arthritis. Only a health professional can tell which type you have.
+Q: What is an arthritis flare?
+A: A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict.
+Reference: NHS: arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS: ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
+Reference: NHS: gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: depression in adults — https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/
+Reference: NICE NG226: osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NICE NG100: rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG65: spondyloarthritis — https://www.nice.org.uk/guidance/ng65/chapter/Recommendations
+Reference: NICE NG193: chronic pain — https://www.nice.org.uk/guidance/ng193/chapter/Recommendations
 
 ## 30-Day Arthritis Pain Reduction Challenge: A Printable Daily Plan (UK)
 URL: https://livingwitharthritis.org.uk/blog/30-day-arthritis-pain-reduction-challenge
@@ -4895,14 +5014,17 @@ Reference: NHS Talking Therapies — https://www.nhs.uk/mental-health/talking-th
 
 ## Constipation, pain medicines and frailty in arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/constipation-pain-medicines-frailty-arthritis-uk
-Last updated: 2026-11-02
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Constipation, pain medicines and frailty in arthritis (UK)
-A: Some pain medicines, especially opioids such as codeine and morphine, commonly cause constipation. Frailty, less movement and lower fluid intake add to the risk. Fluids, fibre, movement and a laxative if advised can help. Talk to your pharmacist or GP before changing medicines.
+A: Constipation in people with arthritis can have several contributing factors:
+Reference: NICE CG140: Strong opioids for pain in palliative care — https://www.nice.org.uk/guidance/cg140
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
+Reference: NHS: Laxatives — https://www.nhs.uk/conditions/laxatives/
 Reference: NHS: Constipation — https://www.nhs.uk/conditions/constipation/
-Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
 
 ## Waking at night to pee with arthritis: causes, what helps and when to see a GP (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/continence-night-trips-arthritis-frailty-uk
@@ -5033,15 +5155,17 @@ Reference: Relate — https://www.relate.org.uk/
 
 ## Day centres for people with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/day-centres-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Day centres for people with arthritis and frailty (UK)
 A: Day centres offer company, meals, activities and sometimes personal care or therapy. They can also give carers a break. Some are run by councils, others by charities. A needs assessment may help with costs and transport.
-Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 Reference: NHS: Carer breaks and respite care — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
+Reference: Age UK: day centres and social activities — https://www.ageuk.org.uk/
+Reference: MoneyHelper: paying for care — https://www.moneyhelper.org.uk/
 
 ## Getting your strength back after an arthritis flare or illness week (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/deconditioning-after-arthritis-flare-uk
@@ -5168,13 +5292,14 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Arthritis at Work: Your UK Disability Rights Explained
 URL: https://livingwitharthritis.org.uk/blog/disability-rights-workplace-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-12-04
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis at Work: Your UK Disability Rights Explained
 A: The Equality Act 2010 protects employees with arthritis. What 'reasonable adjustments' you can request…
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: GOV.UK: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
 
 ## Disabled Facilities Grants for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/disabled-facilities-grant-arthritis-frailty-uk
@@ -5989,12 +6114,14 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Foot and ankle osteoarthritis and frailty: safer indoor walking (UK)
 URL: https://livingwitharthritis.org.uk/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Foot and ankle osteoarthritis and frailty: safer indoor walking (UK)
 A: Foot and ankle osteoarthritis can make walking painful and less steady. Supportive footwear, insoles, clear routes, good lighting and suitable walking aids can help you walk indoors more safely. A podiatrist or physiotherapist can advise.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG249: Falls prevention — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
@@ -6429,6 +6556,21 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
+## Healthy Habits for Living Well With Arthritis as You Age
+URL: https://livingwitharthritis.org.uk/blog/healthy-habits-living-well-arthritis-ageing-uk
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Healthy Habits for Living Well With Arthritis as You Age
+A: Healthy habits that may support people ageing with arthritis include regular, suitable movement, muscle-strengthening activity, a balanced diet, good sleep routines, medication reviews and practical ways to protect joints. The right approach depends on the type of arthritis, other health conditions, mobility and personal goals. These habits complement, rather than replace, medical care.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
+Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+Reference: UK Chief Medical Officers: Physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
+
 ## Heart failure, arthritis and frailty: pacing two conditions (UK)
 URL: https://livingwitharthritis.org.uk/blog/heart-failure-arthritis-frailty-overlap-uk
 Last updated: 2026-11-20
@@ -6673,16 +6815,17 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Talking about hoists with family carers (UK)
 URL: https://livingwitharthritis.org.uk/blog/hoist-conversations-family-carers-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Talking about hoists with family carers (UK)
-A: If transfers have become unsafe, an occupational therapist may suggest a hoist. Talk openly with your family about safety and dignity. Hoists should be assessed for and carers trained before use.
+A: A hoist may help someone with limited mobility move safely between a bed, chair or wheelchair when they cannot manage a transfer independently. Families should request a professional moving-and-handling assessment, suitable equipment, a written care plan and practical training before using a hoist. The person&#x27;s comfort, dignity and preferences should remain central.
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Help and support for carers — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/
-Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
+Reference: HSE: Lifting Operations and Lifting Equipment Regulations (LOLER) — https://www.hse.gov.uk/work-equipment-machinery/loler.htm
 
 ## Hospital Appointments With Arthritis: A Practical UK Checklist
 URL: https://livingwitharthritis.org.uk/blog/hospital-appointments-frailty-arthritis-uk
@@ -6962,14 +7105,14 @@ Reference: Northern Ireland: GP out-of-hours service — https://www.nidirect.go
 
 ## Knee injections in frail adults: questions worth asking (UK)
 URL: https://livingwitharthritis.org.uk/blog/injections-knee-frail-adults-uk
-Last updated: 2026-11-02
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Knee injections in frail adults: questions worth asking (UK)
-A: Steroid injections into the knee can give short-term relief for osteoarthritis pain when other treatments have not helped enough. NICE does not recommend hyaluronic acid injections for osteoarthritis. Exercise remains the core treatment. Ask about benefits, risks and how often injections can be repeated.
-Reference: NHS: Steroid injections — https://www.nhs.uk/conditions/steroid-injections/
+A: Knee injections may be suitable for some older adults living with arthritis and frailty, but the decision should be based on individual circumstances.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Steroid injections — https://www.nhs.uk/conditions/steroid-injections/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
 ## Intermediate care for people with arthritis and frailty (UK)
@@ -7965,10 +8108,10 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 
 ## Lymphoedema, arthritis and frailty: heavy limbs (UK)
 URL: https://livingwitharthritis.org.uk/blog/lymphoedema-arthritis-frailty-uk
-Last updated: 2026-11-02
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Lymphoedema, arthritis and frailty: heavy limbs (UK)
 A: Lymphoedema is long-term swelling caused by a problem with the lymphatic system. It can make limbs heavy and movement harder alongside arthritis. Skin care, gentle movement, compression and specialist lymphoedema services can help. Infection (cellulitis) needs prompt treatment.
 Reference: NHS: Lymphoedema — https://www.nhs.uk/conditions/lymphoedema/
@@ -8393,14 +8536,14 @@ Reference: NHS England: Community diagnostic centres — https://www.england.nhs
 
 ## Multimorbidity: arthritis, frailty and several conditions together (UK)
 URL: https://livingwitharthritis.org.uk/blog/multimorbidity-arthritis-frailty-whole-picture-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Multimorbidity: arthritis, frailty and several conditions together (UK)
 A: Many older people live with several long-term conditions. Treating each separately can lead to many appointments and medicines. NICE recommends a joined-up approach focusing on what matters most to you, with regular medicine reviews.
-Reference: NICE NG56: Multimorbidity — https://www.nice.org.uk/guidance/ng56
-Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng56
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Naps or inactivity? Rest and arthritis when you are frail (UK)
@@ -8493,15 +8636,20 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## 999 or 111? Getting the right help with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/nine-nine-nine-vs-111-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: 999 or 111? Getting the right help with arthritis and frailty (UK)
-A: Call 999 for life-threatening emergencies such as chest pain, stroke signs, severe breathing problems or serious injury. Use NHS 111 for urgent problems that are not emergencies. Contact your GP for ongoing or non-urgent issues.
+A: Call 999 if someone with arthritis or frailty has a life-threatening emergency, such as suspected stroke, heart attack, severe breathing difficulty or serious injury. Use NHS 111 for urgent medical problems that are not immediately life-threatening. If unsure, seek urgent advice rather than waiting for symptoms to worsen.
+Reference: NHS: When to go to A&E — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-go-to-ae/
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: When to call 999 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: NHS 111 Wales — https://111.wales.nhs.uk/
+Reference: NHS 24 (Scotland) — https://www.nhs24.scot/
+Reference: nidirect: emergency and out-of-hours medical help — https://www.nidirect.gov.uk/
 
 ## Nordic walking poles for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/nordic-poles-arthritis-frailty-uk
@@ -8847,15 +8995,18 @@ A: For shoulder mobility, structured exercise is a primary treatment. Aim for 15
 
 ## Pets, dog walking and arthritis with frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/pets-arthritis-frailty-walking-dogs-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Pets, dog walking and arthritis with frailty (UK)
-A: Pets give company and a reason to move, but dogs pulling on leads and pets underfoot can cause falls. Training, the right lead, help with walks and planning ahead can make pet ownership safer.
+A: Dog walking can be a useful form of physical activity for some people living with arthritis. It may encourage regular movement, provide companionship and support emotional wellbeing.
+Reference: NICE NG249: Falls prevention — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations
+Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: 5 steps to mental wellbeing — https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: UK Chief Medical Officers: Physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 
 ## Medication reviews with arthritis: how to get one and what to ask your pharmacist (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/pharmacist-medication-review-frail-arthritis-uk
@@ -8998,7 +9149,7 @@ Reference: PIP Regulations 2013: mobility scoring, regulation 6 — https://www.
 
 ## PIP for Osteoarthritis in Both Knees: Evidence Guide
 URL: https://livingwitharthritis.org.uk/blog/pip-osteoarthritis-both-knees
-Last updated: 2026-11-25
+Last updated: 2026-12-04
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was source-checked on 25 November 2026. It has not had a fresh independent benefits or legal review. It has not yet had a fresh clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
@@ -9022,6 +9173,7 @@ Reference: mygov.scot: Adult Disability Payment — https://www.mygov.scot/adult
 Reference: NICE NG226: Clinical diagnosis and symptom/function-led care, not PIP entitlement — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS: Osteoarthritis symptoms, diagnosis and everyday effects — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: Department for Communities: NI PIP claim route — https://www.communities-ni.gov.uk/articles/ni-pip-handbook-how-make-claim
+Reference: GOV.UK: What PIP is for — https://www.gov.uk/pip
 
 ## Plant-Based and Vegan Diets for Arthritis: An Honest Evidence Review (UK)
 URL: https://livingwitharthritis.org.uk/blog/plant-based-diet-arthritis-evidence
@@ -9156,12 +9308,13 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Pressure cushions for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/pressure-cushion-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Pressure cushions for arthritis and frailty (UK)
 A: If you sit for long periods, pressure on the skin over bony areas can cause pressure ulcers. Pressure-relieving cushions, changing position and checking skin help. A nurse or occupational therapist can assess what you need.
+Reference: NICE CG179: Pressure ulcers prevention and management — https://www.nice.org.uk/guidance/cg179
 Reference: NHS: Pressure ulcers (pressure sores) — https://www.nhs.uk/conditions/pressure-sores/
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
@@ -9442,15 +9595,17 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Repeat prescriptions with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/repeat-prescriptions-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Repeat prescriptions with arthritis and frailty (UK)
 A: Repeat prescriptions can be ordered online, through the NHS App, or through your GP practice or pharmacy. Ask your pharmacy about delivery and easy-open caps if your hands are stiff, and ask for a medicines review if you take several medicines.
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng56
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
+Reference: NHS: How to order a repeat prescription — https://www.nhs.uk/nhs-services/prescriptions/how-to-order-a-repeat-prescription/
 Reference: NHS: Prescriptions and pharmacies — https://www.nhs.uk/nhs-services/prescriptions-and-pharmacies/
 Reference: NHS: The NHS App — https://www.nhs.uk/nhs-app/
-Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Resistance Band Workouts for Arthritis: 3 Safe Routines for Home (UK)
@@ -9480,15 +9635,17 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Respite care for carers of people with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/respite-care-arthritis-frailty-carers-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Respite care for carers of people with arthritis and frailty (UK)
 A: Respite care gives carers a break. Options include day centres, sitting services, home care and short stays in a care home. A carer's assessment from your local council can help decide what support you may get. Funding depends on assessments and finances.
 Reference: NHS: Help and support for carers — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/
-Reference: Community Transport Association — https://ctauk.org/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Care and support statutory guidance — https://www.gov.uk/government/publications/care-act-statutory-guidance/care-and-support-statutory-guidance
+Reference: Carers UK: taking a break and carer support — https://www.carersuk.org/
+Reference: Community Transport Association — https://ctauk.org/
 
 ## Retirement Planning With Arthritis: Pensions, Benefits and Practical Steps (UK)
 URL: https://livingwitharthritis.org.uk/blog/retirement-planning-arthritis-uk
@@ -9544,6 +9701,7 @@ Reference: NHS: Septic arthritis and urgent symptoms — https://www.nhs.uk/cond
 Reference: NHS 24: When to phone 111 in Scotland — https://www.nhsinform.scot/care-support-and-rights/tools-and-apps/nhs-24-online/
 Reference: NHS 111 Wales: Calling 111 — https://111.wales.nhs.uk/Calling111.aspx
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+Reference: NICE NG100: rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
 ## Preparing for a rheumatology appointment later in life: what to bring, what to ask and what happens next (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/rheumatology-clinic-frail-older-adult-uk
@@ -9617,16 +9775,19 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Rural living with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/rural-living-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Rural living with arthritis and frailty (UK)
 A: Living in the countryside can make appointments, shopping and care harder to reach with arthritis and frailty. Planning transport, using phone or video appointments, asking for a needs assessment and keeping in touch with neighbours can help.
-Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
-Reference: Community Transport Association — https://ctauk.org/
+Reference: NICE NG249: Falls prevention — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Heatwave: how to cope in hot weather — https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
+Reference: NHS England: Social prescribing — https://www.england.nhs.uk/personalisedcare/social-prescribing/
+Reference: Community Transport Association — https://ctauk.org/
 
 ## Safe Daily Stretching Routine for Arthritis: 12 Gentle Stretches (UK)
 URL: https://livingwitharthritis.org.uk/blog/safe-daily-stretching-routine-arthritis
@@ -9778,15 +9939,18 @@ Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions
 
 ## Online shopping with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/shopping-online-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Online shopping with arthritis and frailty (UK)
-A: Online shopping can reduce lifting, walking and queues. Some supermarkets offer priority slots. Choose easy-open packaging, smaller items, and plan meals and drinks. Ask a family member or volunteer if you need help setting up.
+A: Online shopping can help people with arthritis and frailty access groceries and everyday products without travelling to shops. Using accessible websites, larger text, saved shopping lists, voice controls, secure payment methods and suitable delivery options can make shopping easier. Family carers can provide support while allowing the person to remain involved in decisions and payments.
 Reference: NHS: Malnutrition — https://www.nhs.uk/conditions/malnutrition/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Accepting returns and giving refunds - the law — https://www.gov.uk/accepting-returns-and-giving-refunds
+Reference: GOV.UK: Consumer protection rights — https://www.gov.uk/consumer-protection-rights
+Reference: Citizens Advice: Changing your mind about something you've bought — https://www.citizensadvice.org.uk/consumer/changed-your-mind/
 
 ## Accessible short breaks with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/short-breaks-accessible-arthritis-frailty-uk
@@ -10055,14 +10219,15 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Smart speakers and voice assistants with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/smart-speakers-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Smart speakers and voice assistants with arthritis and frailty (UK)
 A: Smart speakers can help with reminders, calls, music and controlling lights or heating without using stiff hands. They are not a replacement for a community alarm or 999 in an emergency. Ask someone you trust to help set one up.
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: AbilityNet: accessible technology guidance — https://www.abilitynet.org.uk/
 
 ## Social care needs assessments for arthritis: how to ask your council for help at home (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/social-care-needs-assessment-arthritis-uk
@@ -10131,40 +10296,44 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Spinal stenosis, osteoarthritis and frailty: walking with planned stops (UK)
 URL: https://livingwitharthritis.org.uk/blog/spinal-stenosis-oa-frailty-walking-stops-uk
-Last updated: 2026-11-02
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Spinal stenosis, osteoarthritis and frailty: walking with planned stops (UK)
 A: Spinal stenosis is a narrowing in the spine that can press on nerves, often linked to osteoarthritis. It can cause leg pain, numbness or heaviness when walking or standing, which often eases by sitting or leaning forward. Planned rest stops, walking aids and exercise can help.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 
 ## Night splints for hand osteoarthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/splints-night-hand-oa-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Night splints for hand osteoarthritis and frailty (UK)
-A: Splints can support painful hand or thumb joints, particularly the base of the thumb. Some people wear them at night or during tasks. A hand therapist or occupational therapist can advise and fit them. Check skin and report swelling or numbness.
+A: Night splints may help some people with hand osteoarthritis by supporting painful joints during rest and reducing discomfort overnight. They are not suitable for everyone, and the correct design depends on the affected joint. A well-fitted splint, professional advice and regular hand movement are important, particularly for older adults living with frailty.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Stairlifts for arthritis and frailty at home (UK)
 URL: https://livingwitharthritis.org.uk/blog/stairlifts-arthritis-frailty-uk-home
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Stairlifts for arthritis and frailty at home (UK)
 A: Stairlifts can help if stairs have become unsafe or exhausting. An occupational therapist can assess whether a stairlift, extra rails or other changes would work best. Funding may be available through a Disabled Facilities Grant, which is means tested.
 Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
-Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
+Reference: Age UK: home adaptations and Disabled Facilities Grants — https://www.ageuk.org.uk/
+Reference: MoneyHelper: funding to adapt your home — https://www.moneyhelper.org.uk/
 
 ## Standing Desks and Arthritis: Pros, Cons and How to Use One 
 URL: https://livingwitharthritis.org.uk/blog/standing-desk-arthritis-pros-cons
@@ -10203,16 +10372,17 @@ Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions
 
 ## Static exercise bikes for frailty and osteoarthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/static-bike-frail-osteoarthritis-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Static exercise bikes for frailty and osteoarthritis (UK)
 A: A static bike or pedal exerciser can be a low-impact way to keep knees and hips moving with osteoarthritis. Start gently, set the seat at the right height and make getting on and off safe. Ask a physiotherapist if you are unsure.
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: UK Chief Medical Officers: Physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 
 ## Staying Active with Arthritis in Winter: A UK Guide
 URL: https://livingwitharthritis.org.uk/blog/staying-active-arthritis-winter-uk
@@ -10771,7 +10941,7 @@ Reference: Tourism for All — https://www.tourismforall.co.uk/charity
 
 ## Turmeric and Methotrexate: Evidence and Safety Questions
 URL: https://livingwitharthritis.org.uk/blog/turmeric-and-methotrexate-interaction
-Last updated: 2026-11-17
+Last updated: 2026-12-04
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was revised on 17 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
@@ -10789,6 +10959,7 @@ Reference: NHS SPS: folic acid with methotrexate — https://sps.nhs.uk/articles
 Reference: UK Committee on Toxicity: turmeric and curcumin — https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary
 Reference: Welsh Medicines Advice Service: turmeric interactions — https://www.wmic.wales.nhs.uk/turmeric-potential-interactions/
 Reference: NHS: methotrexate side effects — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
+Reference: NHS: methotrexate common questions — https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/
 
 ## Turmeric and Curcumin for Arthritis: What the Evidence Really Shows (UK Guide)
 URL: https://livingwitharthritis.org.uk/blog/turmeric-curcumin-arthritis-evidence
@@ -11041,12 +11212,14 @@ Reference: NHS – Osteoarthritis — https://www.nhs.uk/conditions/osteoarthrit
 
 ## Walking stick or frame with arthritis and frailty? (UK)
 URL: https://livingwitharthritis.org.uk/blog/walking-stick-vs-frame-arthritis-frailty-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Walking stick or frame with arthritis and frailty? (UK)
-A: Sticks give light support; frames give more stability. The right choice depends on your balance, strength and home. A physiotherapist or occupational therapist can assess you and set the height correctly.
+A: A walking stick may be suitable when someone needs a little extra balance or support. A walking frame generally provides more support and may be more appropriate when balance or walking confidence is reduced. The right aid depends on the person&#x27;s strength, grip, posture, home environment and walking needs, so a physiotherapist or occupational therapist can help assess fit and use.
+Reference: NICE NG249: Falls prevention — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations
+Reference: NHS: Walking aids, wheelchairs and mobility scooters — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
@@ -11346,7 +11519,7 @@ Reference: nidirect: Disability discrimination law – employment rights — htt
 URL: https://livingwitharthritis.org.uk/blog/worst-drinks-for-arthritis-inflammation
 Last updated: 2026-12-02
 Author: Living With Arthritis
-Review note: Publication approved by Louis Maxwell on 2 December 2026. This article has not yet had a clinical review. No independent clinical review is claimed.
+Review note: Publication approved by Louis Maxwell on 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
 Q: Worst Drinks for Arthritis Inflammation
 A: There is no single drink that causes every type of arthritis to flare, but some drinks are worth limiting, particularly if you have gout. Alcohol (especially beer and spirits) and sugar-sweetened drinks containing fructose are linked with higher uric-acid levels and a greater risk of gout attacks in some people. The evidence is strongest for gout: these drinks are not proven direct triggers of rheumatoid arthritis or osteoarthritis in everyone.
@@ -11360,7 +11533,6 @@ A: There is no single drink that causes every type of arthritis to flare, but so
 > Diet can support arthritis care, but it does not replace prescribed medication or clinical treatment.
 Reference: NHS – Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE Guideline NG219 – Gout: diagnosis and management — https://www.nice.org.uk/guidance/ng219
-Reference: Arthritis Foundation – Gout — https://www.arthritis.org/
 
 ## Wound care when reaching is hard with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/wound-care-reaching-arthritis-frailty-uk
