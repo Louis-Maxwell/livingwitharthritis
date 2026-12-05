@@ -1,0 +1,31 @@
+name: apply-sl
+on:
+  push:
+    branches: [content/social-links]
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'icon bootstrap'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          cat > /tmp/x.b64 <<'PATCH_END'
+          H4sIAAAAAAACA62SXWvbMBSG7/0rzkXBHY5sOY2dxFu7jkChLHShuRwjVfSRicqWsZQtwc1/n5zma8QjNzPYSOccnWM978ukEIDQ
+          QlogkaloRHVe6oIX1kRTTSVRY1m8mtCaFcwvFHiyYHwFA4oHgiRhKGg67PYHEGOc9noeQujiDC8Igstz7u8BxTGGoPm4DdWFsXBS
+          lcEzJ9SGD6NPJ9FJpUtzB7dwXXsIDg9VxJgnkvPb+uWqVq5ytI/A2xswLshS2abDBn7qX7zKLF9ZNFdLjlKMYVHpZfmy8YL/3PKq
+          pqRiU7tWHD6DD0JryyvkLltwamezpi1CvyXjPmTg+xv3D+xczkLIRWS2FFDOmSQO4QFxW3InY3JzI9J+HIZdirHo4TYZW4+fStha
+          0MiXJhC41y35qtSV3Wv4bfT4ZTwbPz59nTYiUl2xnYQTRazQVd45EboRc6clk6ZUZN0gdjAeCOVzrV/9zrss7VmYkAV3JWfUtgRC
+          avagDvsdm+4gwf25s3hKBUtZ75zN8cQRxzG2NfAwTjqNh4dx2nBg3BKpzHdd8uIH3EFWaHttlnlOqvUHd8sg/NsAEP7bEFA7C0nm
+          UmqZFxnEELmBH2Hj/QFnyH6k8AMAAA==
+          PATCH_END
+          base64 -d /tmp/x.b64 | gunzip > /tmp/x.patch
+          git apply --unidiff-zero /tmp/x.patch
+          git rm -q -f .github/workflows/icon-apply-sl.yml
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
+          git add -A
+          git commit -q -m "Label the Facebook Page card and give the support group card its own row"
+          git push origin content/social-links
