@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   buildPageTitle,
+  clipText,
   extractBlogFaqs,
   looksTruncatedMeta,
   pickHeadline,
@@ -42,6 +43,15 @@ describe("generate-blog-head-data title + ogImage", () => {
     ).toBe(
       "https://livingwitharthritis.org.uk/openverse/lwa-supporting-a-partner-with-arthritis-strategies.webp",
     );
+  });
+
+  it("does not cut a description inside a word", () => {
+    const source = "What arthritis blood tests show and don't: CRP, ESR and the rest of a longer monitoring note for adults.";
+    const clipped = clipText(source, 42);
+    expect(clipped.endsWith("…")).toBe(true);
+    expect(clipped).not.toMatch(/don…$/);
+    expect(clipped).not.toMatch(/\bdon…?$/);
+    expect(clipped.startsWith("What arthritis blood tests show")).toBe(true);
   });
 
   it("falls back to /og/landing-share.png only when no cover and no image_url", () => {

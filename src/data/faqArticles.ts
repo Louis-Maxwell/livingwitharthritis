@@ -84,10 +84,11 @@ export const faqArticles: FaqArticle[] = [
     id: 3,
     slug: 'arthritis-disability-benefits-uk',
     title: 'Arthritis and Disability Benefits in the UK',
-    question: 'Is arthritis a disability? UK PIP and claim guide',
-    seoTitle: 'Can You Claim Disability Benefits for Arthritis? (UK)',
+    h1: 'What benefits can you claim for arthritis?',
+    question: 'What benefits can you claim for arthritis?',
+    seoTitle: 'What Benefits Can You Claim for Arthritis? (UK)',
     metaDescription:
-      'Yes: arthritis can qualify for PIP, Attendance Allowance, DLA for children and Access to Work. Check who qualifies and how to apply step by step.',
+      'Arthritis may qualify you for PIP, Attendance Allowance, child DLA or Access to Work, depending on how it affects you. Who each is for and how to start.',
     lastReviewed: REVIEW_RECORDS.faqArticles['arthritis-disability-benefits-uk'],
     quickAnswer:
       'Arthritis is not automatically a disability. Under the Equality Act 2010 it can be, if a physical impairment has a substantial and long-term adverse effect on normal day-to-day activities. PIP is not awarded from the diagnosis alone. This is educational orientation, not legal advice.',
@@ -254,9 +255,9 @@ export const faqArticles: FaqArticle[] = [
     slug: 'is-arthritis-a-disability',
     title: 'Is Arthritis a Disability?',
     question: 'Is arthritis considered a disability?',
-    seoTitle: 'Is Arthritis a Disability? Rights, Benefits & Work (2026)',
+    seoTitle: 'Is Arthritis a Disability? UK Rights at Work',
     metaDescription:
-      'Is arthritis a disability? How UK law defines it, what substantial long-term impact means, and your rights at work and with benefits. Plain-English guide.',
+      'It can be, under the Equality Act, if it has a substantial, long-term effect on daily life. What that means for rights at work and reasonable adjustments.',
     quickAnswer:
       'Arthritis can be considered a disability when it substantially and over the long term affects normal day-to-day activities. The effect on everyday life matters, not simply the diagnosis. This page explains the legal definition, substantial impact, rights and reasonable adjustments, with links to employment and benefits questions.',
     sections: [
@@ -515,8 +516,11 @@ export const faqArticles: FaqArticle[] = [
     slug: 'arthritis-sleeping-positions',
     title: 'Best Sleeping Positions for Arthritis Pain',
     question: 'What are the best sleeping positions for arthritis pain?',
+    seoTitle: 'Best Sleeping Positions for Arthritis Pain',
+    metaDescription:
+      'Side-lying with a pillow between the knees, or lying on your back with a pillow under the knees, can take pressure off painful joints. Tips by joint.',
     quickAnswer:
-      'Side-lying with a pillow between the knees, or back-lying with a pillow under the knees, takes pressure off most painful joints and improves sleep quality.',
+      'Side lying with a pillow between the knees, or lying on your back with a pillow under the knees, can ease pressure on painful joints. What feels comfortable depends on which joints hurt.',
     sections: [
       { heading: 'Why Position Matters', content: "Joints held in awkward positions for hours overnight stiffen and inflame. Choosing a posture that keeps the spine neutral and unloads inflamed joints can reduce morning pain by 30-40% without any medication change. Small props — a rolled towel, an extra pillow — often make a bigger difference than a new mattress." },
       { heading: 'Side-Lying — The All-Rounder', content: "Lie on the less painful side with knees slightly bent and a firm pillow between them to keep hips, pelvis and lumbar spine in line. Hug a second pillow with your top arm to support a painful shoulder. This position suits most hip, knee and lower-back arthritis." },

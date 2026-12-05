@@ -439,8 +439,8 @@ export const COMPARISON_CONTENT: Record<string, ComparisonArticle> = {
 
   "/guides/mediterranean-diet-vs-anti-inflammatory-diet": {
     "path": "/guides/mediterranean-diet-vs-anti-inflammatory-diet",
-    "title": "Mediterranean vs Anti-Inflammatory Diet for Arthritis",
-    "metaDescription": "Compare Mediterranean and 'anti-inflammatory' diets for arthritis: NICE advice, uncertain symptom benefits, balanced meals and supplement safety.",
+    "title": "Mediterranean vs Anti-Inflammatory Diet: Compared",
+    "metaDescription": "No: a Mediterranean-style diet is a defined eating pattern; an anti-inflammatory diet has no single definition. How they overlap and what NICE says.",
     "intro": "Mediterranean-style eating and diets labelled 'anti-inflammatory' often include similar foods, but the labels do not prove that a diet will reduce arthritis pain. This guide explains the overlap, what NICE says about rheumatoid arthritis and osteoarthritis, and how to make balanced food choices without unnecessary restrictions or supplement promises.",
     "optionA": {
       "name": "Mediterranean diet",
