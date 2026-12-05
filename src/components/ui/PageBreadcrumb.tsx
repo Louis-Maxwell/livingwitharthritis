@@ -9,6 +9,7 @@ import {
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 import { Home } from "lucide-react";
+import { breadcrumbListItems } from "@/lib/technicalSeo.mjs";
 
 export interface BreadcrumbSegment {
   label: string;
@@ -40,12 +41,7 @@ const PageBreadcrumb = ({ segments, className = "" }: PageBreadcrumbProps) => {
     const jsonLd = {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      itemListElement: items.map((it, idx) => ({
-        "@type": "ListItem",
-        position: idx + 1,
-        name: it.name,
-        item: it.item,
-      })),
+      itemListElement: breadcrumbListItems(items),
     };
 
     const id = "breadcrumb-jsonld";

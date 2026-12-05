@@ -92,9 +92,12 @@ export function categoryKey(category) {
 export function clipText(text, max) {
   const value = String(text ?? '').replace(/\s+/g, ' ').trim();
   if (value.length <= max) return value;
+  // Always stop on a word. The old fallback kept a mid-word slice when the
+  // last space sat early (live snippets such as "show and don").
   const cut = value.slice(0, max - 1);
   const boundary = cut.lastIndexOf(' ');
-  return `${(boundary > max * 0.6 ? cut.slice(0, boundary) : cut).replace(/[\s,;:.-]+$/, '')}…`;
+  const base = boundary >= 1 ? cut.slice(0, boundary) : cut;
+  return `${base.replace(/[\s,;:.-]+$/, '')}…`;
 }
 
 /**

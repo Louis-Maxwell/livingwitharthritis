@@ -89,7 +89,10 @@ function StandardComparisonPage() {
     dateModified: revisionDate,
   };
 
-  const fullTitle = enforceTitle(`${title} — Compared`, { route: path });
+  const fullTitle = enforceTitle(
+    /\bcompared\b/i.test(title) ? title : `${title} — Compared`,
+    { route: path },
+  );
   const safeDesc = enforceDescription(metaDescription, path);
   const aeoQuestion = article?.question ?? (path === "/guides/dmards-vs-biologics"
     ? "How do DMARDs and biologics differ for rheumatoid arthritis?"
