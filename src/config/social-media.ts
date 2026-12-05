@@ -60,7 +60,7 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
     platform: 'facebook',
     url: FACEBOOK_PAGE_URL,
     label: 'Facebook',
-    displayName: 'Facebook',
+    displayName: 'Facebook Page',
     icon: 'Facebook',
     color: 'hover:text-blue-600',
     description: 'Connect with us on Facebook',
