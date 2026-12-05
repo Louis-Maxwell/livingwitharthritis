@@ -2830,13 +2830,13 @@ Reference: British Dietetic Association: Osteoarthritis and diet — https://www
 Reference: British Nutrition Foundation: Arthritis and nutrition — https://www.nutrition.org.uk/health-conditions/arthritis-and-nutrition/
 Reference: British Heart Foundation: Anti-inflammatory diet — https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/anti-inflammatory-diet
 
-## Smoothie Recipes for Arthritis: Ingredients and Safety
+## Anti-Inflammatory Smoothie Recipes for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-smoothie-recipes
 Last updated: 2026-11-25
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source check: 25 November 2026; awaiting a separate clinical review. The revised article has not yet had a fresh clinical review; earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
-Q: Smoothie Recipes for Arthritis: Ingredients and Safety
+Q: Anti-Inflammatory Smoothie Recipes for Arthritis
 A: These smoothie recipes are food ideas, not treatments for arthritis or a promise of less joint pain. Keep taking prescribed medicines and follow your care plan. NHS advice is to limit fruit or vegetable juice and smoothies to a combined total of 150ml a day, with meals.
 > [!NOTE]
 > These recipes are food ideas, not treatments for arthritis or replacements for prescribed care.
@@ -6165,13 +6165,13 @@ Reference: Vomiting blood always needs medical help — https://www.nhs.uk/condi
 Reference: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: NHS septic arthritis advice — https://www.nhs.uk/conditions/septic-arthritis/
 
-## Ginger vs Turmeric for Arthritis: Evidence and Safety
+## Ginger vs Turmeric for Arthritis: What Evidence Shows
 URL: https://livingwitharthritis.org.uk/blog/ginger-vs-turmeric-for-arthritis
 Last updated: 2026-11-17
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was revised on 17 November 2026 to correct evidence and safety wording. It has not yet had a fresh clinical review and is awaiting a separate clinical review; earlier review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
-Q: Ginger vs Turmeric for Arthritis: Evidence and Safety
+Q: Ginger vs Turmeric for Arthritis: What Evidence Shows
 A: Neither ginger nor turmeric is a proven replacement for arthritis treatment. Some studies suggest symptom benefits, but study quality and supplement formulations vary. Research does not establish a reliable winner for you. Ask a pharmacist or your treating clinician before taking supplements, especially alongside prescribed medicines.
 > [!NOTE]
 > Neither ginger nor turmeric is a proven replacement for arthritis treatment.
