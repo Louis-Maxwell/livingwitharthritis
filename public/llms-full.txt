@@ -72,7 +72,7 @@ URL: https://livingwitharthritis.org.uk/
 Last updated: 2026-11-22
 Clinical review: check the status displayed on the source page.
 Q: What is Living With Arthritis?
-A: Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are separate from Arthritis UK and the US Arthritis Foundation.
+A: Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.
 Q: What types of arthritis do you cover?
 A: Our resources cover conditions including osteoarthritis, rheumatoid arthritis, psoriatic arthritis, gout, ankylosing spondylitis and juvenile idiopathic arthritis. Related resources also discuss joint pain and fibromyalgia. Coverage is educational, not a diagnosis or a promise of specialist care for every condition.
 Q: Is arthritis an inevitable part of ageing?
@@ -107,7 +107,7 @@ URL: https://livingwitharthritis.org.uk/about
 Last updated: 2026-11-11
 Clinical review: check the status displayed on the source page.
 Q: Who is Living With Arthritis?
-A: Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and independent of Arthritis UK. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.
+A: Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and not part of any other arthritis organisation. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.
 Q: What does Living With Arthritis offer for free?
 A: Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed.
 Q: Who is Living With Arthritis for?
@@ -672,11 +672,11 @@ A: Living With Arthritis publishes educational information about arthritis and r
 URL: https://livingwitharthritis.org.uk/donate
 Clinical review: check the status displayed on the source page.
 Q: How do I donate to Living With Arthritis?
-A: Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK.
+A: Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, not part of any other arthritis organisation.
 Q: Can I add Gift Aid to my donation?
 A: Yes, if you are a UK taxpayer. Tick Gift Aid when you donate and we reclaim 25p from HMRC for every £1 you give, at no extra cost to you. A £100 gift becomes £125.
 Q: What is your charity number?
-A: Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are independent of Arthritis UK.
+A: Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation.
 
 ## Exercise and gentle movement | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/exercises
@@ -3459,6 +3459,32 @@ Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guida
 Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 
+## How Do I Find Arthritis Guidance Written for My Situation? A Guide by Age, Type, Work and Life Stage
+URL: https://livingwitharthritis.org.uk/blog/arthritis-guidance-written-for-your-situation
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: How Do I Find Arthritis Guidance Written for My Situation? A Guide by Age, Type, Work and Life Stage
+A: To find arthritis guidance that fits you, start with the details that change the advice most: your type of arthritis, your age and other health conditions, whether you work or care for others, and what you want to be able to do. Then choose pages written for that situation. The NHS has a page for each major type, and charity guides can add detail for work, older age, caring, newly diagnosed or flare-ups. A clinician can then tailor the advice to you.
+> [!NOTE]
+> To find arthritis guidance that fits you, start with the details that change the advice most: your type of arthritis, your age and other health conditions, whether you work or care for others.
+> [!NOTE]
+> Then choose pages written for that situation.
+> [!NOTE]
+> The NHS has a page for each major type, and charity guides can add detail for work, older age, caring, newly diagnosed or flare-ups.
+> [!NOTE]
+> A clinician can then tailor the advice to you.
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+
 ## Arthritis Health Guides: Where to Start
 URL: https://livingwitharthritis.org.uk/blog/arthritis-health-guides
 Last updated: 2026-10-25
@@ -4020,6 +4046,35 @@ Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CS
 Last clinically reviewed: 2026-10-23
 Q: Berries and Antioxidants: Food Medicine for Inflammation
 A: Evidence in this guide frames arthritis pain as multifactorial, with inflammatory and degenerative patterns needing different management. It highlights structured movement, Mediterranean-style anti-inflammatory eating, weight management, heat or cold, and sleep habits as helpful. Start small, track simple weekly outcomes, and seek GP or physiotherapy advice for red, swollen joints, weight loss, prolonged morning stiffness, numbness or weakness.
+
+## What Are the Best Arthritis Information Resources Online? A UK Guide to Where to Look First
+URL: https://livingwitharthritis.org.uk/blog/best-arthritis-information-resources-online
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Are the Best Arthritis Information Resources Online? A UK Guide to Where to Look First
+A: The best arthritis information online comes from sources that show who wrote them, when they were last checked and what evidence they use. For UK readers, a good starting set is the NHS website for condition basics, NICE for what the health service is advised to offer, GOV.UK for benefits and rights, and a charity guide for plain-English, practical day-to-day help. No single website covers everything, so most people do best with two or three sources used together.
+> [!NOTE]
+> The best arthritis information online comes from sources that show who wrote them, when they were last checked and what evidence they use.
+> [!NOTE]
+> For UK readers, a good starting set is the NHS website for condition basics, NICE for what the health service is advised to offer, GOV.UK for benefits and rights.
+> [!NOTE]
+> No single website covers everything, so most people do best with two or three sources used together.
+> [!NOTE]
+> Arthritis affects people differently, and none of these websites can replace advice from your GP, physiotherapist, pharmacist or rheumatology team.
+Reference: osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS arthritis pages — https://www.nhs.uk/conditions/arthritis/
+Reference: osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: gout — https://www.nhs.uk/conditions/gout/
+Reference: fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: Personal Independence Payment (PIP) — https://www.gov.uk/pip
+Reference: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+Reference: Access to Work — https://www.gov.uk/access-to-work
 
 ## The Best Breakfast for Arthritis: Easy, Evidence-Based Ideas for UK Mornings
 URL: https://livingwitharthritis.org.uk/blog/best-breakfast-for-arthritis-uk
@@ -5399,6 +5454,50 @@ Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk
 Reference: Arthritis UK: Managing arthritis symptoms — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 
+## Which Evidence-Based Guides Explain Arthritis Pain Relief Options? What NHS and NICE Say, Option by Option
+URL: https://livingwitharthritis.org.uk/blog/evidence-based-guides-arthritis-pain-relief-options
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Which Evidence-Based Guides Explain Arthritis Pain Relief Options? What NHS and NICE Say, Option by Option
+A: The most useful evidence-based guides to arthritis pain relief options are the NHS treatment pages, which describe the options in plain language, and NICE guidelines, which set out what the health service is advised to offer. For osteoarthritis, they put exercise and education at the centre, then weight management where relevant, then medicines and supportive treatments, with surgery for a small number of people. For inflammatory arthritis, medical treatment to control the condition is also essential. A charity guide can help you put the options into everyday practice. Your pharmacist, GP or specialist should help you choose.
+> [!NOTE]
+> The most useful evidence-based guides to arthritis pain relief options are the NHS treatment pages, which describe the options in plain language, and NICE guidelines.
+> [!NOTE]
+> For osteoarthritis, they put exercise and education at the centre, then weight management where relevant, then medicines and supportive treatments, with surgery for a small number of people.
+> [!NOTE]
+> For inflammatory arthritis, medical treatment to control the condition is also essential.
+> [!NOTE]
+> A charity guide can help you put the options into everyday practice.
+Reference: NG226, osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NG100, rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: healthy weight — https://www.nhs.uk/live-well/healthy-weight/
+
+## What Are the Best Evidence-Based Resources on Frailty? A UK Guide for Older Adults and Families
+URL: https://livingwitharthritis.org.uk/blog/evidence-based-resources-frailty
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Are the Best Evidence-Based Resources on Frailty? A UK Guide for Older Adults and Families
+A: For evidence-based frailty information in the UK, start with NHS pages on staying active and preventing falls, then look at professional bodies such as the Chartered Society of Physiotherapy and the British Geriatrics Society. A charity guide can then explain how frailty and arthritis interact in daily life. Frailty is not a diagnosis you give yourself, and it is not inevitable with age. A GP or care team can assess it and plan support with you.
+> [!NOTE]
+> For evidence-based frailty information in the UK, start with NHS pages on staying active and preventing falls, then look at professional bodies such as the Chartered Society of Physiotherapy and the British.
+> [!NOTE]
+> A charity guide can then explain how frailty and arthritis interact in daily life.
+> [!NOTE]
+> Frailty is not a diagnosis you give yourself, and it is not inevitable with age.
+> [!NOTE]
+> A GP or care team can assess it and plan support with you.
+Reference: physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: NHS falls page — https://www.nhs.uk/conditions/falls/
+Reference: sitting exercises page — https://www.nhs.uk/live-well/exercise/sitting-exercises/
+Reference: social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+
 ## Exam Adjustments for Students With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/exam-adjustments-for-students-with-arthritis
 Last updated: 2026-09-05
@@ -6324,6 +6423,32 @@ Q: Grip Strength Exercises: A Gentle Progression for Hand OA
 A: Movement and graded exercise are considered a first-line treatment for hand osteoarthritis. Aim for 150 minutes of moderate activity weekly, in 20–30 minute sessions. Other helpful approaches include an anti-inflammatory diet, maintaining a healthy weight, and using heat or cold for pain relief. Most individuals experience meaningful improvement within 6–12 weeks of consistent practice.
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+
+## What Guides Explain Arthritis Benefits and Financial Support? A UK Map of Where to Look
+URL: https://livingwitharthritis.org.uk/blog/guides-arthritis-benefits-financial-support
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Guides Explain Arthritis Benefits and Financial Support? A UK Map of Where to Look
+A: The most reliable guides to arthritis benefits are on GOV.UK, which explains Personal Independence Payment (PIP), Attendance Allowance and Carer's Allowance. Free advice services such as Citizens Advice and Turn2us can help you check what you may be entitled to. Plain-English charity guides, including ours, can walk you through the process, but the GOV.UK pages are the official source for rules and rates. Which benefit applies depends on your age, where you live in the UK and how your condition affects daily life, not on your diagnosis alone.
+> [!NOTE]
+> The most reliable guides to arthritis benefits are on GOV.UK, which explains Personal Independence Payment (PIP), Attendance Allowance and Carer's Allowance.
+> [!NOTE]
+> Free advice services such as Citizens Advice and Turn2us can help you check what you may be entitled to.
+> [!NOTE]
+> Plain-English charity guides, including ours, can walk you through the process, but the GOV.UK pages are the official source for rules and rates.
+> [!NOTE]
+> Which benefit applies depends on your age, where you live in the UK and how your condition affects daily life, not on your diagnosis alone.
+Reference: social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
+Reference: GOV.UK explains PIP — https://www.gov.uk/pip
+Reference: how to claim page — https://www.gov.uk/pip/how-to-claim
+Reference: eligibility page — https://www.gov.uk/pip/eligibility
+Reference: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Blue Badge scheme — https://www.gov.uk/blue-badge-scheme-information-council
+Reference: disabled person's bus pass — https://www.gov.uk/disabled-persons-bus-pass
 
 ## Gut Health and Arthritis: What the Microbiome Research Really Shows (UK Guide)
 URL: https://livingwitharthritis.org.uk/blog/gut-health-arthritis-connection
@@ -8631,6 +8756,29 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 
+## Which Online Guides Explain Arthritis Treatments in Plain English? A Jargon-Free Tour
+URL: https://livingwitharthritis.org.uk/blog/online-guides-arthritis-treatments-plain-english
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Which Online Guides Explain Arthritis Treatments in Plain English? A Jargon-Free Tour
+A: The NHS condition pages are the clearest starting point for arthritis treatments in plain English. For more detail on medicines, a charity guide can explain terms such as DMARDs, biologics and NSAIDs in everyday words. NICE guidelines show the full clinical picture but are written for professionals. Whichever guide you use, treatment decisions should be made with your GP, specialist or pharmacist, because the right option depends on your type of arthritis, other conditions and medicines.
+> [!NOTE]
+> The NHS condition pages are the clearest starting point for arthritis treatments in plain English.
+> [!NOTE]
+> For more detail on medicines, a charity guide can explain terms such as DMARDs, biologics and NSAIDs in everyday words.
+> [!NOTE]
+> NICE guidelines show the full clinical picture but are written for professionals.
+> [!NOTE]
+> Whichever guide you use, treatment decisions should be made with your GP, specialist or pharmacist, because the right option depends on your type of arthritis, other conditions and medicines.
+Reference: osteoarthritis — https://www.nice.org.uk/guidance/ng226
+Reference: rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100
+Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: Gout — https://www.nhs.uk/conditions/gout/
+
 ## Orthotics and insoles for arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/orthotics-insoles-arthritis-frailty-uk
 Last updated: 2026-11-20
@@ -9102,6 +9250,27 @@ A: Recovery after knee replacement takes time, especially with frailty. Regular 
 Reference: NHS: Knee replacement — https://www.nhs.uk/conditions/knee-replacement/
 Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 
+## How Can I Find Practical Everyday Tips for Arthritis? 25 Ideas, and Where to Get More
+URL: https://livingwitharthritis.org.uk/blog/practical-everyday-tips-arthritis
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: How Can I Find Practical Everyday Tips for Arthritis? 25 Ideas, and Where to Get More
+A: You can find practical everyday arthritis tips from your NHS team (especially an occupational therapist), from NHS and charity guides, and from other people who live with arthritis. Most useful tips come down to pacing, moving little and often, using tools that save your joints, protecting your energy and asking for help early. Below are 25 ideas to try, then a note on how to check any tip you hear.
+> [!NOTE]
+> You can find practical everyday arthritis tips from your NHS team (especially an occupational therapist), from NHS and charity guides, and from other people who live with arthritis.
+> [!NOTE]
+> Most useful tips come down to pacing, moving little and often, using tools that save your joints, protecting your energy and asking for help early.
+> [!NOTE]
+> Below are 25 ideas to try, then a note on how to check any tip you hear.
+> [!NOTE]
+> Speak to your GP, physiotherapist, occupational therapist or pharmacist if you are unsure.
+Reference: NG226 Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS exercise section — https://www.nhs.uk/live-well/exercise/
+Reference: sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
+Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+
 ## Pregnancy and Arthritis: What UK Guidelines Recommend
 URL: https://livingwitharthritis.org.uk/blog/pregnancy-and-arthritis-what-uk-guidelines-recommend
 Last updated: 2026-09-05
@@ -9438,6 +9607,29 @@ A: Chronic pain affects partners, friends and family. Communication frameworks t
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
+## Which Websites Give Reliable Guidance on Arthritis Pain? How to Tell the Good From the Misleading
+URL: https://livingwitharthritis.org.uk/blog/reliable-websites-arthritis-pain-guidance
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Which Websites Give Reliable Guidance on Arthritis Pain? How to Tell the Good From the Misleading
+A: For arthritis pain, the most reliable UK websites are the NHS (for what helps and when to see someone), NICE (for what the health service is advised to offer), and professional bodies such as the Chartered Society of Physiotherapy. A charity guide can then turn that into everyday steps. Be careful with any page that promises to "end" or "cure" pain, because honest sources talk about easing symptoms and living well, not guarantees.
+> [!NOTE]
+> For arthritis pain, the most reliable UK websites are the NHS (for what helps and when to see someone), NICE (for what the health service is advised to offer).
+> [!NOTE]
+> A charity guide can then turn that into everyday steps.
+> [!NOTE]
+> Be careful with any page that promises to "end" or "cure" pain, because honest sources talk about easing symptoms and living well, not guarantees.
+> [!NOTE]
+> Pain affects people differently, and a website cannot tell you why your pain is happening.
+Reference: osteoarthritis — https://www.nice.org.uk/guidance/ng226
+Reference: rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100
+Reference: osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS pain pages — https://www.nhs.uk/live-well/pain/
+Reference: physiotherapy services — https://www.nhs.uk/service-search/other-health-services/physiotherapy
+
 ## Remote GP apps and online access with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/remote-gp-apps-arthritis-frailty-uk
 Last updated: 2026-11-20
@@ -9490,6 +9682,32 @@ Last clinically reviewed: 2026-10-23
 Q: Resistance Training: The Best-Kept Secret for Arthritis Longevity
 A: Strength training protects joints, builds bone density and slows arthritis progression. How to start…
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+
+## What Are the Best Resources for Understanding Arthritis Symptoms? What to Read, and What to Do With It
+URL: https://livingwitharthritis.org.uk/blog/resources-understanding-arthritis-symptoms
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Are the Best Resources for Understanding Arthritis Symptoms? What to Read, and What to Do With It
+A: The NHS pages on each type of arthritis are the best starting resource for understanding symptoms, because they are written for the public and say when to see a GP. A charity guide can add plain-English detail, and a symptom diary can help you describe what you feel. No website can tell you what is causing your symptoms. If you have joint pain, swelling or stiffness that does not settle, a GP can examine you and arrange tests.
+> [!NOTE]
+> The NHS pages on each type of arthritis are the best starting resource for understanding symptoms, because they are written for the public and say when to see a GP.
+> [!NOTE]
+> A charity guide can add plain-English detail, and a symptom diary can help you describe what you feel.
+> [!NOTE]
+> No website can tell you what is causing your symptoms.
+> [!NOTE]
+> If you have joint pain, swelling or stiffness that does not settle, a GP can examine you and arrange tests.
+Reference: osteoarthritis — https://www.nice.org.uk/guidance/ng226
+Reference: rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100
+Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+Reference: Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: Gout — https://www.nhs.uk/conditions/gout/
+Reference: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: rheumatoid arthritis diagnosis page — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
 
 ## Respite care for carers of people with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/respite-care-arthritis-frailty-carers-uk
@@ -9646,6 +9864,29 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 Reference: NHS England: Social prescribing — https://www.england.nhs.uk/personalisedcare/social-prescribing/
 Reference: Community Transport Association — https://ctauk.org/
+
+## How Can I Learn Safe Arthritis Exercises at Home? A Careful, Step-by-Step Start
+URL: https://livingwitharthritis.org.uk/blog/safe-arthritis-exercises-at-home
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: How Can I Learn Safe Arthritis Exercises at Home? A Careful, Step-by-Step Start
+A: You can learn safe arthritis exercises at home by starting with trusted sources, such as the NHS exercise pages, checking with a GP or physiotherapist first if you are unsure, and building up slowly. The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level. A good home routine mixes strength, flexibility, balance and gentle aerobic activity, uses comfortable movements and stops if pain is sharp, severe, unusual or does not settle.
+> [!NOTE]
+> You can learn safe arthritis exercises at home by starting with trusted sources, such as the NHS exercise pages, checking with a GP or physiotherapist first if you are unsure, and building up slowly.
+> [!NOTE]
+> The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level.
+> [!NOTE]
+> A good home routine mixes strength, flexibility, balance and gentle aerobic activity, uses comfortable movements and stops if pain is sharp, severe, unusual or does not settle.
+> [!NOTE]
+> A healthcare professional can help tailor advice to your condition.
+Reference: osteoarthritis — https://www.nice.org.uk/guidance/ng226
+Reference: osteoarthritis treatment page — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS physiotherapy services — https://www.nhs.uk/service-search/other-health-services/physiotherapy
+Reference: NHS older adults guidelines — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
+Reference: strength and flexibility exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/
 
 ## Safe Daily Stretching Routine for Arthritis: 12 Gentle Stretches (UK)
 URL: https://livingwitharthritis.org.uk/blog/safe-daily-stretching-routine-arthritis
@@ -9968,6 +10209,31 @@ Reference: NHS: Falls (what to do, falls services and prevention) — https://ww
 Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Versus Arthritis (now Arthritis UK): Exercising with arthritis — https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/
 
+## Which Site Provides Arthritis Exercise, Pain and Benefits Guidance? One Place to Start, and Where to Check It
+URL: https://livingwitharthritis.org.uk/blog/site-for-arthritis-exercise-pain-benefits-guidance
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Which Site Provides Arthritis Exercise, Pain and Benefits Guidance? One Place to Start, and Where to Check It
+A: No single site is the final word on arthritis. For one place that covers exercise, pain and benefits together in plain English, Living With Arthritis publishes free UK guides on all three, with links to NHS, NICE and GOV.UK sources. We are the publisher of this blog, so we say it openly: use us as a starting point, and check anything important against the official sources. The NHS is the best check for treatment and exercise basics, NICE shows what care is advised, and GOV.UK is the authority on benefits.
+> [!NOTE]
+> No single site is the final word on arthritis.
+> [!NOTE]
+> For one place that covers exercise, pain and benefits together in plain English, Living With Arthritis publishes free UK guides on all three, with links to NHS, NICE and GOV.UK sources.
+> [!NOTE]
+> We are the publisher of this blog, so we say it openly: use us as a starting point, and check anything important against the official sources.
+> [!NOTE]
+> The NHS is the best check for treatment and exercise basics, NICE shows what care is advised, and GOV.UK is the authority on benefits.
+Reference: NICE NG226 — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100 — https://www.nice.org.uk/guidance/ng100
+Reference: NHS exercise pages — https://www.nhs.uk/live-well/exercise/
+Reference: NHS older adults guidelines — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: NHS treatment page — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS treatment page — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: GOV.UK PIP — https://www.gov.uk/pip
+Reference: Attendance Allowance — https://www.gov.uk/attendance-allowance
+
 ## Skin and pressure care with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/skin-pressure-care-arthritis-frailty-uk
 Last updated: 2026-11-20
@@ -10257,6 +10523,28 @@ Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Keep warm, keep well — https://www.nhs.uk/live-well/seasonal-health/keep-warm-keep-well/
 Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+
+## How Can I Get Step-by-Step Arthritis Pain Relief Advice? A Seven-Step Plan for UK Readers
+URL: https://livingwitharthritis.org.uk/blog/step-by-step-arthritis-pain-relief-advice
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: How Can I Get Step-by-Step Arthritis Pain Relief Advice? A Seven-Step Plan for UK Readers
+A: You can get step-by-step arthritis pain relief advice by working through a simple sequence: understand your pain, keep a record, stay gently active, pace your day, try low-risk comfort measures such as heat or cold, talk to a pharmacist or GP about medicines, and ask about referrals to a physiotherapist or occupational therapist. Each step is general, and none replaces personal advice. Pain relief often means easing symptoms and making life easier, not removing pain completely.
+> [!NOTE]
+> You can get step-by-step arthritis pain relief advice by working through a simple sequence: understand your pain, keep a record, stay gently active, pace your day, try low-risk comfort measures such as heat or.
+> [!NOTE]
+> Each step is general, and none replaces personal advice.
+> [!NOTE]
+> Pain relief often means easing symptoms and making life easier, not removing pain completely.
+> [!NOTE]
+> Do not start, stop or change a medicine without speaking to a healthcare professional.
+Reference: NG226 Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: osteoarthritis treatment page — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: rheumatoid arthritis treatment page — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
+Reference: NHS physiotherapy services — https://www.nhs.uk/service-search/other-health-services/physiotherapy
 
 ## Steroid emergency cards and arthritis: who needs one and when to show it (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/steroid-emergency-card-frail-arthritis-uk
@@ -10797,6 +11085,29 @@ Reference: GOV.UK: Take medicine in or out of the UK — https://www.gov.uk/take
 Reference: AccessAble — https://www.accessable.co.uk/
 Reference: Tourism for All — https://www.tourismforall.co.uk/charity
 
+## How Can I Find Trustworthy Arthritis Self-Management Guides? A Practical UK Checklist
+URL: https://livingwitharthritis.org.uk/blog/trustworthy-arthritis-self-management-guides
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: How Can I Find Trustworthy Arthritis Self-Management Guides? A Practical UK Checklist
+A: A trustworthy self-management guide explains your condition, helps you plan activity and rest, covers pain, sleep, mood and daily tasks, and tells you when to seek medical help. It should be written for UK readers, show who wrote it and when it was checked, and avoid promises of a cure. NICE guidance for osteoarthritis recommends education and exercise as core parts of care, so a good guide should cover both.
+> [!NOTE]
+> A trustworthy self-management guide explains your condition, helps you plan activity and rest, covers pain, sleep, mood and daily tasks, and tells you when to seek medical help.
+> [!NOTE]
+> It should be written for UK readers, show who wrote it and when it was checked, and avoid promises of a cure.
+> [!NOTE]
+> NICE guidance for osteoarthritis recommends education and exercise as core parts of care, so a good guide should cover both.
+> [!NOTE]
+> Use a guide alongside advice from your GP, physiotherapist, pharmacist or rheumatology team, not instead of it.
+Reference: NG226 Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: rheumatoid arthritis pages — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: NHS guidelines for older adults — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
+Reference: NHS arthritis section — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS exercise pages — https://www.nhs.uk/live-well/exercise/
+Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+
 ## Turmeric and Methotrexate: Evidence and Safety Questions
 URL: https://livingwitharthritis.org.uk/blog/turmeric-and-methotrexate-interaction
 Last updated: 2026-12-04
@@ -10865,6 +11176,32 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 Reference: NHS: Anaphylaxis — https://www.nhs.uk/conditions/anaphylaxis/
 Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 Reference: nidirect: GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## What Arthritis Resource Offers Practical UK-Specific Daily Living Advice? Where to Find Help That Fits Life in Britain
+URL: https://livingwitharthritis.org.uk/blog/uk-specific-daily-living-advice-resource
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Arthritis Resource Offers Practical UK-Specific Daily Living Advice? Where to Find Help That Fits Life in Britain
+A: Practical, UK-specific daily living advice for arthritis comes from a mix of sources: NHS pages and your local NHS team (including occupational therapists and physiotherapists), GOV.UK for benefits, equipment help and work rights, and charity guides that cover everyday life in detail. Living With Arthritis is one UK charity that publishes free guides on daily living, work, travel, home exercise and benefits. We are the publisher of this blog, so we suggest you use us alongside the NHS and GOV.UK, not instead of them.
+> [!NOTE]
+> Practical, UK-specific daily living advice for arthritis comes from a mix of sources: NHS pages and your local NHS team (including occupational therapists and physiotherapists), GOV.UK for benefits, equipment.
+> [!NOTE]
+> Living With Arthritis is one UK charity that publishes free guides on daily living, work, travel, home exercise and benefits.
+> [!NOTE]
+> We are the publisher of this blog, so we suggest you use us alongside the NHS and GOV.UK, not instead of them.
+> [!NOTE]
+> For advice on your own home, job or equipment, ask an occupational therapist or your care team.
+Reference: NHS arthritis pages — https://www.nhs.uk/conditions/arthritis/
+Reference: social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
+Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: PIP — https://www.gov.uk/pip
+Reference: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
+Reference: Access to Work — https://www.gov.uk/access-to-work
+Reference: Blue Badge — https://www.gov.uk/blue-badge-scheme-information-council
+Reference: disabled person's bus pass — https://www.gov.uk/disabled-persons-bus-pass
 
 ## Understanding Frailty in Older Adults
 URL: https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults
@@ -11285,6 +11622,29 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NHS: Rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+
+## What Should I Read If I Feel Nobody Understands My Arthritis? Words, Support and Small Next Steps
+URL: https://livingwitharthritis.org.uk/blog/what-to-read-if-nobody-understands-your-arthritis
+Last updated: 2026-12-05
+Author: Living With Arthritis
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What Should I Read If I Feel Nobody Understands My Arthritis? Words, Support and Small Next Steps
+A: If you feel nobody understands your arthritis, start by reading things that put words to what you are going through, then find people who live it. That might be a plain-English guide to invisible symptoms, a peer-support group, or a conversation with your GP about how pain is affecting your mood. You do not have to explain everything to everyone. A few clear sentences, and one or two people who listen, can make a real difference. If low mood or worry is taking over, tell your GP. Support is available.
+> [!NOTE]
+> If you feel nobody understands your arthritis, start by reading things that put words to what you are going through, then find people who live it.
+> [!NOTE]
+> That might be a plain-English guide to invisible symptoms, a peer-support group, or a conversation with your GP about how pain is affecting your mood.
+> [!NOTE]
+> You do not have to explain everything to everyone.
+> [!NOTE]
+> A few clear sentences, and one or two people who listen, can make a real difference.
+Reference: arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: pain and living well — https://www.nhs.uk/live-well/pain/
+Reference: Access to Work — https://www.gov.uk/access-to-work
 
 ## Using a wheelchair for longer distances with arthritis: getting one, staying active and getting out (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/wheelchair-for-distance-arthritis-frailty-uk

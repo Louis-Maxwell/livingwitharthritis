@@ -145,9 +145,9 @@
   },
   "/daily-tips/overview": {
     "title": "Daily Living Tips | Living With Arthritis",
-    "description": "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.",
+    "description": "Browse the published daily-living tips from Living With Arthritis.",
     "question": "Daily Living Tips",
-    "bodyHtml": "<p>Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home.</p>",
+    "bodyHtml": "<p>Browse the published daily-living tips from Living With Arthritis.</p>",
     "breadcrumb": "Daily Living Tips",
     "relatedLinks": [
       {
@@ -1041,6 +1041,874 @@
       }
     ]
   },
+  "/faq/what-causes-arthritis": {
+    "title": "What causes arthritis? | Living With Arthritis",
+    "description": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down.",
+    "question": "What causes arthritis?",
+    "answer": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down.",
+    "breadcrumb": "What Causes Arthritis?",
+    "bodyHtml": "<h2>It depends on the type</h2><p>The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down. Things thought to raise your risk include a joint injury that did not get enough time to heal, damage from another condition such as gout or rheumatoid arthritis, getting older, a family history, being obese, and being a woman.</p><h2>Rheumatoid and psoriatic arthritis</h2><p>For rheumatoid arthritis, the cause is the immune system attacking the lining of the joints. It is not clear what triggers this. The NHS says it is more common in women than men, that some evidence suggests smoking raises the risk, and that it can run in families, although genes seem to play only a small role. Psoriatic arthritis, like psoriasis, is caused by the immune system attacking healthy tissue, and it is not clear why only some people with psoriasis develop it. For ankylosing spondylitis the cause is not known, although there is thought to be a link with a gene variant called HLA-B27.</p><h2>Gout</h2><p>Gout is caused by too much uric acid in the blood. You may be more likely to get it if you are overweight, drink alcohol, take certain medicines such as water tablets or some blood pressure medicines, or have conditions such as high blood pressure, kidney problems or diabetes. An attack can be triggered by illness with a high temperature, heavy drinking or a very large meal, dehydration, a joint injury, or certain medicines.</p><h2>Everyday wear and repair</h2><p>The NHS notes that in normal life your joints are exposed to a constant low level of damage, which your body usually repairs without you noticing any symptoms. Osteoarthritis develops when that process breaks down, which is why joint injuries and other joint conditions raise the risk.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What causes arthritis?",
+        "a": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis causes",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      },
+      {
+        "name": "NHS: ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/is-there-a-cure-for-arthritis": {
+    "title": "Is there a cure for arthritis? | Living With Arthritis",
+    "description": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them.",
+    "question": "Is there a cure for arthritis?",
+    "answer": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them.",
+    "breadcrumb": "Is There a Cure for Arthritis?",
+    "bodyHtml": "<h2>The short answer</h2><p>There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them. For some conditions, such as rheumatoid arthritis, early and appropriate treatment can mean long periods between flares.</p><h2>Living with a long-term condition</h2><p>Arthritis is also a long-term condition for most people, so the focus is on living well with it day to day. The rest of this page follows that order: the main types, causes, symptoms, how it is diagnosed, treatments, and then the everyday side of exercise, food, pain, flares, mood, work, money and support.</p><h2>What treatment aims to do</h2><p>There is no cure for arthritis, but treatment can reduce symptoms, protect joints and help you stay as active as you want to be. What is right for you depends on the type of arthritis, how it affects you, and your other health conditions. Treatment is usually a combination of self-management, medicines, support from therapists, and, for a small number of people, surgery. The NHS describes the main parts of arthritis treatment as physiotherapy to improve strength and mobility, occupational therapy to help with everyday tasks, medicines for pain, swelling, inflammation or immune system activity, equipment such as walking aids, and surgery if symptoms are severe and other treatments have not helped.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Is there a cure for arthritis?",
+        "a": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/how-is-arthritis-diagnosed": {
+    "title": "How is arthritis diagnosed? | Living With Arthritis",
+    "description": "A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect.",
+    "question": "How is arthritis diagnosed?",
+    "answer": "A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect.",
+    "breadcrumb": "How Is Arthritis Diagnosed?",
+    "bodyHtml": "<h2>What happens at the first assessment</h2><p>A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect. They can include blood tests, an X-ray or ultrasound scan, and sometimes a sample of fluid taken from a joint with a thin needle, which helps to confirm gout.</p><h2>Osteoarthritis</h2><p>For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else. Those features include a recent injury, long-lasting morning stiffness, rapid worsening or deformity, a hot swollen joint, or concerns about infection or cancer.</p><h2>Rheumatoid arthritis</h2><p>Rheumatoid arthritis can be harder to pin down because many conditions cause joint stiffness and inflammation, and no single blood test proves or rules it out. NICE says adults with suspected persistent joint swelling of unknown cause should be referred for a specialist opinion, and urgently if the small joints of the hands or feet are affected, more than one joint is affected, or there has been a delay of three months or more between symptoms starting and seeking advice. Blood tests can include rheumatoid factor and anti-CCP antibodies, along with inflammation markers, and X-rays of the hands and feet may be used. Do not be put off by a normal blood result. NICE says referral should not wait for tests.</p><h2>Gout</h2><p>For gout, a GP may measure uric acid in the blood and, if the diagnosis is unclear, refer you to a rheumatologist, who may test joint fluid. For psoriatic arthritis and axial spondyloarthritis, NICE says no single sign, symptom or test should rule these out on its own, and a normal inflammation blood test or a negative HLA-B27 test does not exclude axial spondyloarthritis.</p><h2>Self-referral to MSK services</h2><p>In many areas you can refer yourself to NHS community musculoskeletal (MSK) services for physiotherapy and similar help without seeing a GP first. Check what your local area offers.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "How is arthritis diagnosed?",
+        "a": "A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-medicines-are-used-for-arthritis": {
+    "title": "What medicines are used for arthritis? | Living With Arthritis",
+    "description": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you.",
+    "question": "What medicines are used for arthritis?",
+    "answer": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you.",
+    "breadcrumb": "What Medicines Are Used for Arthritis?",
+    "bodyHtml": "<h2>Two broad groups</h2><p>Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you. Always read the leaflet, and ask before starting any new medicine, including ones you can buy.</p><h2>Rheumatoid arthritis</h2><p>For rheumatoid arthritis, treatment usually includes disease-modifying anti-rheumatic drugs, known as DMARDs. Methotrexate is usually the first medicine given, often with another DMARD and a short course of steroids to ease pain while the DMARD takes effect. They can take a few months to work, so keep taking them even if you do not notice a difference at first, and attend your regular blood tests. If DMARDs alone are not enough, biological medicines, given by injection, or JAK inhibitors may be used. NICE also says short-term steroids can be used to manage flares.</p><h2>Gout and psoriatic arthritis</h2><p>For gout, NICE says a flare can be treated with an NSAID, colchicine or a short course of steroid tablets, chosen to suit your health and preferences. To prevent attacks, urate-lowering medicine such as allopurinol or febuxostat may be offered, usually starting a few weeks after a flare has settled, with the dose increased gradually. NICE explains that this is typically a lifelong treatment and should be taken regularly even when you have no symptoms. For psoriatic arthritis, NSAIDs can help mild symptoms, steroid injections can ease a painful joint, and DMARDs or biological treatments are used for moderate to severe symptoms. For axial spondyloarthritis, NICE says an NSAID at the lowest effective dose is the first option for pain, with biological treatment considered when needed.</p><h2>Steroids</h2><p>Steroids are powerful and are usually used for short periods, because long-term use can cause side effects such as weight gain, weaker bones, easy bruising, muscle weakness and thinner skin. If you take them, ask your team about bone protection.</p><h2>Who decides</h2><p>This is general information and not a prescription. Your doctor or pharmacist decides what is suitable for you.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What medicines are used for arthritis?",
+        "a": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG219: gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/does-exercise-help-arthritis": {
+    "title": "Does exercise help arthritis? | Living With Arthritis",
+    "description": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis.",
+    "question": "Does exercise help arthritis?",
+    "answer": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis.",
+    "breadcrumb": "Does Exercise Help Arthritis?",
+    "bodyHtml": "<h2>Why exercise matters</h2><p>Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis. The NHS says regular exercise that keeps you active and builds muscle and strengthens the joints usually improves symptoms, and it also helps with weight, posture and stress.</p><h2>Will moving make it worse?</h2><p>Many people worry that moving will make things worse. NICE says that joint pain may increase when you start therapeutic exercise, and that doing regular, consistent exercise, even if it initially causes some pain or discomfort, will be beneficial for your joints. Sticking with it over the long term reduces pain and improves function and quality of life. That does not mean pushing through severe or sharp pain. If pain is much worse than usual or lasts into the next day, do less next time and talk to your physiotherapist or GP.</p><h2>How much and what kind</h2><p>For general health, NHS guidance for adults is to aim for at least 150 minutes of moderate-intensity activity a week, plus strengthening activities that work all the major muscle groups on at least 2 days a week. These guidelines also apply to disabled adults. Moderate activity is when you can still talk but not sing. Spread it across the week and break up long periods of sitting. If you have not exercised for some time or have medical conditions, speak to your GP first and make sure the activity and its intensity suit you. The NHS suggests low-impact activities for arthritis, such as swimming, walking, pilates and yoga. Strengthening the muscles around a sore joint, such as the thigh muscles for the knee, supports it. A short daily routine is easier to keep going than an occasional long one. Start with a few minutes, build up gradually, and expect good days and harder days.</p><h2>During a flare</h2><p>If you have a flare, you can usually keep gently moving, and lower the amount rather than stopping altogether. Our guides give general routines, but a physiotherapist can tailor them to your joints and your type of arthritis.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Does exercise help arthritis?",
+        "a": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: physical activity guidelines for adults aged 19 to 64",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/can-diet-cure-arthritis": {
+    "title": "Can diet cure arthritis? | Living With Arthritis",
+    "description": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips.",
+    "question": "Can diet cure arthritis?",
+    "answer": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips.",
+    "breadcrumb": "Can Diet Cure Arthritis?",
+    "bodyHtml": "<h2>No diet cures arthritis</h2><p>No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips. The NHS Eatwell Guide approach is to eat at least 5 portions of a variety of fruit and vegetables a day, base meals on higher-fibre starchy foods, include some dairy or alternatives, beans, pulses, fish, eggs or meat, choose unsaturated oils in small amounts, and drink plenty of fluids.</p><h2>Weight and osteoarthritis</h2><p>For osteoarthritis, NICE says that if you live with overweight or obesity, losing weight will improve your quality of life and physical function and reduce pain. Any amount of weight loss is likely to be helpful, and NICE says losing 10% of body weight is likely to be better than 5%. Your GP or practice nurse can help you lose weight slowly and safely. Avoid crash diets.</p><h2>Supplements</h2><p>On supplements, NICE does not recommend glucosamine for osteoarthritis, as there is no strong evidence of benefit, and the NHS says GPs no longer prescribe glucosamine or chondroitin. For rheumatoid arthritis there is little evidence for supplements, although some are used to prevent medicine side effects, such as calcium and vitamin D when taking steroids and folic acid with methotrexate. For psoriatic arthritis the NHS advises against herbal remedies, which may interfere with medicines. Check with your pharmacist before taking any supplement.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Can diet cure arthritis?",
+        "a": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: eating a balanced diet",
+        "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG219: gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/are-hot-and-cold-packs-good-for-arthritis": {
+    "title": "Are hot and cold packs good for arthritis? | Living With Arthritis",
+    "description": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used.",
+    "question": "Are hot and cold packs good for arthritis?",
+    "answer": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used.",
+    "breadcrumb": "Are Hot and Cold Packs Good for Arthritis?",
+    "bodyHtml": "<h2>What the NHS says</h2><p>The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used. NICE guidance on osteoarthritis does not make a recommendation on heat or cold, so this is NHS advice. For gout, NICE advises that ice packs on the joint, in addition to prescribed medicine, may help ease pain. For safety, wrap any pack in a cloth, never put ice straight on skin, keep sessions short, and check your skin. Do not use heat on a joint that is hot, red and swollen. Get advice if you feel unwell or have a fever.</p><h2>Pacing and activity</h2><p>Movement and activity are the base. Pacing helps too: break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are worn out. A short activity diary can show which tasks use the most energy. Our pacing guide has practical ideas.</p><h2>When pain is getting worse</h2><p>If your pain is getting worse, if it stops you sleeping or doing normal things, or if painkillers are no longer working, tell your GP or specialist. There are usually other options to try.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Are hot and cold packs good for arthritis?",
+        "a": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG193: chronic pain",
+        "url": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG219: gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-benefits-can-you-get-for-arthritis": {
+    "title": "What benefits can you get for arthritis? | Living With Arthritis",
+    "description": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
+    "question": "What benefits can you get for arthritis?",
+    "answer": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
+    "breadcrumb": "What Benefits Can You Get for Arthritis?",
+    "bodyHtml": "<h2>Extra costs</h2><p>Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.</p><h2>Personal Independence Payment</h2><p>Personal Independence Payment, or PIP, can help with extra living costs if you have a long-term physical or mental health condition and difficulty with certain everyday tasks or with getting around. You can get it even if you are working or have savings. It has a daily living part and a mobility part. The assessment looks at whether you can do an activity safely, how long it takes, and whether you need help or equipment, and you must expect difficulty on more than half of the days over a 12-month period. PIP is for people of working age in England, Wales and Northern Ireland. In Scotland you apply for Adult Disability Payment instead.</p><h2>Attendance Allowance</h2><p>Attendance Allowance helps with extra costs if you have a disability or health condition severe enough that you need someone to help look after you and you are State Pension age or older. You do not have to have a carer to claim. It does not cover mobility needs. In Scotland, Pension Age Disability Payment replaces it.</p><h2>Carers and other help</h2><p>If someone cares for you, they may be able to claim Carer's Allowance. Citizens Advice and local advice services can help with forms. Our PIP evidence diary helps you keep a record of how arthritis affects you to use when you fill in a claim. Other practical help includes equipment from an occupational therapist, a Blue Badge if you meet the criteria, and local services. Ask your GP, practice or council what is available in your area.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What benefits can you get for arthritis?",
+        "a": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply."
+      }
+    ],
+    "sources": [
+      {
+        "name": "GOV.UK: Personal Independence Payment (PIP)",
+        "url": "https://www.gov.uk/pip"
+      },
+      {
+        "name": "GOV.UK: Attendance Allowance",
+        "url": "https://www.gov.uk/attendance-allowance"
+      },
+      {
+        "name": "GOV.UK: Access to Work",
+        "url": "https://www.gov.uk/access-to-work"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/do-i-need-surgery-for-arthritis": {
+    "title": "Do I need surgery for arthritis? | Living With Arthritis",
+    "description": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable.",
+    "question": "Do I need surgery for arthritis?",
+    "answer": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable.",
+    "breadcrumb": "Do I Need Surgery for Arthritis?",
+    "bodyHtml": "<h2>Only a small number of people</h2><p>Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable. It says you should not be excluded because of age, sex or gender, smoking, other health conditions, or overweight or obesity measured by BMI, though the risks can vary with these factors. NICE does not recommend arthroscopic washout or debridement for osteoarthritis.</p><h2>What surgery cannot promise</h2><p>The NHS notes that surgery cannot be guaranteed to remove symptoms completely, and an artificial joint can last for up to 20 years before it may need replacing. Your surgeon will talk through the options and what recovery involves.</p><h2>Other support first</h2><p>Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis. Occupational therapy helps with everyday tasks such as washing, dressing and cooking, and with protecting your joints at home and at work. An occupational therapist can suggest splints or devices that make things like opening jars or turning taps easier. NICE says adults with rheumatoid arthritis who have difficulty with everyday activities or hand function should have access to one. Podiatry can help with foot problems and may include insoles or therapeutic footwear.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Do I need surgery for arthritis?",
+        "a": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-conditions-go-with-arthritis": {
+    "title": "What other conditions go with arthritis? | Living With Arthritis",
+    "description": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke.",
+    "question": "What other conditions go with arthritis?",
+    "answer": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke.",
+    "breadcrumb": "What Other Conditions Go With Arthritis?",
+    "bodyHtml": "<h2>Problems linked to rheumatoid arthritis</h2><p>Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke. The NHS says keeping rheumatoid arthritis well controlled helps to reduce those risks. Ankylosing spondylitis is also linked with osteoporosis, spinal fractures and cardiovascular disease.</p><h2>Bone health</h2><p>Osteoporosis, a condition that weakens the bones, is more common with some health conditions, including rheumatoid arthritis, and with steroid tablets. It often has no symptoms until a bone breaks after a minor fall or injury, so ask your GP about your bone health if you have these risks.</p><h2>Fibromyalgia</h2><p>Fibromyalgia, a long-term condition that causes pain all over the body along with tiredness and poor sleep, can look similar to arthritis, and some people have both. It is treated differently, with a stress on exercise, talking therapies and sometimes medicines. If you have widespread pain rather than joint swelling, tell your GP.</p><h2>Eye symptoms</h2><p>If you see eye pain, redness, sensitivity to light or blurred vision, NICE says this should be assessed by an eye specialist the same day. Do not wait.</p><h2>Regular reviews</h2><p>Regular reviews are part of good care. NICE suggests that most people with osteoarthritis can be offered follow-up that they start themselves, and that anyone whose treatment is not working should seek follow-up. Adults with rheumatoid arthritis should be offered an annual review, including those who have reached their treatment target.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What other conditions go with arthritis?",
+        "a": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "name": "NHS: osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "name": "NHS: fibromyalgia",
+        "url": "https://www.nhs.uk/conditions/fibromyalgia/"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-is-gout": {
+    "title": "What is gout? | Living With Arthritis",
+    "description": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
+    "question": "What is gout?",
+    "answer": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
+    "breadcrumb": "What Is Gout?",
+    "bodyHtml": "<h2>What it is</h2><p>Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.</p><h2>Why it happens</h2><p>Gout is caused by too much uric acid in the blood. You may be more likely to get it if you are overweight, drink alcohol, take certain medicines such as water tablets or some blood pressure medicines, or have conditions such as high blood pressure, kidney problems or diabetes. An attack can be triggered by illness with a high temperature, heavy drinking or a very large meal, dehydration, a joint injury, or certain medicines.</p><h2>Treating a flare</h2><p>For gout, NICE says a flare can be treated with an NSAID, colchicine or a short course of steroid tablets, chosen to suit your health and preferences. To prevent attacks, urate-lowering medicine such as allopurinol or febuxostat may be offered, usually starting a few weeks after a flare has settled, with the dose increased gradually. NICE explains that this is typically a lifelong treatment and should be taken regularly even when you have no symptoms.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What is gout?",
+        "a": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      },
+      {
+        "name": "NHS: ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis causes",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG219: gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-is-psoriatic-arthritis": {
+    "title": "What is psoriatic arthritis? | Living With Arthritis",
+    "description": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
+    "question": "What is psoriatic arthritis?",
+    "answer": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
+    "breadcrumb": "What Is Psoriatic Arthritis?",
+    "bodyHtml": "<h2>What it is</h2><p>Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.</p><h2>Why it happens</h2><p>Psoriatic arthritis, like psoriasis, is caused by the immune system attacking healthy tissue, and it is not clear why only some people with psoriasis develop it. For ankylosing spondylitis the cause is not known, although there is thought to be a link with a gene variant called HLA-B27.</p><h2>Treatment</h2><p>For psoriatic arthritis, NSAIDs can help mild symptoms, steroid injections can ease a painful joint, and DMARDs or biological treatments are used for moderate to severe symptoms. For axial spondyloarthritis, NICE says an NSAID at the lowest effective dose is the first option for pain, with biological treatment considered when needed.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What is psoriatic arthritis?",
+        "a": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      },
+      {
+        "name": "NHS: ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis causes",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/"
+      },
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG219: gout",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/how-do-i-plan-for-an-arthritis-flare": {
+    "title": "How do I plan for an arthritis flare? | Living With Arthritis",
+    "description": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
+    "question": "How do I plan for an arthritis flare?",
+    "answer": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
+    "breadcrumb": "How Do I Plan for an Arthritis Flare?",
+    "bodyHtml": "<h2>What a flare is</h2><p>A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict.</p><h2>Flares in different types of arthritis</h2><p>Flares can happen with every type of arthritis. In gout, an attack usually lasts 1 to 2 weeks if left untreated, and starting your prescribed medicine as soon as an attack begins matters. In rheumatoid arthritis, good treatment can reduce the number of flares. NICE says adults with rheumatoid arthritis should have rapid access to specialist care for flares and clear information about when and how to get it. For spondyloarthritis, NICE says to consider developing a flare management plan tailored to you.</p><h2>Writing a flare plan</h2><p>A flare plan written down in advance helps when you are in pain and tired. It can list what helps you (pacing, rest, a pack, taking your usual medicine on time), who to contact and how, and which signs mean urgent help is needed. Share the plan with someone close to you.</p><h2>Staying active and when to get help</h2><p>Keep gently moving through a flare if you can, and reduce the amount rather than stopping completely. Tell your team if flares are becoming more frequent, last longer, or are not settling, as your treatment may need a review. Seek urgent advice if a single joint becomes suddenly hot, red and very painful, or if you feel unwell or feverish.</p><h2>Tracking patterns</h2><p>Some people find tracking symptoms useful to spot patterns, such as links with activity, stress, or missed medicines. A simple diary is enough. You can print our flare tools and take them to appointments.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "How do I plan for an arthritis flare?",
+        "a": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG193: chronic pain",
+        "url": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-do-physiotherapists-and-occupational-therapists-do-for-arthritis": {
+    "title": "What do physiotherapists and occupational therapists do for arthritis? | Living With Arthritis",
+    "description": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
+    "question": "What do physiotherapists and occupational therapists do for arthritis?",
+    "answer": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
+    "breadcrumb": "What Do Physiotherapists and Occupational Therapists Do for Arthritis?",
+    "bodyHtml": "<h2>Physiotherapy</h2><p>Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.</p><h2>Occupational therapy</h2><p>Occupational therapy helps with everyday tasks such as washing, dressing and cooking, and with protecting your joints at home and at work. An occupational therapist can suggest splints or devices that make things like opening jars or turning taps easier. NICE says adults with rheumatoid arthritis who have difficulty with everyday activities or hand function should have access to one. Podiatry can help with foot problems and may include insoles or therapeutic footwear.</p><h2>Walking aids</h2><p>For osteoarthritis, NICE says walking aids such as a stick can be considered for lower limb joints. It does not routinely recommend insoles, braces, tape or splints unless there is joint instability or abnormal loading, exercise alone is not working or suitable, and the aid is likely to improve movement and function. The NHS advises holding a walking stick on the opposite side from the sore leg.</p><h2>Hand exercises in rheumatoid arthritis</h2><p>For rheumatoid arthritis, NICE says a tailored strengthening and stretching hand exercise programme can be considered when you have hand or wrist pain and you are either not on drug treatment or have been on a stable regimen for at least 3 months, delivered by a practitioner trained in this area.</p><h2>Self-referral to MSK services</h2><p>In many areas you can refer yourself to NHS community musculoskeletal (MSK) services for physiotherapy and similar help without seeing a GP first. Check what your local area offers.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What do physiotherapists and occupational therapists do for arthritis?",
+        "a": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: osteoarthritis treatment",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/what-is-ankylosing-spondylitis": {
+    "title": "What is ankylosing spondylitis? | Living With Arthritis",
+    "description": "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,.",
+    "question": "What is ankylosing spondylitis?",
+    "answer": "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,.",
+    "breadcrumb": "What Is Ankylosing Spondylitis?",
+    "bodyHtml": "<h2>What it is</h2><p>Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache. A similar condition, non-radiographic axial spondyloarthritis, has the same symptoms but changes in the spine cannot be seen on an X-ray.</p><h2>Symptoms</h2><p>Back pain and stiffness are usual, along with pain where tendons join bone, and extreme tiredness. The back pain and stiffness last longer than ordinary backache.</p><h2>What causes it</h2><p>For ankylosing spondylitis the cause is not known, although there is thought to be a link with a gene variant called HLA-B27.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "What is ankylosing spondylitis?",
+        "a": "Ankylosing spondylitis is a type of axial spondyloarthritis. It mainly causes back pain and stiffness that lasts longer than ordinary backache,."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "name": "NHS: psoriatic arthritis",
+        "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/"
+      },
+      {
+        "name": "NHS: ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis causes",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
+  "/faq/do-you-need-an-xray-to-diagnose-arthritis": {
+    "title": "Do you need an X-ray to diagnose arthritis? | Living With Arthritis",
+    "description": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else.",
+    "question": "Do you need an X-ray to diagnose arthritis?",
+    "answer": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else.",
+    "breadcrumb": "Do You Need an X-ray to Diagnose Arthritis?",
+    "bodyHtml": "<h2>Osteoarthritis</h2><p>For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else. Those features include a recent injury, long-lasting morning stiffness, rapid worsening or deformity, a hot swollen joint, or concerns about infection or cancer.</p><h2>Rheumatoid arthritis</h2><p>Rheumatoid arthritis can be harder to pin down because many conditions cause joint stiffness and inflammation, and no single blood test proves or rules it out. NICE says adults with suspected persistent joint swelling of unknown cause should be referred for a specialist opinion, and urgently if the small joints of the hands or feet are affected, more than one joint is affected, or there has been a delay of three months or more between symptoms starting and seeking advice. Blood tests can include rheumatoid factor and anti-CCP antibodies, along with inflammation markers, and X-rays of the hands and feet may be used. Do not be put off by a normal blood result. NICE says referral should not wait for tests.</p><h2>The first assessment</h2><p>A healthcare professional will ask about your symptoms and medical history and examine your joints. The tests depend on what they suspect. They can include blood tests, an X-ray or ultrasound scan, and sometimes a sample of fluid taken from a joint with a thin needle, which helps to confirm gout.</p><h2>Get medical advice</h2><p>This page is general information, not a diagnosis or a treatment plan. If your joints are painful, swollen or stiff and you are not sure why, speak to a GP or pharmacist. Your GP surgery or NHS 111 can tell you what to do if the problem is urgent.</p>",
+    "faqs": [
+      {
+        "q": "Do you need an X-ray to diagnose arthritis?",
+        "a": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NICE NG226: osteoarthritis in over 16s",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG100: rheumatoid arthritis in adults",
+        "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations"
+      },
+      {
+        "name": "NICE NG65: spondyloarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations"
+      },
+      {
+        "name": "NHS: arthritis",
+        "url": "https://www.nhs.uk/conditions/arthritis/"
+      },
+      {
+        "name": "NHS: rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      },
+      {
+        "name": "NHS: gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "path": "/faq",
+        "title": "More arthritis questions and answers"
+      },
+      {
+        "path": "/blog/archive",
+        "title": "Browse all arthritis guides"
+      }
+    ]
+  },
   "/glossary/etanercept": {
     "title": "Etanercept: meaning and arthritis care | Living With Arthritis",
     "description": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
@@ -1609,11 +2477,23 @@
     "question": "DMARD",
     "answer": "Disease-modifying anti-rheumatic drug — slows autoimmune arthritis damage rather than just easing pain.",
     "breadcrumb": "DMARD",
-    "bodyHtml": "<p>DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by an UK healthcare rheumatologist, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.</p>",
+    "bodyHtml": "<p>DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by a specialist rheumatology team, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD.</p>",
     "definedTerm": {
       "name": "DMARD",
-      "description": "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by an UK healthcare rheumatologist, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD."
+      "description": "DMARD stands for Disease-Modifying Anti-Rheumatic Drug. Unlike painkillers, DMARDs damp down the overactive immune response driving conditions like rheumatoid, psoriatic and juvenile arthritis, which slows joint damage over months. Conventional DMARDs include methotrexate, sulfasalazine, hydroxychloroquine and leflunomide — nearly always started by a specialist rheumatology team, then monitored with regular blood tests. They typically take 6–12 weeks to work. If they don't control disease activity, the team may add or switch to a biologic or targeted synthetic DMARD."
     },
+    "updatedAt": "2026-12-02",
+    "summaryReviewNote": "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis — treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      },
+      {
+        "name": "NHS: Rheumatoid arthritis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/glossary",
@@ -1682,6 +2562,18 @@
       "name": "NSAID",
       "description": "NSAID stands for Non-Steroidal Anti-Inflammatory Drug. This family — ibuprofen, naproxen, diclofenac, etoricoxib and others — reduces pain, swelling and stiffness by blocking COX enzymes that produce inflammatory prostaglandins. NSAIDs are widely used in osteoarthritis, gout flares and inflammatory arthritis, either as tablets, topical gels or by injection. Because they can irritate the stomach and raise blood-pressure or kidney-injury risk, UK guidance recommends the lowest effective dose for the shortest time, often with a stomach-protecting drug (PPI) for people over 45 or on long courses."
     },
+    "updatedAt": "2026-12-02",
+    "summaryReviewNote": "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: NSAIDs",
+        "url": "https://www.nhs.uk/conditions/nsaids/"
+      },
+      {
+        "name": "NHS: Ibuprofen for adults",
+        "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/glossary",
@@ -1702,7 +2594,7 @@
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: Meaning | Arthritis Glossary",
+    "title": "Corticosteroid: meaning and arthritis care | Living With Arthritis",
     "description": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
     "question": "Corticosteroid",
     "answer": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
@@ -1958,7 +2850,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: Meaning | Arthritis Glossary",
+    "title": "Joint effusion: meaning and arthritis care | Living With Arthritis",
     "description": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
     "question": "Joint effusion",
     "answer": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
@@ -2186,6 +3078,18 @@
       "name": "Morning stiffness",
       "description": "Morning stiffness is stiffness in joints on first waking or after long rest. Inflammatory arthritis (rheumatoid, psoriatic, ankylosing spondylitis, polymyalgia rheumatica) typically causes prolonged stiffness of over 30–60 minutes that improves with movement. Osteoarthritis stiffness is usually shorter — less than 30 minutes — and tends to return after activity. Clinicians ask about duration and pattern because it is one of the most useful clues when deciding which type of arthritis is likely."
     },
+    "updatedAt": "2026-12-02",
+    "summaryReviewNote": "This definition was checked against the linked NHS sources. It has not yet had an independent clinical review.",
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis — symptoms",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
+      },
+      {
+        "name": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/glossary",
@@ -2236,7 +3140,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: Meaning | Arthritis Glossary",
+    "title": "Subchondral bone: meaning and arthritis care | Living With Arthritis",
     "description": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
     "question": "Subchondral bone",
     "answer": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
