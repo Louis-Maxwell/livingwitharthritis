@@ -43,3 +43,7 @@ dist-ssr
 
 .lighthouseci-mobile/
 .env.development
+
+# Playwright output
+test-results/
+playwright-report/
