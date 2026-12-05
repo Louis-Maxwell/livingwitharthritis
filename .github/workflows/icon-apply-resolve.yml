@@ -15,6 +15,8 @@ jobs:
       - name: apply
         run: |
           set -e
+          git config user.name "LWA bot"
+          git config user.email "bot@example.invalid"
           git fetch origin main
           git merge --no-commit -X ours origin/main
           cat > /tmp/x.b64 <<'PATCH_END'
@@ -106,8 +108,6 @@ jobs:
           git apply --check /tmp/x.patch
           git apply /tmp/x.patch
           git rm -q -f .github/workflows/icon-apply-resolve.yml
-          git config user.name "LWA bot"
-          git config user.email "bot@example.invalid"
           git add -A
           git commit -q -m "Merge main into content/internal-links and resolve generated-file conflicts"
           git push origin content/internal-links
