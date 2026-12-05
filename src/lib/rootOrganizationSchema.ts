@@ -12,10 +12,9 @@ const REGISTER_URL =
 
 export const ORGANIZATION_PAYLOAD = {
   "@context": "https://schema.org",
-  // LocalBusiness is added so the entity is recognised as serving the public.
-  // The charity is UK-wide and online: there is deliberately no postal address
-  // or geo point (the registered address is pending), only areaServed.
-  "@type": ["NGO", "Organization", "LocalBusiness"],
+  // NGO is a schema.org subtype of Organization. No LocalBusiness: the charity
+  // has no public street address, opening hours or geo point.
+  "@type": ["NGO", "Organization"],
   "@id": `${BASE}/#organization`,
   name: "Living With Arthritis",
   legalName: "Living With Arthritis",
@@ -43,6 +42,8 @@ export const ORGANIZATION_PAYLOAD = {
   description:
     ORGANIZATION_DESCRIPTION,
   email: "info@livingwitharthritis.org.uk",
+  telephone: "+44 7760 512084",
+  nonprofitStatus: "Registered Charity 1218461; CIO CE043880",
   knowsLanguage: ["en-GB", "English"],
   areaServed: [
     { "@type": "Country", name: "United Kingdom" },
@@ -54,9 +55,16 @@ export const ORGANIZATION_PAYLOAD = {
   identifier: [
     {
       "@type": "PropertyValue",
+      name: "Registered Charity",
       propertyID: "GB-CHC",
       value: "1218461",
       url: REGISTER_URL,
+    },
+    {
+      "@type": "PropertyValue",
+      name: "CIO",
+      propertyID: "GB-CHC-CIO",
+      value: "CE043880",
     },
   ],
   subjectOf: {
@@ -67,7 +75,7 @@ export const ORGANIZATION_PAYLOAD = {
   contactPoint: [
     {
       "@type": "ContactPoint",
-      telephone: "+44-7760-512-084",
+      telephone: "+44 7760 512084",
       email: "info@livingwitharthritis.org.uk",
       contactType: "customer support",
       availableLanguage: ["English", "en-GB"],

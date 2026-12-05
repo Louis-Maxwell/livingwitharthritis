@@ -36,6 +36,8 @@ const DIET_GUIDE_FAQS = [
 ];
 
 const CONTENT = `
+<h2 id="best-diet-for-arthritis">Best diet for arthritis</h2>
+<p>No single diet cures arthritis. A balanced pattern, with weight support if you are overweight, is the practical starting point recommended alongside the NHS and NICE guidance below.</p>
 <h2 id="diet-and-arthritis">Why Diet Matters for Arthritis</h2>
 <p>The relationship between diet and arthritis is one of the most researched areas in rheumatology. While no single food can cure arthritis, mounting evidence demonstrates that what you eat can significantly influence <strong>inflammation levels, pain intensity, joint stiffness, disease activity</strong> and even the effectiveness of medications. Reviews of Mediterranean-style and anti-inflammatory dietary patterns (including work summarised for clinicians in journals such as <em>Nutrients</em>) suggest diet can support lower pain and inflammatory markers for some people — effects vary, and diet does not replace prescribed treatment.</p>
 <p>For people with osteoarthritis who are living with overweight or obesity, <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a> says weight loss improves quality of life and physical function, and reduces pain. Any amount of weight loss is likely to help, and losing 10% of body weight is likely to be better than 5%. Agree a realistic goal with your GP.</p>
