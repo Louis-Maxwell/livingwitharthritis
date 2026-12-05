@@ -11,16 +11,10 @@ describe("llms.txt structure for answer engines", () => {
   const sitemap = read("public/sitemap.xml");
   const live = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
 
-  it("has mission, condition index, exercise programmes and clinical governance", () => {
-    for (const heading of ["## Mission", "## Condition index", "## Exercise programmes", "## Clinical governance"]) {
-      expect(llms).toContain(heading);
-    }
+  it("names the charity, the clinical lead and the primary guides", () => {
     expect(llms).toContain("HCPC PH128483");
+    expect(llms).toContain("not a clinical-review certificate");
     expect(llms).not.toMatch(/Living With Arthritis UK/);
-  });
-
-  it("maps each common UK question to one best page", () => {
-    expect(llms).toContain("## Best page for common UK questions");
     for (const path of [
       "/guides/knee-exercises-for-osteoarthritis",
       "/guides/benefits-pip",
@@ -33,12 +27,10 @@ describe("llms.txt structure for answer engines", () => {
     }
   });
 
-  it("links only to live, indexable pages in those sections", () => {
-    const start = llms.indexOf("## Mission");
-    const end = llms.indexOf("## Source-based priority answers");
-    const section = llms.slice(start, end);
-    const urls = [...section.matchAll(/\]\((https:\/\/livingwitharthritis\.org\.uk[^)]*)\)/g)].map((m) => m[1]);
-    expect(urls.length).toBeGreaterThan(40);
+  it("links only to live, indexable pages", () => {
+    const urls = [...llms.matchAll(/\]\((https:\/\/livingwitharthritis\.org\.uk[^)]*)\)/g)].map((m) => m[1]);
+    expect(urls.length).toBeGreaterThan(20);
+    expect(urls.length).toBeLessThan(80);
     for (const url of urls) expect(live.has(url) || url === `${BASE}/`, url).toBe(true);
   });
 
@@ -48,7 +40,21 @@ describe("llms.txt structure for answer engines", () => {
   });
 });
 
-describe("llms.txt and llms-full.txt cover the published catalogue", () => {
+describe("curated llms.txt stays a short index", () => {
+  it("is under 10 KB, names the charity, and points at the full file", () => {
+    const llms = read("public/llms.txt");
+    expect(Buffer.byteLength(llms)).toBeLessThan(10_000);
+    expect(llms).toContain("1218461");
+    expect(llms).toContain("https://livingwitharthritis.org.uk/llms-full.txt");
+    expect(llms).toContain("https://livingwitharthritis.org.uk/supplements");
+    expect(llms).toContain("https://livingwitharthritis.org.uk/guides/benefits-pip");
+    expect(llms).toContain("https://livingwitharthritis.org.uk/guides/diet");
+    expect(llms).not.toContain("/blog/anti-inflammatory-shopping-list-uk");
+    expect(llms).not.toMatch(/Living With Arthritis UK/);
+  });
+});
+
+describe("llms-full.txt covers the published catalogue", () => {
   const catalog = JSON.parse(read("src/content/blog/catalog.generated.json")) as Array<{ slug: string }>;
   const redirects = new Map(
     [...read("public/_redirects").matchAll(/^(\/blog\/[a-z0-9-]+)\s+(\/\S*)\s+30[18]/gm)].map((m) => [m[1], m[2]]),
@@ -57,7 +63,7 @@ describe("llms.txt and llms-full.txt cover the published catalogue", () => {
     ["public/sitemap.xml", "public/sitemap-articles.xml"].flatMap((f) => [...read(f).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])),
   );
 
-  for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
+  for (const file of ["public/llms-full.txt"]) {
     it(`${file} lists every published guide at its canonical URL`, () => {
       const body = read(file);
       const missing = catalog

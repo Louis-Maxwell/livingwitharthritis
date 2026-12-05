@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import AnswerGuideShell from "./AnswerGuideShell";
 import { EXTERNAL_LINK as ext } from "@/data/answerGuides";
 import { GOV_MR, GOV_PIP, GOV_PIP_AFTER, GOV_PIP_GUIDE_1, GOV_PIP_GUIDE_2, PIP_ASSESSMENT_PAGE } from "@/data/nimtGuides";
@@ -19,6 +20,7 @@ const DAILY_LIVING = [
 export default function PipAssessmentArthritis() {
   return (
     <AnswerGuideShell page={PIP_ASSESSMENT_PAGE} badge="Benefits">
+      <ClusterCanonicalNotice path="/guides/pip-assessment-arthritis" />
       <p>
         This guide explains the assessment step of a Personal Independence Payment (PIP) claim. For who can claim, how much PIP is and how to start a claim, read our <Link to="/guides/benefits-pip">PIP guide for arthritis</Link> first.
         PIP is for people in England and Wales. In Scotland, you apply for <a href="https://www.mygov.scot/adult-disability-payment" {...ext}>Adult Disability Payment</a> instead, and Northern Ireland has its own <a href="https://www.nidirect.gov.uk/articles/personal-independence-payment-pip" {...ext}>PIP process</a>.

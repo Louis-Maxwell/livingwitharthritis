@@ -58,7 +58,7 @@ describe("GSC Champions 59–61 (2 Oct): attendance-allowance + flare-up + fatig
     "utf8",
   );
   const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-  const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+  const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
 
   const aaJson = JSON.parse(aa) as {
     last_reviewed?: string;

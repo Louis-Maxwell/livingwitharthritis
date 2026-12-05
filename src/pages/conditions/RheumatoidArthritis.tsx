@@ -1,5 +1,4 @@
 import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
-import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
@@ -16,24 +15,22 @@ import ConditionBlogStrip from "@/components/ConditionBlogStrip";
 import CrossLinkBanner from "@/components/CrossLinkBanner";
 import ConditionSubpageLinks from "@/components/ConditionSubpageLinks";
 import ReadNextCards from "@/components/ReadNextCards";
-import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AnswerBox from "@/components/seo/AnswerBox";
-import MedicalReviewBadge from "@/components/MedicalReviewBadge";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_RA } from "@/data/clinical/ukCitations";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
+import KeyFactsTable from "@/components/seo/KeyFactsTable";
+import PageUpdated from "@/components/seo/PageUpdated";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "reviewedBy": LOUIS_MAXWELL_REF,
-  "lastReviewed": "2026-10-26",
   "name": "Rheumatoid Arthritis – Symptoms, Causes & Treatment | Living With Arthritis",
   "description": "Complete guide to rheumatoid arthritis (RA): an autoimmune condition causing joint inflammation. Learn about symptoms, diagnosis, treatment, exercises and diet for UK patients.",
   "url": `${BASE}/conditions/rheumatoid-arthritis`,
@@ -129,7 +126,7 @@ const RheumatoidArthritis = () => (
           </span>
         }
         title={<>Rheumatoid <span className="text-gradient">Arthritis</span></>}
-        subtitle="Rheumatoid arthritis (RA) affects around 400,000 people in the UK. Unlike osteoarthritis, RA is an autoimmune condition where the body's immune system attacks the joints. Early diagnosis and treatment are crucial for the best outcomes."
+        subtitle="Rheumatoid arthritis is a long-term autoimmune condition. The immune system inflames the joint lining, causing pain, swelling and stiffness, often in the hands and feet. NICE recommends starting a disease-modifying medicine as soon as possible."
         gradient="from-primary/8 via-background to-primary/5"
         pattern="grid"
       >
@@ -138,8 +135,23 @@ const RheumatoidArthritis = () => (
         </Link>
       </PageHero>
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
-        <LastReviewed date={LAST_REVIEWED_ISO} className="mb-6" />
-        <AeoEnhancement route="/conditions/rheumatoid-arthritis" />
+        <PageUpdated iso="2025-12-15" />
+        <AeoEnhancement route="/conditions/rheumatoid-arthritis" hideReviewBadge updatedAt="2025-12-15" />
+        <KeyFactsTable
+          caption="Rheumatoid arthritis: key facts"
+          rows={[
+            { fact: "What it is", detail: "An autoimmune condition. The immune system inflames the lining of the joints." },
+            { fact: "Typical pattern", detail: "Pain, swelling and stiffness, often in the small joints of the hands and feet, and often on both sides." },
+            { fact: "Stiffness", detail: "Morning stiffness often lasts longer than 30 minutes. Osteoarthritis stiffness is usually shorter." },
+            { fact: "First medicine", detail: "NICE NG100 says to offer a conventional DMARD, often methotrexate, as soon as possible and ideally within 3 months of persistent symptoms." },
+            { fact: "Aim of treatment", detail: "Remission or low disease activity. Blood tests and a disease activity score are used to check progress." },
+            { fact: "Urgent help", detail: "A suddenly hot, very painful joint needs same-day help. Infection can occur without a fever." },
+          ]}
+          sources={[
+            { href: "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations", label: "NICE NG100" },
+            { href: "https://www.nhs.uk/conditions/rheumatoid-arthritis/", label: "NHS: rheumatoid arthritis" },
+          ]}
+        />
         <p className="speakable-intro text-lg text-muted-foreground leading-relaxed mb-6">
           Rheumatoid arthritis (RA) is an autoimmune condition that causes joint inflammation, fatigue and stiffness — often starting in the hands, wrists or feet. This educational UK guide explains common symptoms, treatment pathways and self-management; it is not a diagnosis. See your GP promptly if you suspect inflammatory arthritis.
         </p>
@@ -156,7 +168,6 @@ const RheumatoidArthritis = () => (
             function.
           </p>
         </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Louis Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
       </section>
       {/* ─── RA Key Stats ─── */}
       <section className="py-12 lg:py-16 bg-tint-blue">

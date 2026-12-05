@@ -45,7 +45,7 @@ describe("AI-search plan guides (29 Nov 2026)", () => {
     const app = read("src/App.tsx");
     const prerender = read("scripts/prerender-routes.mjs");
     const sitemap = read("public/sitemap.xml");
-    const llms = read("public/llms.txt");
+    const llms = read("public/llms-full.txt");
     for (const page of NIMT_GUIDES) {
       expect(app).toContain(`path="${page.path}"`);
       expect(prerender).toContain(`"${page.path}"`);
