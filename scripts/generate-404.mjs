@@ -14,6 +14,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFileAtomicSync } from './lib/atomic-write.mjs';
 import { resolve } from 'node:path';
+import { forcePermanentRedirects } from './lib/host-routing.mjs';
 import { knownPathPatterns, injectFallbackNoindex } from './lib/fallback-noindex.mjs';
 
 const DIST = resolve('dist');
