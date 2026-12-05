@@ -11,8 +11,8 @@
   "cover": "lwa-title-how-to-sleep-with-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "author_credentials": "First Contact Practitioner, HCPC PH128483",
-  "reviewed_by": "Louis Maxwell",
-  "reviewer_credentials": "First Contact Practitioner, HCPC PH128483, CSP member",
+  "reviewed_by": null,
+  "reviewer_credentials": null,
   "keywords": "sleep with arthritis UK, arthritis night pain, arthritis insomnia, sleeping positions arthritis, can't sleep arthritis pain",
   "display_order": 987,
   "is_published": true,
@@ -44,11 +44,11 @@
       "publisher": "Arthritis UK"
     }
   ],
-  "last_reviewed": "2026-10-23",
   "key_takeaways": [
     "Pain and sleep affect each other, so night-time comfort and daytime habits both matter.",
     "A regular bedtime routine and a comfortable supported position are a sensible first step.",
     "Daytime exercise may help sleep, but vigorous exercise close to bedtime can make it harder to drop off.",
     "See your GP if poor sleep continues, or if you have symptoms such as very loud snoring and daytime sleepiness."
-  ]
+  ],
+  "editorial_review_note": "Editorial update: 29 November 2026. This version has not yet had a fresh clinical review. Earlier review dates do not attest to this revision."
 }
