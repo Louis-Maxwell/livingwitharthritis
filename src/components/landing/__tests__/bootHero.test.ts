@@ -57,4 +57,8 @@ describe("homepage boot hero", () => {
     expect(html).not.toContain("as=\"image\"");
     expect(html).not.toContain("hero-friends-");
   });
+
+  it("leaves the hero photo at automatic priority so it does not outrank the LCP sentence", () => {
+    expect(hero).not.toMatch(/fetchpriority\s*=/);
+  });
 });
