@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { canonicalPath, cleanBrand, cleanJsonLd, distinctSeoTitle,
-  buildShareLinks, isHealthAdviceGuide } from '../technicalSeo.mjs';
+  breadcrumbListItems, buildShareLinks, isHealthAdviceGuide } from '../technicalSeo.mjs';
 import { resolveSeoRedirect } from '../seoRedirects';
 
 describe('technical SEO rules', () => {
@@ -9,6 +9,22 @@ describe('technical SEO rules', () => {
   });
   it('removes query strings from canonical and share paths', () => {
     expect(canonicalPath('/benefits-pip?utm_source=print#claim')).toBe('/benefits-pip');
+  });
+  it('gives every breadcrumb ListItem a name and an item URL', () => {
+    const items = breadcrumbListItems([
+      { name: 'Home', item: 'https://livingwitharthritis.org.uk/' },
+      { item: 'https://livingwitharthritis.org.uk/guides/diet' },
+      { name: '   ', item: 'https://livingwitharthritis.org.uk/faq/is-arthritis-a-disability' },
+    ]);
+    expect(items).toEqual([
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://livingwitharthritis.org.uk/' },
+      { '@type': 'ListItem', position: 2, name: 'Diet', item: 'https://livingwitharthritis.org.uk/guides/diet' },
+      { '@type': 'ListItem', position: 3, name: 'Is Arthritis A Disability', item: 'https://livingwitharthritis.org.uk/faq/is-arthritis-a-disability' },
+    ]);
+    expect(cleanJsonLd({
+      '@type': 'BreadcrumbList',
+      itemListElement: [{ '@type': 'ListItem', position: 1, item: 'https://livingwitharthritis.org.uk/blog' }],
+    }).itemListElement[0]).toMatchObject({ name: 'Blog', item: 'https://livingwitharthritis.org.uk/blog' });
   });
   it('removes speakable from the site and search-action graph', () => {
     expect(cleanJsonLd({ '@type': 'WebSite', speakable: {},
