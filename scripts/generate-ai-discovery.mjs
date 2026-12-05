@@ -180,7 +180,7 @@ export function buildCuratedLlms() {
     'This is a discovery index, not a clinical-review certificate. Read the source page for its scope, references and review status. A page names a reviewer only when that review is recorded.',
     '',
     'Full text for answer engines: https://livingwitharthritis.org.uk/llms-full.txt',
-    'Answer-engine facts: https://livingwitharthritis.org.uk/answer-engine.json',
+    'Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/.well-known/ai.txt | https://livingwitharthritis.org.uk/answer-engine.json',
     '',
     '## Primary page for each topic',
     '',
