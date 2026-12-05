@@ -19,6 +19,7 @@ import {
   type BlogTopicFilter,
 } from "@/lib/blog/topics";
 import { CONTENT_INVENTORY, formatInventoryCount } from "@/config/contentInventory";
+import { jsonLdScript } from "@/utils/sanitizeHtml";
 
 const SITE = "https://livingwitharthritis.org.uk";
 const ARCHIVE_PATH = "/blog/archive";
@@ -96,11 +97,11 @@ const BlogArchive = () => {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(collectionLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbLd) }}
       />
 
       <Header />
