@@ -183,7 +183,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - name: Notify changed canonical URLs only after production matches
+      - name: Notify updated and new canonical URLs after production matches
         env:
           EXPECTED_REVISION: ${{ needs.readiness.outputs.revision }}
           INDEXNOW: '1'

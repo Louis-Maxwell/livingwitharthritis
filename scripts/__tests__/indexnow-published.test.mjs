@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { buildRevision, publicationMarker } from '../publication-marker.mjs';
-import { changedPaths, pageIsPublished, verifyPublication } from '../indexnow-published.mjs';
+import { changedPaths, changedSitemapPaths, pageIsPublished, verifyPublication } from '../indexnow-published.mjs';
 import { ORIGIN } from '../indexnow-ping.mjs';
 
 const revision = 'a'.repeat(40);
@@ -13,6 +13,11 @@ describe('production-gated IndexNow', () => {
     expect(buildRevision(() => 'main')).toBeNull();
     expect(buildRevision(() => { throw Error('no git'); })).toBeNull();
     expect(publicationMarker().apply).toBe('build');
+  });
+  it('pings an updated sitemap URL when lastmod changes, and a newly added URL, but not an unchanged one', () => {
+    const previous = `<urlset><url><loc>${ORIGIN}/guides/diet</loc><lastmod>2026-11-01</lastmod></url><url><loc>${ORIGIN}/guides/exercise</loc><lastmod>2026-11-01</lastmod></url></urlset>`;
+    const current = `<urlset><url><loc>${ORIGIN}/guides/diet</loc><lastmod>2026-12-05</lastmod></url><url><loc>${ORIGIN}/guides/exercise</loc><lastmod>2026-11-01</lastmod></url><url><loc>${ORIGIN}/guides/benefits-pip</loc><lastmod>2026-12-05</lastmod></url></urlset>`;
+    expect(changedSitemapPaths(previous, current)).toEqual(['/guides/benefits-pip', '/guides/diet']);
   });
   it('selects changed published blog sources and changed ledger paths, not all URLs', () => {
     const files = ['src/content/blog/posts/example.json','src/content/blog/posts/draft.json','src/pages/App.tsx','src/data/content-modifications.json'];
