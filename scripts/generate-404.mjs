@@ -164,7 +164,13 @@ const block = [
   '',
 ].join('\n');
 
-writeFileAtomicSync(redirectsPath, `${existing.trimEnd()}\n${block}`, 'utf8');
+// 301! beats the noindex stub files written for hosts that ignore
+// redirects. Without the force flag, dist/shop/index.html is served as 200.
+writeFileAtomicSync(
+  redirectsPath,
+  forcePermanentRedirects(`${existing.trimEnd()}\n${block}`),
+  'utf8',
+);
 console.log(`[404] appended ${spaRules.size} SPA rules + catch-all 404 to dist/_redirects`);
 
 // Soft-404 guard on the fallback shell: Lovable ignores _redirects and serves
