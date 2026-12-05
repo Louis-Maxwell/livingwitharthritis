@@ -166,6 +166,8 @@ export default function BenefitsPIPGuide() {
             ]}
           />
           <ClusterCanonicalNotice path="/guides/benefits-pip" />
+          <h2 id="pip-daily-living-descriptors" className="font-display text-2xl font-bold mt-8 mb-3">PIP daily living descriptors</h2>
+          <p className="text-muted-foreground leading-relaxed mb-6">Daily living descriptors are the statements used to score the ten daily living activities. The one that applies is what you can do reliably, on more than half of days.</p>
           <QuestionHeadings items={ALL_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
           <p className="text-sm text-muted-foreground mb-6">Clinical review date not recorded.</p>
           <section id="pip-start-here" aria-labelledby="pip-start-here-heading" className="my-8 rounded-2xl border border-border/40 bg-card p-5 sm:p-6">

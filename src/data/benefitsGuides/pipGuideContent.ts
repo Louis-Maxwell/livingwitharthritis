@@ -143,8 +143,6 @@ export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:
 </table>
 <p>If you move between Scotland and England or Wales, GOV.UK says you must tell the relevant agency and make a new claim for the other benefit. For example, if you move from England or Wales to Scotland, your PIP stops 13 weeks after you move, so apply for ADP as soon as possible.</p>
 
-<h2 id="pip-daily-living-descriptors">PIP daily living descriptors</h2>
-<p>Daily living descriptors are the statements used to score the ten daily living activities. The descriptor that applies is the one that describes what you can do reliably, on more than half of days.</p>
 <h2 id="points">How does the PIP points system work?</h2>
 <p>PIP is assessed against 12 activities: 10 daily living activities and 2 mobility activities. Each activity has a list of statements (called descriptors) worth different points. The PIP regulations set the thresholds, and the DWP assessment guide confirms them: 8 points for the standard rate and 12 points for the enhanced rate of each part.</p>
 <ul>
