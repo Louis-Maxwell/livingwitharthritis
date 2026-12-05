@@ -1913,6 +1913,7 @@ details[open] > :not(summary) {
   text-decoration: none;
 }
 .footer-connect .footer-connect__link > span { margin-left: 0; }
+.footer-connect .footer-connect__link--wide { grid-column: 1 / -1; }
 .footer-connect__icon { flex-shrink: 0; color: hsl(var(--primary)); }
 .footer-connect__arrow { margin-left: auto; flex-shrink: 0; color: hsl(var(--muted-foreground)); }
 .footer-connect .footer-connect__link:focus-visible {
