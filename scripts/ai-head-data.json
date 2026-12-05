@@ -3,7 +3,7 @@
     "title": "Donate to Living With Arthritis | Gift Aid",
     "description": "Give to Living With Arthritis: your donation funds free arthritis exercises, diet guides and UK support. Gift Aid adds 25p for every £1 at no extra cost.",
     "question": "How do I donate to Living With Arthritis?",
-    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, independent of Arthritis UK.",
+    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, not part of any other arthritis organisation.",
     "breadcrumb": "Donate",
     "about": "Charitable donations",
     "faqs": [
@@ -13,7 +13,7 @@
       },
       {
         "q": "What is your charity number?",
-        "a": "Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are independent of Arthritis UK."
+        "a": "Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation."
       }
     ]
   },
@@ -1050,7 +1050,7 @@
   },
   "/guides/free-arthritis-resources-uk": {
     "title": "Free Arthritis Resources: Charity Guides and Tools",
-    "description": "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed checklists. Independent of Arthritis UK.",
+    "description": "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed checklists. Not part of any other arthritis organisation.",
     "question": "What free arthritis resources do UK charities offer?",
     "answer": "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK, NRAS and the NHS also offer free information.",
     "updatedAt": "2026-11-29",
@@ -6946,7 +6946,7 @@
     "title": "About Living With Arthritis | Registered charity 1218461",
     "description": "Meet Living With Arthritis, registered charity 1218461. Learn about our team, clinical review process and free guides on pain, exercise, diet and benefits.",
     "question": "Who is Living With Arthritis?",
-    "answer": "Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and independent of Arthritis UK. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.",
+    "answer": "Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and not part of any other arthritis organisation. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.",
     "breadcrumb": "About us",
     "faqs": [
       {
@@ -6996,7 +6996,7 @@
         "name": "Louis Maxwell",
         "jobTitle": "Operations Director"
       },
-      "description": "Living With Arthritis is a registered charity in England and Wales no. 1218461, independent of Arthritis UK, publishing free educational guidance about arthritis, exercise, diet, benefits and self-management for people across the United Kingdom.",
+      "description": "Living With Arthritis is a registered charity in England and Wales no. 1218461, not part of any other arthritis organisation, publishing free educational guidance about arthritis, exercise, diet, benefits and self-management for people across the United Kingdom.",
       "email": "info@livingwitharthritis.org.uk",
       "areaServed": {
         "@type": "Country",
@@ -7265,12 +7265,12 @@
     "title": "Living With Arthritis | Evidence-Based Health Guides",
     "description": "Free UK arthritis guides on joint pain, exercise, diet and PIP. Find practical self-care help from Living With Arthritis, independent charity 1218461.",
     "question": "What is Living With Arthritis?",
-    "answer": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are separate from Arthritis UK and the US Arthritis Foundation.",
+    "answer": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.",
     "updatedAt": "2026-11-22",
     "faqs": [
       {
         "q": "What is Living With Arthritis?",
-        "a": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), publishing free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information does not replace personal medical advice. We are separate from Arthritis UK and the US Arthritis Foundation."
+        "a": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), publishing free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information does not replace personal medical advice. We are not part of any other arthritis organisation."
       },
       {
         "q": "What types of arthritis do you cover?",
