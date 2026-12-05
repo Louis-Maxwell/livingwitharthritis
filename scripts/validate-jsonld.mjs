@@ -98,6 +98,12 @@ function validateBlocks(rawBlocks, entry) {
         const miss = checkRequired(item, t);
         if (miss.length) summary.missing.push(...miss.map(x => `${t}.${x}`));
       }
+      if (types.includes('BreadcrumbList') && Array.isArray(item.itemListElement)) {
+        item.itemListElement.forEach((el, i) => {
+          if (!el || !String(el.name || '').trim()) summary.missing.push(`BreadcrumbList.itemListElement[${i}].name`);
+          if (!el || !String(el.item || '').trim()) summary.missing.push(`BreadcrumbList.itemListElement[${i}].item`);
+        });
+      }
       entry.blocks.push(summary);
       if (summary.missing.length) entry.warnings.push(summary);
     }

@@ -103,6 +103,32 @@ export function distinctSeoTitle(title, _headline) {
   return cleanBrand(title).trim();
 }
 
+function labelFromItemUrl(item) {
+  if (!item) return '';
+  try {
+    const path = new URL(item, SITE_ORIGIN).pathname.replace(/\/+$/, '') || '/';
+    if (path === '/') return 'Home';
+    const slug = decodeURIComponent(path.split('/').filter(Boolean).pop() || '');
+    return slug.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+  } catch {
+    return '';
+  }
+}
+
+/** Every BreadcrumbList entry needs both a visible name and an item URL. */
+export function breadcrumbListItems(items) {
+  const out = [];
+  for (const raw of items || []) {
+    if (!raw || typeof raw !== 'object') continue;
+    const item = String(raw.item || '').trim();
+    let name = cleanBrand(raw.name).replace(/\s+/g, ' ').trim();
+    if (!name) name = labelFromItemUrl(item);
+    if (!name || !item) continue;
+    out.push({ '@type': 'ListItem', position: out.length + 1, name, item });
+  }
+  return out;
+}
+
 /** Remove invalid/retired sitewide properties, never infer review evidence. */
 export function cleanJsonLd(value) {
   if (typeof value === 'string') return cleanBrand(value);
@@ -119,6 +145,9 @@ export function cleanJsonLd(value) {
     if (key === 'medicalSpecialty' && [item].flat().some((x) =>
       typeof x === 'string' && !x.startsWith('https://schema.org/'))) continue;
     out[key] = cleanJsonLd(item);
+  }
+  if (types.includes('BreadcrumbList')) {
+    out.itemListElement = breadcrumbListItems(value.itemListElement);
   }
   return out;
 }

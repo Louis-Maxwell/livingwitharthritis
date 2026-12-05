@@ -204,7 +204,7 @@
  {
   "slug": "turmeric-and-methotrexate-interaction",
   "title": "Turmeric and Methotrexate: Evidence and Safety Questions",
-  "meta_title": "Turmeric and Methotrexate: Evidence and Safety Questions",
+  "meta_title": "Can You Take Turmeric With Methotrexate?",
   "excerpt": "Taking turmeric with methotrexate? Separate uncertain interaction claims from liver-injury warnings, food spices and supplements, and ask your pharmacist.",
   "date": "2026-09-05",
   "updated_at": "2026-12-04",
@@ -220,7 +220,7 @@
  {
   "slug": "medication-supplement-interactions-arthritis",
   "title": "Arthritis Medicines and Supplements: Interaction Checks",
-  "meta_title": "Do Supplements Interact With Arthritis Medicines? (UK)",
+  "meta_title": "Can Supplements Interact With Arthritis Medicines?",
   "excerpt": "Check supplements with arthritis medicines: methotrexate, folic acid, biologics and bought painkillers. What to show your pharmacist and when to get help.",
   "date": "2026-09-05",
   "updated_at": "2026-11-17",
@@ -3220,7 +3220,7 @@
  {
   "slug": "best-supplement-for-knee-joint",
   "title": "Best Supplement for Knee Joints? Evidence and Safety",
-  "meta_title": "Best Joint Supplement for Knees: UK Evidence",
+  "meta_title": "Best Joint Supplement for Knees? What Evidence Shows",
   "excerpt": "Knee-joint supplements explained: NICE guidance on glucosamine, evidence limits, interaction checks and questions to ask a pharmacist before buying.",
   "date": "2026-05-27",
   "updated_at": "2026-11-17",
@@ -3256,7 +3256,7 @@
   "meta_title": "Joint Replacement Surgery for Arthritis — UK Guide",
   "excerpt": "Everything you need to know about knee and hip replacement surgery on the NHS: when it's right, what to expect, and how to prepare and recover.",
   "date": "2026-06-16",
-  "updated_at": "2026-09-05T11:02:30.676Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Surgery & recovery",
   "cover": "lwa-title-joint-replacement-surgery.webp",
   "author": "Louis Maxwell",
@@ -3264,7 +3264,7 @@
   "display_order": 1002,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-joint-replacement-surgery.webp",
-  "word_count": 1263,
+  "word_count": 1281,
   "reading_minutes": 7
  },
  {
@@ -3489,7 +3489,7 @@
   "meta_title": "Mindfulness for Chronic Arthritis Pain: A Practical Guide",
   "excerpt": "Mindfulness for arthritis pain involves changing your relationship with pain rather than ignoring it. Evidence, including a 2024 trial, suggests.",
   "date": "2026-03-22",
-  "updated_at": "2026-11-01T19:24:39.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-mindfulness-chronic-pain-arthritis-guide.webp",
   "author": "Louis Maxwell",
@@ -3497,7 +3497,7 @@
   "display_order": 995,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-mindfulness-chronic-pain-arthritis-guide.webp",
-  "word_count": 1274,
+  "word_count": 1287,
   "reading_minutes": 7
  },
  {
@@ -3571,7 +3571,7 @@
  {
   "slug": "driving-with-arthritis-uk",
   "title": "Driving With Arthritis in the UK: DVLA Rules, Medicines and Help",
-  "meta_title": "Can You Drive With Arthritis? DVLA Rules and Help",
+  "meta_title": "Do I Need to Tell the DVLA I Have Arthritis?",
   "excerpt": "A UK guide to driving with arthritis: when you must tell the DVLA, medicines and the drug-driving law, driving after surgery, helpful car features, driving assessments, Motability, vehicle tax and Blue Badges.",
   "date": "2026-03-15",
   "updated_at": "2026-11-15T15:30:00.000Z",
@@ -3705,9 +3705,9 @@
  },
  {
   "slug": "anti-inflammatory-smoothie-recipes",
-  "title": "Smoothie Recipes for Arthritis: Ingredients and Safety",
-  "meta_title": "Smoothie Recipes for Arthritis: Ingredients and Safety",
-  "excerpt": "Smoothie ideas with fruit, vegetables and everyday ingredients. Check food and medicine cautions, and use recipes alongside your arthritis care.",
+  "title": "Anti-Inflammatory Smoothie Recipes for Arthritis",
+  "meta_title": "Anti-Inflammatory Smoothie Recipes for Arthritis",
+  "excerpt": "Five anti-inflammatory smoothie ideas with everyday ingredients. These are food ideas, not treatments. Keep to the NHS 150ml juice and smoothie limit.",
   "date": "2026-03-08",
   "updated_at": "2026-11-25T04:46:00.000Z",
   "category": "Diet & lifestyle",
@@ -3826,7 +3826,7 @@
   "meta_title": "Best Diet for Joint Pain UK – Anti-Inflammatory Foods",
   "excerpt": "Discover the best anti-inflammatory diet for joint pain in the UK. Evidence-based guidance on Mediterranean foods and omega-3s.",
   "date": "2026-03-08",
-  "updated_at": "2026-09-05T11:02:30.681Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "cover-0443-are-you-eating-fruits.webp",
   "author": "Louis Maxwell",
@@ -3834,7 +3834,7 @@
   "display_order": 979,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-0443-are-you-eating-fruits.webp",
-  "word_count": 1258,
+  "word_count": 1277,
   "reading_minutes": 7
  },
  {
@@ -3876,7 +3876,7 @@
   "meta_title": "Hip Exercises for Arthritis: A UK Guide",
   "excerpt": "Hip arthritis limits mobility and independence. These evidence-based exercises can reduce pain, strengthen muscles, and improve your daily life.",
   "date": "2026-03-08",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "cover-0159-elderly-couple-walk-together.webp",
   "author": "Louis Maxwell",
@@ -3884,7 +3884,7 @@
   "display_order": 976,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-0159-elderly-couple-walk-together.webp",
-  "word_count": 1520,
+  "word_count": 1541,
   "reading_minutes": 8
  },
  {
@@ -3976,7 +3976,7 @@
   "meta_title": "Best Knee Exercises for Arthritis | Living With Arthritis",
   "excerpt": "Quick answer: Knee exercises are beneficial for arthritis by strengthening muscles, particularly the quadriceps, which can act as shock absorbers and reduce.",
   "date": "2026-03-08",
-  "updated_at": "2026-11-29T15:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "lwa-title-knee-exercises-for-arthritis.webp",
   "author": "Louis Maxwell",
@@ -3984,7 +3984,7 @@
   "display_order": 972,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-knee-exercises-for-arthritis.webp",
-  "word_count": 1250,
+  "word_count": 1251,
   "reading_minutes": 7
  },
  {
@@ -4224,7 +4224,7 @@
  {
   "slug": "pip-for-arthritis-uk",
   "title": "Can You Get PIP for Arthritis? UK Points & Evidence",
-  "meta_title": "Does Arthritis Qualify for PIP? Eligibility & Evidence",
+  "meta_title": "Can You Get PIP for Arthritis? UK Eligibility",
   "excerpt": "Can you claim PIP for arthritis while working? Learn how daily living, mobility and fluctuating symptoms are assessed, and what evidence to prepare.",
   "date": "2026-03-01",
   "updated_at": "2026-11-29T15:00:00.000Z",
@@ -4272,7 +4272,7 @@
  {
   "slug": "arthritis-and-alcohol-uk",
   "title": "Arthritis and Alcohol – What You Need to Know",
-  "meta_title": "Arthritis & Alcohol UK – Safe Limits & Interactions",
+  "meta_title": "Does Alcohol Make Arthritis Worse? UK Guidance",
   "excerpt": "Can you drink alcohol with arthritis? UK guide to safe limits, medication interactions with methotrexate and NSAIDs, and how alcohol affects inflammation.",
   "date": "2026-02-22",
   "updated_at": "2026-11-29T12:00:00.000Z",
@@ -4394,7 +4394,7 @@
   "meta_title": "Cycling with Arthritis: Pain-Free Riding Guide 2024",
   "excerpt": "Complete UK guide to cycling with arthritis. Learn about benefits for knee and hip joints, choosing the right bike, e-bikes and safe riding tips for joint pain.",
   "date": "2026-02-14",
-  "updated_at": "2026-09-05T11:02:30.684Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-arthritis-and-cycling-uk.webp",
   "author": "Louis Maxwell",
@@ -4402,13 +4402,13 @@
   "display_order": 948,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-arthritis-and-cycling-uk.webp",
-  "word_count": 1230,
+  "word_count": 1229,
   "reading_minutes": 7
  },
  {
   "slug": "rheumatology-waiting-times-uk",
   "title": "Rheumatology Waiting Times – What You Can Do",
-  "meta_title": "Rheumatology Waiting Times UK – How to Cope While Waiting",
+  "meta_title": "NHS Rheumatology Waiting Times: What You Can Do",
   "excerpt": "NHS rheumatology waiting times can be months long. UK guide to what you can do while waiting, how to get seen faster, and self-management strategies.",
   "date": "2026-02-12",
   "updated_at": "2026-09-05T11:02:30.684Z",
@@ -4476,7 +4476,7 @@
   "meta_title": "Knee Exercises for Arthritis: A UK Guide",
   "excerpt": "UK physiotherapist-approved exercises for knee arthritis. Step-by-step strengthening, flexibility and aerobic exercises to reduce pain and improve mobility.",
   "date": "2026-02-06",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "lwa-title-knee-arthritis-exercises-uk.webp",
   "author": "Louis Maxwell",
@@ -4484,7 +4484,7 @@
   "display_order": 940,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-knee-arthritis-exercises-uk.webp",
-  "word_count": 3262,
+  "word_count": 3273,
   "reading_minutes": 17
  },
  {
@@ -4626,14 +4626,14 @@
   "meta_title": "Juvenile Arthritis – UK Parent's Guide to Symptoms & Care",
   "excerpt": "Comprehensive UK guide to juvenile idiopathic arthritis (JIA). Symptoms in children, diagnosis pathway, treatment options, school support and NHS resources.",
   "date": "2026-01-24",
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Carers & family",
   "cover": "lwa-title-juvenile-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "keywords": "juvenile arthritis UK, JIA children, childhood arthritis symptoms, juvenile idiopathic arthritis, arthritis in children UK, JIA treatment UK",
   "display_order": 930,
   "image_url": "/openverse/lwa-title-juvenile-arthritis-uk.webp",
-  "word_count": 1338,
+  "word_count": 1340,
   "reading_minutes": 7
  },
  {
@@ -4659,7 +4659,7 @@
   "meta_title": "Foot & Ankle Arthritis – Symptoms & Footwear UK Guide",
   "excerpt": "Foot and ankle arthritis symptoms vary by type but commonly include pain, stiffness, and swelling. For big toe arthritis, you might notice difficulty walking.",
   "date": "2026-01-20",
-  "updated_at": "2026-09-05T11:02:30.686Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "lwa-title-foot-and-ankle-arthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -4667,7 +4667,7 @@
   "display_order": 928,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-foot-and-ankle-arthritis-uk.webp",
-  "word_count": 1458,
+  "word_count": 1453,
   "reading_minutes": 8
  },
  {
@@ -4676,7 +4676,7 @@
   "meta_title": "Hip Replacement for Arthritis: NHS Guide",
   "excerpt": "Considering a hip replacement for arthritis? UK guide to NHS eligibility, types of hip replacement, recovery timeline, and physiotherapy after surgery.",
   "date": "2026-01-20",
-  "updated_at": "2026-11-29T15:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Surgery & recovery",
   "cover": "lwa-title-hip-replacement-arthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -4684,7 +4684,7 @@
   "display_order": 927,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-hip-replacement-arthritis-uk.webp",
-  "word_count": 1124,
+  "word_count": 1137,
   "reading_minutes": 6
  },
  {
@@ -4723,7 +4723,7 @@
  {
   "slug": "tens-machines-arthritis-uk",
   "title": "TENS for Arthritis: Does It Help and Is It Safe?",
-  "meta_title": "TENS Machines for Arthritis: Do They Work?",
+  "meta_title": "TENS Machine for Arthritis: Does It Help?",
   "excerpt": "Considering TENS for arthritis? Understand temporary pain relief, why NICE does not recommend it for osteoarthritis, and who should avoid using it.",
   "date": "2026-01-12",
   "updated_at": "2026-11-20T12:38:00.000Z",
@@ -4767,8 +4767,8 @@
   "display_order": 921,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-spinal-arthritis-back-pain-uk.webp",
-  "word_count": 1398,
-  "reading_minutes": 7
+  "word_count": 1408,
+  "reading_minutes": 8
  },
  {
   "slug": "arthritis-support-refugees-diverse-communities",
@@ -4809,7 +4809,7 @@
   "meta_title": "Hydrotherapy for Arthritis – Benefits & What to Expect (UK)",
   "excerpt": "Complete UK guide to hydrotherapy for arthritis. Learn about warm-water therapy benefits, finding NHS hydrotherapy pools, what happens in a session.",
   "date": "2026-01-06",
-  "updated_at": "2026-09-05T11:02:30.687Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-hydrotherapy-arthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -4817,7 +4817,7 @@
   "display_order": 919,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-hydrotherapy-arthritis-uk.webp",
-  "word_count": 1588,
+  "word_count": 1597,
   "reading_minutes": 8
  },
  {
@@ -5149,7 +5149,7 @@
   "meta_title": "Weight Management and Arthritis: The Evidence",
   "excerpt": "Every kilogram of weight loss removes roughly four kilograms of force from each knee step. The evidence on weight, inflammation and joint pain.",
   "date": "2026-06-05",
-  "updated_at": "2026-09-05T11:02:30.688Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "cover-0447-pasta-salad.webp",
   "author": "Louis Maxwell",
@@ -5157,7 +5157,7 @@
   "display_order": 226,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-0447-pasta-salad.webp",
-  "word_count": 1048,
+  "word_count": 1115,
   "reading_minutes": 6
  },
  {
@@ -5209,23 +5209,6 @@
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-expert-brief-exercise-order-pain-relief.webp",
   "word_count": 1135,
-  "reading_minutes": 6
- },
- {
-  "slug": "anti-inflammatory-shopping-list-uk",
-  "title": "An Anti-Inflammatory Shopping List for UK Supermarkets",
-  "meta_title": "An Anti-Inflammatory Shopping List for UK Supermarkets",
-  "excerpt": "Twenty-five anti-inflammatory foods you can pick up from any UK supermarket. Organised by aisle, with weekly portion targets.",
-  "date": "2026-06-04",
-  "updated_at": "2026-11-29T12:00:00.000Z",
-  "category": "Conditions",
-  "cover": "cover-0446-seared-scallops-with-edamame-garlic-pur-e-and.webp",
-  "author": "Louis Maxwell",
-  "keywords": "diet arthritis uk, diet pain relief, diet exercises uk, arthritis diet, arthritis uk, joint pain uk, an anti-inflammatory shopping list for uk supermarkets",
-  "display_order": 222,
-  "last_reviewed": "2026-10-23",
-  "image_url": "/openverse/cover-0446-seared-scallops-with-edamame-garlic-pur-e-and.webp",
-  "word_count": 1183,
   "reading_minutes": 6
  },
  {
@@ -5522,7 +5505,7 @@
   "meta_title": "Hip Pain When Climbing Stairs: Causes and Relief",
   "excerpt": "Stair-climbing loads the hip joint with three to four times body weight. Why arthritic hips struggle on stairs and the strength fixes that help most.",
   "date": "2026-05-31",
-  "updated_at": "2026-09-05T11:02:30.690Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Pain & flares",
   "cover": "lwa-title-hip-pain-climbing-stairs-causes-relief.webp",
   "author": "Louis Maxwell",
@@ -5530,7 +5513,7 @@
   "display_order": 204,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-hip-pain-climbing-stairs-causes-relief.webp",
-  "word_count": 1103,
+  "word_count": 1169,
   "reading_minutes": 6
  },
  {
@@ -5640,7 +5623,7 @@
   "meta_title": "Sarcopenia: Muscle Loss and How to Combat It",
   "excerpt": "Sarcopenia, the age-related loss of muscle mass and strength, is common but not inevitable. Here's how to recognise it and fight back.",
   "date": "2026-06-21",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-sarcopenia-muscle-loss-how-to-combat.webp",
   "author": "Louis Maxwell",
@@ -5648,7 +5631,7 @@
   "display_order": 162,
   "last_reviewed": "2026-11-17",
   "image_url": "/openverse/lwa-title-sarcopenia-muscle-loss-how-to-combat.webp",
-  "word_count": 1629,
+  "word_count": 1622,
   "reading_minutes": 9
  },
  {
@@ -5674,7 +5657,7 @@
   "meta_title": "Understanding Frailty in Older Adults – UK Guide",
   "excerpt": "Frailty is more than just getting older — it's a recognised medical syndrome. Here's what it means, what causes it, and how it can be managed.",
   "date": "2026-06-21",
-  "updated_at": "2026-09-05T11:02:30.691Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-understanding-frailty-older-adults.webp",
   "author": "Louis Maxwell",
@@ -5682,14 +5665,14 @@
   "display_order": 160,
   "last_reviewed": "2026-11-17",
   "image_url": "/openverse/lwa-title-understanding-frailty-older-adults.webp",
-  "word_count": 1324,
+  "word_count": 1319,
   "reading_minutes": 7
  },
  {
   "slug": "ginger-vs-turmeric-for-arthritis",
-  "title": "Ginger vs Turmeric for Arthritis: Evidence and Safety",
-  "meta_title": "Ginger vs Turmeric for Arthritis: Evidence and Safety",
-  "excerpt": "Compare ginger and turmeric research for arthritis, the limits of supplement evidence, possible interactions and questions for your pharmacist.",
+  "title": "Ginger vs Turmeric for Arthritis: What Evidence Shows",
+  "meta_title": "Ginger vs Turmeric for Arthritis: What Evidence Shows",
+  "excerpt": "Neither replaces prescribed treatment. How ginger and turmeric compare, what the evidence can and cannot show, and safety checks to make with a pharmacist.",
   "date": "2026-07-09",
   "updated_at": "2026-11-17",
   "category": "Diet & lifestyle",
@@ -6152,7 +6135,7 @@
  {
   "slug": "morning-stiffness-with-arthritis",
   "title": "Morning Stiffness With Arthritis: Why It Happens and What Helps",
-  "meta_title": "Morning Stiffness With Arthritis: Why It Happens and What Helps",
+  "meta_title": "Morning Stiffness With Arthritis: Why It Happens",
   "excerpt": "Why joints seize up overnight, what the length of your stiffness can tell a GP, and a gentler sequence for getting from bed to breakfast.",
   "date": "2026-11-16",
   "updated_at": "2026-11-16T21:34:34Z",
@@ -6169,7 +6152,7 @@
  {
   "slug": "walking-with-arthritis",
   "title": "Walking With Arthritis: Is It Good or Bad for Joint Pain?",
-  "meta_title": "Walking With Arthritis: Is It Good or Bad for Joint Pain?",
+  "meta_title": "Is Walking Good for Arthritis? How to Do It Safely",
   "excerpt": "Why walking suits many people with arthritis, how to find your manageable distance, and the signals that say a walk needs adjusting.",
   "date": "2026-11-16",
   "updated_at": "2026-11-29T12:00:00.000Z",
@@ -6185,7 +6168,7 @@
  {
   "slug": "what-makes-arthritis-pain-worse",
   "title": "What Causes Arthritis Pain to Get Worse?",
-  "meta_title": "What Causes Arthritis Pain to Get Worse?",
+  "meta_title": "What Makes Arthritis Pain Worse? Common Triggers",
   "excerpt": "Flares, overdoing it, underdoing it, stress, poor sleep, illness and injury: why pain fluctuates, and why a worse day does not automatically mean more damage.",
   "date": "2026-11-16",
   "updated_at": "2026-11-29T12:00:00.000Z",
@@ -6353,7 +6336,7 @@
  {
   "slug": "arthritis-blood-tests-explained-uk",
   "title": "Arthritis Blood Tests Explained: CRP, ESR, Rheumatoid Factor, Anti-CCP and More",
-  "meta_title": "Arthritis Blood Tests Explained: CRP, RF, Anti-CCP (UK)",
+  "meta_title": "Arthritis Blood Tests Explained: CRP, RF and Anti-CCP",
   "excerpt": "A plain-English UK guide to the blood tests used in arthritis: inflammation markers, antibodies, HLA-B27, urate and monitoring tests, what results mean and why no single test diagnoses most arthritis.",
   "date": "2026-10-10",
   "updated_at": "2026-11-24T19:30:00.000Z",
@@ -6861,7 +6844,7 @@
  {
   "slug": "rheumatology-appointment-what-to-expect-uk",
   "title": "First Rheumatology Appointment: What to Ask and Expect",
-  "meta_title": "First Rheumatology Appointment: A Practical UK Guide",
+  "meta_title": "What to Expect at a First Rheumatology Appointment",
   "excerpt": "Prepare for your first rheumatology appointment: symptoms, medicines, possible tests, results and questions. Clinics vary; a diagnosis may take more than one visit.",
   "date": "2026-10-10",
   "updated_at": "2026-11-18",
@@ -7212,7 +7195,7 @@
  {
   "slug": "sulfasalazine-for-arthritis-what-to-expect",
   "title": "Starting Sulfasalazine: Blood Tests, Side Effects and Warning Signs",
-  "meta_title": "Sulfasalazine for Arthritis: Starting Safely and Blood Tests",
+  "meta_title": "How Long Does Sulfasalazine Take to Work?",
   "excerpt": "A practical starting guide to sulfasalazine for inflammatory arthritis, with clear rash and infection warning signs, individual blood-test plans and medicine checks.",
   "date": "2026-09-25",
   "updated_at": "2026-11-19T20:12:00.000Z",
@@ -7549,7 +7532,7 @@
   "meta_title": "Early Signs of Gout in the Big Toe UK",
   "excerpt": "Recognising the early signs of gout in the big toe — what it feels like, how to confirm diagnosis and what to do at first attack.",
   "date": "2026-07-24",
-  "updated_at": "2026-09-05T11:02:30.694Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-early-signs-gout-big-toe.webp",
   "author": "Louis Maxwell",
@@ -7557,7 +7540,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-early-signs-gout-big-toe.webp",
-  "word_count": 1005,
+  "word_count": 1007,
   "reading_minutes": 6
  },
  {
@@ -7597,7 +7580,7 @@
  {
   "slug": "fibromyalgia-flare-ups-without-medication",
   "title": "How to Manage Fibromyalgia Flare Ups Without Medication",
-  "meta_title": "How to Manage Fibromyalgia Flare Ups Without Medication",
+  "meta_title": "Fibromyalgia Flare Ups: What Helps Without Medication",
   "excerpt": "Practical, evidence-based strategies for managing fibromyalgia flare ups without increasing medication — pacing, sleep, heat, movement and mind-body approaches.",
   "date": "2026-07-24",
   "updated_at": "2026-09-05T11:02:30.693Z",
@@ -7750,7 +7733,7 @@
   "meta_title": "How to Apply for PIP With Fibromyalgia UK",
   "excerpt": "Fibromyalgia qualifies for PIP based on functional impact, not diagnosis. Call 0800 917 2222 to start a claim. Describe your worst typical days in detail.",
   "date": "2026-07-24",
-  "updated_at": "2026-09-05T11:02:30.693Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-pip-fibromyalgia-uk-apply.webp",
   "author": "Louis Maxwell",
@@ -7758,13 +7741,13 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-pip-fibromyalgia-uk-apply.webp",
-  "word_count": 983,
-  "reading_minutes": 5
+  "word_count": 1009,
+  "reading_minutes": 6
  },
  {
   "slug": "pip-osteoarthritis-both-knees",
   "title": "PIP for Osteoarthritis in Both Knees: Evidence Guide",
-  "meta_title": "PIP for Osteoarthritis in Both Knees: Evidence Guide",
+  "meta_title": "Can You Claim PIP for Osteoarthritis in the Knees?",
   "excerpt": "PIP with osteoarthritis in both knees: explain daily living and walking difficulties, reliable activity, supporting evidence and the right UK claim route.",
   "date": "2026-07-24",
   "updated_at": "2026-12-04",
@@ -7813,7 +7796,7 @@
  {
   "slug": "swimming-exercises-hip-osteoarthritis",
   "title": "Swimming strokes for hip arthritis",
-  "meta_title": "Swimming for Hip Arthritis: Stroke Choice and Safety",
+  "meta_title": "Is Swimming Good for Hip Arthritis? Stroke Advice",
   "excerpt": "No one swimming stroke suits everyone with hip arthritis. Plan pool access, adapt painful movements and learn how swimming differs from aquatic physiotherapy.",
   "date": "2026-07-24",
   "updated_at": "2026-11-29T15:00:00.000Z",
@@ -8408,7 +8391,7 @@
   "meta_title": "JAK Inhibitors for RA: UK Safety and Monitoring",
   "excerpt": "JAK inhibitors can help control RA, but tablet treatment still needs a careful risk discussion, blood monitoring and a clear plan for infection and urgent symptoms.",
   "date": "2026-06-19",
-  "updated_at": "2026-11-20T09:35:00.000Z",
+  "updated_at": "2026-12-05T13:45:00.000Z",
   "category": "Treatments & medicines",
   "cover": "lwa-title-jak-inhibitors.webp",
   "author": "Louis Maxwell",
@@ -8672,10 +8655,10 @@
  {
   "slug": "nsaid-stomach-protection-when-you-need-a-ppi",
   "title": "NSAID Stomach Protection: When You Need a PPI",
-  "meta_title": "NSAID Stomach Protection: When You Need a PPI",
+  "meta_title": "NSAIDs and PPIs: When You Need Stomach Protection",
   "excerpt": "Quick answer: Combining a proton pump inhibitor (PPI) like omeprazole with non-steroidal anti-inflammatory drugs (NSAIDs) significantly reduces the risk.",
   "date": "2026-06-15",
-  "updated_at": "2026-09-05T11:02:30.706Z",
+  "updated_at": "2026-12-05T13:45:00.000Z",
   "category": "Treatments & medicines",
   "cover": "lwa-title-nsaid-stomach-protection-when-you-need-a-ppi.webp",
   "author": "Louis Maxwell",
@@ -8683,7 +8666,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-nsaid-stomach-protection-when-you-need-a-ppi.webp",
-  "word_count": 1213,
+  "word_count": 1230,
   "reading_minutes": 7
  },
  {
@@ -8708,7 +8691,7 @@
   "meta_title": "NSAIDs and Arthritis: Benefits, Risks and Safer Use",
   "excerpt": "NSAIDs effectively reduce arthritis pain and stiffness, with benefits often appearing within hours to days, though responses vary. Use the lowest effective.",
   "date": "2026-06-14",
-  "updated_at": "2026-09-05T11:02:30.707Z",
+  "updated_at": "2026-12-05T13:45:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-nsaids-and-arthritis-benefits-risks-and-safer-use.webp",
   "author": "Louis Maxwell",
@@ -8716,13 +8699,13 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-nsaids-and-arthritis-benefits-risks-and-safer-use.webp",
-  "word_count": 1386,
-  "reading_minutes": 7
+  "word_count": 1407,
+  "reading_minutes": 8
  },
  {
   "slug": "paracetamol-for-arthritis-pain-what-the-evidence-says",
   "title": "Paracetamol for Arthritis Pain: What the Evidence Says",
-  "meta_title": "Paracetamol for Arthritis Pain: What the Evidence Says",
+  "meta_title": "Is Paracetamol Good for Arthritis Pain? The Evidence",
   "excerpt": "Paracetamol is not a routine osteoarthritis treatment under NICE guidance. Understand the evidence, avoid doubling up on medicines, and prepare a safer medicines review.",
   "date": "2026-06-14",
   "updated_at": "2026-11-25T04:20:00.000Z",
@@ -8825,7 +8808,7 @@
   "meta_title": "Why Early Intervention Beats Late Treatment in Arthritis",
   "excerpt": "Quick answer: Catching arthritis in the first 12 weeks dramatically changes long-term outcomes. UK pathways to fast What the evidence says Why Early.",
   "date": "2026-06-12",
-  "updated_at": "2026-09-05T11:02:30.709Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Treatments & medicines",
   "cover": "lwa-title-early-arthritis-intervention-uk.webp",
   "author": "Louis Maxwell",
@@ -8833,7 +8816,7 @@
   "display_order": 0,
   "last_reviewed": "2026-11-17",
   "image_url": "/openverse/lwa-title-early-arthritis-intervention-uk.webp",
-  "word_count": 884,
+  "word_count": 894,
   "reading_minutes": 5
  },
  {
@@ -8858,7 +8841,7 @@
   "meta_title": "Can You Prevent Knee Osteoarthritis? UK Evidence Review",
   "excerpt": "Can You Prevent Knee Osteoarthritis? UK Evidence Review. Practical educational UK guidance for people living with arthritis. Information only.",
   "date": "2026-06-12",
-  "updated_at": "2026-09-05T11:02:30.710Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-preventing-knee-osteoarthritis-uk.webp",
   "author": "Louis Maxwell",
@@ -8866,7 +8849,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-preventing-knee-osteoarthritis-uk.webp",
-  "word_count": 927,
+  "word_count": 937,
   "reading_minutes": 5
  },
  {
@@ -8875,7 +8858,7 @@
   "meta_title": "Resistance Training for Arthritis: Strength for Later Life",
   "excerpt": "Quick answer: Strength training protects joints, builds bone density and slows arthritis progression. How to start What the evidence says Resistance Training.",
   "date": "2026-06-12",
-  "updated_at": "2026-09-25T09:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "lwa-title-resistance-training-arthritis-longevity.webp",
   "author": "Louis Maxwell",
@@ -8883,7 +8866,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-resistance-training-arthritis-longevity.webp",
-  "word_count": 899,
+  "word_count": 909,
   "reading_minutes": 5
  },
  {
@@ -8909,7 +8892,7 @@
   "meta_title": "Booking Accessible Hotel Rooms with Arthritis",
   "excerpt": "Quick answer: Walk-in showers, grab rails, lift access: what to ask before booking and how to vet listings on major UK What the evidence says Booking.",
   "date": "2026-06-11",
-  "updated_at": "2026-09-05T11:02:30.710Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-hotel-rooms-accessibility-arthritis.webp",
   "author": "Louis Maxwell",
@@ -8917,7 +8900,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-hotel-rooms-accessibility-arthritis.webp",
-  "word_count": 919,
+  "word_count": 929,
   "reading_minutes": 5
  },
  {
@@ -8926,7 +8909,7 @@
   "meta_title": "Travelling Abroad With Arthritis Medication: A UK Checklist",
   "excerpt": "Prescription rules, controlled medication paperwork and time-zone dosing for biologics and DMARDs (Travelling Abroad With Arthritis Medication: A UK.",
   "date": "2026-06-11",
-  "updated_at": "2026-09-05T11:02:30.710Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Treatments & medicines",
   "cover": "lwa-title-medication-management-travel-arthritis.webp",
   "author": "Louis Maxwell",
@@ -8934,7 +8917,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-medication-management-travel-arthritis.webp",
-  "word_count": 897,
+  "word_count": 907,
   "reading_minutes": 5
  },
  {
@@ -8943,7 +8926,7 @@
   "meta_title": "The Ultimate Packing List for an Arthritis Traveller",
   "excerpt": "Heat patches, compression gloves, walking poles, TENS units: what experienced patients always pack (The Ultimate Packing List for an Arthritis Traveller).",
   "date": "2026-06-11",
-  "updated_at": "2026-09-05T11:02:30.711Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "lwa-title-packing-list-arthritis-traveller.webp",
   "author": "Louis Maxwell",
@@ -8951,7 +8934,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-packing-list-arthritis-traveller.webp",
-  "word_count": 863,
+  "word_count": 873,
   "reading_minutes": 5
  },
  {
@@ -8993,7 +8976,7 @@
   "meta_title": "10 Arthritis-Friendly Hobbies UK Patients Love",
   "excerpt": "Quick answer: From gardening with adapted tools to digital photography, hobbies that bring joy without aggravating joints. What the evidence.",
   "date": "2026-06-10",
-  "updated_at": "2026-09-05T11:02:30.711Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "cover-0433-fitness-programming-greenville-aquatics.webp",
   "author": "Louis Maxwell",
@@ -9001,7 +8984,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-0433-fitness-programming-greenville-aquatics.webp",
-  "word_count": 912,
+  "word_count": 922,
   "reading_minutes": 5
  },
  {
@@ -9010,7 +8993,7 @@
   "meta_title": "How Arthritis Changes Relationships (And How to Adapt)",
   "excerpt": "Quick answer: Chronic pain affects partners, friends and family. Communication frameworks that protect relationships What the evidence says How Arthritis.",
   "date": "2026-06-10",
-  "updated_at": "2026-09-05T11:02:30.712Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Carers & family",
   "cover": "cover-0072-human-walking-cane.webp",
   "author": "Louis Maxwell",
@@ -9018,7 +9001,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-0072-human-walking-cane.webp",
-  "word_count": 873,
+  "word_count": 883,
   "reading_minutes": 5
  },
  {
@@ -9060,7 +9043,7 @@
   "meta_title": "SAD and Arthritis: A Hidden UK Connection",
   "excerpt": "SAD and Arthritis: A Hidden UK Connection. Practical educational UK guidance for people living with arthritis. Information only — not a personal diagnosis.",
   "date": "2026-06-09",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-seasonal-affective-disorder-arthritis.webp",
   "author": "Louis Maxwell",
@@ -9068,7 +9051,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-seasonal-affective-disorder-arthritis.webp",
-  "word_count": 898,
+  "word_count": 913,
   "reading_minutes": 5
  },
  {
@@ -9094,7 +9077,7 @@
   "meta_title": "The Perfect Desk Setup for UK Workers with Arthritis",
   "excerpt": "Quick answer: From monitor height to keyboard angle: an ergonomic blueprint that prevents flare-ups during long workdays. What the evidence says The Perfect.",
   "date": "2026-06-08",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "lwa-title-desk-setup-arthritis-uk-workers.webp",
   "author": "Louis Maxwell",
@@ -9102,7 +9085,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-desk-setup-arthritis-uk-workers.webp",
-  "word_count": 1043,
+  "word_count": 1053,
   "reading_minutes": 6
  },
  {
@@ -9111,7 +9094,7 @@
   "meta_title": "Arthritis at Work: Your UK Disability Rights Explained",
   "excerpt": "The Equality Act 2010 protects employees with arthritis. What 'reasonable adjustments' you can request from your employer.",
   "date": "2026-06-08",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-disability-rights-workplace-arthritis.webp",
   "author": "Louis Maxwell",
@@ -9119,7 +9102,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-disability-rights-workplace-arthritis.webp",
-  "word_count": 976,
+  "word_count": 986,
   "reading_minutes": 5
  },
  {
@@ -9128,7 +9111,7 @@
   "meta_title": "How to Pitch Flexible Working Because of Arthritis",
   "excerpt": "How to Pitch Flexible Working Because of Arthritis. Practical, free UK guidance for people living with arthritis and carers.",
   "date": "2026-06-08",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-flexible-working-arthritis-pacing.webp",
   "author": "Louis Maxwell",
@@ -9136,7 +9119,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-flexible-working-arthritis-pacing.webp",
-  "word_count": 975,
+  "word_count": 985,
   "reading_minutes": 5
  },
  {
@@ -9145,7 +9128,7 @@
   "meta_title": "Standing Desks and Arthritis: Pros, Cons and How to Use One",
   "excerpt": "Quick answer: Standing desks can help — or hurt. The conditions where they work best and the right ratio of sitting to What the evidence says Standing.",
   "date": "2026-06-08",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Diet & lifestyle",
   "cover": "lwa-title-standing-desk-arthritis-pros-cons.webp",
   "author": "Louis Maxwell",
@@ -9153,7 +9136,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-standing-desk-arthritis-pros-cons.webp",
-  "word_count": 943,
+  "word_count": 953,
   "reading_minutes": 5
  },
  {
@@ -9162,7 +9145,7 @@
   "meta_title": "A Bedtime Routine Designed for Arthritis Sufferers",
   "excerpt": "Quick answer: A 45-minute wind-down protocol combining heat, gentle stretching and sleep hygiene that improves morning What the evidence says A Bedtime.",
   "date": "2026-06-07",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-bedtime-routine-arthritis-relief.webp",
   "author": "Louis Maxwell",
@@ -9170,7 +9153,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-bedtime-routine-arthritis-relief.webp",
-  "word_count": 892,
+  "word_count": 902,
   "reading_minutes": 5
  },
  {
@@ -9196,7 +9179,7 @@
   "meta_title": "Your Circadian Rhythm and Arthritis Inflammation",
   "excerpt": "Your Circadian Rhythm and Arthritis Inflammation. Practical educational UK guidance for people living with arthritis. Plain-English UK guide (not a diagnosis).",
   "date": "2026-06-07",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Conditions",
   "cover": "lwa-title-circadian-rhythm-arthritis-inflammation.webp",
   "author": "Louis Maxwell",
@@ -9204,7 +9187,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-circadian-rhythm-arthritis-inflammation.webp",
-  "word_count": 1056,
+  "word_count": 1066,
   "reading_minutes": 6
  },
  {
@@ -9213,7 +9196,7 @@
   "meta_title": "Managing Anxiety When You Have Arthritis: A UK Guide",
   "excerpt": "Quick answer: Anxiety often travels with chronic pain. Here's how UK patients can use CBT, breathwork and What the evidence says Managing Anxiety.",
   "date": "2026-06-06",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-anxiety-arthritis-uk-guide.webp",
   "author": "Louis Maxwell",
@@ -9221,7 +9204,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-anxiety-arthritis-uk-guide.webp",
-  "word_count": 976,
+  "word_count": 986,
   "reading_minutes": 5
  },
  {
@@ -9230,7 +9213,7 @@
   "meta_title": "How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain",
   "excerpt": "CBT changes the brain's response to pain signals. Evidence from NICE and the Royal College of Physicians explains why it works for arthritis.",
   "date": "2026-06-06",
-  "updated_at": "2026-09-05T11:02:30.713Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-cbt-chronic-pain-arthritis.webp",
   "author": "Louis Maxwell",
@@ -9238,7 +9221,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-cbt-chronic-pain-arthritis.webp",
-  "word_count": 973,
+  "word_count": 983,
   "reading_minutes": 5
  },
  {
@@ -9262,9 +9245,9 @@
   "slug": "mindfulness-arthritis-beginners",
   "title": "Mindfulness for Arthritis: A 10-Minute Daily Practice",
   "meta_title": "Mindfulness for Arthritis: A 10-Minute Daily Practice",
-  "excerpt": "Mindfulness-based stress reduction (MBSR) reduces arthritis pain intensity by up to 30%. A simple starter routine you can begin tonight.",
+  "excerpt": "Mindfulness-based stress reduction (MBSR) is a structured way to practise paying attention to the present moment. A simple starter routine you can begin tonight.",
   "date": "2026-06-06",
-  "updated_at": "2026-09-05T11:02:30.714Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "lwa-title-mindfulness-arthritis-beginners.webp",
   "author": "Louis Maxwell",
@@ -9272,7 +9255,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-mindfulness-arthritis-beginners.webp",
-  "word_count": 884,
+  "word_count": 899,
   "reading_minutes": 5
  },
  {
@@ -9281,7 +9264,7 @@
   "meta_title": "Best Back Exercises for Arthritis – Spondylosis & RA (UK)",
   "excerpt": "UK physiotherapist-approved exercises for back and spinal arthritis. Step-by-step strengthening, mobility and aerobic exercises to reduce pain and improve function.",
   "date": "2026-06-05",
-  "updated_at": "2026-11-29T12:00:00.000Z",
+  "updated_at": "2026-12-05T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "lwa-title-back-arthritis-exercises-uk.webp",
   "author": "Louis Maxwell",
@@ -9289,7 +9272,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-back-arthritis-exercises-uk.webp",
-  "word_count": 1336,
+  "word_count": 1356,
   "reading_minutes": 7
  }
 ]

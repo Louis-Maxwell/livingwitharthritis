@@ -30,11 +30,9 @@ export interface SocialLink {
   enabled: boolean;
 }
 
-/** Charity Facebook Page (numeric id - vanity URL is not owned).
- * Verified 15 Nov 2026 on the charity's own Meta Business Suite:
- * asset_id 862105853655104 = "Living With Arthritis" page (6K followers, linked Instagram). */
-export const FACEBOOK_PAGE_ID = '862105853655104';
-export const FACEBOOK_PAGE_URL = `https://www.facebook.com/profile.php?id=${FACEBOOK_PAGE_ID}`;
+/** Canonical Facebook Page. The older profile.php id redirects here. */
+export const FACEBOOK_PAGE_ID = '61583723925315';
+export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315/';
 
 /** Free Facebook support group run by the charity. A group, not a profile, so it
  * is linked from the footer but kept out of the schema sameAs list. */
@@ -62,7 +60,7 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
     platform: 'facebook',
     url: FACEBOOK_PAGE_URL,
     label: 'Facebook',
-    displayName: 'Facebook',
+    displayName: 'Facebook Page',
     icon: 'Facebook',
     color: 'hover:text-blue-600',
     description: 'Connect with us on Facebook',

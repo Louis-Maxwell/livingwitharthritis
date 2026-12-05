@@ -663,7 +663,7 @@
 /how-to-sleep-with-arthritis-uk /blog/how-to-sleep-with-arthritis-uk 301
 /arthritis-and-diet-myths-uk /blog/arthritis-and-diet-myths-uk 301
 /hydrotherapy-pools-uk /blog/hydrotherapy-pools-uk 301
-/anti-inflammatory-shopping-list-uk /blog/anti-inflammatory-shopping-list-uk 301
+/anti-inflammatory-shopping-list-uk /blog/anti-inflammatory-shopping-list-for-arthritis-uk 301
 /apprenticeships-and-arthritis-a-realistic-look /blog/apprenticeships-and-arthritis-a-realistic-look 301
 /arthritis-in-older-adults /blog/arthritis-in-older-adults 301
 /arthritis-medication-guide /blog/arthritis-medication-guide 301
@@ -1547,7 +1547,7 @@
 /articles/102-pacing-techniques-arthritis-pain.pdf /blog/pacing-techniques-arthritis-pain 301
 /articles/103-flare-management-pain-spikes.pdf /blog/flare-management-pain-spikes 301
 /articles/104-expert-brief-exercise-order-pain-relief.pdf /blog/expert-brief-exercise-order-pain-relief 301
-/articles/105-anti-inflammatory-shopping-list-uk.pdf /blog/anti-inflammatory-shopping-list-uk 301
+/articles/105-anti-inflammatory-shopping-list-uk.pdf /blog/anti-inflammatory-shopping-list-for-arthritis-uk 301
 /articles/106-swimming-full-body-arthritis.pdf /blog/swimming-full-body-arthritis 301
 /articles/107-morning-routine-multi-joint-arthritis.pdf /blog/morning-routine-multi-joint-arthritis 301
 /articles/108-expert-qa-spinal-injections-vs-exercise.pdf /blog/expert-qa-spinal-injections-vs-exercise 301
@@ -2140,3 +2140,6 @@
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /healthy-habits-living-well-arthritis-ageing-uk /blog/healthy-habits-living-well-arthritis-ageing-uk 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/anti-inflammatory-shopping-list-uk /blog/anti-inflammatory-shopping-list-for-arthritis-uk 301

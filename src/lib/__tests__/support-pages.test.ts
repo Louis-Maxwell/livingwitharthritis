@@ -40,7 +40,7 @@ describe("support pages (helpline, Connect Groups, carers)", () => {
     const app = read("src/App.tsx");
     const prerender = read("scripts/prerender-routes.mjs");
     const sitemapScript = read("scripts/generate-sitemap.ts");
-    const llms = read("public/llms.txt");
+    const llms = read("public/llms-full.txt");
     for (const page of SUPPORT_PAGES) {
       expect(app).toContain(`path="${page.path}"`);
       expect(prerender).toContain(`"${page.path}"`);

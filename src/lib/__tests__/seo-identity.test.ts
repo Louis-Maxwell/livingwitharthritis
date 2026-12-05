@@ -56,7 +56,7 @@ describe("public SEO / AEO identity", () => {
     expect(CONTACT_EMAILS.info).toBe("info@livingwitharthritis.org.uk");
     expect(CONTACT_PHONE).toBe("07760 512 084");
     expect(CONTACT_PHONE_E164).toBe("+447760512084");
-    expect(FACEBOOK_PAGE_ID).toBe("862105853655104");
+    expect(FACEBOOK_PAGE_ID).toBe("61583723925315");
     expect(ORGANIZATION_PAYLOAD.founder.name).toBe("David Williams");
     expect(ORGANIZATION_PAYLOAD.contactPoint[0].telephone.replace(/\D/g, "")).toBe(
       "447760512084",
@@ -86,11 +86,13 @@ describe("public SEO / AEO identity", () => {
   it("ships one NGO + Organization node with charity 1218461", () => {
     const org = jsonLdFromIndex("root-organization-jsonld");
     expect(org["@id"]).toBe("https://livingwitharthritis.org.uk/#organization");
-    expect(org["@type"]).toEqual(
-      expect.arrayContaining(["NGO", "Organization"]),
-    );
-    expect(org["@type"]).toContain("LocalBusiness");
-    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("telephone");
+    expect(org["@type"]).toEqual(["NGO", "Organization"]);
+    expect(JSON.stringify(org)).not.toContain("LocalBusiness");
+    expect(JSON.stringify(ORGANIZATION_PAYLOAD)).not.toContain("LocalBusiness");
+    expect(org.telephone).toBe("+44 7760 512084");
+    expect(JSON.stringify(org.identifier)).toContain("CE043880");
+    expect(org).not.toHaveProperty("priceRange");
+    expect(org).not.toHaveProperty("geo");
     expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("openingHoursSpecification");
     expect(ORGANIZATION_PAYLOAD.areaServed[0].name).toBe("United Kingdom");
     expect(org["@type"]).not.toContain("MedicalOrganization");

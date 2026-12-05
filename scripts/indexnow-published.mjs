@@ -5,6 +5,29 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ORIGIN, sitemapUrls, submitUrls } from './indexnow-ping.mjs';
 
+/** URLs added since the parent commit, or still present with a different lastmod. */
+export function changedSitemapPaths(previousXml, currentXml) {
+  const dates = (xml) => {
+    const map = new Map();
+    if (!xml) return map;
+    for (const block of xml.matchAll(/<url\b[^>]*>([\s\S]*?)<\/url>/g)) {
+      const loc = block[1].match(/<loc>\s*([^<]+)\s*<\/loc>/)?.[1]?.trim().replace(/&amp;/g, '&');
+      const modified = block[1].match(/<lastmod>\s*([^<]+)\s*<\/lastmod>/)?.[1]?.trim() || '';
+      if (!loc) continue;
+      try {
+        const url = new URL(loc);
+        if (url.origin !== ORIGIN || url.search || url.hash) continue;
+        const path = url.pathname.replace(/\/$/, '') || '/';
+        map.set(path, modified);
+      } catch { /* Ignore a malformed location. */ }
+    }
+    return map;
+  };
+  const previous = dates(previousXml);
+  const current = dates(currentXml);
+  return [...current.keys()].filter((path) => previous.get(path) !== current.get(path)).sort();
+}
+
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 5 * 1024 * 1024 }).trim();
 const summary = (text) => {
   console.log(text);
@@ -79,8 +102,12 @@ async function main() {
   if (!/^[a-f0-9]{40}$/.test(revision) || revision !== git('rev-parse', 'HEAD')) throw new Error('Checkout does not match expected revision');
   const files = git('diff', '--name-only', `${revision}^`, revision).split('\n').filter(Boolean);
   const readAt = (ref, file) => { try { return JSON.parse(git('show', `${ref}:${file}`)); } catch { return null; } };
-  const paths = changedPaths(files, file => readAt(revision, file), file => readAt(`${revision}^`, file));
-  if (!paths.length) return summary('## IndexNow: no changed blog or modification-ledger URLs to notify.');
+  const readText = (ref, file) => { try { return git('show', `${ref}:${file}`); } catch { return ''; } };
+  const paths = [...new Set([
+    ...changedPaths(files, file => readAt(revision, file), file => readAt(`${revision}^`, file)),
+    ...['public/sitemap.xml', 'public/sitemap-articles.xml'].filter((file) => files.includes(file)).flatMap((file) => changedSitemapPaths(readText(`${revision}^`, file), readText(revision, file))),
+  ])].sort();
+  if (!paths.length) return summary('## IndexNow: no updated or newly published URLs to notify.');
   if (paths.length > 100) throw new Error('More than 100 changed URLs: review the batch before submitting');
   const urls = paths.map(path => ORIGIN + path);
   if (process.env.INDEXNOW !== '1') return summary(`## IndexNow dry run: ${urls.length} changed URLs. No submission.\n${urls.join('\n')}`);

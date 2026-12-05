@@ -107,7 +107,7 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
           href={FACEBOOK_GROUP_URL}
           target="_blank"
           rel="nofollow noopener noreferrer"
-          className={`${linkClassName || defaultLink} hover:text-blue-600 group`}
+          className={`${linkClassName || defaultLink} hover:text-blue-600 group${cardStyle ? ' footer-connect__link--wide' : ''}`}
           aria-label={`Join our free Facebook support group${cardStyle ? " (opens in a new tab)" : ""}`}
           title="Join our free Facebook support group"
           onClick={() => trackSocialMediaClick('facebook', context)}

@@ -15,6 +15,8 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import GeoPageActions from "@/components/geo/GeoPageActions";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
+import KeyFactsTable, { QuestionHeadings } from "@/components/seo/KeyFactsTable";
 
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { FIN_DIR_HTML } from "@/data/benefitsGuides/financialHelpDirectoryContent";
@@ -146,7 +148,27 @@ export default function BenefitsPIPGuide() {
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/benefits-pip" />
+          <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
+          <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment if arthritis limits daily living or moving around and you meet the age and residence rules. The diagnosis alone does not decide the award. In Scotland, new claims are for Adult Disability Payment.</p>
+          <KeyFactsTable
+            caption="PIP at a glance (2026/27 rates)"
+            rows={[
+              { fact: "What it looks at", detail: "How your condition affects daily living and mobility. A diagnosis of arthritis is not enough on its own." },
+              { fact: "Points", detail: "Each part is scored separately. 8 to 11 points is the standard rate. 12 or more is the enhanced rate." },
+              { fact: "Daily living, weekly", detail: "Standard £76.70. Enhanced £114.60. These are the 2026/27 rates published on GOV.UK." },
+              { fact: "Mobility, weekly", detail: "Standard £30.30. Enhanced £80.00. PIP is usually paid every four weeks." },
+              { fact: "Income and work", detail: "PIP is not means-tested. You can get it whether or not you are working. It is tax free." },
+              { fact: "Scotland", detail: "New claims in Scotland are for Adult Disability Payment, not PIP." },
+            ]}
+            sources={[
+              { href: "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027", label: "GOV.UK: benefit rates 2026 to 2027" },
+              { href: "https://www.gov.uk/pip/how-much-youll-get", label: "GOV.UK: how much PIP you'll get" },
+            ]}
+          />
+          <ClusterCanonicalNotice path="/guides/benefits-pip" />
+          <h2 id="pip-daily-living-descriptors" className="font-display text-2xl font-bold mt-8 mb-3">PIP daily living descriptors</h2>
+          <p className="text-muted-foreground leading-relaxed mb-6">Daily living descriptors are the statements used to score the ten daily living activities. The one that applies is what you can do reliably, on more than half of days.</p>
+          <QuestionHeadings items={ALL_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
           <p className="text-sm text-muted-foreground mb-6">Clinical review date not recorded.</p>
           <section id="pip-start-here" aria-labelledby="pip-start-here-heading" className="my-8 rounded-2xl border border-border/40 bg-card p-5 sm:p-6">
             <h2 id="pip-start-here-heading" className="font-display font-bold text-xl mt-0 mb-3">Start here: where are you with PIP?</h2>

@@ -34,7 +34,7 @@ describe("exercise guides (30 Nov 2026)", () => {
     const app = read("src/App.tsx");
     const sitemap = read("public/sitemap.xml");
     const prerender = read("src/data/prerender-routes.generated.json");
-    const llms = read("public/llms.txt");
+    const llms = read("public/llms-full.txt");
     for (const page of EXERCISE_GUIDES) {
       expect(app).toContain(`"${page.path}"`);
       expect(sitemap).toContain(`https://livingwitharthritis.org.uk${page.path}</loc>`);

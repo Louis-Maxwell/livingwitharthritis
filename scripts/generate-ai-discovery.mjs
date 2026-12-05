@@ -168,8 +168,81 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
   return lines.join('\n').trimEnd() + '\n';
 }
 
+/** Short discovery index. The full catalogue stays in llms-full.txt. */
+export function buildCuratedLlms() {
+  const lines = [
+    '# Living With Arthritis',
+    '',
+    'Living With Arthritis (charity 1218461) is a UK charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.',
+    '',
+    'Founded by David Williams. Operations Director: Louis Maxwell, First Contact Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
+    '',
+    'This is a discovery index, not a clinical-review certificate. Read the source page for its scope, references and review status. A page names a reviewer only when that review is recorded.',
+    '',
+    'Full text for answer engines: https://livingwitharthritis.org.uk/llms-full.txt',
+    'Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/.well-known/ai.txt | https://livingwitharthritis.org.uk/answer-engine.json',
+    '',
+    '## Primary page for each topic',
+    '',
+    '- Supplements: https://livingwitharthritis.org.uk/supplements',
+    '- PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip',
+    '- Diet: https://livingwitharthritis.org.uk/guides/diet',
+    '- Anti-inflammatory shopping list: https://livingwitharthritis.org.uk/blog/anti-inflammatory-shopping-list-for-arthritis-uk',
+    '- Osteoarthritis: https://livingwitharthritis.org.uk/conditions/osteoarthritis',
+    '- Rheumatoid arthritis: https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis',
+    '- Flare-ups: https://livingwitharthritis.org.uk/arthritis-flare-ups',
+    '',
+    '### Welfare and benefits pathways',
+    '',
+    '- PIP and benefits: https://livingwitharthritis.org.uk/guides/benefits-pip',
+    '- PIP assessment: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis',
+    '- Printable evidence diary: https://livingwitharthritis.org.uk/resources/pip-evidence-diary',
+    '',
+    '## Guides',
+    '',
+  ];
+  const guides = [
+    ['About the charity', '/about'],
+    ['Editorial standards', '/editorial-standards'],
+    ['Editorial claims policy', '/about/editorial-claims-policy'],
+    ['Evidence register', '/evidence-register'],
+    ['Can I trust this information?', '/trust'],
+    ['Exercise programmes', '/exercises'],
+    ['Exercise and arthritis', '/guides/exercise'],
+    ['Knee exercises for osteoarthritis', '/guides/knee-exercises-for-osteoarthritis'],
+    ['Hip exercises for osteoarthritis', '/guides/hip-exercises-for-osteoarthritis'],
+    ['Hand exercises for arthritis', '/guides/hand-exercises-arthritis'],
+    ['Arthritis pain relief', '/guides/arthritis-pain-relief'],
+    ['Newly diagnosed', '/guides/newly-diagnosed'],
+    ['Newly diagnosed with rheumatoid arthritis', '/guides/newly-diagnosed-rheumatoid-arthritis'],
+    ['How arthritis is diagnosed', '/guides/arthritis-diagnosis-guide'],
+    ['First rheumatology appointment', '/guides/first-rheumatology-appointment'],
+    ['What causes joint pain?', '/guides/what-causes-joint-pain'],
+    ['Self-management', '/guides/self-management-arthritis'],
+    ['Daily living', '/living-with-arthritis'],
+    ['Helpline', '/helpline'],
+    ['UK arthritis helplines', '/guides/uk-arthritis-helplines-and-support'],
+    ['Flare action plan', '/resources/flare-action-plan'],
+    ['Mediterranean-style eating', '/diet/mediterranean-diet-for-arthritis'],
+    ['Turmeric', '/supplements/turmeric'],
+    ['Free arthritis resources', '/guides/free-arthritis-resources-uk'],
+    ['Gout', '/conditions/gout'],
+    ['Fibromyalgia', '/conditions/fibromyalgia'],
+    ['Psoriatic arthritis', '/conditions/psoriatic-arthritis'],
+    ['Arthritis overview', '/conditions/arthritis'],
+    ['Working with arthritis', '/guides/work-with-arthritis'],
+    ['Questions and answers', '/faq'],
+    ['Anti-inflammatory diet', '/blog/anti-inflammatory-diet'],
+    ['Best supplements article', '/blog/best-supplements-arthritis-uk'],
+    ['PIP for arthritis', '/blog/pip-for-arthritis-uk'],
+  ];
+  for (const [label, path] of guides) lines.push(`- [${label}](https://livingwitharthritis.org.uk${path})`);
+  lines.push('');
+  return lines.join('\n');
+}
+
 export function main({ check = process.argv.includes('--check') } = {}) {
-  const output = buildDiscovery({ posts: readPublishedBlogPosts(), routes: readJson('scripts/ai-head-data.json'), priorityAnswers: readJson('src/data/priority-direct-answers.json') });
+  const output = buildCuratedLlms();
   for (const path of MIRRORS) {
     if (check) {
       if (readFileSync(resolve(path), 'utf8') !== output) throw new Error(`${path} is stale; run node scripts/generate-ai-discovery.mjs`);

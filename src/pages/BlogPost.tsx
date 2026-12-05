@@ -28,6 +28,7 @@ import { htmlToPlainText } from "@/lib/sanitize";
 import { useBlogArticle } from "@/hooks/useBlogArticle";
 import { useBlogViews } from "@/hooks/useBlogViews";
 import SocialShareButtons from "@/components/SocialShareButtons";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import ArticleBookmarkButton from "@/components/blog/ArticleBookmarkButton";
 import BlogSoftCTAs from "@/components/blog/BlogSoftCTAs";
@@ -643,6 +644,7 @@ const BlogPost = () => {
             />
           )}
 
+          {slug && <ClusterCanonicalNotice path={`/blog/${slug}`} />}
           {slug === 'cauda-equina-warning-signs-uk' && <CaudaEquinaQuestions />}
           {keyTakeaways.length < 3 && <KeyTakeaways html={htmlContent} title={article.title} />}
           <div className="lg:hidden">
