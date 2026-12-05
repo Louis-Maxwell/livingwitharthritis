@@ -6988,7 +6988,7 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## JAK Inhibitors for Rheumatoid Arthritis: Benefits, Risks and Checks
 URL: https://livingwitharthritis.org.uk/blog/jak-inhibitors-the-next-wave-of-ra-treatment
-Last updated: 2026-11-20
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: This article was revised on 20 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
@@ -8527,7 +8527,7 @@ Navigation only. Article summary and references are withheld from this discovery
 
 ## NSAIDs and Arthritis: Benefits, Risks and Safer Use
 URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks-and-safer-use
-Last updated: 2026-09-05
+Last updated: 2026-12-05
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (First Contact Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
