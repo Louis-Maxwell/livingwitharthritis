@@ -4,6 +4,7 @@ import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { isChunkLoadError, reloadOnce } from "@/lib/chunkRecovery";
 import { getStaticFallbackHtml } from "@/lib/staticFallback";
+import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 interface Props {
   children: ReactNode;
@@ -67,7 +68,7 @@ class ErrorBoundary extends Component<Props, State> {
               </button>{" "}
               for the full version.
             </p>
-            <div dangerouslySetInnerHTML={{ __html: staticHtml }} />
+            <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(staticHtml) }} />
           </div>
         );
       }
