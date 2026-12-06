@@ -135,6 +135,8 @@ export default function Donate() {
       <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Donate | Living With Arthritis" />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:site" content="@ArthritisOrgHQ" />
+      <meta name="twitter:creator" content="@ArthritisOrgHQ" />
       <meta name="twitter:title" content="Donate to Living With Arthritis | CIO 1218461" />
       <meta name="twitter:description" content={`Give to ${CHARITY.shortName} (CIO 1218461): your donation funds free UK arthritis exercises, diet guides and a real helpline. Gift Aid reclaim is not live yet — we will confirm when HMRC registration is complete.`} />
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/og/landing-share.png`} />

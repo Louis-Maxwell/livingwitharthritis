@@ -184,6 +184,8 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content={data.metaTitle} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@ArthritisOrgHQ" />
+        <meta name="twitter:creator" content="@ArthritisOrgHQ" />
         <meta name="twitter:image" content={ogImage} />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDescription} />

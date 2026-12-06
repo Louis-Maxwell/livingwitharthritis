@@ -87,7 +87,7 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
             href={link.url}
             {...(isMail
               ? {}
-              : { target: '_blank', rel: 'nofollow noopener noreferrer' })}
+              : { target: '_blank', rel: 'noopener noreferrer' })}
             className={`${linkClassName || defaultLink} ${link.color} group`}
             aria-label={`${isMail ? "Email Living With Arthritis" : `Visit ${link.displayName}${cardStyle ? " (opens in a new tab)" : ""}`}`}
             title={link.description}
@@ -106,7 +106,7 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
         <a
           href={FACEBOOK_GROUP_URL}
           target="_blank"
-          rel="nofollow noopener noreferrer"
+          rel="noopener noreferrer"
           className={`${linkClassName || defaultLink} hover:text-blue-600 group${cardStyle ? ' footer-connect__link--wide' : ''}`}
           aria-label={`Join our free Facebook support group${cardStyle ? " (opens in a new tab)" : ""}`}
           title="Join our free Facebook support group"
