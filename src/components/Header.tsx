@@ -344,25 +344,26 @@ const Header = () => {
           }`}
         >
           <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
-            {/* Logo — stick figure mark + wordmark */}
-            <button
-              onClick={() => navigate("/")}
-              aria-label="Living With Arthritis homepage"
-              data-wg-notranslate="true"
-              className="group cursor-pointer select-none shrink-0 transition-opacity hover:opacity-80"
-            >
-              <span className="sr-only">Go to homepage: </span>
-              <span className="flex flex-col items-start leading-none">
+            {/* Logo — stick figure mark + wordmark. The tagline sits OUTSIDE the
+                button on purpose: visible text on a control must be part of its
+                accessible name (WCAG 2.5.3 Label in Name), so the button carries
+                only the logo and names itself from its own content. */}
+            <div data-wg-notranslate="true" className="flex flex-col items-start leading-none shrink-0 select-none">
+              <button
+                onClick={() => navigate("/")}
+                className="group cursor-pointer select-none transition-opacity hover:opacity-80"
+              >
+                <span className="sr-only">Go to homepage: </span>
                 <SiteLogo
                   variant="full"
                   markClassName="h-7 sm:h-8 md:h-10"
                   textClassName="text-[15px] sm:text-xl md:text-2xl"
                 />
-                <span aria-hidden="true" className="mt-1 ms-9 sm:ms-11 md:ms-[3.25rem] text-[8px] sm:text-[9px] md:text-[10px] font-bold tracking-[0.18em] uppercase text-primary">
-                  Motion is Lotion
-                </span>
+              </button>
+              <span aria-hidden="true" className="mt-1 ms-9 sm:ms-11 md:ms-[3.25rem] text-[8px] sm:text-[9px] md:text-[10px] font-bold tracking-[0.18em] uppercase text-primary">
+                Motion is Lotion
               </span>
-            </button>
+            </div>
 
 
             {/* Desktop: search + theme on right of logo */}
