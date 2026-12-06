@@ -39,6 +39,7 @@ const columns = [
   {
     title: "About Arthritis",
     links: [
+      { label: "Types of arthritis", href: "/conditions/arthritis" },
       { label: "Osteoarthritis", href: "/conditions/osteoarthritis" },
       { label: "Rheumatoid Arthritis", href: "/conditions/rheumatoid-arthritis" },
       { label: "Psoriatic Arthritis", href: "/conditions/psoriatic-arthritis" },
