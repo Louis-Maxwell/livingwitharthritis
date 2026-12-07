@@ -13,13 +13,13 @@
   },
   "authoredPagesAudited": 694,
   "statusCounts": {
-    "phrase_present": 543,
-    "intent_review": 28233,
-    "content_gap": 75827
+    "phrase_present": 548,
+    "intent_review": 28403,
+    "content_gap": 75652
   },
   "invalidDeclaredTargetKeywords": 10584,
-  "searchAliases": 484,
-  "linkedBlogPages": 528,
+  "searchAliases": 488,
+  "linkedBlogPages": 527,
   "notes": [
     "Stored/generated candidates are not measured organic rankings.",
     "Literal presence and token co-occurrence do not prove intent satisfaction.",
