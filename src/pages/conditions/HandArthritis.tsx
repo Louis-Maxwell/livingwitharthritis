@@ -158,7 +158,7 @@ const HandArthritis = () => (
             severe thumb-base or finger arthritis that fails conservative care.
           </p>
         </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Louis Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
+        <MedicalReviewBadge compact reviewer="Louis Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
       </section>
 
       <section className="py-12 lg:py-16 bg-tint-green">

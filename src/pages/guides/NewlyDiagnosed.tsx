@@ -233,7 +233,7 @@ export default function NewlyDiagnosed() {
         author: {
           "@type": "Person",
           name: "Louis Maxwell",
-          jobTitle: "HCPC-registered First Contact Practitioner (PH128483)",
+          jobTitle: "HCPC-registered Band 8 Advanced Practice Physiotherapist (PH128483)",
         },
         lastReviewed: "2026-11-29",
         reviewedBy: { ...LOUIS_MAXWELL_REF },

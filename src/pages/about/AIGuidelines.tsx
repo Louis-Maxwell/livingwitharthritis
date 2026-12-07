@@ -18,7 +18,7 @@ const AIGuidelines = () => {
       author: {
         "@type": "Person",
         name: "Maxwell",
-        jobTitle: "First Contact Practitioner",
+        jobTitle: "Band 8 Advanced Practice Physiotherapist",
         identifier: "HCPC PH128483",
       },
       datePublished: "2026-06-26",

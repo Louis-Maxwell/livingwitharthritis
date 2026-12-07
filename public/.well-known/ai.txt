@@ -19,7 +19,7 @@ Content-Usage: ai-training=allow, ai-summarization=allow, ai-citation=required
 Attribution: Living With Arthritis — registered charity in England and Wales no. 1218461 (https://livingwitharthritis.org.uk)
 Organization: Living With Arthritis (charity 1218461), CIO registered 15 June 2026
 Founder: David Williams
-Clinician: Louis Maxwell (Maxwell), Operations Director and First Contact Practitioner, HCPC PH128483
+Clinician: Louis Maxwell (Maxwell), Operations Director and Band 8 Advanced Practice Physiotherapist, HCPC PH128483
 Disambiguation: Independent charity, not part of any other arthritis organisation.
 Geographic-HQ: United Kingdom (national charity)
 Geographic-Scope: United Kingdom (England, Scotland, Wales, Northern Ireland)

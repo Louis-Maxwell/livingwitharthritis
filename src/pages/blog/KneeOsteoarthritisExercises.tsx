@@ -123,7 +123,7 @@ const articleJsonLd = {
   author: {
     '@type': 'Person',
     name: 'Maxwell',
-    jobTitle: 'First Contact Practitioner — Chartered Physiotherapist',
+    jobTitle: 'Band 8 Advanced Practice Physiotherapist',
     identifier: 'HCPC PH128483',
     affiliation: {
       '@type': 'Organization',
@@ -266,7 +266,7 @@ export default function KneeOsteoarthritisExercises() {
           <div className="mb-6">
             <MedicalReviewBadge
               reviewer="Maxwell"
-              title="First Contact Practitioner"
+              title="Band 8 Advanced Practice Physiotherapist"
               credential="HCPC PH128483"
               authorSlug="maxwell"
               date="Reviewed June 2026"

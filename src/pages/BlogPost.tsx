@@ -294,7 +294,7 @@ const BlogPost = () => {
     ? "Editorial content"
     : rawAuthorCreds;
   const MAXWELL_NAME = "Louis Maxwell";
-  const MAXWELL_CREDS = "First Contact Practitioner, HCPC PH128483, CSP member";
+  const MAXWELL_CREDS = "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member";
   const rawReviewerName = article.reviewed_by || "";
   const rawReviewerCreds = article.reviewer_credentials || "";
   // Normalise any legacy placeholder credentials to the verified clinician
@@ -542,8 +542,8 @@ const BlogPost = () => {
                       <BookOpen className="w-3.5 h-3.5 text-primary" />
                       <Link to="/authors/maxwell" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
                         {selfReview
-                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 7 First Contact Practitioner). ${SELF_REVIEW_DISCLOSURE}`
-                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 7 First Contact Practitioner)`}
+                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Practice Physiotherapist). ${SELF_REVIEW_DISCLOSURE}`
+                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Practice Physiotherapist)`}
                       </Link>
                       {(blogLastReviewed || dateModifiedIso) && (
                         <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed || dateModifiedIso).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed || dateModifiedIso))}</span>
@@ -636,7 +636,7 @@ const BlogPost = () => {
           {hasVerifiedReviewer && (
             <MedicalReviewBadge
               reviewer={reviewerName}
-              title="First Contact Practitioner"
+              title="Band 8 Advanced Practice Physiotherapist"
               credential="HCPC PH128483"
               authorSlug="maxwell"
               date={updatedDate ?? publishDate}

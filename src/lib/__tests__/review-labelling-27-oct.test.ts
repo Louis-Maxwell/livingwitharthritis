@@ -7,7 +7,7 @@ import { isVerifiedMaxwellReviewer } from "@/lib/blog/review";
 /** Legacy review metadata must not attest to later editorial revisions. */
 const root = process.cwd();
 const PENDING = /pending clinical review/i;
-const CREDS = "First Contact Practitioner, HCPC PH128483, CSP member";
+const CREDS = "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member";
 
 const walk = (dir: string, out: string[] = []): string[] => {
   for (const name of readdirSync(dir)) {

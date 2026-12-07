@@ -271,7 +271,7 @@ export default function FoodsToAvoidWithArthritis() {
           </AnswerBox>
           <MedicalReviewBadge
             reviewer="Maxwell"
-            title="First Contact Practitioner"
+            title="Band 8 Advanced Practice Physiotherapist"
             credential="HCPC PH128483"
             date="June 2026"
           />

@@ -91,7 +91,7 @@ const ABOUT_FAQS = [
   {
     question: "Who reviews your medical content?",
     answer:
-      "Clinical review is led by Maxwell, a First Contact Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
+      "Clinical review is led by Maxwell, a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
   },
   {
     question: "What is free, and what might cost money?",
@@ -138,7 +138,7 @@ const teamMembers = [
   },
   {
     name: "Louis Maxwell",
-    role: "Operations Director · First Contact Practitioner",
+    role: "Operations Director · Band 8 Advanced Practice Physiotherapist",
     credentials: "HCPC PH128483 · Chartered Society of Physiotherapy",
     bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are building this with you.",
   },
@@ -252,7 +252,7 @@ const AboutUs = () => {
             </div>
           }
           title={<>About Living With Arthritis</>}
-          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered First Contact Practitioner, reviews our clinical content. We are an independent charity, building this with you."
+          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered Band 8 Advanced Practice Physiotherapist, reviews our clinical content. We are an independent charity, building this with you."
         >
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {impactStats.map((stat) => (
@@ -678,7 +678,7 @@ const AboutUs = () => {
               <div className="border border-border rounded-lg p-6 bg-background">
                 <h3 className="text-xl font-bold mb-1">Louis Maxwell</h3>
                 <p className="text-primary font-semibold mb-3 text-sm">
-                  Operations Director · First Contact Practitioner · HCPC PH128483 · CSP Member
+                  Operations Director · Band 8 Advanced Practice Physiotherapist · HCPC PH128483 · CSP Member
                 </p>
                 <p className="text-sm text-muted-foreground mb-4">
                   Clinical review &amp; a human reply when you write in
@@ -693,7 +693,7 @@ const AboutUs = () => {
                 <ul className="text-xs text-muted-foreground list-disc list-inside space-y-1">
                   <li>HCPC Registration: PH128483</li>
                   <li>CSP Member (Chartered Society of Physiotherapy)</li>
-                  <li>First Contact Practitioner in UK primary care</li>
+                  <li>Band 8 Advanced Practice Physiotherapist</li>
                 </ul>
               </div>
               <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 flex items-center justify-center">
@@ -716,10 +716,16 @@ const AboutUs = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               Clinical review is led by one named, registered clinician rather than
               an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
-              Operations Director, Band 7 First Contact Practitioner and an
+              Operations Director, Band 8 Advanced Practice Physiotherapist and an
               HCPC-registered physiotherapist (PH128483), and a member of the
               Chartered Society of Physiotherapy — reviews our clinical guides
               page by page.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Louis is currently the only clinical reviewer for this site. We do not have an
+              advisory board. Our pages give general information to help you understand
+              arthritis and talk to your care team. They are not a diagnosis or personal
+              medical advice.
             </p>
             <ul className="list-disc pl-5 space-y-2 text-foreground/90 leading-relaxed">
               <li>Writers check health statements against primary sources first: NICE guidelines, NHS pages, GOV.UK for benefits, peer-reviewed research and Cochrane reviews.</li>

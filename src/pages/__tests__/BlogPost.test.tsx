@@ -20,7 +20,7 @@ const mockArticle = {
   author: "Dr. Sarah Johnson",
   author_credentials: "MSc Physiotherapy",
   reviewed_by: "Maxwell",
-  reviewer_credentials: "First Contact Practitioner, HCPC PH128483, CSP Member",
+  reviewer_credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP Member",
   is_published: true,
   display_order: 1,
 };
