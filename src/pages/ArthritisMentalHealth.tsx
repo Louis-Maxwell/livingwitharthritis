@@ -133,7 +133,7 @@ export default function ArthritisMentalHealth() {
       author: {
         '@type': 'Person',
         name: 'Maxwell',
-        jobTitle: 'First Contact Practitioner',
+        jobTitle: 'Band 8 Advanced Practice Physiotherapist',
         identifier: 'HCPC PH128483',
       },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },

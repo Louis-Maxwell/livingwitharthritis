@@ -103,7 +103,7 @@ const CONTENT = `
 <li><strong>Newly diagnosed?</strong> Start with the <a href="/guides/newly-diagnosed">newly diagnosed guide</a>; in pain right now, see <a href="/guides/arthritis-pain-relief">arthritis pain relief</a></li>
 </ul>
 <h2 id="sources-exercise">Sources &amp; Disclaimer</h2>
-<p>This guide is based on NICE guidelines NG226 (osteoarthritis) and NG100 (rheumatoid arthritis), NHS advice and the UK Chief Medical Officers' physical activity guidelines. Self-reviewed by Louis Maxwell, First Contact Practitioner (HCPC PH128483), 10 November 2026, not an independent review. This information is educational, not a diagnosis or personal medical advice. Speak to a physiotherapist or GP before starting a new exercise programme, particularly after surgery or if you have heart or lung problems.</p>
+<p>This guide is based on NICE guidelines NG226 (osteoarthritis) and NG100 (rheumatoid arthritis), NHS advice and the UK Chief Medical Officers' physical activity guidelines. Self-reviewed by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483), 10 November 2026, not an independent review. This information is educational, not a diagnosis or personal medical advice. Speak to a physiotherapist or GP before starting a new exercise programme, particularly after surgery or if you have heart or lung problems.</p>
 `;
 
 export default function ExerciseGuide() {

@@ -62,7 +62,7 @@ const AITransparency = () => {
           </h2>
           <ul className="space-y-2 text-foreground/85">
             <li><strong>Name:</strong> Maxwell</li>
-            <li><strong>Title:</strong> First Contact Practitioner — Chartered Physiotherapist</li>
+            <li><strong>Title:</strong> Band 8 Advanced Practice Physiotherapist</li>
             <li><strong>HCPC registration:</strong> PH128483</li>
             <li><strong>Professional body:</strong> Chartered Society of Physiotherapy (CSP) Member</li>
           </ul>

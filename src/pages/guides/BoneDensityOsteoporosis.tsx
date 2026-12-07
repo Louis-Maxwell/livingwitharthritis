@@ -29,7 +29,7 @@ export default function BoneDensityOsteoporosis() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Bone Density & Osteoarthritis: Managing Both Conditions',
       description: 'Dual management for osteoarthritis and osteoporosis. Calcium, vitamin D, magnesium, exercise and screening — UK guide.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
+      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
       datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis',
@@ -71,7 +71,7 @@ export default function BoneDensityOsteoporosis() {
         Yes — they are different conditions but often coexist, especially in post-menopausal women. Osteoarthritis affects joint cartilage; osteoporosis weakens bones. Dual management focuses on calcium (700–1,200 mg/day), vitamin D, weight-bearing exercise, strength training and DEXA screening when appropriate.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
 
       <section id="difference" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. Osteoporosis vs osteoarthritis: what is the difference?</h2>

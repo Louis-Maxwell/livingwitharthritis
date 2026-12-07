@@ -160,7 +160,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           riskFactor: data.causes,
           image: ogImage,
           lastReviewed: (data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : "2026-10-26",
-          reviewedBy: (data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : { name: "Louis Maxwell", jobTitle: "First Contact Practitioner Physiotherapist", identifier: "HCPC PH128483", profileUrl: "https://livingwitharthritis.org.uk/authors/maxwell" },
+          reviewedBy: (data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : { name: "Louis Maxwell", jobTitle: "Band 8 Advanced Practice Physiotherapist", identifier: "HCPC PH128483", profileUrl: "https://livingwitharthritis.org.uk/authors/maxwell" },
         }}
         faqs={data.faqs}
         // No breadcrumbs prop: <PageBreadcrumb> below already injects its

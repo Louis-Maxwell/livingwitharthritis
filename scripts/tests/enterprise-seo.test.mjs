@@ -11,7 +11,7 @@ function nodes(html, tag) {
   visit(parse(html)); return found;
 }
 const article = { slug: 'fixture', title: 'Full patient-facing title', content: '<h2>How can I start?</h2><p>Choose an activity you can manage and discuss your plan with your care team.</p>',
-  author: 'Louis Maxwell', author_credentials: 'First Contact Practitioner, HCPC PH128483',
+  author: 'Louis Maxwell', author_credentials: 'Band 8 Advanced Practice Physiotherapist, HCPC PH128483',
   reviewed_by: 'Louis Maxwell', reviewer_credentials: 'HCPC PH128483',
   date: '2026-10-01', updated_at: '2026-10-11',
   citations: [{ label: 'NHS arthritis', url: 'https://www.nhs.uk/conditions/arthritis/' }] };

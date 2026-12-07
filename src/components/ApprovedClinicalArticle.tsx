@@ -104,7 +104,7 @@ export default function ApprovedClinicalArticle({
           {reviewDate && (
             <MedicalReviewBadge
               reviewer="Louis Maxwell"
-              title="Band 7 First Contact Practitioner"
+              title="Band 8 Advanced Practice Physiotherapist"
               credential="HCPC PH128483"
               date={formatReviewDate(reviewDate)}
             />
