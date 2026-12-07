@@ -269,7 +269,7 @@ const CONTENT = `
 <p><strong>After a knee replacement,</strong> follow your surgical team's exercise programme. Only return to a general routine like this one when your physiotherapist or surgeon says it is suitable.</p>
 
 <h2 id="group-programmes">Group programmes and NHS physiotherapy</h2>
-<p>In many areas you can refer yourself to NHS musculoskeletal (MSK) physiotherapy without seeing a GP. Ask your GP practice or check your local NHS website. Some areas also offer group exercise and education programmes for knee and hip pain, such as ESCAPE-pain, through NHS services or leisure centres. For other activities that suit knees, see our <a href="/exercises">exercise hub</a>.</p>
+<p>In many areas you can refer yourself to NHS musculoskeletal (MSK) physiotherapy without seeing a GP. Ask your GP practice or check your local NHS website. Some areas also offer group exercise and education programmes for knee and hip pain, such as ESCAPE-pain, through NHS services or leisure centres. For other activities that suit knees, see our <a href="/exercises">exercise hub</a>. For whole-body routines, see our <a href="/guides/home-exercises-for-arthritis">home exercises for arthritis</a> and our <a href="/guides/osteoarthritis-exercise-older-adults">gentle exercise for older adults with osteoarthritis</a>.</p>
 
 <h2 id="progression-and-red-flags">When should you stop and get medical help?</h2>
 <p><strong>Stop the session and rest if you get:</strong> sharp or stabbing pain, the knee locking or giving way, sudden new swelling, or pain that keeps increasing as you go.</p>
