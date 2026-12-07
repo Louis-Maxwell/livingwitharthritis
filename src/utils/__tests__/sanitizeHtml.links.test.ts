@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, expect, it } from "vitest";
-import { sanitizeHtml } from "@/utils/sanitizeHtml";
+import { jsonLdScript, sanitizeHtml } from "@/utils/sanitizeHtml";
 
 describe("sanitised outbound article links", () => {
   it.each([
@@ -25,5 +25,12 @@ describe("sanitised outbound article links", () => {
   it("removes scripts and javascript URLs before insertion", () => {
     const html = sanitizeHtml('<a href="javascript:alert(1)">bad</a><script>alert(1)</script>');
     expect(html).not.toMatch(/javascript:|<script/i);
+  });
+
+  it("escapes less-than signs in JSON-LD so a value cannot close the script tag", () => {
+    const html = jsonLdScript({ name: "</script><img src=x onerror=alert(1)>" });
+    expect(html).toContain("\\u003c");
+    expect(html).not.toContain("<");
+    expect(JSON.parse(html).name).toBe("</script><img src=x onerror=alert(1)>");
   });
 });
