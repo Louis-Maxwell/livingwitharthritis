@@ -4518,18 +4518,30 @@ Last clinically reviewed: 2026-10-23
 Q: Caregiver Burnout: Warning Signs, Prevention and UK Support Resources
 A: Caregiver burnout is a state of severe physical, mental and emotional exhaustion caused by the prolonged stress of supporting someone with a chronic condition. Recognising the warning signs early allows you to access UK support services, protect your wellbeing and continue providing safe care without compromising your own health.
 
-## Carer burnout when arthritis and frailty fill the week (UK)
+## Carer Burnout When Arthritis and Frailty Fill the Week (UK)
 URL: https://livingwitharthritis.org.uk/blog/carer-burnout-arthritis-frailty-uk
-Last updated: 2026-11-02
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
-Q: Carer burnout when arthritis and frailty fill the week (UK)
-A: Caring for someone with arthritis and frailty can be physically and emotionally tiring. Signs of burnout include exhaustion, poor sleep, low mood and irritability. A carer's assessment, respite, sharing tasks and looking after your own health can help.
-Reference: NHS: Help and support for carers — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/
-Reference: Carers UK — https://www.carersuk.org/
-Reference: NHS: NHS Talking Therapies for anxiety and depression — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
-Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Carer Burnout When Arthritis and Frailty Fill the Week (UK)
+A: Carer burnout is a state of physical, emotional and mental exhaustion that can develop when caring responsibilities continue without enough support, rest or recovery. When someone has both arthritis and frailty, care may involve fluctuating pain, reduced mobility, falls concerns, appointments and help with everyday activities. Burnout is not a personal failure. It is a sign that the caring arrangement may be asking too much of one person. Recognising the warning signs, sharing responsibilities, asking for a carer's assessment, arranging suitable breaks and seeking health support can help.
+> [!NOTE]
+> Carer burnout can develop when caring responsibilities continue without enough rest or support.
+> [!NOTE]
+> Arthritis and frailty can create unpredictable daily demands involving mobility, pain, appointments and personal care.
+> [!NOTE]
+> Physical exhaustion, sleep problems, anxiety, isolation and guilt are warning signs worth taking seriously.
+> [!NOTE]
+> A carer's assessment can identify support needs and possible ways to make caring more manageable.
+Reference: NHS – Carer's assessments — https://www.nhs.uk/conditions/social-care-and-support-guide/support-and-benefits-for-carers/carer-assessments/
+Reference: NHS – Carers' breaks and respite care — https://www.nhs.uk/conditions/social-care-and-support-guide/support-and-benefits-for-carers/carers-breaks-and-respite-care/
+Reference: Carers UK – Carer's assessment — https://www.carersuk.org/help-and-advice/practical-support/getting-care-and-support/carers-assessment/
+Reference: Carers UK – State of Caring 2025 — https://www.carersuk.org/reports/state-of-caring-2025/
+Reference: Carers UK – Work and care — https://www.carersuk.org/
+Reference: Care Act 2014 – legislation.gov.uk — https://www.legislation.gov.uk/ukpga/2014/23/contents
+Reference: GOV.UK – Carer's Leave — https://www.gov.uk/carers-leave
+Reference: GOV.UK – Carer's Allowance — https://www.gov.uk/carers-allowance
 
 ## Carer's Allowance Explained: Help If You Care for Someone With Arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/carers-allowance-help-if-you-care-for-someone
@@ -4805,16 +4817,27 @@ Reference: NHS: Care services, equipment and care homes, including personal alar
 Reference: NICE NG249: Falls assessment and prevention — https://www.nice.org.uk/guidance/ng249
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/symptoms/confusion/
 
-## Community nurses and matrons, arthritis and frailty (UK)
+## Community Nurses and Matrons: Arthritis and Frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/community-matron-arthritis-frailty-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Community nurses and matrons, arthritis and frailty (UK)
-A: Community nurses and community matrons support people with complex or several long-term conditions at home. They can help coordinate care, review symptoms and medicines, and reduce avoidable hospital visits. Access is usually through your GP practice. Roles and titles vary across the UK.
-Reference: British Geriatrics Society: Comprehensive Geriatric Assessment toolkit — https://www.bgs.org.uk/resources/resource-series/comprehensive-geriatric-assessment-toolkit-for-primary-care-practitioners
-Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
+Q: Community Nurses and Matrons: Arthritis and Frailty (UK)
+A: Community nurses, including district nurses, provide nursing care in people's homes and community settings. Community matrons are experienced nurses who may support people with complex or multiple long-term health needs, depending on local service arrangements. They may help with monitoring health, reviewing symptoms, managing wounds, supporting medicines and care plans, identifying deterioration and coordinating with other professionals. They do not replace every other professional: arthritis treatment, rehabilitation, mobility assessments and social care may require input from specialist teams.
+> [!NOTE]
+> Community nurses provide nursing care in people's homes and community settings.
+> [!NOTE]
+> District nurses can support wound care, long-term conditions and complex nursing needs.
+> [!NOTE]
+> Community matrons may coordinate care for people with multiple or complex conditions.
+> [!NOTE]
+> Arthritis and frailty can affect mobility, pain, nutrition, personal care and independence.
+Reference: NHS England – Standardising community health services: core component descriptions — https://www.england.nhs.uk/
+Reference: NHS England – Best practice guide for NHS frailty pathways — https://www.england.nhs.uk/
+Reference: NICE NG56 – Multimorbidity: clinical assessment and management — https://www.nice.org.uk/guidance/ng56
+Reference: Care Quality Commission – Primary and community care — https://www.cqc.org.uk/
+Reference: Nuffield Trust – District nursing: understanding the decline and mapping the future — https://www.nuffieldtrust.org.uk/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Waiting for a community occupational therapist with arthritis: what to do in the meantime (UK guide)
@@ -5429,16 +5452,30 @@ Reference: NHS: Side effects of methotrexate — https://www.nhs.uk/medicines/me
 Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
-## Joint pain, frailty and comfort-focused care (UK)
+## Joint Pain, Frailty and Comfort-Focused Care (UK)
 URL: https://livingwitharthritis.org.uk/blog/end-of-life-joint-pain-frailty-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Joint pain, frailty and comfort-focused care (UK)
-A: When frailty is advanced or someone is nearing the end of life, the focus often shifts to comfort. Joint pain can be eased with positioning, gentle movement, pressure care and suitable medicines. Palliative care teams, GPs and community nurses can help, and care planning makes wishes clear.
-Reference: NHS: End of life care — https://www.nhs.uk/conditions/end-of-life-care/
-Reference: NHS: End of life care — advance statements and planning — https://www.nhs.uk/conditions/end-of-life-care/planning-ahead/advance-statement/
+Q: Joint Pain, Frailty and Comfort-Focused Care (UK)
+A: Comfort-focused care aims to reduce suffering and help a person live as comfortably and meaningfully as possible. For someone with arthritis and frailty, it may involve reviewing pain relief, improving sleep, adapting daily activities, supporting mobility, reducing unnecessary treatment burden and helping family carers. It can be provided alongside treatments intended to manage or slow health conditions. Palliative care may also be appropriate when someone has complex symptoms or a life-limiting condition. Neither comfort-focused care nor palliative care automatically means that a person is in their final days. The care plan should be individual, regularly reviewed and guided by the person's preferences.
+> [!NOTE]
+> Comfort-focused care aims to improve quality of life, dignity and symptom control.
+> [!NOTE]
+> It does not automatically mean stopping treatment or approaching the end of life.
+> [!NOTE]
+> Arthritis pain and frailty should be managed together, with attention to the person's overall health.
+> [!NOTE]
+> Medication reviews, gentle movement, practical adaptations and emotional support can all contribute to comfort.
+Reference: NICE – Older people with social care needs and multiple long-term conditions (NG22) — https://www.nice.org.uk/guidance/ng22
+Reference: NICE – Multimorbidity: clinical assessment and management (NG56) — https://www.nice.org.uk/guidance/ng56
+Reference: NICE – End of life care for adults: service delivery (NG142) — https://www.nice.org.uk/guidance/ng142
+Reference: NICE – Supporting adult carers (NG150) — https://www.nice.org.uk/guidance/ng150
+Reference: NHS – Why plan ahead for end-of-life care? — https://www.nhs.uk/conditions/end-of-life-care/
+Reference: NHS England – Universal Principles for Advance Care Planning — https://www.england.nhs.uk/publication/universal-principles-for-advance-care-planning/
+Reference: NHS England – Urgent community care: clinical decision-making framework — https://www.england.nhs.uk/
+Reference: NHS England – Frailty pathways — https://www.england.nhs.uk/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Energy Management and Pacing: Daily Planning for Arthritis Fatigue
@@ -5888,29 +5925,30 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
-## Community falls response if you live with arthritis (UK)
+## Community Falls Response If You Live With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/falls-response-service-arthritis-uk
-Last updated: 2026-11-02
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-11-02
-Q: Community falls response if you live with arthritis (UK)
-A: If you fall and cannot get up, ambulance crews or local falls response teams may help you up and check you over. A personal alarm helps you call for help. After any fall, tell your GP, as you may benefit from a falls assessment.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: Community Falls Response If You Live With Arthritis
+A: If you fall and may have injured your head, back, neck or hip, or cannot get up, call 999. If you have fallen and may be in pain, injured or unwell but it is not clearly a life-threatening emergency, contact NHS 111 for urgent advice. Do not try to lift someone from the floor yourself. After an appropriate clinical assessment, some people may be supported by an Urgent Community Response (UCR) team or local falls service. These teams may provide assessment and treatment at home, depending on local availability and the person's needs. A person living with frailty who has fallen should be offered a comprehensive falls assessment under NICE guidance.
 > [!NOTE]
-> If you fall and cannot get up, or you may be seriously injured, call 999.
+> Arthritis can make falling, getting up and recovering more difficult.
 > [!NOTE]
-> A personal alarm or telecare system can help you call for help if you cannot reach a phone.
+> Call 999 if a person may have injured their head, back, neck or hip, or cannot get up.
 > [!NOTE]
-> Tell your GP after a fall. You may be offered a falls assessment and help to reduce the chance of falling again.
+> Contact NHS 111 for urgent advice if someone has fallen and may be in pain, injured or unwell.
 > [!NOTE]
-> Strength and balance exercise is a core part of preventing further falls, alongside checking home hazards.
-Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NICE NG249: Falls assessment and prevention — https://www.nice.org.uk/guidance/ng249
-Reference: NHS: When to call 999 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
-Reference: NHS: Care services, equipment and telecare — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
-Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
-Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
-Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+> Community falls response and Urgent Community Response services may provide assessment and support at home when appropriate.
+Reference: NHS – Falls: what to do and when to get help — https://www.nhs.uk/conditions/falls/
+Reference: NICE NG249 – Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NICE – Comprehensive falls assessment — https://www.nice.org.uk/guidance/ng249
+Reference: NICE – Interventions to reduce the risk of falls — https://www.nice.org.uk/guidance/ng249
+Reference: NHS – Head injury and concussion — https://www.nhs.uk/conditions/head-injury-and-concussion/
+Reference: NHS England – Urgent community response — https://www.england.nhs.uk/urgent-emergency-care/
+Reference: NHS England – Community-based falls response — https://www.england.nhs.uk/urgent-emergency-care/
+Reference: Leeds Community Healthcare – Falls service — https://www.leedscommunityhealthcare.nhs.uk/
 
 ## Fatty Fish and Omega-3s: The Evidence for Arthritis Pain
 URL: https://livingwitharthritis.org.uk/blog/fatty-fish-omega-3-arthritis-evidence
@@ -6330,17 +6368,27 @@ Reference: NHS: Dehydration — https://www.nhs.uk/conditions/dehydration/
 Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219
 Reference: Versus Arthritis: Gout — https://www.versusarthritis.org/about-arthritis/conditions/gout/
 
-## GP frailty registers if you also live with arthritis (UK)
+## GP Frailty Registers If You Also Live With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/gp-frailty-register-arthritis-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: GP frailty registers if you also live with arthritis (UK)
-A: GP practices may identify people living with frailty, for example using the electronic frailty index in England. Being identified can lead to a medicine review, falls assessment and care planning. It does not mean your care will be reduced.
-Reference: British Geriatrics Society: Comprehensive Geriatric Assessment toolkit — https://www.bgs.org.uk/resources/resource-series/comprehensive-geriatric-assessment-toolkit-for-primary-care-practitioners
-Reference: Rockwood K et al. A global clinical measure of fitness and frailty in elderly people. CMAJ 2005 — https://doi.org/10.1503/cmaj.050051
-Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
+Q: GP Frailty Registers If You Also Live With Arthritis
+A: A GP frailty register is a way for a practice to identify people who may benefit from extra, proactive support because of frailty. It is not a judgement about someone’s worth, and it is not the same as a diagnosis of arthritis or a declaration that a person cannot live independently. Arthritis does not automatically place someone on a frailty register. Pain, reduced movement, falls, other health conditions and day-to-day function may, however, be relevant when a clinician considers the whole picture.
+> [!NOTE]
+> Arthritis does not automatically mean frailty.
+> [!NOTE]
+> A GP frailty register helps identify people who may benefit from proactive support.
+> [!NOTE]
+> The eFI is a risk-identification tool, not a diagnosis.
+> [!NOTE]
+> A clinical review should consider the whole person, including mobility, medicines, falls and daily life.
+Reference: NICE – Multimorbidity: clinical assessment and management (NG56) — https://www.nice.org.uk/guidance/ng56
+Reference: NHS England – Electronic Frailty Index and identifying frailty — https://www.england.nhs.uk/
+Reference: NHS England – Proactive care and frailty guidance — https://www.england.nhs.uk/
+Reference: British Medical Association – Frailty guidance — https://www.bma.org.uk/
+Reference: Welsh Government – GP implementation guidance on frailty (2025) — https://www.gov.wales/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Asking for a GP home visit when arthritis and frailty keep you indoors (UK)
@@ -8451,17 +8499,27 @@ Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/stre
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
-## Morning stiffness and frailty: a slower start that still starts (UK)
+## Morning Stiffness and Frailty: A Slower Start That Still Starts (UK)
 URL: https://livingwitharthritis.org.uk/blog/morning-stiffness-frailty-routine-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Morning stiffness and frailty: a slower start that still starts (UK)
-A: Morning stiffness is common in arthritis. In osteoarthritis, it usually eases within 30 minutes. Stiffness lasting longer may suggest inflammatory arthritis or polymyalgia rheumatica and should be checked. A slower, planned start with gentle movement, warmth and rest helps.
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Polymyalgia rheumatica — https://www.nhs.uk/conditions/polymyalgia-rheumatica/
+Q: Morning Stiffness and Frailty: A Slower Start That Still Starts (UK)
+A: Morning stiffness can make it harder to get moving after sleep, particularly when arthritis, muscle weakness, fatigue or frailty are also present. Try allowing extra time, changing position slowly, warming stiff joints, beginning with gentle movements and sitting down for tasks that cause tiredness or unsteadiness. Keep the routine individual and manageable. If stiffness is new, worsening, unusually prolonged or accompanied by swollen joints or other symptoms, speak to your GP or rheumatology team. Do not assume every change is simply part of ageing.
+> [!NOTE]
+> Morning stiffness can be harder to manage when arthritis and frailty occur together.
+> [!NOTE]
+> Give yourself time; do not rush from bed to standing.
+> [!NOTE]
+> Gentle movement, warmth and seated activities may make the morning more manageable.
+> [!NOTE]
+> Pacing helps spread effort across the day.
+Reference: NHS – Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS – Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: NICE – Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NHS – Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+Reference: NICE – Falls: assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/recommendations
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Morning Stiffness With Arthritis: Why It Happens and What Helps
@@ -8529,17 +8587,25 @@ Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance
 Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
-## Naps or inactivity? Rest and arthritis when you are frail (UK)
+## Naps or Inactivity? Rest and Arthritis When You Are Frail (UK)
 URL: https://livingwitharthritis.org.uk/blog/naps-versus-inactivity-arthritis-frailty-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Naps or inactivity? Rest and arthritis when you are frail (UK)
-A: Rest is important, but long periods of sitting or lying can increase stiffness and muscle loss. Short naps may help some people, while long daytime sleeps can disrupt night sleep. Breaking up sitting time with gentle movement helps.
-Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
-Reference: NHS: Insomnia — https://www.nhs.uk/conditions/insomnia/
-Reference: NHS: Tiredness and fatigue — https://www.nhs.uk/conditions/tiredness-and-fatigue/
+Q: Naps or Inactivity? Rest and Arthritis When You Are Frail (UK)
+A: Rest is important when you live with arthritis and frailty, but spending too much time inactive can gradually reduce strength, balance and confidence. The aim is not to avoid naps or force yourself to stay active all day. It is to find a healthy balance between rest, gentle movement and activities that matter to you.
+> [!NOTE]
+> Rest is valuable; prolonged inactivity can gradually reduce strength and mobility.
+> [!NOTE]
+> Naps can be useful, but they should not routinely replace most daytime activity.
+> [!NOTE]
+> Arthritis-related fatigue may not disappear just by sleeping.
+> [!NOTE]
+> Frail people can benefit from small, regular amounts of suitable movement.
+Reference: NHS – Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+Reference: UK Chief Medical Officers – Physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NICE NG249 – Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Neck osteoarthritis, frailty and balance when looking down (UK)
@@ -9058,18 +9124,28 @@ Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
-## Home-visit physiotherapy for frail osteoarthritis (UK)
+## Home-Visit Physiotherapy for Frail People With Osteoarthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/physiotherapy-home-visit-frail-oa-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Home-visit physiotherapy for frail osteoarthritis (UK)
-A: Physiotherapists may visit at home if you cannot easily attend a clinic, for example after a hospital stay or during reablement. Visits usually include an assessment, a tailored exercise plan and advice on walking aids. Keeping up exercises between visits helps.
+Q: Home-Visit Physiotherapy for Frail People With Osteoarthritis (UK)
+A: Home-visit physiotherapy, sometimes called domiciliary or community physiotherapy, brings assessment and rehabilitation into a person's home when travelling to a clinic is difficult or unsafe. For someone living with frailty and osteoarthritis, a physiotherapist can assess movement, strength, balance, walking and everyday tasks in the environment where those activities happen. They can agree realistic goals and teach an individual programme of exercises and practical strategies. Availability and eligibility vary between NHS areas, so ask a GP, hospital team or local community physiotherapy service what is offered.
+> [!NOTE]
+> Home-visit physiotherapy can remove the travel barrier for some people with frailty and osteoarthritis.
+> [!NOTE]
+> Assessment should focus on the person's goals, mobility, strength, balance and daily activities.
+> [!NOTE]
+> Exercise should be individualised, progressive and realistic; some initial discomfort can occur.
+> [!NOTE]
+> Falls risk and home hazards may need a wider assessment and support from other professionals.
+Reference: NICE guideline NG226: Osteoarthritis in over 16s — diagnosis and management — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG74: Intermediate care including reablement — https://www.nice.org.uk/guidance/ng74
-Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-exercises/
+Reference: NICE guideline NG249: Falls — assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
+Reference: Lancashire and South Cumbria NHS Foundation Trust: Community / domiciliary physiotherapy information — https://www.lscft.nhs.uk/
+Reference: Berkshire Healthcare NHS Foundation Trust: Community Physiotherapy — https://www.berkshirehealthcare.nhs.uk/
+Reference: Hertfordshire Community NHS Trust: Frailty and community services — https://www.hct.nhs.uk/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## PIP Refused for Fibromyalgia? Reconsideration and Appeal
@@ -11003,17 +11079,27 @@ A: Toe arthritis can make everyday activities such as walking, standing, climbin
 Reference: NICE NG226: Osteoarthritis — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
-## Toilet frames and raised seats for arthritis and frailty (UK)
+## Toilet Frames and Raised Seats for Arthritis and Frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/toilet-frame-arthritis-frailty-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Toilet frames and raised seats for arthritis and frailty (UK)
-A: Toilet frames and raised seats can make sitting down and standing up from the toilet easier and safer. An occupational therapist can assess what you need. Equipment may be available from your local council or NHS.
-Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
-Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
-Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Q: Toilet Frames and Raised Seats for Arthritis and Frailty (UK)
+A: A raised toilet seat increases the height of the toilet, reducing how far you need to bend your hips and knees. A toilet frame provides handholds on either side to help you lower yourself onto the toilet and push back up. Some products combine both features. The most suitable option depends on your joint movement, leg and arm strength, balance, toilet design, available space and ability to use the equipment safely. An occupational therapist can assess your needs and recommend suitable equipment.
+> [!NOTE]
+> Toilet frames and raised seats can make toileting easier for some people with arthritis and frailty.
+> [!NOTE]
+> Raised seats reduce the amount of bending needed.
+> [!NOTE]
+> Toilet frames provide handholds for sitting and standing.
+> [!NOTE]
+> Some people benefit from a combination of both.
+Reference: Living Made Easy – Adapting your home: the bathroom — https://livingmadeeasy.org.uk/
+Reference: Kingston and Richmond NHS – Freestanding toilet frame and raised toilet seat equipment leaflets — https://www.kingstonandrichmond.nhs.uk/
+Reference: Age UK – Disability equipment and home adaptations — https://www.ageuk.org.uk/information-advice/care/using-equipment/
+Reference: NHS – Social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
+Reference: NHS – Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Topical NSAIDs in later life: safer pain relief for knee and hand osteoarthritis (UK guide)
@@ -11532,17 +11618,27 @@ Q: Weight Management and Arthritis: The Evidence
 A: Weight management is an effective strategy for managing arthritis symptoms. NICE NG226 says that if you have osteoarthritis and are living with overweight or obesity, any amount of weight loss is likely to be beneficial, but losing 10% of body weight is likely to be better than 5% (https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). It does not say that weight loss matches a medicine. This is achieved through consistent, small changes, tracking outcomes like pain on waking, longest pain-free intervals, and functional improvements.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
-## Wet rooms and arthritis: washing when you are frail (UK)
+## Wet Rooms and Arthritis: Washing When You Are Frail (UK)
 URL: https://livingwitharthritis.org.uk/blog/wet-rooms-arthritis-frailty-washing-uk
-Last updated: 2026-11-20
-Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Last updated: 2026-12-07
+Author: Living With Arthritis
+Review note: Expanded edition published on Louis Maxwell's approval on 7 December 2026. The sudden-confusion emergency advice corrected on 20 November 2026 is kept in the 'When to get help' section. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Wet rooms and arthritis: washing when you are frail (UK)
-A: A wet room or level-access shower removes the step into a bath or shower tray, one of the riskiest transfers at home. Seats, grab rails, lever taps and non-slip flooring help. An occupational therapist can assess your needs, and a Disabled Facilities Grant may help with costs.
-Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
-Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
-Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Q: Wet Rooms and Arthritis: Washing When You Are Frail (UK)
+A: A wet room can make washing easier for some people living with arthritis or frailty because it can provide level access, more room to move and space for suitable equipment. However, a wet room is not automatically safe: flooring, drainage, grab rails, seating, lighting and the person's ability to transfer all matter. An occupational therapist (OT) can help assess what changes are appropriate.
+> [!NOTE]
+> Wet rooms can make shower access easier for some people with arthritis or frailty.
+> [!NOTE]
+> Level access does not remove every bathroom hazard.
+> [!NOTE]
+> Shower seats, grab rails and handheld shower heads may improve comfort and independence.
+> [!NOTE]
+> Equipment and rails must be suitable for the person and correctly installed.
+Reference: NHS – Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Reference: he-bathroom/ GOV.UK – Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
+Reference: GOV.UK – Disabled Facilities Grant eligibility — https://www.gov.uk/disabled-facilities-grants/eligibility
+Reference: NICE – Falls: assessment and prevention — https://www.nice.org.uk/guidance/NG249/chapter/recommendations
+Reference: Living Made Easy – Adapting your home: the bathroom — https://livingmadeeasy.org.uk/dlf-factsheets/adapting-your-home-the-bathroom
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## What Is Arthritis? Symptoms, Types and Next Steps
