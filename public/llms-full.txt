@@ -4258,13 +4258,13 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
 Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 
-## Supplements for Joint Pain: Evidence and Safety (UK)
+## Best Supplements for Joint Pain and Stiffness: UK Evidence
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain
 Last updated: 2026-11-25
 Author: Louis Maxwell (First Contact Practitioner, HCPC PH128483)
 Review note: Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.
 Clinical review: no named reviewer recorded.
-Q: Supplements for Joint Pain: Evidence and Safety (UK)
+Q: Best Supplements for Joint Pain and Stiffness: UK Evidence
 A: There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.
 > [!NOTE]
 > There is no single best supplement for everyone with joint pain.

@@ -33,7 +33,11 @@ const ScrollProgress = memo(() => {
     };
   }, []);
 
+  // WCAG: all page content must sit inside a landmark. The bar is fixed and
+  // pointer-events-none, so wrap it in a named region landmark; the
+  // progressbar itself and its classes are unchanged.
   return (
+    <div role="region" aria-label="Reading progress" className="contents">
     <div
       role="progressbar"
       aria-label="Reading progress"
@@ -47,6 +51,7 @@ const ScrollProgress = memo(() => {
         className="reading-progress h-full w-full origin-left bg-primary will-change-transform"
         style={{ transform: "scaleX(0)" }}
       />
+    </div>
     </div>
   );
 });

@@ -75,6 +75,8 @@ export default function HomeHead() {
         content="People walking together — Living With Arthritis free joint-pain support"
       />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:site" content="@ArthritisOrgHQ" />
+      <meta name="twitter:creator" content="@ArthritisOrgHQ" />
       <meta name="twitter:image" content={`${SITE_URL}/og/landing-share.png`} />
       <meta
         name="twitter:image:alt"
