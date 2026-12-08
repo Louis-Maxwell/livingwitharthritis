@@ -440,7 +440,7 @@ export const COMPARISON_CONTENT: Record<string, ComparisonArticle> = {
   "/guides/mediterranean-diet-vs-anti-inflammatory-diet": {
     "path": "/guides/mediterranean-diet-vs-anti-inflammatory-diet",
     "title": "Mediterranean vs Anti-Inflammatory Diet: Compared",
-    "metaDescription": "No: a Mediterranean-style diet is a defined eating pattern; an anti-inflammatory diet has no single definition. How they overlap and what NICE says.",
+    "metaDescription": "Mediterranean vs anti-inflammatory vs AIP diet for arthritis: how they differ, where they overlap and what NICE says about food and arthritis.",
     "intro": "Mediterranean-style eating and diets labelled 'anti-inflammatory' often include similar foods, but the labels do not prove that a diet will reduce arthritis pain. This guide explains the overlap, what NICE says about rheumatoid arthritis and osteoarthritis, and how to make balanced food choices without unnecessary restrictions or supplement promises.",
     "optionA": {
       "name": "Mediterranean diet",
@@ -479,6 +479,14 @@ export const COMPARISON_CONTENT: Record<string, ComparisonArticle> = {
         "paragraphs": [
           "Do not routinely cut out gluten, dairy or nightshade vegetables to treat arthritis. If you have a diagnosed allergy, coeliac disease or another condition needing a special diet, follow your own clinical advice. Otherwise, discuss a proposed exclusion with a registered dietitian before removing a food group.",
           "Food and supplement capsules are not interchangeable. This comparison does not recommend an arthritis supplement or dose. NICE says not to offer glucosamine for osteoarthritis because there is no strong evidence of benefit. Ask a pharmacist or your healthcare team about supplement safety and interactions, and do not replace prescribed medicines with supplements."
+        ]
+      },
+      {
+        "heading": "What about the AIP (autoimmune protocol) diet?",
+        "paragraphs": [
+          "The autoimmune protocol (AIP) is a strict elimination diet. It removes groups of foods such as grains, dairy, eggs, legumes and nightshade vegetables for a period, then reintroduces them one at a time. That is a different approach from Mediterranean-style eating, which focuses on balance rather than removing whole food groups.",
+          "NICE's rheumatoid arthritis guidance does not mention AIP specifically. It says there is no strong evidence that changing your diet will help your arthritis, but you can be encouraged to follow Mediterranean diet principles.",
+          "Cutting out many foods at once can make it harder to eat a balanced diet. Do not stop prescribed medicines. If you are thinking about AIP or any elimination diet, talk to your GP, rheumatology team or a registered dietitian first, especially if you are underweight, frail, pregnant or losing weight without trying."
         ]
       },
       {
@@ -865,7 +873,7 @@ export const COMPARISON_META_DESCRIPTIONS: Record<string, string> = {
   "/guides/physio-self-referral-vs-gp-referral":
     "UK healthcare physio self-referral vs GP referral: which is faster in the UK for arthritis, what each route offers, and how to know when a GP appointment is still the right first step.",
   "/guides/pip-vs-attendance-allowance":
-    "PIP vs Attendance Allowance for arthritis: which UK benefit fits which age group, how the eligibility criteria differ, and whether you should ever try to switch between them.",
+    "PIP or Attendance Allowance? Compare the age and care rules, and find out what changes when you reach State Pension age.",
   "/guides/blue-badge-vs-disability-parking":
     "Blue Badge vs general disability parking bays: how the UK Blue Badge scheme actually works for arthritis, how to apply, and what the difference is between council bays and Blue Badge entitlement.",
   "/guides/wet-vs-dry-heat-therapy":

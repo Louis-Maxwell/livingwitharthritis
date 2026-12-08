@@ -1,6 +1,7 @@
 // Specific editorial titles shared by the crawler head and client head.
 // No automatic word padding or changes to the charity name.
 export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
+  "/guides/pip-vs-attendance-allowance": "PIP vs Attendance Allowance: Differences and Who Can Claim",
   "/conditions/elbow-arthritis": "Elbow Arthritis in the UK: Causes, Treatment & Exercises",
   "/arthritis-support": "Arthritis Support Directory: Local Help Across the UK",
   "/guides/exercise": "Arthritis Exercises at Home: Knee, Hip & Hand Routines",
