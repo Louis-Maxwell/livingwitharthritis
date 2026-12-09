@@ -161,7 +161,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       "How arthritis symptoms present in the UK — joint pain, morning stiffness, swelling and fatigue — and which patterns need a prompt GP appointment.",
     h1: "Arthritis symptoms: what to notice before a diagnosis has a name",
     related: [
-      { label: "Arthritis overview", href: "/library/arthritis" },
+      { label: "Arthritis overview", href: "/conditions/arthritis" },
       { label: "Osteoarthritis guide", href: "/conditions/osteoarthritis" },
       { label: "Arthritis pain relief", href: "/guides/arthritis-pain-relief" },
       { label: "Understanding pain", href: "/guides/understanding-pain" },

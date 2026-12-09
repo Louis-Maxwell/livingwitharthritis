@@ -128,7 +128,6 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "lwa-archive-morning-stiffness": "morning-routine-multi-joint-arthritis",
   "lwa-archive-spine-exercises-for-arthritis": "back-arthritis-exercises-uk",
   "lwa-archive-home-exercise-programme-for-arthritis": "arthritis-exercises-uk-clinical",
-  "lwa-archive-arthritis-statistics-in-the-uk": "lwa-archive-what-is-arthritis",
   "lwa-archive-living-well-with-arthritis": "lwa-archive-daily-living-tips-for-arthritis",
   "lwa-archive-joint-swelling": "lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
   "lwa-archive-arthritis-treatment-options": "arthritis-treatment-hub",

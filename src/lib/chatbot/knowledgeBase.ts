@@ -1845,7 +1845,7 @@ Track duration for your clinician. Movement hub: **/exercises**. Condition overv
 - Flares and better days
 
 **Where to start on this site**
-- Condition pillars → **/conditions/osteoarthritis**, **/conditions/arthritis**, **/library/arthritis**
+- Condition pillars → **/conditions/osteoarthritis**, **/conditions/arthritis**
 - Movement (*Motion is Lotion*) → **/guides/exercise** and **/exercises**
 - Pain relief (educational) → **/guides/arthritis-pain-relief**
 - Diet & supplements caution → **/guides/diet**, **/supplements**

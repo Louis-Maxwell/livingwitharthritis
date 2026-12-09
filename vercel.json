@@ -5349,7 +5349,7 @@
     },
     {
       "source": "/lwa-archive-what-is-arthritis",
-      "destination": "/blog/lwa-archive-what-is-arthritis",
+      "destination": "/conditions/arthritis",
       "statusCode": 301
     },
     {
@@ -6429,7 +6429,7 @@
     },
     {
       "source": "/blog/lwa-archive-arthritis-statistics-in-the-uk",
-      "destination": "/blog/lwa-archive-what-is-arthritis",
+      "destination": "/conditions/arthritis",
       "statusCode": 301
     },
     {
@@ -6469,7 +6469,7 @@
     },
     {
       "source": "/what-is-arthritis",
-      "destination": "/blog/what-is-arthritis",
+      "destination": "/conditions/arthritis",
       "statusCode": 301
     },
     {
@@ -9635,6 +9635,21 @@
     {
       "source": "/what-to-read-if-nobody-understands-your-arthritis",
       "destination": "/blog/what-to-read-if-nobody-understands-your-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/library/arthritis",
+      "destination": "/conditions/arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-arthritis",
+      "destination": "/conditions/arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-what-is-arthritis",
+      "destination": "/conditions/arthritis",
       "statusCode": 301
     },
     {
