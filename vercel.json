@@ -9638,6 +9638,11 @@
       "statusCode": 301
     },
     {
+      "source": "/anti-inflammatory-eating-with-arthritis",
+      "destination": "/blog/anti-inflammatory-eating-with-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

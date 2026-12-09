@@ -2801,7 +2801,7 @@ Reference: NHS: Anticoagulant side effects — https://www.nhs.uk/medicines/anti
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-eating-with-arthritis
 Last updated: 2026-12-09
 Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist)
-Review note: This article is a new draft. It has not yet had a clinical review and is awaiting a separate qualified clinical review.
+Review note: This article is a new draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Anti-Inflammatory Eating With Arthritis: A Practical Guide
 A: "Anti-inflammatory diet" is a loose label, not a defined diet, and no food or eating plan has been shown to cure arthritis. NICE says there is no strong evidence that changing your diet will help rheumatoid arthritis, but you can be encouraged to follow Mediterranean diet principles. A balanced, mostly plant-based way of eating you can keep up is a sensible choice alongside your treatment and exercise plan.
