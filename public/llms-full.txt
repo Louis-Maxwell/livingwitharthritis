@@ -2797,6 +2797,27 @@ Reference: Northern Ireland: GP out-of-hours — https://www.nidirect.gov.uk/art
 Reference: Cochrane: Turmeric for osteoarthritis, November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 Reference: NHS: Anticoagulant side effects — https://www.nhs.uk/medicines/anticoagulants/side-effects/
 
+## Anti-Inflammatory Eating With Arthritis: A Practical Guide
+URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-eating-with-arthritis
+Last updated: 2026-12-09
+Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist)
+Review note: This article is a new draft. It has not yet had a clinical review and is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
+Q: Anti-Inflammatory Eating With Arthritis: A Practical Guide
+A: "Anti-inflammatory diet" is a loose label, not a defined diet, and no food or eating plan has been shown to cure arthritis. NICE says there is no strong evidence that changing your diet will help rheumatoid arthritis, but you can be encouraged to follow Mediterranean diet principles. A balanced, mostly plant-based way of eating you can keep up is a sensible choice alongside your treatment and exercise plan.
+> [!NOTE]
+> Anti-inflammatory diet is a loose label, not a defined diet, and no food has been shown to cure arthritis.
+> [!NOTE]
+> NICE says there is no strong evidence diet will help rheumatoid arthritis, but Mediterranean principles can be encouraged.
+> [!NOTE]
+> A balanced, mostly plant-based plate you can keep up is a sensible choice alongside your treatment.
+> [!NOTE]
+> Never stop or swap prescribed medicine because of food advice. Ask your rheumatology team or pharmacist first.
+Reference: NICE: rheumatoid arthritis in adults, management (NG100) — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: rheumatoid arthritis, treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: NHS: osteoarthritis, treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+
 ## Herbs and Spices for Arthritis: Evidence and Safety
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-herbs-spices-arthritis
 Last updated: 2026-11-19
