@@ -6745,7 +6745,7 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/heatwave-arthritis-frailty-hydration-uk
 Last updated: 2026-12-09
 Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist)
-Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Review note: The heatstroke emergency advice was corrected after an editorial check against current NHS guidance. This limited correction sits within an updated draft that has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
 Q: Heatwaves, Arthritis and Frailty: Staying Safe
 A: Hot weather can increase the risk of dehydration, heat exhaustion and heatstroke. People living with arthritis or frailty may face extra challenges if pain, fatigue, reduced mobility, medicines or difficulty accessing a cool room make it harder to respond to the heat. Plan ahead: drink regularly unless you have been advised to restrict fluids, keep your home as cool as possible, adapt activity to cooler parts of the day, and seek urgent help for signs of heatstroke.
@@ -7537,13 +7537,13 @@ Reference: NICE — https://www.nice.org.uk/guidance/ng226
 Reference: NHS — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Knee pain — https://www.nhs.uk/conditions/knee-pain/
 
-## Lasting Power of Attorney Conversations in Arthritis and Frailty
+## Lasting Power of Attorney, Arthritis and Frailty
 URL: https://livingwitharthritis.org.uk/blog/lasting-power-of-attorney-arthritis-frailty-uk
 Last updated: 2026-12-09
 Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist)
 Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
-Q: Lasting Power of Attorney Conversations in Arthritis and Frailty
+Q: Lasting Power of Attorney, Arthritis and Frailty
 A: In England and Wales, a Lasting Power of Attorney (LPA) allows an adult with the required mental capacity to appoint trusted attorneys for health and welfare decisions, property and financial affairs, or both. The LPA must be registered before it can be used. Scotland has continuing and welfare powers of attorney, while Northern Ireland uses an Enduring Power of Attorney for property and financial affairs. Arthritis or frailty alone does not mean a person lacks mental capacity.
 > [!NOTE]
 > Talking about future decisions can help protect a person's voice and preferences.
