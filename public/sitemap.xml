@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/library</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/archive</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/about</loc>
@@ -1679,6 +1679,13 @@
   <url>
     <loc>https://livingwitharthritis.org.uk/library/collagen-vs-glucosamine</loc>
     <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-can-you-claim-pip-for-osteoarthritis.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/arthritis-pain-management-day-by-day</loc>
@@ -5685,6 +5692,10 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livingwitharthritis.org.uk/blog/category/benefits-work</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/pain-flares</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -5707,10 +5718,6 @@
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/treatments</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://livingwitharthritis.org.uk/blog/category/benefits-work</loc>
-    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/exercise</loc>
