@@ -1218,7 +1218,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## PIP for Arthritis: Who Qualifies and How to Claim (2026)
+## PIP for Arthritis: Points & Claims | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.

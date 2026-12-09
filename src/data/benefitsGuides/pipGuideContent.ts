@@ -7,9 +7,9 @@
 
 export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
 
-export const PIP_GUIDE_META_TITLE = "PIP for Arthritis: Who Qualifies and How to Claim (2026)";
+export const PIP_GUIDE_META_TITLE = "PIP for Arthritis: Points & Claims | Living With Arthritis";
 
-export const PIP_GUIDE_DESCRIPTION = "Who qualifies for PIP with arthritis, how to claim, PIP2 form tips, the assessment, and how to challenge a decision. 2026/27 rates.";
+export const PIP_GUIDE_DESCRIPTION = "PIP for arthritis: how daily living and mobility points are scored, the evidence that helps your claim, and how to appeal a decision.";
 
 export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
