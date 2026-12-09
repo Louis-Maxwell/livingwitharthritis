@@ -9638,6 +9638,11 @@
       "statusCode": 301
     },
     {
+      "source": "/can-you-claim-pip-for-osteoarthritis",
+      "destination": "/blog/can-you-claim-pip-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

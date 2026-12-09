@@ -4476,6 +4476,27 @@ Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
+## Can You Claim PIP for Osteoarthritis? Who Qualifies
+URL: https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis
+Last updated: 2026-12-09
+Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist)
+Review note: This article is a new draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified benefits and clinical review.
+Clinical review: no named reviewer recorded.
+Q: Can You Claim PIP for Osteoarthritis? Who Qualifies
+A: Yes, you can claim PIP if you have osteoarthritis, but the diagnosis alone does not decide it. GOV.UK says PIP depends on how your long-term condition affects everyday tasks and getting around, expected to last at least 12 months. Working or having savings does not stop you claiming.
+> [!NOTE]
+> You can claim PIP with osteoarthritis, but the diagnosis alone does not decide the claim.
+> [!NOTE]
+> PIP depends on how your condition affects everyday tasks and getting around, expected to last 12 months or more.
+> [!NOTE]
+> You can get PIP while working or with savings. New claims usually need you to be under State Pension age.
+> [!NOTE]
+> Scotland uses Adult Disability Payment instead, and Northern Ireland has its own PIP route.
+Reference: GOV.UK: PIP eligibility — https://www.gov.uk/pip/eligibility
+Reference: GOV.UK: PIP, how to claim — https://www.gov.uk/pip/how-to-claim
+Reference: GOV.UK: what PIP is for — https://www.gov.uk/pip/how-much-you-get
+Reference: GOV.UK: ask for a mandatory reconsideration — https://www.gov.uk/mandatory-reconsideration/how-to-ask-for-mandatory-reconsideration
+
 ## Life in a care home with arthritis, pain and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/care-home-life-arthritis-pain-frailty-uk
 Last updated: 2026-11-29
