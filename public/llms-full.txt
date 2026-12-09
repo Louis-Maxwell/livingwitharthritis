@@ -9125,13 +9125,13 @@ Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
-## Home-Visit Physiotherapy for Frail People With Osteoarthritis (UK)
+## Home-Visit Physiotherapy for Frail People With Osteoarthritis
 URL: https://livingwitharthritis.org.uk/blog/physiotherapy-home-visit-frail-oa-uk
 Last updated: 2026-12-07
 Author: Living With Arthritis
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. Expanded edition published on Louis Maxwell's approval on 7 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Home-Visit Physiotherapy for Frail People With Osteoarthritis (UK)
+Q: Home-Visit Physiotherapy for Frail People With Osteoarthritis
 A: Home-visit physiotherapy, sometimes called domiciliary or community physiotherapy, brings assessment and rehabilitation into a person's home when travelling to a clinic is difficult or unsafe. For someone living with frailty and osteoarthritis, a physiotherapist can assess movement, strength, balance, walking and everyday tasks in the environment where those activities happen. They can agree realistic goals and teach an individual programme of exercises and practical strategies. Availability and eligibility vary between NHS areas, so ask a GP, hospital team or local community physiotherapy service what is offered.
 > [!NOTE]
 > Home-visit physiotherapy can remove the travel barrier for some people with frailty and osteoarthritis.
