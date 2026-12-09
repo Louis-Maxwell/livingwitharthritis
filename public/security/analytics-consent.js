@@ -77,6 +77,18 @@
           saScript.setAttribute('data-site-token', 'pst_ddc284b40b4fbac5ee4030fc');
           (document.head || document.documentElement).appendChild(saScript);
 
+          // Microsoft Clarity (session analytics). Loaded only here, after analytics
+          // consent. Consent signal is set before the tag: analytics storage granted,
+          // ad storage always denied. Project ID is public, not a secret.
+          window.clarity = window.clarity || function () {
+            (window.clarity.q = window.clarity.q || []).push(arguments);
+          };
+          window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+          var cl = document.createElement('script');
+          cl.async = true;
+          cl.src = 'https://www.clarity.ms/tag/zqk4l8tjvm';
+          (document.head || document.documentElement).appendChild(cl);
+
           window.__ANALYTICS_READY__ = true;
           window.dispatchEvent(new Event('analytics-ready'));
         }
