@@ -43,6 +43,9 @@ describe("Content-Security-Policy", () => {
     expect(allows(meta, "script-src", "https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9")).toBe(true);
     expect(allows(meta, "script-src", "https://app.evarist.ai/script.js")).toBe(true);
     expect(allows(meta, "script-src", "https://cdn.weglot.com/weglot.min.js")).toBe(true);
+    expect(allows(meta, "script-src", "https://www.clarity.ms/tag/zqk4l8tjvm")).toBe(true);
+    expect(allows(meta, "script-src", "https://scripts.clarity.ms/0.8/clarity.js")).toBe(true);
+    expect(allows(meta, "connect-src", "https://k.clarity.ms/collect")).toBe(true);
     expect(allows(meta, "connect-src", "https://api.weglot.com/translate")).toBe(true);
     expect(allows(meta, "connect-src", "https://region1.google-analytics.com/g/collect")).toBe(true);
     expect(allows(meta, "frame-src", "https://www.google.com/maps/embed?pb=x")).toBe(true);

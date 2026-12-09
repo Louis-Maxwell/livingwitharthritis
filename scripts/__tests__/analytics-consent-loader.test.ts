@@ -63,6 +63,16 @@ describe("shipped consent loader", () => {
     expect(app.win.gtag).toBeUndefined();
   });
 
+  it("sets the Clarity consent signal (ads denied) before the tag, only after consent", () => {
+    const denied = boot({ lwa_cv3: JSON.stringify({ a: false }) });
+    denied.acceptEvent();
+    expect(denied.win.clarity).toBeUndefined();
+    const app = boot({ lwa_cv3: JSON.stringify({ a: true }) });
+    const q = (app.win.clarity as { q: IArguments[] }).q;
+    expect(Array.from(q[0])).toEqual(["consentv2", { ad_Storage: "denied", analytics_Storage: "granted" }]);
+    expect(app.scripts.some((s) => s.src === "https://www.clarity.ms/tag/zqk4l8tjvm")).toBe(true);
+  });
+
   it("fails closed when storage is unavailable", () => {
     const app = boot({}, true);
     app.acceptEvent();
@@ -76,7 +86,7 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts).toHaveLength(3);
+    expect(app.scripts).toHaveLength(4);
     expect(app.events).toEqual(["analytics-ready"]);
     const queue = app.win.dataLayer as IArguments[];
     const config = Array.from(queue[1]);
@@ -105,7 +115,7 @@ describe("shipped consent loader", () => {
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(3);
+    expect(app.scripts).toHaveLength(4);
     expect(app.events).toEqual(["analytics-ready"]);
   });
 });
