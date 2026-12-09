@@ -72,6 +72,7 @@ const columns = [
   {
     title: "Organisation",
     links: [
+      { label: "Living With Arthritis", href: "/living-with-arthritis" },
       { label: "Our Mission", href: "/about" },
       { label: "Trust & Credibility", href: "/trust" },
       { label: "AI Transparency", href: "/about/ai-transparency" },

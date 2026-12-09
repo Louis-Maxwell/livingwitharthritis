@@ -19,6 +19,8 @@ interface HubSection {
 }
 interface HubPage {
   title: string;
+  /** Optional search-result title when it should differ from the on-page heading. */
+  seoTitle?: string;
   description: string;
   note: string;
   sections: HubSection[];
@@ -30,7 +32,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
   return <>
-    <SeoHead title={page.title} description={page.description} path={path} />
+    <SeoHead title={page.seoTitle ?? page.title} description={page.description} path={path} />
     {page.faqs.length > 0 && <Helmet><script type="application/ld+json">{JSON.stringify(faq)}</script></Helmet>}
     <Header />
     <main id="main-content">

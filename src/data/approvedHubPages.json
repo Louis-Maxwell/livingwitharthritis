@@ -170,10 +170,61 @@
     ]
   },
   "/living-with-arthritis": {
-    "title": "Daily living support",
-    "description": "Practical ways to make daily tasks more manageable, with support for pacing, fatigue, sleep, equipment and work.",
+    "title": "Living With Arthritis",
+    "description": "Living With Arthritis is a registered charity (1218461). Free guides on exercise, diet, pain, flare-ups, benefits and daily life with arthritis.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
+      {
+        "heading": "Who is Living With Arthritis?",
+        "paragraphs": [
+          "Living With Arthritis is a registered charity, charity number 1218461. We publish free guidance on exercise, diet, pain self-management, benefits and daily life for adults living with arthritis and for the people who support them.",
+          "Our guides are general information, not a diagnosis or personal medical advice. Ask your GP, rheumatology team, pharmacist or physiotherapist about anything that affects your own care."
+        ],
+        "links": [
+          {
+            "label": "About Living With Arthritis",
+            "href": "/about"
+          }
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Find the right guide",
+        "paragraphs": [
+          "Start with the area that matters most to you today. Each guide links to NHS or NICE information where it makes a health statement."
+        ],
+        "links": [
+          {
+            "label": "Exercise: gentle movement guides and home exercises",
+            "href": "/exercises"
+          },
+          {
+            "label": "Diet: eating well with arthritis",
+            "href": "/guides/diet"
+          },
+          {
+            "label": "Pain: ways to ease arthritis pain",
+            "href": "/guides/arthritis-pain-relief"
+          },
+          {
+            "label": "Flare-ups: what to do when symptoms flare",
+            "href": "/arthritis-flare-ups"
+          },
+          {
+            "label": "Benefits: PIP and other financial help",
+            "href": "/guides/benefits-pip"
+          },
+          {
+            "label": "Support: local help, helplines and community",
+            "href": "/arthritis-support"
+          },
+          {
+            "label": "Arthritis explained: types, symptoms and treatment",
+            "href": "/arthritis"
+          }
+        ],
+        "sources": []
+      },
       {
         "heading": "When self-care is not enough",
         "paragraphs": [
@@ -316,6 +367,14 @@
     ],
     "faqs": [
       {
+        "q": "What is Living With Arthritis?",
+        "a": "Living With Arthritis is a registered charity, number 1218461. It publishes free guidance on exercise, diet, pain, flare-ups, benefits and daily life for adults with arthritis and their carers. The guidance is general information, not personal medical advice."
+      },
+      {
+        "q": "Where should I start if I have just been diagnosed?",
+        "a": "Start with the guide on arthritis types, symptoms and treatment, then pick the topic that affects you most, such as pain, exercise or benefits. Your GP or rheumatology team can tell you what applies to your own condition."
+      },
+      {
         "q": "How can I pace everyday tasks?",
         "a": "Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy."
       },
@@ -335,7 +394,8 @@
         "q": "How can I make work more manageable?",
         "a": "Start with the tasks that are difficult: gripping, sitting, standing, lifting or travelling. Discuss whether a different way of doing a task, equipment or planned breaks would help. An occupational therapist can advise on activities at work. For workplace rights or benefits, use a dedicated guide for your nation."
       }
-    ]
+    ],
+    "seoTitle": "Living With Arthritis: Free Guides and Support"
   },
   "/guides/arthritis-pain-relief": {
     "title": "Pain management",
