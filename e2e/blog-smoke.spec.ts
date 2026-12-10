@@ -12,6 +12,19 @@ const ROUTES = [
 ];
 
 test.describe("Blog smoke (must fail CI)", () => {
+  test("Blogs links to both illustrated guides at their existing URLs", async ({ page }) => {
+    await page.goto("/blog", { waitUntil: "domcontentloaded" });
+    const guides = page.getByRole("navigation", { name: "Popular practical guides" });
+    for (const [name, href, cover] of [
+      [/Gout and Living With Arthritis/i, "/blog/lwa-archive-gout-causes-symptoms-and-treatment", "/openverse/gout-flare-big-toe-illustration.png"],
+      [/What Is Glucosamine/i, "/supplements/glucosamine", "/images/glucosamine-capsule-knee-joint-illustration.png"],
+    ] as const) {
+      const link = guides.getByRole("link", { name });
+      await expect(link).toHaveAttribute("href", href);
+      await expect(link.locator("img")).toHaveAttribute("src", cover);
+    }
+  });
+
   for (const route of ROUTES) {
     test(`${route} shows an h1 and does not crash`, async ({ page }) => {
       const errors: string[] = [];
