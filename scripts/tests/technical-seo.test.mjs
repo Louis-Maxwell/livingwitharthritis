@@ -96,7 +96,7 @@ test('employment rights and benefits FAQs do not identify readers as medical pat
   ];
   for (const route of [...routes, '/faq/can-arthritis-cause-fatigue']) {
     const url = SITE + route;
-    const graph = [...buildJsonLd(route, url, headDataFor(route)).matchAll(/<script[^>]*>(.*?)<\/script>/gs)]
+    const graph = [...buildJsonLd(route, url, headDataFor(route)).matchAll(/<script[^>]*>(.*?)<\/script>/gis)]
       .map((match) => JSON.parse(match[1]));
     const page = graph.find((node) => node['@id'] === `${url}#webpage`);
     const medical = !routes.includes(route);
