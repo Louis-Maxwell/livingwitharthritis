@@ -1,4 +1,5 @@
 name: Stage approved contact form revision
+# Single-use staging branch; do not merge.
 on:
   push:
     branches: [wf-contact-form-dec10]
