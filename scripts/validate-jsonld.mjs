@@ -25,7 +25,10 @@ const PROD_HOST = 'https://livingwitharthritis.org.uk';
 const REPORT_DIR = process.env.JSONLD_REPORT_DIR || fs.mkdtempSync(join(tmpdir(), 'livingwitharthritis-jsonld-'));
 
 const routes = execSync("grep -oE '<loc>[^<]+</loc>' public/sitemap.xml | sed 's|</*loc>||g'", { encoding: 'utf8' })
-  .trim().split('\n').map(u => u.replace(PROD_HOST, '') || '/');
+  .trim().split('\n').map(u => u.replace(PROD_HOST, '') || '/')
+  // Non-HTML assets (PDFs and similar) carry no JSON-LD; they are validated by
+  // the built-site audit's asset branch instead.
+  .filter(u => !/\.(?!html$)[a-z0-9]{2,5}$/i.test(u));
 // Do not force /product/* into the audit: affiliate SKU shells are intentionally
 // omitted from sitemap + prerender (crawl-budget growth lever). Routes come from
 // sitemap.xml only so DIST_DIR mode never fails on missing product HTML.

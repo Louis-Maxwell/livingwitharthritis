@@ -12,6 +12,7 @@ const routes = [...readFileSync(`${dist}/sitemap.xml`, "utf8").matchAll(/<loc>([
   .map((m) => new URL(m[1]).pathname);
 const fails = [];
 for (const route of routes) {
+  if (/\.(?!html$)[a-z0-9]{2,5}$/i.test(route)) continue; // non-HTML assets such as PDFs
   const file = routeFile(route, dist);
   const words = file ? wordCount(readFileSync(file, "utf8")) : 0;
   if (words < MIN) fails.push(`${route} ${file ? `${words} words` : "no file"}`);
