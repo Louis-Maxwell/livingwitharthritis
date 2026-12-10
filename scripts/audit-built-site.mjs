@@ -10,7 +10,7 @@ const meta=(h,key)=>{const tags=h.match(/<meta\b[^>]*>/gi)||[];return tags.find(
 const text=s=>String(s).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 const rows=[];const issues=[];
 for(const url of urls){const path=new URL(url).pathname;
-if (/\\.(?:pdf|mp4|mov|webm|png|jpe?g|svg|xml|txt)$/i.test(path)) {
+if (/\.(?:pdf|mp4|mov|webm|png|jpe?g|svg|xml|txt)$/i.test(path)) {
   const assetFile = join('dist', path);
   if (!existsSync(assetFile)) issues.push({severity:'HIGH',path,issue:'Missing sitemap asset'});
   continue;
