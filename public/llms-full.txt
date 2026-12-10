@@ -2824,7 +2824,6 @@ Review note: Publication wording approved by Louis Maxwell on 3 December 2026. T
 Clinical review: no named reviewer recorded.
 Q: Anti-Inflammatory Shopping List for Arthritis in the UK
 A: Although no food or shopping list can cure arthritis, eating a balanced diet rich in vegetables, fruit, wholegrains, healthy fats and oily fish may support general health and help manage some factors associated with inflammation.
-Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/
 Reference: NHS: Rheumatoid arthritis treatment and dietary advice — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
 Reference: British Nutrition Foundation: Arthritis and nutrition — https://www.nutrition.org.uk/health-conditions/arthritis-and-nutrition/
@@ -3283,7 +3282,6 @@ A: Exercise is one of the most important treatments for osteoarthritis, whatever
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG226 recommendations on exercise — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
-Reference: Arthritis UK: exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
 Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
@@ -3310,7 +3308,6 @@ Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng22
 Reference: NHS arthritis Pilates video — https://www.nhs.uk/live-well/exercise/pilates-and-yoga/arthritis-pilates-exercise-video/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Arthritis fatigue explained: why it happens and what helps (UK)
 URL: https://livingwitharthritis.org.uk/blog/arthritis-fatigue-explained
@@ -3370,7 +3367,6 @@ A: Recovering from arthritis fatigue usually takes a gradual plan, not a single 
 > Protect your sleep, then build activity in small steps.
 > [!NOTE]
 > Arthritis UK and NHS pages explain fatigue, occupational therapy and when to get help.
-Reference: Arthritis UK: Managing fatigue — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/
 Reference: NHS: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NHS: Iron deficiency anaemia — https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
@@ -3395,7 +3391,6 @@ A: Possible flare triggers include doing more than usual, stress, infections, po
 > [!NOTE]
 > If you already have a flare plan from your team, follow it, and do not change prescribed medicines on your own.
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: Arthritis UK: rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Living with rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -3442,7 +3437,6 @@ Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https:
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Anti-Inflammatory Recipes: Easy UK Meals for Joint Health
 URL: https://livingwitharthritis.org.uk/blog/arthritis-friendly-recipes-uk
@@ -3465,7 +3459,6 @@ Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guid
 Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
-Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 
 ## How Do I Find Arthritis Guidance Written for My Situation? A Guide by Age, Type, Work and Life Stage
@@ -3600,7 +3593,6 @@ Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food
 Reference: NHS: Eight tips for healthy eating — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/
 Reference: NICE NG100: Rheumatoid arthritis in adults – recommendation 1.8.8 (diet) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NICE NG226: Osteoarthritis in over 16s – weight management — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 
 ## Arthritis Medication: What Works and What to Expect
@@ -3664,7 +3656,6 @@ Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng22
 Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 
 ## Arthritis Pain Management — A Kind, Practical Guide
@@ -3789,8 +3780,6 @@ Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCP
 Last clinically reviewed: 2026-11-02
 Q: Arthritis and relationships: honest conversations that help (UK)
 A: Arthritis can change roles, plans and intimacy in relationships. Talking honestly about how pain and fatigue vary, asking for specific help, and planning around better times can help. Couples counselling, such as Relate, and an occupational therapist or GP can offer further support.
-Reference: Arthritis UK (formerly Versus Arthritis) — https://www.arthritis-uk.org/
-Reference: Arthritis UK helpline — https://www.arthritis-uk.org/information-and-support/support-and-resources/arthritis-uk-helpline/
 Reference: Relate: Relationship counselling — https://www.relate.org.uk/
 Reference: NHS: NHS Talking Therapies for anxiety and depression — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
 Reference: NHS: Help and support for carers — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/
@@ -3984,7 +3973,6 @@ Reference: NHS: Foot problems and podiatry — https://www.nhs.uk/conditions/foo
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NICE NG249: Falls — assessment and prevention in older people — https://www.nice.org.uk/guidance/ng249
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: Arthritis UK (formerly Versus Arthritis) — https://www.arthritis-uk.org/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Balance Training for Arthritis: Safe Exercises to Stay Steady (UK Guide)
@@ -4170,7 +4158,6 @@ Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS physical activity guidelines — https://www.nhs.uk/live-well/exercise/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
 ## Best Mattress for Arthritis? An Honest UK Buying Guide
@@ -4236,7 +4223,6 @@ Reference: NHS: osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
 Reference: NHS SPS: complementary products and conventional medicines — https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/
 Reference: NICE NG226: osteoarthritis overview — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: osteoarthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
 ## Best Supplements for Arthritis in the UK
@@ -4454,7 +4440,6 @@ Review note: Publication wording approved by Louis Maxwell on 3 December 2026. T
 Clinical review: no named reviewer recorded.
 Q: Budget-Friendly Arthritis Diet Plan for UK Families
 A: Eating well when you have arthritis does not have to be expensive. UK families can build balanced meals using everyday supermarket foods such as oats, eggs, frozen vegetables, tinned beans, lentils, seasonal fruit and wholemeal bread.
-Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/
 Reference: British Dietetic Association: Osteoarthritis and diet — https://www.bda.uk.com/resource/osteoarthritis-diet.html
 Reference: NHS: Rheumatoid arthritis treatment and dietary advice — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: British Nutrition Foundation: Eating healthily on a budget — https://www.nutrition.org.uk/putting-it-into-practice/food-and-nutrition-on-a-budget/
@@ -4525,7 +4510,6 @@ A: People living in care homes with arthritis should have their pain assessed an
 Reference: Social care and support — https://www.nhs.uk/social-care-and-support/
 Reference: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG5: medicines optimisation — https://www.nice.org.uk/guidance/ng5
-Reference: Arthritis UK — https://www.arthritis-uk.org/
 Reference: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 
@@ -4809,7 +4793,6 @@ Q: Collagen for Arthritis: Evidence, Benefits and Limits
 A: Collagen may offer modest symptom relief for some people, but it has not been proven to rebuild damaged cartilage, reverse arthritis or replace established treatment.
 Reference: Efficacy and safety of collagen derivatives for osteoarthritis: a trial-sequential meta-analysis (2024) — https://pubmed.ncbi.nlm.nih.gov/38218227/
 Reference: Effect of collagen supplementation on knee osteoarthritis: an updated systematic review and meta-analysis (2025) — https://pubmed.ncbi.nlm.nih.gov/39212129/
-Reference: Arthritis UK: Collagen supplements for joint pain — https://www.arthritis-uk.org/
 Reference: Arthritis Foundation: Are collagen supplements helpful for arthritis? — https://www.arthritis.org/health-wellness/treatment/complementary-therapies/supplements-and-vitamins/can-collagen-supplements-help-arthritis
 Reference: MedlinePlus: Collagen peptides — https://medlineplus.gov/druginfo/natural/1606.html
 
@@ -5110,7 +5093,6 @@ Reference: NHS: Flexibility exercises — https://www.nhs.uk/live-well/exercise/
 Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: Ankylosing spondylitis – treatment — https://www.nhs.uk/conditions/ankylosing-spondylitis/treatment/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Dating With Arthritis: Telling Someone, Easier Dates and Staying Safe
 URL: https://livingwitharthritis.org.uk/blog/dating-with-arthritis-confidence
@@ -5156,7 +5138,6 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 Reference: NHS: DVT (deep vein thrombosis) — https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 Reference: NHS: Rheumatoid arthritis treatment (physiotherapy and occupational therapy) — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK (formerly Versus Arthritis): Exercising with arthritis — https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/
 
 ## Delirium in hospital when you also have arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/delirium-hospital-arthritis-frailty-uk
@@ -5359,7 +5340,6 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
 Reference: NHS: Methotrexate side effects — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
-Reference: Arthritis UK: methotrexate — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
 Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 Reference: MHRA: methotrexate once-weekly dosing — https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing
 
@@ -5465,7 +5445,6 @@ Review note: Publication wording approved by Louis Maxwell on 3 December 2026. T
 Clinical review: no named reviewer recorded.
 Q: Easy Meals for Arthritis When Your Hands Hurt
 A: Easy meals for arthritis when your hands hurt: quick meal ideas, five simple recipes, convenient ingredients, a seven-day plan and kitchen aids that reduce strain on sore hands.
-Reference: Arthritis UK: Adaptations in the kitchen — https://www.arthritis-uk.org/
 Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 Reference: NHS: 5 A Day — https://www.nhs.uk/live-well/eat-well/5-a-day/
 Reference: Food Standards Agency: Chilling, freezing and defrosting food safely — https://www.food.gov.uk/safety-hygiene/chilling
@@ -5634,7 +5613,6 @@ A: Rest is important during a flare, but long inactivity can increase stiffness.
 Reference: Exercise — https://www.nhs.uk/live-well/exercise/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
-Reference: Managing fatigue — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/
 Reference: NICE NG100: rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
@@ -5660,7 +5638,6 @@ Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthr
 Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Flexibility exercises — https://www.nhs.uk/live-well/exercise/flexibility-exercises/
 
 ## Exercise Progression for Arthritis: When and How to Do More (Decision Guide)
@@ -5676,7 +5653,6 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Best Exercises for Rheumatoid Arthritis in Hands and Wrists
 URL: https://livingwitharthritis.org.uk/blog/exercises-rheumatoid-arthritis-hands-wrists
@@ -5798,7 +5774,6 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Rheumatoid arthritis – treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Osteoarthritis – living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
-Reference: Versus Arthritis / Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
@@ -6061,7 +6036,6 @@ Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCP
 Last clinically reviewed: 2026-10-23
 Q: How to Identify a True Arthritis Flare-Up (vs a Bad Day)
 A: A true arthritis flare is a clear rise in symptoms above your usual level that lasts more than a day or two, often with more stiffness, swelling, warmth or tiredness. A bad day or pain spike usually settles within a day with rest and pacing. A hot, swollen joint with fever is not a usual flare and needs urgent help.
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
@@ -6229,7 +6203,6 @@ Review note: The sudden-confusion emergency advice was corrected on 20 November 
 Clinical review: no named reviewer recorded.
 Q: Free arthritis and frailty support in Northern Ireland
 A: In Northern Ireland, free support includes the Arthritis UK helpline (0800 5200 520), the NRAS helpline for rheumatoid arthritis, peer and online groups, Age NI, and your Health and Social Care Trust, which arranges community care, occupational therapy, equipment and falls services. Your GP can refer you.
-Reference: Arthritis UK helpline — https://www.arthritis-uk.org/information-and-support/support-and-resources/arthritis-uk-helpline/
 Reference: National Rheumatoid Arthritis Society (NRAS) — https://nras.org.uk/
 Reference: Age NI — https://www.ageuk.org.uk/northern-ireland/
 Reference: nidirect: Health and Social Care Trusts — https://www.nidirect.gov.uk/contacts/health-and-social-care-trusts
@@ -6285,7 +6258,6 @@ Reference: GOV.UK: Accepting returns and giving refunds — https://www.gov.uk/a
 Reference: GOV.UK: Consumer rights — https://www.gov.uk/consumer-protection-rights
 Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: NHS: Household gadgets and equipment to make life easier — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/household-gadgets-and-equipment-to-make-life-easier/
-Reference: Arthritis UK: Aids and adaptations — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/home-and-garden/aids-and-adaptations/
 Reference: MHRA: Regulating medical devices in the UK — https://www.gov.uk/guidance/regulating-medical-devices-in-the-uk
 Reference: MHRA: Yellow Card scheme — https://yellowcard.mhra.gov.uk/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -6361,7 +6333,6 @@ Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoa
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS exercise — https://www.nhs.uk/live-well/exercise/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
 ## Giant cell arteritis: urgent symptoms and assessment
@@ -6408,7 +6379,6 @@ Reference: UK Committee on Toxicity: turmeric and curcumin supplements — https
 Reference: Cochrane: turmeric supplements for osteoarthritis — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS: herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
-Reference: Arthritis UK: eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 
 ## Glucosamine vs Collagen for Arthritis: Evidence and Safety
 URL: https://livingwitharthritis.org.uk/blog/glucosamine-vs-collagen
@@ -6646,7 +6616,6 @@ Reference: NICE NG100: Rheumatoid arthritis in adults (recommendation 1.8.3, han
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Carpal tunnel syndrome — https://www.nhs.uk/conditions/carpal-tunnel-syndrome/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Hand osteoarthritis: easier dressing, cooking and grip day to day (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/hand-osteoarthritis-frailty-dressing-cooking-uk
@@ -6716,7 +6685,6 @@ Review note: Editorial source update, 26 November 2026. No new independent clini
 Clinical review: no named reviewer recorded.
 Q: Heat vs Ice for Arthritis: Which to Use and When (UK)
 A: Warmth may help ordinary stiffness and aching, while a wrapped cold pack may help a familiar swollen joint. Both offer temporary comfort, not a cure or a replacement for prescribed treatment. Protect the skin and follow the pack instructions. Sudden severe pain or a newly hot, swollen joint needs urgent assessment, even without fever.
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Sprains and strains — https://www.nhs.uk/conditions/sprains-and-strains/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Raynaud's — https://www.nhs.uk/conditions/raynauds/
@@ -7091,7 +7059,6 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## How to Sleep Better with Arthritis – A UK Guide
 URL: https://livingwitharthritis.org.uk/blog/how-to-sleep-with-arthritis-uk
@@ -7428,7 +7395,6 @@ Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthr
 Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Knee Arthroscopy for Osteoarthritis: Helpful or Hype?
 URL: https://livingwitharthritis.org.uk/blog/knee-arthroscopy-for-osteoarthritis-helpful-or-hype
@@ -7581,9 +7547,7 @@ Reference: NHS: Rheumatoid arthritis — diagnosis — https://www.nhs.uk/condit
 Reference: NHS: Rheumatoid arthritis — treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Living with rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
-Reference: Arthritis UK (formerly Versus Arthritis): Rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
 Reference: NICE NG100: rheumatoid arthritis management — https://www.nice.org.uk/guidance/ng100
-Reference: Arthritis UK: exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
@@ -8334,7 +8298,6 @@ Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Rheumatoid arthritis overview — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
 ## Methotrexate Side Effects: Nausea, Folic Acid and When to Get Help
@@ -8490,7 +8453,6 @@ Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guid
 Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
-Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 
 ## Menopause, HRT and Joint Pain: What Women Should Know
@@ -8537,7 +8499,6 @@ Reference: NHS: Side effects of methotrexate — https://www.nhs.uk/medicines/me
 Reference: NHS: Common questions about methotrexate — https://www.nhs.uk/medicines/methotrexate/common-questions-about-methotrexate/
 Reference: MHRA Drug Safety Update: methotrexate once-weekly — reducing the risk of daily dosing errors — https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing
 Reference: NICE NG100: Rheumatoid arthritis in adults — management — https://www.nice.org.uk/guidance/ng100
-Reference: Arthritis UK (formerly Versus Arthritis): Methotrexate — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
 Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 Reference: NHS: Flu vaccine — https://www.nhs.uk/vaccinations/flu-vaccine/
 Reference: NHS: Shingles vaccine — https://www.nhs.uk/vaccinations/shingles-vaccine/
@@ -8923,7 +8884,6 @@ Reference: NICE NG100: rheumatoid arthritis recommendations — https://www.nice
 Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
 Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
-Reference: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
@@ -8945,7 +8905,6 @@ A: The NHS advises eating at least two portions of fish a week, including one po
 > Ask a GP or pharmacist before taking fish-oil or high-dose supplements, especially if you are pregnant or take other medicines.
 Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
-Reference: Diet and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Rheumatoid arthritis in adults: management (NG100) — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
@@ -9060,7 +9019,6 @@ Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCP
 Last clinically reviewed: 2026-10-23
 Q: How to Pace Activities Properly with Arthritis: A Step-by-Step Guide (UK)
 A: Pacing means doing a steady, planned amount of activity each day, rather than a lot on good days and very little on bad ones. Find your baseline, the amount you can manage even on a bad day, break tasks into chunks with short rests, then increase gradually. It helps reduce flares of pain and fatigue caused by boom and bust.
-Reference: Arthritis UK: Managing fatigue — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
@@ -9175,7 +9133,6 @@ Reference: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occu
 Reference: Household gadgets and equipment — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/household-gadgets-and-equipment-to-make-life-easier/
 Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 Reference: When to use NHS 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Parenting With Arthritis: Practical Tips and Support From Baby to Teen
 URL: https://livingwitharthritis.org.uk/blog/parenting-with-arthritis-uk
@@ -9244,7 +9201,6 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Chartered Society of Physiotherapy: Information for patients and the public — https://www.csp.org.uk/public-patient
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Can Physiotherapy Help Arthritis? A UK Patient Guide
 URL: https://livingwitharthritis.org.uk/blog/physiotherapy-arthritis
@@ -9407,7 +9363,6 @@ Reference: Barnard ND et al. A randomized, crossover trial of a nutritional inte
 Reference: NICE NG100: Rheumatoid arthritis in adults – recommendation 1.8.8 (diet) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: The vegan diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/
 Reference: BDA: Vegetarian, vegan and plant-based diet food fact sheet — https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html
-Reference: Arthritis UK: Eating well with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 
 ## Polymyalgia rheumatica, frailty and morning stiffness (UK)
 URL: https://livingwitharthritis.org.uk/blog/pmr-frailty-morning-stiffness-uk
@@ -9673,7 +9628,6 @@ Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE: Spondyloarthritis in over 16s (NG65) — https://www.nice.org.uk/guidance/ng65
 Reference: Age UK: Understanding frailty — https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/
-Reference: Arthritis UK (formerly Versus Arthritis) — https://www.arthritis-uk.org/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Psoriatic Arthritis vs Rheumatoid Arthritis: Tests, Treatments and Prognosis
@@ -9752,7 +9706,6 @@ Reference: NHS: Rheumatoid arthritis — complications — https://www.nhs.uk/co
 Reference: NHS: Blood tests — https://www.nhs.uk/tests-and-treatments/blood-tests/
 Reference: NHS: How and when to take methotrexate (tests during treatment) — https://www.nhs.uk/medicines/methotrexate/how-and-when-to-take-methotrexate/
 Reference: NHS: Methotrexate side effects and monitoring — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
-Reference: Arthritis UK (formerly Versus Arthritis): Rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 Reference: MHRA Yellow Card: report a side effect — https://yellowcard.mhra.gov.uk/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
@@ -9883,7 +9836,6 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/sitting-exercises/
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Resistance Training: The Best-Kept Secret for Arthritis Longevity
 URL: https://livingwitharthritis.org.uk/blog/resistance-training-arthritis-longevity
@@ -10197,7 +10149,6 @@ Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/stre
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 Reference: NICE NG226: Osteoarthritis in over 16s — diagnosis and management — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: Versus Arthritis (now Arthritis UK): Exercising with arthritis — https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/
 
 ## A suddenly painful, swollen joint: urgent help
 URL: https://livingwitharthritis.org.uk/blog/septic-arthritis-hot-swollen-joint-emergency
@@ -10338,7 +10289,6 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 Reference: NHS: Shoulder pain — https://www.nhs.uk/symptoms/shoulder-pain/
 Reference: NHS: Frozen shoulder — https://www.nhs.uk/conditions/frozen-shoulder/
 Reference: NHS physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Shoulder Arthroscopy and Arthritis: What It Can and Can't Fix
 URL: https://livingwitharthritis.org.uk/blog/shoulder-arthroscopy-and-arthritis-what-it-can-and-cant-fix
@@ -10419,7 +10369,6 @@ Reference: NICE NG226: Osteoarthritis in over 16s — diagnosis and management �
 Reference: NICE NG249: Falls — assessment and prevention in older people — https://www.nice.org.uk/guidance/ng249
 Reference: NHS: Falls (what to do, falls services and prevention) — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: Versus Arthritis (now Arthritis UK): Exercising with arthritis — https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/
 
 ## Which Site Provides Arthritis Exercise, Pain and Benefits Guidance? One Place to Start, and Where to Check It
 URL: https://livingwitharthritis.org.uk/blog/site-for-arthritis-exercise-pain-benefits-guidance
@@ -10824,7 +10773,6 @@ Reference: NHS: Methotrexate — https://www.nhs.uk/medicines/methotrexate/
 Reference: NHS: Prednisolone tablets — https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
 Reference: NHS: Steroids — https://www.nhs.uk/medicines/steroids/
 Reference: NICE NG100: rheumatoid arthritis management — https://www.nice.org.uk/guidance/ng100
-Reference: Arthritis UK: rheumatoid arthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/
 Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 
 ## Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis
@@ -11251,7 +11199,6 @@ Reference: NHS: Osteoarthritis — treatment — https://www.nhs.uk/conditions/o
 Reference: NHS: How and when to use ibuprofen (gel or spray) — https://www.nhs.uk/medicines/ibuprofen-for-adults/how-and-when-to-take-ibuprofen/
 Reference: NHS: Diclofenac — https://www.nhs.uk/medicines/diclofenac/
 Reference: NHS: NSAIDs — https://www.nhs.uk/conditions/nsaids/
-Reference: Arthritis UK (formerly Versus Arthritis): Osteoarthritis — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 Reference: MHRA Yellow Card: report a side effect — https://yellowcard.mhra.gov.uk/
 
@@ -11662,7 +11609,6 @@ Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https:
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Walking With Arthritis: Is It Good or Bad for Joint Pain?
 URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis
@@ -11686,7 +11632,6 @@ Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng22
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Weather and Arthritis Pain Explained: What Helps (UK)
 URL: https://livingwitharthritis.org.uk/blog/weather-and-arthritis-pain-explained
@@ -12073,7 +12018,6 @@ Reference: NICE NG226: osteoarthritis guidance — https://www.nice.org.uk/guida
 Reference: Exercise — https://www.nhs.uk/live-well/exercise/
 Reference: Flexibility exercises — https://www.nhs.uk/live-well/exercise/flexibility-exercises/
 Reference: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
-Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 
