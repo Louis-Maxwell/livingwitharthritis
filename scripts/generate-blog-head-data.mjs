@@ -46,7 +46,7 @@ export function extractBlogFaqs(content) {
       let m;
       while ((m = re.exec(body)) !== null) {
         const q = htmlToPlainText(m[1]);
-        const a = htmlToPlainText(m[2]);
+        const a = htmlToPlainText(m[2].split(/<p class="article-disclaimer">/i, 1)[0]);
         // class="q-heading" marks search-question body subheadings, not FAQs.
         if (/^<h[23][^>]*\bq-heading\b/i.test(m[0])) continue;
         if (q.endsWith('?') && a.length > 30) pairs.push({ q, a });
@@ -196,6 +196,7 @@ export function buildEntry(row, extractFaqs, coverMap) {
     question: row.title,
     answer: answer ? clipText(answer, 600) : undefined,
     breadcrumb: headline,
+    ...(row.slug === "lwa-archive-gout-causes-symptoms-and-treatment" ? { illustratedStandfirst: "<p>A UK guide to spotting a gout flare, getting the right treatment and making a plan for the days between attacks.</p><figure><img src=\"/openverse/gout-flare-big-toe-illustration.png\" alt=\"Illustration of a foot with the big toe joint glowing red to show a painful gout flare.\" width=\"1672\" height=\"941\" loading=\"eager\" decoding=\"async\" class=\"w-full h-auto rounded-xl\"></figure>" } : {}),
     about: row.category || undefined,
     updatedAt: String(row.updated_at || row.date || '').slice(0, 10) || undefined,
     ogImage: resolveOgImage(row.slug, row.image_url, coverMap),
