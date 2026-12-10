@@ -76,7 +76,6 @@ const GuidesHub = () => {
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/guides" />
       </Helmet>
 
       <Header />

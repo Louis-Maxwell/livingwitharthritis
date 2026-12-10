@@ -90,7 +90,6 @@ export default function BenefitsPIPGuide() {
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/guides/benefits-pip" />
       <meta property="og:title" content={PIP_GUIDE_META_TITLE} />
       <meta property="og:description" content={PIP_GUIDE_DESCRIPTION} />
 

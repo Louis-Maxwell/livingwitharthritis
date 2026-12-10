@@ -98,6 +98,58 @@ export function isHealthAdviceGuide(route) {
   return path.startsWith('/guides/') || path.startsWith('/treatments/');
 }
 
+/**
+ * English hreflang clusters for the single-domain multi-region strategy.
+ * Shared by the static patch (scripts/lib/english-alternates.mjs) and the
+ * runtime <SeoDefaults /> so both emit the same cluster and cannot drift.
+ *
+ * Universal clinical pages (conditions, exercises, diet, supplements,
+ * treatments, library, health-advice guides and clinical blog posts) get the
+ * full UK/US/CA/AU/IN cluster: same English content, one URL per page, no
+ * duplicate pages. Country-specific UK benefits content (PIP, Attendance
+ * Allowance, Blue Badge and the benefits blog category) stays bound to en-GB.
+ * Everything else keeps the generic English cluster.
+ *
+ * Never label translated pages as English or fabricate country/language
+ * versions.
+ */
+export const HREFLANG_UNIVERSAL_LANGS = ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
+export const HREFLANG_UK_ONLY_LANGS = ["en-GB", "x-default"];
+export const HREFLANG_DEFAULT_LANGS = ["en", "en-GB", "x-default"];
+export const HREFLANG_MANAGED_LANGS = ["en", "en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
+export const HREFLANG_UK_ONLY_BLOG_CATEGORY = "Benefits, PIP & work";
+export const HREFLANG_UNIVERSAL_BLOG_CATEGORIES = new Set([
+  "Conditions",
+  "Joint Pain & Conditions",
+  "Exercise & movement",
+  "Diet & lifestyle",
+  "Treatments & medicines",
+  "Pain & flares",
+  "Surgery & recovery",
+  "Mental health & fatigue",
+  "Carers & family",
+]);
+
+const HREFLANG_UNIVERSAL_PREFIX = /^\/(conditions|exercises|diet|supplements|treatments|library)(\/|$)/;
+
+/** Locale set a route declares. Pure classification: no page content is read.
+ * blogCategory is the post's category for /blog/* routes; when it is unknown
+ * the generic English cluster is used (same as the static patch). */
+export function hreflangLangsFor(route, blogCategory) {
+  const clean = String(route || "/").split(/[?#]/)[0];
+  const path = clean === "/" ? "/" : clean.replace(/\/+$/, "");
+  if (path.startsWith("/blog/")) {
+    if (blogCategory === HREFLANG_UK_ONLY_BLOG_CATEGORY) return HREFLANG_UK_ONLY_LANGS;
+    if (blogCategory && HREFLANG_UNIVERSAL_BLOG_CATEGORIES.has(blogCategory)) return HREFLANG_UNIVERSAL_LANGS;
+    return HREFLANG_DEFAULT_LANGS;
+  }
+  if (HREFLANG_UNIVERSAL_PREFIX.test(path)) return HREFLANG_UNIVERSAL_LANGS;
+  if (path.startsWith("/guides/")) {
+    return isHealthAdviceGuide(path) ? HREFLANG_UNIVERSAL_LANGS : HREFLANG_UK_ONLY_LANGS;
+  }
+  return HREFLANG_DEFAULT_LANGS;
+}
+
 /** Return the cleaned search title (brand-normalised); no suffix is added. */
 export function distinctSeoTitle(title, _headline) {
   return cleanBrand(title).trim();

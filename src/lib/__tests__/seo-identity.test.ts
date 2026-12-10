@@ -138,6 +138,25 @@ describe("public SEO / AEO identity", () => {
     );
   });
 
+  it("ships exactly one Organization/WebSite graph — no stale un-identified ld+json", () => {
+    // A stale @graph (favicon logo, self-only sameAs, SearchAction to
+    // SPA-only /search) used to duplicate/conflict with the lockstep copies
+    // on every page and was removed; guard against it coming back.
+    const scripts = [
+      ...indexHtml.matchAll(
+        /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi,
+      ),
+    ];
+    expect(scripts.length).toBeGreaterThan(0);
+    for (const [tag, body] of scripts) {
+      expect(tag).toMatch(/id="/);
+      const parsed = JSON.parse(body);
+      expect(parsed).not.toHaveProperty("@graph");
+      expect(JSON.stringify(parsed)).not.toContain("SearchAction");
+      expect(JSON.stringify(parsed)).not.toContain("favicon.svg");
+    }
+  });
+
   it("uses brand-first homepage titles and a crawlable brand string", () => {
     expect(indexHtml).toContain(`<title>${HOME_TITLE}</title>`);
     expect(indexHtml).toContain(`content="${HOME_TITLE}"`);

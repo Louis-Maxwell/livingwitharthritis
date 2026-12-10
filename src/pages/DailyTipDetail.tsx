@@ -86,7 +86,7 @@ const DailyTipDetail = () => {
   const description = isTipsIndex
     ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home."
     : slug === 'health-tips'
-    ? 'Short, practical everyday tips for living with arthritis in the UK — movement, food, pacing and sleep.'
+    ? 'Short, practical everyday tips for living with arthritis in the UK — movement, food, hydration, pacing and sleep, from Living With Arthritis.'
     : isOverview ? dailyLivingIntro.subtitle : tip?.desc || '';
   const tipCanonical = `https://livingwitharthritis.org.uk/daily-tips/${slug || 'overview'}`;
   const content = isTipsIndex ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home." : isOverview

@@ -90,7 +90,6 @@ export default function UkArthritisSearchInsights() {
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
         <link rel="canonical" href={URL} />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
       </Helmet>
 
       <div className="min-h-dvh bg-background">

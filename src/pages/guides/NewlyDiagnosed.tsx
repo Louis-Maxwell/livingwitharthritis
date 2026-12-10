@@ -298,7 +298,6 @@ export default function NewlyDiagnosed() {
         <meta property="og:url" content={`${BASE}/${SLUG}`} />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href={`${BASE}/${SLUG}`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",

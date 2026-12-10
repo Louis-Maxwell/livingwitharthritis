@@ -1,37 +1,18 @@
 /** English hreflang clusters for the single-domain multi-region strategy.
  *
- * Universal clinical pages (conditions, exercises, diet, supplements,
- * treatments, library, health-advice guides and clinical blog posts) get the
- * full UK/US/CA/AU/IN cluster: same English content, one URL per page, no
- * duplicate pages. Country-specific UK benefits content (PIP, Attendance
- * Allowance, Blue Badge and the benefits blog category) stays bound to en-GB.
- * Everything else keeps the generic English cluster.
+ * The classification lives in src/lib/technicalSeo.mjs (hreflangLangsFor),
+ * shared with the runtime <SeoDefaults />, so the static patch and the
+ * rendered page emit the same cluster and cannot drift. This module only
+ * adds the build-time blog-category lookup (filesystem) and the HTML patch.
  *
  * Never label translated pages as English or fabricate country/language
  * versions.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { isHealthAdviceGuide } from "../../src/lib/technicalSeo.mjs";
+import { HREFLANG_MANAGED_LANGS, hreflangLangsFor as sharedHreflangLangsFor } from "../../src/lib/technicalSeo.mjs";
 
-const UNIVERSAL_PREFIX = /^\/(conditions|exercises|diet|supplements|treatments|library)(\/|$)/;
-const UNIVERSAL_LANGS = ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
-const UK_ONLY_LANGS = ["en-GB", "x-default"];
-const DEFAULT_LANGS = ["en", "en-GB", "x-default"];
-const MANAGED_LANGS = ["en", "en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
-
-const UK_ONLY_BLOG_CATEGORY = "Benefits, PIP & work";
-const UNIVERSAL_BLOG_CATEGORIES = new Set([
-  "Conditions",
-  "Joint Pain & Conditions",
-  "Exercise & movement",
-  "Diet & lifestyle",
-  "Treatments & medicines",
-  "Pain & flares",
-  "Surgery & recovery",
-  "Mental health & fatigue",
-  "Carers & family",
-]);
+const MANAGED_LANGS = HREFLANG_MANAGED_LANGS;
 
 let blogCategories;
 function blogCategoryFor(slug) {
@@ -55,17 +36,10 @@ function blogCategoryFor(slug) {
 export function hreflangLangsFor(route) {
   const clean = route.split(/[?#]/)[0];
   const path = clean === "/" ? "/" : clean.replace(/\/+$/, "");
-  if (path.startsWith("/blog/")) {
-    const category = blogCategoryFor(path.slice("/blog/".length));
-    if (category === UK_ONLY_BLOG_CATEGORY) return UK_ONLY_LANGS;
-    if (category && UNIVERSAL_BLOG_CATEGORIES.has(category)) return UNIVERSAL_LANGS;
-    return DEFAULT_LANGS;
-  }
-  if (UNIVERSAL_PREFIX.test(path)) return UNIVERSAL_LANGS;
-  if (path.startsWith("/guides/")) {
-    return isHealthAdviceGuide(path) ? UNIVERSAL_LANGS : UK_ONLY_LANGS;
-  }
-  return DEFAULT_LANGS;
+  const category = path.startsWith("/blog/")
+    ? blogCategoryFor(path.slice("/blog/".length))
+    : undefined;
+  return sharedHreflangLangsFor(route, category);
 }
 
 /** Replace the managed English hreflang cluster in a page head. */

@@ -171,7 +171,6 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <meta name="description" content={pageDescription} />
         <meta name="keywords" content={data.keywords} />
         
-        <link rel="alternate" hrefLang="en-GB" href={url} />
         <meta name="geo.region" content="GB" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />

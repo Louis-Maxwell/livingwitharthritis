@@ -101,7 +101,6 @@ const ShoulderArthritis = () => (
       <meta name="twitter:description" content="UK guide to shoulder arthritis: exercises, injections and surgery." />
       <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>

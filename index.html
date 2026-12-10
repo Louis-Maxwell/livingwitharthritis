@@ -35,7 +35,15 @@
     <meta name="google-site-verification" content="8tQzVt9eFqNcL0z_C5wK4XmJ6pRvSdL9pM2nO0aP1bQ" />
     <meta name="google-site-verification" content="l-qVt5TBBgjYNFIo3al0voSLQYBkaRRwM899InNHcqw" />
 
-<!-- Consent-gated analytics loader.
+    <!-- Entity signals live in the id'd lockstep copies below
+         (#root-organization-jsonld, #root-website-jsonld), which the
+         seo-identity tests keep in sync with the TS payload. A second,
+         un-identified @graph used to sit here with a favicon logo, a
+         self-only sameAs and a SearchAction to SPA-only /search; it
+         duplicated/conflicted with the lockstep copies on every page and
+         was removed (Dec 2026). Do not re-add a static @graph. -->
+
+    <!-- Consent-gated analytics loader.
          Nothing (GA4, Evarist) is requested until the visitor has explicitly
          accepted analytics cookies in the site cookie banner. On first visit,
          before the banner is answered, no analytics scripts load at all.
