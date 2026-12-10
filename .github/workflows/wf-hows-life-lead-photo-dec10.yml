@@ -1,0 +1,99 @@
+name: Stage lead photo for Arthritis How's Life
+on:
+  push:
+    branches: [wf-hows-life-lead-photo-dec10]
+    paths: ['.github/workflows/wf-hows-life-lead-photo-dec10.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: contains(github.event.head_commit.message, 'Stage lead photo for Arthritis Hows Life')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Update the article lead photo and verify bytes
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = 5249c73eb4f5a44b31368fd0fed6c10ae87b56ec
+          base64 -d > /tmp/lwa-lead-metadata.patch <<'PATCH'
+          ZGlmZiAtLWdpdCBhL3B1YmxpYy9vcGVudmVyc2UvQVRUUklCVVRJT04uanNvbiBiL3B1YmxpYy9v
+          cGVudmVyc2UvQVRUUklCVVRJT04uanNvbgppbmRleCBjZmFhOGU4NzUuLmMyYjA5MmZhMyAxMDA2
+          NDQKLS0tIGEvcHVibGljL29wZW52ZXJzZS9BVFRSSUJVVElPTi5qc29uCisrKyBiL3B1YmxpYy9v
+          cGVudmVyc2UvQVRUUklCVVRJT04uanNvbgpAQCAtNzA1Myw3ICs3MDUzLDcgQEAKICAgfSwKICAg
+          Imx3YS10aXRsZS1hcnRocml0aXMtaG93cy1saWZlLWxpdmluZy13aXRoLWFydGhyaXRpcy53ZWJw
+          IjogewogICAgICJzb3VyY2UiOiAibGl2aW5nLXdpdGgtYXJ0aHJpdGlzIiwKLSAgICAidGl0bGUi
+          OiAiVGl0bGUgY2FyZDogQXJ0aHJpdGlzIC0gSG93J3MgTGlmZSBMaXZpbmcgV2l0aCBBcnRocml0
+          aXM/IiwKKyAgICAidGl0bGUiOiAiQSB3YWxrZXIgcGF1c2luZyBvbiBhIGNvdW50cnlzaWRlIHBh
+          dGgsIHNtaWxpbmcgdXAgYXQgdGhlIHNreSIsCiAgICAgImNyZWRpdCI6ICJJbWFnZTogTGl2aW5n
+          IFdpdGggQXJ0aHJpdGlzIgogICB9LAogICAibHdhLXRpdGxlLXJlYWJsZW1lbnQtYWZ0ZXItZGlz
+          Y2hhcmdlLWFydGhyaXRpcy11ay53ZWJwIjogewpAQCAtODE5Niw0ICs4MTk2LDQgQEAKICAgICAi
+          dGl0bGUiOiAiVGl0bGUgY2FyZDogSGVhdHdhdmVzLCBBcnRocml0aXMgYW5kIEZyYWlsdHk6IFN0
+          YXlpbmcgU2FmZSIsCiAgICAgImNyZWRpdCI6ICJJbWFnZTogTGl2aW5nIFdpdGggQXJ0aHJpdGlz
+          IgogICB9Ci19ClwgTm8gbmV3bGluZSBhdCBlbmQgb2YgZmlsZQorfQpkaWZmIC0tZ2l0IGEvc3Jj
+          L2RhdGEvY292ZXItYWx0LW92ZXJyaWRlcy5qc29uIGIvc3JjL2RhdGEvY292ZXItYWx0LW92ZXJy
+          aWRlcy5qc29uCmluZGV4IGE2YzA3ZGM4OC4uZjI4M2JmODczIDEwMDY0NAotLS0gYS9zcmMvZGF0
+          YS9jb3Zlci1hbHQtb3ZlcnJpZGVzLmpzb24KKysrIGIvc3JjL2RhdGEvY292ZXItYWx0LW92ZXJy
+          aWRlcy5qc29uCkBAIC0yOTUsNyArMjk1LDcgQEAKICAgImx3YS10aXRsZS1nb3V0LWZsYXJlLXVw
+          LWRpZXQtZm9vZHMtYXZvaWQud2VicCI6ICJUaXRsZSBjYXJkOiBHb3V0IEZsYXJlIFVwIERpZXQ6
+          IFdoYXQgRm9vZHMgdG8gQXZvaWQiLAogICAibHdhLXRpdGxlLWNidC1jaHJvbmljLXBhaW4tYXJ0
+          aHJpdGlzLndlYnAiOiAiVGl0bGUgY2FyZDogSG93IENvZ25pdGl2ZSBCZWhhdmlvdXJhbCBUaGVy
+          YXB5IChDQlQpIEhlbHBzIEFydGhyaXRpcyBQYWluIiwKICAgImx3YS10aXRsZS1vcnRob3RpY3Mt
+          aW5zb2xlcy1hcnRocml0aXMtZnJhaWx0eS11ay53ZWJwIjogIlRpdGxlIGNhcmQ6IE9ydGhvdGlj
+          cyBhbmQgaW5zb2xlcyBmb3IgYXJ0aHJpdGlzIGFuZCBmcmFpbHR5IChVSykiLAotICAibHdhLXRp
+          dGxlLWFydGhyaXRpcy1ob3dzLWxpZmUtbGl2aW5nLXdpdGgtYXJ0aHJpdGlzLndlYnAiOiAiVGl0
+          bGUgY2FyZDogQXJ0aHJpdGlzIC0gSG93J3MgTGlmZSBMaXZpbmcgV2l0aCBBcnRocml0aXM/IiwK
+          KyAgImx3YS10aXRsZS1hcnRocml0aXMtaG93cy1saWZlLWxpdmluZy13aXRoLWFydGhyaXRpcy53
+          ZWJwIjogIkEgd29tYW4gaW4gYSBwdXJwbGUgd2Fsa2luZyBqYWNrZXQgcGF1c2VzIG9uIGEgY291
+          bnRyeXNpZGUgcGF0aCwgc21pbGluZyB1cCBhdCB0aGUgc2t5LCB3aXRoIGdyZWVuIGhpbGxzIGJl
+          aGluZCBoZXIiLAogICAibHdhLXRpdGxlLXJlYWJsZW1lbnQtYWZ0ZXItZGlzY2hhcmdlLWFydGhy
+          aXRpcy11ay53ZWJwIjogIlRpdGxlIGNhcmQ6IFJlYWJsZW1lbnQgYWZ0ZXIgaG9zcGl0YWwgd2hl
+          biB5b3UgaGF2ZSBhcnRocml0aXMiLAogICAibHdhLXRpdGxlLXNjaG9vbC1ydW4tc3Vydml2YWwt
+          Zm9yLXBhcmVudHMtd2l0aC1hcnRocml0aXMud2VicCI6ICJUaXRsZSBjYXJkOiBTY2hvb2wtUnVu
+          IFN1cnZpdmFsIGZvciBQYXJlbnRzIFdpdGggQXJ0aHJpdGlzIiwKICAgImx3YS10aXRsZS1zcGlu
+          YWwtYXJ0aHJpdGlzLWJhY2stcGFpbi11ay53ZWJwIjogIlRpdGxlIGNhcmQ6IFNwaW5hbCBBcnRo
+          cml0aXMgYW5kIEJhY2sgUGFpbiBVSzogU3ltcHRvbXMsIFRyZWF0bWVudCBhbmQgU2VsZi1IZWxw
+          IiwK
+          PATCH
+          git apply --check /tmp/lwa-lead-metadata.patch
+          git apply /tmp/lwa-lead-metadata.patch
+          curl -fsSL 'https://drive.google.com/uc?export=download&id=1ItLLzTq9nJzczUFjmtSC86bFZfzZYpQS' -o public/openverse/lwa-title-arthritis-hows-life-living-with-arthritis.webp
+          printf '%s  %s\n' '8252763d6da4e7caaae971bc9d469418e00e24cf34ed580f9c5043e6309e8ad4' 'public/openverse/lwa-title-arthritis-hows-life-living-with-arthritis.webp' | sha256sum -c -
+          cat > /tmp/lwa-update-registry.mjs <<'NODE'
+          import { createHash } from 'node:crypto';
+          import { readFileSync, writeFileSync } from 'node:fs';
+          const slug = 'lwa-title-arthritis-hows-life-living-with-arthritis.webp';
+          const registryPath = 'scripts/data/editorial-reviewed-blog-covers.json';
+          const expectedOld = '903b964144cfa5b4376aa93610d7b9b127371f2027b1cc713a4f33c5ca49b7bd';
+          const expectedNew = '8252763d6da4e7caaae971bc9d469418e00e24cf34ed580f9c5043e6309e8ad4';
+          const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
+          const bytes = readFileSync(`public/openverse/${slug}`);
+          const base64 = bytes.toString('base64');
+          if (hash(bytes) !== expectedNew) throw new Error('Wrong new lead image');
+          const raw = readFileSync(registryPath, 'utf8');
+          const registry = JSON.parse(raw);
+          const target = registry[slug];
+          if (target?.sha256 !== expectedOld || hash(Buffer.from(target.base64,'base64')) !== expectedOld) throw new Error('Unexpected old lead image');
+          function replaceOnce(text, from, to) {
+            const index = text.indexOf(from);
+            if (index < 0 || text.indexOf(from, index + from.length) >= 0) throw new Error('Expected an exact single registry match');
+            return text.slice(0, index) + to + text.slice(index + from.length);
+          }
+          const updated = replaceOnce(replaceOnce(raw, expectedOld, expectedNew), target.base64, base64);
+          const checked = JSON.parse(updated);
+          registry[slug] = {...target, sha256: expectedNew, base64};
+          if (JSON.stringify(registry) !== JSON.stringify(checked)) throw new Error('Unexpected registry edits');
+          writeFileSync(registryPath, updated);
+          NODE
+          node /tmp/lwa-update-registry.mjs
+          git diff --check
+      - name: Commit and push only the four article image changes
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c ui/arthritis-hows-life-lead-photo-dec10
+          git add -- public/openverse/lwa-title-arthritis-hows-life-living-with-arthritis.webp public/openverse/ATTRIBUTION.json src/data/cover-alt-overrides.json scripts/data/editorial-reviewed-blog-covers.json
+          git commit -m 'Use the supplied lead photo for the Arthritis Hows Life article'
+          git push origin HEAD:refs/heads/ui/arthritis-hows-life-lead-photo-dec10
