@@ -48,7 +48,7 @@ const OAHero = memo(() => (
               Living With Arthritis - evidence-based health guides
             </span>
             <span className="mt-2 sm:mt-3 block text-[clamp(1.6rem,4.2vw,3rem)] font-bold">
-              Arthritis and frailty information and support across the UK
+              Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.
             </span>
           </h1>
 
