@@ -1,2 +1,50 @@
-import SupplementSafetyGuide from "@/components/seo/SupplementSafetyGuide";
-export default function Glucosamine() { return <SupplementSafetyGuide slug="glucosamine" />; }
+import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import SeoHead from '@/components/SeoHead';
+import AnswerBox from '@/components/seo/AnswerBox';
+import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
+import guide from '@/data/glucosamineApproved.json';
+
+const path = '/supplements/glucosamine';
+const url = `https://livingwitharthritis.org.uk${path}`;
+const diagram = '/images/lwa-glucosamine-cartilage-diagram.webp';
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: guide.title, description: guide.description, mainEntityOfPage: url, inLanguage: 'en-GB', citation: guide.sources.map(source => source.url), author: { '@type': 'Organization', name: 'Living With Arthritis' } };
+const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: guide.faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+const partHeadings: Record<number, string> = { 2: 'What the claims mean', 7: 'Before you take glucosamine', 10: 'What to do about joint pain' };
+
+function DecisionTable() {
+  return <div className="overflow-x-auto my-6"><table className="w-full border-collapse text-left">
+    <caption className="text-lg font-semibold text-left mb-3">{guide.tableTitle}</caption>
+    <thead className="bg-muted"><tr>{guide.tableColumns.map(label => <th className="p-3 border" scope="col" key={label}>{label}</th>)}</tr></thead>
+    <tbody>{guide.tableRows.map(([situation, action]) => <tr key={situation}><th className="p-3 border align-top" scope="row">{situation}</th><td className="p-3 border align-top">{action}</td></tr>)}</tbody>
+  </table></div>;
+}
+
+export default function Glucosamine() {
+  return <>
+    <SeoHead title="What Is Glucosamine? Does It Really Work for Joint Pain?" description={guide.description} path={path} type="article" includeSiteName={false} />
+    <Helmet><script type="application/ld+json">{JSON.stringify(article)}</script><script type="application/ld+json">{JSON.stringify(faq)}</script></Helmet>
+    <Header /><PageBreadcrumb segments={[{ label: 'Supplements', href: '/supplements' }, { label: guide.title }]} />
+    <main id="main-content" className="container mx-auto max-w-3xl px-6 py-12 text-foreground"><article>
+      <h1 className="font-display text-3xl md:text-5xl font-bold mb-6">{guide.title}</h1>
+      <p className="text-lg mb-6">{guide.subtitle}</p>
+      <AnswerBox question="Quick Answer"><p>{guide.answer}</p></AnswerBox>
+      <p className="mt-6 leading-relaxed">{guide.intro}</p>
+      <figure className="my-8"><img src={diagram} alt={guide.illustrationAlt} width={1020} height={180} loading="lazy" decoding="async" className="w-full h-auto rounded-lg" /><figcaption className="text-sm text-muted-foreground mt-2">Illustration: Living With Arthritis. Schematic, not to scale.</figcaption></figure>
+      {guide.sections.map(({ heading, text }, i) => <section className={i === 12 ? 'my-8 rounded-xl border bg-muted p-5' : 'my-8'} key={heading}>
+        {partHeadings[i] && <p className="text-sm font-semibold mb-3">{partHeadings[i]}</p>}
+        <h2 className="font-display text-2xl font-bold mb-3">{heading}</h2><p className="leading-relaxed">{text}</p>
+        {i === 7 && <DecisionTable />}
+        {i === 13 && <ul className="list-disc pl-6 mt-3">{guide.links.map(({ label, href }) => <li key={href}><Link className="underline" to={href}>{label}</Link></li>)}</ul>}
+      </section>)}
+      <section className="my-8"><h2 className="font-display text-2xl font-bold mb-3">The short version</h2><ul className="list-disc pl-6 space-y-2">{guide.takeaways.map(text => <li key={text}>{text}</li>)}</ul></section>
+      <section className="my-8"><h2 className="font-display text-2xl font-bold mb-3">Frequently asked questions</h2>{guide.faqs.map(({ q, a }) => <div className="my-4" key={q}><h3 className="font-semibold">{q}</h3><p className="leading-relaxed">{a}</p></div>)}</section>
+      <section className="my-8"><h2 className="font-display text-2xl font-bold mb-3">Final thoughts</h2><p className="leading-relaxed">{guide.conclusion}</p></section>
+      <aside className="my-8 rounded-xl border bg-muted p-5"><h2 className="font-semibold">Medical disclaimer</h2><p>{guide.disclaimer}</p></aside>
+      <section className="my-8" id="references"><h2 className="font-display text-2xl font-bold mb-3">References and further reading</h2><ol className="list-decimal pl-6 space-y-2">{guide.sources.map(({ name, url: href }) => <li key={href}><a className="underline" href={href}>{name}</a></li>)}</ol><p className="mt-4 text-sm">{guide.sourceNote}</p></section>
+    </article></main>
+    <Footer />
+  </>;
+}
