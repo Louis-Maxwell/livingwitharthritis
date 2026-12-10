@@ -23,9 +23,7 @@ type FieldErr = Partial<ContactForm>;
 
 function validateContact(f: ContactForm): FieldErr {
   const e: FieldErr = {};
-  if (!f.name.trim()) e.name = "Please enter your name.";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) e.email = "Please enter a valid email address.";
-  if (!f.subject.trim()) e.subject = "Please choose a subject.";
   if (f.message.trim().length < 20) e.message = "Message must be at least 20 characters.";
   if (f.message.length > CONTACT_MESSAGE_MAX_LENGTH) e.message = `Message must be ${CONTACT_MESSAGE_MAX_LENGTH} characters or fewer.`;
   return e;
@@ -77,10 +75,9 @@ const channels: ChannelCard[] = [
   {
     Icon: FileText,
     label: "Contact form",
-    value: "Send a message",
+    value: "Open an email draft",
     sub: "Prepare an email draft",
-    href: "/contact",
-    internal: true,
+    href: "#contact-heading",
   },
 ];
 
@@ -130,7 +127,7 @@ const ContactSection = memo(() => {
       const result = await submitContactInquiry({
         name: form.name.trim(),
         email: form.email.trim(),
-        subject: form.subject,
+        subject: form.subject || subjects[0],
         message: form.message.trim(),
       });
       if (result.via === "mailto") {
@@ -157,29 +154,157 @@ const ContactSection = memo(() => {
   };
 
   const inputBase =
-    "w-full px-4 py-3 rounded-xl border text-foreground text-sm placeholder-muted-foreground focus:outline-none focus:ring-2 transition-colors";
+    "w-full min-h-11 px-4 py-3 rounded-xl border text-foreground text-sm placeholder-muted-foreground focus:outline-none focus:ring-2 transition-colors";
   const inputOk = `${inputBase} border-border focus:ring-primary focus:border-primary bg-card`;
   const inputErr = `${inputBase} border-destructive/50 focus:ring-destructive focus:border-destructive bg-destructive/5`;
 
   return (
-    <section aria-labelledby="contact-heading" className="py-24 bg-white" id="contact">
+    <section aria-labelledby="contact-heading" className="py-5 sm:py-8 bg-white" id="contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="border-t border-border pt-16" />
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="section-label text-foreground/60 block mb-4 text-[11px] font-bold uppercase tracking-[0.2em]">
-            Get in touch
-          </span>
-          <h2 id="contact-heading" className="text-4xl sm:text-5xl font-bold tracking-tight text-foreground">
-            Contact Living With Arthritis
+        <div className="max-w-3xl mx-auto mb-3 sm:mb-4">
+          <h2 id="contact-heading" tabIndex={-1} className="scroll-mt-28 text-xl sm:text-2xl font-bold tracking-tight text-foreground">
+            Prepare an email draft
           </h2>
-          <p className="mt-5 text-muted-foreground text-base sm:text-lg leading-relaxed">
-            Use the contact options below or prepare an email draft. The form opens your email app,
-            where you can review your message before sending it. Nothing is sent automatically.
+          <p className="mt-2 text-muted-foreground text-sm leading-relaxed">
+            This opens a draft in your email app. Review it and press Send there.
           </p>
         </div>
 
+        <div className="max-w-3xl mx-auto bg-white rounded-2xl border border-border p-4 sm:p-6" data-testid="contact-form-card">
+          {submitted ? (
+            <div className="text-center py-12" role="alert">
+              <div className="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle2 className="w-8 h-8 text-primary" aria-hidden="true" />
+              </div>
+              <h3 ref={draftHeadingRef} tabIndex={-1} className="text-xl font-bold text-foreground mb-2">
+                Email draft ready, please press Send
+              </h3>
+              <p className="text-muted-foreground mb-6">
+                Your email app should have opened with a draft to{" "}
+                <strong>{CONTACT_EMAIL}</strong>. We only receive your message after you press
+                Send there. Nothing was submitted automatically.
+              </p>
+              <p className="text-sm text-muted-foreground mb-6">If your email app did not open, return to your message to copy the details into your own email. Your text is kept here until you clear it or leave this page.</p>
+              <div className="flex flex-wrap justify-center gap-3">
+              <button
+                onClick={() => { restoreMessageFocus.current = true; setSubmitted(false); }}
+                type="button"
+                className="min-h-11 px-6 py-2.5 text-sm font-semibold text-primary border border-primary/20 rounded-xl hover:bg-primary/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Back to your message
+              </button>
+              <button
+                onClick={() => { setForm(blank); setSubmitted(false); }}
+                type="button"
+                className="min-h-11 px-6 py-2.5 text-sm font-semibold text-primary border border-primary/20 rounded-xl hover:bg-primary/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Clear and start a new message
+              </button>
+              </div>
+            </div>
+          ) : (
+            <form className="space-y-4" noValidate onSubmit={(event) => { event.preventDefault(); if (!loading) void handleSend(); }}>
+              <div>
+                <label htmlFor="c-email" className="block text-sm font-semibold text-foreground mb-1.5">
+                  Email address <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
+                </label>
+                <input
+                  id="c-email" type="email" value={form.email} onChange={set("email")}
+                  placeholder="jane@example.com" autoComplete="email" name="email" required
+                  aria-describedby={errors.email ? "c-email-err" : undefined}
+                  aria-invalid={!!errors.email} className={errors.email ? inputErr : inputOk}
+                  ref={errors.email ? (el) => { firstErrRef.current = el; } : undefined}
+                />
+                {errors.email && <p id="c-email-err" role="alert" className="mt-1 text-xs text-destructive">{errors.email}</p>}
+              </div>
+              <div>
+                <label htmlFor="c-message" className="block text-sm font-semibold text-foreground mb-1.5">
+                  Your message <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
+                </label>
+                <textarea
+                  id="c-message" rows={3} value={form.message} onChange={set("message")} maxLength={CONTACT_MESSAGE_MAX_LENGTH}
+                  placeholder="Tell us how we can help…" required
+                  aria-describedby={errors.message ? "c-message-err c-message-count" : "c-message-count"}
+                  aria-invalid={!!errors.message} className={`resize-y ${errors.message ? inputErr : inputOk}`}
+                  ref={(el) => {
+                    messageRef.current = el;
+                    if (!errors.email && errors.message) firstErrRef.current = el;
+                  }}
+                />
+                {errors.message && <p id="c-message-err" role="alert" className="mt-1 text-xs text-destructive">{errors.message}</p>}
+                <p id="c-message-count" className="text-xs text-muted-foreground mt-1">{form.message.length} / {CONTACT_MESSAGE_MAX_LENGTH} characters</p>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div>
+                  <label htmlFor="c-name" className="block text-sm font-semibold text-foreground mb-1.5">
+                    Your name (optional)
+                  </label>
+                  <input
+                    id="c-name" type="text" value={form.name} onChange={set("name")}
+                    placeholder="Jane Smith" autoComplete="name" name="name" className={inputOk}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="c-subject" className="block text-sm font-semibold text-foreground mb-1.5">
+                    Subject (optional)
+                  </label>
+                  <select
+                    id="c-subject" value={form.subject} onChange={set("subject")}
+                    className={inputOk}
+                  >
+                    <option value="">General enquiry</option>
+                    {subjects.slice(1).map((s) => <option key={s} value={s}>{s}</option>)}
+                  </select>
+                </div>
+              </div>
+              <div className="hidden" aria-hidden="true">
+                <label htmlFor="c-website">Website</label>
+                <input
+                  id="c-website"
+                  name="website"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                />
+              </div>
+
+              <button
+                type="submit"
+                disabled={loading}
+                aria-busy={loading}
+                className="w-full min-h-11 flex items-center justify-center gap-2 py-3.5 px-6 bg-primary text-primary-foreground font-semibold rounded-xl hover:bg-primary/90 transition-colors disabled:opacity-60 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 shadow-sm"
+              >
+                {loading ? (
+                  <><Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> Preparing your email…</>
+                ) : (
+                  <><Send className="w-4 h-4" aria-hidden="true" /> Open email draft</>
+                )}
+              </button>
+
+              <p className="text-center text-xs text-muted-foreground">
+                This opens a draft in your email app, addressed to{" "}
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  onClick={() => {
+                    trackEvent("mailto_click", { source: "contact_form_footnote" });
+                  }}
+                  className="text-primary underline underline-offset-2 break-all [overflow-wrap:anywhere]"
+                >{CONTACT_EMAIL}</a>
+                . Review your draft and press Send there to send your message.
+              </p>
+            </form>
+          )}
+        </div>
+
+        <p className="max-w-3xl mx-auto mt-3 text-sm text-muted-foreground">
+          Registered charity 1218461.
+        </p>
+
         {/* 4-across on desktop, 2x2 on tablet, single column on mobile */}
-        <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-5 mb-16 motion-safe:animate-fade-in-up">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-5 mt-8 motion-safe:animate-fade-in-up">
           {channels.map(({ Icon, label, value, sub, href, internal, external }) => {
             const cardClass =
               "group flex min-w-0 w-full max-w-full flex-col items-center text-center gap-3 overflow-hidden p-5 sm:p-6 rounded-2xl bg-white border border-border hover:border-primary hover:-translate-y-0.5 transition-all duration-300 h-full min-h-[220px] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary";
@@ -228,143 +353,6 @@ const ContactSection = memo(() => {
             );
           })}
         </ul>
-
-        <div className="max-w-3xl mx-auto bg-white rounded-2xl border border-border p-6 sm:p-10" data-testid="contact-form-card">
-          {submitted ? (
-            <div className="text-center py-12" role="alert">
-              <div className="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-4">
-                <CheckCircle2 className="w-8 h-8 text-primary" aria-hidden="true" />
-              </div>
-              <h3 ref={draftHeadingRef} tabIndex={-1} className="text-xl font-bold text-foreground mb-2">
-                Email draft ready, please press Send
-              </h3>
-              <p className="text-muted-foreground mb-6">
-                Your email app should have opened with a draft to{" "}
-                <strong>{CONTACT_EMAIL}</strong>. We only receive your message after you press
-                Send there. Nothing was submitted automatically.
-              </p>
-              <p className="text-sm text-muted-foreground mb-6">If your email app did not open, return to your message to copy the details into your own email. Your text is kept here until you clear it or leave this page.</p>
-              <div className="flex flex-wrap justify-center gap-3">
-              <button
-                onClick={() => { restoreMessageFocus.current = true; setSubmitted(false); }}
-                type="button"
-                className="min-h-11 px-6 py-2.5 text-sm font-semibold text-primary border border-primary/20 rounded-xl hover:bg-primary/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                Back to your message
-              </button>
-              <button
-                onClick={() => { setForm(blank); setSubmitted(false); }}
-                type="button"
-                className="min-h-11 px-6 py-2.5 text-sm font-semibold text-primary border border-primary/20 rounded-xl hover:bg-primary/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                Clear and start a new message
-              </button>
-              </div>
-            </div>
-          ) : (
-            <div className="space-y-5">
-              <div className="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label htmlFor="c-name" className="block text-sm font-semibold text-foreground mb-1.5">
-                    Your name <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
-                  </label>
-                  <input
-                    id="c-name" type="text" value={form.name} onChange={set("name")}
-                    placeholder="Jane Smith" autoComplete="name" aria-required="true"
-                    aria-describedby={errors.name ? "c-name-err" : undefined}
-                    aria-invalid={!!errors.name} className={errors.name ? inputErr : inputOk}
-                    ref={errors.name ? (el) => { firstErrRef.current = el; } : undefined}
-                  />
-                  {errors.name && <p id="c-name-err" role="alert" className="mt-1 text-xs text-destructive">{errors.name}</p>}
-                </div>
-                <div>
-                  <label htmlFor="c-email" className="block text-sm font-semibold text-foreground mb-1.5">
-                    Email address <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
-                  </label>
-                  <input
-                    id="c-email" type="email" value={form.email} onChange={set("email")}
-                    placeholder="jane@example.com" autoComplete="email" aria-required="true"
-                    aria-describedby={errors.email ? "c-email-err" : undefined}
-                    aria-invalid={!!errors.email} className={errors.email ? inputErr : inputOk}
-                    ref={!errors.name && errors.email ? (el) => { firstErrRef.current = el; } : undefined}
-                  />
-                  {errors.email && <p id="c-email-err" role="alert" className="mt-1 text-xs text-destructive">{errors.email}</p>}
-                </div>
-              </div>
-              <div>
-                <label htmlFor="c-subject" className="block text-sm font-semibold text-foreground mb-1.5">
-                  Subject <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
-                </label>
-                <select
-                  id="c-subject" value={form.subject} onChange={set("subject")}
-                  aria-required="true" aria-describedby={errors.subject ? "c-subject-err" : undefined}
-                  aria-invalid={!!errors.subject} className={errors.subject ? inputErr : inputOk}
-                  ref={!errors.name && !errors.email && errors.subject ? (el) => { firstErrRef.current = el; } : undefined}
-                >
-                  <option value="" disabled>Select a subject…</option>
-                  {subjects.map((s) => <option key={s} value={s}>{s}</option>)}
-                </select>
-                {errors.subject && <p id="c-subject-err" role="alert" className="mt-1 text-xs text-destructive">{errors.subject}</p>}
-              </div>
-              <div>
-                <label htmlFor="c-message" className="block text-sm font-semibold text-foreground mb-1.5">
-                  Your message <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> (required)</span>
-                </label>
-                <textarea
-                  id="c-message" rows={5} value={form.message} onChange={set("message")} maxLength={CONTACT_MESSAGE_MAX_LENGTH}
-                  placeholder="Tell us how we can help…" aria-required="true"
-                  aria-describedby={errors.message ? "c-message-err c-message-count" : "c-message-count"}
-                  aria-invalid={!!errors.message} className={`resize-y ${errors.message ? inputErr : inputOk}`}
-                  ref={(el) => {
-                    messageRef.current = el;
-                    if (!errors.name && !errors.email && !errors.subject && errors.message) firstErrRef.current = el;
-                  }}
-                />
-                {errors.message && <p id="c-message-err" role="alert" className="mt-1 text-xs text-destructive">{errors.message}</p>}
-                <p id="c-message-count" className="text-xs text-muted-foreground mt-1">{form.message.length} / {CONTACT_MESSAGE_MAX_LENGTH} characters</p>
-              </div>
-
-              <div className="hidden" aria-hidden="true">
-                <label htmlFor="c-website">Website</label>
-                <input
-                  id="c-website"
-                  name="website"
-                  type="text"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  value={honeypot}
-                  onChange={(e) => setHoneypot(e.target.value)}
-                />
-              </div>
-
-              <button
-                type="button"
-                onClick={handleSend}
-                disabled={loading}
-                aria-busy={loading}
-                className="w-full min-h-11 flex items-center justify-center gap-2 py-3.5 px-6 bg-primary text-primary-foreground font-semibold rounded-xl hover:bg-primary/90 transition-colors disabled:opacity-60 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 shadow-sm"
-              >
-                {loading ? (
-                  <><Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> Preparing your email…</>
-                ) : (
-                  <><Send className="w-4 h-4" aria-hidden="true" /> Open Mail App</>
-                )}
-              </button>
-
-              <p className="text-center text-xs text-muted-foreground">
-                This opens a draft in your email app, addressed to{" "}
-                <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  onClick={() => {
-                    trackEvent("mailto_click", { source: "contact_form_footnote" });
-                  }}
-                  className="text-primary underline underline-offset-2 break-all [overflow-wrap:anywhere]"
-                >{CONTACT_EMAIL}</a>
-                . Review your draft and press Send there to send your message.
-              </p>
-            </div>
-          )}
-        </div>
       </div>
     </section>
   );

@@ -44,11 +44,10 @@ beforeEach(() => {
 describe("ContactSection validation", () => {
   it("shows inline errors when submitting an empty form", async () => {
     renderSection();
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
 
-    expect(await screen.findByText(/please enter your name/i)).toBeInTheDocument();
-    expect(screen.getByText(/please enter a valid email/i)).toBeInTheDocument();
-    expect(screen.getByText(/please choose a subject/i)).toBeInTheDocument();
+    expect(await screen.findByText(/please enter a valid email/i)).toBeInTheDocument();
+    expect(screen.queryByText(/please enter your name|please choose a subject/i)).not.toBeInTheDocument();
     expect(screen.getByText(/message must be at least 20 characters/i)).toBeInTheDocument();
   });
 
@@ -56,9 +55,9 @@ describe("ContactSection validation", () => {
     renderSection();
     fill(/your name/i, "Jane");
     fill(/email address/i, "not-an-email");
-    fill(/subject/i, "General enquiry");
+
     fill(/your message/i, "This message is definitely long enough to pass.");
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
 
     expect(await screen.findByText(/please enter a valid email/i)).toBeInTheDocument();
   });
@@ -67,21 +66,21 @@ describe("ContactSection validation", () => {
     renderSection();
     fill(/your name/i, "Jane");
     fill(/email address/i, "jane@example.com");
-    fill(/subject/i, "General enquiry");
+
     fill(/your message/i, "too short");
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
 
     expect(await screen.findByText(/at least 20 characters/i)).toBeInTheDocument();
   });
 
   it("clears an error once the user edits that field", async () => {
     renderSection();
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
-    expect(await screen.findByText(/please enter your name/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
+    expect(await screen.findByText(/please enter a valid email/i)).toBeInTheDocument();
 
-    fill(/your name/i, "Jane");
+    fill(/email address/i, "jane@example.com");
     await waitFor(() =>
-      expect(screen.queryByText(/please enter your name/i)).not.toBeInTheDocument(),
+      expect(screen.queryByText(/please enter a valid email/i)).not.toBeInTheDocument(),
     );
   });
 });
@@ -92,7 +91,7 @@ describe("ContactSection submission feedback", () => {
   const fillValid = () => {
     fill(/your name/i, "Jane Doe");
     fill(/email address/i, "jane@example.com");
-    fill(/subject/i, "General enquiry");
+
     fill(/your message/i, "I would like to know more about knee osteoarthritis exercises.");
   };
 
@@ -100,7 +99,7 @@ describe("ContactSection submission feedback", () => {
     const { submitContactInquiry } = await import("@/lib/backendSubmit");
     renderSection();
     fillValid();
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
     expect(await screen.findByText(/email draft ready/i)).toBeInTheDocument();
     expect(submitContactInquiry).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -116,6 +115,20 @@ describe("ContactSection submission feedback", () => {
     expect(trackContactFormSubmit).not.toHaveBeenCalled();
   });
 
+  it("allows a general enquiry using only email and message", async () => {
+    renderSection();
+    expect(screen.getByLabelText(/your name/i)).toHaveAttribute("autocomplete", "name");
+    expect(screen.getByLabelText(/email address/i)).toHaveAttribute("autocomplete", "email");
+    fill(/email address/i, "test@example.com");
+    fill(/your message/i, "A complete message without optional fields.");
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
+    expect(await screen.findByText(/email draft ready/i)).toBeInTheDocument();
+    expect(submitContactInquiry).toHaveBeenCalledWith({
+      name: "", email: "test@example.com", subject: "General enquiry",
+      message: "A complete message without optional fields.",
+    });
+  });
+
   it.each(["throttled", "none"] as const)("does not record a draft or lead when the result is %s", async (via) => {
     vi.mocked(submitContactInquiry).mockResolvedValueOnce(
       via === "throttled"
@@ -124,9 +137,9 @@ describe("ContactSection submission feedback", () => {
     );
     renderSection();
     fillValid();
-    fireEvent.click(screen.getByRole("button", { name: /open mail app/i }));
+    fireEvent.click(screen.getByRole("button", { name: /open email draft/i }));
     await waitFor(() => expect(submitContactInquiry).toHaveBeenCalled());
-    await waitFor(() => expect(screen.getByRole("button", { name: /open mail app/i })).not.toBeDisabled());
+    await waitFor(() => expect(screen.getByRole("button", { name: /open email draft/i })).not.toBeDisabled());
     expect(trackEvent).not.toHaveBeenCalled();
     expect(trackContactSubmit).not.toHaveBeenCalled();
     expect(trackContactFormSubmit).not.toHaveBeenCalled();
@@ -149,8 +162,8 @@ describe("ContactSection input length caps", () => {
   it("rejects an oversized value rather than silently discarding part of it", async () => {
     renderSection();
     fill(/your name/i, 'Jane'); fill(/email address/i, 'jane@example.com');
-    fill(/subject/i, 'General enquiry'); fill(/your message/i, 'x'.repeat(5001));
-    fireEvent.click(screen.getByRole('button', {name: /open mail app/i}));
+     fill(/your message/i, 'x'.repeat(5001));
+    fireEvent.click(screen.getByRole('button', {name: /open email draft/i}));
     expect(await screen.findByText('Message must be 5000 characters or fewer.')).toBeInTheDocument();
     expect(submitContactInquiry).not.toHaveBeenCalled();
   });
@@ -160,7 +173,7 @@ describe("ContactSection channel cards", () => {
   it("describes contact controls without unverified reply or opening-hour promises", () => {
     renderSection();
     expect(screen.queryByText(/working days|real person will reply|fast, friendly|9am|small UK team/i)).not.toBeInTheDocument();
-    expect(screen.getByText(/nothing is sent automatically/i)).toBeInTheDocument();
+    expect(screen.getByText(/review it and press send there/i)).toBeInTheDocument();
     expect(screen.getByText('Opens your phone app')).toBeInTheDocument();
   });
   it("records email-link intent without reporting a submitted form", () => {
@@ -181,7 +194,7 @@ describe("ContactSection channel cards", () => {
     expect(emailCard!.className).toMatch(/min-w-0/);
     expect(emailCard!.querySelector("span.break-all")).toBeTruthy();
 
-    for (const name of [/07760 512 084/i, /chat with us/i, /send a message/i]) {
+    for (const name of [/07760 512 084/i, /chat with us/i, /open an email draft/i]) {
       const card = screen.getByRole("link", { name });
       expect(card.className).toMatch(/min-w-0/);
       expect(card.className).toMatch(/overflow-hidden/);
@@ -190,18 +203,18 @@ describe("ContactSection channel cards", () => {
 });
 
 describe('ContactSection recovery and focus', () => {
-  it('focuses the subject then message when those are the first invalid fields', async () => {
-    renderSection(); fill(/your name/i, 'Jane'); fill(/email address/i, 'jane@example.com');
-    fireEvent.click(screen.getByRole('button', {name: /open mail app/i}));
-    await waitFor(() => expect(screen.getByLabelText(/subject/i)).toHaveFocus());
-    fill(/subject/i, 'General enquiry');
-    fireEvent.click(screen.getByRole('button', {name: /open mail app/i}));
+  it('focuses the email then message when those are the first invalid fields', async () => {
+    renderSection();
+    fireEvent.click(screen.getByRole('button', {name: /open email draft/i}));
+    await waitFor(() => expect(screen.getByLabelText(/email address/i)).toHaveFocus());
+    fill(/email address/i, 'jane@example.com');
+    fireEvent.click(screen.getByRole('button', {name: /open email draft/i}));
     await waitFor(() => expect(screen.getByLabelText(/your message/i)).toHaveFocus());
   });
   it('restores the existing draft when an email app did not open', async () => {
     renderSection(); fill(/your name/i, 'Jane'); fill(/email address/i, 'jane@example.com');
-    fill(/subject/i, 'General enquiry'); fill(/your message/i, 'Please keep this complete message for me to copy.');
-    fireEvent.click(screen.getByRole('button', {name: /open mail app/i}));
+     fill(/your message/i, 'Please keep this complete message for me to copy.');
+    fireEvent.click(screen.getByRole('button', {name: /open email draft/i}));
     fireEvent.click(await screen.findByRole('button', {name: 'Back to your message'}));
     expect(screen.getByLabelText(/your message/i)).toHaveValue('Please keep this complete message for me to copy.');
     expect(screen.getByLabelText(/your message/i)).toHaveFocus();
