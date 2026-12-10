@@ -1,0 +1,94 @@
+name: Stage FAQ schema classification
+on:
+  push:
+    branches: [wf-faq-schema-types-dec10]
+    paths: ['.github/workflows/wf-faq-schema-types-dec10.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: contains(github.event.head_commit.message, 'Stage FAQ schema classification')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Apply reviewed text patch on a new branch
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = 3a6a1fdd83896de4c4ad85f1f1d53c5a3e68d80c
+          base64 -d > /tmp/stage-text.patch <<'PATCH'
+          ZGlmZiAtLWdpdCBhL3NjcmlwdHMvaW5qZWN0LWNhbm9uaWNhbHMubWpzIGIvc2NyaXB0cy9pbmpl
+          Y3QtY2Fub25pY2Fscy5tanMKaW5kZXggNzg3NDRkMTVhLi4wODNlNDk0OGYgMTAwNjQ0Ci0tLSBh
+          L3NjcmlwdHMvaW5qZWN0LWNhbm9uaWNhbHMubWpzCisrKyBiL3NjcmlwdHMvaW5qZWN0LWNhbm9u
+          aWNhbHMubWpzCkBAIC04MTksMTQgKzgxOSwyMiBAQCBjb25zdCBHRU9fUEFHRV9TQ0hFTUEgPSAo
+          KCkgPT4gewogfSkoKTsKIGV4cG9ydCB7IEdFT19QQUdFX1NDSEVNQSB9OwogCisvLyBUaGVzZSBG
+          QVEgZW50cmllcyBjb3ZlciBlbXBsb3ltZW50IHJpZ2h0cyBvciBiZW5lZml0cywgbm90IG1lZGlj
+          YWwgYWR2aWNlLgorY29uc3QgTk9OX01FRElDQUxfRkFRX1JPVVRFUyA9IG5ldyBTZXQoWworICAi
+          L2ZhcS9hcnRocml0aXMtZW1wbG95bWVudC1yaWdodHMtdWsiLAorICAiL2ZhcS9hcnRocml0aXMt
+          ZGlzYWJpbGl0eS1iZW5lZml0cy11ayIsCisgICIvZmFxL2lzLWFydGhyaXRpcy1hLWRpc2FiaWxp
+          dHkiLAorICAiL2ZhcS93aGF0LWJlbmVmaXRzLWNhbi15b3UtZ2V0LWZvci1hcnRocml0aXMiLAor
+          XSk7CisKIGV4cG9ydCBmdW5jdGlvbiBidWlsZEpzb25MZChyb3V0ZSwgdXJsLCBkKSB7CiAgIGNv
+          bnN0IGdyYXBocyA9IFtdOwogICBjb25zdCBhcnRpY2xlID0gZC5hcnRpY2xlOwogICBjb25zdCBn
+          ZW8gPSBHRU9fUEFHRV9TQ0hFTUFbcm91dGVdIHx8IHt9OwotICBjb25zdCBtZWRpY2FsID0gQm9v
+          bGVhbihhcnRpY2xlKSB8fCBnZW8ubWVkaWNhbCA9PT0gdHJ1ZSB8fCBCb29sZWFuKGQuY29uZGl0
+          aW9uKSB8fCBCb29sZWFuKGQucmV2aWV3ZWRCeSkKKyAgY29uc3QgbWVkaWNhbCA9ICFOT05fTUVE
+          SUNBTF9GQVFfUk9VVEVTLmhhcyhyb3V0ZSkgJiYgKEJvb2xlYW4oYXJ0aWNsZSkgfHwgZ2VvLm1l
+          ZGljYWwgPT09IHRydWUgfHwgQm9vbGVhbihkLmNvbmRpdGlvbikgfHwgQm9vbGVhbihkLnJldmll
+          d2VkQnkpCiAgICAgfHwgaXNIZWFsdGhBZHZpY2VHdWlkZShyb3V0ZSkKICAgICB8fCAvXlwvKGNv
+          bmRpdGlvbnN8bGlicmFyeXxleGVyY2lzZXN8ZGlldHxzdXBwbGVtZW50c3xmYXEpKFwvfCQpLy50
+          ZXN0KHJvdXRlKQotICAgIHx8IE1FRElDQUxfR1VJREVfUk9VVEVTLmhhcyhyb3V0ZSk7CisgICAg
+          fHwgTUVESUNBTF9HVUlERV9ST1VURVMuaGFzKHJvdXRlKSk7CiAgIC8vIExvdWlzIE1heHdlbGwg
+          aXMgdGhlIG9ubHkgcmVnaXN0ZXJlZCBjbGluaWNpYW46IG9uZSBzdGFibGUgUGVyc29uIG5vZGUK
+          ICAgLy8gKHNhbWUgQGlkIGFzIHNyYy9saWIvbG91aXNNYXh3ZWxsLnRzKSB3aXRoIGhpcyBIQ1BD
+          IHJlZ2lzdHJhdGlvbi4KICAgY29uc3QgcGVyc29uID0gKG5hbWUpID0+IG5hbWUgJiYgIS9wbGFj
+          ZWhvbGRlci9pLnRlc3QobmFtZSkKZGlmZiAtLWdpdCBhL3NjcmlwdHMvdGVzdHMvdGVjaG5pY2Fs
+          LXNlby50ZXN0Lm1qcyBiL3NjcmlwdHMvdGVzdHMvdGVjaG5pY2FsLXNlby50ZXN0Lm1qcwppbmRl
+          eCAxOGMyYzBmZDcuLmI5MDBkZWM1OSAxMDA2NDQKLS0tIGEvc2NyaXB0cy90ZXN0cy90ZWNobmlj
+          YWwtc2VvLnRlc3QubWpzCisrKyBiL3NjcmlwdHMvdGVzdHMvdGVjaG5pY2FsLXNlby50ZXN0Lm1q
+          cwpAQCAtNiw3ICs2LDcgQEAgaW1wb3J0IHsgbWtkdGVtcFN5bmMsIG1rZGlyU3luYywgd3JpdGVG
+          aWxlU3luYywgcmVhZEZpbGVTeW5jLCBybVN5bmMgfSBmcm9tICdub2QKIGltcG9ydCB7IHRtcGRp
+          ciB9IGZyb20gJ25vZGU6b3MnOwogaW1wb3J0IHsgam9pbiwgcmVzb2x2ZSB9IGZyb20gJ25vZGU6
+          cGF0aCc7CiBpbXBvcnQgeyBlbnJpY2hTaXRlbWFwSW1hZ2VzIH0gZnJvbSAnLi4vZW5yaWNoLXNp
+          dGVtYXAtaW1hZ2VzLm1qcyc7Ci1pbXBvcnQgeyBoZWFkRGF0YUZvciB9IGZyb20gJy4uL2luamVj
+          dC1jYW5vbmljYWxzLm1qcyc7CitpbXBvcnQgeyBidWlsZEpzb25MZCwgaGVhZERhdGFGb3IgfSBm
+          cm9tICcuLi9pbmplY3QtY2Fub25pY2Fscy5tanMnOwogCiBjb25zdCBTSVRFID0gJ2h0dHBzOi8v
+          bGl2aW5nd2l0aGFydGhyaXRpcy5vcmcudWsnOwogY29uc3QgYXVkaXQgPSByZXNvbHZlKCdzY3Jp
+          cHRzL2F1ZGl0LXNpdGVtYXAubWpzJyk7CkBAIC04OCwzICs4OCwyMSBAQCB0ZXN0KCdpbWFnZSBz
+          aXRlbWFwIHVzZXMgb25seSBleGlzdGluZyBtYXBwZWQgY292ZXJzIGFuZCBpcyBzYWZlIHRvIHJl
+          Z2VuZXJhdGUnLAogICAgIGFzc2VydC50aHJvd3MoKCkgPT4gZW5yaWNoU2l0ZW1hcEltYWdlcyh4
+          bWwsIHsgJ2tuZWUtZ3VpZGUnOiAnbWlzc2luZy53ZWJwJyB9LCByb290KSwgL01pc3NpbmcgbWFw
+          cGVkIGNvdmVyLyk7CiAgIH0gZmluYWxseSB7IHJtU3luYyhyb290LCB7IHJlY3Vyc2l2ZTogdHJ1
+          ZSwgZm9yY2U6IHRydWUgfSk7IH0KIH0pOworCit0ZXN0KCdlbXBsb3ltZW50IHJpZ2h0cyBhbmQg
+          YmVuZWZpdHMgRkFRcyBkbyBub3QgaWRlbnRpZnkgcmVhZGVycyBhcyBtZWRpY2FsIHBhdGllbnRz
+          JywgKCkgPT4geworICBjb25zdCByb3V0ZXMgPSBbCisgICAgJy9mYXEvYXJ0aHJpdGlzLWVtcGxv
+          eW1lbnQtcmlnaHRzLXVrJywgJy9mYXEvYXJ0aHJpdGlzLWRpc2FiaWxpdHktYmVuZWZpdHMtdWsn
+          LAorICAgICcvZmFxL2lzLWFydGhyaXRpcy1hLWRpc2FiaWxpdHknLCAnL2ZhcS93aGF0LWJlbmVm
+          aXRzLWNhbi15b3UtZ2V0LWZvci1hcnRocml0aXMnLAorICBdOworICBmb3IgKGNvbnN0IHJvdXRl
+          IG9mIFsuLi5yb3V0ZXMsICcvZmFxL2Nhbi1hcnRocml0aXMtY2F1c2UtZmF0aWd1ZSddKSB7Cisg
+          ICAgY29uc3QgdXJsID0gU0lURSArIHJvdXRlOworICAgIGNvbnN0IGdyYXBoID0gWy4uLmJ1aWxk
+          SnNvbkxkKHJvdXRlLCB1cmwsIGhlYWREYXRhRm9yKHJvdXRlKSkubWF0Y2hBbGwoLzxzY3JpcHRb
+          Xj5dKj4oLio/KTxcL3NjcmlwdD4vZ3MpXQorICAgICAgLm1hcCgobWF0Y2gpID0+IEpTT04ucGFy
+          c2UobWF0Y2hbMV0pKTsKKyAgICBjb25zdCBwYWdlID0gZ3JhcGguZmluZCgobm9kZSkgPT4gbm9k
+          ZVsnQGlkJ10gPT09IGAke3VybH0jd2VicGFnZWApOworICAgIGNvbnN0IG1lZGljYWwgPSAhcm91
+          dGVzLmluY2x1ZGVzKHJvdXRlKTsKKyAgICBhc3NlcnQuZXF1YWwocGFnZVsnQHR5cGUnXSwgbWVk
+          aWNhbCA/ICdNZWRpY2FsV2ViUGFnZScgOiAnV2ViUGFnZScsIHJvdXRlKTsKKyAgICBhc3NlcnQu
+          ZXF1YWwocGFnZS5hdWRpZW5jZT8uWydAdHlwZSddLCBtZWRpY2FsID8gJ01lZGljYWxBdWRpZW5j
+          ZScgOiB1bmRlZmluZWQsIHJvdXRlKTsKKyAgICBhc3NlcnQub2soZ3JhcGguc29tZSgobm9kZSkg
+          PT4gbm9kZVsnQHR5cGUnXSA9PT0gJ0JyZWFkY3J1bWJMaXN0JyksIHJvdXRlKTsKKyAgICBhc3Nl
+          cnQub2soZ3JhcGguc29tZSgobm9kZSkgPT4gbm9kZVsnQHR5cGUnXSA9PT0gJ0ZBUVBhZ2UnKSwg
+          cm91dGUpOworICB9Cit9KTsK
+          PATCH
+          git apply --check /tmp/stage-text.patch
+          git apply /tmp/stage-text.patch
+
+          git diff --check
+      - name: Commit and push release branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c seo/faq-schema-types-dec10
+          git add -- scripts/inject-canonicals.mjs scripts/tests/technical-seo.test.mjs
+          git commit -m 'Classify four work-rights and benefits FAQs as WebPage'
+          git push origin HEAD:refs/heads/seo/faq-schema-types-dec10
