@@ -154,11 +154,37 @@
     "breadcrumb": "Corrections policy"
   },
   "/diet/foods-to-avoid-with-arthritis": {
-    "title": "Foods to Avoid With Arthritis | Living With Arthritis",
-    "description": "Which foods worsen arthritis? Evidence-based UK guide to the foods that drive joint inflammation, what to eat instead, and how quickly diet change helps.",
-    "question": "Foods to Avoid With Arthritis",
-    "answer": "A plain-English UK guide to the foods that drive joint inflammation — and the simple swaps that ease pain within weeks.",
-    "breadcrumb": "Foods to Avoid With Arthritis"
+    "title": "Arthritis and Diet: Foods to Limit and What to Eat",
+    "description": "Explore a Mediterranean-style approach to eating, with practical food swaps and a look at what the evidence does and does not say about arthritis symptoms.",
+    "question": "Arthritis and Diet: Foods to Limit and What to Eat",
+    "answer": "There is no single list of foods everyone with arthritis needs to avoid. If you have rheumatoid arthritis, NICE says there is no strong evidence that changing your diet improves the condition. It suggests Mediterranean-style eating as an option, with more fruit, vegetables and fish. Do not use diet changes in place of prescribed treatment.",
+    "breadcrumb": "Arthritis and Diet: Foods to Limit and What to Eat",
+    "faqs": [
+      {
+        "q": "Do I need to avoid particular foods if I have arthritis?",
+        "a": "There is no single list of foods everyone with arthritis needs to avoid. If you have rheumatoid arthritis, NICE says there is no strong evidence that changing your diet improves the condition. It suggests Mediterranean-style eating as an option, with more fruit, vegetables and fish. Do not use diet changes in place of prescribed treatment."
+      },
+      {
+        "q": "Can changing my diet help my joint symptoms?",
+        "a": "There is no reliable timeline for less joint pain or stiffness after changing what you eat. NICE says there is no strong evidence of benefit for rheumatoid arthritis. Keep taking your prescribed treatment and speak to your care team if symptoms are getting worse."
+      },
+      {
+        "q": "Should I avoid red meat?",
+        "a": "You do not need to rule it out because you have arthritis. The NHS advises eating less red and processed meat and choosing lean cuts."
+      },
+      {
+        "q": "Should I cut out dairy if I have arthritis?",
+        "a": "Not routinely. Dairy or unsweetened, calcium-fortified alternatives can be part of a balanced diet. Ask a dietitian if you need to avoid a food group and are unsure what to replace it with."
+      },
+      {
+        "q": "Does coffee make arthritis worse?",
+        "a": "Do not treat coffee as a way to manage arthritis symptoms. If you have been advised to limit caffeine for another reason, follow that advice."
+      },
+      {
+        "q": "Is alcohol safe with arthritis medication?",
+        "a": "Ask your pharmacist or prescribing team before drinking alcohol if you take medicines for arthritis. What is safe depends on which medicine you take and your individual circumstances. The general UK low-risk drinking guideline does not tell you whether alcohol is safe with your medicine."
+      }
+    ]
   },
   "/disclaimer": {
     "title": "Medical Disclaimer | Living With Arthritis",
