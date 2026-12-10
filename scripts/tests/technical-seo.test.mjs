@@ -6,7 +6,8 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { enrichSitemapImages } from '../enrich-sitemap-images.mjs';
-import { headDataFor } from '../inject-canonicals.mjs';
+import { buildJsonLd, headDataFor } from '../inject-canonicals.mjs';
+import { parseFragment } from 'parse5';
 
 const SITE = 'https://livingwitharthritis.org.uk';
 const audit = resolve('scripts/audit-sitemap.mjs');
@@ -87,4 +88,23 @@ test('image sitemap uses only existing mapped covers and is safe to regenerate',
     assert.equal(enrichSitemapImages(xml, { 'knee-guide': '../outside.webp' }, root).count, 0);
     assert.throws(() => enrichSitemapImages(xml, { 'knee-guide': 'missing.webp' }, root), /Missing mapped cover/);
   } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+test('employment rights and benefits FAQs do not identify readers as medical patients', () => {
+  const routes = [
+    '/faq/arthritis-employment-rights-uk', '/faq/arthritis-disability-benefits-uk',
+    '/faq/is-arthritis-a-disability', '/faq/what-benefits-can-you-get-for-arthritis',
+  ];
+  for (const route of [...routes, '/faq/can-arthritis-cause-fatigue']) {
+    const url = SITE + route;
+    const graph = parseFragment(buildJsonLd(route, url, headDataFor(route))).childNodes
+      .filter((node) => node.nodeName === 'script')
+      .map((node) => JSON.parse(node.childNodes[0].value));
+    const page = graph.find((node) => node['@id'] === `${url}#webpage`);
+    const medical = !routes.includes(route);
+    assert.equal(page['@type'], medical ? 'MedicalWebPage' : 'WebPage', route);
+    assert.equal(page.audience?.['@type'], medical ? 'MedicalAudience' : undefined, route);
+    assert.ok(graph.some((node) => node['@type'] === 'BreadcrumbList'), route);
+    assert.ok(graph.some((node) => node['@type'] === 'FAQPage'), route);
+  }
 });
