@@ -1,0 +1,162 @@
+name: Stage approved search metadata
+on:
+  push:
+    branches: [wf-approved-search-metadata-dec10]
+    paths: ['.github/workflows/wf-approved-search-metadata-dec10.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: contains(github.event.head_commit.message, 'Stage approved search metadata')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Apply reviewed text patch on a new branch
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = fc69b6e0e637f8fb50e26108fd57540a76ba02ec
+          base64 -d > /tmp/stage-text.patch <<'PATCH'
+          ZGlmZiAtLWdpdCBhL3NjcmlwdHMvbGliL3RlY2huaWNhbC1oZWFkLm1qcyBiL3NjcmlwdHMvbGli
+          L3RlY2huaWNhbC1oZWFkLm1qcwppbmRleCBkMmY4ZWEyZGUuLjcwNDQ0YzEwYiAxMDA2NDQKLS0t
+          IGEvc2NyaXB0cy9saWIvdGVjaG5pY2FsLWhlYWQubWpzCisrKyBiL3NjcmlwdHMvbGliL3RlY2hu
+          aWNhbC1oZWFkLm1qcwpAQCAtMSwzICsxLDQgQEAKK2ltcG9ydCBhcHByb3ZlZFNlYXJjaE1ldGFk
+          YXRhIGZyb20gIi4uLy4uL3NyYy9kYXRhL2FwcHJvdmVkU2VhcmNoTWV0YWRhdGFEZWMxMC5qc29u
+          IiB3aXRoIHsgdHlwZTogImpzb24iIH07CiBpbXBvcnQgeyBjbGVhbkJyYW5kLCBjbGVhbkpzb25M
+          ZCwgY2Fub25pY2FsUGF0aCwgZGlzdGluY3RTZW9UaXRsZSB9CiAgIGZyb20gJy4uLy4uL3NyYy9s
+          aWIvdGVjaG5pY2FsU2VvLm1qcyc7CiAKQEAgLTI2LDggKzI3LDkgQEAgZXhwb3J0IGZ1bmN0aW9u
+          IGFib3V0U2hhcmVNZXRhKGJhc2UpIHsKIGV4cG9ydCBmdW5jdGlvbiBmaW5hbGl6ZVRlY2huaWNh
+          bEhlYWQoaHRtbCwgcm91dGUsIGRhdGEgPSB7fSwgYmFzZSkgewogICBjb25zdCBwYXRoID0gY2Fu
+          b25pY2FsUGF0aChyb3V0ZSk7CiAgIGNvbnN0IHVybCA9IGAke2Jhc2V9JHtwYXRofWA7Ci0gIGNv
+          bnN0IHRpdGxlID0gZGlzdGluY3RTZW9UaXRsZShkYXRhLnRpdGxlIHx8ICcnLCBkYXRhLmFydGlj
+          bGU/LnRpdGxlIHx8IGRhdGEucXVlc3Rpb24gfHwgJycpOwotICBjb25zdCBkZXNjcmlwdGlvbiA9
+          IGNsZWFuQnJhbmQoZGF0YS5kZXNjcmlwdGlvbik7CisgIGNvbnN0IGFwcHJvdmVkID0gYXBwcm92
+          ZWRTZWFyY2hNZXRhZGF0YVtwYXRoXTsKKyAgY29uc3QgdGl0bGUgPSBhcHByb3ZlZD8udGl0bGUg
+          Pz8gZGlzdGluY3RTZW9UaXRsZShkYXRhLnRpdGxlIHx8ICcnLCBkYXRhLmFydGljbGU/LnRpdGxl
+          IHx8IGRhdGEucXVlc3Rpb24gfHwgJycpOworICBjb25zdCBkZXNjcmlwdGlvbiA9IGFwcHJvdmVk
+          Py5kZXNjcmlwdGlvbiA/PyBjbGVhbkJyYW5kKGRhdGEuZGVzY3JpcHRpb24pOwogICBjb25zdCBh
+          Ym91dCA9IHBhdGggPT09ICcvYWJvdXQnID8gYWJvdXRTaGFyZU1ldGEoYmFzZSkgOiBudWxsOwog
+          ICBjb25zdCBpbWFnZSA9IGFib3V0Py5vZ0ltYWdlIHx8IGRhdGEub2dJbWFnZSB8fCBgJHtiYXNl
+          fS9vZy9sYW5kaW5nLXNoYXJlLnBuZ2A7CiAgIGNvbnN0IGltYWdlV2lkdGggPSBhYm91dD8ub2dJ
+          bWFnZVdpZHRoIHx8IGRhdGEub2dJbWFnZVdpZHRoOwpkaWZmIC0tZ2l0IGEvc3JjL2NvbXBvbmVu
+          dHMvU2VvRGVmYXVsdHMudHN4IGIvc3JjL2NvbXBvbmVudHMvU2VvRGVmYXVsdHMudHN4CmluZGV4
+          IDc2ZjkxYjAwZC4uOTg2M2VlNTZmIDEwMDY0NAotLS0gYS9zcmMvY29tcG9uZW50cy9TZW9EZWZh
+          dWx0cy50c3gKKysrIGIvc3JjL2NvbXBvbmVudHMvU2VvRGVmYXVsdHMudHN4CkBAIC01LDYgKzUs
+          NyBAQCBpbXBvcnQgeyBIZWxtZXQgfSBmcm9tICJyZWFjdC1oZWxtZXQtYXN5bmMiOwogaW1wb3J0
+          IHsgdXNlTG9jYXRpb24gfSBmcm9tICJyZWFjdC1yb3V0ZXItZG9tIjsKIGltcG9ydCB7IGNsZWFu
+          SnNvbkxkLCBjbGVhbkJyYW5kIH0gZnJvbSAnQC9saWIvdGVjaG5pY2FsU2VvLm1qcyc7CiBpbXBv
+          cnQgeyBlbmZvcmNlVGl0bGUsIGVuZm9yY2VEZXNjcmlwdGlvbiB9IGZyb20gJ0AvbGliL3Nlb01l
+          dGEnOworaW1wb3J0IGFwcHJvdmVkU2VhcmNoTWV0YWRhdGEgZnJvbSAnQC9kYXRhL2FwcHJvdmVk
+          U2VhcmNoTWV0YWRhdGFEZWMxMC5qc29uJzsKIGltcG9ydCB7IFJPVVRFX1RJVExFX09WRVJSSURF
+          UyB9IGZyb20gJ0AvZGF0YS9yb3V0ZVRpdGxlT3ZlcnJpZGVzJzsKIGltcG9ydCB7CiAgIFNVUFBP
+          UlRFRF9MQU5HUywKQEAgLTc5LDcgKzgwLDggQEAgZnVuY3Rpb24gaXNBcHBNYW5hZ2VkKGVsOiBF
+          bGVtZW50KTogYm9vbGVhbiB7CiAKIGZ1bmN0aW9uIHBydW5lU3RhdGljTWV0YUR1cGxpY2F0ZXMo
+          KSB7CiAgIGNvbnN0IHJvdXRlID0gd2luZG93LmxvY2F0aW9uLnBhdGhuYW1lLnJlcGxhY2UoL1wv
+          JC8sICIiKSB8fCAiLyI7Ci0gIGNvbnN0IGVkaXRvcmlhbFRpdGxlID0gUk9VVEVfVElUTEVfT1ZF
+          UlJJREVTW3JvdXRlXTsKKyAgY29uc3QgYXBwcm92ZWQgPSAoYXBwcm92ZWRTZWFyY2hNZXRhZGF0
+          YSBhcyBSZWNvcmQ8c3RyaW5nLCB7IHRpdGxlOiBzdHJpbmc7IGRlc2NyaXB0aW9uOiBzdHJpbmcg
+          fT4pW3JvdXRlXTsKKyAgY29uc3QgZWRpdG9yaWFsVGl0bGUgPSBhcHByb3ZlZD8udGl0bGUgPz8g
+          Uk9VVEVfVElUTEVfT1ZFUlJJREVTW3JvdXRlXTsKICAgY29uc3Qgc2FmZVRpdGxlID0gZW5mb3Jj
+          ZVRpdGxlKGVkaXRvcmlhbFRpdGxlIHx8IGRvY3VtZW50LnRpdGxlLCB7IGluY2x1ZGVTaXRlTmFt
+          ZTogZmFsc2UgfSk7CiAgIGlmIChzYWZlVGl0bGUgIT09IGRvY3VtZW50LnRpdGxlKSBkb2N1bWVu
+          dC50aXRsZSA9IHNhZmVUaXRsZTsKICAgY29uc3Qgc2NyaXB0cyA9IFsuLi5kb2N1bWVudC5xdWVy
+          eVNlbGVjdG9yQWxsKCdzY3JpcHRbdHlwZT0iYXBwbGljYXRpb24vbGQranNvbiJdJyldOwpAQCAt
+          OTgsNyArMTAwLDcgQEAgZnVuY3Rpb24gcHJ1bmVTdGF0aWNNZXRhRHVwbGljYXRlcygpIHsKICAg
+          ICBjb25zdCBsYWJlbCA9IG5vZGUuZ2V0QXR0cmlidXRlKCduYW1lJykgfHwgbm9kZS5nZXRBdHRy
+          aWJ1dGUoJ3Byb3BlcnR5Jyk7CiAgICAgY29uc3QgaXNUaXRsZSA9IGxhYmVsID09PSAnb2c6dGl0
+          bGUnIHx8IGxhYmVsID09PSAndHdpdHRlcjp0aXRsZSc7CiAgICAgY29uc3QgaXNEZXNjcmlwdGlv
+          biA9IGxhYmVsID09PSAnZGVzY3JpcHRpb24nIHx8IGxhYmVsID09PSAnb2c6ZGVzY3JpcHRpb24n
+          IHx8IGxhYmVsID09PSAndHdpdHRlcjpkZXNjcmlwdGlvbic7Ci0gICAgY29uc3Qgc2FmZSA9IGlz
+          VGl0bGUgJiYgZWRpdG9yaWFsVGl0bGUgPyBlZGl0b3JpYWxUaXRsZSA6IGlzRGVzY3JpcHRpb24g
+          PyBlbmZvcmNlRGVzY3JpcHRpb24ocmF3LCByb3V0ZSkgOiBjbGVhbkJyYW5kKHJhdyk7CisgICAg
+          Y29uc3Qgc2FmZSA9IGlzVGl0bGUgJiYgZWRpdG9yaWFsVGl0bGUgPyBlZGl0b3JpYWxUaXRsZSA6
+          IGlzRGVzY3JpcHRpb24gPyBhcHByb3ZlZD8uZGVzY3JpcHRpb24gPz8gZW5mb3JjZURlc2NyaXB0
+          aW9uKHJhdywgcm91dGUpIDogY2xlYW5CcmFuZChyYXcpOwogICAgIGlmIChyYXcgIT09IHNhZmUp
+          IG5vZGUuc2V0QXR0cmlidXRlKCdjb250ZW50Jywgc2FmZSk7CiAgIH0KICAgY29uc3QgbGFuZ3Vh
+          Z2VMaW5rcyA9IEFycmF5LmZyb20oZG9jdW1lbnQuaGVhZC5xdWVyeVNlbGVjdG9yQWxsKCdsaW5r
+          W2hyZWZsYW5nXScpKTsKZGlmZiAtLWdpdCBhL3NyYy9kYXRhL2FwcHJvdmVkU2VhcmNoTWV0YWRh
+          dGFEZWMxMC5qc29uIGIvc3JjL2RhdGEvYXBwcm92ZWRTZWFyY2hNZXRhZGF0YURlYzEwLmpzb24K
+          bmV3IGZpbGUgbW9kZSAxMDA2NDQKaW5kZXggMDAwMDAwMDAwLi4yN2YzMGIyN2MKLS0tIC9kZXYv
+          bnVsbAorKysgYi9zcmMvZGF0YS9hcHByb3ZlZFNlYXJjaE1ldGFkYXRhRGVjMTAuanNvbgpAQCAt
+          MCwwICsxLDIyIEBACit7CisgICIvZmFxL2lzLWFydGhyaXRpcy1hLWRpc2FiaWxpdHkiOiB7Cisg
+          ICAgInRpdGxlIjogIklzIEFydGhyaXRpcyBhIERpc2FiaWxpdHk/IFJpZ2h0cyBhdCBXb3JrIiwK
+          KyAgICAiZGVzY3JpcHRpb24iOiAiV2hldGhlciBhcnRocml0aXMgY291bnRzIGFzIGEgZGlzYWJp
+          bGl0eSBkZXBlbmRzIG9uIGhvdyBpdCBhZmZlY3RzIHlvdXIgZGFpbHkgbGlmZSwgbm90IHRoZSBk
+          aWFnbm9zaXMgYWxvbmUuIFJpZ2h0cyBhdCB3b3JrIGFuZCByZWFzb25hYmxlIGFkanVzdG1lbnRz
+          LiIKKyAgfSwKKyAgIi9ndWlkZXMvbWVkaXRlcnJhbmVhbi1kaWV0LXZzLWFudGktaW5mbGFtbWF0
+          b3J5LWRpZXQiOiB7CisgICAgInRpdGxlIjogIk1lZGl0ZXJyYW5lYW4gdnMgQW50aS1JbmZsYW1t
+          YXRvcnkgRGlldCBmb3IgQXJ0aHJpdGlzIiwKKyAgICAiZGVzY3JpcHRpb24iOiAiTWVkaXRlcnJh
+          bmVhbiwgYW50aS1pbmZsYW1tYXRvcnkgYW5kIEFJUCBkaWV0cyBjb21wYXJlZCBmb3IgYXJ0aHJp
+          dGlzOiBob3cgdGhleSBkaWZmZXIsIHdoZXJlIHRoZXkgb3ZlcmxhcCBhbmQgd2hhdCB0aGUgZXZp
+          ZGVuY2Ugc2F5cy4iCisgIH0sCisgICIvc3VwcGxlbWVudHMiOiB7CisgICAgInRpdGxlIjogIlN1
+          cHBsZW1lbnRzIGZvciBBcnRocml0aXMgYW5kIEpvaW50IFBhaW46IFRoZSBFdmlkZW5jZSIsCisg
+          ICAgImRlc2NyaXB0aW9uIjogIkdsdWNvc2FtaW5lLCBNU00sIHR1cm1lcmljLCBvbWVnYS0zLCBj
+          b2xsYWdlbiwgZ2luZ2VyIGFuZCB2aXRhbWluIEQgZm9yIGpvaW50IHBhaW46IHdoYXQgdGhlIGV2
+          aWRlbmNlIGFuZCBOSUNFIHNheSwgYW5kIHdoYXQgdG8gY2hlY2sgZmlyc3QuIgorICB9LAorICAi
+          L2d1aWRlcy9kaWV0IjogeworICAgICJ0aXRsZSI6ICJBcnRocml0aXMgRGlldDogTWVkaXRlcnJh
+          bmVhbiBFYXRpbmcgYW5kIE51dHJpdGlvbiIsCisgICAgImRlc2NyaXB0aW9uIjogIkFydGhyaXRp
+          cyBkaWV0IGd1aWRhbmNlOiBNZWRpdGVycmFuZWFuLXN0eWxlIGVhdGluZywgb21lZ2EtMywgZm9v
+          ZHMgdG8gbGltaXQsIHN1cHBsZW1lbnQgZXZpZGVuY2UgYW5kIGEgcHJhY3RpY2FsIG1lYWwgcGxh
+          biBmcm9tIExpdmluZyBXaXRoIEFydGhyaXRpcy4iCisgIH0sCisgICIvZGlldC9mb29kcy10by1h
+          dm9pZC13aXRoLWFydGhyaXRpcyI6IHsKKyAgICAidGl0bGUiOiAiRm9vZHMgdG8gQXZvaWQgV2l0
+          aCBBcnRocml0aXM/IFdoYXQgdGhlIEV2aWRlbmNlIFNheXMiLAorICAgICJkZXNjcmlwdGlvbiI6
+          ICJJcyB0aGVyZSBhIGxpc3Qgb2YgZm9vZHMgdG8gYXZvaWQgd2l0aCBhcnRocml0aXM/IFdoYXQg
+          dGhlIGV2aWRlbmNlIHNheXMsIE1lZGl0ZXJyYW5lYW4tc3R5bGUgZWF0aW5nIGlkZWFzIGFuZCBw
+          cmFjdGljYWwgZm9vZCBzd2Fwcy4iCisgIH0KK30KZGlmZiAtLWdpdCBhL3NjcmlwdHMvdGVzdHMv
+          dGVjaG5pY2FsLXNlby50ZXN0Lm1qcyBiL3NjcmlwdHMvdGVzdHMvdGVjaG5pY2FsLXNlby50ZXN0
+          Lm1qcwotLS0gYS9zY3JpcHRzL3Rlc3RzL3RlY2huaWNhbC1zZW8udGVzdC5tanMKKysrIGIvc2Ny
+          aXB0cy90ZXN0cy90ZWNobmljYWwtc2VvLnRlc3QubWpzCkBAIC03LDExICs3LDMyIEBACiBpbXBv
+          cnQgeyBqb2luLCByZXNvbHZlIH0gZnJvbSAnbm9kZTpwYXRoJzsKIGltcG9ydCB7IGVucmljaFNp
+          dGVtYXBJbWFnZXMgfSBmcm9tICcuLi9lbnJpY2gtc2l0ZW1hcC1pbWFnZXMubWpzJzsKIGltcG9y
+          dCB7IGJ1aWxkSnNvbkxkLCBoZWFkRGF0YUZvciB9IGZyb20gJy4uL2luamVjdC1jYW5vbmljYWxz
+          Lm1qcyc7CitpbXBvcnQgeyBmaW5hbGl6ZVRlY2huaWNhbEhlYWQgfSBmcm9tICcuLi9saWIvdGVj
+          aG5pY2FsLWhlYWQubWpzJzsKIGltcG9ydCB7IHBhcnNlRnJhZ21lbnQgfSBmcm9tICdwYXJzZTUn
+          OwogCiBjb25zdCBTSVRFID0gJ2h0dHBzOi8vbGl2aW5nd2l0aGFydGhyaXRpcy5vcmcudWsnOwog
+          Y29uc3QgYXVkaXQgPSByZXNvbHZlKCdzY3JpcHRzL2F1ZGl0LXNpdGVtYXAubWpzJyk7CiBjb25z
+          dCBodG1sID0gKHBhdGgsIGV4dHJhID0gJycpID0+IGA8aHRtbD48aGVhZD48dGl0bGU+VW5pcXVl
+          IGd1aWRlICR7cGF0aH08L3RpdGxlPjxsaW5rIHJlbD0iY2Fub25pY2FsIiBocmVmPSIke1NJVEV9
+          JHtwYXRofSI+JHtleHRyYX08L2hlYWQ+PGJvZHk+PGgxPkd1aWRlICR7cGF0aH08L2gxPjwvYm9k
+          eT48L2h0bWw+YDsKKworY29uc3QgZXhhY3RNZXRhZGF0YSA9IEpTT04ucGFyc2UocmVhZEZpbGVT
+          eW5jKG5ldyBVUkwoJy4uLy4uL3NyYy9kYXRhL2FwcHJvdmVkU2VhcmNoTWV0YWRhdGFEZWMxMC5q
+          c29uJywgaW1wb3J0Lm1ldGEudXJsKSwgJ3V0ZjgnKSk7Cit0ZXN0KCdhcHByb3ZlZCBzZWFyY2gg
+          bWV0YWRhdGEgc3Vydml2ZXMgc3RhdGljIGhlYWQgbm9ybWFsaXphdGlvbiB3aXRob3V0IGNoYW5n
+          aW5nIGhlYWRpbmdzIG9yIGNhbm9uaWNhbHMnLCAoKSA9PiB7CisgIGFzc2VydC5lcXVhbChPYmpl
+          Y3Qua2V5cyhleGFjdE1ldGFkYXRhKS5sZW5ndGgsIDUpOworICBmb3IgKGNvbnN0IFtyb3V0ZSwg
+          eyB0aXRsZSwgZGVzY3JpcHRpb24gfV0gb2YgT2JqZWN0LmVudHJpZXMoZXhhY3RNZXRhZGF0YSkp
+          IHsKKyAgICBhc3NlcnQub2sodGl0bGUubGVuZ3RoIDw9IDYwICYmIGRlc2NyaXB0aW9uLmxlbmd0
+          aCA8PSAxNTUpOworICAgIGNvbnN0IHNvdXJjZSA9IGh0bWwocm91dGUsICc8bWV0YSBuYW1lPSJk
+          ZXNjcmlwdGlvbiIgY29udGVudD0iUHJldmlvdXMgZGVzY3JpcHRpb24iPicpOworICAgIGNvbnN0
+          IGZpbmFsID0gZmluYWxpemVUZWNobmljYWxIZWFkKHNvdXJjZSwgcm91dGUsIHsgdGl0bGU6ICdQ
+          cmV2aW91cyB0aXRsZScsIGRlc2NyaXB0aW9uOiAnUHJldmlvdXMgZGVzY3JpcHRpb24nIH0sIFNJ
+          VEUpOworICAgIGFzc2VydC5lcXVhbChmaW5hbC5tYXRjaCgvPHRpdGxlPiguKj8pPFwvdGl0bGU+
+          L2cpPy5sZW5ndGgsIDEpOworICAgIGFzc2VydC5vayhmaW5hbC5pbmNsdWRlcyhgPHRpdGxlPiR7
+          dGl0bGV9PC90aXRsZT5gKSwgcm91dGUpOworICAgIGFzc2VydC5vayhmaW5hbC5pbmNsdWRlcyhg
+          PG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9IiR7ZGVzY3JpcHRpb259IiAvPmApLCBy
+          b3V0ZSk7CisgICAgYXNzZXJ0Lm9rKGZpbmFsLmluY2x1ZGVzKGA8bWV0YSBwcm9wZXJ0eT0ib2c6
+          dGl0bGUiIGNvbnRlbnQ9IiR7dGl0bGV9IiAvPmApLCByb3V0ZSk7CisgICAgYXNzZXJ0Lm9rKGZp
+          bmFsLmluY2x1ZGVzKGA8bWV0YSBwcm9wZXJ0eT0ib2c6ZGVzY3JpcHRpb24iIGNvbnRlbnQ9IiR7
+          ZGVzY3JpcHRpb259IiAvPmApLCByb3V0ZSk7CisgICAgYXNzZXJ0Lm9rKGZpbmFsLmluY2x1ZGVz
+          KGA8bWV0YSBuYW1lPSJ0d2l0dGVyOnRpdGxlIiBjb250ZW50PSIke3RpdGxlfSIgLz5gKSwgcm91
+          dGUpOworICAgIGFzc2VydC5vayhmaW5hbC5pbmNsdWRlcyhgPG1ldGEgbmFtZT0idHdpdHRlcjpk
+          ZXNjcmlwdGlvbiIgY29udGVudD0iJHtkZXNjcmlwdGlvbn0iIC8+YCksIHJvdXRlKTsKKyAgICBh
+          c3NlcnQub2soZmluYWwuaW5jbHVkZXMoYDxsaW5rIHJlbD0iY2Fub25pY2FsIiBocmVmPSIke1NJ
+          VEV9JHtyb3V0ZX0iIC8+YCksIHJvdXRlKTsKKyAgICBhc3NlcnQub2soZmluYWwuaW5jbHVkZXMo
+          YDxoMT5HdWlkZSAke3JvdXRlfTwvaDE+YCksIHJvdXRlKTsKKyAgfQorfSk7CisKIAogdGVzdCgn
+          YmxvZyBhcmNoaXZlIGlzIGFuIGluZGV4YWJsZSBjb2xsZWN0aW9uIHdoaWxlIHVua25vd24gYXJ0
+          aWNsZSBzbHVncyBzdGF5IG5vaW5kZXgnLCAoKSA9PiB7CiAgIGNvbnN0IGFyY2hpdmUgPSBoZWFk
+          RGF0YUZvcignL2Jsb2cvYXJjaGl2ZScpOwo=
+          PATCH
+          git apply --check /tmp/stage-text.patch
+          git apply /tmp/stage-text.patch
+
+          git diff --check
+      - name: Commit and push release branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c seo/approved-search-metadata-dec10
+          git add -- scripts/lib/technical-head.mjs src/components/SeoDefaults.tsx src/data/approvedSearchMetadataDec10.json scripts/tests/technical-seo.test.mjs
+          git commit -m 'Apply five approved search metadata pairs'
+          git push origin HEAD:refs/heads/seo/approved-search-metadata-dec10
