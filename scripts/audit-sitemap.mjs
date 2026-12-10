@@ -40,7 +40,10 @@ function pathFromSitemapLoc(loc) {
 const xml = readFileSync("public/sitemap.xml", "utf8");
 const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map((m) => pathFromSitemapLoc(m[1]))
-  .filter(Boolean);
+  .filter(Boolean)
+  // Non-HTML assets (PDFs and similar) have no crawler HTML to audit; the
+  // built-site audit checks the file itself instead.
+  .filter((p) => !/\.(?!html$)[a-z0-9]{2,5}$/i.test(new URL(p, "http://localhost").pathname));
 const sourceIndex = readFileSync("index.html", "utf8");
 console.log(`[audit] ${paths.length} URLs vs ${BASE}`);
 
