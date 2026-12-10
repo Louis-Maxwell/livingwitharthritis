@@ -809,6 +809,9 @@ async function main() {
   const otherPaths = [...new Set(prerenderable.map((e) => e.path))].filter(
     (p) =>
       !p.endsWith(".html") &&
+      // Standalone binary downloads (PDFs) are served as-is; there is no HTML
+      // to prerender, and snapshotting one collides with the copied file.
+      !p.endsWith(".pdf") &&
       (!p.startsWith("/blog/") || p.startsWith("/blog/category/")) &&
       !/^\/arthritis-support\/[^/]+$/.test(p),
   );
