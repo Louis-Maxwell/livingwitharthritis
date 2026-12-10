@@ -15,7 +15,7 @@
 //
 // Run manually:  bun scripts/generate-sitemap.ts
 
-import { writeFileSync, readFileSync } from "node:fs";
+import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { assertSafeBlogInventory } from "../src/lib/seoBuildSafety";
 import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
@@ -583,6 +583,9 @@ async function main() {
   // A standalone, directly served resource is not declared in the SPA router.
   // Indexing metadata changed on this date; this is not a clinical-review date.
   entries.push({ path: "/resources/knee-joint-map.html", lastmod: "2026-11-17" });
+  const cardiacBooklet = JSON.parse(read("src/data/cardiacBookletRelease.json")) as { path: string; pdfPath: string };
+  if (!existsSync(resolve(`public${cardiacBooklet.pdfPath}`))) throw new Error("Cardiac rehab booklet PDF missing");
+  for (const path of [cardiacBooklet.path, cardiacBooklet.pdfPath]) entries.push({ path, lastmod: "2026-12-10" });
   for (const p of parseStaticRoutes()) {
     const lastmod = lastmodFor(p);
     entries.push({ path: p, ...(lastmod ? { lastmod } : {}) });

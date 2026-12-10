@@ -1,0 +1,12 @@
+{
+  "path": "/resources/cardiac-friendly-exercise-booklet",
+  "pdfPath": "/downloads/cardiac-rehab-booklet.pdf",
+  "title": "Cardiac Rehab Booklet: Gentle Exercise (Free PDF)",
+  "description": "Download the free 16-page cardiac rehab booklet from Living With Arthritis, with illustrated gentle exercises for people with arthritis and a heart condition.",
+  "intro": "A free 16-page cardiac rehab booklet from Living With Arthritis for people with arthritis and a heart condition. It includes illustrated exercises, information on judging effort, and advice on when to stop and get help.",
+  "safety": "Follow your own cardiac rehabilitation team's exercise advice. Check with your cardiac team, GP or physiotherapist before you start. This booklet is general information, not a personal exercise plan.",
+  "download": "Download the cardiac rehab booklet (PDF)",
+  "downloadNote": "16 pages · 15.6 MB · Free to print, no sign-in needed.",
+  "contents": ["Getting started and planning activity", "Judging effort and following your own cardiac rehabilitation plan", "Illustrated exercises for strength and balance, stretches and seated breathing", "When to stop exercising and get urgent help"],
+  "faq": [{"q":"Is the cardiac rehab booklet free?","a":"Yes. You can read, download and print the PDF without signing in."},{"q":"Does it replace my cardiac rehabilitation programme?","a":"No. Follow the plan your own cardiac rehabilitation team gives you and use this booklet alongside it."}]
+}

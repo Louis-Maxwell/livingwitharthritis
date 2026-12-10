@@ -522,6 +522,19 @@ function withRouteOgImage(route, data) {
 }
 
 function headDataForRaw(route, override) {
+  const cardiac = readJson(resolve("src/data/cardiacBookletRelease.json"));
+  if (route === cardiac.path) {
+    const pdfUrl = `${BASE}${cardiac.pdfPath}`;
+    return {
+      title: cardiac.title, description: cardiac.description, question: "Cardiac rehab booklet",
+      answer: cardiac.intro, updatedAt: "2026-12-10", medical: false,
+      breadcrumb: "Cardiac rehab booklet", breadcrumbParent: {name: "Resources", item: "/resource-centre"},
+      bodyHtml: `<p><strong>Check first.</strong> ${escText(cardiac.safety)}</p><p><a href="${escAttr(cardiac.pdfPath)}">${escText(cardiac.download)}</a></p><p>${escText(cardiac.downloadNote)}</p><h2>What is inside</h2><ul>${cardiac.contents.map(item => `<li>${escText(item)}</li>`).join("")}</ul>`,
+      faqs: cardiac.faq,
+      digitalDocument: { "@type": "DigitalDocument", "@id": `${pdfUrl}#document`, name: "Cardiac-friendly exercise booklet", description: cardiac.description, inLanguage: "en-GB", encodingFormat: "application/pdf", url: pdfUrl, publisher: { "@type": "Organization", name: "Living With Arthritis", url: BASE } },
+    };
+  }
+
   if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
@@ -928,6 +941,8 @@ export function buildJsonLd(route, url, d) {
   if (d.organization && d.organization["@id"]) {
     graphs.push({ "@context": "https://schema.org", ...d.organization });
   }
+
+  if (d.digitalDocument) graphs.push({ "@context": "https://schema.org", ...d.digitalDocument });
 
   // HowTo — only for routes whose head data carries a howTo that mirrors
   // visible numbered steps on the page (e.g. the knee exercise routine).
