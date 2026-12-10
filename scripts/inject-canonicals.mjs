@@ -819,14 +819,22 @@ const GEO_PAGE_SCHEMA = (() => {
 })();
 export { GEO_PAGE_SCHEMA };
 
+// These FAQ entries cover employment rights or benefits, not medical advice.
+const NON_MEDICAL_FAQ_ROUTES = new Set([
+  "/faq/arthritis-employment-rights-uk",
+  "/faq/arthritis-disability-benefits-uk",
+  "/faq/is-arthritis-a-disability",
+  "/faq/what-benefits-can-you-get-for-arthritis",
+]);
+
 export function buildJsonLd(route, url, d) {
   const graphs = [];
   const article = d.article;
   const geo = GEO_PAGE_SCHEMA[route] || {};
-  const medical = Boolean(article) || geo.medical === true || Boolean(d.condition) || Boolean(d.reviewedBy)
+  const medical = !NON_MEDICAL_FAQ_ROUTES.has(route) && (Boolean(article) || geo.medical === true || Boolean(d.condition) || Boolean(d.reviewedBy)
     || isHealthAdviceGuide(route)
     || /^\/(conditions|library|exercises|diet|supplements|faq)(\/|$)/.test(route)
-    || MEDICAL_GUIDE_ROUTES.has(route);
+    || MEDICAL_GUIDE_ROUTES.has(route));
   // Louis Maxwell is the only registered clinician: one stable Person node
   // (same @id as src/lib/louisMaxwell.ts) with his HCPC registration.
   const person = (name) => name && !/placeholder/i.test(name)
