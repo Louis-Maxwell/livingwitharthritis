@@ -35,103 +35,103 @@ const heroImage =
 const triggers = [
   {
     icon: Droplet,
-    title: "Refined seed & vegetable oils",
+    title: "Cooking oils",
     text:
-      "Sunflower, soybean, corn and 'vegetable oil' are high in omega-6 fats. When omega-6 vastly outweighs omega-3 — the typical UK pattern — inflammation rises. Swap for extra virgin olive oil or rapeseed oil.",
+      "Choose unsaturated oils such as olive or rapeseed oil in small amounts as part of a balanced diet. This is general nutrition advice, not a treatment for arthritis.",
   },
   {
     icon: Cookie,
-    title: "Added sugar & refined carbs",
+    title: "Sugary drinks and refined carbs",
     text:
-      "Sugary drinks, biscuits, white bread and most breakfast cereals spike blood sugar and inflammatory markers (CRP, IL-6). UK guidance caps added sugar at 30g a day — aim for less if you have arthritis.",
+      "Try water instead of sugary drinks, or wholemeal bread and oats instead of lower-fibre options. These are general healthy eating swaps, not ways to stop arthritis flares.",
   },
   {
     icon: Beef,
     title: "Processed meats",
     text:
-      "Bacon, sausages, ham and salami carry advanced glycation end products (AGEs) and high salt, both linked with worse joint pain. Unprocessed lean meat in small portions is fine.",
+      "Try beans, lentils or other protein foods in place of some bacon, ham or sausages. The NHS advises eating less red and processed meat as part of a balanced diet.",
   },
   {
     icon: Wine,
-    title: "Excess alcohol",
+    title: "Alcohol",
     text:
-      "More than 14 units a week raises inflammation, interferes with methotrexate and triggers gout flares. If you have an inflammatory flare, a 2–4 week alcohol-free trial often helps.",
+      "Excess alcohol may make gout flares worse. This is not the same as saying alcohol triggers every type of arthritis flare. If you take medicines, check what is safe for you with your pharmacist or prescribing team.",
   },
   {
     icon: AlertTriangle,
-    title: "Ultra-processed ready meals",
+    title: "Ready meals and snacks",
     text:
-      "Ready meals, crisps and processed snacks combine refined oils, salt, sugar and emulsifiers. A 2024 BMJ review linked higher ultra-processed intake with greater joint pain and stiffness.",
+      "If you buy ready meals, compare labels for salt, sugar and saturated fat. Try having foods high in fat, salt or sugar less often and in smaller amounts.",
   },
   {
     icon: Milk,
-    title: "Dairy — only if you react to it",
+    title: "Dairy and alternatives",
     text:
-      "Most people with arthritis tolerate dairy well, and yoghurt and cheese are part of the Mediterranean pattern. A small subgroup feels better without it — try a 4-week elimination if you suspect a trigger.",
+      "You do not need to avoid dairy because you have arthritis. If you use a plant-based alternative, choose an unsweetened, calcium-fortified option.",
   },
 ];
 
 const eatInstead = [
-  "Extra virgin olive oil as your main cooking fat",
-  "Oily fish (salmon, mackerel, sardines) two to three times a week",
-  "Berries, leafy greens, broccoli, peppers — five-a-day, every day",
-  "Lentils, chickpeas and beans, three or more portions a week",
-  "Turmeric and ginger in cooking, plus a daily handful of unsalted nuts",
-  "Wholegrains — oats, brown rice, wholemeal bread, bulgur",
+  "Small amounts of unsaturated oils, such as olive or rapeseed oil",
+  "If you eat fish, aim for at least two portions a week, including one oily fish portion; NHS limits for oily fish apply to some people",
+  "A range of vegetables and fruit, aiming for at least five portions a day",
+  "Beans, lentils and chickpeas as alternatives to some meat",
+  "Unsalted nuts, if suitable for you",
+  "Higher-fibre foods such as oats, brown rice and wholemeal bread",
 ];
 
 const myths = [
   {
     q: "Are nightshades (tomatoes, peppers, potatoes, aubergine) bad for arthritis?",
-    a: "There is no good evidence that nightshades worsen arthritis for most people. They are rich in antioxidants and recommended in every anti-inflammatory eating pattern. If you suspect a personal trigger, run a 4-week elimination and reintroduction — but don't cut them out blindly.",
+    a: "There is no routine recommendation to cut these vegetables out for arthritis. If you think a food repeatedly causes symptoms, discuss it with a GP or dietitian before restricting your diet.",
   },
   {
     q: "Should I avoid all red meat?",
-    a: "No. Unprocessed lean red meat (steak, mince, lamb) in palm-sized portions once or twice a week is fine and provides iron, B12 and zinc. The risk sits with processed red meat — bacon, sausages, salami — and very large or charred portions.",
+    a: "You do not need to avoid all red meat because you have arthritis. The NHS recommends eating less red and processed meat, choosing lean cuts and varying your sources of protein.",
   },
   {
     q: "Is gluten a problem if I have arthritis?",
-    a: "Only if you have coeliac disease or a confirmed gluten sensitivity — both are testable. For most people with osteoarthritis or rheumatoid arthritis, wholegrain wheat, oats and barley reduce inflammation rather than worsening it.",
+    a: "Arthritis alone is not a reason to stop eating gluten. If you think you may have coeliac disease, speak to your GP and keep eating gluten while being tested unless your specialist tells you otherwise.",
   },
   {
-    q: "Does sugar really cause arthritis flares?",
-    a: "Yes — for many people. Trials show high added-sugar intake raises inflammatory markers within days. Cutting sugary drinks alone often eases morning stiffness within 2–3 weeks.",
+    q: "Does sugar cause arthritis flares?",
+    a: "Do not assume sugar is causing a flare. Cutting back on sugary drinks can be part of a balanced diet, but there is no reliable basis for promising it will ease arthritis stiffness within a set number of weeks.",
   },
 ];
 
 const faqs = [
   {
-    q: "What foods make arthritis worse?",
-    a: "The strongest evidence points to ultra-processed foods, refined seed oils, added sugar, processed meats and excess alcohol. These raise inflammatory markers in the blood (CRP, IL-6) and consistently track with worse joint pain and stiffness in arthritis studies.",
+    q: "Do I need to avoid particular foods if I have arthritis?",
+    a: "There is no single list of foods everyone with arthritis needs to avoid. If you have rheumatoid arthritis, NICE says there is no strong evidence that changing your diet improves the condition. It suggests Mediterranean-style eating as an option, with more fruit, vegetables and fish. Do not use diet changes in place of prescribed treatment.",
   },
   {
-    q: "How quickly will cutting trigger foods help my joints?",
-    a: "Energy and digestion often improve within 1–2 weeks. Joint pain and morning stiffness typically begin to ease at 4–6 weeks of consistent change, with the clearest improvement at 12 weeks. Consistency matters more than perfection.",
+    q: "Can changing my diet help my joint symptoms?",
+    a: "There is no reliable timeline for less joint pain or stiffness after changing what you eat. NICE says there is no strong evidence of benefit for rheumatoid arthritis. Keep taking your prescribed treatment and speak to your care team if symptoms are getting worse.",
   },
   {
-    q: "Is red meat bad for arthritis?",
-    a: "Unprocessed lean red meat in small portions is fine for most people. The problem is processed red meat — bacon, sausages, ham — which contains nitrates, high salt and advanced glycation end products linked with worse inflammation.",
+    q: "Should I avoid red meat?",
+    a: "You do not need to rule it out because you have arthritis. The NHS advises eating less red and processed meat and choosing lean cuts.",
   },
   {
     q: "Should I cut out dairy if I have arthritis?",
-    a: "Not by default. Most studies find yoghurt and small amounts of cheese reduce inflammation rather than worsening it. A minority of people feel better without dairy — try a 4-week elimination and reintroduction if you suspect it.",
+    a: "Not routinely. Dairy or unsweetened, calcium-fortified alternatives can be part of a balanced diet. Ask a dietitian if you need to avoid a food group and are unsure what to replace it with.",
   },
   {
     q: "Does coffee make arthritis worse?",
-    a: "Moderate coffee (2–3 cups a day) is not linked with worse arthritis and may slightly reduce inflammation. Watch the added sugar, syrups and large oat-milk lattes — that is usually where the inflammatory load sits.",
+    a: "Do not treat coffee as a way to manage arthritis symptoms. If you have been advised to limit caffeine for another reason, follow that advice.",
   },
   {
     q: "Is alcohol safe with arthritis medication?",
-    a: "Light drinking (under 14 units a week, spread across the week) is usually safe. If you take methotrexate, leflunomide or regular NSAIDs, alcohol increases the risk of liver and stomach problems — discuss your limit with your GP.",
+    a: "Ask your pharmacist or prescribing team before drinking alcohol if you take medicines for arthritis. What is safe depends on which medicine you take and your individual circumstances. The general UK low-risk drinking guideline does not tell you whether alcohol is safe with your medicine.",
   },
 ];
 
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Foods to Avoid With Arthritis: A UK Evidence-Based Guide",
+  headline: "Arthritis and Diet: Foods to Limit and What to Eat",
   description:
-    "Plain-English UK guide to the foods that worsen arthritis inflammation — and what to eat instead. Reviewed by a HCPC-registered clinician.",
+    "Explore a Mediterranean-style approach to eating, with practical food swaps and a look at what the evidence does and does not say about arthritis symptoms.",
   inLanguage: "en-GB",
   image: heroImage,
   datePublished: "2026-06-21",
@@ -151,9 +151,9 @@ const articleJsonLd = {
 const medicalWebPageJsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  name: "Foods to Avoid With Arthritis (UK Guide)",
+  name: "Arthritis and Diet: Foods to Limit and What to Eat",
   description:
-    "Evidence-based UK guide to foods that worsen arthritis inflammation, with practical alternatives.",
+    "Explore a Mediterranean-style approach to eating, with practical food swaps and a look at what the evidence does and does not say about arthritis symptoms.",
   url: URL,
   inLanguage: "en-GB",
   lastReviewed: "2026-09-16",
@@ -201,18 +201,17 @@ export default function FoodsToAvoidWithArthritis() {
   return (
     <div className="min-h-dvh bg-background">
       <SeoHead
-        title="Foods to Avoid With Arthritis"
-        description="Which foods worsen arthritis? Evidence-based UK guide to the foods that drive joint inflammation, what to eat instead, and how quickly diet change helps."
+        title="Arthritis and Diet: Foods to Limit and What to Eat"
+        description="Explore a Mediterranean-style approach to eating, with practical food swaps and a look at what the evidence does and does not say about arthritis symptoms."
         path={PATH}
         type="article"
-        keywords="foods to avoid with arthritis, foods that worsen arthritis UK, anti inflammatory diet arthritis, arthritis trigger foods, what not to eat arthritis"
       />
       <Header />
 
       <PageBreadcrumb
         segments={[
           { label: "Diet", href: "/guides/diet" },
-          { label: "Foods to Avoid With Arthritis" },
+          { label: "Arthritis and Diet: Foods to Limit and What to Eat" },
         ]}
       />
 
@@ -222,13 +221,13 @@ export default function FoodsToAvoidWithArthritis() {
             Diet · UK · Evidence-based
           </Badge>
         }
-        title="Foods to Avoid With Arthritis"
-        subtitle="A plain-English UK guide to the foods that drive joint inflammation — and the simple swaps that ease pain within weeks."
+        title="Arthritis and Diet: Foods to Limit and What to Eat"
+        subtitle="Practical food swaps and Mediterranean-style eating ideas, with a look at what we know about diet and arthritis symptoms."
       >
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg">
             <a href="#triggers">
-              See the trigger foods <ArrowRight className="ml-2 h-4 w-4" />
+              See food choices <ArrowRight className="ml-2 h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
@@ -258,16 +257,10 @@ export default function FoodsToAvoidWithArthritis() {
       <section className="py-12 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <AnswerBox
-            question="What foods should I avoid with arthritis?"
+            question="Do I need to avoid particular foods if I have arthritis?"
             reviewed="2026-06-21"
           >
-            The strongest evidence points to five groups: refined seed oils
-            (sunflower, soybean, corn), added sugar and refined carbs,
-            processed meats (bacon, sausages, ham), ultra-processed ready
-            meals and excess alcohol. Each raises inflammatory markers in the
-            blood and consistently tracks with worse joint pain. Cutting them
-            and eating a Mediterranean pattern instead typically eases
-            stiffness within 4–6 weeks.
+            There is no single list of foods everyone with arthritis needs to avoid. If you have rheumatoid arthritis, NICE says there is no strong evidence that changing your diet improves the condition. It suggests Mediterranean-style eating as an option, with more fruit, vegetables and fish. Do not use diet changes in place of prescribed treatment.
           </AnswerBox>
           <MedicalReviewBadge
             reviewer="Maxwell"
@@ -278,19 +271,18 @@ export default function FoodsToAvoidWithArthritis() {
         </div>
       </section>
 
-      {/* Trigger foods */}
+      {/* Food choices */}
       <section id="triggers" className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <AlertTriangle className="h-3 w-3 mr-1 inline" /> Trigger foods
+              <AlertTriangle className="h-3 w-3 mr-1 inline" /> Food choices
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
-              The six foods most likely to worsen joint inflammation
+              Food choices to consider when you have arthritis
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              Not a list to demonise. A list to reduce — most of the time, in
-              most meals.
+              These are options for balanced eating, not a list of proven arthritis triggers or foods everyone needs to cut out.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -316,14 +308,13 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Leaf className="h-3 w-3 mr-1 inline" /> Eat instead
+              <Leaf className="h-3 w-3 mr-1 inline" /> Balanced eating
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
-              What to put on your plate instead
+              Ideas for your meals
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              Replacing trigger foods works far better than restricting them.
-              Build meals around these six anchors.
+              Try these ideas if they suit your needs and preferences. They are examples of balanced eating, not treatments for arthritis.
             </p>
           </div>
           <Card className="p-8 border border-border/40 bg-background">
@@ -351,7 +342,7 @@ export default function FoodsToAvoidWithArthritis() {
       <section className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
-            Common myths about arthritis trigger foods
+            Common questions about food and arthritis
           </h2>
           <div className="space-y-6">
             {myths.map((m) => (
@@ -413,7 +404,7 @@ export default function FoodsToAvoidWithArthritis() {
               className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
-                Supplements that help
+                Arthritis supplements: evidence and safety
               </h3>
               <p className="text-sm text-muted-foreground">
                 Evidence for omega-3, curcumin, glucosamine and collagen — and
@@ -428,8 +419,7 @@ export default function FoodsToAvoidWithArthritis() {
                 Exercise for arthritis
               </h3>
               <p className="text-sm text-muted-foreground">
-                Low-impact, evidence-based exercise to pair with diet for the
-                biggest pain reduction.
+                Exercise ideas for people with arthritis.
               </p>
             </Link>
             <Link
