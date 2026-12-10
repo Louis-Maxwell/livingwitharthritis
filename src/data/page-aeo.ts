@@ -175,12 +175,12 @@ question: "What is knee arthritis?",
   "/conditions/hand-arthritis": withDefaults({
     question: "What is hand arthritis?",
     answer:
-      "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Early signs include morning finger stiffness and a dull ache at the base of the thumb. Splints, hand exercises and topical NSAID gels help most people.",
+      "Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered. A thumb-base splint is not routine; NICE limits splints to joints that are unstable or abnormally loaded, where exercise is ineffective or unsuitable without one and a splint is likely to improve movement and function. Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.",
   
     faqs: [
       { q: "What are the first signs of hand arthritis?", a: "Early signs include stiffness in the fingers in the morning, a dull ache at the base of the thumb when opening jars or turning keys, and small bony lumps on the end finger joints (Heberden's nodes)." },
       { q: "What is the best exercise for arthritic hands?", a: "A daily 5-minute routine of fist-to-fan, finger-to-thumb touches, and gentle putty squeezes maintains range of motion and grip strength without overloading inflamed joints." },
-      { q: "Do hand splints actually help?", a: "Yes — for thumb base (CMC) arthritis, a custom or off-the-shelf neoprene splint reduces pain during pinching tasks and is recommended by NICE as part of first-line care." },
+      { q: "Do hand splints actually help?", a: "A thumb splint can help some people during pinching or gripping tasks. NICE does not recommend splints routinely; they are considered only when the joint is unstable or abnormally loaded, exercise is ineffective or unsuitable without one, and the splint is likely to improve movement and function." },
       { q: "Are the bony lumps on my fingers permanent?", a: "Heberden's and Bouchard's nodes are bone changes and don't shrink, but the pain associated with their formation usually settles within 1–2 years. The remaining stiffness can be managed with exercise." },
       { q: "When is hand surgery needed?", a: "Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months." },
     ],

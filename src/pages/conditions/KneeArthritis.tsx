@@ -7,7 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun } from "lucide-react";
 import { motion } from "framer-motion";
-import { HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
+import { WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
 import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import ConditionBlogStrip from "@/components/ConditionBlogStrip";
@@ -59,8 +59,8 @@ const faqLd = {
     { "@type": "Question", "name": "What does knee arthritis feel like?", "acceptedAnswer": { "@type": "Answer", "text": "Most people describe a deep ache around the kneecap or inner knee that worsens going up or down stairs, kneeling, or after long periods of sitting. Morning stiffness usually eases within 30 minutes of moving." } },
     { "@type": "Question", "name": "What is the best exercise for knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Quadriceps strengthening (straight-leg raises, wall sits) combined with low-impact cardio such as cycling, swimming or walking is the most evidence-based approach. NICE recommends exercise as a core treatment for everyone with knee OA." } },
     { "@type": "Question", "name": "Should I keep walking with knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that protect the joint and reduces pain over time. Build up gradually, wear cushioned shoes, and use walking poles if needed." } },
-    { "@type": "Question", "name": "When is a knee replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Knee replacement is usually considered when pain disturbs sleep, severely limits daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months." } },
-    { "@type": "Question", "name": "Does losing weight help knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every pound of body weight transmits roughly four pounds of force through the knee. Studies show a 5–10% weight loss can significantly reduce pain and improve function." } }
+    { "@type": "Question", "name": "When is a knee replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Knee replacement may be considered when joint symptoms substantially affect quality of life, including sleep and daily activity, and non-surgical treatment such as exercise, weight management and pain relief is ineffective or unsuitable. NICE sets no fixed waiting period; referral is based on clinical assessment." } },
+    { "@type": "Question", "name": "Does losing weight help knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "For people living with overweight, weight loss is an effective non-surgical treatment for knee arthritis. NICE says any weight loss is likely to benefit quality of life, physical function and pain, and that losing 10% of body weight is likely to be better than losing 5%." } }
   ]
 };
 
@@ -174,24 +174,13 @@ const KneeArthritis = () => (
         <Section icon={Heart} title="What causes knee arthritis?">
           <ul>
             <li><strong>Age</strong> — most cases develop after 45</li>
-            <li><strong>Body weight</strong> — every extra pound transmits ~4 lb of force through the knee</li>
-            <li><strong>Previous injury</strong> — meniscus tears, ACL ruptures and fractures multiply risk 3–6×</li>
+            <li><strong>Body weight</strong> — being overweight can place extra strain on the knees</li>
+            <li><strong>Previous injury</strong> — meniscus tears, ACL ruptures and fractures</li>
             <li><strong>Occupation</strong> — repeated kneeling, squatting or heavy lifting (carpet fitters, tilers, farmers)</li>
-            <li><strong>Sex</strong> — women are roughly 1.5× more likely to develop knee OA after menopause</li>
+            <li><strong>Sex</strong> — knee osteoarthritis is more common in women after menopause</li>
             <li><strong>Alignment</strong> — bow-legs (varus) load the medial compartment; knock-knees (valgus) load the lateral</li>
           </ul>
         </Section>
-
-        <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-12 p-6 rounded-2xl bg-tint-amber border border-border/30">
-          <h3 className="font-display text-lg font-bold text-foreground mb-4">Symptom impact (typical patient survey)</h3>
-          <HorizontalBar items={[
-            { label: "Pain on stairs", value: 88, color: "hsl(var(--primary))" },
-            { label: "Morning stiffness", value: 76, color: "hsl(var(--amber))" },
-            { label: "Swelling after activity", value: 64, color: "hsl(var(--sky))" },
-            { label: "Sleep disturbance", value: 52, color: "hsl(var(--violet))" },
-            { label: "Giving way", value: 38, color: "hsl(var(--emerald))" },
-          ]} />
-        </motion.div>
 
         <Section icon={Dumbbell} title="What are the best exercises for knee arthritis?">
           <p>NICE lists exercise as a <strong>core treatment</strong> for everyone with knee OA — not optional. The most effective programmes combine quadriceps strengthening with low-impact aerobic work.</p>
@@ -211,7 +200,7 @@ const KneeArthritis = () => (
         </Section>
 
         <Section icon={Apple} title="What diet helps knee arthritis?">
-          <p>If you are overweight, NICE recommends weight management as a core treatment for osteoarthritis, alongside exercise. It advises that any amount of weight loss is likely to be beneficial, and that losing 10% of body weight is likely to be better than 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
+          <p>For people living with overweight, weight loss is an effective non-surgical treatment for knee arthritis. NICE says any weight loss is likely to benefit quality of life, physical function and pain, and that losing 10% of body weight is likely to be better than losing 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
           <ul>
             <li>Oily fish twice a week (salmon, mackerel, sardines)</li>
             <li>Plenty of vegetables, berries, nuts, olive oil and whole grains</li>
@@ -240,12 +229,13 @@ const KneeArthritis = () => (
           <h3>Medical treatments</h3>
           <ul>
             <li><strong>Topical NSAIDs</strong> (ibuprofen or diclofenac gel) — first-line per NICE for knee OA</li>
-            <li><strong>Oral NSAIDs / paracetamol</strong> — short courses where topical isn't enough</li>
-            <li><strong>Corticosteroid injection</strong> — short-term flare relief, typically lasting 4–12 weeks</li>
+            <li><strong>Oral NSAIDs</strong> — considered when topical treatment is ineffective or unsuitable; NICE advises the lowest effective dose for the shortest possible time</li>
+            <li><strong>Paracetamol</strong> — not routinely recommended; NICE advises infrequent short-term use only when other medicines are unsuitable, as there is no strong evidence of benefit</li>
+            <li><strong>Corticosteroid injection</strong> — short-term relief only, typically 2 to 10 weeks (NICE NG226)</li>
             <li><strong>Physiotherapy</strong> — supervised exercise plus manual therapy</li>
           </ul>
           <h3>Surgery</h3>
-          <p><strong>Total or partial knee replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. Around 100,000 knee replacements are performed in the UK each year, with 90%+ still functioning well at 15 years.</p>
+          <p>Knee replacement may be considered when joint symptoms substantially affect quality of life, including sleep and daily activity, and non-surgical treatment such as exercise, weight management and pain relief is ineffective or unsuitable. NICE sets no fixed waiting period; referral is based on clinical assessment.</p>
         </Section>
 
         <ConditionBlogStrip
