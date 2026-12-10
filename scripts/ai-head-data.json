@@ -445,7 +445,7 @@
     "description": "Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP.",
     "about": "Knee osteoarthritis",
     "question": "What is knee arthritis?",
-    "answer": "Knee arthritis is joint damage in the knee — most often osteoarthritis — causing pain when standing, walking or climbing stairs, stiffness after rest, and swelling. NICE recommends exercise and weight loss as first-line treatment; every 5 kg lost cuts knee load by roughly 20 kg.",
+    "answer": "Knee arthritis is joint damage in the knee — most often osteoarthritis — causing pain when standing, walking or climbing stairs, stiffness after rest, and swelling. For people living with overweight, weight loss is an effective non-surgical treatment for knee arthritis. NICE says any weight loss is likely to benefit quality of life, physical function and pain, and that losing 10% of body weight is likely to be better than losing 5%.",
     "updatedAt": "2026-07-01",
     "faqs": [
       {
@@ -482,7 +482,8 @@
         "name": "NICE CKS: Osteoarthritis",
         "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
       }
-    ]
+    ],
+    "summaryReviewNote": "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision."
   },
   "/conditions/hip-arthritis": {
     "title": "Hip Arthritis: Symptoms, Exercises & Treatment (UK)",
@@ -546,10 +547,10 @@
   },
   "/conditions/hand-arthritis": {
     "title": "Hand Arthritis: Symptoms, Exercises & Daily Tips (UK)",
-    "description": "Painful, stiff fingers or weak grip? Learn the causes of hand arthritis, exercises, daily tips and when to see a GP. Reviewed by a physio.",
+    "description": "Painful, stiff fingers or weak grip? Learn the causes of hand arthritis, exercises, daily tips and when to see a GP in the UK.",
     "about": "Hand arthritis",
     "question": "What is hand arthritis?",
-    "answer": "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.",
+    "answer": "Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered. A thumb-base splint is not routine; NICE limits splints to joints that are unstable or abnormally loaded, where exercise is ineffective or unsuitable without one and a splint is likely to improve movement and function. Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.",
     "updatedAt": "2026-12-02",
     "sources": [
       {
@@ -572,7 +573,7 @@
       },
       {
         "q": "Do hand splints actually help?",
-        "a": "Yes — for thumb base (CMC) arthritis, a custom or off-the-shelf neoprene splint reduces pain during pinching tasks and is recommended by NICE as part of first-line care."
+        "a": "A thumb splint can help some people during pinching or gripping tasks. NICE does not recommend splints routinely; they are considered only when the joint is unstable or abnormally loaded, exercise is ineffective or unsuitable without one, and the splint is likely to improve movement and function."
       },
       {
         "q": "Are the bony lumps on my fingers permanent?",
@@ -590,7 +591,8 @@
         "q": "Where can I find a step-by-step hand exercise routine?",
         "a": "Our hand exercises guide walks through a short daily routine — finger bends, thumb touches and gentle grip work — with pictures and pacing advice. Five minutes twice a day is a good starting point; stop and seek advice if an exercise causes sharp or lasting pain."
       }
-    ]
+    ],
+    "summaryReviewNote": "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision."
   },
   "/conditions/shoulder-arthritis": {
     "title": "Shoulder Arthritis UK | Symptoms & Exercises",
