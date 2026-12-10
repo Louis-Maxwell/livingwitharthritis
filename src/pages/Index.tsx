@@ -4,13 +4,14 @@
  * Obsessive customer focus: people living with arthritis in the UK + carers.
  * Hierarchy: hero (one primary + one secondary action) → trust strip (real
  * facts only) → visitor-job router (8 jobs, real URLs) → joint exercises →
- * tools → what-is / FAQ (AEO) → conditions + latest → research fund + donate.
+ * tools → what-is / FAQ (AEO) → conditions + blog link → research fund + donate.
  * Donate never louder than help. No invented testimonials/metrics.
  * See docs/CUSTOMER-FIRST.md.
  */
 
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Suspense } from "react";
+import { Link } from "react-router-dom";
 
 import Header from "@/components/Header";
 import HomeHead from "@/components/landing/HomeHead";
@@ -26,7 +27,6 @@ import OAHero from "@/components/landing/OAHero";
 import HomeTrustStrip from "@/components/landing/HomeTrustStrip";
 import HomeJobRouter from "@/components/landing/HomeJobRouter";
 import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
-const HomeGuidesShowcase = lazyWithRetry(() => import("@/components/blog/HomeGuidesShowcase"));
 const HomePeopleBand = lazyWithRetry(() => import("@/components/landing/HomePeopleBand"));
 const InteractiveStartPath = lazyWithRetry(() => import("@/components/landing/InteractiveStartPath"));
 const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeAnswerSummary"));
@@ -36,7 +36,6 @@ const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeA
 const JointExerciseSection = lazyWithRetry(() => import("@/components/JointExerciseSection"));
 const HomeToolsBand = lazyWithRetry(() => import("@/components/landing/HomeToolsBand"));
 const ConditionPillBand = lazyWithRetry(() => import("@/components/landing/ConditionPillBand"));
-const LatestGrid = lazyWithRetry(() => import("@/components/landing/LatestGrid"));
 const ImpactProgressBand = lazyWithRetry(() => import("@/components/landing/ImpactProgressBand"));
 const FinalDonateBand = lazyWithRetry(() => import("@/components/landing/FinalDonateBand"));
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
@@ -65,11 +64,11 @@ function HomePage() {
           {/* 03 — Visitor-job router: the main way into the site */}
           <HomeJobRouter />
           <HomeTrustStrip />
-          <ViewportSection>
-            <Suspense fallback={null}>
-              <HomeGuidesShowcase />
-            </Suspense>
-          </ViewportSection>
+          <nav aria-label="Blogs" className="container mx-auto max-w-6xl px-5 py-6 md:px-10">
+            <Link to="/blog" className="inline-flex min-h-11 items-center rounded-full border border-primary px-5 font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+              Browse all blogs
+            </Link>
+          </nav>
 
           {/* Topic links stay rendered without waiting for a scroll event. */}
           <HomeTopicGuides />
@@ -95,11 +94,10 @@ function HomePage() {
             <HomeAnswerSummary />
           </ViewportSection>
 
-          {/* 06 — Conditions (target of "/#conditions" breadcrumbs) + latest */}
+          {/* 06 — Conditions (target of "/#conditions" breadcrumbs) */}
           <div id="conditions" className="scroll-mt-28">
             <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
               <ConditionPillBand />
-              <LatestGrid />
             </ViewportSection>
           </div>
 
