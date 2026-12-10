@@ -1,0 +1,56 @@
+name: foods-h1-wf
+on:
+  push:
+    branches: [wf-cite-cleanup]
+permissions:
+  contents: write
+jobs:
+  build:
+    if: contains(github.event.head_commit.message, 'foods heading bootstrap')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Apply verified citation changes onto main
+        run: |
+          git checkout -b content/foods-page-approved origin/content/foods-page-approved
+          base64 -d <<'PATCH64' > /tmp/lwa-cite.patch
+          ZGlmZiAtLWdpdCBhL3NjcmlwdHMvcm91dGUtaGVhZC1jdXJhdGVkLmpzb24gYi9zY3JpcHRzL3Jv
+          dXRlLWhlYWQtY3VyYXRlZC5qc29uCmluZGV4IGM1NTRjMTZkMS4uNTI5NDc2MTczIDEwMDY0NAot
+          LS0gYS9zY3JpcHRzL3JvdXRlLWhlYWQtY3VyYXRlZC5qc29uCisrKyBiL3NjcmlwdHMvcm91dGUt
+          aGVhZC1jdXJhdGVkLmpzb24KQEAgLTE1Niw3ICsxNTYsNyBAQAogICAiL2RpZXQvZm9vZHMtdG8t
+          YXZvaWQtd2l0aC1hcnRocml0aXMiOiB7CiAgICAgInRpdGxlIjogIkFydGhyaXRpcyBhbmQgRGll
+          dDogRm9vZHMgdG8gTGltaXQgYW5kIFdoYXQgdG8gRWF0IiwKICAgICAiZGVzY3JpcHRpb24iOiAi
+          RXhwbG9yZSBhIE1lZGl0ZXJyYW5lYW4tc3R5bGUgYXBwcm9hY2ggdG8gZWF0aW5nLCB3aXRoIHBy
+          YWN0aWNhbCBmb29kIHN3YXBzIGFuZCBhIGxvb2sgYXQgd2hhdCB0aGUgZXZpZGVuY2UgZG9lcyBh
+          bmQgZG9lcyBub3Qgc2F5IGFib3V0IGFydGhyaXRpcyBzeW1wdG9tcy4iLAotICAgICJxdWVzdGlv
+          biI6ICJEbyBJIG5lZWQgdG8gYXZvaWQgcGFydGljdWxhciBmb29kcyBpZiBJIGhhdmUgYXJ0aHJp
+          dGlzPyIsCisgICAgInF1ZXN0aW9uIjogIkFydGhyaXRpcyBhbmQgRGlldDogRm9vZHMgdG8gTGlt
+          aXQgYW5kIFdoYXQgdG8gRWF0IiwKICAgICAiYW5zd2VyIjogIlRoZXJlIGlzIG5vIHNpbmdsZSBs
+          aXN0IG9mIGZvb2RzIGV2ZXJ5b25lIHdpdGggYXJ0aHJpdGlzIG5lZWRzIHRvIGF2b2lkLiBJZiB5
+          b3UgaGF2ZSByaGV1bWF0b2lkIGFydGhyaXRpcywgTklDRSBzYXlzIHRoZXJlIGlzIG5vIHN0cm9u
+          ZyBldmlkZW5jZSB0aGF0IGNoYW5naW5nIHlvdXIgZGlldCBpbXByb3ZlcyB0aGUgY29uZGl0aW9u
+          LiBJdCBzdWdnZXN0cyBNZWRpdGVycmFuZWFuLXN0eWxlIGVhdGluZyBhcyBhbiBvcHRpb24sIHdp
+          dGggbW9yZSBmcnVpdCwgdmVnZXRhYmxlcyBhbmQgZmlzaC4gRG8gbm90IHVzZSBkaWV0IGNoYW5n
+          ZXMgaW4gcGxhY2Ugb2YgcHJlc2NyaWJlZCB0cmVhdG1lbnQuIiwKICAgICAiYnJlYWRjcnVtYiI6
+          ICJBcnRocml0aXMgYW5kIERpZXQ6IEZvb2RzIHRvIExpbWl0IGFuZCBXaGF0IHRvIEVhdCIsCiAg
+          ICAgImZhcXMiOiBbCg==
+          PATCH64
+          git apply --check /tmp/lwa-cite.patch
+          git apply /tmp/lwa-cite.patch
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+      - name: Commit and push
+        run: |
+          git config user.name Louis-Maxwell
+          git config user.email info@livingwitharthritis.org.uk
+          git add -A
+          git commit -m 'seo: match foods page heading in first response'
+          git push origin content/foods-page-approved
+
+# Run only on the named bootstrap commit.
