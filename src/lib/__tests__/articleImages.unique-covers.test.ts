@@ -13,7 +13,7 @@ describe("coverImage uniqueness", () => {
     expect(slugs.length).toBeGreaterThan(400);
     for (const slug of slugs) {
       const cover = coverImage("general", slug, slug);
-      expect(cover.src).toMatch(/^\/openverse\/.+\.webp$/);
+      expect(cover.src).toMatch(/^\/openverse\/.+\.(webp|png)$/);
       expect(cover.src.length).toBeGreaterThan("/openverse/x.webp".length);
     }
   });

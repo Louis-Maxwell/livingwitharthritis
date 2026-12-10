@@ -41,7 +41,7 @@ const PURIFY_CONFIG = {
   ],
   // Table semantics are plain tokens/numbers, not URLs. Keep the strict URL
   // policy for actual links and images without stripping authored table metadata.
-  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan"],
+  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan", "width", "height", "loading", "decoding"],
   // Explicit schemes only — closes incomplete-url-scheme-check (no data:/vbscript:).
   ALLOWED_URI_REGEXP: /^(?:(?:https?|mailto|tel):|\/|#)/i,
   FORBID_TAGS: ["script", "style", "iframe", "object", "embed", "form", "link", "meta", "base"],
@@ -242,6 +242,7 @@ export function buildStaticArticleInner(data) {
     `<article id="static-article" class="static-article">` +
     `<h1>${escText(heading)}</h1>` +
     author + reviewer +
+    (data?.illustratedStandfirst ? renderArticleHtml(data.illustratedStandfirst) : "") +
     answer + (data?.internationalTerms?.length ? `<details><summary>UK terms explained for international readers</summary><dl>${data.internationalTerms.map(term => `<dt>${escText(term.term)}</dt><dd>${escText(term.explanation)} <a href="${escText(term.source)}">${escText(term.label)}</a></dd>`).join("")}</dl><p>UK care pathways and medicine advice remain UK-specific. Check local advice where you live.</p></details>` : "") + (data?.summaryReviewNote ? `<p class="editorial-review-note">${escText(data.summaryReviewNote)}</p>` : "") + takeaways +
     (bodyHtml ? `<div class="static-article-body">${stripBodyBloat(bodyHtml)}</div>` : "") +
     `<p><em>${updated}This is general information, not a substitute for personalised medical advice.</em></p>` +

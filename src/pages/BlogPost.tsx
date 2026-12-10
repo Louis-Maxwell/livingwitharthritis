@@ -194,7 +194,7 @@ function extractFaqs(html: string): { question: string; answer: string }[] {
     const qRaw = htmlToPlainText(m[1]);
     if (!qRaw.endsWith("?")) continue;
     if (/^<h[23][^>]*\bq-heading\b/i.test(m[0])) continue;
-    const aRaw = htmlToPlainText(m[2]);
+    const aRaw = htmlToPlainText(m[2].split(/<p class="article-disclaimer">/i, 1)[0]);
     if (qRaw && aRaw && aRaw.length > 30) {
       faqs.push({ question: qRaw, answer: aRaw });
     }
@@ -252,9 +252,10 @@ const BlogPost = () => {
     return <NotFound />;
   }
 
+  const illustratedGout = slug === "lwa-archive-gout-causes-symptoms-and-treatment";
   const htmlContent = markdownToHtml(article.content).replace(/<(\/?)h1\b/gi, '<$1h2');
   const faqs = extractFaqs(htmlContent);
-  const bodyForRender = renderCallouts(stripQuestionHeadings(htmlContent));
+  const bodyForRender = renderCallouts(illustratedGout ? htmlContent : stripQuestionHeadings(htmlContent));
   const htmlWithIds = addHeadingIds(bodyForRender);
   // Do not separate a heading from its explanation or cut an authored wrapper.
   const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(htmlWithIds);
@@ -266,7 +267,7 @@ const BlogPost = () => {
   // cover map is generated from), so the article page never needs that map.
   const cover = coverFromFile(article.cover);
   // Topic-matched body figures only (may be empty). Hero always uses unique cover.
-  const relatedImages = pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
+  const relatedImages = illustratedGout ? [] : pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
   const coverAbsolute = cover?.src
     ? `https://livingwitharthritis.org.uk${cover.src}`
     : `https://livingwitharthritis.org.uk${DEFAULT_OG_PATH}`;
@@ -519,7 +520,7 @@ const BlogPost = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-[65ch] text-pretty">
-                {metaDesc}
+                {illustratedGout ? article.excerpt : metaDesc}
               </p>
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 flex-wrap">
@@ -572,8 +573,8 @@ const BlogPost = () => {
                   src={safeCoverSrc(cover.src)}
                   alt={cover.alt}
                   onError={onCoverImgError}
-                  width={1600}
-                  height={900}
+                  width={illustratedGout ? 1672 : 1600}
+                  height={illustratedGout ? 941 : 900}
                   sizes="(min-width: 800px) 760px, 100vw"
                   loading="eager"
                   decoding="async"
@@ -581,7 +582,7 @@ const BlogPost = () => {
                   className="w-full h-auto rounded-xl shadow-sm object-cover aspect-[16/9]"
                 />
                 <figcaption className="text-xs text-muted-foreground mt-1.5">
-                  {cover.credit}
+                  {illustratedGout ? "AI-generated illustration for Living With Arthritis" : cover.credit}
                 </figcaption>
               </figure>
             </div>
@@ -646,7 +647,7 @@ const BlogPost = () => {
 
           {slug && <ClusterCanonicalNotice path={`/blog/${slug}`} />}
           {slug === 'cauda-equina-warning-signs-uk' && <CaudaEquinaQuestions />}
-          {keyTakeaways.length < 3 && <KeyTakeaways html={htmlContent} title={article.title} />}
+          {!illustratedGout && keyTakeaways.length < 3 && <KeyTakeaways html={htmlContent} title={article.title} />}
           <div className="lg:hidden">
             <TableOfContents html={htmlWithIds} variant="inline" />
           </div>
@@ -730,7 +731,7 @@ const BlogPost = () => {
             </ViewportSection>
           )}
           {slug && <GeoPageActions path={`/blog/${slug}`} title={article.title} />}
-          <ArticleFaqSection faqs={faqs} />
+          {!illustratedGout && <ArticleFaqSection faqs={faqs} />}
           {slug && (
             <RecommendedNextStep path={`/blog/${slug}`} context={`${article.title} ${article.keywords ?? ""}`} placement="end" />
           )}
