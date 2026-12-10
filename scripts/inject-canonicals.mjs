@@ -552,7 +552,26 @@ function headDataForRaw(route, override) {
     const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
     return editorial;
   }
-  if (route === "/services" && data) data = { ...data, description: "Arthritis information, educational resources and support services. Contact Living With Arthritis about suitability and current availability.", answer: "Explore arthritis information and support. Contact us to check which service is suitable and its current availability.", bodyHtml: String(data.bodyHtml || "").replace(/Every service is clinically reviewed, NICE-compliant and designed by our multidisciplinary team\. No waiting lists, no referrals, no cost\./g, "Explore our educational resources and support services. Contact us about suitability and current availability.") };
+  if (route === "/services" && data) {
+    const nav = readJson(resolve("src/data/reelResourceNavigationDec10.json"));
+    const link = ({ title, path }) => `<a href="${escAttr(path)}">${escText(title)}</a>`;
+    const resources = nav.resources.map(({ title, description, path }) => `<h3>${link({ title, path })}</h3><p>${escText(description)}</p>`).join("");
+    const faqs = nav.faqs.map(({ title, description, path }) => `<h3>${escText(title)}</h3><p>${link({ title: description, path })}</p>`).join("");
+    // Retain pre-existing links to reading, without carrying the unverified
+    // helpline listing or duplicating the exercises and PIP resource cards.
+    const previous = String(data.bodyHtml || "");
+    const resourcesStart = previous.indexOf("<h2>Where to go next</h2>");
+    const related = resourcesStart === -1 ? [] : [...previous.slice(resourcesStart).matchAll(/<li>([\s\S]*?)<\/li>/g)]
+      .map(([, item]) => item)
+      .filter((item) => !/^<a href="\/(?:helpline|exercises|guides\/benefits-pip)"/.test(item));
+    const previousBody = related.length ? `<section><h2>Where to go next</h2><ul>${related.map((item) => `<li>${item}</li>`).join("")}</ul></section>` : "";
+    data = {
+      ...data,
+      description: "Arthritis information, educational resources and support services. Contact Living With Arthritis about suitability and current availability.",
+      answer: "Explore arthritis information and support. Contact us to check which service is suitable and its current availability.",
+      bodyHtml: `<section><h2>${escText(nav.heading)}</h2><p>${escText(nav.intro)}</p>${resources}</section><section><h2>${escText(nav.faqHeading)}</h2>${faqs}</section>${previousBody}`,
+    };
+  }
   // A newly source-checked guide must not inherit older captured text, seed
   // answers or clinical-review metadata. Use its generated data as the final
   // authority for this pending revision, including FAQs and visible sources.
