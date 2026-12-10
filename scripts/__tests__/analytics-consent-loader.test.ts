@@ -15,8 +15,10 @@ function boot(initial: Record<string, string> = {}, storageThrows = false, href 
   const scripts: Array<Record<string, unknown>> = [];
   const listeners: Record<string, () => void> = {};
   const events: string[] = [];
+  const history: Record<string, (...a: unknown[]) => void> = { pushState: () => {}, replaceState: () => {} };
   const win: Record<string, unknown> = {
     location: { href },
+    history,
     addEventListener: (name: string, fn: () => void) => { listeners[name] = fn; },
     dispatchEvent: (event: { type: string }) => { events.push(event.type); },
   };
@@ -34,7 +36,9 @@ function boot(initial: Record<string, string> = {}, storageThrows = false, href 
     URL, Date, Event,
   };
   runInNewContext(source, context);
-  return { stored, scripts, events, win, acceptEvent: () => listeners["cookie-consent-accepted"](), load: () => (win.__loadAnalytics as () => void)() };
+  const go = (url: string, method = "pushState") => { (win.location as { href: string }).href = url; history[method](); };
+  const back = (url: string) => { (win.location as { href: string }).href = url; listeners["popstate"](); };
+  return { stored, scripts, events, win, go, back, acceptEvent: () => listeners["cookie-consent-accepted"](), load: () => (win.__loadAnalytics as () => void)() };
 }
 
 describe("shipped consent loader", () => {
@@ -67,7 +71,7 @@ describe("shipped consent loader", () => {
     const denied = boot({ lwa_cv3: JSON.stringify({ a: false }) });
     denied.acceptEvent();
     expect(denied.win.clarity).toBeUndefined();
-    const app = boot({ lwa_cv3: JSON.stringify({ a: true }) });
+    const app = boot({ lwa_cv3: JSON.stringify({ a: true }) }, false, "https://livingwitharthritis.org.uk/blog/example-post");
     const q = (app.win.clarity as { q: IArguments[] }).q;
     expect(Array.from(q[0])).toEqual(["consentv2", { ad_Storage: "denied", analytics_Storage: "granted" }]);
     expect(app.scripts.some((s) => s.src === "https://www.clarity.ms/tag/zqk4l8tjvm")).toBe(true);
@@ -86,7 +90,8 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts).toHaveLength(4);
+    expect(app.scripts).toHaveLength(3);
+    expect(app.scripts.some((s) => String(s.src).includes("clarity.ms"))).toBe(false);
     expect(app.events).toEqual(["analytics-ready"]);
     const queue = app.win.dataLayer as IArguments[];
     const config = Array.from(queue[1]);
@@ -115,7 +120,38 @@ describe("shipped consent loader", () => {
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(4);
+    expect(app.scripts).toHaveLength(3);
     expect(app.events).toEqual(["analytics-ready"]);
+  });
+});
+
+describe("Clarity route allowlist", () => {
+  const consent = { lwa_cv3: JSON.stringify({ a: true }) };
+  const base = "https://livingwitharthritis.org.uk";
+  const hasClarity = (app: ReturnType<typeof boot>) => app.scripts.some((s) => String(s.src).includes("clarity.ms"));
+  it.each(["/", "/conditions/gout", "/guides/benefits-pip", "/blog/some-post", "/library/tens-machine", "/diet/foods-to-avoid-with-arthritis", "/exercises/tai-chi-for-arthritis", "/supplements/turmeric", "/faq/some-question", "/privacy", "/blog/x?utm_source=whatsapp&utm_medium=share"])("loads on %s", (path) => {
+    expect(hasClarity(boot(consent, false, base + path))).toBe(true);
+  });
+  it.each(["/chat", "/symptom-checker", "/self-assessment", "/self-help", "/health-tools", "/resources/pip-evidence-diary", "/resources/symptom-flare-tracker", "/search?q=my%20knee", "/contact", "/donate", "/donation-result/success?session=abc", "/unsubscribe?email=a%40b.c", "/tools/waiting-time", "/conditions/juvenile-arthritis", "/blog/juvenile-arthritis-guide", "/unknown-page", "/guides/x?name=private", "/blog/x#note", "/conditions/"])("never loads on %s", (path) => {
+    expect(hasClarity(boot(consent, false, base + path))).toBe(false);
+  });
+  it("stops after client-side navigation into an excluded route and stays off", () => {
+    const app = boot(consent, false, base + "/conditions/gout");
+    expect(hasClarity(app)).toBe(true);
+    const calls: unknown[][] = [];
+    (app.win as { clarity: (...a: unknown[]) => void }).clarity = (...a: unknown[]) => { calls.push(a); };
+    app.go(base + "/chat");
+    expect(calls).toEqual([["stop"]]);
+    app.go(base + "/blog/some-post");
+    app.back(base + "/guides/diet");
+    expect(calls).toEqual([["stop"]]);
+  });
+  it("does not start Clarity when first navigation from an excluded landing goes to an allowed page after stop-free start", () => {
+    const app = boot(consent, false, base + "/chat");
+    expect(hasClarity(app)).toBe(false);
+    app.go(base + "/blog/some-post");
+    expect(hasClarity(app)).toBe(true);
+    app.go(base + "/search?q=x", "replaceState");
+    expect((app.win.clarity as unknown)).toBeDefined();
   });
 });

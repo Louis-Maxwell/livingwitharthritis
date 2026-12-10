@@ -44,6 +44,7 @@ export default function ChatBotWidget() {
       {open && (
         <div
           id="help-chat-panel"
+          data-clarity-mask="True"
           role="region"
           aria-label="Help chat"
           className="fixed bottom-[160px] lg:bottom-24 right-3 lg:right-8 z-50 w-[92vw] max-w-md h-[60vh] max-h-[520px] lg:h-[70vh] lg:max-h-[600px] rounded-2xl shadow-2xl overflow-hidden border border-border bg-background motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 motion-safe:duration-200"

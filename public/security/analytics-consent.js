@@ -16,6 +16,58 @@
           } catch (e) { return false; }
         }
 
+        // Clarity runs only on public informational pages. Everything else
+        // (chat, tools, quizzes, trackers, search, contact, donate, results,
+        // unsubscribe, 404s, pages about children) is excluded because Clarity
+        // can record rendered text and URLs, and must not run on sites or pages
+        // aimed at under-18s. Anything not listed here is off by default.
+        var CLARITY_ALLOW = ['/conditions/', '/guides/', '/blog/', '/library/', '/diet/', '/exercises/', '/supplements/', '/faq/', '/glossary/', '/myths/'];
+        var CLARITY_ALLOW_EXACT = ['/', '/about', '/arthritis', '/symptoms', '/editorial-standards', '/clinical-governance', '/privacy', '/cookies', '/terms', '/accessibility', '/disclaimer', '/sources'];
+        var clarityLoaded = false;
+        var clarityStopped = false;
+
+        function clarityRouteAllowed() {
+          try {
+            var u = new URL(window.location.href);
+            if (u.hash) return false;
+            var bad = false;
+            u.searchParams.forEach(function (v, k) { if (!/^utm_(source|medium|campaign|content|term)$/.test(k)) bad = true; });
+            if (bad) return false;
+            var path = u.pathname.toLowerCase().replace(/\/+$/, '') || '/';
+            if (/juvenile|child|kids|teen|young-people|under-18/.test(path)) return false;
+            if (CLARITY_ALLOW_EXACT.indexOf(path) !== -1) return true;
+            for (var i = 0; i < CLARITY_ALLOW.length; i++) {
+              if (path.indexOf(CLARITY_ALLOW[i]) === 0 && path.length > CLARITY_ALLOW[i].length) return true;
+            }
+            return false;
+          } catch (e) { return false; }
+        }
+
+        function syncClarity() {
+          if (!hasAnalyticsConsent()) return;
+          var ok = clarityRouteAllowed();
+          if (!ok) {
+            // Leaving the allowlist stops recording for the rest of this page load.
+            if (clarityLoaded && !clarityStopped && typeof window.clarity === 'function') {
+              clarityStopped = true;
+              try { window.clarity('stop'); } catch (e) {}
+            }
+            return;
+          }
+          if (clarityLoaded || clarityStopped) return;
+          clarityLoaded = true;
+          // Consent signal is set before the tag: analytics storage granted,
+          // ad storage always denied. Project ID is public, not a secret.
+          window.clarity = window.clarity || function () {
+            (window.clarity.q = window.clarity.q || []).push(arguments);
+          };
+          window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+          var cl = document.createElement('script');
+          cl.async = true;
+          cl.src = 'https://www.clarity.ms/tag/zqk4l8tjvm';
+          (document.head || document.documentElement).appendChild(cl);
+        }
+
         function loadAnalytics() {
           // Recheck even for explicit calls/events; their names are not consent.
           if (loaded || !hasAnalyticsConsent()) return;
@@ -77,17 +129,22 @@
           saScript.setAttribute('data-site-token', 'pst_ddc284b40b4fbac5ee4030fc');
           (document.head || document.documentElement).appendChild(saScript);
 
-          // Microsoft Clarity (session analytics). Loaded only here, after analytics
-          // consent. Consent signal is set before the tag: analytics storage granted,
-          // ad storage always denied. Project ID is public, not a secret.
-          window.clarity = window.clarity || function () {
-            (window.clarity.q = window.clarity.q || []).push(arguments);
-          };
-          window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
-          var cl = document.createElement('script');
-          cl.async = true;
-          cl.src = 'https://www.clarity.ms/tag/zqk4l8tjvm';
-          (document.head || document.documentElement).appendChild(cl);
+          // Microsoft Clarity (session analytics): allowlisted public pages only.
+          // See clarityRouteAllowed(); it also follows client-side navigation.
+          syncClarity();
+          if (window.history && !window.__LWA_CLARITY_NAV__) {
+            window.__LWA_CLARITY_NAV__ = true;
+            ['pushState', 'replaceState'].forEach(function (m) {
+              var orig = window.history[m];
+              if (typeof orig !== 'function') return;
+              window.history[m] = function () {
+                var r = orig.apply(this, arguments);
+                syncClarity();
+                return r;
+              };
+            });
+            window.addEventListener('popstate', syncClarity);
+          }
 
           window.__ANALYTICS_READY__ = true;
           window.dispatchEvent(new Event('analytics-ready'));
