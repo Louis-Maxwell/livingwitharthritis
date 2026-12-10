@@ -204,6 +204,7 @@ export default function FoodsToAvoidWithArthritis() {
         title="Arthritis and Diet: Foods to Limit and What to Eat"
         description="Explore a Mediterranean-style approach to eating, with practical food swaps and a look at what the evidence does and does not say about arthritis symptoms."
         path={PATH}
+        includeSiteName={false}
         type="article"
       />
       <Header />
