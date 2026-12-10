@@ -65,9 +65,8 @@ const Contact = () => (
     <main id="main-content" role="main" tabIndex={-1}>
       <PageBreadcrumb segments={[{ label: "Contact" }]} />
       <PageHero
-        badge="Contact"
+        compact
         title="Contact Living With Arthritis"
-        subtitle="Choose a contact option below or prepare an email draft to review and send from your own email app."
       />
       <Suspense fallback={<SkeletonSection />}>
         <ContactSection />

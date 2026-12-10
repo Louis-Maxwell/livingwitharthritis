@@ -157,7 +157,7 @@ export async function submitContactInquiry(opts: {
   };
 
   const lines = [
-    `Name: ${row.name}`,
+    row.name ? `Name: ${row.name}` : "",
     `Email: ${row.email}`,
     row.phone ? `Phone: ${row.phone}` : "",
     "",

@@ -16,16 +16,16 @@ test("Contact form prepares a recoverable email draft without claiming delivery"
   await page.goto(`${BASE_URL}/contact`, { waitUntil: "networkidle" });
   const section = page.locator("#contact");
   await section.scrollIntoViewIfNeeded();
-  await expect(page.locator('#contact-heading')).toHaveText('Contact Living With Arthritis');
+  await expect(page.locator('#contact-heading')).toHaveText('Prepare an email draft');
 
   await page.getByLabel(/your name/i).fill("Playwright Tester");
   await page.getByLabel(/email address/i).fill("tester@example.com");
-  await page.getByLabel(/subject/i).selectOption("General enquiry");
+  await page.getByLabel(/subject/i).selectOption({label:"General enquiry"});
   await page.getByLabel(/your message/i).fill(
     "Hello, this is an end-to-end test message that is definitely longer than twenty characters.",
   );
 
-  await page.getByRole("button", { name: /open mail app/i }).click();
+  await page.getByRole("button", { name: /open email draft/i }).click();
 
   await expect(page.getByRole("alert").getByText(/email draft ready/i)).toBeVisible();
   await expect(page.getByRole('button', { name: 'Back to your message', exact: true })).toBeVisible();

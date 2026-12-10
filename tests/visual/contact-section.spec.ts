@@ -49,7 +49,7 @@ for (const { name, viewport } of VIEWPORTS) {
     await page.goto(`${BASE_URL}/contact`, { waitUntil: "networkidle" });
 
     const heading = page.locator('#contact-heading');
-    await expect(heading).toHaveText('Contact Living With Arthritis');
+    await expect(heading).toHaveText('Prepare an email draft');
     await expect(heading).toBeVisible();
 
     const section = page.locator("#contact");
