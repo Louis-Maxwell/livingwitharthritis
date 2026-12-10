@@ -5,6 +5,7 @@ import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import { cleanJsonLd, cleanBrand } from '@/lib/technicalSeo.mjs';
 import { enforceTitle, enforceDescription } from '@/lib/seoMeta';
+import approvedSearchMetadata from '@/data/approvedSearchMetadataDec10.json';
 import { ROUTE_TITLE_OVERRIDES } from '@/data/routeTitleOverrides';
 import {
   SUPPORTED_LANGS,
@@ -79,7 +80,8 @@ function isAppManaged(el: Element): boolean {
 
 function pruneStaticMetaDuplicates() {
   const route = window.location.pathname.replace(/\/$/, "") || "/";
-  const editorialTitle = ROUTE_TITLE_OVERRIDES[route];
+  const approved = (approvedSearchMetadata as Record<string, { title: string; description: string }>)[route];
+  const editorialTitle = approved?.title ?? ROUTE_TITLE_OVERRIDES[route];
   const safeTitle = enforceTitle(editorialTitle || document.title, { includeSiteName: false });
   if (safeTitle !== document.title) document.title = safeTitle;
   const scripts = [...document.querySelectorAll('script[type="application/ld+json"]')];
@@ -98,7 +100,7 @@ function pruneStaticMetaDuplicates() {
     const label = node.getAttribute('name') || node.getAttribute('property');
     const isTitle = label === 'og:title' || label === 'twitter:title';
     const isDescription = label === 'description' || label === 'og:description' || label === 'twitter:description';
-    const safe = isTitle && editorialTitle ? editorialTitle : isDescription ? enforceDescription(raw, route) : cleanBrand(raw);
+    const safe = isTitle && editorialTitle ? editorialTitle : isDescription ? approved?.description ?? enforceDescription(raw, route) : cleanBrand(raw);
     if (raw !== safe) node.setAttribute('content', safe);
   }
   const languageLinks = Array.from(document.head.querySelectorAll('link[hreflang]'));

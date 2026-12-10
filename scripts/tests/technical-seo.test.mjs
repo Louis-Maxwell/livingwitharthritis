@@ -7,11 +7,32 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { enrichSitemapImages } from '../enrich-sitemap-images.mjs';
 import { buildJsonLd, headDataFor } from '../inject-canonicals.mjs';
+import { finalizeTechnicalHead } from '../lib/technical-head.mjs';
 import { parseFragment } from 'parse5';
 
 const SITE = 'https://livingwitharthritis.org.uk';
 const audit = resolve('scripts/audit-sitemap.mjs');
 const html = (path, extra = '') => `<html><head><title>Unique guide ${path}</title><link rel="canonical" href="${SITE}${path}">${extra}</head><body><h1>Guide ${path}</h1></body></html>`;
+
+const exactMetadata = JSON.parse(readFileSync(new URL('../../src/data/approvedSearchMetadataDec10.json', import.meta.url), 'utf8'));
+test('approved search metadata survives static head normalization without changing headings or canonicals', () => {
+  assert.equal(Object.keys(exactMetadata).length, 5);
+  for (const [route, { title, description }] of Object.entries(exactMetadata)) {
+    assert.ok(title.length <= 60 && description.length <= 155);
+    const source = html(route, '<meta name="description" content="Previous description">');
+    const final = finalizeTechnicalHead(source, route, { title: 'Previous title', description: 'Previous description' }, SITE);
+    assert.equal(final.match(/<title>(.*?)<\/title>/g)?.length, 1);
+    assert.ok(final.includes(`<title>${title}</title>`), route);
+    assert.ok(final.includes(`<meta name="description" content="${description}" />`), route);
+    assert.ok(final.includes(`<meta property="og:title" content="${title}" />`), route);
+    assert.ok(final.includes(`<meta property="og:description" content="${description}" />`), route);
+    assert.ok(final.includes(`<meta name="twitter:title" content="${title}" />`), route);
+    assert.ok(final.includes(`<meta name="twitter:description" content="${description}" />`), route);
+    assert.ok(final.includes(`<link rel="canonical" href="${SITE}${route}" />`), route);
+    assert.ok(final.includes(`<h1>Guide ${route}</h1>`), route);
+  }
+});
+
 
 test('blog archive is an indexable collection while unknown article slugs stay noindex', () => {
   const archive = headDataFor('/blog/archive');

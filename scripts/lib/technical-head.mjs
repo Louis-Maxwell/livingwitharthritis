@@ -1,3 +1,4 @@
+import approvedSearchMetadata from "../../src/data/approvedSearchMetadataDec10.json" with { type: "json" };
 import { cleanBrand, cleanJsonLd, canonicalPath, distinctSeoTitle }
   from '../../src/lib/technicalSeo.mjs';
 
@@ -26,8 +27,9 @@ export function aboutShareMeta(base) {
 export function finalizeTechnicalHead(html, route, data = {}, base) {
   const path = canonicalPath(route);
   const url = `${base}${path}`;
-  const title = distinctSeoTitle(data.title || '', data.article?.title || data.question || '');
-  const description = cleanBrand(data.description);
+  const approved = approvedSearchMetadata[path];
+  const title = approved?.title ?? distinctSeoTitle(data.title || '', data.article?.title || data.question || '');
+  const description = approved?.description ?? cleanBrand(data.description);
   const about = path === '/about' ? aboutShareMeta(base) : null;
   const image = about?.ogImage || data.ogImage || `${base}/og/landing-share.png`;
   const imageWidth = about?.ogImageWidth || data.ogImageWidth;
