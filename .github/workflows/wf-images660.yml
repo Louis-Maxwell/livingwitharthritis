@@ -51,3 +51,5 @@ jobs:
           git add -A
           git commit -m 'perf: reserve daily tips image space and defer archive covers'
           git push origin perf/seo-660-image-loading
+
+# Run only on the named bootstrap commit.
