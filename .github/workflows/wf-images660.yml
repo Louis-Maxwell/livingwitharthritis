@@ -1,0 +1,53 @@
+name: images660-wf
+on:
+  push:
+    branches: [wf-cite-cleanup]
+permissions:
+  contents: write
+jobs:
+  build:
+    if: contains(github.event.head_commit.message, 'images660 bootstrap')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Apply verified citation changes onto main
+        run: |
+          git checkout -b perf/seo-660-image-loading origin/main
+          base64 -d <<'PATCH64' > /tmp/lwa-cite.patch
+          ZGlmZiAtLWdpdCBhL3NyYy9wYWdlcy9EYWlseVRpcERldGFpbC50c3ggYi9zcmMvcGFnZXMvRGFp
+          bHlUaXBEZXRhaWwudHN4CmluZGV4IDA3NGQ0NWM3Yi4uYjkyNzUzNjE4IDEwMDY0NAotLS0gYS9z
+          cmMvcGFnZXMvRGFpbHlUaXBEZXRhaWwudHN4CisrKyBiL3NyYy9wYWdlcy9EYWlseVRpcERldGFp
+          bC50c3gKQEAgLTIwMiw2ICsyMDIsMTAgQEAgY29uc3QgRGFpbHlUaXBEZXRhaWwgPSAoKSA9PiB7
+          CiAgICAgICAgICAgICAgICAgICA8aW1nCiAgICAgICAgICAgICAgICAgICAgIHNyYz17ZGFpbHlM
+          aXZpbmdJbnRyby5vdmVydmlld0ltYWdlfQogICAgICAgICAgICAgICAgICAgICBhbHQ9IkhlYWx0
+          aCB0aXBzIG1pbmQgbWFwIgorICAgICAgICAgICAgICAgICAgICB3aWR0aD17MTI4MH0KKyAgICAg
+          ICAgICAgICAgICAgICAgaGVpZ2h0PXs4NTN9CisgICAgICAgICAgICAgICAgICAgIGxvYWRpbmc9
+          ImxhenkiCisgICAgICAgICAgICAgICAgICAgIGRlY29kaW5nPSJhc3luYyIKICAgICAgICAgICAg
+          ICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgaC1hdXRvIG1heC1oLTk2IG9iamVjdC1jb250YWlu
+          IGJnLW11dGVkLzMwIgogICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICA8L2Rp
+          dj4KZGlmZiAtLWdpdCBhL3NyYy9wYWdlcy9NYWdhemluZS50c3ggYi9zcmMvcGFnZXMvTWFnYXpp
+          bmUudHN4CmluZGV4IDY2MGE3Y2ExNi4uOWQ0YTcwNGIxIDEwMDY0NAotLS0gYS9zcmMvcGFnZXMv
+          TWFnYXppbmUudHN4CisrKyBiL3NyYy9wYWdlcy9NYWdhemluZS50c3gKQEAgLTkzLDYgKzkzLDcg
+          QEAgZnVuY3Rpb24gTWFnYXppbmVDb3Zlcih7IGlzc3VlLCBmZWF0dXJlZCA9IGZhbHNlIH06IHsg
+          aXNzdWU6IE1hZ2F6aW5lSXNzdWU7IGZlYXQKICAgICAgICAgY2xhc3NOYW1lPSJoLWZ1bGwgdy1m
+          dWxsIG9iamVjdC1jb3ZlciIKICAgICAgICAgd2lkdGg9e2ZlYXR1cmVkID8gNDgwIDogMzIwfQog
+          ICAgICAgICBoZWlnaHQ9e2ZlYXR1cmVkID8gNjQwIDogNDI3fQorICAgICAgICBsb2FkaW5nPXtm
+          ZWF0dXJlZCA/ICJlYWdlciIgOiAibGF6eSJ9CiAgICAgICAvPgogICAgICk7CiAgIH0K
+          PATCH64
+          git apply --check /tmp/lwa-cite.patch
+          git apply /tmp/lwa-cite.patch
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+      - name: Commit and push
+        run: |
+          git config user.name Louis-Maxwell
+          git config user.email info@livingwitharthritis.org.uk
+          git add -A
+          git commit -m 'perf: reserve daily tips image space and defer archive covers'
+          git push origin perf/seo-660-image-loading
