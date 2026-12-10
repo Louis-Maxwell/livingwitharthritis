@@ -12,16 +12,18 @@ const pages = [
 ];
 
 describe("Champions 26–30 gold pass", () => {
-  it.each(pages)("%s includes disclaimer, cluster nav, review date and citations", (rel) => {
+  it.each(pages)("%s includes a disclaimer, related navigation, accurate review status and citations", (rel) => {
     if (rel === "src/pages/supplements/Glucosamine.tsx") {
-      const wrapper = readFileSync(resolve(process.cwd(), rel), "utf8");
-      const shared = readFileSync(resolve(process.cwd(), "src/components/seo/SupplementSafetyGuide.tsx"), "utf8");
-      const copy = JSON.parse(readFileSync(resolve(process.cwd(), "src/data/supplementSafety24.json"), "utf8"));
-      expect(wrapper).toContain('slug="glucosamine"');
-      expect(shared).toContain("EducationalDisclaimerBox");
-      expect(shared).toContain("TopicClusterNav");
-      expect(shared).toContain('reviewStatus="pending"');
-      expect(copy.glucosamine.sources.some((source: { url: string }) => source.url.includes("nice.org.uk/guidance/ng226"))).toBe(true);
+      const source = readFileSync(resolve(process.cwd(), rel), "utf8");
+      const copy = JSON.parse(readFileSync(resolve(process.cwd(), "src/data/glucosamineApproved.json"), "utf8"));
+      expect(source).toContain("guide.disclaimer");
+      expect(copy.disclaimer).toContain("general information");
+      expect(source).toContain("guide.links.map");
+      expect(copy.links.length).toBeGreaterThan(0);
+      expect(copy.links.every((link: { href: string }) => link.href.startsWith("/"))).toBe(true);
+      expect(source).not.toMatch(/reviewedBy|lastReviewed|Clinically reviewed/i);
+      expect(source).toContain("guide.sources.map");
+      expect(copy.sources.some((item: { url: string }) => item.url.includes("nice.org.uk/guidance/ng226"))).toBe(true);
       return;
     }
     const src = inlineReviewRecords(readFileSync(resolve(process.cwd(), rel), "utf8"));

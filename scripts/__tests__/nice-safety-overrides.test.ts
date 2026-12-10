@@ -2,13 +2,19 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { headDataFor } from '../inject-canonicals.mjs';
 import safety from '../nice-safety-overrides.json';
+import approvedGlucosamine from '../../src/data/glucosamineApproved.json';
 
 describe('source-checked NICE safety corrections', () => {
   for (const route of Object.keys(safety)) {
-    it(`uses the corrected final body and removes stale FAQs for ${route}`, () => {
+    it(`uses the corrected final body and only approved FAQs for ${route}`, () => {
       const data = headDataFor(route);
       expect(data.bodyHtml).toBe(safety[route].bodyHtml);
-      expect(data.faqs).toEqual([]);
+      if (route === '/supplements/glucosamine') {
+        expect(data.faqs).toEqual(approvedGlucosamine.faqs);
+        expect(data.faqs).toHaveLength(7);
+      } else {
+        expect(data.faqs).toEqual([]);
+      }
       expect(data.summaryReviewNote).toBe(safety[route].summaryReviewNote);
       expect(data.reviewedBy).toBeUndefined();
       expect(data.lastReviewed).toBeUndefined();
