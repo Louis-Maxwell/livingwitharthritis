@@ -113,6 +113,7 @@ const columns = [
 
 const Footer = () => {
   const { pathname } = useLocation();
+  const showBlogArticles = pathname !== "/";
   return (
     <>
     {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
@@ -126,16 +127,18 @@ const Footer = () => {
       {/* Helpline strip — sits above the footer on every page */}
       {/* Keep catalogue-backed recommendations off the initial route request.
           Mount near the footer, without removing any links or changing their order. */}
-      <ViewportSection>
-        <RelatedGuidesBlock />
-      </ViewportSection>
+      {showBlogArticles && (
+        <ViewportSection>
+          <RelatedGuidesBlock />
+        </ViewportSection>
+      )}
       <HelplineWidget />
 
-      <FooterMostRead />
+      {showBlogArticles && <FooterMostRead />}
       <PageDownloads />
       <div className="container mx-auto px-6 pt-6 text-sm">
         <p>Educational information only, not a diagnosis or individual treatment plan. For urgent advice use NHS 111; for emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
-        <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>
+        {showBlogArticles && <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>}
       </div>
       <div className="container mx-auto px-6 md:px-12 py-16 lg:py-20">
         <div className="mb-14">

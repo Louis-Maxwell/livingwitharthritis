@@ -40,7 +40,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: HeartPulse,
     more: [
       { label: "Flare action plan", href: "/resources/flare-action-plan" },
-      { label: "Flare-up: what to do", href: "/blog/arthritis-flare-up-what-to-do" },
+      { label: "Help with flare-ups", href: "/arthritis-flare-ups" },
     ],
   },
   {
@@ -64,10 +64,10 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: Dumbbell,
     more: [
       { label: "Knee exercises for osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis" },
-      { label: "Swimming exercises for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },
-      { label: "Knee joint supplements", href: "/blog/best-supplement-for-knee-joint" },
+      { label: "Hip exercise guides", href: "/guides/hip-exercises-for-osteoarthritis" },
+      { label: "Supplements guide", href: "/supplements" },
       { label: "Seated tai chi", href: "/exercises/seated-tai-chi-for-arthritis" },
-      { label: "Hand exercises for arthritis", href: "/blog/hand-exercises-for-arthritis" },
+      { label: "Hand exercise guides", href: "/guides/hand-exercises-arthritis" },
       { label: "Protect your joints", href: "/guides/can-arthritis-be-prevented" },
     ],
   },
@@ -91,9 +91,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
     href: "/guides/caring-for-someone-with-arthritis",
     icon: HandHeart,
     more: [
-      { label: "Caring for a parent with arthritis", href: "/blog/caring-for-parent-with-arthritis" },
-      { label: "Helping without taking over", href: "/blog/carers-how-to-help-without-taking-over-uk" },
-      { label: "Carer's assessments", href: "/blog/carers-assessment-arthritis-frailty-uk" },
+      { label: "Support for carers", href: "/guides/carer-support-arthritis-uk" },
     ],
   },
   {

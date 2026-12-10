@@ -27,9 +27,9 @@ const TOPIC_GROUPS = [
   },
   {
     title: "Explore movement and supplements",
-    description: "Find shoulder exercise guidance and explore the evidence and uncertainties around joint supplements.",
+    description: "Find exercise guidance and explore the evidence and uncertainties around joint supplements.",
     links: [
-      { label: "Shoulder exercises for arthritis", href: "/blog/shoulder-arthritis-exercises-uk" },
+      { label: "Browse exercise guides", href: "/exercises" },
       { label: "Glucosamine: evidence and safety", href: "/supplements/glucosamine" },
       { label: "MSM: evidence and safety", href: "/supplements/msm" },
     ],
