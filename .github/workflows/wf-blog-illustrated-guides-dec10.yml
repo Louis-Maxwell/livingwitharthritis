@@ -1,0 +1,118 @@
+name: Stage illustrated guides in Blogs
+on:
+  push:
+    branches: [wf-blog-illustrated-guides-dec10]
+    paths: ['.github/workflows/wf-blog-illustrated-guides-dec10.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: contains(github.event.head_commit.message, 'Stage illustrated guides in Blogs')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Apply reviewed text patch on a new branch
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = 3437d0bd85f89f03683e6fe7678815df7ffa351b
+          base64 -d > /tmp/stage-text.patch <<'PATCH'
+          ZGlmZiAtLWdpdCBhL2UyZS9ibG9nLXNtb2tlLnNwZWMudHMgYi9lMmUvYmxvZy1zbW9rZS5zcGVj
+          LnRzCmluZGV4IGYzYTlhY2YzMC4uMGYxNTFjN2I2IDEwMDY0NAotLS0gYS9lMmUvYmxvZy1zbW9r
+          ZS5zcGVjLnRzCisrKyBiL2UyZS9ibG9nLXNtb2tlLnNwZWMudHMKQEAgLTEyLDYgKzEyLDE5IEBA
+          IGNvbnN0IFJPVVRFUyA9IFsKIF07CiAKIHRlc3QuZGVzY3JpYmUoIkJsb2cgc21va2UgKG11c3Qg
+          ZmFpbCBDSSkiLCAoKSA9PiB7CisgIHRlc3QoIkJsb2dzIGxpbmtzIHRvIGJvdGggaWxsdXN0cmF0
+          ZWQgZ3VpZGVzIGF0IHRoZWlyIGV4aXN0aW5nIFVSTHMiLCBhc3luYyAoeyBwYWdlIH0pID0+IHsK
+          KyAgICBhd2FpdCBwYWdlLmdvdG8oIi9ibG9nIiwgeyB3YWl0VW50aWw6ICJkb21jb250ZW50bG9h
+          ZGVkIiB9KTsKKyAgICBjb25zdCBndWlkZXMgPSBwYWdlLmdldEJ5Um9sZSgibmF2aWdhdGlvbiIs
+          IHsgbmFtZTogIlBvcHVsYXIgcHJhY3RpY2FsIGd1aWRlcyIgfSk7CisgICAgZm9yIChjb25zdCBb
+          bmFtZSwgaHJlZiwgY292ZXJdIG9mIFsKKyAgICAgIFsvR291dCBhbmQgTGl2aW5nIFdpdGggQXJ0
+          aHJpdGlzL2ksICIvYmxvZy9sd2EtYXJjaGl2ZS1nb3V0LWNhdXNlcy1zeW1wdG9tcy1hbmQtdHJl
+          YXRtZW50IiwgIi9vcGVudmVyc2UvZ291dC1mbGFyZS1iaWctdG9lLWlsbHVzdHJhdGlvbi5wbmci
+          XSwKKyAgICAgIFsvV2hhdCBJcyBHbHVjb3NhbWluZS9pLCAiL3N1cHBsZW1lbnRzL2dsdWNvc2Ft
+          aW5lIiwgIi9pbWFnZXMvZ2x1Y29zYW1pbmUtY2Fwc3VsZS1rbmVlLWpvaW50LWlsbHVzdHJhdGlv
+          bi5wbmciXSwKKyAgICBdIGFzIGNvbnN0KSB7CisgICAgICBjb25zdCBsaW5rID0gZ3VpZGVzLmdl
+          dEJ5Um9sZSgibGluayIsIHsgbmFtZSB9KTsKKyAgICAgIGF3YWl0IGV4cGVjdChsaW5rKS50b0hh
+          dmVBdHRyaWJ1dGUoImhyZWYiLCBocmVmKTsKKyAgICAgIGF3YWl0IGV4cGVjdChsaW5rLmxvY2F0
+          b3IoImltZyIpKS50b0hhdmVBdHRyaWJ1dGUoInNyYyIsIGNvdmVyKTsKKyAgICB9CisgIH0pOwor
+          CiAgIGZvciAoY29uc3Qgcm91dGUgb2YgUk9VVEVTKSB7CiAgICAgdGVzdChgJHtyb3V0ZX0gc2hv
+          d3MgYW4gaDEgYW5kIGRvZXMgbm90IGNyYXNoYCwgYXN5bmMgKHsgcGFnZSB9KSA9PiB7CiAgICAg
+          ICBjb25zdCBlcnJvcnM6IHN0cmluZ1tdID0gW107CmRpZmYgLS1naXQgYS9zcmMvY29tcG9uZW50
+          cy9IdWJTcG90bGlnaHQudHN4IGIvc3JjL2NvbXBvbmVudHMvSHViU3BvdGxpZ2h0LnRzeAppbmRl
+          eCA4MmYxNGYzNzAuLjQwZGE3YTU5MCAxMDA2NDQKLS0tIGEvc3JjL2NvbXBvbmVudHMvSHViU3Bv
+          dGxpZ2h0LnRzeAorKysgYi9zcmMvY29tcG9uZW50cy9IdWJTcG90bGlnaHQudHN4CkBAIC01LDcg
+          KzUsNyBAQCBpbXBvcnQgewogfSBmcm9tICJsdWNpZGUtcmVhY3QiOwogaW1wb3J0IHNwb3RsaWdo
+          dCBmcm9tICJAL2RhdGEvaHViLXNwb3RsaWdodC5qc29uIjsKIAotdHlwZSBTcG90ID0geyBoZWFk
+          aW5nOiBzdHJpbmc7IGxpbmtzOiB7IGhyZWY6IHN0cmluZzsgdGl0bGU6IHN0cmluZyB9W10gfTsK
+          K3R5cGUgU3BvdCA9IHsgaGVhZGluZzogc3RyaW5nOyBsaW5rczogeyBocmVmOiBzdHJpbmc7IHRp
+          dGxlOiBzdHJpbmc7IGltYWdlPzogc3RyaW5nIH1bXSB9OwogY29uc3QgREFUQSA9IHNwb3RsaWdo
+          dCBhcyBSZWNvcmQ8c3RyaW5nLCBTcG90PjsKIGNvbnN0IEdVSURFX0lDT05TID0gWwogICBBY3Rp
+          dml0eSwgU2hpZWxkQWxlcnQsIFN0ZXRob3Njb3BlLCBSb3V0ZSwgVXNlcnMsIFRlc3RUdWJlMiwK
+          QEAgLTI1LDEzICsyNSwxNyBAQCBjb25zdCBIdWJTcG90bGlnaHQgPSAoKSA9PiB7CiAgICAgICAg
+          IDxoMiBpZD0iaHViLXNwb3RsaWdodC1oZWFkaW5nIiBjbGFzc05hbWU9Im1iLTYgdGV4dC0yeGwg
+          Zm9udC1zZW1pYm9sZCB0cmFja2luZy10aWdodCBzbTp0ZXh0LTN4bCI+e3Nwb3QuaGVhZGluZ308
+          L2gyPgogICAgICAgICA8dWwgY2xhc3NOYW1lPSJncmlkIGdhcC00IHNtOmdyaWQtY29scy0yIGxn
+          OmdyaWQtY29scy0zIj4KICAgICAgICAgICB7c3BvdC5saW5rcy5tYXAoKGxpbmssIGluZGV4KSA9
+          PiB7Ci0gICAgICAgICAgICBjb25zdCBJY29uID0gR1VJREVfSUNPTlNbaW5kZXhdIHx8IEFjdGl2
+          aXR5OworICAgICAgICAgICAgY29uc3QgdW5pbGx1c3RyYXRlZEluZGV4ID0gc3BvdC5saW5rcy5z
+          bGljZSgwLCBpbmRleCkuZmlsdGVyKChpdGVtKSA9PiAhaXRlbS5pbWFnZSkubGVuZ3RoOworICAg
+          ICAgICAgICAgY29uc3QgSWNvbiA9IEdVSURFX0lDT05TW3VuaWxsdXN0cmF0ZWRJbmRleF0gfHwg
+          QWN0aXZpdHk7CiAgICAgICAgICAgICByZXR1cm4gKAogICAgICAgICAgICAgICA8bGkga2V5PXts
+          aW5rLmhyZWZ9IGNsYXNzTmFtZT0iaC1mdWxsIj4KICAgICAgICAgICAgICAgICA8TGluawogICAg
+          ICAgICAgICAgICAgICAgdG89e2xpbmsuaHJlZn0KICAgICAgICAgICAgICAgICAgIGNsYXNzTmFt
+          ZT0iZ3JvdXAgcmVsYXRpdmUgZmxleCBoLWZ1bGwgZmxleC1jb2wgb3ZlcmZsb3ctaGlkZGVuIHJv
+          dW5kZWQtMnhsIGJvcmRlciBib3JkZXItYm9yZGVyIGJnLWNhcmQgcC01IHRleHQtY2FyZC1mb3Jl
+          Z3JvdW5kIHNoYWRvdy1zbSB0cmFuc2l0aW9uLXNoYWRvdyBob3ZlcjpzaGFkb3ctbWQgZm9jdXMt
+          dmlzaWJsZTpvdXRsaW5lIGZvY3VzLXZpc2libGU6b3V0bGluZS0yIGZvY3VzLXZpc2libGU6b3V0
+          bGluZS1vZmZzZXQtNCBmb2N1cy12aXNpYmxlOm91dGxpbmUtcHJpbWFyeSBzbTpwLTYiCiAgICAg
+          ICAgICAgICAgICAgPgorICAgICAgICAgICAgICAgICAge2xpbmsuaW1hZ2UgPyAoCisgICAgICAg
+          ICAgICAgICAgICAgIDxpbWcgc3JjPXtsaW5rLmltYWdlfSBhbHQ9IiIgbG9hZGluZz0ibGF6eSIg
+          ZGVjb2Rpbmc9ImFzeW5jIiBjbGFzc05hbWU9Im1iLTUgYXNwZWN0LXZpZGVvIHctZnVsbCByb3Vu
+          ZGVkLXhsIG9iamVjdC1jb3ZlciIgLz4KKyAgICAgICAgICAgICAgICAgICkgOiAoCiAgICAgICAg
+          ICAgICAgICAgICA8ZGl2IGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzc05hbWU9InJlbGF0aXZlIG1i
+          LTUgZmxleCBoLTI0IGl0ZW1zLWNlbnRlciBvdmVyZmxvdy1oaWRkZW4gcm91bmRlZC14bCBiZy1w
+          cmltYXJ5LzUgcHgtNSBkYXJrOmJnLXByaW1hcnkvMTAiPgogICAgICAgICAgICAgICAgICAgICA8
+          c3BhbiBjbGFzc05hbWU9ImFic29sdXRlIC1yaWdodC0zIC10b3AtOCBoLTM2IHctMzYgcm91bmRl
+          ZC1mdWxsIGJvcmRlciBib3JkZXItcHJpbWFyeS8xMCIgLz4KICAgICAgICAgICAgICAgICAgICAg
+          PHNwYW4gY2xhc3NOYW1lPSJhYnNvbHV0ZSByaWdodC02IHRvcC0zIGgtMjAgdy0yMCByb3VuZGVk
+          LWZ1bGwgYm9yZGVyIGJvcmRlci1wcmltYXJ5LzEwIiAvPgpAQCAtMzksNiArNDMsNyBAQCBjb25z
+          dCBIdWJTcG90bGlnaHQgPSAoKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgICAgPEljb24gY2xh
+          c3NOYW1lPSJoLTggdy04IHRleHQtcHJpbWFyeSIgc3Ryb2tlV2lkdGg9ezEuNn0gLz4KICAgICAg
+          ICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICAgPC9kaXY+CisgICAgICAg
+          ICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJtYi01IGJs
+          b2NrIHRleHQtYmFzZSBmb250LXNlbWlib2xkIGxlYWRpbmctcmVsYXhlZCB0ZXh0LWZvcmVncm91
+          bmQgc206dGV4dC1sZyI+e2xpbmsudGl0bGV9PC9zcGFuPgogICAgICAgICAgICAgICAgICAgPHNw
+          YW4gY2xhc3NOYW1lPSJtdC1hdXRvIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yIHRleHQtc20gZm9u
+          dC1tZWRpdW0gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAgICAgICAgICAgUmVh
+          ZCBndWlkZSA8QXJyb3dSaWdodCBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3NOYW1lPSJoLTQgdy00
+          IHRleHQtcHJpbWFyeSIgLz4KZGlmZiAtLWdpdCBhL3NyYy9kYXRhL2h1Yi1zcG90bGlnaHQuanNv
+          biBiL3NyYy9kYXRhL2h1Yi1zcG90bGlnaHQuanNvbgppbmRleCAyZjQwNjg2NTYuLmIzMWU0ZDU3
+          MiAxMDA2NDQKLS0tIGEvc3JjL2RhdGEvaHViLXNwb3RsaWdodC5qc29uCisrKyBiL3NyYy9kYXRh
+          L2h1Yi1zcG90bGlnaHQuanNvbgpAQCAtMTEwMSw2ICsxMTAxLDE2IEBACiAgIi9ibG9nIjogewog
+          ICAiaGVhZGluZyI6ICJQb3B1bGFyIHByYWN0aWNhbCBndWlkZXMiLAogICAibGlua3MiOiBbCisg
+          ICB7CisgICAgImhyZWYiOiAiL2Jsb2cvbHdhLWFyY2hpdmUtZ291dC1jYXVzZXMtc3ltcHRvbXMt
+          YW5kLXRyZWF0bWVudCIsCisgICAgInRpdGxlIjogIkdvdXQgYW5kIExpdmluZyBXaXRoIEFydGhy
+          aXRpczogU3ltcHRvbXMsIFRyZWF0bWVudCBhbmQgU2VsZi1NYW5hZ2VtZW50IiwKKyAgICAiaW1h
+          Z2UiOiAiL29wZW52ZXJzZS9nb3V0LWZsYXJlLWJpZy10b2UtaWxsdXN0cmF0aW9uLnBuZyIKKyAg
+          IH0sCisgICB7CisgICAgImhyZWYiOiAiL3N1cHBsZW1lbnRzL2dsdWNvc2FtaW5lIiwKKyAgICAi
+          dGl0bGUiOiAiV2hhdCBJcyBHbHVjb3NhbWluZT8gRG9lcyBJdCBSZWFsbHkgV29yayBmb3IgSm9p
+          bnQgUGFpbj8iLAorICAgICJpbWFnZSI6ICIvaW1hZ2VzL2dsdWNvc2FtaW5lLWNhcHN1bGUta25l
+          ZS1qb2ludC1pbGx1c3RyYXRpb24ucG5nIgorICAgfSwKICAgIHsKICAgICAiaHJlZiI6ICIvYmxv
+          Zy9hcnRocml0aXMtc3ltcHRvbXMtd2hhdC10by1kby1uZXh0IiwKICAgICAidGl0bGUiOiAiQXJ0
+          aHJpdGlzIFN5bXB0b21zOiBXaGF0IENvdWxkIEl0IEJlIGFuZCBXaGF0IHRvIERvIE5leHTigKYi
+          Cg==
+          PATCH
+          git apply --check /tmp/stage-text.patch
+          git apply /tmp/stage-text.patch
+
+          git diff --check
+      - name: Commit and push release branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c ui/blog-illustrated-guides-dec10
+          git add -- e2e/blog-smoke.spec.ts src/components/HubSpotlight.tsx src/data/hub-spotlight.json
+          git commit -m 'Feature the illustrated gout and glucosamine guides in Blogs'
+          git push origin HEAD:refs/heads/ui/blog-illustrated-guides-dec10
