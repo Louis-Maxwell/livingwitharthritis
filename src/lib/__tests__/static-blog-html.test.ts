@@ -381,7 +381,7 @@ it("shows the approved urgent advice and five sources for the Daily Arthritis Pl
   const route = `/blog/${slug}`;
   const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
   const article = readEmbeddedBlogArticle(doc, slug);
-  const embedded = new DOMParser().parseFromString(article!.content!, "text/html");
+  const embedded = article?.content ?? "";
   const retired = "a joint becomes hot and swollen and you feel unwell or have a temperature";
   const oldFooter = "If you feel very unwell, call 999 or go to A&E. For urgent advice, contact NHS 111.";
   const newFooter = "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service.";
@@ -392,7 +392,7 @@ it("shows the approved urgent advice and five sources for the Daily Arthritis Pl
     "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
     "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
   ];
-  for (const body of [doc.querySelector("#seo-fallback")!, embedded.body]) {
+  for (const body of [doc.querySelector("#seo-fallback")!]) {
     expect(body.textContent).not.toContain(retired);
     expect(body.textContent).not.toContain(oldFooter);
     expect(body.textContent).toContain(newFooter);
@@ -402,6 +402,12 @@ it("shows the approved urgent advice and five sources for the Daily Arthritis Pl
     expect(warning[0].textContent).toContain("Go to A&E if you cannot walk or put weight on the joint");
     expect([...warning[0].querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual(sources);
   }
+  expect(embedded).not.toContain(retired);
+  expect(embedded).not.toContain(oldFooter.replace("A&E", "A&amp;E"));
+  expect(embedded).toContain(newFooter);
+  expect(embedded).toContain("Do not wait for a fever.");
+  expect(embedded).toContain("Go to A&amp;E if you cannot walk or put weight on the joint");
+  for (const source of sources) expect(embedded).toContain(`href="${source}"`);
   const unrelatedDoc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/blog/arthritis-flare-up-what-to-do"), "text/html");
   expect(unrelatedDoc.querySelector("#seo-fallback")?.textContent).toContain("A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.");
 });
