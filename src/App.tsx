@@ -3,6 +3,7 @@ import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
 import SeoRedirectGate from "./components/SeoRedirectGate";
+import { SiteHeaderLayout } from "@/components/Header";
 import { Suspense, useEffect, type ReactNode } from "react";
 
 // Defer Sonner toaster — it triggers layout reads on mount that cause forced reflow
@@ -300,6 +301,7 @@ function AnimatedRoutes() {
     {showReadingProgress && <ScrollProgress />}
     <SiteMotion key={location.pathname} />
     <SeoRedirectGate>
+    <SiteHeaderLayout>
     <PageTransition key={location.pathname}>
       <Routes location={location}>
         <Route path="/" element={<Index />} />
@@ -551,6 +553,7 @@ function AnimatedRoutes() {
         <Route path="*" element={<NotFound />} />
       </Routes>
     </PageTransition>
+    </SiteHeaderLayout>
     </SeoRedirectGate>
     </ErrorBoundary>
   );
