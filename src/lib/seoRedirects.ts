@@ -112,6 +112,28 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/podcasts": "/community",
   "/exercise-hub": "/exercises",
   "/conditions": "/conditions/arthritis",
+  // Flagship consolidation (Dec 2026, confirmed by Louis): "arthritis" /
+  // "what is arthritis" has one flagship — /conditions/arthritis. The
+  // blog and library duplicates retire here. Their source files stay
+  // published in data, as with /blog/knee-arthritis-exercises-uk, so the
+  // redirect tables and catalog stay consistent; the gate, sitemap and
+  // listings all treat these as retired.
+  "/library/arthritis": "/conditions/arthritis",
+  "/blog/what-is-arthritis": "/conditions/arthritis",
+  "/blog/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // The statistics archive post was merged into "what is arthritis" in
+  // Oct 2026; that guide is now the flagship, so the statistics slug
+  // hops directly there (single hop).
+  "/blog/lwa-archive-arthritis-statistics-in-the-uk": "/conditions/arthritis",
+  // Bare slugs, as with "/knee-arthritis-exercises-uk" above: the shared
+  // map lists /{slug} -> /blog/{slug} for every published slug, and the
+  // resolver collapses that hop to the flagship — so the bare slug must
+  // be an exact entry too, or the map/resolver lockstep test fails.
+  "/what-is-arthritis": "/conditions/arthritis",
+  "/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // /arthritis is already a client-side Navigate in App.tsx; listed here
+  // so the shared map (and public/_redirects) is the single registry.
+  "/arthritis": "/conditions/arthritis",
   "/about-us": "/about",
   "/trust-credibility": "/trust",
   "/medical-disclaimer": "/disclaimer",

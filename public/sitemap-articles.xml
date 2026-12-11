@@ -955,11 +955,6 @@
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/commons-yoga-for-arthritis-45851b.webp</image:loc>
     </image:image></url>
-  <url><loc>https://livingwitharthritis.org.uk/blog/what-is-arthritis</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-what-is-arthritis.webp</image:loc>
-    </image:image></url>
   <url><loc>https://livingwitharthritis.org.uk/blog/arthritis-hows-life-living-with-arthritis</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
@@ -1024,11 +1019,6 @@
     <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-managing-arthritis-flare-ups-at-home.webp</image:loc>
-    </image:image></url>
-  <url><loc>https://livingwitharthritis.org.uk/blog/lwa-archive-what-is-arthritis</loc>
-    <lastmod>2026-10-23</lastmod>
-    <image:image>
-      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-lwa-archive-what-is-arthritis.webp</image:loc>
     </image:image></url>
   <url><loc>https://livingwitharthritis.org.uk/blog/sleep-quality-arthritis-pain</loc>
     <lastmod>2026-10-08</lastmod>
@@ -1491,9 +1481,9 @@
       <image:loc>https://livingwitharthritis.org.uk/openverse/arthritis-pain-wrapped-heat-pack.webp</image:loc>
     </image:image></url>
   <url><loc>https://livingwitharthritis.org.uk/blog/lwa-archive-gout-causes-symptoms-and-treatment</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
-      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-lwa-archive-gout-causes-symptoms-and-treatment.webp</image:loc>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/gout-flare-big-toe-illustration.png</image:loc>
     </image:image></url>
   <url><loc>https://livingwitharthritis.org.uk/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment</loc>
     <lastmod>2026-10-23</lastmod>

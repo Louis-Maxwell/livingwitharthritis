@@ -1217,7 +1217,7 @@
 /inclusive-arthritis-frailty-support-plan-uk /blog/inclusive-arthritis-frailty-support-plan-uk 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
-/lwa-archive-what-is-arthritis /blog/lwa-archive-what-is-arthritis 301
+/lwa-archive-what-is-arthritis /conditions/arthritis 301
 /lwa-archive-early-signs-of-arthritis /blog/lwa-archive-early-signs-of-arthritis 301
 /lwa-archive-symptoms-of-arthritis-explained /blog/lwa-archive-symptoms-of-arthritis-explained 301
 /lwa-archive-types-of-arthritis /blog/lwa-archive-types-of-arthritis 301
@@ -1446,7 +1446,7 @@
 /blog/lwa-archive-morning-stiffness /blog/morning-routine-multi-joint-arthritis 301
 /blog/lwa-archive-spine-exercises-for-arthritis /blog/back-arthritis-exercises-uk 301
 /blog/lwa-archive-home-exercise-programme-for-arthritis /blog/arthritis-exercises-uk-clinical 301
-/blog/lwa-archive-arthritis-statistics-in-the-uk /blog/lwa-archive-what-is-arthritis 301
+/blog/lwa-archive-arthritis-statistics-in-the-uk /conditions/arthritis 301
 /blog/lwa-archive-living-well-with-arthritis /blog/lwa-archive-daily-living-tips-for-arthritis 301
 /blog/lwa-archive-joint-swelling /blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help 301
 /blog/lwa-archive-arthritis-treatment-options /blog/arthritis-treatment-hub 301
@@ -1456,7 +1456,7 @@
 /arthritis-exercise-programme /blog/arthritis-exercise-programme 301
 /arthritis-health-guides /blog/arthritis-health-guides 301
 /gentle-exercises-for-arthritis /blog/gentle-exercises-for-arthritis 301
-/what-is-arthritis /blog/what-is-arthritis 301
+/what-is-arthritis /conditions/arthritis 301
 
 # --- Flare-up consolidation (31 Oct 2026): canonical is /arthritis-flare-ups ---
 /blog/arthritis-flare-management /arthritis-flare-ups 301
@@ -2162,4 +2162,7 @@
 /what-to-read-if-nobody-understands-your-arthritis /blog/what-to-read-if-nobody-understands-your-arthritis 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/library/arthritis /conditions/arthritis 301
+/blog/what-is-arthritis /conditions/arthritis 301
+/blog/lwa-archive-what-is-arthritis /conditions/arthritis 301
 /can-you-claim-pip-for-osteoarthritis /blog/can-you-claim-pip-for-osteoarthritis 301

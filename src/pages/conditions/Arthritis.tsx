@@ -14,7 +14,7 @@ const links = [
 ];
 export default function Arthritis() {
   useEffect(() => {
-    const clearArticle = injectJsonLd('arthritis-article', { '@context': 'https://schema.org', '@type': 'MedicalWebPage', headline: copy.title, description: copy.description, dateModified: '2026-11-26', mainEntityOfPage: 'https://livingwitharthritis.org.uk/conditions/arthritis', publisher: { '@type': 'Organization', name: 'Living With Arthritis' } });
+    const clearArticle = injectJsonLd('arthritis-article', { '@context': 'https://schema.org', '@type': 'MedicalWebPage', headline: copy.title, description: copy.description, dateModified: '2026-12-09', mainEntityOfPage: 'https://livingwitharthritis.org.uk/conditions/arthritis', publisher: { '@type': 'Organization', name: 'Living With Arthritis' } });
     const clearFaq = injectJsonLd('arthritis-faq', { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: copy.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     return () => { clearArticle(); clearFaq(); };
   }, []);

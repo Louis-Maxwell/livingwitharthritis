@@ -126,54 +126,6 @@ Clinical review: check the status displayed on the source page.
 Q: How does Living With Arthritis support its public claims?
 A: Public content counts reflect published guides, not people supported or clinical outcomes. Pages show whether clinical review is complete or pending. Review claims should have a named reviewer and a recorded date. Patient stories must come from real consenting contributors. Survey reports explain recruitment, dates, per-question response counts and limitations. Partnerships and endorsements are described only when agreed. An editorial update is not a clinical review.
 
-## Arthritis: types, symptoms, treatment and living well | Living With Arthritis
-URL: https://livingwitharthritis.org.uk/arthritis
-Last updated: 2026-11-29
-Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
-Q: Arthritis: types, symptoms, treatment and living well
-A: A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.
-Q: What is the difference between osteoarthritis and rheumatoid arthritis?
-A: Osteoarthritis is the most common type in the UK. It develops when the cartilage that cushions a joint breaks down, often in the knees, hips and small joints of the hands, and usually starts from the late 40s. Rheumatoid arthritis is an autoimmune condition, where the immune system attacks the lining of the joints. It usually affects the hands, feet and wrists and often causes longer morning stiffness. They are treated differently, so a proper diagnosis matters.
-Q: Is there a cure for arthritis?
-A: There is currently no cure for arthritis. There are treatments that help manage symptoms, and for some types, such as rheumatoid arthritis, early treatment can mean long periods between flares. Osteoarthritis does not necessarily get worse over time. Your team can explain what to expect for your type.
-Q: What are the early signs of arthritis?
-A: The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage.
-Q: What is the best treatment for arthritis?
-A: It depends on the type and on you. For osteoarthritis, NICE names therapeutic exercise and weight management where appropriate, with information and support, as the core treatments, with medicines used alongside. For rheumatoid arthritis, medicines called DMARDs are the main treatment, with physiotherapy and occupational therapy. Gout is treated with medicines for flares and long-term urate-lowering medicine. Your GP or specialist will advise.
-Q: Should I exercise when my joints hurt?
-A: Usually yes, in a way that suits you. NICE says regular exercise is beneficial for osteoarthritis even though pain may increase at first. Start gently, build up gradually, and reduce the amount rather than stopping if you flare. If pain is severe or much worse the next day, do less and ask a physiotherapist or GP for advice.
-Q: Can diet help arthritis?
-A: No specific diet cures arthritis, and for rheumatoid arthritis and gout there is no strong evidence that particular foods help. A healthy, balanced diet and a healthy weight are advised, and for osteoarthritis losing weight can reduce pain. People with rheumatoid arthritis can be encouraged to follow a Mediterranean-style diet. For gout, alcohol and excess weight can worsen flares.
-Q: Is it safe to use a hot or cold pack?
-A: The NHS says hot or cold packs can relieve osteoarthritis pain in some people, and NICE advises ice packs may help gout pain alongside medicine. Wrap packs in a cloth, keep sessions short, check your skin, and do not use heat on a joint that is hot, red and swollen. Get advice if you feel unwell or have a fever.
-Q: Can I get benefits for arthritis?
-A: You may be able to claim Personal Independence Payment if you are of working age and have difficulty with daily tasks or getting around, or Attendance Allowance if you are State Pension age or older and need help with personal care. In Scotland, Adult Disability Payment and Pension Age Disability Payment apply instead. Entitlement depends on how your condition affects you, not on the diagnosis.
-Reference: NHS: arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS: rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
-Reference: NHS: ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
-Reference: NHS: rheumatoid arthritis causes — https://www.nhs.uk/conditions/rheumatoid-arthritis/causes/
-Reference: NICE NG226: osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: NICE NG100: rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
-Reference: NICE NG65: spondyloarthritis — https://www.nice.org.uk/guidance/ng65/chapter/Recommendations
-Reference: NHS: rheumatoid arthritis diagnosis — https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/
-Reference: NHS: rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NICE NG219: gout — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
-Reference: NHS: osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS: physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/
-Reference: NHS: eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
-Reference: NICE NG193: chronic pain — https://www.nice.org.uk/guidance/ng193/chapter/Recommendations
-Reference: NHS: depression in adults — https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/
-Reference: GOV.UK: Access to Work — https://www.gov.uk/access-to-work
-Reference: GOV.UK: Personal Independence Payment (PIP) — https://www.gov.uk/pip
-Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
-Reference: NHS: osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
-Reference: NHS: fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
-
 ## Managing Arthritis Flare-Ups: What to Do (UK Guide)
 URL: https://livingwitharthritis.org.uk/arthritis-flare-ups
 Last updated: 2026-11-10
@@ -429,14 +381,15 @@ Reference: NICE guidance — https://www.nice.org.uk/guidance
 URL: https://livingwitharthritis.org.uk/conditions/hand-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
+Review note: Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision.
 Q: What is hand arthritis?
-A: Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.
+A: Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered. A thumb-base splint is not routine; NICE limits splints to joints that are unstable or abnormally loaded, where exercise is ineffective or unsuitable without one and a splint is likely to improve movement and function. Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.
 Q: What are the first signs of hand arthritis?
 A: Early signs include stiffness in the fingers in the morning, a dull ache at the base of the thumb when opening jars or turning keys, and small bony lumps on the end finger joints (Heberden's nodes).
 Q: What is the best exercise for arthritic hands?
 A: A daily 5-minute routine of fist-to-fan, finger-to-thumb touches, and gentle putty squeezes maintains range of motion and grip strength without overloading inflamed joints.
 Q: Do hand splints actually help?
-A: Yes — for thumb base (CMC) arthritis, a custom or off-the-shelf neoprene splint reduces pain during pinching tasks and is recommended by NICE as part of first-line care.
+A: A thumb splint can help some people during pinching or gripping tasks. NICE does not recommend splints routinely; they are considered only when the joint is unstable or abnormally loaded, exercise is ineffective or unsuitable without one, and the splint is likely to improve movement and function.
 Q: Are the bony lumps on my fingers permanent?
 A: Heberden's and Bouchard's nodes are bone changes and don't shrink, but the pain associated with their formation usually settles within 1–2 years. The remaining stiffness can be managed with exercise.
 Q: When is hand surgery needed?
@@ -2569,7 +2522,7 @@ A: Side effects can include stomach upset, heartburn, nausea or headache. Ask a 
 Q: Glucosamine vs chondroitin — which is better?
 A: Evidence for both products, alone or together, is inconsistent. Neither should replace exercise, weight management where appropriate, or treatment recommended by your healthcare professional.
 
-## MSM Supplement for Joint Pain: UK Guide & Evidence | Living With Arthritis
+## MSM: Joint Pain, Evidence & Safety | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/supplements/msm
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -2586,7 +2539,7 @@ A: MSM is one of the better-tolerated joint supplements. Mild bloating, diarrhoe
 Q: MSM vs glucosamine — which is better?
 A: They work differently. Glucosamine supports cartilage structure; MSM appears to reduce inflammation and oxidative stress in the joint. The combination is more studied than MSM alone and tends to be the formulation most UK brands sell.
 
-## Is Turmeric Good for Arthritis? UK Curcumin Guide | Living With Arthritis
+## Turmeric and Curcumin for Arthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/supplements/turmeric
 Last updated: 2026-09-20
 Clinical review: check the status displayed on the source page.
@@ -7854,19 +7807,20 @@ Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments
 Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
-## Gout: Causes, Symptoms and Treatment
+## Gout and Living With Arthritis: Symptoms, Treatment and Self-Management
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-gout-causes-symptoms-and-treatment
-Last updated: 2026-10-23
+Last updated: 2026-12-10
 Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member)
-Last clinically reviewed: 2026-10-23
-Q: Gout: Causes, Symptoms and Treatment
-A: Gout is a type of arthritis caused by a build-up of uric acid in the blood, which forms crystals in joints. It causes sudden attacks of severe pain, swelling and redness, often in the big toe. Attacks are treated with anti-inflammatory medicines. If you have repeated attacks, long-term medicine to lower uric acid, such as allopurinol, can prevent them and protect your joints.
+Review note: Editorial source check completed on 10 December 2026. Independent clinical review has not been done.
+Clinical review: no named reviewer recorded.
+Q: Gout and Living With Arthritis: Symptoms, Treatment and Self-Management
+A: Gout is a type of inflammatory arthritis caused by urate crystals in and around a joint. A flare can cause sudden, severe pain, swelling and heat, often at the base of the big toe. Treatment for a flare eases inflammation. Long-term urate-lowering treatment can prevent future flares and help protect your joints. [1, 2]
+Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+Reference: NICE NG219: Rationale and impact — https://www.nice.org.uk/guidance/ng219/chapter/Rationale-and-impact
+Reference: NHS: About allopurinol — https://www.nhs.uk/medicines/allopurinol/about-allopurinol/
+Reference: NHS: Side effects of allopurinol — https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/
 
 ## Arthritis in the Hands: Symptoms, Exercises and Daily Tips
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis
@@ -8213,7 +8167,7 @@ Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## What Is Arthritis?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-what-is-arthritis
+URL: https://livingwitharthritis.org.uk/conditions/arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member)
@@ -11778,7 +11732,7 @@ Reference: Living Made Easy – Adapting your home: the bathroom — https://liv
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## What Is Arthritis? Symptoms, Types and Next Steps
-URL: https://livingwitharthritis.org.uk/blog/what-is-arthritis
+URL: https://livingwitharthritis.org.uk/conditions/arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell
 Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS arthritis guidance and NICE referral recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.

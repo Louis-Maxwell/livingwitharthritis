@@ -26,7 +26,9 @@ describe("crawler passage semantics", () => {
   });
   it("uses full library answers and preserves approved clinical wording without length-driven truncation", () => {
     const generated = buildLibraryHeadData();
-    expect(Object.keys(generated)).toHaveLength(54);
+    // 53, not 54: /library/arthritis is a redirect source since the Dec 2026
+    // flagship consolidation, and buildLibraryHeadData skips redirect sources.
+    expect(Object.keys(generated)).toHaveLength(53);
     for (const [route, data] of Object.entries(generated)) {
       const answer = LIBRARY_ANSWER_CAPSULES[route.split("/").pop()!];
       expect(answer, route).toBeTruthy();
