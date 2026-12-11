@@ -9,14 +9,11 @@ import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
-import AeoEnhancement from "@/components/seo/AeoEnhancement";
-import TopicClusterNav from "@/components/seo/TopicClusterNav";
+import SocialShareButtons from "@/components/SocialShareButtons";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import GeoPageActions from "@/components/geo/GeoPageActions";
-import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
-import KeyFactsTable, { QuestionHeadings } from "@/components/seo/KeyFactsTable";
 
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { FIN_DIR_HTML } from "@/data/benefitsGuides/financialHelpDirectoryContent";
@@ -28,7 +25,6 @@ import {
   PIP_GUIDE_HTML,
   PIP_GUIDE_META_TITLE,
   PIP_GUIDE_ANSWER,
-  PIP_GUIDE_QUICK_ANSWER,
   PIP_GUIDE_TITLE,
   PIP_HOWTO_STEPS,
 } from "@/data/benefitsGuides/pipGuideContent";
@@ -58,7 +54,7 @@ const RELATED_GUIDES_HTML = `<h2 id="benefits-and-work-guides">More benefits and
 </ul>`;
 
 const CONTENT = `${PIP_GUIDE_HTML}
-<h2 id="financial-help-directory">Financial help directory: other support to check</h2>
+<span id="what-pip-unlocks"></span><h2 id="financial-help-directory">Financial help directory: other support to check</h2>
 <p>PIP is only one part of the picture. The directory below lists other UK benefits, grants and discounts that people with arthritis may be able to get.</p>
 ${DIRECTORY_HTML}
 ${RELATED_GUIDES_HTML}`;
@@ -142,50 +138,18 @@ export default function BenefitsPIPGuide() {
       <PageBreadcrumb segments={[{ label: "Guides", href: "/guides" }, { label: "PIP and benefits" }]} />
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
-          title="How to claim PIP for arthritis: complete UK guide"
-          subtitle="The phone call, the PIP2 form, the assessment, the decision and how to challenge it, with information about rates and how the points work. Check the linked GOV.UK sources for current rules and amounts."
+          title={PIP_GUIDE_TITLE}
           badge="Pillar Guide"
         />
-        <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
-          <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment if arthritis limits daily living or moving around and you meet the age and residence rules. The diagnosis alone does not decide the award. In Scotland, new claims are for Adult Disability Payment.</p>
-          <KeyFactsTable
-            caption="PIP at a glance (2026/27 rates)"
-            rows={[
-              { fact: "What it looks at", detail: "How your condition affects daily living and mobility. A diagnosis of arthritis is not enough on its own." },
-              { fact: "Points", detail: "Each part is scored separately. 8 to 11 points is the standard rate. 12 or more is the enhanced rate." },
-              { fact: "Daily living, weekly", detail: "Standard £76.70. Enhanced £114.60. These are the 2026/27 rates published on GOV.UK." },
-              { fact: "Mobility, weekly", detail: "Standard £30.30. Enhanced £80.00. PIP is usually paid every four weeks." },
-              { fact: "Income and work", detail: "PIP is not means-tested. You can get it whether or not you are working. It is tax free." },
-              { fact: "Scotland", detail: "New claims in Scotland are for Adult Disability Payment, not PIP." },
-            ]}
-            sources={[
-              { href: "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027", label: "GOV.UK: benefit rates 2026 to 2027" },
-              { href: "https://www.gov.uk/pip/how-much-youll-get", label: "GOV.UK: how much PIP you'll get" },
-            ]}
-          />
-          <ClusterCanonicalNotice path="/guides/benefits-pip" />
-          <h2 id="pip-daily-living-descriptors" className="font-display text-2xl font-bold mt-8 mb-3">PIP daily living descriptors</h2>
-          <p className="text-muted-foreground leading-relaxed mb-6">Daily living descriptors are the statements used to score the ten daily living activities. The one that applies is what you can do reliably, on more than half of days.</p>
-          <QuestionHeadings items={ALL_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
-          <p className="text-sm text-muted-foreground mb-6">Clinical review date not recorded.</p>
-          <section id="pip-start-here" aria-labelledby="pip-start-here-heading" className="my-8 rounded-2xl border border-border/40 bg-card p-5 sm:p-6">
-            <h2 id="pip-start-here-heading" className="font-display font-bold text-xl mt-0 mb-3">Start here: where are you with PIP?</h2>
-            <ul className="space-y-2 text-sm text-muted-foreground m-0 pl-5 list-disc">
-              <li><strong>Thinking about claiming:</strong> check <a href="#eligibility" className="text-primary underline">who can claim</a> and <a href="#points" className="text-primary underline">how the points work</a>, then start a week of notes in the <Link to="/resources/pip-evidence-diary" className="text-primary underline">PIP evidence diary</Link>. In Scotland, new claims are for Adult Disability Payment instead (see <a href="#nations" className="text-primary underline">the nations section</a>).</li>
-              <li><strong>Ready to claim:</strong> follow the <a href="#claim" className="text-primary underline">step-by-step claim</a> and the <a href="#form" className="text-primary underline">form tips</a>.</li>
-              <li><strong>Assessment coming up:</strong> read <a href="#assessment" className="text-primary underline">what happens at the assessment</a>, our step-by-step guide to <Link to="/guides/pip-assessment-arthritis" className="text-primary underline">how the PIP assessment works for arthritis</Link>, and take your diary with you.</li>
-              <li><strong>Turned down or awarded less than you expected:</strong> see <a href="#challenge" className="text-primary underline">how to challenge the decision</a>. Time limits apply, so act soon.</li>
-              <li><strong>Over State Pension age:</strong> new PIP claims usually need you to be under State Pension age. Read our <Link to="/blog/attendance-allowance-arthritis-frailty-uk" className="text-primary underline">Attendance Allowance guide</Link> instead.</li>
-              <li><strong>Caring for someone with arthritis:</strong> see <Link to="/blog/carers-allowance-help-if-you-care-for-someone" className="text-primary underline">Carer's Allowance</Link> and get <a href="#free-help" className="text-primary underline">free, independent help</a> with the claim.</li>
-              <li><strong>Not sure where to get help:</strong> compare the main sources of free PIP guidance — Citizens Advice, Arthritis UK, Turn2us, Disability Rights UK and us — in <Link to="/guides/pip-resources-compared" className="text-primary underline">PIP help compared</Link>.</li>
-            </ul>
-            <p className="text-xs text-muted-foreground mt-4 mb-0">This guide is general information, not benefits advice. A free adviser, such as Citizens Advice, can look at your own situation.</p>
-          </section>
-          <TopicClusterNav path="/guides/benefits-pip" />
-          <p className="speakable-intro text-muted-foreground text-base leading-relaxed mb-8">
-            <strong>How the points work:</strong> {PIP_GUIDE_QUICK_ANSWER}
-          </p>
+        <div className="container mx-auto px-5 md:px-10 max-w-3xl pt-7 pb-12 md:pt-10">
+          <p className="speakable-intro answer-first mb-4 text-base leading-relaxed"><strong>Quick answer.</strong> {PIP_GUIDE_ANSWER}</p>
+          <p><strong>Share this guide:</strong> Use Copy link or Share on WhatsApp. The link opens this public guide, not your application or evidence. <a className="text-primary underline" href="https://livingwitharthritis.org.uk/guides/benefits-pip">Copyable guide address</a>.</p>
+          <SocialShareButtons path="/guides/benefits-pip" title={PIP_GUIDE_TITLE} variant="compact" instance="header" />
+          <p id="pip-start-here" className="my-4"><span id="pip-start-here-heading" /><Link className="text-primary underline" to="/guides/pip-start">Start here: PIP and arthritis</Link></p>
+          <figure className="my-6 overflow-hidden rounded-xl">
+            <img className="h-auto w-full" src="/images/pip-guide-shoehorn.webp" width={1536} height={1024} alt="A man sitting by his front door and using a long-handled shoehorn to put on a shoe" />
+          </figure>
+          <p className="mb-6 text-sm text-muted-foreground">Clinical review date not recorded.</p>
           <div className="mb-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 sm:p-6 print:hidden">
             <p className="text-sm font-semibold text-foreground m-0 mb-2">Free tool: printable PIP evidence diary</p>
             <p className="text-sm text-muted-foreground m-0 mb-4">
@@ -202,11 +166,13 @@ export default function BenefitsPIPGuide() {
           <ArticleHtmlWithNextStep html={html} path="/guides/benefits-pip" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <GeoPageActions path="/guides/benefits-pip" title="How to claim PIP for arthritis: step-by-step guide" />
           <section id="benefits-pip-faq" className="mt-16 pt-8 border-t border-border/30">
+            <span id="free-help" />
             <h2 className="font-display font-bold text-2xl mb-6">Frequently asked questions</h2>
             <FaqAccordion
               idPrefix="benefits-pip-faq"
               items={ALL_FAQS}
               injectSchema={false}
+              renderAnswer={(item) => item.question === "Can I prepare my claim with someone else?" ? <>{item.answer.split("Citizens Advice: PIP")[0]}<a className="text-primary underline" href="https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/">Citizens Advice: PIP</a>{item.answer.split("Citizens Advice: PIP")[1]}</> : item.answer}
             />
           </section>
           <div className="mt-16 pt-8 border-t border-border/30">
