@@ -16,9 +16,9 @@ const mockArticle = {
   meta_description: "Expert tips for managing arthritis pain.",
   keywords: "arthritis, pain management",
   author: "Louis Maxwell",
-  author_credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483",
+  author_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   reviewed_by: "Maxwell",
-  reviewer_credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP Member",
+  reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP Member",
   is_published: true,
   display_order: 1,
 };

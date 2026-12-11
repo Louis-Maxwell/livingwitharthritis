@@ -24,7 +24,7 @@ export default function SarcopeniaMuscleControl() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Sarcopenia & Arthritis: How to Prevent Muscle Loss',
       description: 'Evidence-based guide to sarcopenia for adults with arthritis. Protein, strength training, supplements and home tests.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
+      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
       datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/sarcopenia-muscle-loss',
@@ -78,7 +78,7 @@ export default function SarcopeniaMuscleControl() {
         Sarcopenia is age-related loss of muscle mass and strength. Arthritis accelerates it because joint pain reduces activity and chronic inflammation breaks down muscle. Prevention combines 1.0–1.2 g/kg/day protein, twice-weekly resistance training, vitamin D, and treating pain so movement stays possible.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="what" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. What is sarcopenia and why arthritis speeds it up</h2>

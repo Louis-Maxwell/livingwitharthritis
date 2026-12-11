@@ -154,7 +154,7 @@ describe("AEO on priority pages", () => {
 
 describe("schema and crawler HTML", () => {
   it("binds the reviewer to Louis Maxwell with his HCPC number on the MedicalWebPage", () => {
-    const p = { ...post("hip-replacement-recovery-week-by-week"), editorial_review_note: undefined, reviewed_by: "Louis Maxwell", reviewer_credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483" };
+    const p = { ...post("hip-replacement-recovery-week-by-week"), editorial_review_note: undefined, reviewed_by: "Louis Maxwell", reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483" };
     const out = buildJsonLd("/blog/x", "https://livingwitharthritis.org.uk/blog/x", { title: p.title, description: "d", article: p });
     const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
     const page = graphs.find((g) => g["@type"] === "MedicalWebPage");

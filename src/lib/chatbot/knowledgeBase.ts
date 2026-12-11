@@ -146,7 +146,7 @@ We are **Living With Arthritis** — an independent UK charity (Charitable Incor
 
 - We are **not** Arthritis UK (formerly Versus Arthritis) and **not** the US Arthritis Foundation.
 - Our founder is **David Williams**.
-- Clinical review is led by **Louis Maxwell**, Operations Director and an HCPC-registered Band 8 Advanced Practice Physiotherapist (**PH128483**) and CSP member.
+- Clinical review is led by **Louis Maxwell**, Operations Director and an HCPC-registered Band 8 Advanced Physiotherapy Practitioner (**PH128483**) and CSP member.
 - Our motto: **Motion is Lotion** — gentle, regular movement is one of the best treatments for most arthritis.
 - Everything on the site is free; we do **not** diagnose or prescribe.
 

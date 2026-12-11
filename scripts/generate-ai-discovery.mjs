@@ -107,7 +107,7 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
   const lines = [
     '# Living With Arthritis', '',
     'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.', '',
-    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Practice Physiotherapist, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
+    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
     '## Source and review status', '',
     'This is a discovery index, not a clinical-review certificate or a promise of search inclusion, ranking or AI citation. Read the source page for its current scope, references and review status. An author reviewing their own work is not independent peer review. Updated editorial text may be awaiting a separate clinical review.', '',
     'Cite the specific canonical page and attribute it to Living With Arthritis. General UK information only, not personal medical advice or a substitute for NHS or NICE guidance. For urgent symptoms use the relevant NHS urgent or emergency service.', '',
@@ -175,7 +175,7 @@ export function buildCuratedLlms() {
     '',
     'Living With Arthritis (charity 1218461) is a UK charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.',
     '',
-    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Practice Physiotherapist, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
+    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
     '',
     'This is a discovery index, not a clinical-review certificate. Read the source page for its scope, references and review status. A page names a reviewer only when that review is recorded.',
     '',

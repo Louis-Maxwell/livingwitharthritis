@@ -21,7 +21,7 @@ export default function FrailtyManagementHub() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Frailty & Arthritis: A Complete Management Hub',
       description: 'Evidence-based guide to assessing frailty and supporting function in adults with arthritis. Strength, nutrition, mood, cognition and social pillars.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
+      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
       datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/frailty-management-hub',

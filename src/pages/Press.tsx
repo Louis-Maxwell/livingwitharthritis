@@ -25,7 +25,7 @@ const spokespeople = [
   },
   {
     name: "Louis Maxwell",
-    role: "Operations Director · Band 8 Advanced Practice Physiotherapist",
+    role: "Operations Director · Band 8 Advanced Physiotherapy Practitioner",
     bio: "HCPC-registered physiotherapist (PH128483) specialising in osteoarthritis, rheumatoid arthritis and joint rehabilitation. Available for expert commentary on exercise-based management of arthritis.",
   },
 ];

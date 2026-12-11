@@ -81,7 +81,7 @@ export default function ClusterGpAndLinks({ path, badge = false }: { path: strin
         <p className="mb-3"><Link to="/conditions/arthritis" className="text-primary underline">Arthritis: types, symptoms and treatment</Link>: start here for an overview of every type.</p>
         <ul className="list-disc pl-6 space-y-1">{e.related.map((l) => <li key={l.to}><Link to={l.to} className="text-primary underline">{l.label}</Link></li>)}</ul>
       </section>
-      {badge && <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="October 2026" />}
+      {badge && <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="October 2026" />}
     </div>
   );
 }

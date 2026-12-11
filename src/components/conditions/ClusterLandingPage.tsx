@@ -56,7 +56,7 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{data.h1}</h1>
       <LastReviewed date={REVIEWED} className="mb-6" />
       <AnswerBox question={data.question} reviewed={REVIEWED}>{data.answer}</AnswerBox>
-      <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="November 2026" />
+      <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="November 2026" />
 
       {data.sections.map((s) => (
         <section key={s.id} id={s.id} className="mb-10">
