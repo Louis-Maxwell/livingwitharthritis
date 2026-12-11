@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Link2 } from "lucide-react";
 import {
   Accordion,
@@ -14,6 +14,7 @@ interface FaqAccordionProps {
   idPrefix: string;
   items: FAQItem[];
   className?: string;
+  renderAnswer?: (item: FAQItem) => ReactNode;
   /**
    * Set false when the host page already emits FAQPage JSON-LD for these
    * same items elsewhere (e.g. via MedicalPageSchema's `faqs` prop) —
@@ -45,6 +46,7 @@ export default function FaqAccordion({
   idPrefix,
   items,
   className,
+  renderAnswer,
   injectSchema = true,
 }: FaqAccordionProps) {
   useEffect(() => {
@@ -92,7 +94,7 @@ export default function FaqAccordion({
               <span className="pr-2">{item.question}</span>
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground leading-relaxed">
-              {item.answer}
+              {renderAnswer ? renderAnswer(item) : item.answer}
               {/* The direct link lives in the answer, not the trigger: a link inside
                   a <button> is a nested interactive control (WCAG 4.1.2). */}
               <a
