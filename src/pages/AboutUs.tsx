@@ -181,7 +181,6 @@ const AboutUs = () => {
         <meta name="twitter:description" content="Meet Living With Arthritis, registered charity 1218461. Learn about our team, clinical review process and free guides on pain, exercise, diet and benefits." />
         <meta name="twitter:image:alt" content="Living With Arthritis logo" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href={`${CHARITY.siteUrl}/about`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "AboutPage",
@@ -242,7 +241,7 @@ const AboutUs = () => {
               <Link to="/">
                 <Button variant="ghost" size="sm" className="rounded-full text-muted-foreground hover:text-foreground -ml-2">
                   <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Home
+                  Back to Living With Arthritis home
                 </Button>
               </Link>
               <Badge className="bg-secondary/10 text-secondary border-0 text-xs font-bold px-3 py-1.5">

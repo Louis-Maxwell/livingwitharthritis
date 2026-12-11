@@ -20,7 +20,7 @@ export interface GlossaryEntry {
 export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   "etanercept": {
   "label": "Etanercept",
-  "short": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
+  "short": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis. It is given by injection.",
   "body": "Etanercept is a biological disease-modifying anti-rheumatic drug (DMARD). For rheumatoid arthritis it may be offered when other treatment has not controlled the disease adequately. It acts on the immune system to reduce inflammation and is given by injection. Like other biological treatments, it can increase the risk of infection, so specialist screening and follow-up are important. Your rheumatology team will explain whether it is suitable and what to do if you become unwell. Follow your own prescription and team advice rather than changing treatment from this definition.",
   "related": [
     "dmard",
@@ -38,7 +38,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
 },
   "adalimumab": {
   "label": "Adalimumab",
-  "short": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
+  "short": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis. It is given by injection under the skin.",
   "body": "Adalimumab is a biological disease-modifying anti-rheumatic drug (DMARD) prescribed by a specialist. It acts on the immune system to reduce inflammation in conditions including rheumatoid arthritis. It is given by injection under the skin. It can increase the risk of infection. Your specialist will arrange safety checks and explain monitoring and what to do if you become unwell. Different brands are available; follow the instructions for your prescribed product and do not change treatment from this definition.",
   "related": [
     "dmard",
@@ -61,7 +61,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
 
   "facet-joint-injection": {
     "label": "Facet joint injection",
-    "short": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
+    "short": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily. It is usually done with imaging guidance.",
     "body": "Facet joints link the bones of the spine and help guide movement. A specialist may offer an injection of local anaesthetic and steroid into these joints for selected back or neck pain. The injection may reduce pain temporarily; it is not a cure and does not help everyone. It is usually performed with imaging guidance. Discuss the possible benefits, alternatives and risks, including infection, bleeding and a temporary increase in pain, with your treating team. Follow their preparation and aftercare instructions rather than assuming advice for another injection applies.",
     "related": [
       "corticosteroid"
@@ -94,7 +94,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "pain-scale": {
     "label": "Pain scale",
-    "short": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
+    "short": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain. Also note where pain is and its effect on sleep.",
     "body": "A pain scale helps you communicate your experience to a healthcare professional. A common numerical scale runs from 0, meaning no pain, to 10, meaning the worst pain. The score records your own experience of pain. It is also useful to describe where the pain is, when it occurs and how it affects sleep, movement and daily activities. Use the same scale when tracking change. Ask your clinician how your score should guide your individual activity or treatment plan.",
     "related": [
       "flare"
@@ -130,7 +130,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "bone-density": {
     "label": "Bone density",
-    "short": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
+    "short": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones. A DEXA scan measures it at the hip and lower spine.",
     "body": "Bone density describes how dense your bones are. A DEXA scan uses low-dose X-rays to measure it, often at the hip and lower spine. The result helps assess osteoporosis and fracture risk, but it is not the whole picture: your age, previous fractures and other risk factors also matter. Low bone density can be present without symptoms until a bone breaks. A clinician interprets the scan alongside your medical history and explains whether treatment or other steps are needed. Tell the scanning team if you may be pregnant.",
     "related": [
       "bisphosphonates"
@@ -150,7 +150,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "codeine": {
     "label": "Codeine",
-    "short": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed.",
+    "short": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed. Never increase the dose yourself.",
     "body": "Codeine is an opioid medicine used for pain. Some products combine it with another painkiller, so check the ingredients to avoid accidentally taking the same medicine twice. Common side effects include constipation, nausea and sleepiness. Do not drive or use machinery if it makes you sleepy. Dependence and addiction can occur; discuss the dose, duration and any plan to stop with your prescriber or pharmacist. Do not increase the dose yourself. Tell your healthcare team about other medicines and supplements, as combinations can increase the risk of serious side effects.",
     "related": [
       "nsaid"
@@ -170,7 +170,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "nice": {
     "label": "NICE",
-    "short": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care.",
+    "short": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care. Its guidance covers arthritis care.",
     "body": "NICE is the National Institute for Health and Care Excellence. Its guidelines contain evidence-based recommendations for health and care in England and Wales, including advice relevant to arthritis assessment and treatment. NICE develops recommendations using evidence reviews and input from professionals, people using services and carers. It also produces other types of guidance, such as technology appraisals, as well as quality standards. Reading a NICE recommendation can help you discuss choices with your healthcare team. It is not a personal diagnosis or an instruction to start, stop or change treatment yourself.",
     "related": [
       "dmard"
@@ -262,7 +262,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "passive-vs-active-movement": {
     "label": "Passive and active movement",
-    "short": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
+    "short": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint. Follow your physiotherapist’s plan.",
     "body": "In physiotherapy, active movement means moving a joint using your own muscle power. Passive movement means the joint is moved with outside help, for example using your other hand while the affected muscles relax. The type of movement advised depends on the joint, injury and stage of recovery; one is not always better than the other. Follow the plan from your physiotherapist or hand therapist, especially after surgery. Move slowly and within the limits they give you. Do not force a stretch through sharp or lasting pain.",
     "related": [
       "range-of-motion"

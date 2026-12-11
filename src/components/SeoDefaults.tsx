@@ -3,7 +3,7 @@ import { normaliseRouteSchemaEntries } from "@/lib/routeSchema";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
-import { cleanJsonLd, cleanBrand } from '@/lib/technicalSeo.mjs';
+import { cleanJsonLd, cleanBrand, hreflangLangsFor } from '@/lib/technicalSeo.mjs';
 import { enforceTitle, enforceDescription } from '@/lib/seoMeta';
 import approvedSearchMetadata from '@/data/approvedSearchMetadataDec10.json';
 import { ROUTE_TITLE_OVERRIDES } from '@/data/routeTitleOverrides';
@@ -151,13 +151,6 @@ function pruneStaticMetaDuplicates() {
 export default function SeoDefaults() {
   const { pathname, search } = useLocation();
 
-  useEffect(() => {
-    pruneStaticMetaDuplicates();
-    const observer = new MutationObserver(pruneStaticMetaDuplicates);
-    observer.observe(document.head, { childList: true, subtree: true });
-    return () => observer.disconnect();
-  }, []);
-
   const cleanPath = pathname.replace(/\/{2,}/g, "/");
   const path = cleanPath !== "/" && cleanPath.endsWith("/")
     ? cleanPath.slice(0, -1)
@@ -170,10 +163,63 @@ export default function SeoDefaults() {
   const pagePath = untranslatedLangPath ? basePath : path;
   const pageUrl = `${SITE_URL}${pagePath === "/" ? "/" : pagePath}`;
   // Full hreflang cluster only when a translated route genuinely exists
-  // (see TRANSLATED_BASE_PATHS). Other routes get self-referencing en-GB
-  // + x-default so they are not all pointed at the homepage.
+  // (see TRANSLATED_BASE_PATHS). Other routes get the classified English
+  // cluster from hreflangLangsFor (see the hreflang effect below).
   const hasTranslations = TRANSLATED_BASE_PATHS.includes(basePath);
   const bingVerify = bingSiteVerification();
+
+  useEffect(() => {
+    pruneStaticMetaDuplicates();
+    const observer = new MutationObserver(pruneStaticMetaDuplicates);
+    observer.observe(document.head, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, []);
+
+  // Hreflang links are injected into <head> imperatively. Two mechanisms
+  // were tried and both fail for a cluster: react-helmet-async 2.x dedupes
+  // <link> tags by rel (last primary attribute wins), so every
+  // rel="alternate" collapses to a single tag no matter the prop order or
+  // key; and plain JSX <link> elements are NOT hoisted to <head> by React
+  // 19 for rel="alternate" — they stay in the body, where crawlers ignore
+  // them for hreflang. DOM insertion is the only runtime mechanism that
+  // lands a full cluster in <head>. The cluster matches the static patch
+  // (scripts/lib/english-alternates.mjs) via the shared classifier in
+  // technicalSeo.mjs, so runtime and static HTML cannot drift; translated
+  // routes get the full language cluster plus the classified English
+  // regional variants. The prune observer above only removes
+  // non-app-managed hreflang links when an app-managed one exists — none
+  // does now, so these survive.
+  useEffect(() => {
+    if (search) return;
+    // Translated routes get the language cluster plus any regional
+    // English variants the classified English cluster adds (e.g. en-US
+    // for a universal clinical page, "en" for the homepage); the language
+    // cluster already covers en-GB and x-default, so those are not repeated.
+    const englishLangs = hreflangLangsFor(basePath);
+    const entries = hasTranslations
+      ? [
+          ...SUPPORTED_LANGS.map((lang) => ({
+            lang: HREFLANG_CODES[lang],
+            href: `${SITE_URL}${buildLangUrl(lang, basePath)}`,
+          })),
+          { lang: "x-default", href: `${SITE_URL}${basePath}` },
+          ...englishLangs
+            .filter((lang) => !["en-GB", "es", "fr", "de", "pt", "x-default"].includes(lang))
+            .map((lang) => ({ lang, href: `${SITE_URL}${basePath}` })),
+        ]
+      : englishLangs.map((lang) => ({ lang, href: pageUrl }));
+    const nodes = entries.map(({ lang, href }) => {
+      const el = document.createElement("link");
+      el.setAttribute("rel", "alternate");
+      el.setAttribute("hreflang", lang);
+      el.setAttribute("href", href);
+      document.head.appendChild(el);
+      return el;
+    });
+    return () => {
+      for (const el of nodes) el.remove();
+    };
+  }, [search, hasTranslations, basePath, pageUrl]);
 
   return (
     <>
@@ -190,26 +236,6 @@ export default function SeoDefaults() {
           than <SeoHead />. The static index.html canonical is pruned above
           once this one mounts. */}
       <link rel="canonical" key="canonical" href={pageUrl} />
-      {/* General English reaches English readers across countries without inventing regional versions. */}
-      {!search && <link rel="alternate" hrefLang="en" href={pageUrl} />}
-      {!search && (hasTranslations ? (
-        <>
-          {SUPPORTED_LANGS.map((lang) => (
-            <link
-              key={lang}
-              rel="alternate"
-              hrefLang={HREFLANG_CODES[lang]}
-              href={`${SITE_URL}${buildLangUrl(lang, basePath)}`}
-            />
-          ))}
-          <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}${basePath}`} />
-        </>
-      ) : (
-        <>
-          <link rel="alternate" hrefLang="en-GB" href={pageUrl} />
-          <link rel="alternate" hrefLang="x-default" href={pageUrl} />
-        </>
-      ))}
       <html lang={HREFLANG_CODES[currentLang]} />
     </Helmet>
     </>

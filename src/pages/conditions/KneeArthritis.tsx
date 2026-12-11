@@ -105,7 +105,6 @@ const KneeArthritis = () => (
       <meta name="twitter:description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
       <meta name="twitter:image" content={`${BASE}/og/conditions-knee-arthritis.png`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>

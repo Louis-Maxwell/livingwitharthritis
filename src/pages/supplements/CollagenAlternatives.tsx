@@ -113,7 +113,6 @@ export default function CollagenAlternatives() {
           name="keywords"
           content="collagen alternatives, vegan collagen, collagen substitute joints, alternative to collagen for arthritis, halal joint supplements, plant based joint supplement, collagen free joint support UK"
         />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
         <meta name="geo.region" content="GB" />
         <meta property="og:title" content={META_TITLE} />
         <meta property="og:description" content={META_DESC} />

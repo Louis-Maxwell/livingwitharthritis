@@ -26,9 +26,12 @@ function loadResolver(): Promise<Resolver> {
  * Client-side redirect for hosts that serve the SPA shell for every path
  * (HTTP 200). Paired with:
  *   - public/_redirects          — Netlify / static-host 301s
- *   - dist/<path>/index.html     — static noindex+canonical+refresh stubs
+ *   - dist/<path>/index.html     — static noindex+canonical stubs
  *     written by scripts/write-redirect-html.mjs for Lovable's SPA host,
  *     which ignores _redirects and otherwise returns the homepage shell.
+ * No meta-refresh is emitted here either: search engines flag it, and the
+ * redirect is already delivered by location.replace / <Navigate> for
+ * browsers and by the canonical link for crawlers.
  */
 export default function SeoRedirectGate({ children }: { children: ReactNode }) {
   const { pathname, search, hash } = useLocation();
@@ -76,7 +79,6 @@ export default function SeoRedirectGate({ children }: { children: ReactNode }) {
       <Helmet>
         <link rel="canonical" href={`${SITE}${dest}`} />
         <meta name="robots" content="noindex,follow" />
-        <meta httpEquiv="refresh" content={`0;url=${href}`} />
       </Helmet>
       <Navigate to={href} replace />
     </>
