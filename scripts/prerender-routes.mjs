@@ -24,6 +24,7 @@ const CURATED = [
   "/about",
   "/guides",
   "/guides/benefits-pip",
+  "/guides/pip-start",
   "/search",
   "/authors/maxwell",
   // Correction (2026-07-23): a previous pass here added several routes
