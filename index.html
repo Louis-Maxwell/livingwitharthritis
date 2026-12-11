@@ -35,7 +35,15 @@
     <meta name="google-site-verification" content="8tQzVt9eFqNcL0z_C5wK4XmJ6pRvSdL9pM2nO0aP1bQ" />
     <meta name="google-site-verification" content="l-qVt5TBBgjYNFIo3al0voSLQYBkaRRwM899InNHcqw" />
 
-<!-- Consent-gated analytics loader.
+    <!-- Entity signals live in the id'd lockstep copies below
+         (#root-organization-jsonld, #root-website-jsonld), which the
+         seo-identity tests keep in sync with the TS payload. A second,
+         un-identified @graph used to sit here with a favicon logo, a
+         self-only sameAs and a SearchAction to SPA-only /search; it
+         duplicated/conflicted with the lockstep copies on every page and
+         was removed (Dec 2026). Do not re-add a static @graph. -->
+
+    <!-- Consent-gated analytics loader.
          Nothing (GA4, Evarist) is requested until the visitor has explicitly
          accepted analytics cookies in the site cookie banner. On first visit,
          before the banner is answered, no analytics scripts load at all.
@@ -306,7 +314,7 @@
                 <div class="min-w-0">
                   <div class="text-balance break-words leading-[1.12]">
                     <span class="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em] opacity-95">Living With Arthritis - evidence-based health guides</span>
-                    <span class="mt-2 sm:mt-3 block text-[clamp(1.6rem,4.2vw,3rem)] font-bold">Arthritis and frailty information and support across the UK</span>
+                    <span class="mt-2 sm:mt-3 block text-[clamp(1.6rem,4.2vw,3rem)] font-bold">Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.</span>
                   </div>
                   <p class="mt-4 text-base lg:text-lg max-w-xl leading-relaxed">Stiff mornings, cancelled plans, the feeling that nobody quite gets it. Find practical help with pain, exercise, benefits and everyday life — written for UK readers.</p>
                   <div class="mt-5 sm:mt-6 flex flex-col sm:flex-row gap-3 min-w-0">

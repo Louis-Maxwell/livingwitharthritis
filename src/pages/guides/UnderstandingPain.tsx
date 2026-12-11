@@ -224,7 +224,6 @@ const UnderstandingPain = () => (
       <meta name="twitter:title" content="Understanding Pain – UK Guide" />
       <meta name="twitter:description" content="Pain types explained in plain English, plus questions to take to your GP." />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <link rel="canonical" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>

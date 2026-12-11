@@ -12,7 +12,7 @@ export interface DailyTip {
 
 export const dailyLivingIntro = {
   title: "Daily Living for Joint Health",
-  subtitle: "Practical UK habits that ease stiffness and support everyday life with arthritis.",
+  subtitle: "Practical UK habits that ease stiffness and support everyday life with arthritis: movement, food, hydration, rest and pacing.",
   image: tipDailyLiving,
   overviewImage: tipHealthTips,
   content: `Living well with arthritis is less about perfect routines and more about small, repeatable habits that protect your joints day to day.
@@ -48,7 +48,7 @@ export const dailyTips: DailyTip[] = [
     slug: "morning-stretches",
     icon: "Sun",
     title: "Morning Stretches",
-    desc: "Start each day with 5 minutes of gentle stretching to ease morning stiffness.",
+    desc: "Start each day with 5 minutes of gentle stretching to ease morning stiffness. Try neck turns, shoulder rolls and ankle circles in a comfortable range.",
     image: tipMorningStretches,
     detail: `Overnight rest often leaves joints stiff. Five minutes of gentle stretching before you rush into the day can ease that "gel" feeling and get blood flowing.
 
@@ -68,7 +68,7 @@ Pair stretches with your first drink of water, then ease into the day rather tha
     slug: "stay-hydrated",
     icon: "Droplets",
     title: "Stay Hydrated",
-    desc: "Keep a reusable bottle with you. Steady sipping through the day beats large gulps only when you remember.",
+    desc: "Keep a reusable bottle with you. Steady sipping through the day beats large gulps only when you remember. Aim for about 6–8 glasses of fluid a day.",
     image: tipStayHydrated,
     detail: `Aim for about 6–8 glasses of fluid a day (more if you are active or it is hot). Dehydration can leave you more fatigued and joints feeling stiffer.
 
@@ -85,7 +85,7 @@ Dark urine, dry mouth and an afternoon slump can be early signs you need more fl
     slug: "anti-inflammatory-snacks",
     icon: "Apple",
     title: "Anti-inflammatory Snacks",
-    desc: "Keep walnuts, berries, and dark leafy greens handy for quick, joint-friendly snacking.",
+    desc: "Keep walnuts, berries, and dark leafy greens handy for quick, joint-friendly snacking. Try walnuts, berries, yoghurt or vegetable sticks with hummus.",
     image: tipAntiInflammatory,
     detail: `Handy snacks help you avoid long gaps that leave energy crashing — especially useful when cooking feels hard on a flare day.
 
@@ -106,7 +106,7 @@ Prep a few options when you have energy so they are ready on tougher days.`,
     icon: "Footprints",
     title: "Walk 20 Minutes",
     metaTitle: "20-Minute Daily Walk for Arthritis: Simple Pain Relief Routine",
-    desc: "A steady 20-minute walk can ease stiffness, lift mood and support joint health — start gently.",
+    desc: "A steady 20-minute walk can ease stiffness, lift mood and support joint health — start gently. Keep the pace comfortable enough to talk as you walk.",
     image: tipWalk,
     detail: `A daily 20-minute walk is one of the simplest ways to keep joints moving, support heart health and lift mood. NHS and Arthritis UK (formerly Versus Arthritis) guidance both encourage regular, low-impact activity for arthritis.
 
@@ -124,7 +124,7 @@ Consistency matters more than speed. If pain spikes sharply during or after walk
     slug: "prioritise-sleep",
     icon: "Moon",
     title: "Prioritise Sleep",
-    desc: "Keep the same bedtime and wake time where possible. If pain regularly wakes you, talk to your GP.",
+    desc: "Keep the same bedtime and wake time where possible. If pain regularly wakes you, talk to your GP. Aim for 7–9 hours in a cool, dark, quiet bedroom.",
     image: tipSleep,
     detail: `Aim for 7–9 hours with a regular bedtime and wake time. Poor sleep often heightens pain sensitivity and next-day fatigue.
 
@@ -140,7 +140,7 @@ A warm shower or heat pack before bed can ease stiff joints. If pain regularly w
     slug: "pace-yourself",
     icon: "Lightbulb",
     title: "Pace Yourself",
-    desc: "Balance activity with rest. Break tasks into smaller chunks to protect your joints.",
+    desc: "Balance activity with rest. Break tasks into smaller chunks to protect your joints. Try short work/rest cycles — 20–25 minutes on, 5 minutes off.",
     image: tipPaceYourself,
     detail: `Pacing means spreading activity so you stay involved in life without crashing the next day. Boom-and-bust cycles — overdoing it on good days — are a common trigger for flares.
 

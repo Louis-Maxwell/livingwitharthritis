@@ -318,7 +318,6 @@ const BlogHub = () => {
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={`${SITE}/blog-hub`} />
       </Helmet>
 
       <Header />

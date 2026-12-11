@@ -30,7 +30,6 @@ const Chat = () => {
         <meta name="twitter:description" content="Educational arthritis help chat — not a diagnosis. Seek NHS care when needed." />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/chat" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",

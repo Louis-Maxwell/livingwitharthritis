@@ -65,7 +65,6 @@ export default function EditorialStandards() {
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
       </Helmet>
 
       <div className="min-h-dvh bg-background">

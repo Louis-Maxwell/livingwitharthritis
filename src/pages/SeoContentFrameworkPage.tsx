@@ -17,6 +17,7 @@ export default function SeoContentFrameworkPage() {
     <>
       <Helmet>
         <title>How we write SEO content | Living With Arthritis</title>
+        <meta name="robots" content="noindex, follow" />
         <meta
           name="description"
           content="Louis Maxwell's 8-step SEO content framework: search intent, keyword, strong title, H2/H3 outline, helpful content, on-page SEO, internal links and readability."
@@ -35,7 +36,6 @@ export default function SeoContentFrameworkPage() {
         <meta name="twitter:image" content={`${BASE}/og/seo-content-framework.png`} />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
         <link rel="canonical" href={URL} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
