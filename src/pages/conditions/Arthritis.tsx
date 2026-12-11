@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SeoHead from '@/components/SeoHead';
+import SocialShareButtons from '@/components/SocialShareButtons';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisFlagshipApproved.json';
 const links = [
@@ -22,6 +23,9 @@ export default function Arthritis() {
     <nav aria-label="Breadcrumb" className="text-sm mb-4"><Link to="/" className="underline">Home</Link> / Arthritis</nav>
     <h1 className="text-4xl md:text-5xl font-bold mb-6">{copy.h1}</h1>
     <aside aria-label="Quick answer" className="my-8 pl-5 border-l-4 border-primary"><h2 className="text-lg font-semibold mb-2">What is arthritis?</h2><p className="leading-relaxed">{copy.answer}</p></aside>
+    <div className="my-6 no-print print:hidden">
+      <SocialShareButtons title={copy.h1} path="/conditions/arthritis" instance="header" variant="compact" />
+    </div>
     <aside aria-label="Editorial and clinical review status" className="my-6 rounded-lg border p-5 text-sm">{copy.note}</aside>
     {copy.sections.map(section => <section key={section.heading} className="mb-10">
       <h2 className="text-2xl font-bold mb-4">{section.heading}</h2>
