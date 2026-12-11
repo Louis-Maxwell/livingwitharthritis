@@ -1,5 +1,5 @@
 import HomeSupportStrip from "@/components/landing/HomeSupportStrip";
-import { useState, useEffect, useRef, useCallback, useMemo, Suspense, type MouseEvent, type KeyboardEvent } from "react";
+import { useState, useEffect, useRef, createContext, useContext, Suspense, type MouseEvent, type KeyboardEvent, type ReactNode } from "react";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Heart, BookOpen, BookMarked, ChevronDown, Stethoscope, Activity, Newspaper, HandHeart, ArrowRight, Utensils, MessageCircle, Dumbbell, Bone, ShieldCheck, HeartPulse, Sparkles, Globe, Search, ShoppingBag } from "lucide-react";
@@ -34,9 +34,19 @@ type NavLink = {
   subs?: SubItem[];
 };
 
-const Header = () => {
+const SiteHeaderContext = createContext(false);
+
+export function SiteHeaderLayout({ children }: { children: ReactNode }) {
+  return (
+    <SiteHeaderContext.Provider value={true}>
+      <HeaderContent />
+      {children}
+    </SiteHeaderContext.Provider>
+  );
+}
+
+const HeaderContent = () => {
   const [scrolled, setScrolled] = useState(false);
-  const [visible, setVisible] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
@@ -52,7 +62,6 @@ const Header = () => {
   const navigate = useNavigate();
   const { pathname } = useLocation();
   const [activeHash, setActiveHash] = useState<string>("");
-  const lastScrollY = useRef(0);
 
   /* Track which in-page #section is currently in view (for hash links). */
   useEffect(() => {
@@ -81,23 +90,19 @@ const Header = () => {
 
 
 
-  const handleScroll = useCallback(() => {
-    const currentY = window.scrollY;
-    setScrolled(currentY > 20);
-    if (currentY < 80) {
-      setVisible(true);
-    } else if (currentY < lastScrollY.current - 4) {
-      setVisible(true);
-    } else if (currentY > lastScrollY.current + 10) {
-      setVisible(false);
-    }
-    lastScrollY.current = currentY;
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 20);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [handleScroll]);
+    setActiveDropdown(null);
+    setMobileMenuOpen(false);
+    setMobileSearchOpen(false);
+    setResourceDrawerOpen(false);
+  }, [pathname]);
 
   const navLinks: NavLink[] = [
     {
@@ -120,6 +125,7 @@ const Header = () => {
       href: "/conditions/arthritis",
       action: () => navigate("/conditions/arthritis"),
       subs: [
+        { label: "Symptoms", desc: "Signs and when to seek help", icon: Activity, href: "/symptoms", color: "text-primary bg-primary/10" },
         { label: "What Is Arthritis?", desc: "Overview of 100+ types", icon: Stethoscope, href: "/conditions/arthritis", action: () => navigate("/conditions/arthritis"), color: "text-primary bg-primary/10" },
         { label: "Osteoarthritis", desc: "The most common form", icon: Bone, href: "/conditions/osteoarthritis", action: () => navigate("/conditions/osteoarthritis"), color: "text-primary bg-primary/10" },
         { label: "Rheumatoid Arthritis", desc: "Autoimmune joint inflammation", icon: HeartPulse, href: "/conditions/rheumatoid-arthritis", action: () => navigate("/conditions/rheumatoid-arthritis"), color: "text-primary bg-primary/10" },
@@ -133,12 +139,12 @@ const Header = () => {
       ],
     },
     {
-      label: "Managing Arthritis",
+      label: "Living Well",
       href: "/living-with-arthritis",
       action: () => navigate("/living-with-arthritis"),
       subs: [
         { label: "Newly Diagnosed", desc: "Your step-by-step first weeks", icon: Sparkles, href: "/guides/newly-diagnosed", action: () => navigate("/guides/newly-diagnosed"), color: "text-primary bg-primary/10" },
-        { label: "Pain Relief", desc: "Evidence-based pain management", icon: HeartPulse, href: "/guides/arthritis-pain-relief", action: () => navigate("/guides/arthritis-pain-relief"), color: "text-primary bg-primary/10" },
+        { label: "Treatments & Pain Relief", desc: "Treatment options and pain management", icon: HeartPulse, href: "/guides/arthritis-pain-relief", action: () => navigate("/guides/arthritis-pain-relief"), color: "text-primary bg-primary/10" },
         { label: "Exercise & Movement", desc: "Knee, hand, tai chi & more", icon: Dumbbell, href: "/exercises", action: () => navigate("/exercises"), color: "text-primary bg-primary/10" },
         { label: "Nutrition & Diet", desc: "Anti-inflammatory eating", icon: Utensils, href: "/guides/diet", action: () => navigate("/guides/diet"), color: "text-primary bg-primary/10" },
         { label: "Emotional Wellbeing", desc: "Mental health support", icon: Heart, href: "/arthritis-mental-health", action: () => navigate("/arthritis-mental-health"), color: "text-primary bg-primary/10" },
@@ -262,12 +268,16 @@ const Header = () => {
     { label: "Newly Diagnosed", icon: Sparkles, desc: "Your essential first steps guide", href: "/guides/newly-diagnosed", action: () => navigate("/guides/newly-diagnosed") },
     { label: "Self Help Tool", icon: Activity, desc: "Interactive joint exercise diagram", href: "/self-help", action: () => navigate("/self-help") },
     { label: "Exercises & Diet", icon: Dumbbell, desc: "Physio exercises & nutrition plans", href: "/exercises", action: () => navigate("/exercises") },
-    { label: "Conditions", icon: HeartPulse, desc: "OA, RA, Gout, PsA & more", href: "#conditions" },
+    { label: "Conditions", icon: HeartPulse, desc: "Types of arthritis and where to start", href: "/conditions/arthritis" },
+    { label: "Symptoms", icon: Activity, desc: "Signs and when to seek help", href: "/symptoms" },
+    { label: "Treatments", icon: Stethoscope, desc: "Pain relief and treatment options", href: "/guides/arthritis-pain-relief" },
+    { label: "Living Well", icon: Heart, desc: "Practical support for daily life", href: "/living-with-arthritis" },
     { label: "Blog & Stories", icon: Newspaper, desc: "Practical guides and personal stories", href: "/blog", action: () => navigate("/blog") },
     { label: "Pets & Arthritis", icon: HeartPulse, desc: "Dogs, cats, horses & more", href: "/pets", action: () => navigate("/pets") },
     { label: "Glossary", icon: BookOpen, desc: "Plain-English arthritis A–Z", href: "/glossary", action: () => navigate("/glossary") },
     { label: "Trust & Credibility", icon: ShieldCheck, desc: "Evidence, authors & governance", href: "/trust", action: () => navigate("/trust") },
-    { label: "Support Us", icon: HandHeart, desc: "Donate, volunteer & fundraise", href: "#involved" },
+    { label: "Donate", icon: HandHeart, desc: "Support the charity", href: "/donate" },
+    { label: "About Us", icon: ShieldCheck, desc: "Meet the charity", href: "/about" },
     { label: "Shop", icon: ShoppingBag, desc: "Living With Arthritis merchandise", href: SHOP_URL },
     { label: "Corporate Partnerships", icon: Globe, desc: "Formal partnership programme", href: "/corporate-partnerships", action: () => navigate("/corporate-partnerships") },
     { label: "Resource Centre", icon: BookOpen, desc: "Guides, tools, PIP, exercise & chat", href: "/resource-centre", action: () => navigate("/resource-centre") },
@@ -320,8 +330,6 @@ const Header = () => {
     };
   }, [mobileMenuOpen]);
 
-  const isHidden = !visible && !mobileMenuOpen;
-
   return (
     <>
       {/* Scrolls away with the page so the sticky bar stays short on phones. */}
@@ -330,8 +338,9 @@ const Header = () => {
       </aside>
       {pathname === "/" && <HomeSupportStrip />}
       {/* â”€â”€ STICKY WRAPPER — entire header block sticks together â”€â”€ */}
-      <div
-        className={`sticky top-0 z-50 transition-transform duration-300 ${isHidden ? "-translate-y-full" : "translate-y-0"}`}
+      <header
+        role="banner"
+        className="sticky top-0 z-50 [@media(max-height:480px)]:static no-print print:hidden"
       >
 
 
@@ -349,9 +358,9 @@ const Header = () => {
                 accessible name (WCAG 2.5.3 Label in Name), so the button carries
                 only the logo and names itself from its own content. */}
             <div data-wg-notranslate="true" className="flex flex-col items-start leading-none shrink-0 select-none">
-              <button
-                onClick={() => navigate("/")}
-                className="group cursor-pointer select-none transition-opacity hover:opacity-80"
+              <Link
+                to="/"
+                className="group inline-flex min-h-8 items-center select-none transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
               >
                 <span className="sr-only">Go to homepage: </span>
                 <SiteLogo
@@ -359,7 +368,7 @@ const Header = () => {
                   markClassName="h-7 sm:h-8 md:h-10"
                   textClassName="text-[15px] sm:text-xl md:text-2xl"
                 />
-              </button>
+              </Link>
               <span aria-hidden="true" className="mt-1 ms-9 sm:ms-11 md:ms-[3.25rem] text-[8px] sm:text-[9px] md:text-[10px] font-bold tracking-[0.18em] uppercase text-primary">
                 Motion is Lotion
               </span>
@@ -367,14 +376,14 @@ const Header = () => {
 
 
             {/* Desktop: search + theme on right of logo */}
-            <div className="hidden lg:flex items-center gap-2 flex-1 justify-end">
+            <div className="hidden xl:flex items-center gap-2 flex-1 justify-end">
               <Suspense fallback={null}><SiteSearch /></Suspense>
               <LanguageSwitcher />
               <ThemeToggle />
             </div>
 
             {/* Mobile: search icon + hamburger */}
-            <div className="flex items-center gap-1.5 lg:hidden min-w-0">
+            <div className="flex items-center gap-1.5 xl:hidden min-w-0">
               {/* Language + theme move into the drawer on narrow phones so the
                   header row never overflows the viewport. */}
               <span className="hidden sm:flex items-center gap-1.5">
@@ -408,7 +417,7 @@ const Header = () => {
 
           {/* Mobile search bar — slides in below logo */}
           {mobileSearchOpen && (
-            <div className="lg:hidden px-4 pb-3 border-t border-border/20 pt-3 bg-background/95 backdrop-blur-xl">
+            <div className="xl:hidden px-4 pb-3 border-t border-border/20 pt-3 bg-background/95 backdrop-blur-xl">
               <Suspense fallback={null}><SiteSearch /></Suspense>
             </div>
           )}
@@ -417,8 +426,7 @@ const Header = () => {
 
 
         {/* Nav Bar */}
-        <header
-          role="banner"
+        <div
           className={`transition-all duration-300 ${
             scrolled
               ? "bg-background/95 backdrop-blur-xl shadow-md border-b border-border/30"
@@ -428,10 +436,10 @@ const Header = () => {
           <div className="mx-auto px-6 md:px-10 max-w-[1400px]">
             {/* Desktop-only row: on phones it held nothing but a spacer and
                 left a 46px blank band above every page's first section. */}
-            <div className="hidden lg:flex justify-between items-center h-[46px]">
+            <div className="hidden xl:flex justify-between items-center h-[46px]">
 
               {/* Desktop nav */}
-              <nav className="hidden lg:flex items-center gap-0.5 mx-auto" aria-label="Main navigation">
+              <nav className="hidden xl:flex items-center gap-0.5 mx-auto" aria-label="Main navigation">
                 {navLinks.map((link) => {
                   const active = link.label === activeNavLabel;
                   const open = activeDropdown === link.label;
@@ -585,6 +593,7 @@ const Header = () => {
                   );
                 })}
 
+                <Link to="/about" className="ms-3 inline-flex min-h-11 items-center text-[12px] font-semibold hover:underline">About Us</Link>
                 {/* Ways to Help */}
                 <Link
                   to="/ways-to-help"
@@ -596,8 +605,8 @@ const Header = () => {
 
             </div>
           </div>
-        </header>
-      </div>
+        </div>
+      </header>
 
       {/* Mobile menu — id ties to menu button aria-controls */}
       {/* Portalled to <body>: a transformed ancestor would otherwise make this
@@ -605,11 +614,11 @@ const Header = () => {
       {mobileMenuOpen && typeof document !== "undefined" && createPortal(
         <>
           <div
-            className="fixed inset-0 bg-foreground/20 backdrop-blur-sm z-[85] lg:hidden animate-in fade-in duration-200"
+            className="fixed inset-0 bg-foreground/20 backdrop-blur-sm z-[85] xl:hidden animate-in fade-in duration-200"
             onClick={() => setMobileMenuOpen(false)}
             aria-hidden="true"
           />
-          <div className="fixed inset-y-0 end-0 w-[min(88%,24rem)] max-w-sm bg-background z-[90] lg:hidden shadow-2xl flex flex-col border-s border-border/30 animate-in slide-in-from-right rtl:slide-in-from-left duration-300 pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]" id="mobile-primary-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" data-mobile-nav-panel>
+          <div className="fixed inset-y-0 end-0 w-[min(88%,24rem)] max-w-sm bg-background z-[90] xl:hidden shadow-2xl flex flex-col border-s border-border/30 animate-in slide-in-from-right rtl:slide-in-from-left duration-300 pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]" id="mobile-primary-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" data-mobile-nav-panel>
             <div className="flex items-center justify-between gap-2 px-4 py-4 sm:p-6 border-b border-border/20">
               <div className="flex min-w-0 items-center gap-2.5">
                 <SiteLogo variant="mark" markClassName="h-8 w-auto" />
@@ -720,4 +729,8 @@ const Header = () => {
   );
 };
 
-export default Header;
+/** Older page templates can still render in isolation without duplicating the app header. */
+export default function Header() {
+  const insideSiteLayout = useContext(SiteHeaderContext);
+  return insideSiteLayout ? null : <HeaderContent />;
+}
