@@ -356,3 +356,22 @@ it("replaces the retired urgent advice in the real generated article fallback", 
     "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
   ]);
 });
+
+it.each(["arthritis-and-gardening-uk", "cooking-with-arthritis-uk"])("uses the separately approved urgent warning in initial HTML for %s", (slug) => {
+  const html = rewriteHead(TEMPLATE, `/blog/${slug}`);
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const fallback = doc.querySelector("#seo-fallback");
+  expect(fallback?.textContent).not.toContain("especially with a fever");
+  const warning = [...(fallback?.querySelectorAll("p") || [])].find(p => p.textContent?.includes("Do not wait for a fever."));
+  expect(warning?.textContent).toContain("if severe pain starts suddenly in one joint");
+  expect([...warning!.querySelectorAll("a")].map(link => link.getAttribute("href"))).toEqual([
+    "https://www.nhs.uk/conditions/septic-arthritis/",
+    "https://www.nhs.uk/symptoms/joint-pain/",
+    "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
+  ]);
+  if (slug === "arthritis-and-gardening-uk") {
+    expect(warning?.textContent).toContain("if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection.");
+  } else {
+    expect(warning?.textContent).toContain("and call 999 for a severe burn or a fire.");
+  }
+});
