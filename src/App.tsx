@@ -140,6 +140,7 @@ const CaringForSomeoneWithArthritis = lazyWithRetry(() => import("./pages/suppor
 const WhatCausesJointPain = lazyWithRetry(() => import("./pages/guides/WhatCausesJointPain"));
 const CanArthritisBePrevented = lazyWithRetry(() => import("./pages/guides/CanArthritisBePrevented"));
 const NewlyDiagnosedRheumatoidArthritis = lazyWithRetry(() => import("./pages/guides/NewlyDiagnosedRheumatoidArthritis"));
+const PipStart = lazyWithRetry(() => import("./pages/guides/PipStart"));
 const PipAssessmentArthritis = lazyWithRetry(() => import("./pages/guides/PipAssessmentArthritis"));
 const CausesOfJointPainOver50 = lazyWithRetry(() => import("./pages/guides/CausesOfJointPainOver50"));
 const FrailtyAndArthritis = lazyWithRetry(() => import("./pages/guides/FrailtyAndArthritis"));
@@ -461,6 +462,7 @@ function AnimatedRoutes() {
         <Route path="/guides/can-arthritis-be-prevented" element={<CanArthritisBePrevented />} />
         <Route path="/guides/newly-diagnosed-rheumatoid-arthritis" element={<NewlyDiagnosedRheumatoidArthritis />} />
         <Route path="/guides/shoulder-pain-relief" element={<ShoulderPainRelief />} />
+        <Route path="/guides/pip-start" element={<PipStart />} />
         <Route path="/guides/benefits-pip" element={<BenefitsPIPGuide />} />
         <Route path="/guides/pip-assessment-arthritis" element={<PipAssessmentArthritis />} />
         <Route path="/guides/causes-of-joint-pain-over-50" element={<CausesOfJointPainOver50 />} />
