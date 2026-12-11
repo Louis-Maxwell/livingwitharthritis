@@ -715,7 +715,7 @@ const AboutUs = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               Clinical review is led by one named, registered clinician rather than
               an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
-              Operations Director, Band 8 Advanced Practice Physiotherapist and an
+              Operations Director, Band 8 Advanced Physiotherapy Practitioner and an
               HCPC-registered physiotherapist (PH128483), and a member of the
               Chartered Society of Physiotherapy — reviews our clinical guides
               page by page.
