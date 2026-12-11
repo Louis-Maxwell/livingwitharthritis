@@ -191,6 +191,7 @@ export function mergeHeadLayers(...layers) {
 // visible FAQ set mirrored in ai-head-data.json) is never wiped.
 import { medicalEntityForRoute } from "../src/lib/routeSchema.ts";
 import { PAGE_AEO } from "../src/data/page-aeo.ts";
+import { PIP_START_PATH, PIP_START_TITLE, PIP_START_DESCRIPTION, PIP_START_HTML } from "../src/data/benefitsGuides/pipStartContent.ts";
 import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules.ts";
 const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
 import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
@@ -234,6 +235,7 @@ const AI_DATA = mergeHeadLayers(
   STANDALONE_ANSWER_LAYER,
   EDITORIAL_TITLE_LAYER,
   readJson(resolve("scripts/pip-head-overrides.json")),
+  { [PIP_START_PATH]: { title: `${PIP_START_TITLE} | Living With Arthritis`, question: PIP_START_TITLE, description: PIP_START_DESCRIPTION, ogImage: `${BASE}/images/pip-start-notebook.webp`, bodyHtml: `<div class="pip-start">${PIP_START_HTML.replace(/<h1>[^<]+<\/h1>/, "")}</div>` } },
   // Narrow source-checked clinical corrections override older seed answers.
   readJson(resolve("scripts/clinical-head-overrides.json")),
   // Source-checked glossary replacements must win over the older seed answers.
@@ -536,6 +538,8 @@ function headDataForRaw(route, override) {
   }
 
   if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
+  if (route === "/guides/benefits-pip" && !override) return { ...withReviewRecord(route, baseHeadDataFor(route)), ...readJson(resolve("scripts/pip-head-overrides.json"))[route] };
+  if (route === PIP_START_PATH && !override) return baseHeadDataFor(route);
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (data && TECHNICAL_PAGES[route]) {
@@ -1082,7 +1086,8 @@ function enrichHead(html, route, url, override) {
   // treat the URL as an empty SPA shell or a homepage duplicate.
   // Keep unique article HTML for crawlers, but clip it so JS visitors never
   // see a wall of unstyled text before React paints the designed page.
-  out = replaceSeoFallback(out, `${buildStaticArticleInner(d)}`, {
+  const fallback = route === PIP_START_PATH ? `<article id="static-article" class="pip-start">${PIP_START_HTML}</article>` : buildStaticArticleInner(d);
+  out = replaceSeoFallback(out, fallback, {
     visible: false,
   });
   if (d.article) {
@@ -1148,6 +1153,10 @@ export function rewriteHead(html, route, dataOverride) {
     staticOverride = { ...headMeta, bodyHtml: `<div class="flare-plan-static flare-plan-content prose prose-neutral max-w-none">${body}</div>` };
     const css = readFileSync(resolve("src/pages/resources/FlareActionPlan.css"), "utf8");
     out = out.replace(/<\/head>/i, `<style id="flare-plan-static-layout">${css}</style>\n</head>`);
+  }
+  if (route === PIP_START_PATH) {
+    const css = readFileSync(resolve("src/pages/guides/PipStart.css"), "utf8");
+    out = out.replace(/<\/head>/i, `<style id="pip-start-static-layout">${css}</style>\n</head>`);
   }
   out = enrichHead(out, route, url, staticOverride);
   return finalizeTechnicalHead(out, route, normalizeStaticMeta(headMeta), BASE);
@@ -1226,4 +1235,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-}
+                        }
