@@ -408,6 +408,63 @@ it("shows the approved urgent advice and five sources for the Daily Arthritis Pl
   expect(embedded).toContain("Do not wait for a fever.");
   expect(embedded).toContain("Go to A&amp;E if you cannot walk or put weight on the joint");
   for (const source of sources) expect(embedded).toContain(`href="${source}"`);
-  const unrelatedDoc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/blog/arthritis-flare-up-what-to-do"), "text/html");
-  expect(unrelatedDoc.querySelector("#seo-fallback")?.textContent).toContain("A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.");
+  const unrelatedDoc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/blog/managing-arthritis-flare-ups-at-home"), "text/html");
+  expect(unrelatedDoc.querySelector("#seo-fallback")?.textContent).not.toContain("Sources for urgent joint symptoms:");
+});
+
+
+it("renders the six approved main flare changes without doing the separately held citation swap", () => {
+  const route = "/blog/arthritis-flare-up-what-to-do";
+  const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
+  const text = doc.querySelector("#seo-fallback")?.textContent;
+  const item = readEmbeddedBlogArticle(doc, "arthritis-flare-up-what-to-do")!;
+  const pairs = [
+  [
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.",
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow your agreed flare plan. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+  ],
+  [
+    "A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.",
+    "Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever."
+  ],
+  [
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. In the first 24–72 hours: protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your rheumatology team, and rest before you crash. Contact your GP, rheumatology advice line or NHS 111 if you have fever, a single very hot red joint, or symptoms that keep worsening.",
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow the plan agreed with your rheumatology team. In the first 24–72 hours, protect sore joints, keep gently moving if you can, use cold for swelling or heat for stiffness, and take short rests. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+  ],
+  [
+    "Fever, feeling systemically unwell, or a single joint that is extremely hot, red and swollen (infection must be ruled out)",
+    "Ask for an urgent GP appointment or contact NHS 111 where available if severe pain starts suddenly in one joint, a painful joint becomes hot and swollen, the skin around a painful joint changes colour, or the joint suddenly becomes hard to move. Get urgent advice if you have joint pain and feel unwell, feverish or shivery. Do not wait for a fever. In Northern Ireland, contact your GP or the GP out-of-hours service."
+  ],
+  [
+    "Use NHS 111 for urgent advice, or 999 / A&E if you feel severely unwell. Pair self-management with our longer flare-up guide and pain relief guide.",
+    "Go to A&E if you cannot walk or put weight on the joint, or if you have severe joint pain after a fall or injury. Call 999 in a life-threatening emergency. Pair self-management with our longer flare-up guide and pain relief guide."
+  ],
+  [
+    "If you feel very unwell, call 999 or go to A&E. For urgent advice, contact NHS 111.",
+    "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service."
+  ]
+];
+  for (const [old, revised] of pairs) {
+    expect(text).not.toContain(old);
+    expect(text).toContain(revised);
+    expect(JSON.stringify(item).replaceAll("&amp;", "&").replace(/<[^>]*>/g, "")).toContain(revised);
+  }
+  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
+  for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
+    expect([...doc.querySelectorAll("#seo-fallback a")].some(a => a.getAttribute("href") === url)).toBe(true);
+  }
+});
+
+it("aligns the reviewed home article and flare hub takeaways without changing later urgent advice", () => {
+  const urgent = "Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever.";
+  const slug = "managing-arthritis-flare-ups-at-home";
+  const home = new DOMParser().parseFromString(rewriteHead(TEMPLATE, `/blog/${slug}`), "text/html");
+  const item = readEmbeddedBlogArticle(home, slug)!;
+  expect(item.direct_answer).toContain(`${urgent} Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.`);
+  expect(item.key_takeaways).toContain(urgent);
+  expect(item.content).toContain("Seek urgent medical advice for sudden severe joint pain or swelling, a hot or red joint");
+  expect(home.querySelector("#seo-fallback")?.textContent).toContain(urgent);
+  const hub = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/arthritis-flare-ups"), "text/html");
+  expect(hub.querySelector("#seo-fallback")?.textContent).toContain(`${urgent} Go to A&E if you cannot walk or put weight on the joint.`);
+  expect(hub.querySelector("#seo-fallback")?.textContent).not.toContain("A single hot, swollen joint with fever");
 });
