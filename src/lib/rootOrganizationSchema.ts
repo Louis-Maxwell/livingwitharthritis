@@ -2,7 +2,7 @@ import { ORGANIZATION_DESCRIPTION, HOMEPAGE_INTRODUCTION } from "../data/reviewe
 import { getSchemaOrgSameAs } from "@/config/social-media";
 
 /**
- * Sitewide Organization + WebSite + LocalBusiness JSON-LD payloads.
+ * Sitewide Organization + WebSite JSON-LD payloads.
  * Consumed by <RootOrganizationSchema /> at runtime and by the static
  * copies in index.html (kept in lockstep via seo-identity tests).
  */
@@ -129,26 +129,4 @@ export const WEBSITE_PAYLOAD = {
   // No SearchAction: /search is a client-only SPA shell. Semrush "Sitelinks
   // search box" flags invalid SearchAction targets when JS is off (~1330
   // structured-data errors). Re-add only when a crawlable HTML search exists.
-};
-
-/**
- * LocalBusiness node for local search / AI-agent identification.
- * Address is deliberately town + postcode ONLY — no streetAddress.
- * The organisation's street address is the owner's home address and must
- * never be published (owner decision, Dec 2026). Keep this payload to the
- * properties listed here; do not add openingHours, geo, sameAs or founder.
- */
-export const LOCAL_BUSINESS_PAYLOAD = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: "Living With Arthritis",
-  url: `${BASE}/`,
-  telephone: "+44 7760 512 084",
-  email: "info@livingwitharthritis.org.uk",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Crewe",
-    postalCode: "CW1 3FJ",
-    addressCountry: "GB",
-  },
 };
