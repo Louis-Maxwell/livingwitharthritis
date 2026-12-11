@@ -9,10 +9,13 @@ import { useEffect, useState } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
 import blogNoindex from "@/data/blog-noindex.json";
+import matchingGenericBanners from "@/data/matching-generic-blog-banners.json";
 import { BLOG_VIDEOS } from "@/data/blogVideos";
 import { readableParagraphs } from "@/lib/readableParagraphs.mjs";
 
 const BLOG_NOINDEX = new Set<string>(blogNoindex as string[]);
+// Only visually matched title cards, not all similarly named cover files.
+const HIDDEN_ARTICLE_BANNERS = new Set<string>(matchingGenericBanners);
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
@@ -266,7 +269,8 @@ const BlogPost = () => {
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
   const cover = coverFromFile(article.cover);
-  // Topic-matched body figures only (may be empty). Hero always uses unique cover.
+  const showCoverBanner = !HIDDEN_ARTICLE_BANNERS.has(cover.src.replace(/^.*\//, ""));
+  // Topic-matched body figures are independent of the visible cover banner.
   const relatedImages = illustratedGout ? [] : pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
   const coverAbsolute = cover?.src
     ? `https://livingwitharthritis.org.uk${cover.src}`
@@ -568,7 +572,7 @@ const BlogPost = () => {
                 </div>
               )}
 
-              <figure className="mt-4 mb-0">
+              {showCoverBanner && <figure data-article-cover-banner className="mt-4 mb-0">
                 <img
                   src={safeCoverSrc(cover.src)}
                   alt={cover.alt}
@@ -584,7 +588,7 @@ const BlogPost = () => {
                 <figcaption className="text-xs text-muted-foreground mt-1.5">
                   {illustratedGout ? "AI-generated illustration for Living With Arthritis" : cover.credit}
                 </figcaption>
-              </figure>
+              </figure>}
             </div>
           </div>
           </div>
