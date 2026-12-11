@@ -118,7 +118,7 @@ const Footer = () => {
     <>
     {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
     <HubSpotlight />
-    {/^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
+    {!(pathname === "/guides/benefits-pip" || pathname === "/guides/pip-start") && /^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
       <DeferredMount><Suspense fallback={null}>
         <PageShareButtons path={pathname} />
       </Suspense></DeferredMount>
