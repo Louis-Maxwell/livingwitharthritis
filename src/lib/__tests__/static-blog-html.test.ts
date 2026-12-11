@@ -444,13 +444,21 @@ it("renders the six approved main flare changes without doing the separately hel
     "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service."
   ]
 ];
-  const articleText = new DOMParser().parseFromString(item.content, "text/html").body.textContent;
-  const embeddedText = [item.direct_answer, ...item.key_takeaways, articleText].join("\n");
   for (const [old, revised] of pairs) {
     expect(text).not.toContain(old);
     expect(text).toContain(revised);
-    expect(embeddedText).toContain(revised);
   }
+  expect(item.direct_answer).toBe(pairs[0][1]);
+  expect(item.key_takeaways).toContain(pairs[1][1]);
+  expect(item.content).toContain(pairs[2][1]);
+  expect(item.content).toContain(pairs[3][1]);
+  // The existing links split the closing paragraph; compare its exact HTML.
+  const closingHtml = pairs[4][1]
+    .replace("A&E", "A&amp;E")
+    .replace("flare-up guide", '<a href="/arthritis-flare-ups">flare-up guide</a>')
+    .replace("pain relief guide", '<a href="/guides/arthritis-pain-relief">pain relief guide</a>');
+  expect(item.content).toContain(closingHtml);
+  expect(item.content).toContain(pairs[5][1]);
   expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
   for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
     expect([...doc.querySelectorAll("#seo-fallback a")].some(a => a.getAttribute("href") === url)).toBe(true);
