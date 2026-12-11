@@ -167,10 +167,11 @@ export function labelArticleSections(html) {
 }
 
 export function buildStaticArticleInner(data) {
-  data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: correctApprovedUrgentJointSymptoms(data?.article?.slug, neutralIdentityText(data?.bodyHtml)) };
+  data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: neutralIdentityText(data?.bodyHtml) };
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
-  let bodyHtml = labelArticleSections(composeArticleBody(data));
+  // Capture precedence must not reintroduce the retired warning.
+  let bodyHtml = labelArticleSections(correctApprovedUrgentJointSymptoms(data?.article?.slug, composeArticleBody(data)));
   // The direct answer belongs right after the H1. When the captured body
   // already holds it as its own paragraph, move it up instead of repeating it.
   if (data?.answer) {
