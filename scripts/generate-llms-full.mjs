@@ -15,6 +15,8 @@ import { resolveInternalHref, isRedirectedPath } from "./lib/internal-href.mjs";
 const BASE = "https://livingwitharthritis.org.uk";
 
 const routeInventory = {...JSON.parse(readFileSync(resolve("scripts/ai-head-data.json"), "utf8")), ...APPROVED_HUB_HEADS};
+const pipGuide = "/guides/benefits-pip";
+Object.assign(routeInventory[pipGuide], JSON.parse(readFileSync(resolve("scripts/pip-head-overrides.json"), "utf8"))[pipGuide]);
 const priorityAnswers = JSON.parse(readFileSync(resolve('src/data/priority-direct-answers.json'), 'utf8'));
 // Preserve established answers outside the checked source-based priority layer.
 // Current route metadata supplies sources and review status, not permission to
