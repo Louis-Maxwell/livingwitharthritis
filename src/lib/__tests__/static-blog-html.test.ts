@@ -342,3 +342,17 @@ describe("static blog HTML for Soft 404s", () => {
   });
 
 });
+
+it("replaces the retired urgent advice in the real generated article fallback", () => {
+  const html = rewriteHead(TEMPLATE, "/blog/topical-nsaids-often-overlooked-often-effective");
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const fallback = doc.querySelector("#seo-fallback");
+  expect(fallback?.textContent).not.toContain("New swelling, fever, or rapid loss of function deserve same-week review.");
+  const warning = [...(fallback?.querySelectorAll("li") || [])].find(li => li.textContent?.includes("Ask for an urgent GP appointment or contact NHS 111 where available"));
+  expect(warning?.textContent).toContain("Call 999 in an emergency.");
+  expect([...warning!.querySelectorAll("a")].map(link => link.getAttribute("href"))).toEqual([
+    "https://www.nhs.uk/conditions/septic-arthritis/",
+    "https://www.nhs.uk/symptoms/joint-pain/",
+    "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
+  ]);
+});
