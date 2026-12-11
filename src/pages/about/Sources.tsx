@@ -63,7 +63,7 @@ const Sources = () => {
       author: {
         "@type": "Person",
         name: "Maxwell",
-        jobTitle: "Band 8 Advanced Practice Physiotherapist",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         affiliation: { "@type": "Organization", name: "Chartered Society of Physiotherapy" },
       },

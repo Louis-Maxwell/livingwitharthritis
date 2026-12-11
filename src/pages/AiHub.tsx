@@ -62,7 +62,7 @@ export default function AiHub() {
     mainEntity: {
       "@type": "Person",
       name: "Maxwell",
-      jobTitle: "Band 8 Advanced Practice Physiotherapist",
+      jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
       identifier: "HCPC PH128483",
     },
   };

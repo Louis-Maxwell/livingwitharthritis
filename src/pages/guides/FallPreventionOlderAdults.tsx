@@ -24,7 +24,7 @@ export default function FallPreventionOlderAdults() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Fall Prevention for Older Adults with Arthritis',
       description: 'Evidence-based fall prevention for older adults with arthritis. Balance training, strength, home safety and immediate response after a fall.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
+      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
       datePublished: '2026-06-21', dateModified: '2026-08-22',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/fall-prevention-older-adults',
@@ -84,7 +84,7 @@ export default function FallPreventionOlderAdults() {
         about falling.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="risk" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. Understanding fall risk in arthritis</h2>

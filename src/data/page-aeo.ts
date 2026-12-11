@@ -446,7 +446,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     faqs: [
       { q: "What does Living With Arthritis offer for free?", a: "Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed." },
       { q: "Who is Living With Arthritis for?", a: "Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team." },
-      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, a physiotherapist and Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
+      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, a physiotherapist and Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
       { q: "What is the charity number?", a: "1218461 (England and Wales)." },
       { q: "Where is the charity based?", a: "We are a UK charity (England and Wales, no. 1218461) serving people across the United Kingdom online. Living With Arthritis operates UK-wide online and by phone, and does not publish a street address. Contact info@livingwitharthritis.org.uk or 07760 512 084." },
     ],

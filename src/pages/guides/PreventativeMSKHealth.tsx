@@ -26,7 +26,7 @@ export default function PreventativeMSKHealth() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Preventative MSK Health: Stop Arthritis Before It Spreads',
       description: 'How adults aged 40–60 can prevent arthritis progression. Early signs, posture, load management, and when to seek a physio.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
+      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
       publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
       datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/preventative-msk-health',
@@ -66,7 +66,7 @@ export default function PreventativeMSKHealth() {
         Yes. Early intervention — within weeks, not years — significantly reduces joint damage. Building strength, managing weight, treating injuries promptly, and adjusting daily load preserves cartilage and slows progression. Most adults aged 40–60 have a 5–10 year window to change their arthritis trajectory.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="signs" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. Recognising early arthritis signs</h2>

@@ -60,6 +60,6 @@ export function libraryAboutNote(slug: string): { heading: string; body: string 
     heading: "About this page",
     body: isLibraryReviewPending(slug)
       ? `This updated page is awaiting separate clinical review. ${safety}`
-      : `Written by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483), and clinically reviewed. ${safety}`,
+      : `Written by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), and clinically reviewed. ${safety}`,
   };
 }

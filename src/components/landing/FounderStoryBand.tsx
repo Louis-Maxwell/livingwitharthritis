@@ -27,7 +27,7 @@ const FounderStoryBand = memo(() => {
           {/* Body copy */}
           <div className="prose prose-sm md:prose-base max-w-none text-foreground/80 space-y-4 mb-8">
             <p>
-              Louis Maxwell is a Band 8 Advanced Practice Physiotherapist (HCPC PH128483).
+              Louis Maxwell is a Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483).
               When he was diagnosed with lumbar spine degeneration at just 28, he expected clear
               guidance. Instead, his GP handed him a sheet of home exercises — nothing else.
             </p>
