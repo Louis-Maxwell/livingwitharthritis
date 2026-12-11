@@ -59,8 +59,23 @@ const APPROVED_DAILY_LIVING_WARNINGS = new Map(Object.entries({
   }
 }));
 
+// Two exact text replacements approved for this single planner article.
+const APPROVED_DAILY_PLANNER_WARNINGS = [
+  [
+    "Speak to your GP or specialist team if fatigue, pain or stiffness is getting worse, your plan is no longer manageable, or you are struggling with daily tasks. Get same-day help from your GP or NHS 111 if a joint becomes hot and swollen and you feel unwell or have a temperature. Call 999 in an emergency.",
+    "Speak to your GP or specialist team if fatigue, pain or stiffness is getting worse, your plan is no longer manageable, or you are struggling with daily tasks. Ask for an urgent GP appointment or contact NHS 111 where available if severe pain starts suddenly in one joint, a painful joint becomes hot and swollen, the skin around a painful joint changes colour, or the joint suddenly becomes hard to move. Get urgent advice if you have joint pain and feel unwell, feverish or shivery. Do not wait for a fever. In Northern Ireland, contact your GP or the GP out-of-hours service. Go to A&amp;E if you cannot walk or put weight on the joint, or if you have severe joint pain after a fall or injury. Call 999 in a life-threatening emergency. <span>(Sources: <a href=\"https://www.nice.org.uk/guidance/ng219/chapter/recommendations\">NICE NG219: recommendations 1.1.3–1.1.4</a>; <a href=\"https://www.nhs.uk/conditions/septic-arthritis/\">NHS: Septic arthritis</a>; <a href=\"https://www.nhs.uk/symptoms/joint-pain/\">NHS: Joint pain</a>; <a href=\"https://www.nidirect.gov.uk/articles/gp-out-hours-service\">nidirect: GP out-of-hours service</a>; <a href=\"https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/\">NHS: When to call 999</a>.)</span>"
+  ],
+  [
+    "If you feel very unwell, call 999 or go to A&amp;E. For urgent advice, contact NHS 111.",
+    "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service."
+  ]
+];
+
 export function correctApprovedUrgentJointSymptoms(slug, html) {
   if (typeof html !== 'string') return html;
+  if (slug === 'daily-arthritis-planner-printable') {
+    return APPROVED_DAILY_PLANNER_WARNINGS.reduce((body, [before, after]) => body.replace(before, after), html);
+  }
   const dailyLiving = APPROVED_DAILY_LIVING_WARNINGS.get(slug);
   if (dailyLiving) return html.replace(dailyLiving.before, dailyLiving.after);
   if (!APPROVED_ARTICLE_SLUGS.has(slug)) return html;
