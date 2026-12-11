@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import MotivationMarquee from "../MotivationMarquee";
@@ -6,11 +6,17 @@ import MotivationMarquee from "../MotivationMarquee";
 const css = readFileSync("src/index.css", "utf8");
 
 describe("encouragement banner", () => {
-  it("shows the exact sentence once, as static readable text", () => {
+  it("shows the exact sentence with one accessible copy and an operable pause", () => {
     const { container } = render(<MotivationMarquee />);
     expect(screen.getByRole("region", { name: "A little encouragement" })).toBeInTheDocument();
     expect(container.querySelector(".motivation-marquee__text")?.textContent).toBe("Nothing is impossible until you make it happen !!");
-    expect(container.querySelector(".motivation-marquee__track")).toBeNull();
+    const track = container.querySelector(".motivation-marquee__track");
+    expect(track?.querySelectorAll("p:not([aria-hidden])")).toHaveLength(1);
+    expect(track?.querySelectorAll('p[aria-hidden="true"]')).toHaveLength(1);
+    fireEvent.click(screen.getByRole("button", { name: "Pause scrolling message" }));
+    expect(track).toHaveAttribute("data-paused", "true");
+    fireEvent.click(screen.getByRole("button", { name: "Resume scrolling message" }));
+    expect(track).toHaveAttribute("data-paused", "false");
   });
 
   it("places the ribbon directly after the hero, before the job router", () => {
@@ -28,5 +34,7 @@ describe("encouragement banner", () => {
     expect(block).toContain("font-weight: 800");
     expect(block).toContain("@media (prefers-reduced-motion: reduce)");
     expect(block).toContain("animation: none");
+    expect(block).toContain("translateX(-100%)");
+    expect(block).toContain("min-height: 44px");
   });
 });
