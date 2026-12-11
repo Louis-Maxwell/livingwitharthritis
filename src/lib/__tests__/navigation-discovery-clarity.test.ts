@@ -4,10 +4,10 @@ const read = (path: string) => readFileSync(path, 'utf8');
 describe('navigation discovery clarity', () => {
   it('keeps the visible tagline outside the homepage control (WCAG 2.5.3 Label in Name)', () => {
     const header = read('src/components/Header.tsx');
-    const btn = header.match(/<button[\s\S]*?navigate\("\/"\)[\s\S]*?<\/button>/);
+    const btn = header.match(/<Link\s+to="\/"[\s\S]*?<\/Link>/);
     expect(btn).toBeTruthy();
     // The control's visible text must be part of its accessible name: the
-    // tagline stays visible but outside the button, and the button names
+    // tagline stays visible but outside the link, and the button names
     // itself from its own content (no overriding aria-label).
     expect(btn![0]).not.toContain('Motion is Lotion');
     expect(btn![0]).not.toContain('aria-label');
