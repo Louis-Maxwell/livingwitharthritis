@@ -417,7 +417,7 @@ it("renders the six approved main flare changes without doing the separately hel
   const route = "/blog/arthritis-flare-up-what-to-do";
   const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
   const text = doc.querySelector("#seo-fallback")?.textContent;
-  const item = readEmbeddedBlogArticle(doc, "arthritis-flare-up-what-to-do")!;
+  const item = readEmbeddedBlogArticle<{ slug?: string; citations: { label: string }[]; direct_answer: string; key_takeaways: string[]; content: string }>(doc, "arthritis-flare-up-what-to-do")!;
   const pairs = [
   [
     "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.",
@@ -444,10 +444,12 @@ it("renders the six approved main flare changes without doing the separately hel
     "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service."
   ]
 ];
+  const articleText = new DOMParser().parseFromString(item.content, "text/html").body.textContent;
+  const embeddedText = [item.direct_answer, ...item.key_takeaways, articleText].join("\n");
   for (const [old, revised] of pairs) {
     expect(text).not.toContain(old);
     expect(text).toContain(revised);
-    expect(JSON.stringify(item).replaceAll("&amp;", "&").replace(/<[^>]*>/g, "")).toContain(revised);
+    expect(embeddedText).toContain(revised);
   }
   expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
   for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
@@ -459,7 +461,7 @@ it("aligns the reviewed home article and flare hub takeaways without changing la
   const urgent = "Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever.";
   const slug = "managing-arthritis-flare-ups-at-home";
   const home = new DOMParser().parseFromString(rewriteHead(TEMPLATE, `/blog/${slug}`), "text/html");
-  const item = readEmbeddedBlogArticle(home, slug)!;
+  const item = readEmbeddedBlogArticle<{ slug?: string; direct_answer: string; key_takeaways: string[]; content: string }>(home, slug)!;
   expect(item.direct_answer).toContain(`${urgent} Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.`);
   expect(item.key_takeaways).toContain(urgent);
   expect(item.content).toContain("Seek urgent medical advice for sudden severe joint pain or swelling, a hot or red joint");
