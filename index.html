@@ -229,12 +229,6 @@
     <!-- JSON-LD: WebSite (no SearchAction — /search is SPA-only; Semrush Sitelinks Search box flags invalid targets) -->
     <script id="root-website-jsonld" type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://livingwitharthritis.org.uk/#website","name":"Living With Arthritis","url":"https://livingwitharthritis.org.uk/","inLanguage":"en-GB","description":"Find clear information about arthritis and practical tools for everyday life. Explore joint-exercise guides, a symptom and flare tracker, UK benefits information and help while waiting for NHS appointments. Start with the resource that matches your question, and check the guidance with your healthcare team when making decisions about your own care.","about":["Living with arthritis in the United Kingdom","Osteoarthritis","Rheumatoid arthritis","Joint pain","Frailty and musculoskeletal health","UK disability benefits for arthritis"],"mentions":[{"@type":"Thing","name":"NICE osteoarthritis exercise guidance"},{"@type":"Thing","name":"NHS rheumatology and physiotherapy pathways"},{"@type":"Thing","name":"PIP, Attendance Allowance and Access to Work"}],"publisher":{"@id":"https://livingwitharthritis.org.uk/#organization"}}</script>
 
-    <!-- JSON-LD: LocalBusiness. Town + postcode only — no street address.
-         The organisation's street address is the owner's home address and
-         is never published. id lets RootOrganizationSchema refresh this node
-         on hydrate instead of emitting a second copy. -->
-    <script id="root-localbusiness-jsonld" type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Living With Arthritis","url":"https://livingwitharthritis.org.uk/","telephone":"+44 7760 512 084","email":"info@livingwitharthritis.org.uk","address":{"@type":"PostalAddress","addressLocality":"Crewe","postalCode":"CW1 3FJ","addressCountry":"GB"}}</script>
-
   <!-- Per-route og:title, og:description, og:url and twitter equivalents are
        emitted via react-helmet-async (SeoHead) on every page. Do not duplicate
        them statically here — duplicate property names confuse social crawlers
