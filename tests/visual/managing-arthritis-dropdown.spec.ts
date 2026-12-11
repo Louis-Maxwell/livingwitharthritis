@@ -1,5 +1,5 @@
 /**
- * Playwright test — Managing Arthritis header dropdown scroll behaviour.
+ * Playwright test — Living Well header dropdown scroll behaviour.
  *
  * Verifies that at a short desktop viewport (where the dropdown's
  * `max-h-[calc(100vh-8rem)]` can't fit all 13 sub-items) the container
@@ -15,7 +15,7 @@ import { test, expect } from "@playwright/test";
 
 const BASE_URL = process.env.PLAYWRIGHT_BASE_URL ?? "http://localhost:8080";
 
-test("Managing Arthritis dropdown scrolls to reveal every item", async ({ browser }) => {
+test("Living Well dropdown scrolls to reveal every item", async ({ browser }) => {
   test.setTimeout(90_000);
   // 1280px wide keeps the desktop nav; 600px tall forces overflow
   // (max-h = min(70vh, 32rem) ≈ 420px at 600px tall, and 13 rows > that).
@@ -27,11 +27,11 @@ test("Managing Arthritis dropdown scrolls to reveal every item", async ({ browse
 
   // 2. Open the dropdown (top-level is a Link with preventDefault when it has subs).
   const trigger = page.getByRole("navigation", { name: /main navigation/i })
-    .getByRole("link", { name: /^Managing Arthritis$/i });
+    .getByRole("link", { name: /^Living Well$/i });
   await trigger.click();
   await expect(trigger).toHaveAttribute("aria-expanded", "true");
 
-  const menu = page.getByRole("menu", { name: /Managing Arthritis submenu/i });
+  const menu = page.getByRole("menu", { name: /Living Well submenu/i });
   await expect(menu).toBeVisible();
 
   // 3. Scroll container is the first child div of the role="menu" wrapper.
