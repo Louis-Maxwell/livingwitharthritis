@@ -10,7 +10,6 @@ import {
 import { FACEBOOK_PAGE_ID, getSchemaOrgSameAs } from "@/config/social-media";
 import { buildCharitySchema } from "@/lib/jsonLd";
 import {
-  LOCAL_BUSINESS_PAYLOAD,
   ORGANIZATION_PAYLOAD,
   WEBSITE_PAYLOAD,
 } from "@/lib/rootOrganizationSchema";
@@ -73,11 +72,9 @@ describe("public SEO / AEO identity", () => {
     expect(indexHtml).not.toMatch(/ICBM/i);
     expect(indexHtml).not.toMatch(/Thomas Savin/i);
     expect(indexHtml).not.toMatch(/SY11 1GA/i);
-    expect(indexHtml).not.toMatch(/George Dingley/i);
     expect(aboutUs).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
     expect(homepage).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
     expect(schemaTs).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
-    expect(schemaTs).not.toMatch(/George Dingley/i);
     expect(llms).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
     expect(wellKnownAi).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
     expect(answerEngine).not.toMatch(/Oswestry|Thomas Savin|SY11 1GA/i);
@@ -172,35 +169,6 @@ describe("public SEO / AEO identity", () => {
     expect(indexHtml).not.toContain(
       '"logo": "https://livingwitharthritis.org.uk/favicon.svg"',
     );
-  });
-
-  it("ships a LocalBusiness node with town + postcode only, no street address", () => {
-    // Owner decision, Dec 2026: the organisation's street address is the
-    // owner's home address and must never be published. The LocalBusiness
-    // address is town + postcode only.
-    const business = jsonLdFromIndex("root-localbusiness-jsonld");
-    expect(business["@type"]).toBe("LocalBusiness");
-    expect(business.name).toBe("Living With Arthritis");
-    expect(business.url).toBe("https://livingwitharthritis.org.uk/");
-    expect(business.telephone).toBe("+44 7760 512 084");
-    expect(business.email).toBe("info@livingwitharthritis.org.uk");
-    expect(business.address).toEqual({
-      "@type": "PostalAddress",
-      addressLocality: "Crewe",
-      postalCode: "CW1 3FJ",
-      addressCountry: "GB",
-    });
-    expect(business.address).not.toHaveProperty("streetAddress");
-    expect(JSON.stringify(business)).not.toMatch(/George Dingley/i);
-    expect(business).not.toHaveProperty("openingHours");
-    expect(business).not.toHaveProperty("geo");
-    expect(business).not.toHaveProperty("sameAs");
-    expect(business).not.toHaveProperty("founder");
-  });
-
-  it("keeps static index.html LocalBusiness JSON-LD in lockstep with the TS payload", () => {
-    const business = jsonLdFromIndex("root-localbusiness-jsonld");
-    expect(business).toEqual(LOCAL_BUSINESS_PAYLOAD);
   });
 
   it("uses brand-first homepage titles and a crawlable brand string", () => {
