@@ -10,6 +10,17 @@ import pages from '@/data/approvedHubPages.json';
 
 type PagePath = keyof typeof pages;
 
+/** Paragraphs support one inline link form without changing the visible words: [label](/internal-path).
+    Only internal absolute paths are linkified; every other character renders as plain text exactly as before. */
+function renderInlineLinks(text: string) {
+  return text.split(/(\[[^\]]+\]\(\/[^)]+\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/);
+    return m
+      ? <Link key={i} className="underline underline-offset-4 hover:no-underline" to={m[2]}>{m[1]}</Link>
+      : part;
+  });
+}
+
 /** A section may carry internal links (the JSON type is inferred per page, so the shape is stated here). */
 interface HubSection {
   heading: string;
@@ -47,7 +58,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
         </nav>
         {page.sections.map((section, index) => <section aria-labelledby={`hub-section-${index}`} key={section.heading} className="space-y-4">
           <h2 id={`hub-section-${index}`} className="font-display text-2xl md:text-3xl font-bold">{section.heading}</h2>
-          {section.paragraphs.map(paragraph => <p key={paragraph} className="text-base md:text-lg leading-relaxed">{paragraph}</p>)}
+          {section.paragraphs.map(paragraph => <p key={paragraph} className="text-base md:text-lg leading-relaxed">{renderInlineLinks(paragraph)}</p>)}
           {section.links?.map(link => <p key={link.href} className="text-base md:text-lg leading-relaxed"><Link className="underline underline-offset-4 hover:no-underline font-medium" to={link.href}>{link.label}</Link></p>)}
           {section.sources.length > 0 && <div className="text-sm leading-relaxed text-muted-foreground"><p>Sources</p><ul className="list-disc pl-5 space-y-2">{section.sources.map(source => <li key={source.url}><a className="underline underline-offset-4 hover:no-underline focus-visible:outline focus-visible:outline-2" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}</ul></div>}
         </section>)}
