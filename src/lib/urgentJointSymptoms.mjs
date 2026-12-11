@@ -47,8 +47,23 @@ const APPROVED_ARTICLE_SLUGS = new Set([
 ]);
 const OLD_URGENT_TEXT = "New swelling, fever, or rapid loss of function deserve same-week review.";
 const NEW_URGENT_HTML = "Ask for an urgent GP appointment or contact NHS 111 where available if you have sudden severe pain in one joint, new swelling that feels hot or changes the colour of the skin, sudden difficulty moving a joint, or joint pain with a fever, shivering or feeling unwell. In Northern Ireland, contact your GP or the GP out-of-hours service. Go to A&amp;E if you cannot walk or put weight on the joint, or if you have severe joint pain after a fall or injury. Call 999 in an emergency. <span>(Sources: <a href=\"https://www.nhs.uk/conditions/septic-arthritis/\">NHS: Septic arthritis</a>; <a href=\"https://www.nhs.uk/symptoms/joint-pain/\">NHS: Joint pain</a>; <a href=\"https://www.nidirect.gov.uk/articles/gp-out-hours-service\">nidirect: GP out-of-hours service</a>.)</span>";
+// Separately approved gardening and cooking copy. Retain all other article advice.
+const APPROVED_DAILY_LIVING_WARNINGS = new Map(Object.entries({
+  "arthritis-and-gardening-uk": {
+    "before": "Get urgent advice the same day from your GP or NHS 111 if a joint becomes hot, swollen and very painful, especially with a fever, or if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection.",
+    "after": "Ask for an urgent GP appointment or contact NHS 111 where available if severe pain starts suddenly in one joint, a painful joint becomes hot and swollen, or the skin around the joint changes colour. Get urgent advice if you suddenly find it hard to move the joint, or if you have joint pain and feel unwell, feverish or shivery. Do not wait for a fever. In Northern Ireland, contact your GP or the GP out-of-hours service. Go to A&amp;E if you cannot walk or put weight on the joint, or have severe joint pain after a fall or injury. Call 999 in an emergency. <span>(Sources: <a href=\"https://www.nhs.uk/conditions/septic-arthritis/\">NHS: Septic arthritis</a>; <a href=\"https://www.nhs.uk/symptoms/joint-pain/\">NHS: Joint pain</a>; <a href=\"https://www.nidirect.gov.uk/articles/gp-out-hours-service\">nidirect: GP out-of-hours service</a>.)</span> Get urgent advice the same day from your GP or NHS 111 if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection."
+  },
+  "cooking-with-arthritis-uk": {
+    "before": "See a GP the same day if a joint becomes hot, swollen and very painful, especially with a fever.",
+    "after": "Ask for an urgent GP appointment or contact NHS 111 where available if severe pain starts suddenly in one joint, a painful joint becomes hot and swollen, or the skin around the joint changes colour. Get urgent advice if you suddenly find it hard to move the joint, or if you have joint pain and feel unwell, feverish or shivery. Do not wait for a fever. In Northern Ireland, contact your GP or the GP out-of-hours service. Go to A&amp;E if you cannot walk or put weight on the joint, or have severe joint pain after a fall or injury. Call 999 in an emergency. <span>(Sources: <a href=\"https://www.nhs.uk/conditions/septic-arthritis/\">NHS: Septic arthritis</a>; <a href=\"https://www.nhs.uk/symptoms/joint-pain/\">NHS: Joint pain</a>; <a href=\"https://www.nidirect.gov.uk/articles/gp-out-hours-service\">nidirect: GP out-of-hours service</a>.)</span>"
+  }
+}));
+
 export function correctApprovedUrgentJointSymptoms(slug, html) {
-  if (typeof html !== 'string' || !APPROVED_ARTICLE_SLUGS.has(slug)) return html;
+  if (typeof html !== 'string') return html;
+  const dailyLiving = APPROVED_DAILY_LIVING_WARNINGS.get(slug);
+  if (dailyLiving) return html.replace(dailyLiving.before, dailyLiving.after);
+  if (!APPROVED_ARTICLE_SLUGS.has(slug)) return html;
   return html.replace(OLD_URGENT_TEXT, NEW_URGENT_HTML);
 }
 
