@@ -1,13 +1,17 @@
 import { useEffect } from "react";
-import { ORGANIZATION_PAYLOAD, WEBSITE_PAYLOAD } from "@/lib/rootOrganizationSchema";
+import {
+  LOCAL_BUSINESS_PAYLOAD,
+  ORGANIZATION_PAYLOAD,
+  WEBSITE_PAYLOAD,
+} from "@/lib/rootOrganizationSchema";
 
 /**
- * Sitewide NGO + MedicalOrganization + WebSite JSON-LD.
+ * Sitewide NGO + WebSite + LocalBusiness JSON-LD.
  * Strengthens entity disambiguation for LLMs and search engines.
  * Mounted once at root via App.tsx. Injected via useEffect (per project
  * memory — never via Helmet). Static copies with the same script ids live
  * in index.html for non-JS crawlers; this component refreshes those nodes
- * instead of emitting a second Organization / WebSite block.
+ * instead of emitting a second Organization / WebSite / LocalBusiness block.
  */
 function upsertJsonLd(id: string, payload: unknown): HTMLScriptElement | null {
   const existing = document.getElementById(id);
@@ -30,6 +34,7 @@ export default function RootOrganizationSchema() {
     const created = [
       upsertJsonLd("root-organization-jsonld", ORGANIZATION_PAYLOAD),
       upsertJsonLd("root-website-jsonld", WEBSITE_PAYLOAD),
+      upsertJsonLd("root-localbusiness-jsonld", LOCAL_BUSINESS_PAYLOAD),
     ].filter((node): node is HTMLScriptElement => Boolean(node));
     return () => {
       for (const script of created) script.remove();
