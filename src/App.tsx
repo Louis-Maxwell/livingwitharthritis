@@ -215,6 +215,7 @@ const PreventativeMSKHealth = lazyWithRetry(() => import("./pages/guides/Prevent
 const BoneDensityOsteoporosis = lazyWithRetry(() => import("./pages/guides/BoneDensityOsteoporosis"));
 const FallPreventionOlderAdults = lazyWithRetry(() => import("./pages/guides/FallPreventionOlderAdults"));
 const Arthritis = lazyWithRetry(() => import("./pages/conditions/Arthritis"));
+const ArthritisTreatment = lazyWithRetry(() => import("./pages/conditions/ArthritisTreatment"));
 const MusculoskeletalHealth = lazyWithRetry(() => import("./pages/guides/MusculoskeletalHealth"));
 const DisabilitySupport = lazyWithRetry(() => import("./pages/guides/DisabilitySupport"));
 const PetsHub = lazyWithRetry(() => import("./pages/PetsHub"));
@@ -394,6 +395,7 @@ function AnimatedRoutes() {
         <Route path="/guides/bone-density-osteoporosis" element={<GuideLayout currentPath="/guides/bone-density-osteoporosis"><BoneDensityOsteoporosis /></GuideLayout>} />
         <Route path="/guides/fall-prevention-older-adults" element={<GuideLayout currentPath="/guides/fall-prevention-older-adults"><FallPreventionOlderAdults /></GuideLayout>} />
         <Route path="/conditions/arthritis" element={<Arthritis />} />
+        <Route path="/conditions/arthritis-treatment" element={<ArthritisTreatment />} />
         <Route path="/arthritis" element={<ApprovedArthritisHub path="/arthritis" />} />
         <Route path="/symptoms" element={<ApprovedArthritisHub path="/symptoms" />} />
         <Route path="/guides/musculoskeletal-health" element={<GuideLayout currentPath="/guides/musculoskeletal-health"><MusculoskeletalHealth /></GuideLayout>} />
