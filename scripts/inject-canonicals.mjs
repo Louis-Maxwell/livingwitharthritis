@@ -76,7 +76,12 @@ const readJson = (path) =>
 
 // Vite build manifest (build.manifest in vite.config.ts). Used to preload a
 // route's own chunk from its static HTML so it downloads alongside the entry
-// bundle instead of only after the entry has run.
+// bundle instead of only after the entry has run. Only the route chunk
+// itself is preloaded: preloading its full static-import closure put 56
+// modulepreload tags (~241 KB gzip) on every blog article, competing with
+// the entry bundle and LCP image before paint. The route's dependencies
+// still download in parallel via Vite's runtime preload helper when the
+// router imports the route.
 const VITE_MANIFEST = readJson(join(DIST, ".vite", "manifest.json"));
 const BLOG_POST_ENTRY = "src/pages/BlogPost.tsx";
 const CRITICAL_ROUTE_ENTRIES = {
@@ -84,20 +89,10 @@ const CRITICAL_ROUTE_ENTRIES = {
   "/conditions/osteoarthritis": "src/pages/conditions/Osteoarthritis.tsx",
 };
 
-/** The chunk for `entry` plus its static imports, as /assets/... URLs. */
+/** The route's own chunk as a /assets/... URL (critical preload only). */
 export function chunkPreloadUrls(manifest, entry) {
-  const seen = new Set();
-  const urls = [];
-  const visit = (key) => {
-    if (seen.has(key)) return;
-    seen.add(key);
-    const chunk = manifest[key];
-    if (!chunk?.file) return;
-    urls.push(`/${chunk.file}`);
-    for (const dep of chunk.imports ?? []) visit(dep);
-  };
-  visit(entry);
-  return urls;
+  const chunk = manifest[entry];
+  return chunk?.file ? [`/${chunk.file}`] : [];
 }
 
 /** Adds modulepreload links for `urls` that the HTML does not already load. */
