@@ -8517,7 +8517,15 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-12-12
 Q: How to Manage Arthritis Flare-Ups at Home
-A: To manage arthritis flare-ups at home, reduce demanding activities, pace yourself, take short rests and keep your joints moving gently where comfortable. Heat or cold may help some symptoms. Continue medicines as prescribed and speak to a pharmacist or healthcare professional if unsure. Seek medical advice for severe, unusual or persistent symptoms.
+A: To manage arthritis flare-ups at home, reduce demanding activities, pace yourself and keep joints moving gently where comfortable. Heat or cold may help some symptoms. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.
+> [!NOTE]
+> Reduce demanding activity during a flare, but keep joints moving gently if you can.
+> [!NOTE]
+> Heat or cold may ease symptoms for some people; use a wrapped pack and limit how long it stays on the skin.
+> [!NOTE]
+> Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever.
+> [!NOTE]
+> Ask your clinician before changing prescribed medicines during a flare.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
