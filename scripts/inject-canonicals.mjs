@@ -452,6 +452,7 @@ function withHubSpotlight(route, data) {
 // PDFs remain downloads; the knee tool is an indexable supplemental page.
 const STATIC_RESOURCES = new Set([
   "/resources/knee-joint-map.html",
+  "/resources/ankle-exercise-programme.html",
   "/resources/gp-appointment-symptom-medication-tracker.pdf",
   "/resources/flare-up-daily-log.pdf",
   "/resources/chair-exercise-guide.pdf",
@@ -1221,4 +1222,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-}
+  }
