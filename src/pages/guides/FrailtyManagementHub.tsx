@@ -4,6 +4,7 @@ import SeoHead from '@/components/SeoHead';
 import AnswerBox from '@/components/seo/AnswerBox';
 import { injectJsonLd, buildBreadcrumb } from '@/lib/jsonLd';
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import { FRAILTY_ARTICLE_LINKS } from "@/data/hubArticleLinks";
 
 const FAQS = [
   { q: 'What is frailty?', a: 'Frailty is a clinical state of reduced reserve and resilience across multiple body systems, leaving older adults more vulnerable to falls, hospital admission and slower recovery.' },
@@ -126,6 +127,18 @@ export default function FrailtyManagementHub() {
           <li><Link to="/guides/bone-density-osteoporosis" className="text-primary underline">Bone density &amp; osteoporosis</Link></li>
           <li><Link to="/guides/arthritis-peer-support" className="text-primary underline">Arthritis peer support</Link></li>
           <li><Link to="/conditions/osteoarthritis" className="text-primary underline">Osteoarthritis guide</Link></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="frailty-articles-heading" className="mb-12">
+        <h2 id="frailty-articles-heading" className="text-2xl font-bold mb-4">Frailty and arthritis articles</h2>
+        <p className="mb-4 leading-relaxed">Practical guides on living with arthritis and frailty day to day — home, care, medicines, falls, food, sleep and support.</p>
+        <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+          {FRAILTY_ARTICLE_LINKS.map((article) => (
+            <li key={article.slug}>
+              <Link to={`/blog/${article.slug}`} className="text-primary underline underline-offset-2">{article.title}</Link>
+            </li>
+          ))}
         </ul>
       </section>
 
