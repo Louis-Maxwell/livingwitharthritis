@@ -9728,6 +9728,16 @@
       "statusCode": 301
     },
     {
+      "source": "/knee-arthritis-exercises-what-to-do-and-avoid",
+      "destination": "/blog/knee-arthritis-exercises-what-to-do-and-avoid",
+      "statusCode": 301
+    },
+    {
+      "source": "/foods-to-avoid-with-arthritis-practical-guide",
+      "destination": "/blog/foods-to-avoid-with-arthritis-practical-guide",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
