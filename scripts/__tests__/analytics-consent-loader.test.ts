@@ -41,14 +41,45 @@ function boot(initial: Record<string, string> = {}, storageThrows = false, href 
   return { stored, scripts, events, win, go, back, acceptEvent: () => listeners["cookie-consent-accepted"](), load: () => (win.__loadAnalytics as () => void)() };
 }
 
+function commands(app: ReturnType<typeof boot>) {
+  return (app.win.dataLayer as IArguments[]).map((entry) => Array.from(entry) as unknown[]);
+}
+
+/** Google's gcs flag: G1 + ad_storage + analytics_storage (1 granted, 0 denied). */
+function gcsFrom(queue: unknown[][]) {
+  let ads = "denied";
+  let analytics = "denied";
+  for (const command of queue) {
+    if (command[0] !== "consent" || (command[1] !== "default" && command[1] !== "update")) continue;
+    const state = command[2] as { ad_storage?: string; analytics_storage?: string };
+    if (state.ad_storage) ads = state.ad_storage;
+    if (state.analytics_storage) analytics = state.analytics_storage;
+  }
+  return `G1${ads === "granted" ? "1" : "0"}${analytics === "granted" ? "1" : "0"}`;
+}
+
 describe("shipped consent loader", () => {
-  it("exposes one immutable configured target without loading analytics before consent", () => {
+  it("exposes one immutable configured target and loads cookieless GA before a choice", () => {
     const app = boot();
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
     expect(Reflect.set(app.win, "__LWA_GA4_ID__", "G-UNVERIFIED")).toBe(false);
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
-    expect(app.scripts).toEqual([]);
-    expect(app.win.gtag).toBeUndefined();
+    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    const queue = commands(app);
+    expect(queue[0]).toEqual(["consent", "default", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "denied",
+      wait_for_update: 500,
+      url_passthrough: false,
+      ads_data_redaction: true,
+    }]);
+    const configAt = queue.findIndex((command) => command[0] === "config");
+    const defaultAt = queue.findIndex((command) => command[0] === "consent" && command[1] === "default");
+    expect(defaultAt).toBeGreaterThanOrEqual(0);
+    expect(configAt).toBeGreaterThan(defaultAt);
+    expect(gcsFrom(queue)).toBe("G100");
   });
   it.each([
     {},
@@ -62,9 +93,9 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts).toHaveLength(0);
+    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
     expect(app.events).toHaveLength(0);
-    expect(app.win.gtag).toBeUndefined();
+    expect(gcsFrom(commands(app))).toBe("G100");
   });
 
   it("sets the Clarity consent signal (ads denied) before the tag, only after consent", () => {
@@ -80,7 +111,8 @@ describe("shipped consent loader", () => {
   it("fails closed when storage is unavailable", () => {
     const app = boot({}, true);
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(0);
+    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(gcsFrom(commands(app))).toBe("G100");
   });
 
   it.each([
@@ -93,10 +125,24 @@ describe("shipped consent loader", () => {
     expect(app.scripts).toHaveLength(3);
     expect(app.scripts.some((s) => String(s.src).includes("clarity.ms"))).toBe(false);
     expect(app.events).toEqual(["analytics-ready"]);
-    const queue = app.win.dataLayer as IArguments[];
-    const config = Array.from(queue[1]);
-    expect(config[0]).toBe("config");
-    expect(config[2]).toEqual({ send_page_view: false, page_location: "https://livingwitharthritis.org.uk/contact", page_referrer: "https://example.org/" });
+    const queue = commands(app);
+    const config = queue.find((command) => command[0] === "config");
+    expect(config?.[2]).toEqual({ send_page_view: false, page_location: "https://livingwitharthritis.org.uk/contact", page_referrer: "https://example.org/" });
+    expect(queue.findIndex((command) => command[0] === "consent" && command[1] === "default")).toBeLessThan(queue.findIndex((command) => command[0] === "config"));
+  });
+
+  it("reapplies Accept All before config so the first hit is gcs=G111", () => {
+    const app = boot({ lwa_cv3: JSON.stringify({ a: true, p: true, m: true }) });
+    const queue = commands(app);
+    const update = queue.find((command) => command[0] === "consent" && command[1] === "update");
+    expect(update?.[2]).toEqual({
+      analytics_storage: "granted",
+      ad_storage: "granted",
+      ad_user_data: "granted",
+      ad_personalization: "granted",
+    });
+    expect(queue.findIndex((command) => command[1] === "update")).toBeLessThan(queue.findIndex((command) => command[0] === "config"));
+    expect(gcsFrom(queue)).toBe("G111");
   });
 
   it.each([
@@ -109,14 +155,14 @@ describe("shipped consent loader", () => {
     ["/blog/pip-for-arthritis-uk", "/blog/pip-for-arthritis-uk"],
   ])("keeps bootstrap contact identifiers out of page_location: %s", (path, safePath) => {
     const app = boot({ lwa_cv3: JSON.stringify({ a: true }) }, false, `https://livingwitharthritis.org.uk${path}?q=private#private`);
-    const config = Array.from((app.win.dataLayer as IArguments[])[1]);
+    const config = commands(app).find((command) => command[0] === "config")!;
     expect(config[2]).toEqual({ send_page_view: false, page_location: `https://livingwitharthritis.org.uk${safePath}`, page_referrer: "https://example.org/" });
   });
 
   it("can load after an initially denied choice becomes accepted", () => {
     const app = boot({ lwa_cv3: JSON.stringify({ a: false }) });
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(0);
+    expect(app.scripts).toHaveLength(1);
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();

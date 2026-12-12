@@ -75,7 +75,7 @@ const CookiesPolicy = () => (
             <p>These cookies allow us to remember your preferences and choices (such as your language or region) to provide a more personalised experience. They may also be used to provide services you have requested, such as remembering items in a donation form.</p>
 
             <h3 className="text-lg font-semibold text-foreground mt-5 mb-2">Analytics Cookies</h3>
-            <p>We use analytics cookies to understand how visitors interact with our website. This helps us improve our content, navigation and overall experience. The information collected is aggregated and anonymous. We do not use this data to identify individual visitors.</p>
+            <p>Before you choose, Google Analytics (measurement ID G-ZLLSD3PXZ9) loads with cookies turned off. It can send a cookieless measurement of the page, which does not store an analytics cookie on your device. If you choose Accept All, or turn on analytics in Customise, analytics cookies may then be used. Advertising cookies stay off unless you also opt in to marketing. If you choose Essential Only, measurement stays cookieless. This helps us understand how the site is used. It is not a way for us to identify you.</p>
 
             <h3 className="text-lg font-semibold text-foreground mt-5 mb-2">Payment Cookies</h3>
             <p>Donations open our GoFundMe campaign in a new tab. GoFundMe may set its own cookies on that site. We do not take card payments on this website.</p>

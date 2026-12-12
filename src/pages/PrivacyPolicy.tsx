@@ -79,7 +79,7 @@ const PrivacyPolicy = () => (
               <li>Provide educational guides, self-help tools and local help-chat answers.</li>
               <li>Respond to enquiries you send us.</li>
               <li>Process and acknowledge donations. Gift Aid reclaim will only apply after HMRC Gift Aid registration is live; we will update this policy when that happens.</li>
-              <li>Understand website use through optional Google Analytics, Evarist, Searchable Analytics and Microsoft Clarity after analytics consent. Microsoft Clarity records how pages are used, such as clicks, scrolling and page views, to help us fix confusing pages; we have turned its advertising storage off, and it loads only if you accept analytics cookies. Optional machine translation is provided by Weglot after you accept cookies; it processes page content and your language choice. Translations are automatic and may contain errors. These providers may process device and usage information; analytics should not be described as guaranteed anonymous.</li>
+              <li>Understand website use. Google Analytics loads on each page with cookies off until you choose. Before consent it may send a cookieless measurement only. If you accept analytics, it may then use an analytics cookie. Advertising storage stays off unless you opt in to marketing. Evarist, Searchable Analytics and Microsoft Clarity still load only after analytics consent. Microsoft Clarity records how pages are used, such as clicks, scrolling and page views, to help us fix confusing pages; we have turned its advertising storage off. Optional machine translation is provided by Weglot after you accept cookies; it processes page content and your language choice. Translations are automatic and may contain errors. These providers may process device and usage information; analytics should not be described as guaranteed anonymous.</li>
               <li>Searchable Analytics measures website visits, including traffic referred by AI assistants; it sets no cookies by default and collects no personally identifiable information.</li>
               <li>Comply with legal obligations and protect against fraud.</li>
             </ul>
@@ -145,7 +145,7 @@ const PrivacyPolicy = () => (
             <p>
               As of 29 November 2026 this website is a static educational site with no member accounts or website database. Many forms
               hand off to email (mailto) rather than posting personal data to our servers. Analytics
-              (Google Analytics, Evarist, Searchable Analytics and Microsoft Clarity) load only with cookie consent where required. Donation
+              Google Analytics loads on every page and, before you choose, sends only a cookieless measurement. Evarist, Searchable Analytics and Microsoft Clarity load only after you accept analytics cookies. Donation
               payments are handled on GoFundMe, outside this website. The local help chat uses prepared answers, not a generative AI service, and cannot confirm organisational policies or make commitments. This summary is not a substitute for solicitor-reviewed
               privacy wording; trustees should commission a formal review as processing expands.
             </p>
