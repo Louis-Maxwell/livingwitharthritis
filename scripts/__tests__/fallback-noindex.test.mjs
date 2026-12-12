@@ -21,7 +21,10 @@ describe('fallback shell noindex guard', () => {
     expect(robotsAt(p).robots).toEqual(['index, follow']);
   });
   it.each(['/zz-nope-123', '/conditions/arthritis/extra', '/blog/a/b'])('marks unknown %s noindex and drops canonical', (p) => {
-    expect(robotsAt(p)).toEqual({ robots: ['noindex, follow'], canonical: false });
+    const dom = new JSDOM(injectFallbackNoindex(SHELL, patterns), { url: `https://livingwitharthritis.org.uk${p}`, runScripts: 'dangerously' });
+    const d = dom.window.document;
+    expect({ robots: [...d.querySelectorAll('meta[name="robots"]')].map((m) => m.content), canonical: !!d.querySelector('link[rel="canonical"]') }).toEqual({ robots: ['noindex, follow'], canonical: false });
+    expect(d.title).toBe('Page not found | Living With Arthritis');
   });
   it('authorises only the exact guard under the strict meta CSP', () => {
     const shell = SHELL.replace('<head>', `<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'" />`);

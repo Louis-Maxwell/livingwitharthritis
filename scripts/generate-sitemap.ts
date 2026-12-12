@@ -6,15 +6,18 @@
 //   - List indexable visitor-job URLs Google should crawl.
 //   - Omit thin/utility shells (search UI, AI meta pages, product SKUs, etc.).
 //   - Emit <lastmod> on every URL, in W3C date form (YYYY-MM-DD).
-//   - Prefer a real content date: blog JSON, head-data updatedAt /
+//   - Prefer the last git commit that touched the page's source file.
+//     Fall back to a real content date (blog JSON, head-data updatedAt /
 //     lastReviewed / dateModified, a literal date in the page source, or a
-//     shared review date the template actually renders.
+//     shared review date the template actually renders). Do not keep a
+//     previous sitemap date just because an earlier run wrote one.
 //   - When none of those exist, use the build date. Do not replace a real
 //     content date with the build date.
 //   - Omit <priority> and <changefreq> — Google ignores them.
 //
 // Run manually:  bun scripts/generate-sitemap.ts
 
+import { execFileSync } from "node:child_process";
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { assertSafeBlogInventory } from "../src/lib/seoBuildSafety";
@@ -31,6 +34,63 @@ import {
 const BASE_URL = "https://livingwitharthritis.org.uk";
 /** W3C date (YYYY-MM-DD) for URLs with no content date. Stable for this run. */
 const BUILD_DATE = todayInLondon();
+
+/** Newest commit date per tracked path. First sighting wins because git log is newest-first. */
+function gitFileDates(): Map<string, string> {
+  const out = new Map<string, string>();
+  let log = "";
+  try {
+    log = execFileSync("git", ["log", "--pretty=format:COMMIT %cs", "--name-only"], {
+      encoding: "utf8",
+      maxBuffer: 128 * 1024 * 1024,
+    });
+  } catch {
+    return out;
+  }
+  let date = "";
+  for (const line of log.split("\n")) {
+    if (line.startsWith("COMMIT ")) date = line.slice(7);
+    else if (line && date && !out.has(line)) out.set(line, date);
+  }
+  return out;
+}
+
+function staticRouteFiles(): Map<string, string> {
+  const app = read("src/App.tsx");
+  const compToFile = new Map<string, string>();
+  const lazyRe = /const\s+(\w+)\s*=\s*(?:lazy|lazyWithRetry)\(\s*\(\)\s*=>\s*import\(["']([^"']+)["']\)/g;
+  let match: RegExpExecArray | null;
+  while ((match = lazyRe.exec(app)) !== null) {
+    compToFile.set(match[1], match[2].replace(/^\.\//, "src/"));
+  }
+  const routeFiles = new Map<string, string>();
+  const routeRe = /<Route\s+path="([^"]+)"\s+element=\{\s*(?:<GuideLayout[^>]*>)?\s*<(\w+)/g;
+  while ((match = routeRe.exec(app)) !== null) {
+    const file = compToFile.get(match[2]);
+    if (!file || match[1].includes(":")) continue;
+    const withExt = /\.(tsx|ts|jsx|js)$/.test(file) ? file : `${file}.tsx`;
+    routeFiles.set(match[1], withExt);
+  }
+  return routeFiles;
+}
+
+function sourceFileFor(path: string, routeFiles: Map<string, string>): string | undefined {
+  if (path.startsWith("/blog/") && !path.startsWith("/blog/category/") && path !== "/blog/archive") {
+    const slug = path.slice("/blog/".length);
+    if (slug && !slug.includes("/")) return `src/content/blog/posts/${slug}.json`;
+  }
+  if (routeFiles.has(path)) return routeFiles.get(path);
+  if (path.startsWith("/faq/")) return "src/data/faqArticles.ts";
+  if (path.startsWith("/library/")) return "src/data/healthTopics.ts";
+  if (path.startsWith("/glossary")) return "src/data/glossary-content.ts";
+  if (path.startsWith("/daily-tips/")) return "src/data/dailyTips.ts";
+  if (path.startsWith("/arthritis-support/")) return "src/data/ukCities.ts";
+  if (path.startsWith("/pets")) return "src/data/pets-arthritis.generated.ts";
+  if (path.startsWith("/guides/")) return "src/data/comparison-content.ts";
+  if (path.startsWith("/exercises/")) return "src/data/exerciseJointMatrix.ts";
+  if (/^\/conditions\/[^/]+\/[^/]+$/.test(path)) return "src/data/conditionSubpages.ts";
+  return undefined;
+}
 const CONTENT_MODIFICATIONS = JSON.parse(readFileSync(resolve("src/data/content-modifications.json"), "utf8")) as Record<string, { modified: string; change: string }>;
 
 interface SitemapEntry {
@@ -84,7 +144,6 @@ const STATIC_EXCLUDE = new Set([
   "/unsubscribe",
   "/newsletter/confirm",
   "/sitemap",
-  "/site-index",
   "/buddy/match",
   // Alias / non-canonical routes (canonical points elsewhere)
   "/conditions/elbow-pain",
@@ -101,7 +160,8 @@ const STATIC_EXCLUDE = new Set([
   "/seo-content-framework",
   // AI/AEO trust pages are intentionally indexable: they give answer engines
   // clear attribution, citation, source and crawler-policy signals.
-  "/credits",
+  // /credits and /site-index are real pages (attribution list and A–Z index).
+  // They stay in the sitemap. Draft stubs below stay out.
   "/gallery",
   "/shop",
   "/buddy",
@@ -544,26 +604,16 @@ async function main() {
   const hubDates = headDataLastmods("scripts/hub-guide-head-data.json");
   const pageDates = pageSourceLastmods();
   const contentDates = contentLastmods();
+  const gitDates = gitFileDates();
+  const routeFiles = staticRouteFiles();
   // Other generated head-data files, read with the same real-dates-only rule.
   const extraHeadDates = ["scripts/condition-head-data.json", "scripts/library-head-data.json",
     "scripts/editorial-head-data.json"].map(headDataLastmods);
-  // Keep dates already published in sitemap.xml. A fresh run must not drop a
-  // real lastmod just because this pass did not re-discover its source.
-  const priorDates = new Map<string, string>();
-  try {
-    const priorXml = read("public/sitemap.xml");
-    for (const block of priorXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
-      const loc = block[1].match(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/);
-      const last = block[1].match(/<lastmod>([^<]+)<\/lastmod>/);
-      const path = loc ? (loc[1] || "/") : "";
-      const date = asIsoDate(last?.[1]);
-      if (path && date) priorDates.set(path, date);
-    }
-  } catch {
-    // First run, or sitemap not written yet.
-  }
 
   function lastmodFor(path: string, extra?: string): string {
+    const file = sourceFileFor(path, routeFiles);
+    const git = file ? asIsoDate(gitDates.get(file)) : undefined;
+    if (git) return git;
     const review = (reviewRecordFor(path) as { lastReviewed?: string } | null)?.lastReviewed;
     return (
       maxIsoDate(
@@ -573,7 +623,6 @@ async function main() {
         hubDates.get(path),
         pageDates.get(path),
         contentDates.get(path),
-        priorDates.get(path),
         review,
         ...extraHeadDates.map((m) => m.get(path)),
       ) ?? BUILD_DATE
@@ -651,7 +700,8 @@ async function main() {
   let newestPost: string | undefined;
   for (const p of posts) {
     const postDate = asIsoDate(p.lastmod);
-    entries.push({ path: `/blog/${p.slug}`, lastmod: postDate ?? BUILD_DATE });
+    const gitPost = asIsoDate(gitDates.get(`src/content/blog/posts/${p.slug}.json`));
+    entries.push({ path: `/blog/${p.slug}`, lastmod: gitPost ?? postDate ?? BUILD_DATE });
     newestPost = maxIsoDate(newestPost, postDate);
     if (p.category) {
       const category = canonicalBlogCategoryKey(p.category);
@@ -772,8 +822,7 @@ async function main() {
     `    <loc>${BASE_URL}/sitemap.xml</loc>`,
     `    <lastmod>${newest}</lastmod>`,
     `  </sitemap>`,
-    `  <sitemap><loc>${BASE_URL}/sitemap-images.xml</loc></sitemap>`,
-    `  <sitemap><loc>${BASE_URL}/sitemap-articles.xml</loc></sitemap>`,
+    `  <sitemap><loc>${BASE_URL}/sitemap-images.xml</loc><lastmod>${newest}</lastmod></sitemap>`,
     `</sitemapindex>`,
     "",
   ].join("\n");

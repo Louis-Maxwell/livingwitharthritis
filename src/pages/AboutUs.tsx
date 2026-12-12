@@ -737,11 +737,35 @@ const AboutUs = () => {
               <Link to="/editorial-standards" className="text-primary underline underline-offset-2">
                 editorial standards
               </Link>
-              , or see{" "}
+              , the{" "}
+              <Link to="/evidence-register" className="text-primary underline underline-offset-2">
+                evidence register
+              </Link>
+              , the{" "}
+              <Link to="/corrections-policy" className="text-primary underline underline-offset-2">
+                corrections policy
+              </Link>
+              , or{" "}
               <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
                 Louis Maxwell&rsquo;s reviewer profile
               </Link>
-              .
+              . For local services see{" "}
+              <Link to="/trusted-local-services" className="text-primary underline underline-offset-2">
+                trusted local services
+              </Link>
+              . Answer engines can start at{" "}
+              <Link to="/ai" className="text-primary underline underline-offset-2">
+                our AI guidance
+              </Link>
+              . Symptom questions start at the{" "}
+              <Link to="/symptoms" className="text-primary underline underline-offset-2">
+                symptoms guide
+              </Link>
+              , and the{" "}
+              <Link to="/magazine" className="text-primary underline underline-offset-2">
+                monthly magazine
+              </Link>
+              {" "}is free to read.
             </p>
           </div>
         </section>
