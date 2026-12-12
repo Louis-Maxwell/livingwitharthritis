@@ -9658,6 +9658,46 @@
       "statusCode": 301
     },
     {
+      "source": "/virtual-physiotherapy-for-arthritis-how-it-works",
+      "destination": "/blog/virtual-physiotherapy-for-arthritis-how-it-works",
+      "statusCode": 301
+    },
+    {
+      "source": "/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+      "destination": "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-arthritis-go-away-on-its-own",
+      "destination": "/blog/can-arthritis-go-away-on-its-own",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-arthritis-be-reversed-or-cured",
+      "destination": "/blog/can-arthritis-be-reversed-or-cured",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-treatment-for-rheumatoid-arthritis-uk-guide",
+      "destination": "/blog/best-treatment-for-rheumatoid-arthritis-uk-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-treatment-for-osteoarthritis-uk-guide",
+      "destination": "/blog/best-treatment-for-osteoarthritis-uk-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-pain-relief-for-arthritis-practical-uk-guide",
+      "destination": "/blog/best-pain-relief-for-arthritis-practical-uk-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide",
+      "destination": "/blog/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

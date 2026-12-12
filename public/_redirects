@@ -2166,3 +2166,13 @@
 /blog/what-is-arthritis /conditions/arthritis 301
 /blog/lwa-archive-what-is-arthritis /conditions/arthritis 301
 /can-you-claim-pip-for-osteoarthritis /blog/can-you-claim-pip-for-osteoarthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/virtual-physiotherapy-for-arthritis-how-it-works /blog/virtual-physiotherapy-for-arthritis-how-it-works 301
+/mediterranean-diet-for-arthritis-does-it-help-joint-pain /blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain 301
+/can-arthritis-go-away-on-its-own /blog/can-arthritis-go-away-on-its-own 301
+/can-arthritis-be-reversed-or-cured /blog/can-arthritis-be-reversed-or-cured 301
+/best-treatment-for-rheumatoid-arthritis-uk-guide /blog/best-treatment-for-rheumatoid-arthritis-uk-guide 301
+/best-treatment-for-osteoarthritis-uk-guide /blog/best-treatment-for-osteoarthritis-uk-guide 301
+/best-pain-relief-for-arthritis-practical-uk-guide /blog/best-pain-relief-for-arthritis-practical-uk-guide 301
+/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide /blog/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide 301
