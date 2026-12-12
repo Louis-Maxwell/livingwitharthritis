@@ -418,6 +418,9 @@ const RheumatoidArthritis = () => (
           <CrossLinkBanner preset="condition" exclude="/conditions/rheumatoid-arthritis" title="Explore related resources" />
         </div>
         <div className="max-w-6xl mx-auto px-6">
+          <nav aria-label="Arthritis treatment overview" className="pb-8">
+            <Link className="underline" to="/conditions/arthritis-treatment">Arthritis treatment: exercise, medicines and surgery</Link>
+          </nav>
           <RelatedArticles
             currentSlug=""
             currentCategory="Rheumatoid Arthritis"

@@ -668,7 +668,6 @@
 /arthritis-in-older-adults /blog/arthritis-in-older-adults 301
 /arthritis-medication-guide /blog/arthritis-medication-guide 301
 /arthritis-pain-management /blog/arthritis-pain-management 301
-/arthritis-treatment-hub /blog/arthritis-treatment-hub 301
 /biologic-side-effects-infections-injections-and-monitoring /blog/biologic-side-effects-infections-injections-and-monitoring 301
 /arthritis-and-cycling-uk /blog/arthritis-and-cycling-uk 301
 /rheumatology-waiting-times-uk /blog/rheumatology-waiting-times-uk 301
@@ -1257,7 +1256,6 @@
 /lwa-archive-inflammation-and-arthritis /blog/lwa-archive-inflammation-and-arthritis 301
 /lwa-archive-balance-problems-and-arthritis /blog/lwa-archive-balance-problems-and-arthritis 301
 /lwa-archive-walking-difficulties-and-arthritis /blog/lwa-archive-walking-difficulties-and-arthritis 301
-/lwa-archive-arthritis-treatment-options /blog/lwa-archive-arthritis-treatment-options 301
 /lwa-archive-pain-medication-for-arthritis /blog/lwa-archive-pain-medication-for-arthritis 301
 /lwa-archive-anti-inflammatory-medicines /blog/lwa-archive-anti-inflammatory-medicines 301
 /lwa-archive-steroid-injections-for-arthritis /blog/lwa-archive-steroid-injections-for-arthritis 301
@@ -1449,7 +1447,6 @@
 /blog/lwa-archive-arthritis-statistics-in-the-uk /conditions/arthritis 301
 /blog/lwa-archive-living-well-with-arthritis /blog/lwa-archive-daily-living-tips-for-arthritis 301
 /blog/lwa-archive-joint-swelling /blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help 301
-/blog/lwa-archive-arthritis-treatment-options /blog/arthritis-treatment-hub 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /arthritis-exercise-for-beginners /blog/arthritis-exercise-for-beginners 301
@@ -1472,7 +1469,7 @@
 /articles/009-joint-replacement-surgery.pdf /blog/joint-replacement-surgery 301
 /articles/010-best-foods-to-eat-for-arthritis.pdf /blog/best-foods-to-eat-for-arthritis 301
 /articles/011-arthritis-medication-guide.pdf /blog/arthritis-medication-guide 301
-/articles/013-arthritis-treatment-hub.pdf /blog/arthritis-treatment-hub 301
+/articles/013-arthritis-treatment-hub.pdf /conditions/arthritis-treatment 301
 /articles/014-foods-to-avoid-with-arthritis.pdf /blog/foods-to-avoid-with-arthritis 301
 /articles/015-managing-arthritis-flare-ups-at-home.pdf /blog/managing-arthritis-flare-ups-at-home 301
 /articles/016-sleep-quality-arthritis-pain.pdf /blog/sleep-quality-arthritis-pain 301
@@ -2166,3 +2163,12 @@
 /blog/what-is-arthritis /conditions/arthritis 301
 /blog/lwa-archive-what-is-arthritis /conditions/arthritis 301
 /can-you-claim-pip-for-osteoarthritis /blog/can-you-claim-pip-for-osteoarthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/arthritis-treatment-hub /conditions/arthritis-treatment 301
+/arthritis-treatment-hub /conditions/arthritis-treatment 301
+/blog/lwa-archive-arthritis-treatment-options /conditions/arthritis-treatment 301
+/lwa-archive-arthritis-treatment-options /conditions/arthritis-treatment 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/arthritis-treatment /conditions/arthritis-treatment 301

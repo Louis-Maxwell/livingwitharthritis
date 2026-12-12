@@ -130,7 +130,6 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "lwa-archive-home-exercise-programme-for-arthritis": "arthritis-exercises-uk-clinical",
   "lwa-archive-living-well-with-arthritis": "lwa-archive-daily-living-tips-for-arthritis",
   "lwa-archive-joint-swelling": "lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
-  "lwa-archive-arthritis-treatment-options": "arthritis-treatment-hub",
   // Frailty merge plan (PR1, Nov 2026): duplicate-intent template posts merged into the canonical post.
   "anxiety-about-falling-arthritis-uk": "confidence-after-fall-arthritis-frailty-uk",
   "fear-of-falling-hip-oa-frailty-uk": "confidence-after-fall-arthritis-frailty-uk",

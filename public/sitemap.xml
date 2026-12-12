@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/conditions/osteoarthritis</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis</loc>
@@ -250,6 +250,10 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/conditions/arthritis</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/conditions/arthritis-treatment</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
@@ -1704,7 +1708,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/sex-and-intimacy-with-arthritis</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-sex-and-intimacy-with-arthritis.webp</image:loc>
     </image:image>
@@ -3096,13 +3100,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://livingwitharthritis.org.uk/blog/arthritis-treatment-hub</loc>
-    <lastmod>2026-12-11</lastmod>
-    <image:image>
-      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-arthritis-treatment-hub.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis</loc>
     <lastmod>2026-12-11</lastmod>
     <image:image>
@@ -3650,7 +3647,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/foot-and-ankle-arthritis-uk</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-foot-and-ankle-arthritis-uk.webp</image:loc>
     </image:image>
@@ -5358,21 +5355,21 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/strength-training-on-biologics-is-it-safe</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-strength-training-on-biologics-is-it-safe.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/walking-30-minutes-a-day-while-on-dmards-a-practical-plan</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-walking-30-minutes-a-day-while-on-dmards-a-practical-plan.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/why-exercise-makes-your-arthritis-medication-work-better</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-why-exercise-makes-your-arthritis-medication-work-better.webp</image:loc>
     </image:image>
