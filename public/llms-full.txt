@@ -6288,6 +6288,21 @@ Reference: NHS: Alcohol units — https://www.nhs.uk/live-well/alcohol-advice/ca
 Reference: NHS: Colchicine — https://www.nhs.uk/medicines/colchicine/
 Reference: BNF: British National Formulary — https://bnf.nice.org.uk/
 
+## Foods to Avoid With Arthritis: A Practical Guide
+URL: https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis-practical-guide
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Foods to Avoid With Arthritis: A Practical Guide
+A: There is no universal list of foods everyone with arthritis must avoid. For general health, it is sensible to limit foods high in saturated fat, salt and free sugars, while avoiding unnecessary elimination diets. If a particular food repeatedly seems to affect your symptoms, discuss it with a GP or dietitian before making major restrictions.
+Reference: NHS healthy balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
+Reference: NHS Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+Reference: NHS food labels — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/
+Reference: NHS saturated fat guidance — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eat-less-saturated-fat/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+
 ## Foods to Avoid With Arthritis: A Practical UK Guide
 URL: https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis
 Last updated: 2026-11-29
@@ -6486,24 +6501,24 @@ Reference: UK Chief Medical Officers physical activity guidelines — https://ww
 
 ## How to Exercise With Arthritis Without Making Pain Worse
 URL: https://livingwitharthritis.org.uk/blog/gentle-exercises-for-arthritis
-Last updated: 2026-11-29
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: How to Exercise With Arthritis Without Making Pain Worse
 A: To exercise with arthritis without making pain worse, start gently, choose manageable activities, move within a comfortable range and increase activity gradually. Some temporary discomfort can occur, but sharp, severe, unusual or persistent pain is a reason to stop and reassess. A physiotherapist can help tailor exercise if you are unsure.
 > [!NOTE]
-> Start gently, stay in a comfortable range, and build up rather than forcing painful movements.
+> Exercise can support strength, mobility and confidence when adapted safely.
 > [!NOTE]
-> Walking, swimming, cycling and strengthening are common options supported by official exercise advice.
+> Exercise does not cure or reverse arthritis.
 > [!NOTE]
-> Stop if pain is sharp, severe, unusual or persistent.
+> Start gently and build up gradually.
 > [!NOTE]
-> A physiotherapist can help you adapt exercises to the joints that hurt.
+> Choose movements that suit your ability.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS exercise — https://www.nhs.uk/live-well/exercise/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
@@ -7582,6 +7597,18 @@ Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiothera
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
+## Knee Arthritis Exercises: What to Do and What to Avoid
+URL: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-what-to-do-and-avoid
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Knee Arthritis Exercises: What to Do and What to Avoid
+A: Knee arthritis exercises can include gentle knee movement, muscle strengthening, walking, cycling and suitable water-based activity. Start gently, stay within a comfortable range and build up gradually. Avoid forcing painful movements or pushing through sharp, severe or unusual pain.
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+
 ## Knee Arthroscopy for Osteoarthritis: Helpful or Hype?
 URL: https://livingwitharthritis.org.uk/blog/knee-arthroscopy-for-osteoarthritis-helpful-or-hype
 Last updated: 2026-09-05
@@ -8485,12 +8512,12 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## How to Manage Arthritis Flare-Ups at Home
 URL: https://livingwitharthritis.org.uk/blog/managing-arthritis-flare-ups-at-home
-Last updated: 2026-11-29
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: How to Manage Arthritis Flare-Ups at Home
-A: To manage arthritis flare-ups at home, reduce demanding activities, pace yourself, take short rests and keep your joints moving gently where comfortable. Heat or cold may help some symptoms. Continue your medicines as prescribed and speak to a pharmacist or healthcare professional if unsure. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.
+A: To manage arthritis flare-ups at home, reduce demanding activities, pace yourself and keep joints moving gently where comfortable. Heat or cold may help some symptoms. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.
 > [!NOTE]
 > Reduce demanding activity during a flare, but keep joints moving gently if you can.
 > [!NOTE]
@@ -8501,7 +8528,7 @@ A: To manage arthritis flare-ups at home, reduce demanding activities, pace your
 > Ask your clinician before changing prescribed medicines during a flare.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS rheumatoid arthritis: living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: NHS rheumatoid arthritis, living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
 Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Rheumatoid arthritis overview — https://www.nhs.uk/conditions/rheumatoid-arthritis/
@@ -8838,16 +8865,25 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Morning Stiffness With Arthritis: Why It Happens and What Helps
 URL: https://livingwitharthritis.org.uk/blog/morning-stiffness-with-arthritis
-Last updated: 2026-11-16
-Author: Living With Arthritis Editorial Team
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-11-17
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Morning Stiffness With Arthritis: Why It Happens and What Helps
 A: Morning stiffness with arthritis can happen because joints have been relatively still overnight, while inflammation can also contribute in inflammatory types of arthritis. Gentle movement, warmth, pacing your morning and gradually increasing activity may help. Persistent, prolonged or worsening stiffness should be discussed with a healthcare professional.
+> [!NOTE]
+> Morning stiffness with arthritis is common and may occur after several hours of relative inactivity.
+> [!NOTE]
+> Inflammation can contribute, particularly in inflammatory forms of arthritis.
+> [!NOTE]
+> Osteoarthritis and rheumatoid arthritis can produce different patterns of morning stiffness.
+> [!NOTE]
+> The duration of stiffness can provide useful information but cannot diagnose arthritis by itself.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Motability Scheme and Arthritis: Who Can Join, How It Works and What It Costs (UK)
 URL: https://livingwitharthritis.org.uk/blog/motability-scheme-arthritis-uk
@@ -9061,17 +9097,17 @@ A: Frailty is linked to unintentional weight loss and inadequate nutrient intake
 
 ## Osteoarthritis vs Rheumatoid Arthritis: What Is the Difference?
 URL: https://livingwitharthritis.org.uk/blog/oa-vs-ra-comparison
-Last updated: 2026-11-16
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Osteoarthritis vs Rheumatoid Arthritis: What Is the Difference?
-A: Osteoarthritis involves structural changes and damage within a joint. Rheumatoid arthritis is an autoimmune condition in which the immune system mistakenly attacks the lining of the joints, causing inflammation that can also affect other parts of the body. Both can cause pain, stiffness and swelling, so symptoms alone cannot always tell them apart.
+A: Osteoarthritis and rheumatoid arthritis can both cause joint pain and stiffness, but they are different conditions. Osteoarthritis involves changes and damage within a joint. Rheumatoid arthritis is an autoimmune condition in which the immune system mistakenly attacks the lining of joints, causing inflammation, and it can also affect other parts of the body.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
-Reference: NICE rheumatoid arthritis (NG100) — https://www.nice.org.uk/guidance/ng100
+Reference: NICE osteoarthritis — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100
 
 ## Occupational Therapy for Arthritis in the UK
 URL: https://livingwitharthritis.org.uk/blog/occupational-therapy-arthritis-uk
@@ -11882,24 +11918,25 @@ Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.
 
 ## Walking With Arthritis: Is It Good or Bad for Joint Pain?
 URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis
-Last updated: 2026-11-29
-Author: Living With Arthritis Editorial Team
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Walking With Arthritis: Is It Good or Bad for Joint Pain?
-A: Walking is generally a useful low-impact activity for many people with arthritis. It can help maintain mobility, fitness and muscle strength, but distance, pace and terrain should be adapted to your symptoms. Start gently, build gradually, and stop or reduce activity if pain becomes severe, sharp or unusual, or comes with significant swelling.
+A: Walking is generally a useful low-impact activity for many people with arthritis. It can help maintain mobility, fitness and muscle strength, but distance, pace and terrain should be adapted to your symptoms. Start gently, build gradually and stop or reduce activity if pain becomes severe, sharp or unusual, or is accompanied by significant swelling.
 > [!NOTE]
-> NHS osteoarthritis guidance treats regular exercise, including general fitness, as one of the main treatments.
+> Walking is a useful low-impact activity for many people with arthritis.
 > [!NOTE]
-> Walking is a common low-impact way to stay active, but distance, pace and terrain should be adapted to your symptoms.
+> You do not need to walk long distances for movement to count.
 > [!NOTE]
-> Build up gradually and reduce or stop if pain is severe, sharp or unusual, or comes with significant swelling.
+> Start with a manageable distance and pace.
 > [!NOTE]
-> A physiotherapist can help you plan a walking programme if you are unsure where to start.
+> Flat routes may be easier when symptoms are troublesome.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
@@ -12019,20 +12056,12 @@ Reference: NICE NG100: Rheumatoid arthritis referral and diagnosis — https://w
 
 ## What Causes Arthritis Pain to Get Worse?
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
-Last updated: 2026-11-29
-Author: Living With Arthritis Editorial Team
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: What Causes Arthritis Pain to Get Worse?
-A: Arthritis pain can get worse for several reasons: a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and, for some people, the weather. New, severe, persistent or unusual pain should be medically assessed rather than assumed to be a normal flare.
-> [!NOTE]
-> Arthritis pain can vary with flares, activity, inactivity, sleep, stress, illness or injury.
-> [!NOTE]
-> NHS osteoarthritis and rheumatoid arthritis pages describe symptoms that come and go, including flares.
-> [!NOTE]
-> New, severe, persistent or unusual pain should be assessed rather than assumed to be a usual flare.
-> [!NOTE]
-> Oxford University Hospitals' inflammatory arthritis flare advice is a useful official patient page alongside NHS symptom guidance.
+A: Arthritis pain can get worse for several reasons, including a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and sometimes weather. New, severe, persistent or unusual pain should be medically assessed.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
