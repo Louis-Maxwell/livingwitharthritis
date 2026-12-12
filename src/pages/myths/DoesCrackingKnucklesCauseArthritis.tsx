@@ -195,7 +195,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg">
             <a href="#evidence">
-              See the evidence <ArrowRight className="ml-2 h-4 w-4" />
+              See the evidence <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
@@ -226,7 +226,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <Card className="p-8 border-l-4 border-l-primary bg-primary/5">
             <div className="flex items-start gap-3">
-              <ShieldCheck className="h-6 w-6 text-primary shrink-0 mt-1" />
+              <ShieldCheck aria-hidden="true" className="h-6 w-6 text-primary shrink-0 mt-1" />
               <div>
                 <h2 className="font-display text-2xl font-bold mb-3">The short answer</h2>
                 <p className="text-foreground/90 leading-relaxed mb-3">
@@ -249,7 +249,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
       <section className="py-16 lg:py-24 bg-muted/40 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-            <Sparkles className="h-3 w-3 mr-1 inline" /> What's that pop?
+            <Sparkles aria-hidden="true" className="h-3 w-3 mr-1 inline" /> What's that pop?
           </Badge>
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-5">
             What's actually happening when a joint cracks
@@ -282,7 +282,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Activity className="h-3 w-3 mr-1 inline" /> The evidence
+              <Activity aria-hidden="true" className="h-3 w-3 mr-1 inline" /> The evidence
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               What the research actually shows
@@ -354,7 +354,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
                     key={item}
                     className="flex items-start gap-2 text-sm leading-relaxed"
                   >
-                    <AlertCircle className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                    <AlertCircle aria-hidden="true" className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -370,7 +370,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
                     key={item}
                     className="flex items-start gap-2 text-sm leading-relaxed"
                   >
-                    <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                    <CheckCircle2 aria-hidden="true" className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -385,7 +385,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <Card className="p-8 border-l-4 border-l-rose-500 bg-primary/5">
             <div className="flex items-start gap-3">
-              <AlertCircle className="h-6 w-6 text-primary shrink-0 mt-1" />
+              <AlertCircle aria-hidden="true" className="h-6 w-6 text-primary shrink-0 mt-1" />
               <div>
                 <h2 className="font-display text-2xl font-bold mb-3">
                   When cracking is a red flag
@@ -401,7 +401,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
                       key={item}
                       className="flex items-start gap-2 text-sm leading-relaxed"
                     >
-                      <AlertCircle className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                      <AlertCircle aria-hidden="true" className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -450,7 +450,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Hand className="h-3 w-3 mr-1 inline" /> Healthier alternatives
+              <Hand aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Healthier alternatives
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               What to do instead if you crack out of habit
@@ -470,7 +470,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild>
               <Link to="/exercises">
-                Open the exercise hub <ArrowRight className="ml-2 h-4 w-4" />
+                Open the exercise hub <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <Button asChild variant="outline">
@@ -484,7 +484,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
       <section className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-            <HelpCircle className="h-3 w-3 mr-1 inline" /> FAQ
+            <HelpCircle aria-hidden="true" className="h-3 w-3 mr-1 inline" /> FAQ
           </Badge>
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Common questions

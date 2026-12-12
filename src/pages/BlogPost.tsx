@@ -545,7 +545,7 @@ const BlogPost = () => {
                   <>
                     <div className="hidden sm:block w-px h-8 bg-border/40" />
                     <div className="flex flex-col items-start gap-2 px-4 py-3 rounded-2xl bg-primary/5 border border-primary/10 w-fit max-w-full">
-                      <BookOpen className="w-3.5 h-3.5 text-primary" />
+                      <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-primary" />
                       <Link to="/authors/maxwell" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
                         {selfReview
                           ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner). ${SELF_REVIEW_DISCLOSURE}`

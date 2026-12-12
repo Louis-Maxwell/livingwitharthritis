@@ -112,7 +112,7 @@ export default function ResourceDirectory() {
           <section className="py-6 bg-muted/30 border-y border-border/50">
             <div className="container mx-auto px-4 max-w-2xl">
               <div className="relative">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+                <Search aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
                 <Input
                   placeholder="Search resources by name, keyword, or region..."
                   value={search}
@@ -132,7 +132,7 @@ export default function ResourceDirectory() {
                     const Icon = categoryIcons[cat] || Globe;
                     return (
                       <TabsTrigger key={cat} value={cat} className="!text-foreground data-[state=active]:bg-primary data-[state=active]:!text-primary-foreground data-[state=active]:text-primary-foreground gap-1.5 text-xs sm:text-sm">
-                        <Icon className="w-3.5 h-3.5" />{cat}
+                        <Icon aria-hidden="true" className="w-3.5 h-3.5" />{cat}
                       </TabsTrigger>
                     );
                   })}
@@ -154,19 +154,19 @@ export default function ResourceDirectory() {
                                 </div>
                                 <p className="text-sm text-foreground/80 leading-relaxed">{r.description}</p>
                                 <div className="flex flex-wrap items-center gap-2">
-                                  <Badge variant="outline" className="gap-1 text-xs"><MapPin className="w-3 h-3" />{r.region}</Badge>
+                                  <Badge variant="outline" className="gap-1 text-xs"><MapPin aria-hidden="true" className="w-3 h-3" />{r.region}</Badge>
                                   {r.tags.map(t => <Badge key={t} variant="secondary" className="text-xs">{t}</Badge>)}
                                 </div>
                               </div>
                               <div className="flex flex-col gap-2 sm:items-end shrink-0">
                                 {r.url && (
                                   <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm text-primary hover:underline">
-                                    Visit website <ExternalLink className="w-3 h-3" />
+                                    Visit website <ExternalLink aria-hidden="true" className="w-3 h-3" />
                                   </a>
                                 )}
                                 {r.phone && (
                                   <a href={`tel:${r.phone.replace(/\s/g, "")}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
-                                    <Phone className="w-3 h-3" />{r.phone}
+                                    <Phone aria-hidden="true" className="w-3 h-3" />{r.phone}
                                   </a>
                                 )}
                               </div>

@@ -278,7 +278,7 @@ export default function LivedExperiences() {
                       <h3 className="text-xl font-bold text-foreground">{s.title}</h3>
                       <p className="text-foreground/85 leading-relaxed">{s.text}</p>
                       <Button asChild variant="outline">
-                        <Link to={s.href}>Open the guide <ArrowRight className="w-4 h-4 ml-1" /></Link>
+                        <Link to={s.href}>Open the guide <ArrowRight aria-hidden="true" className="w-4 h-4 ml-1" /></Link>
                       </Button>
                     </CardContent>
                   </Card>

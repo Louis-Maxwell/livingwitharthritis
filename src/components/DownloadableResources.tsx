@@ -67,7 +67,7 @@ export default function DownloadableResources() {
             <h3 className="font-semibold text-foreground mb-1">{r.title}</h3>
             <p className="text-sm text-muted-foreground mb-4 flex-1">{r.desc}</p>
             <Button variant="outline" size="sm" onClick={() => handleDownload(r.fn, r.title)} className="gap-2 w-fit">
-              <FileText className="w-4 h-4" /> Download PDF
+              <FileText aria-hidden="true" className="w-4 h-4" /> Download PDF
             </Button>
           </CardContent>
         </Card>

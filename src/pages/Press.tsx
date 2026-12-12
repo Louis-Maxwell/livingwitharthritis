@@ -58,7 +58,7 @@ export default function Press() {
           <div className="container mx-auto px-4 max-w-5xl text-center">
             <motion.div initial="hidden" animate="visible" variants={fadeUp}>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
-                <Newspaper className="w-4 h-4" /> Press & Media
+                <Newspaper aria-hidden="true" className="w-4 h-4" /> Press & Media
               </span>
               <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-4">Press & Media Kit</h1>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -111,7 +111,7 @@ export default function Press() {
                 <Card key={s.name} className="border-none shadow-md bg-card">
                   <CardContent className="pt-6">
                     <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4">
-                      <Users className="w-7 h-7 text-primary" />
+                      <Users aria-hidden="true" className="w-7 h-7 text-primary" />
                     </div>
                     <h3 className="font-semibold text-lg text-foreground">{s.role}</h3>
                     <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{s.bio}</p>
@@ -173,12 +173,12 @@ export default function Press() {
         {/* Media Contact */}
         <section className="py-16 bg-primary/5">
           <div className="container mx-auto px-4 max-w-lg text-center">
-            <Mail className="w-10 h-10 text-primary mx-auto mb-4" />
+            <Mail aria-hidden="true" className="w-10 h-10 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-2">Media Contact</h2>
             <p className="text-muted-foreground mb-4">For press enquiries, interview requests and media partnerships:</p>
             <a href={`mailto:${CONTACT_EMAILS.info}`}>
               <Button size="lg" className="gap-2">
-                <Mail className="w-4 h-4" /> {CONTACT_EMAILS.info}
+                <Mail aria-hidden="true" className="w-4 h-4" /> {CONTACT_EMAILS.info}
               </Button>
             </a>
           </div>

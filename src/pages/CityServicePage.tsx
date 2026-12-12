@@ -136,9 +136,9 @@ const CityServicePage = () => {
         {/* Hero */}
         <header className="mb-10">
           <div className="flex items-center gap-2 text-primary mb-3">
-            <MapPin className="w-4 h-4" />
+            <MapPin aria-hidden="true" className="w-4 h-4" />
             <span className="text-sm font-medium">
-              {city.name}, {city.region} • <Icon className="w-4 h-4 inline-block -mt-0.5" /> {sLabel}
+              {city.name}, {city.region} • <Icon aria-hidden="true" className="w-4 h-4 inline-block -mt-0.5" /> {sLabel}
             </span>
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -184,7 +184,7 @@ const CityServicePage = () => {
                 key={i}
                 className="flex items-start gap-3 bg-primary/5 rounded-xl p-4"
               >
-                <CheckCircle className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary mt-0.5 shrink-0" />
                 <span className="text-foreground">{t}</span>
               </li>
             ))}
@@ -198,7 +198,7 @@ const CityServicePage = () => {
             className="flex items-center justify-between p-5 bg-primary text-primary-foreground rounded-xl hover:opacity-90 transition-opacity"
           >
             <span className="font-semibold">{content.ctaLabel}</span>
-            <ArrowRight className="w-5 h-5" />
+            <ArrowRight aria-hidden="true" className="w-5 h-5" />
           </Link>
         </section>
 
@@ -220,7 +220,7 @@ const CityServicePage = () => {
                     <SibIcon className="w-4 h-4 text-primary" />
                     {serviceLabel[s]} in {city.name}
                   </span>
-                  <ArrowRight className="w-4 h-4 text-primary" />
+                  <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
                 </Link>
               );
             })}
@@ -231,7 +231,7 @@ const CityServicePage = () => {
               <span className="text-foreground font-medium">
                 Full {city.name} arthritis support hub
               </span>
-              <ArrowRight className="w-4 h-4 text-primary" />
+              <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
             </Link>
           </div>
         </section>
@@ -243,28 +243,28 @@ const CityServicePage = () => {
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">All arthritis exercises</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/guides/diet"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Anti-inflammatory diet guide</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/conditions/arthritis"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Browse arthritis conditions</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/chat"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Help &amp; support team</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
         </section>
 

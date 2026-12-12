@@ -129,7 +129,7 @@ const Section = ({
   <section className="mb-12" aria-labelledby={headingId}>
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 id={headingId} className="section-header-left font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -207,10 +207,10 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
               to="/#conditions"
               className={`${data.slug === "juvenile-arthritis" ? "text-foreground" : "text-primary"} text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all`}
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+              <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
             </Link>
             <span className={`inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] ${data.slug === "juvenile-arthritis" ? "text-foreground" : "text-primary"} mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full`}>
-              <Activity className="w-3 h-3" /> Condition Guide
+              <Activity aria-hidden="true" className="w-3 h-3" /> Condition Guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               {data.name}
@@ -281,7 +281,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           <section className="mb-12" aria-labelledby={`condition-${data.slug}-faq-heading`}>
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <HelpCircle className="w-5 h-5 text-primary" />
+                <HelpCircle aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 id={`condition-${data.slug}-faq-heading`} className="section-header-left font-display text-2xl md:text-3xl font-bold text-foreground">
                 Frequently Asked Questions
@@ -385,7 +385,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           <section className="mb-12" aria-labelledby={`condition-${data.slug}-continue-reading`}>
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Users className="w-5 h-5 text-primary" />
+                <Users aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 id={`condition-${data.slug}-continue-reading`} className="section-header-left font-display text-2xl md:text-3xl font-bold text-foreground">
                 Continue Reading
@@ -399,7 +399,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
                   className="group rounded-xl border border-border/40 px-5 py-4 hover:bg-accent transition-colors"
                 >
                   <span className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors flex items-center gap-1.5">
-                    {r.label} <ArrowRight className="w-3.5 h-3.5" />
+                    {r.label} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
                   </span>
                   <span className="block text-xs text-muted-foreground mt-0.5">{r.desc}</span>
                 </Link>

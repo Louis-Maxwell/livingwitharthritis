@@ -63,7 +63,7 @@ const Governance = () => {
         badge={
           <div className="flex items-center gap-3 flex-wrap">
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <Shield className="w-3.5 h-3.5 mr-1.5" /> Charity Governance
+              <Shield aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Charity Governance
             </Badge>
           </div>
         }
@@ -83,7 +83,7 @@ const Governance = () => {
                 <CardContent className="p-6 md:p-8">
                   <div className="flex items-center gap-3 mb-5">
                     <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                      <Building2 className="w-5 h-5 text-primary" />
+                      <Building2 aria-hidden="true" className="w-5 h-5 text-primary" />
                     </div>
                     <h2 className="text-lg font-bold text-foreground">Registered Details</h2>
                   </div>
@@ -112,16 +112,16 @@ const Governance = () => {
                 <CardContent className="p-6 md:p-8">
                   <div className="flex items-center gap-3 mb-5">
                     <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                      <MapPin className="w-5 h-5 text-primary" />
+                      <MapPin aria-hidden="true" className="w-5 h-5 text-primary" />
                     </div>
                     <h2 className="text-lg font-bold text-foreground">Contact</h2>
                   </div>
                   <div className="space-y-2.5">
                     <a href={`mailto:${CONTACT_EMAILS.info}`} className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-                      <Mail className="w-4 h-4" /> {CONTACT_EMAILS.info}
+                      <Mail aria-hidden="true" className="w-4 h-4" /> {CONTACT_EMAILS.info}
                     </a>
                     <a href="tel:07760512084" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-                      <Phone className="w-4 h-4" /> 07760 512 084
+                      <Phone aria-hidden="true" className="w-4 h-4" /> 07760 512 084
                     </a>
                   </div>
                 </CardContent>
@@ -136,7 +136,7 @@ const Governance = () => {
             <Card className="border border-primary/20 bg-gradient-to-br from-primary/5 to-background">
               <CardContent className="p-6 md:p-10 flex flex-col md:flex-row items-center gap-6">
                 <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
-                  <FileText className="w-8 h-8 text-primary" />
+                  <FileText aria-hidden="true" className="w-8 h-8 text-primary" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
                   <h2 className="text-xl font-bold text-foreground mb-2">Our Governing Document</h2>
@@ -155,7 +155,7 @@ const Governance = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Gavel className="w-5 h-5 text-primary" />
+                <Gavel aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Charitable Objects</h2>
@@ -177,7 +177,7 @@ const Governance = () => {
                 >
                   <Card className="border border-border/40">
                     <CardContent className="p-5 flex items-start gap-4">
-                      <CheckCircle className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                      <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary mt-0.5 shrink-0" />
                       <div>
                         <h3 className="font-semibold text-foreground text-sm mb-1">{obj.title}</h3>
                         <p className="text-sm text-muted-foreground leading-relaxed">{obj.desc}</p>
@@ -195,7 +195,7 @@ const Governance = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Users className="w-5 h-5 text-primary" />
+                <Users aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Board of Trustees</h2>
@@ -216,7 +216,7 @@ const Governance = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Scale className="w-5 h-5 text-primary" />
+                <Scale aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Governance Policies</h2>
@@ -235,7 +235,7 @@ const Governance = () => {
                   <Card className="border border-border/40 h-full">
                     <CardContent className="p-5">
                       <h3 className="font-semibold text-foreground text-sm mb-1.5 flex items-center gap-2">
-                        <CheckCircle className="w-4 h-4 text-primary shrink-0" /> {p.title}
+                        <CheckCircle aria-hidden="true" className="w-4 h-4 text-primary shrink-0" /> {p.title}
                       </h3>
                       <p className="text-xs text-muted-foreground leading-relaxed">{p.desc}</p>
                       <Link to={p.href} className="inline-block mt-3 text-sm underline text-foreground">Read the page</Link>
@@ -250,7 +250,7 @@ const Governance = () => {
         {/* CTA */}
         <section className="py-14 lg:py-20 bg-muted/20">
           <div className="container mx-auto px-6 md:px-10 max-w-2xl text-center">
-            <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+            <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-3">Questions About Our Governance?</h2>
             <p className="text-sm text-muted-foreground mb-6 leading-relaxed max-w-md mx-auto">
               We welcome enquiries about how we operate. Contact the charity or view the pages below.
@@ -258,12 +258,12 @@ const Governance = () => {
             <div className="flex flex-wrap gap-3 justify-center">
               <Link to="/trust">
                 <Button variant="outline" className="rounded-full px-6 h-10 text-sm font-medium">
-                  <Shield className="w-4 h-4 mr-2" /> Trust &amp; Credibility
+                  <Shield aria-hidden="true" className="w-4 h-4 mr-2" /> Trust &amp; Credibility
                 </Button>
               </Link>
               <Link to="/impact">
                 <Button variant="outline" className="rounded-full px-6 h-10 text-sm font-medium">
-                  <Heart className="w-4 h-4 mr-2" /> Our Impact
+                  <Heart aria-hidden="true" className="w-4 h-4 mr-2" /> Our Impact
                 </Button>
               </Link>
             </div>

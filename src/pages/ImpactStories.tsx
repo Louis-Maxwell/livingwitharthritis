@@ -106,7 +106,7 @@ const ImpactStories = () => {
       <PageHero
         badge={
           <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-            <Heart className="w-3.5 h-3.5 mr-1.5" /> Honest notes, not audited outcomes
+            <Heart aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Honest notes, not audited outcomes
           </Badge>
         }
         title={<>What this charity <span className="text-primary">is for</span></>}
@@ -114,7 +114,7 @@ const ImpactStories = () => {
       />
       <div className="container mx-auto px-6 md:px-10 max-w-5xl mt-2 mb-6 overflow-visible">
         <p className="text-xs text-muted-foreground flex items-center gap-1.5">
-          <Activity className="w-3 h-3" /> Registered charity 1218461 · 15 June 2026
+          <Activity aria-hidden="true" className="w-3 h-3" /> Registered charity 1218461 · 15 June 2026
         </p>
       </div>
 
@@ -147,7 +147,7 @@ const ImpactStories = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Quote className="w-5 h-5 text-primary" />
+                <Quote aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Situations these guides are for</h2>
@@ -191,7 +191,7 @@ const ImpactStories = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Target className="w-5 h-5 text-primary" />
+                <Target aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Our intended public benefit</h2>
@@ -205,12 +205,12 @@ const ImpactStories = () => {
                   <Card className="border border-border/40">
                     <CardContent className="p-6">
                       <h3 className="font-bold text-foreground text-base mb-4 flex items-center gap-2">
-                        <Sparkles className="w-4 h-4 text-primary" /> {section.title}
+                        <Sparkles aria-hidden="true" className="w-4 h-4 text-primary" /> {section.title}
                       </h3>
                       <ul className="space-y-2.5">
                         {section.points.map((point) => (
                           <li key={point} className="flex items-start gap-2.5 text-sm text-muted-foreground">
-                            <CheckCircle className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+                            <CheckCircle aria-hidden="true" className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                             <span>{point}</span>
                           </li>
                         ))}
@@ -228,7 +228,7 @@ const ImpactStories = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Star className="w-5 h-5 text-primary" />
+                <Star aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Reporting outcomes</h2>
@@ -245,7 +245,7 @@ const ImpactStories = () => {
         {/* CTA */}
         <section className="py-14 lg:py-20 bg-muted/20">
           <div className="container mx-auto px-6 md:px-10 max-w-2xl text-center">
-            <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+            <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-3">Help Us Support More People</h2>
             <p className="text-sm text-muted-foreground mb-6 max-w-md mx-auto">
               Every donation helps us reach more people living with arthritis across the UK with free, evidence-based support.
@@ -253,13 +253,13 @@ const ImpactStories = () => {
             <div className="flex flex-wrap gap-3 justify-center">
               <Button asChild className="btn-primary-cta rounded-full px-8 h-11 text-sm font-bold">
                 <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">
-                  <Heart className="w-4 h-4 mr-2" /> Donate Now
+                  <Heart aria-hidden="true" className="w-4 h-4 mr-2" /> Donate Now
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
               </Button>
               <Link to="/governance">
                 <Button variant="outline" className="rounded-full px-6 h-10 text-sm font-medium">
-                  <Shield className="w-4 h-4 mr-2" /> Our Governance
+                  <Shield aria-hidden="true" className="w-4 h-4 mr-2" /> Our Governance
                 </Button>
               </Link>
             </div>

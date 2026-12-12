@@ -40,7 +40,7 @@ const HubSpotlight = () => {
                     <span className="absolute -right-3 -top-8 h-36 w-36 rounded-full border border-primary/10" />
                     <span className="absolute right-6 top-3 h-20 w-20 rounded-full border border-primary/10" />
                     <span className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-background shadow-sm">
-                      <Icon className="h-8 w-8 text-primary" strokeWidth={1.6} />
+                      <Icon aria-hidden="true" className="h-8 w-8 text-primary" strokeWidth={1.6} />
                     </span>
                   </div>
                   )}

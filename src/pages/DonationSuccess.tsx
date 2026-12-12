@@ -36,7 +36,7 @@ const DonationSuccess = () => {
           {isSuccess ? (
             <>
               <div className="mx-auto w-20 h-20 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center animate-scale-in">
-                <Heart className="w-10 h-10 text-primary" />
+                <Heart aria-hidden="true" className="w-10 h-10 text-primary" />
               </div>
 
               <div className="space-y-2">
@@ -48,7 +48,7 @@ const DonationSuccess = () => {
 
               <div className="rounded-2xl border border-primary/20 bg-primary/5 dark:bg-primary/10 p-5 space-y-3">
                 <div className="flex items-center justify-center gap-2">
-                  <Heart className="w-5 h-5 text-primary" />
+                  <Heart aria-hidden="true" className="w-5 h-5 text-primary" />
                   <p className="font-semibold text-foreground">Your impact matters</p>
                 </div>
                 <p className="text-sm text-muted-foreground">
@@ -59,7 +59,7 @@ const DonationSuccess = () => {
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center pt-2">
                 <Button asChild variant="outline" className="rounded-full">
                   <Link to="/">
-                    <Home className="w-4 h-4 mr-2" />
+                    <Home aria-hidden="true" className="w-4 h-4 mr-2" />
                     Back to Home
                   </Link>
                 </Button>
@@ -71,7 +71,7 @@ const DonationSuccess = () => {
           ) : (
             <>
               <div className="mx-auto w-20 h-20 rounded-full bg-muted flex items-center justify-center animate-scale-in">
-                <XCircle className="w-10 h-10 text-muted-foreground" />
+                <XCircle aria-hidden="true" className="w-10 h-10 text-muted-foreground" />
               </div>
 
               <div className="space-y-2">
@@ -84,7 +84,7 @@ const DonationSuccess = () => {
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center pt-2">
                 <Button asChild variant="outline" className="rounded-full">
                   <Link to="/">
-                    <ArrowLeft className="w-4 h-4 mr-2" />
+                    <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-2" />
                     Back to Home
                   </Link>
                 </Button>

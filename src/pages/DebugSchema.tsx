@@ -182,7 +182,7 @@ export default function DebugSchema() {
                 iframeRef.current?.contentWindow?.location.reload();
               }}
             >
-              <RefreshCw className="h-4 w-4" />
+              <RefreshCw aria-hidden="true" className="h-4 w-4" />
             </Button>
           </div>
         </Card>
@@ -243,7 +243,7 @@ export default function DebugSchema() {
                 URL.revokeObjectURL(url);
               }}
             >
-              <Download className="h-4 w-4 mr-1.5" />
+              <Download aria-hidden="true" className="h-4 w-4 mr-1.5" />
               Export JSON
             </Button>
             <Button size="sm" variant="outline" onClick={scanIframe}>
@@ -254,7 +254,7 @@ export default function DebugSchema() {
 
         {error && (
           <Card className="p-4 mb-4 border-destructive/50 bg-destructive/5 flex items-start gap-2">
-            <AlertCircle className="h-4 w-4 text-destructive mt-0.5" />
+            <AlertCircle aria-hidden="true" className="h-4 w-4 text-destructive mt-0.5" />
             <p className="text-sm text-destructive">{error}</p>
           </Card>
         )}
@@ -280,9 +280,9 @@ export default function DebugSchema() {
                   className="w-full flex items-center gap-3 p-4 text-left hover:bg-muted/40 transition-colors"
                 >
                   {isOpen ? (
-                    <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
+                    <ChevronDown aria-hidden="true" className="h-4 w-4 shrink-0 text-muted-foreground" />
                   ) : (
-                    <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" />
+                    <ChevronRight aria-hidden="true" className="h-4 w-4 shrink-0 text-muted-foreground" />
                   )}
                   <Badge className="shrink-0">{typeLabel}</Badge>
                   {nameLabel && (

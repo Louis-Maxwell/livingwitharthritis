@@ -147,7 +147,7 @@ export default function Donate() {
         <section className="bg-gradient-to-br from-primary/5 via-background to-primary/5 border-b border-border/20">
           <div className="container mx-auto px-6 md:px-10 py-16 md:py-24 max-w-4xl text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6">
-              <Heart className="w-4 h-4 text-primary fill-primary/20" />
+              <Heart aria-hidden="true" className="w-4 h-4 text-primary fill-primary/20" />
               <span className="text-xs font-bold text-primary tracking-wider uppercase">Help someone move again</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight leading-tight mb-5">
@@ -161,7 +161,7 @@ export default function Donate() {
             </p>
             <Button asChild size="lg" className="btn-primary-cta px-10 h-14 rounded-full text-sm font-bold tracking-wide group">
               <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackDonationClick({ source: "donate_page_hero", method: "gofundme" })}>
-                <Heart className="w-5 h-5 mr-2 fill-current/20 group-hover:scale-110 transition-transform" />
+                <Heart aria-hidden="true" className="w-5 h-5 mr-2 fill-current/20 group-hover:scale-110 transition-transform" />
                 Donate Now
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -198,7 +198,7 @@ export default function Donate() {
                         : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    <Icon className="w-4 h-4" />
+                    <Icon aria-hidden="true" className="w-4 h-4" />
                     {f === "one-time" ? "One-time" : "Monthly"}
                   </button>
                 );
@@ -256,7 +256,7 @@ export default function Donate() {
 
             {isMonthly && canDonate && (
               <div className="flex items-center gap-2 text-sm text-muted-foreground mb-4 px-1">
-                <Calendar className="w-4 h-4 text-primary" />
+                <Calendar aria-hidden="true" className="w-4 h-4 text-primary" />
                 <span>
                   £{activeAmount.toLocaleString()} / month ·{" "}
                   <strong className="text-foreground">£{(activeAmount * 12).toLocaleString()}</strong> over a year
@@ -266,7 +266,7 @@ export default function Donate() {
 
             <Button asChild size="lg" className="btn-primary-cta w-full min-h-14 h-16 rounded-full text-base font-bold tracking-wide group">
               <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackDonationClick({ source: "donate_page_form", amount: activeAmount, method: "gofundme", frequency })}>
-                <Heart className="w-5 h-5 mr-2 fill-current/20" />
+                <Heart aria-hidden="true" className="w-5 h-5 mr-2 fill-current/20" />
                 Donate on GoFundMe
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -308,7 +308,7 @@ export default function Donate() {
                 return (
                   <div key={way.title} className="bg-background rounded-2xl border border-border/30 p-6 hover:shadow-lg transition-shadow duration-300">
                     <div className={`w-11 h-11 rounded-xl ${way.color} flex items-center justify-center mb-4`}>
-                      <Icon className="w-5 h-5" />
+                      <Icon aria-hidden="true" className="w-5 h-5" />
                     </div>
                     <h3 className="font-semibold text-foreground mb-1">{way.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed mb-4">{way.desc}</p>
@@ -327,7 +327,7 @@ export default function Donate() {
                         className="h-auto min-h-11 whitespace-normal rounded-full text-xs font-semibold"
                       >
                         {way.action}
-                        <ArrowRight className="w-3 h-3 ml-1.5" />
+                        <ArrowRight aria-hidden="true" className="w-3 h-3 ml-1.5" />
                       </Button>
                     )}
                   </div>
@@ -353,7 +353,7 @@ export default function Donate() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Gift className="w-5 h-5" />
+                <Gift aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Gift Aid (+25%)</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -362,7 +362,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Receipt className="w-5 h-5" />
+                <Receipt aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Higher-Rate Relief</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -371,7 +371,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Briefcase className="w-5 h-5" />
+                <Briefcase aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Payroll Giving</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -380,7 +380,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Landmark className="w-5 h-5" />
+                <Landmark aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Legacy Gifts</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -389,7 +389,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Globe className="w-5 h-5" />
+                <Globe aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Shares & Securities</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">

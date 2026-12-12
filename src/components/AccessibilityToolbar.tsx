@@ -73,7 +73,7 @@ export default function AccessibilityToolbar() {
             onClick={cycleFontSize}
             aria-label={`Font size: ${fontSizeLabels[fontSize]}`}
           >
-            <Type className="w-4 h-4 shrink-0" />
+            <Type aria-hidden="true" className="w-4 h-4 shrink-0" />
             Font: {fontSizeLabels[fontSize]}
           </Button>
 
@@ -84,7 +84,7 @@ export default function AccessibilityToolbar() {
             onClick={() => setHighContrast(!highContrast)}
             aria-label={highContrast ? "Disable high contrast" : "Enable high contrast"}
           >
-            {highContrast ? <Sun className="w-4 h-4 shrink-0" /> : <Moon className="w-4 h-4 shrink-0" />}
+            {highContrast ? <Sun aria-hidden="true" className="w-4 h-4 shrink-0" /> : <Moon aria-hidden="true" className="w-4 h-4 shrink-0" />}
             High Contrast: {highContrast ? "On" : "Off"}
           </Button>
 
@@ -94,7 +94,7 @@ export default function AccessibilityToolbar() {
             className="w-full justify-start gap-2 text-xs h-9 text-muted-foreground"
             onClick={reset}
           >
-            <RotateCcw className="w-4 h-4 shrink-0" />
+            <RotateCcw aria-hidden="true" className="w-4 h-4 shrink-0" />
             Reset All
           </Button>
         </div>
@@ -110,7 +110,7 @@ export default function AccessibilityToolbar() {
         aria-controls="accessibility-panel"
         aria-expanded={open}
       >
-        <Accessibility className="w-5 h-5" />
+        <Accessibility aria-hidden="true" className="w-5 h-5" />
       </Button>
     </div>
   );

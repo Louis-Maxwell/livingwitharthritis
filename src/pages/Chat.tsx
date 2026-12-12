@@ -59,7 +59,7 @@ const Chat = () => {
             <div className="mb-6">
               <Link to="/">
                 <Button variant="ghost" size="sm" className="gap-2 rounded-full">
-                  <ArrowLeft className="h-4 w-4" />
+                  <ArrowLeft aria-hidden="true" className="h-4 w-4" />
                   Back to Home
                 </Button>
               </Link>
@@ -67,7 +67,7 @@ const Chat = () => {
 
             <div className="text-center mb-2">
               <div className="inline-flex items-center justify-center h-16 w-16 rounded-2xl bg-primary/10 mb-4">
-                <MessageCircle className="h-8 w-8 text-primary" />
+                <MessageCircle aria-hidden="true" className="h-8 w-8 text-primary" />
               </div>
               <h1 className="text-3xl md:text-4xl font-extrabold text-foreground mb-3 tracking-tight">
                 Help & <span className="text-primary">Support</span>
@@ -80,11 +80,11 @@ const Chat = () => {
               </div>
               <div className="flex items-center gap-3 justify-center mt-4">
                 <Badge className="bg-background text-primary border-0 text-xs">
-                  <Shield className="w-3 h-3 mr-1" />
+                  <Shield aria-hidden="true" className="w-3 h-3 mr-1" />
                   Evidence-Based
                 </Badge>
                 <Badge className="bg-background text-primary border-0 text-xs">
-                  <Sparkles className="w-3 h-3 mr-1" />
+                  <Sparkles aria-hidden="true" className="w-3 h-3 mr-1" />
                   Free & Instant
                 </Badge>
               </div>

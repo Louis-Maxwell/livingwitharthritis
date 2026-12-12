@@ -47,7 +47,7 @@ export default function LocalizedHome() {
           <div className="flex flex-wrap gap-3">
             <Button asChild size="lg" className="rounded-full">
               <Link to={buildLangUrl(lang, "/conditions/osteoarthritis")}>
-                {t.home.ctaPrimary} <ArrowRight className="ml-2 w-4 h-4" />
+                {t.home.ctaPrimary} <ArrowRight aria-hidden="true" className="ml-2 w-4 h-4" />
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="rounded-full">
@@ -77,7 +77,7 @@ export default function LocalizedHome() {
             >
               <h2 className="text-lg font-semibold mb-2">{card.label}</h2>
               <span className="text-sm text-primary inline-flex items-center gap-1">
-                {t.common.learnMore} <ArrowRight className="w-3.5 h-3.5" />
+                {t.common.learnMore} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
               </span>
             </Link>
           ))}

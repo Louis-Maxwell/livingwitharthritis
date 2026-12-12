@@ -118,7 +118,7 @@ export default function Partners() {
           <div className="container mx-auto px-4 max-w-5xl text-center">
             <motion.div initial="hidden" animate="visible" variants={fadeUp}>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
-                <Handshake className="w-4 h-4" /> Partnerships
+                <Handshake aria-hidden="true" className="w-4 h-4" /> Partnerships
               </span>
               <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-4">Partner With Us</h1>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -135,7 +135,7 @@ export default function Partners() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {benefits.map((b) => (
                 <div key={b} className="flex items-start gap-3 p-4 rounded-xl bg-card shadow-sm">
-                  <CheckCircle className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                  <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                   <span className="text-sm text-foreground">{b}</span>
                 </div>
               ))}
@@ -222,7 +222,7 @@ export default function Partners() {
                 <Textarea id="p-msg" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} rows={4} placeholder="How would you like to collaborate?" />
               </div>
               <Button type="submit" className="w-full gap-2" disabled={submitting}>
-                {submitting ? "Submitting…" : <><Send className="w-4 h-4" /> Send Enquiry</>}
+                {submitting ? "Submitting…" : <><Send aria-hidden="true" className="w-4 h-4" /> Send Enquiry</>}
               </Button>
             </form>
           </div>

@@ -138,7 +138,7 @@ export default function SeatedTaiChiForArthritis() {
         subtitle={STANDALONE_ANSWER_CAPSULES["/exercises/seated-tai-chi-for-arthritis"]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-beginners">New to tai chi? 7-day plan</Link></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-arthritis">Back to tai chi guide</Link></Button>
         </div>
@@ -187,7 +187,7 @@ export default function SeatedTaiChiForArthritis() {
                   <div className="grid md:grid-cols-[auto_1fr] gap-6 items-start">
                     <div className="flex md:flex-col items-center md:items-start gap-3 md:gap-2 md:w-20 shrink-0">
                       <div className="h-12 w-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-display text-lg font-bold">{i + 1}</div>
-                      <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock className="h-4 w-4" />{m.duration}</div>
+                      <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock aria-hidden="true" className="h-4 w-4" />{m.duration}</div>
                     </div>
                     <div className="min-w-0">
                       <h3 className="font-display text-xl md:text-2xl font-semibold mb-3">{m.name}</h3>
@@ -209,7 +209,7 @@ export default function SeatedTaiChiForArthritis() {
           <ul className="space-y-3">
             {safety.map((s) => (
               <li key={s} className="flex items-start gap-3 text-muted-foreground leading-relaxed">
-                <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                 <span>{s}</span>
               </li>
             ))}

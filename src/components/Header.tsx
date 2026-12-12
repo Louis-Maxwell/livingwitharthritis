@@ -522,7 +522,7 @@ const HeaderContent = () => {
                             const itemBody = (
                               <>
                                 <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-200 group-hover/item:scale-110 ${sub.color || "text-primary bg-primary/10"}`}>
-                                  <Icon className="w-4 h-4" />
+                                  <Icon aria-hidden="true" className="w-4 h-4" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <span className="block text-[13px] font-semibold text-foreground group-hover/item:text-primary transition-colors">{sub.label}</span>
@@ -568,7 +568,7 @@ const HeaderContent = () => {
                                 role="menuitem"
                               >
                                 <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-200 group-hover/item:scale-110 ${sub.color || "text-primary bg-primary/10"}`}>
-                                  <Icon className="w-4 h-4" />
+                                  <Icon aria-hidden="true" className="w-4 h-4" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <span className="block text-[13px] font-semibold text-foreground group-hover/item:text-primary transition-colors">{sub.label}</span>
@@ -645,7 +645,7 @@ const HeaderContent = () => {
                   </Button>
                 </span>
                 <Button variant="ghost" size="icon" className="rounded-lg h-11 w-11 min-h-11 min-w-11" onClick={() => setMobileMenuOpen(false)} aria-label="Close menu">
-                  <X size={18} />
+                  <X aria-hidden="true" size={18} />
                 </Button>
               </div>
 
@@ -690,7 +690,7 @@ const HeaderContent = () => {
                       <span aria-hidden="true" className="absolute left-0 top-3 bottom-3 w-[3px] rounded-r bg-primary" />
                     )}
                     <div className={`w-10 h-10 rounded-lg flex items-center justify-center shrink-0 transition-colors ${active ? "bg-primary/15" : "bg-primary/8 group-hover:bg-primary/15"}`}>
-                      <Icon className="w-[18px] h-[18px] text-primary" />
+                      <Icon aria-hidden="true" className="w-[18px] h-[18px] text-primary" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <span className="block truncate">{item.label}{isExternalItem && <span className="sr-only"> (opens in a new tab)</span>}</span>
@@ -716,7 +716,7 @@ const HeaderContent = () => {
                   navigate("/chat");
                 }}
               >
-                <MessageCircle className="w-4 h-4 mr-2" />
+                <MessageCircle aria-hidden="true" className="w-4 h-4 mr-2" />
                 Start a chat
               </Button>
             </div>

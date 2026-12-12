@@ -44,13 +44,13 @@ export default function BlogHelpfulness({ slug }: Props) {
               onClick={() => handleVote(true)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-border/40 bg-card text-sm font-medium text-muted-foreground hover:border-primary/40 hover:text-primary hover:bg-primary/[0.04] transition-all"
             >
-              <ThumbsUp className="w-4 h-4" /> Yes
+              <ThumbsUp aria-hidden="true" className="w-4 h-4" /> Yes
             </button>
             <button
               onClick={() => handleVote(false)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-border/40 bg-card text-sm font-medium text-muted-foreground hover:border-destructive/40 hover:text-destructive hover:bg-destructive/[0.04] transition-all"
             >
-              <ThumbsDown className="w-4 h-4" /> No
+              <ThumbsDown aria-hidden="true" className="w-4 h-4" /> No
             </button>
           </div>
         ) : (

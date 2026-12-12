@@ -159,7 +159,7 @@ export default function ExerciseProgressTracker() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 print:mb-4">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center print:hidden">
-              <Calendar className="w-5 h-5 text-primary" />
+              <Calendar aria-hidden="true" className="w-5 h-5 text-primary" />
             </div>
             <div>
               <h2 className="text-2xl font-bold text-foreground">Weekly Progress Tracker</h2>
@@ -170,10 +170,10 @@ export default function ExerciseProgressTracker() {
           </div>
           <div className="flex items-center gap-2 print:hidden">
             <Button variant="outline" size="sm" onClick={resetWeek} className="gap-1.5 text-xs">
-              <RotateCcw className="w-3.5 h-3.5" /> Reset Week
+              <RotateCcw aria-hidden="true" className="w-3.5 h-3.5" /> Reset Week
             </Button>
             <Button size="sm" onClick={handlePrint} className="gap-1.5 text-xs">
-              <Printer className="w-3.5 h-3.5" /> Print / Save PDF
+              <Printer aria-hidden="true" className="w-3.5 h-3.5" /> Print / Save PDF
             </Button>
           </div>
         </div>
@@ -183,7 +183,7 @@ export default function ExerciseProgressTracker() {
           <CardContent className="p-5">
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-center gap-2">
-                <Trophy className="w-4 h-4 text-primary" />
+                <Trophy aria-hidden="true" className="w-4 h-4 text-primary" />
                 <span className="text-sm font-semibold text-foreground">Overall Weekly Progress</span>
               </div>
               <Badge variant="secondary" className="text-xs">
@@ -248,9 +248,9 @@ export default function ExerciseProgressTracker() {
                         {pct}%
                       </Badge>
                       {isExpanded ? (
-                        <ChevronUp className="w-4 h-4 text-muted-foreground" />
+                        <ChevronUp aria-hidden="true" className="w-4 h-4 text-muted-foreground" />
                       ) : (
-                        <ChevronDown className="w-4 h-4 text-muted-foreground" />
+                        <ChevronDown aria-hidden="true" className="w-4 h-4 text-muted-foreground" />
                       )}
                     </div>
                   </div>
@@ -313,9 +313,9 @@ export default function ExerciseProgressTracker() {
                                             className="mx-auto flex items-center justify-center w-7 h-7 rounded-full hover:bg-background transition-colors print:pointer-events-none"
                                           >
                                             {checked ? (
-                                              <CheckCircle className="w-5 h-5 text-primary" />
+                                              <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" />
                                             ) : (
-                                              <Circle className="w-5 h-5 text-muted-foreground print:text-muted-foreground" />
+                                              <Circle aria-hidden="true" className="w-5 h-5 text-muted-foreground print:text-muted-foreground" />
                                             )}
                                           </button>
                                         </td>
@@ -343,7 +343,7 @@ export default function ExerciseProgressTracker() {
                         {/* Motivational tip */}
                         {pct === 100 && (
                           <div className="mt-3 flex items-center gap-2 text-xs text-primary font-medium bg-primary/5 rounded-lg px-3 py-2">
-                            <Trophy className="w-3.5 h-3.5 shrink-0" />
+                            <Trophy aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
                             Excellent work — you completed all {guide.title} sessions this week!
                           </div>
                         )}

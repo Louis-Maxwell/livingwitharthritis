@@ -147,14 +147,14 @@ export default function ExercisePlanGenerator() {
                   : "border-border/30 bg-card hover:border-primary/30 text-muted-foreground"
               }`}
             >
-              <Dumbbell className={`w-5 h-5 mx-auto mb-1.5 ${selectedJoints.includes(joint) ? "text-primary" : ""}`} />
+              <Dumbbell aria-hidden="true" className={`w-5 h-5 mx-auto mb-1.5 ${selectedJoints.includes(joint) ? "text-primary" : ""}`} />
               <span className="text-sm font-semibold">{jointLabels[joint]}</span>
             </button>
           ))}
         </div>
         <div className="flex justify-end">
           <Button onClick={() => setStep("fitness")} disabled={selectedJoints.length === 0} className="gap-1">
-            Next <CheckCircle className="w-4 h-4" />
+            Next <CheckCircle aria-hidden="true" className="w-4 h-4" />
           </Button>
         </div>
       </div>
@@ -211,7 +211,7 @@ export default function ExercisePlanGenerator() {
         </div>
         <div className="flex justify-between">
           <Button variant="ghost" onClick={() => setStep("fitness")}>Back</Button>
-          <Button onClick={() => setStep("plan")} className="gap-1">Generate Plan <Calendar className="w-4 h-4" /></Button>
+          <Button onClick={() => setStep("plan")} className="gap-1">Generate Plan <Calendar aria-hidden="true" className="w-4 h-4" /></Button>
         </div>
       </div>
     );
@@ -228,7 +228,7 @@ export default function ExercisePlanGenerator() {
           </p>
         </div>
         <Button variant="outline" size="sm" onClick={downloadPlan} className="gap-1.5">
-          <Download className="w-4 h-4" /> Download
+          <Download aria-hidden="true" className="w-4 h-4" /> Download
         </Button>
       </div>
 

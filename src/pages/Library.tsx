@@ -166,7 +166,7 @@ const Library = () => {
                       )}
                       <span className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-primary">
                         Read topic
-                        <ArrowRight
+                        <ArrowRight aria-hidden="true"
                           size={14}
                           className="transition-transform group-hover:translate-x-1"
                         />

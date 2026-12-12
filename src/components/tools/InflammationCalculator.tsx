@@ -96,7 +96,7 @@ export default function InflammationCalculator() {
       {/* Score display */}
       <div className="text-center">
         <div className="relative w-36 h-36 mx-auto mb-4">
-          <svg viewBox="0 0 120 120" className="w-full h-full -rotate-90">
+          <svg viewBox="0 0 120 120" className="w-full h-full -rotate-90" aria-hidden="true" focusable="false">
             <circle cx="60" cy="60" r="52" fill="none" stroke="hsl(var(--muted))" strokeWidth="8" />
             <circle
               cx="60" cy="60" r="52" fill="none"
@@ -155,7 +155,7 @@ export default function InflammationCalculator() {
         <Card className="border-primary/20">
           <CardContent className="pt-5 pb-5">
             <h4 className="font-semibold text-foreground flex items-center gap-2 mb-4">
-              <Lightbulb className="w-4 h-4 text-primary" /> Personalised Tips
+              <Lightbulb aria-hidden="true" className="w-4 h-4 text-primary" /> Personalised Tips
             </h4>
             <div className="space-y-3">
               {weakAreas.map((area) => (

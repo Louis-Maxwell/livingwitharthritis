@@ -61,7 +61,7 @@ export default function Pedometer() {
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <Footprints className="w-3.5 h-3.5 mr-1.5" /> Step Tracking
+              <Footprints aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Step Tracking
             </Badge>
           }
           title={<>Daily <span className="text-primary">Step Counter</span></>}

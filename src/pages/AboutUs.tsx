@@ -221,12 +221,12 @@ const AboutUs = () => {
             <div className="flex items-center gap-3 flex-wrap">
               <Link to="/">
                 <Button variant="ghost" size="sm" className="rounded-full text-muted-foreground hover:text-foreground -ml-2">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
+                  <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-2" />
                   Back to Living With Arthritis home
                 </Button>
               </Link>
               <Badge className="bg-secondary/10 text-secondary border-0 text-xs font-bold px-3 py-1.5">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Est. 2026
               </Badge>
             </div>
@@ -423,7 +423,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-4">
-                <Users className="w-3 h-3 mr-1.5" />
+                <Users aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Team
               </Badge>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-3">
@@ -473,7 +473,7 @@ const AboutUs = () => {
                   <div className="p-6 rounded-2xl border border-border/20 bg-card hover:shadow-md transition-shadow">
                     <div className="flex items-center gap-4 mb-4">
                       <div className="w-12 h-12 rounded-xl bg-primary/8 flex items-center justify-center">
-                        <Award className="w-5 h-5 text-primary" />
+                        <Award aria-hidden="true" className="w-5 h-5 text-primary" />
                       </div>
                       <div>
                         <p className="text-sm font-bold text-foreground">{member.name}</p>
@@ -515,7 +515,7 @@ const AboutUs = () => {
                       <div className={`bg-gradient-to-br ${gradient} border rounded-2xl p-6 md:p-8 hover:shadow-md transition-shadow duration-300`}>
                         <div className="flex items-start gap-4">
                           <div className={`w-11 h-11 rounded-xl ${iconColor} flex items-center justify-center shrink-0`}>
-                            <Icon className="w-5 h-5" />
+                            <Icon aria-hidden="true" className="w-5 h-5" />
                           </div>
                           <div className="flex-1 min-w-0">
                             <h2 className="text-lg font-bold text-foreground mb-2 tracking-tight">{section.title}</h2>
@@ -540,7 +540,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl relative z-10">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-16">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-5 tracking-widest uppercase">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Journey
               </Badge>
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-foreground tracking-tight leading-[1.05]">
@@ -586,7 +586,7 @@ const AboutUs = () => {
                       <div className="group relative bg-card border border-border/30 rounded-2xl p-6 md:p-8 shadow-md hover:shadow-large hover:-translate-y-1 transition-all duration-500">
                         {isLatest && (
                           <span className="absolute -top-3 right-6 md:right-auto md:left-6 inline-flex items-center gap-1 bg-primary text-primary-foreground text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full shadow-sm">
-                            <Sparkles className="w-2.5 h-2.5" /> The Year Ahead
+                            <Sparkles aria-hidden="true" className="w-2.5 h-2.5" /> The Year Ahead
                           </span>
                         )}
                         <span className="block text-[10px] font-extrabold text-primary tracking-[0.25em] uppercase mb-2">
@@ -625,7 +625,7 @@ const AboutUs = () => {
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
               <div className="rounded-2xl bg-gradient-to-br from-primary/8 via-background to-secondary/8 border border-border/20 p-8 md:p-12 relative overflow-hidden text-center">
                 <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary" />
-                <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+                <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
                 <h2 className="text-2xl font-extrabold text-foreground mb-3">Join Our Mission</h2>
                 <p className="text-sm text-muted-foreground mb-6 leading-relaxed max-w-md mx-auto">
                   Every donation, share, and volunteer hour brings us closer to a world where arthritis no longer limits anyone's potential.
@@ -633,7 +633,7 @@ const AboutUs = () => {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Button asChild className="btn-primary-cta rounded-full px-8 h-11 text-sm font-bold">
                     <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">
-                      <Heart className="w-4 h-4 mr-2" />
+                      <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
                       Donate Now
                       <span className="sr-only"> (opens in a new tab)</span>
                     </a>

@@ -62,7 +62,7 @@ const Accessibility_Page = () => {
           pattern="grid"
           badge={
             <Badge className="bg-muted text-muted-foreground border-0 text-xs font-bold px-3 py-1.5">
-              <Accessibility className="w-3 h-3 mr-1.5" /> WCAG 2.1 AA
+              <Accessibility aria-hidden="true" className="w-3 h-3 mr-1.5" /> WCAG 2.1 AA
             </Badge>
           }
           title="Accessibility Statement"
@@ -87,7 +87,7 @@ const Accessibility_Page = () => {
               return (
                 <div key={f.title} className="bg-card rounded-2xl border border-border/30 p-6 space-y-3">
                   <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                    <Icon className="w-5 h-5 text-primary" />
+                    <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
                   </div>
                   <h3 className="text-sm font-bold text-foreground">{f.title}</h3>
                   <p className="text-xs text-muted-foreground leading-relaxed">{f.desc}</p>
@@ -104,7 +104,7 @@ const Accessibility_Page = () => {
                 {backendSettings.map((s) => (
                   <div key={s.title} className="bg-muted/30 rounded-xl p-5 border border-border/20">
                     <h3 className="font-semibold text-foreground mb-2 flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-primary" />
+                      <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-primary" />
                       {s.title}
                     </h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{s.value}</p>

@@ -90,10 +90,10 @@ export default function Collagen() {
             to="/supplements"
             className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all"
           >
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to supplements
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to supplements
           </Link>
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-            <Pill className="w-3 h-3" /> Supplement Guide
+            <Pill aria-hidden="true" className="w-3 h-3" /> Supplement Guide
           </span>
           <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
             {COLLAGEN_TITLE}
@@ -111,7 +111,7 @@ export default function Collagen() {
         <section className="my-12">
           <div className="flex items-center gap-3 mb-5">
             <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-              <HelpCircle className="w-5 h-5 text-primary" />
+              <HelpCircle aria-hidden="true" className="w-5 h-5 text-primary" />
             </div>
             <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
               Frequently asked questions

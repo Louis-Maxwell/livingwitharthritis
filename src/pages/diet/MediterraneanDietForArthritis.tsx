@@ -103,7 +103,7 @@ export default function MediterraneanDietForArthritis() {
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg">
             <a href="#seven-day-plan">
-              See the sample week <ArrowRight className="ml-2 h-4 w-4" />
+              See the sample week <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
@@ -157,12 +157,12 @@ export default function MediterraneanDietForArthritis() {
               <Link key={c.to} to={c.to} className="group">
                 <Card className="p-6 h-full border border-border/40 group-hover:border-primary/40 group-hover:shadow-md transition-all flex flex-col">
                   <div className="rounded-lg bg-primary/10 p-3 w-fit mb-4">
-                    <Heart className="h-5 w-5 text-primary" />
+                    <Heart aria-hidden="true" className="h-5 w-5 text-primary" />
                   </div>
                   <h3 className="font-display text-lg font-semibold mb-2">{c.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-4 flex-1">{c.desc}</p>
                   <span className="inline-flex items-center text-primary font-semibold text-sm">
-                    Open <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                    Open <ArrowRight aria-hidden="true" className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </span>
                 </Card>
               </Link>

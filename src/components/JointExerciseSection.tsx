@@ -261,24 +261,24 @@ const ExercisePanel = memo(({ joint, side, onClose }: { joint: JointData; side: 
     style={{ background: "hsl(var(--card))" }}
   >
     {/* Header with teal gradient */}
-    <div className="p-5 relative" style={{ background: "linear-gradient(135deg, hsl(180 70% 40%), hsl(200 75% 45%))" }}>
+    <div className="p-5 relative" style={{ background: "linear-gradient(135deg, hsl(180 70% 30%), hsl(200 75% 36%))" }}>
       <button
         onClick={onClose}
-        className="absolute top-3 right-3 min-h-11 min-w-11 w-11 h-11 rounded-full flex items-center justify-center transition-colors text-primary-foreground/90 hover:text-primary-foreground"
-        style={{ background: "hsl(0 0% 100% / 0.2)" }}
+        className="absolute top-3 right-3 min-h-11 min-w-11 w-11 h-11 rounded-full flex items-center justify-center transition-colors text-primary-foreground hover:bg-black/30"
+        style={{ background: "hsl(0 0% 0% / 0.2)" }}
         aria-label="Close exercise panel"
       >
-        <X className="w-4 h-4" />
+        <X aria-hidden="true" className="w-4 h-4" />
       </button>
       <div className="flex items-center gap-3 mb-2">
         <div className="w-10 h-10 rounded-xl flex items-center justify-center text-primary-foreground" style={{ background: "hsl(0 0% 100% / 0.2)" }}>
-          <Activity className="w-5 h-5" />
+          <Activity aria-hidden="true" className="w-5 h-5" />
         </div>
         <div className="text-primary-foreground">
           <h3 className="text-xl font-display font-bold">
             {joint.label}
             {side && PAIRED.has(joint.id) && (
-              <span className="ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold uppercase tracking-wide bg-background/25 text-primary-foreground">
+              <span className="ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold uppercase tracking-wide bg-black/25 text-primary-foreground">
                 {side === "left" ? "Left side" : "Right side"}
               </span>
             )}
@@ -309,7 +309,7 @@ const ExercisePanel = memo(({ joint, side, onClose }: { joint: JointData; side: 
           <div className="flex items-center gap-2 mb-2">
             <span
               className="w-6 h-6 rounded-full text-primary-foreground text-xs font-bold flex items-center justify-center flex-shrink-0"
-              style={{ background: "linear-gradient(135deg, hsl(180 70% 45%), hsl(200 75% 50%))" }}
+              style={{ background: "linear-gradient(135deg, hsl(180 70% 30%), hsl(200 75% 36%))" }}
             >
               {i + 1}
             </span>
@@ -317,11 +317,11 @@ const ExercisePanel = memo(({ joint, side, onClose }: { joint: JointData; side: 
           </div>
           <p className="text-muted-foreground text-xs leading-relaxed mb-2 ml-8">{ex.description}</p>
           <div className="flex gap-3 ml-8">
-            <span className="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-full" style={{ color: "hsl(180 70% 35%)", background: "hsl(180 70% 45% / 0.1)" }}>
-              <Clock className="w-3 h-3" /> {ex.duration}
+            <span className="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-full" style={{ color: "hsl(180 70% 28%)", background: "hsl(180 70% 45% / 0.1)" }}>
+              <Clock aria-hidden="true" className="w-3 h-3" /> {ex.duration}
             </span>
             <span className="inline-flex items-center gap-1 text-[10px] font-medium text-secondary bg-secondary/10 px-2 py-0.5 rounded-full">
-              <RotateCcw className="w-3 h-3" /> {ex.reps}
+              <RotateCcw aria-hidden="true" className="w-3 h-3" /> {ex.reps}
             </span>
           </div>
         </motion.div>
@@ -459,7 +459,7 @@ const JointExerciseSection = memo(() => {
                       className="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-5"
                       style={{ background: "linear-gradient(135deg, hsl(180 70% 45% / 0.15), hsl(200 80% 50% / 0.1))" }}
                     >
-                      <Dumbbell className="w-8 h-8" style={{ color: "hsl(180 70% 40%)" }} />
+                      <Dumbbell aria-hidden="true" className="w-8 h-8" style={{ color: "hsl(180 70% 30%)" }} />
                     </div>
                     <h3 className="text-xl font-display font-bold text-foreground mb-2">
                       Select a Joint
