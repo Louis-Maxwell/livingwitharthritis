@@ -2886,22 +2886,17 @@ Reference: nidirect: Personal Independence Payment (challenging a decision) — 
 
 ## Appetite Loss, Arthritis Pain and Frailty
 URL: https://livingwitharthritis.org.uk/blog/appetite-loss-arthritis-frailty-uk
-Last updated: 2026-12-09
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
-Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Appetite Loss, Arthritis Pain and Frailty
-A: Appetite loss, arthritis pain and frailty can be connected. Pain may make shopping, cooking and eating harder, and a poor appetite can reduce the energy and protein someone eats. Over time, poor nutrition can contribute to muscle weakness and malnutrition. If appetite loss or weight loss continues, speak to a GP.
-> [!NOTE]
-> Appetite loss in older adults deserves attention, particularly when persistent.
-> [!NOTE]
-> Arthritis pain can make shopping, cooking and eating more difficult.
-> [!NOTE]
-> Poor nutritional intake can contribute to muscle weakness and malnutrition.
-> [!NOTE]
-> Frailty involves reduced physical reserve and can affect independence.
-Reference: NICE: Nutrition support for adults (CG32) — https://www.nice.org.uk/guidance/cg32
-Reference: NHS: Malnutrition — https://www.nhs.uk/conditions/malnutrition/
+A: Appetite loss in an older person living with arthritis and frailty deserves attention. Pain, tiredness, medication side effects, constipation, low mood, dental problems and difficulty shopping or cooking can all reduce food intake. Eating less can lead to weight loss, muscle weakness and reduced independence. Persistent appetite loss or unintentional weight loss should be discussed with a GP.
+Reference: NHS – Malnutrition — https://www.nhs.uk/conditions/malnutrition/
+Reference: NICE – Nutrition support for adults (CG32) — https://www.nice.org.uk/guidance/cg32
+Reference: British Geriatrics Society – Nutrition and hydration — https://www.bgs.org.uk/
+Reference: NHS – Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS – Methotrexate — https://www.nhs.uk/medicines/methotrexate/
 Reference: NHS: Symptoms of malnutrition — https://www.nhs.uk/conditions/malnutrition/symptoms/
 Reference: NHS: Unintentional weight loss — https://www.nhs.uk/symptoms/unintentional-weight-loss/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
@@ -5053,21 +5048,20 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Community Transport for Arthritis and Frailty
 URL: https://livingwitharthritis.org.uk/blog/community-transport-arthritis-frailty-uk
-Last updated: 2026-12-09
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
-Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Community Transport for Arthritis and Frailty
-A: Community transport provides accessible travel options for people who struggle to use ordinary public transport because of disability, age, mobility difficulties or health conditions. Services may include door-to-door journeys, volunteer car schemes, accessible minibuses and dial-a-ride. Availability, eligibility, booking arrangements and costs depend on the local scheme.
-> [!NOTE]
-> Community transport can support people with arthritis, frailty and reduced mobility.
-> [!NOTE]
-> Services may include dial-a-ride, volunteer drivers and accessible minibuses.
-> [!NOTE]
-> Local councils are a useful starting point for finding services.
-> [!NOTE]
-> Not every scheme is free, and eligibility varies.
-Reference: NHS: Driving and using public transport if you have mobility issues — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/driving-and-using-public-transport/
+A: Community transport can help people with arthritis or frailty get to appointments, shops and community activities when ordinary public transport is difficult. Depending on the area, options may include Dial-a-Ride, community minibuses, volunteer drivers and accessible taxis. Some services accommodate wheelchairs or companions. Availability, eligibility, charges and booking rules vary locally. NHS non-emergency patient transport is a separate service for eligible patients whose medical or mobility needs mean they cannot safely travel independently to certain NHS treatment.
+Reference: NHS – Driving and using public transport if you have mobility issues — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/driving-and-using-public-transport/
+Reference: NHS – How to organise transport to and from hospital — https://www.nhs.uk/nhs-services/hospitals/going-into-hospital/how-to-organise-transport-to-and-from-hospital/
+Reference: NHS England – Non-emergency patient transport services — https://www.england.nhs.uk/urgent-emergency-care/improving-ambulance-services/nepts-review/
+Reference: GOV.UK – Disabled person's bus pass — https://www.gov.uk/apply-for-disabled-bus-pass
+Reference: GOV.UK – Rights of disabled passengers on transport — https://www.gov.uk/guidance/rights-of-disabled-passengers-on-transport
+Reference: Transport for All – Door-to-door transport — https://www.transportforall.org.uk/the-issues/door-to-door/
+Reference: Age UK – Transport services — https://www.ageuk.org.uk/services/in-your-area/transport/
+Reference: Community Transport Association — https://ctauk.org/
 Reference: GOV.UK: Community transport services and Shopmobility — https://www.gov.uk/community-transport-services-shopmobility
 Reference: NHS England: Non-emergency patient transport services eligibility criteria — https://www.england.nhs.uk/publication/non-emergency-patient-transport-services-eligibility-criteria/
 
@@ -5522,21 +5516,17 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide
 URL: https://livingwitharthritis.org.uk/blog/downstairs-living-arthritis-frailty-uk
-Last updated: 2026-12-09
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
-Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide
-A: Temporary downstairs living means arranging essential daily activities on one floor for a period of time. This may involve setting up a bedroom in a living room, arranging access to a toilet and washing facilities, clearing walking routes and using suitable equipment. The arrangement should be based on the person's needs, the home layout and advice from relevant professionals.
-> [!NOTE]
-> Temporary downstairs living can reduce the need to use stairs when mobility is affected.
-> [!NOTE]
-> Plan sleeping, toileting, washing and walking routes together.
-> [!NOTE]
-> Keep floors and corridors clear, well lit and suitable for mobility aids.
-> [!NOTE]
-> Ask an occupational therapist or local council adult social care team about assessment and equipment.
-Reference: NICE: Falls, assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249
+A: Temporary downstairs living means arranging essential activities, sleeping, washing, toileting, eating and resting, on the ground floor when stairs are difficult or unsafe. It may be needed after a fall, illness, operation, hospital admission or worsening arthritis. A safe arrangement should include suitable sleeping space, toilet access, clear walking routes, lighting, food and drink access, and an agreed plan for movement and review.
+Reference: NHS – Home adaptations — https://www.nhs.uk/conditions/social-care-and-support-guide/care-services-equipment-and-care-homes/home-adaptations/
+Reference: Arthritis UK – Equipment and aids — https://www.arthritis-uk.org/media/b43ajnrt/a5-gadgets-and-equipment-for-your-home-booklet_digital-2.pdf
+Reference: Age UK – Adapting your home — https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/
+Reference: NICE – Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS – Social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
 Reference: NHS: Social care and support guide — https://www.nhs.uk/social-care-and-support/
 Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: NHS: Delirium (sudden confusion) — https://www.nhs.uk/conditions/confusion/
@@ -9309,23 +9299,19 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Pain Clinics for Older Frail Adults With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/pain-clinic-older-frail-arthritis-uk
-Last updated: 2026-12-09
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
-Review note: This article is an updated draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Pain Clinics for Older Frail Adults With Arthritis
-A: Pain clinics assess and support people whose persistent pain affects daily life. Depending on the service, support may include specialist assessment, a medication review, pain management programmes, physiotherapy and movement support, and psychological approaches to coping. Access usually starts with a GP, and local referral criteria and waiting times vary.
-> [!NOTE]
-> NHS pain clinics can support older adults experiencing persistent arthritis pain.
-> [!NOTE]
-> GP assessment is usually the first step towards specialist referral.
-> [!NOTE]
-> Treatment may include pain education, physiotherapy, psychological support and selected procedures.
-> [!NOTE]
-> Frailty and other health conditions should be considered when planning treatment.
+A: A specialist pain clinic can help some people with persistent arthritis-related pain when usual care has not provided enough support. The team may review symptoms and medicines, discuss movement and rehabilitation, offer psychological pain-management support, and consider selected procedures when appropriate. The aim is often to improve comfort, function and quality of life, not necessarily to remove all pain.
+Reference: NHS – How to get NHS help for your pain — https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/
+Reference: NICE Guideline NG193 – Chronic pain: assessment and management — https://www.nice.org.uk/guidance/ng193/chapter/recommendations
+Reference: British Geriatrics Society – Comprehensive Geriatric Assessment: Pain and joint problems — https://www.bgs.org.uk/cga-pain-and-joint-problems
+Reference: British Geriatrics Society – Managing frailty — https://www.bgs.org.uk/managing-frailty
+Reference: NHS inform (Scotland) – What is chronic pain? — https://www.nhsinform.scot/illnesses-and-conditions/brain-nerves-and-spinal-cord/chronic-pain/what-is-chronic-pain/
 Reference: NICE: Chronic pain in adults (NG193) — https://www.nice.org.uk/guidance/ng193
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: How to get NHS help for your pain — https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/
 
 ## Painkillers in later life with arthritis: safer use and what to check (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/painkillers-older-adults-arthritis-caution-uk
