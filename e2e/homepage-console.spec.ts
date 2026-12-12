@@ -48,9 +48,10 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
       await page.waitForFunction(() => (window as Window & { __testIngestionDone?: boolean }).__testIngestionDone === true);
       expect(analyticsScripts).toHaveLength(3);
     } else {
-      // The local deferred loader has executed by the load event.
+      // Consent Mode loads gtag on every page so the cookieless ping can be sent.
+      // Optional vendors stay unloaded until analytics storage is granted.
       await page.waitForLoadState("load");
-      expect(analyticsScripts).toEqual([]);
+      expect(analyticsScripts).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
       expect(ingestionRequests).toBe(0);
     }
     expect(errors).toEqual([]);

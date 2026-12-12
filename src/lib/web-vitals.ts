@@ -46,31 +46,31 @@ export const initWebVitals = () => {
   // Largest Contentful Paint
   onLCP((metric) => {
     metrics.lcp = metric.value;
-    sendToGoogleAnalytics('page_view_lcp', metric.value);
+    sendToGoogleAnalytics('web_vitals_lcp', metric.value);
   });
 
   // First Contentful Paint
   onFCP((metric) => {
     metrics.fcp = metric.value;
-    sendToGoogleAnalytics('page_view_fcp', metric.value);
+    sendToGoogleAnalytics('web_vitals_fcp', metric.value);
   });
 
   // Cumulative Layout Shift
   onCLS((metric) => {
     metrics.cls = metric.value;
-    sendToGoogleAnalytics('page_view_cls', metric.value * 1000); // Convert to 0-1000 scale
+    sendToGoogleAnalytics('web_vitals_cls', metric.value * 1000); // Convert to 0-1000 scale
   });
 
   // Interaction to Next Paint (replaces the deprecated FID metric)
   onINP((metric) => {
     metrics.inp = metric.value;
-    sendToGoogleAnalytics('page_view_inp', metric.value);
+    sendToGoogleAnalytics('web_vitals_inp', metric.value);
   });
 
   // Time to First Byte
   onTTFB((metric) => {
     metrics.ttfb = metric.value;
-    sendToGoogleAnalytics('page_view_ttfb', metric.value);
+    sendToGoogleAnalytics('web_vitals_ttfb', metric.value);
   });
 
   // Log metrics to console in development

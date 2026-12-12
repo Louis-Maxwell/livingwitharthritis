@@ -859,7 +859,7 @@ export function buildJsonLd(route, url, d) {
   const person = (name) => name && !/placeholder/i.test(name)
     ? /louis.*maxwell|^maxwell$/i.test(name)
       ? { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell",
-          jobTitle: "Physiotherapist", url: `${BASE}/authors/maxwell`,
+          jobTitle: "Band 8 Advanced Physiotherapy Practitioner", url: `${BASE}/authors/maxwell`,
           identifier: { "@type": "PropertyValue", propertyID: "HCPC", value: "PH128483" },
           hasCredential: {
             "@type": "EducationalOccupationalCredential",
