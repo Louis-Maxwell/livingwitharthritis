@@ -9,7 +9,7 @@ describe("encouragement banner", () => {
   it("shows the exact sentence with one accessible copy and an operable pause", () => {
     const { container } = render(<MotivationMarquee />);
     expect(screen.getByRole("region", { name: "A little encouragement" })).toBeInTheDocument();
-    expect(container.querySelector(".motivation-marquee__text")?.textContent).toBe("Nothing is impossible until you make it happen !!");
+    expect(container.querySelector(".motivation-marquee__text")?.textContent).toBe("Free arthritis guides, exercises and support from Living With Arthritis");
     const track = container.querySelector(".motivation-marquee__track");
     expect(track?.querySelectorAll("p:not([aria-hidden])")).toHaveLength(1);
     expect(track?.querySelectorAll('p[aria-hidden="true"]')).toHaveLength(1);

@@ -91,7 +91,7 @@ const ABOUT_FAQS = [
   {
     question: "Who reviews your medical content?",
     answer:
-      "Clinical review is led by Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
+      "Clinical review is led by Louis Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
   },
   {
     question: "What is free, and what might cost money?",
