@@ -9708,6 +9708,26 @@
       "statusCode": 301
     },
     {
+      "source": "/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored",
+      "destination": "/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-physiotherapy-help-arthritis",
+      "destination": "/blog/can-physiotherapy-help-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-low-impact-exercises-for-arthritis",
+      "destination": "/blog/best-low-impact-exercises-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-anti-inflammatory-foods-for-arthritis",
+      "destination": "/blog/best-anti-inflammatory-foods-for-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
