@@ -4,6 +4,7 @@ import SeoHead from '@/components/SeoHead';
 import SocialShareButtons from '@/components/SocialShareButtons';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisFlagshipApproved.json';
+import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from '@/config/contact';
 const links = copy.links.map(({ path, title }) => [path, title] as const);
 export default function Arthritis() {
   useEffect(() => {
@@ -28,6 +29,11 @@ export default function Arthritis() {
     <ul className="flex flex-col gap-3">{links.map(([to,label]) => <li key={to}><Link to={to} className="text-foreground underline">{label}</Link></li>)}</ul>
     </section>
     <section className="mb-10"><h2 className="text-2xl font-bold mb-4">Frequently asked questions</h2>{copy.faqs.map(f => <div key={f.q} className="mb-6"><h3 className="text-lg font-semibold mb-2">{f.q}</h3><p>{f.a}</p></div>)}</section>
+    <section aria-labelledby="flagship-support" className="mb-10 rounded-lg border p-5">
+      <h2 id="flagship-support" className="text-2xl font-bold mb-3">Talk to Living With Arthritis</h2>
+      <p className="leading-relaxed mb-4">Our helpline is open {HELPLINE_HOURS_SHORT}. Call <a className="underline" href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a> for help finding information and support. For urgent medical help, contact NHS 111 or call 999 in an emergency.</p>
+      <p className="flex flex-wrap gap-4"><Link className="underline font-medium" to="/helpline">Helpline details</Link><Link className="underline font-medium" to="/donate">Support our free guides with a donation</Link></p>
+    </section>
     <section className="mb-10"><h2 className="text-2xl font-bold mb-4">Sources for this text</h2><ul className="list-disc pl-6 space-y-2">{copy.sources.map(s => <li key={s.url}><a href={s.url} className="text-foreground underline">{s.name}</a></li>)}</ul></section>
     <p className="text-sm text-muted-foreground">General information from Living With Arthritis, not a diagnosis or personal treatment plan.</p>
   </article>;
