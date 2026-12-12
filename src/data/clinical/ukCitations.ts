@@ -141,7 +141,7 @@ export const CMO_PHYSICAL_ACTIVITY: Citation = {
 export const CITATIONS_PAINKILLERS_NSAIDS: Citation[] = [
   NICE_OA_NG226,
   NHS_NSAIDS,
-  VERSUS_ARTHRITIS_PAIN,
+  { label: "Naproxen", url: "https://www.nhs.uk/medicines/naproxen/", publisher: "NHS" },
   NHS_OSTEOARTHRITIS,
 ];
 
