@@ -8,7 +8,7 @@ import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Helmet } from "react-helmet-async";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import { distinctSeoTitle } from "@/lib/technicalSeo.mjs";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import {
   ArrowLeft,
@@ -142,6 +142,11 @@ const Section = ({
 
 export default function ConditionPageTemplate({ data }: { data: ConditionPageData }) {
   const url = `${BASE}/conditions/${data.slug}`;
+  const { pathname } = useLocation();
+  // This alias already has a route-specific canonical. Keep sharing metadata in sync without changing the route or schema IDs.
+  const ogUrl = data.slug === "ankylosing-spondylitis" && pathname.replace(/\/$/, "") === "/conditions/axial-spondyloarthritis"
+    ? `${BASE}/conditions/axial-spondyloarthritis`
+    : url;
   const pageTitle = enforceTitle(distinctSeoTitle(data.metaTitle, data.name), { includeSiteName: true, route: `/conditions/${data.slug}` });
   const pageDescription = enforceDescription(data.metaDescription, `/conditions/${data.slug}`);
   const ogImage = resolveOgImage(data.slug, data.ogImage);
@@ -175,7 +180,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content={url} />
+        <meta property="og:url" content={ogUrl} />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:site_name" content="Living With Arthritis" />
         <meta property="og:image" content={ogImage} />
