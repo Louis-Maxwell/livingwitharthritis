@@ -399,7 +399,7 @@
   },
   "/guides/uk-arthritis": {
     "path": "/guides/uk-arthritis",
-    "title": "Arthritis care in the UK: your next steps",
+    "title": "Arthritis in the UK: care and next steps",
     "change": "Replace the generic encyclopaedic guide with a care-navigation guide. Remove secondary CKS prevalence figures and duplicate type-by-type treatment summaries.",
     "sections": [
       {

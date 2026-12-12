@@ -218,7 +218,7 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet UK | Mediterranean Eating Guide</title>
+        <title>Arthritis Diet: Mediterranean Eating Guide</title>
         <meta name="description" content="Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
@@ -256,7 +256,7 @@ export default function DietGuide() {
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           lead={<DirectAnswerCapsule route="/guides/diet" />}
-          title="Best arthritis diet advice UK: anti-inflammatory Mediterranean guide"
+          title="Arthritis diet: Mediterranean eating guide"
           subtitle="Evidence-based anti-inflammatory and Mediterranean eating for arthritis in the UK — what helps, what to limit, omega-3s, supplements and a practical meal plan."
           badge="Pillar Guide"
         />
