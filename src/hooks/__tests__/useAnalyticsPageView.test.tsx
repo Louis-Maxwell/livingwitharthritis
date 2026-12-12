@@ -1,13 +1,14 @@
 import { StrictMode, type ReactNode } from "react";
 import { act, renderHook } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { useAnalyticsPageView } from "../useAnalyticsPageView";
+import { resetAnalyticsNavigation, useAnalyticsPageView } from "../useAnalyticsPageView";
 
 const ready = () => act(() => { window.dispatchEvent(new Event("analytics-ready")); });
 const go = (path: string) => window.history.replaceState({}, "", path);
 const strict = ({ children }: { children: ReactNode }) => <StrictMode>{children}</StrictMode>;
 
 beforeEach(() => {
+  resetAnalyticsNavigation();
   localStorage.setItem("lwa_cv3", JSON.stringify({ a: true }));
   go("/contact");
   Object.defineProperty(window, "__LWA_GA4_ID__", { value: "G-ZLLSD3PXZ9", configurable: true });
@@ -79,6 +80,17 @@ describe("SPA analytics page views", () => {
     renderHook(() => useAnalyticsPageView("/contact"));
     expect(window.gtag).toHaveBeenCalledWith("event", "page_view", expect.objectContaining({ page_location: `${window.location.origin}/contact`, page_referrer: "https://example.org/guide" }));
     expect(JSON.stringify(vi.mocked(window.gtag!).mock.calls)).not.toContain("private");
+    referrer.mockRestore();
+  });
+
+  it("uses the previous in-app URL after the first landing", () => {
+    const referrer = vi.spyOn(document, "referrer", "get").mockReturnValue("https://www.bing.com/search?q=arthritis");
+    const { rerender } = renderHook(({ path }) => useAnalyticsPageView(path), { initialProps: { path: "/contact" } });
+    go("/guides/diet");
+    rerender({ path: "/guides/diet" });
+    const views = vi.mocked(window.gtag!).mock.calls.filter((call) => call[1] === "page_view");
+    expect(views[0]?.[2]).toEqual(expect.objectContaining({ page_referrer: "https://www.bing.com/search" }));
+    expect(views[1]?.[2]).toEqual(expect.objectContaining({ page_referrer: `${window.location.origin}/contact` }));
     referrer.mockRestore();
   });
 

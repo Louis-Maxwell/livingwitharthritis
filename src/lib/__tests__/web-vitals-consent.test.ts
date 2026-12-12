@@ -22,7 +22,7 @@ describe('live web-vitals consumer uses the shared dispatch boundary', () => {
   it('sends a clean metric only while consent remains affirmative', () => {
     initWebVitals(); localStorage.setItem('lwa_cv3', JSON.stringify({ a: true }));
     emit(); expect(window.gtag).toHaveBeenCalledTimes(1);
-    expect(window.gtag).toHaveBeenCalledWith('event', 'page_view_lcp', expect.objectContaining({ value: 1234, event_category: 'Web Vitals' }));
+    expect(window.gtag).toHaveBeenCalledWith('event', 'web_vitals_lcp', expect.objectContaining({ value: 1234, event_category: 'Web Vitals' }));
     localStorage.setItem('lwa_cv3', JSON.stringify({ a: false }));
     localStorage.setItem('cookie-consent', 'accepted'); emit('FCP');
     expect(window.gtag).toHaveBeenCalledTimes(1);

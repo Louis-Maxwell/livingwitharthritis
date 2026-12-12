@@ -43,12 +43,11 @@
          duplicated/conflicted with the lockstep copies on every page and
          was removed (Dec 2026). Do not re-add a static @graph. -->
 
-    <!-- Consent-gated analytics loader.
-         Nothing (GA4, Evarist) is requested until the visitor has explicitly
-         accepted analytics cookies in the site cookie banner. On first visit,
-         before the banner is answered, no analytics scripts load at all.
-         The banner dispatches `cookie-consent-accepted` on acceptance, which
-         loads the tags immediately without a page reload. -->
+    <!-- Google Consent Mode v2 (advanced). This external file sets denied
+         defaults before gtag config, then loads gtag.js on every page so
+         cookieless measurement can run before a choice. Accept All updates
+         consent. Evarist, Searchable Analytics and Clarity stay behind
+         cookie-consent-accepted. No inline analytics script. -->
     <script defer src="/security/analytics-consent.js"></script>
     <script defer src="/security/weglot-consent.js"></script>
 
