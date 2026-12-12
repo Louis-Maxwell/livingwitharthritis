@@ -2891,7 +2891,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-12-12
 Q: Appetite Loss, Arthritis Pain and Frailty
-A: What is appetite loss?
+A: Appetite loss in an older person living with arthritis and frailty deserves attention. Pain, tiredness, medication side effects, constipation, low mood, dental problems and difficulty shopping or cooking can all reduce food intake. Eating less can lead to weight loss, muscle weakness and reduced independence. Persistent appetite loss or unintentional weight loss should be discussed with a GP.
 Reference: NHS – Malnutrition — https://www.nhs.uk/conditions/malnutrition/
 Reference: NICE – Nutrition support for adults (CG32) — https://www.nice.org.uk/guidance/cg32
 Reference: British Geriatrics Society – Nutrition and hydration — https://www.bgs.org.uk/
@@ -5514,14 +5514,14 @@ Reference: NHS: Household gadgets and equipment to make life easier — https://
 Reference: NHS: Hand pain — https://www.nhs.uk/symptoms/hand-pain/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
-## Temporary Downstairs Living With Arthritis and Frailty
+## Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide
 URL: https://livingwitharthritis.org.uk/blog/downstairs-living-arthritis-frailty-uk
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-12-12
-Q: Temporary Downstairs Living With Arthritis and Frailty
-A: What is temporary downstairs living?
+Q: Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide
+A: Temporary downstairs living means arranging essential activities, sleeping, washing, toileting, eating and resting, on the ground floor when stairs are difficult or unsafe. It may be needed after a fall, illness, operation, hospital admission or worsening arthritis. A safe arrangement should include suitable sleeping space, toilet access, clear walking routes, lighting, food and drink access, and an agreed plan for movement and review.
 Reference: NHS – Home adaptations — https://www.nhs.uk/conditions/social-care-and-support-guide/care-services-equipment-and-care-homes/home-adaptations/
 Reference: Arthritis UK – Equipment and aids — https://www.arthritis-uk.org/media/b43ajnrt/a5-gadgets-and-equipment-for-your-home-booklet_digital-2.pdf
 Reference: Age UK – Adapting your home — https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/
@@ -9304,7 +9304,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-12-12
 Q: Pain Clinics for Older Frail Adults With Arthritis
-A: A practical guide to specialist pain support, safer treatment and maintaining everyday life
+A: A specialist pain clinic can help some people with persistent arthritis-related pain when usual care has not provided enough support. The team may review symptoms and medicines, discuss movement and rehabilitation, offer psychological pain-management support, and consider selected procedures when appropriate. The aim is often to improve comfort, function and quality of life, not necessarily to remove all pain.
 Reference: NHS – How to get NHS help for your pain — https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/
 Reference: NICE Guideline NG193 – Chronic pain: assessment and management — https://www.nice.org.uk/guidance/ng193/chapter/recommendations
 Reference: British Geriatrics Society – Comprehensive Geriatric Assessment: Pain and joint problems — https://www.bgs.org.uk/cga-pain-and-joint-problems
