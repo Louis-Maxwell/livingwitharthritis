@@ -3202,6 +3202,28 @@ Reference: Kent Community Health: preparing for a blood test — https://www.ken
 Reference: NHS: sulfasalazine side effects — https://www.nhs.uk/medicines/sulfasalazine/side-effects-of-sulfasalazine/
 Reference: Norfolk and Norwich NHS: biologic infusions and infection advice — https://www.nnuh.nhs.uk/publication/download/advice-for-rheumatology-patients-prescribed-biologics-by-intravenous-infusion-v2-2/
 
+## Arthritis Diet Plan: A Simple 7-Day Anti-Inflammatory Meal Guide
+URL: https://livingwitharthritis.org.uk/blog/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Arthritis Diet Plan: A Simple 7-Day Anti-Inflammatory Meal Guide
+A: A balanced arthritis diet plan can be based on a Mediterranean-style eating pattern with vegetables, fruit, wholegrains, beans, lentils, nuts, seeds, oily fish if you eat it, and unsaturated fats such as olive or rapeseed oil. No individual food or diet cures arthritis, so healthy eating should complement rather than replace appropriate medical treatment.
+> [!NOTE]
+> There is no single diet or food that cures arthritis.
+> [!NOTE]
+> An arthritis diet plan can be based on ordinary balanced meals.
+> [!NOTE]
+> Mediterranean-style eating provides a useful framework.
+> [!NOTE]
+> Vegetables, fruit, beans, lentils and wholegrains can form the foundation of meals.
+Reference: NHS balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
+Reference: NHS fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NHS fats and nutrition — https://www.nhs.uk/live-well/eat-well/food-types/different-fats-nutrition/
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+
 ## Arthritis Exercise for Beginners: Safe First Steps
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-for-beginners
 Last updated: 2026-11-20
@@ -4141,6 +4163,30 @@ Reference: Kovacs FM et al. Effect of firmness of mattress on chronic non-specif
 Reference: Caggiari G et al. What type of mattress should be chosen to avoid back pain and improve sleep quality? J Orthop Traumatol 2021 — https://pubmed.ncbi.nlm.nih.gov/34878594/
 Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 
+## What Is the Best Pain Relief for Arthritis?
+URL: https://livingwitharthritis.org.uk/blog/best-pain-relief-for-arthritis-practical-uk-guide
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: What Is the Best Pain Relief for Arthritis?
+A: There is no single best pain relief for everyone with arthritis. The most suitable approach depends on the type of arthritis, the joints affected, other health conditions and medicines already being taken. Pain management often combines appropriate movement, pacing, practical strategies and, where needed, medicines discussed with a pharmacist, GP or other healthcare professional.
+> [!NOTE]
+> There is no single best pain relief for every person with arthritis.
+> [!NOTE]
+> The right approach depends on the type of arthritis and individual health.
+> [!NOTE]
+> Exercise is a core treatment for osteoarthritis.
+> [!NOTE]
+> Topical NSAIDs have an important role when medicine is needed for knee osteoarthritis.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS NSAIDs — https://www.nhs.uk/medicines/nsaids/
+Reference: NHS paracetamol for adults — https://www.nhs.uk/medicines/paracetamol-for-adults/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+
 ## Shoes for plantar fasciitis: a practical fit guide
 URL: https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
@@ -4244,6 +4290,47 @@ Reference: UK Committee on Toxicity: turmeric and curcumin supplements — https
 Reference: NHS: fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: NHS: osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
+
+## What Is the Best Treatment for Osteoarthritis?
+URL: https://livingwitharthritis.org.uk/blog/best-treatment-for-osteoarthritis-uk-guide
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: What Is the Best Treatment for Osteoarthritis?
+A: There is no single treatment that is best for every person with osteoarthritis. Therapeutic exercise is a core treatment, alongside information and support. Weight management can help where appropriate, while medicines, physiotherapy, walking aids, short-term injections and sometimes joint replacement may have roles depending on symptoms and individual needs.
+> [!NOTE]
+> There is no single best treatment for osteoarthritis.
+> [!NOTE]
+> Therapeutic exercise is a core treatment.
+> [!NOTE]
+> Exercise should be tailored to your needs and ability.
+> [!NOTE]
+> Weight management can reduce pain and improve function where relevant.
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+
+## What Is the Best Treatment for Rheumatoid Arthritis?
+URL: https://livingwitharthritis.org.uk/blog/best-treatment-for-rheumatoid-arthritis-uk-guide
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: What Is the Best Treatment for Rheumatoid Arthritis?
+A: The best treatment for rheumatoid arthritis is usually early disease-modifying treatment rather than pain relief alone. NICE recommends a treat-to-target approach aiming for remission or low disease activity. Conventional DMARDs such as methotrexate, leflunomide or sulfasalazine are important initial options for newly diagnosed active rheumatoid arthritis.
+> [!NOTE]
+> Rheumatoid arthritis is an autoimmune inflammatory condition.
+> [!NOTE]
+> Early medical treatment is important.
+> [!NOTE]
+> Painkillers alone do not control the underlying disease.
+> [!NOTE]
+> DMARDs are central to rheumatoid arthritis treatment.
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS living with rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
 ## Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
@@ -4437,6 +4524,54 @@ Reference: NHS: Foot problems and podiatry — https://www.nhs.uk/conditions/foo
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+
+## Can Arthritis Be Reversed or Cured?
+URL: https://livingwitharthritis.org.uk/blog/can-arthritis-be-reversed-or-cured
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Can Arthritis Be Reversed or Cured?
+A: In most cases, arthritis cannot currently be described as permanently cured or reversed. However, treatment and self-management can help many people manage symptoms, maintain movement and function, and reduce the impact arthritis has on everyday life. Some inflammatory forms of arthritis can enter remission, but remission is not the same as a guaranteed permanent cure.
+> [!NOTE]
+> Most forms of arthritis cannot currently be described as permanently cured or reversed.
+> [!NOTE]
+> This does not mean arthritis cannot be treated or managed.
+> [!NOTE]
+> Osteoarthritis treatment focuses on symptoms, movement, strength and function rather than promising reversal.
+> [!NOTE]
+> Rheumatoid arthritis treatment can reduce disease activity and may lead to remission.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+
+## Can Arthritis Go Away on Its Own?
+URL: https://livingwitharthritis.org.uk/blog/can-arthritis-go-away-on-its-own
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Can Arthritis Go Away on Its Own?
+A: Arthritis does not usually simply go away on its own. Symptoms can improve, fluctuate or sometimes become much less noticeable, and some inflammatory forms of arthritis can enter remission. However, feeling better does not necessarily mean the underlying condition has permanently disappeared.
+> [!NOTE]
+> Arthritis does not usually simply go away on its own.
+> [!NOTE]
+> Symptoms can improve or fluctuate considerably.
+> [!NOTE]
+> A flare settling does not mean the underlying arthritis has disappeared.
+> [!NOTE]
+> Osteoarthritis can have better and worse periods but is not generally expected to simply disappear.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
 ## Can You Claim PIP for Osteoarthritis? Who Qualifies
 URL: https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis
@@ -8423,6 +8558,32 @@ Reference: NHS breathlessness — https://www.nhs.uk/symptoms/shortness-of-breat
 Reference: NHS confusion — https://www.nhs.uk/symptoms/confusion/
 Reference: NHS back pain — https://www.nhs.uk/conditions/back-pain/
 
+## Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+A: Possibly for some people, but it should not be promised as a pain treatment. Mediterranean-style eating is a nutritious overall pattern and research suggests possible benefits in some arthritis settings, while findings for joint pain remain mixed. It does not cure arthritis, reverse joint damage or replace appropriate treatment.
+> [!NOTE]
+> The Mediterranean diet for arthritis is a healthy eating pattern, not a medical treatment.
+> [!NOTE]
+> It focuses on vegetables, fruit, pulses, wholegrains, nuts, seeds, fish and unsaturated fats.
+> [!NOTE]
+> Research suggests possible benefits in rheumatoid arthritis, but evidence remains limited.
+> [!NOTE]
+> Evidence for osteoarthritis pain is mixed.
+Reference: NHS balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
+Reference: NHS fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NHS fats and nutrition — https://www.nhs.uk/live-well/eat-well/food-types/different-fats-nutrition/
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+Reference: Forsyth et al., Mediterranean diet and rheumatoid arthritis — https://pubmed.ncbi.nlm.nih.gov/29256100/
+Reference: Schönenberger et al., anti-inflammatory diets and RA pain — https://pubmed.ncbi.nlm.nih.gov/34959772/
+Reference: Raad et al., MEDRA randomised trial — https://pubmed.ncbi.nlm.nih.gov/39112976/
+Reference: Asadi et al., dietary intervention in osteoarthritis — https://pubmed.ncbi.nlm.nih.gov/40295866/
+
 ## Mediterranean Diet Shopping List for Arthritis (UK)
 URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-shopping-list-arthritis
 Last updated: 2026-11-29
@@ -11466,6 +11627,27 @@ Reference: Public Health Wales: Immunisation and vaccines — https://phw.nhs.wa
 Reference: Northern Ireland: Immunisation and vaccinations — https://www.nidirect.gov.uk/information-and-services/living-well/immunisation-and-vaccinations
 Reference: Northern Ireland: GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: NICE NG100: Information and shared decisions in RA — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+
+## Virtual Physiotherapy for Arthritis: How It Works
+URL: https://livingwitharthritis.org.uk/blog/virtual-physiotherapy-for-arthritis-how-it-works
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Virtual Physiotherapy for Arthritis: How It Works
+A: Virtual physiotherapy for arthritis usually involves a video appointment where a physiotherapist discusses your symptoms, observes suitable movements and provides exercise or self-management advice. It can be convenient for some people, but face-to-face assessment may be recommended when physical examination or other in-person care is needed.
+> [!NOTE]
+> Virtual physiotherapy for arthritis usually takes place by video.
+> [!NOTE]
+> A physiotherapist may discuss symptoms, observe suitable movements and review exercises remotely.
+> [!NOTE]
+> Good lighting, a stable device and a clear space can make the appointment easier.
+> [!NOTE]
+> Exercise should be tailored to your symptoms, goals and ability.
+Reference: NHS Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS Osteoarthritis Treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE Osteoarthritis Recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Vision, falls and arthritis in frail adults (UK)
 URL: https://livingwitharthritis.org.uk/blog/vision-falls-arthritis-frailty-uk
