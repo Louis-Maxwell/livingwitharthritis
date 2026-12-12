@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -94,6 +95,18 @@ export default function HealthTools() {
               </TabsContent>
             </div>
           </Tabs>
+
+          <section aria-label="More tools" className="mt-10 rounded-xl border border-border/50 bg-muted/20 p-5">
+            <h2 className="font-display text-lg font-bold text-foreground">More tools</h2>
+            <p className="mt-2 text-foreground/85 leading-relaxed">
+              <Link to="/tools/flare-plan-builder" className="text-primary font-semibold underline underline-offset-2">
+                My Flare Plan builder
+              </Link>{" "}
+              — answer 8 plain-English questions and get a one-page flare plan
+              you can print or save as a PDF. Free, no sign-up, and nothing you
+              type is sent to us or stored.
+            </p>
+          </section>
         </main>
 
         <Footer />
