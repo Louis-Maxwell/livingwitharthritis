@@ -11,23 +11,30 @@ It has two modes, set by `MODE` at the top of `worker.js`:
 - `enforce`: returns a real HTTP 404 for unknown paths and a real HTTP 301 for the redirect map.
   Switch to this only after the report-mode checks below show no real page flagged.
 
-Paths with a file extension, `/assets/` and `/.well-known/` keep their origin body and status. Prefixes that
-serve dynamic pages (cities, conditions, glossary and so on) also always pass through, so no real page
-can be hidden.
+Paths with a file extension (except `/index.html`), `/assets/` and `/.well-known/` keep their origin body and status.
+Unknown pages are decided from the generated route list (sitemap, prerender routes, blog slugs and static
+app routes). A prefix such as `/blog/`, `/faq/`, `/es/` or `/blog/category/` is not a free pass: a slug
+that is not in that list can 404. `/index.html` redirects to `/`. A path with capital letters redirects
+to the lowercase URL when that URL is a real page. `/es`, `/fr`, `/de` and `/pt` themselves stay allowed;
+anything under them does not.
 
-## Deploy with Wrangler
-
-From the repo root, after `node scripts/build-cf-worker.mjs`:
-
-```
-npx wrangler deploy
-```
-
-`wrangler.toml` names the Worker `lwa-edge`, points `main` at `cloudflare/worker.js`, sets `compatibility_date = "2026-12-12"`, and attaches routes `livingwitharthritis.org.uk/*` and `www.livingwitharthritis.org.uk/*` in zone `livingwitharthritis.org.uk`. CI does not deploy. Leave `MODE` as `"report"` until sitemap URLs show no `x-lwa-edge` header, then set `MODE` to `"enforce"` in `scripts/build-cf-worker.mjs`, rebuild, and deploy again.
+In `enforce` mode an unknown URL returns its own noindex HTML document titled "Page not found | Living With Arthritis",
+not a copy of the homepage.
 
 Every response also receives the security headers from the `/*` block in `public/_headers` (including `X-Frame-Options: DENY`, `Content-Security-Policy` with `frame-ancestors 'none'`, HSTS, COOP, CORP and Permissions-Policy). `script-src` is copied as written and is not given `unsafe-inline`. Sitemap, robots, `llms*.txt` and `ai.txt` responses use `Cache-Control: public, max-age=86400`. HTML responses use `Cache-Control: no-cache`.
 
-## One-off setup (needs the Cloudflare login)
+## Deploy
+
+From the repo root, after regenerating the worker:
+
+```bash
+node scripts/build-cf-worker.mjs
+npx wrangler deploy
+```
+
+`wrangler.toml` names the Worker `lwa-edge`, points `main` at `cloudflare/worker.js`, sets `compatibility_date = "2026-12-12"`, and attaches routes `livingwitharthritis.org.uk/*` and `www.livingwitharthritis.org.uk/*` in zone `livingwitharthritis.org.uk`. This needs the Cloudflare login. CI does not deploy it. Leave `MODE` as `"report"` until sitemap URLs show no `x-lwa-edge` header, then set `MODE` to `"enforce"` in `scripts/build-cf-worker.mjs`, rebuild, and deploy again.
+
+## One-off setup in the dashboard (same result as wrangler deploy)
 
 1. Cloudflare dashboard, pick the livingwitharthritis.org.uk account, then Workers & Pages.
 2. Create, Create Worker, name it `lwa-edge`, Deploy, then Edit code.

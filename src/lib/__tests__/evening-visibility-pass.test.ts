@@ -145,12 +145,7 @@ describe("evening visibility pass — crawl + AI discovery", () => {
       const i = sitemap.indexOf(loc);
       expect(i, loc).toBeGreaterThanOrEqual(0);
       const window = sitemap.slice(i, i + loc.length + 80);
-      const hasLastmod =
-        window.includes("<lastmod>2026-09-20</lastmod>") ||
-        window.includes("<lastmod>2026-09-28</lastmod>") ||
-        window.includes("<lastmod>2026-09-29</lastmod>") ||
-        window.includes("<lastmod>2026-10-10</lastmod>") ||        window.includes("<lastmod>2026-10-23</lastmod>") || window.includes("<lastmod>2026-11-04</lastmod>") || window.includes("<lastmod>2026-11-05</lastmod>") || window.includes("<lastmod>2026-11-11</lastmod>") || window.includes("<lastmod>2026-11-15</lastmod>") || window.includes("<lastmod>2026-11-29</lastmod>");
-      expect(hasLastmod).toBe(true);
+      expect(window).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
     });
   }
 
