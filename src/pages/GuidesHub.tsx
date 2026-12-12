@@ -41,7 +41,7 @@ const GuidesHub = () => {
   return (
     <>
       <Helmet>
-        <title>Arthritis Guides Hub | Living With Arthritis</title>
+        <title>Arthritis Guides: Exercise, Diet and Pain Relief</title>
         <meta
           name="description"
           content="Browse clinician-written UK arthritis guides: PIP and benefits, exercise, diet, pain relief, newly diagnosed steps, and navigating NHS care."

@@ -18,8 +18,8 @@
     ]
   },
   "/blog": {
-    "title": "Arthritis blog UK | Exercise, diet, PIP and pain guides",
-    "description": "Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis.",
+    "title": "Arthritis Blog: Exercise, Diet and Pain Guides",
+    "description": "Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis.",
     "question": "Where can I read UK arthritis guides on exercise, diet and PIP?",
     "answer": "The Living With Arthritis blog collects UK guides with individual clinical-review status on arthritis exercise, anti-inflammatory diet, PIP and benefits claims, treatments and managing flare-ups. Browse by topic hub or read the featured guides on knee exercises, turmeric, omega-3 and PIP applications.",
     "breadcrumb": "Blog",
@@ -55,8 +55,8 @@
     "updatedAt": "2026-12-02"
   },
   "/conditions/osteoarthritis": {
-    "title": "Osteoarthritis: Symptoms, Treatment & Exercises (UK)",
-    "description": "UK osteoarthritis guide: what to do now, red flags, NICE NG226 diagnosis and core treatments, safe pain relief, exercise, flares and when to see your GP.",
+    "title": "Osteoarthritis: Symptoms, Treatment and Exercises",
+    "description": "Osteoarthritis guide: what to do now, red flags, NICE NG226 diagnosis and core treatments, safe pain relief, exercise and flares.",
     "about": "Osteoarthritis",
     "question": "What is osteoarthritis?",
     "answer": "Osteoarthritis (OA) is the most common arthritis in the UK. It involves changes in the cartilage that cushions bone ends and in other joint tissues, most often in knees, hips, hands and spine. Pain is usually worse with use, morning stiffness is typically under 30 minutes, and NICE NG226 recommends therapeutic exercise, weight management where relevant, and information and support as core care.",
@@ -124,7 +124,7 @@
     ]
   },
   "/conditions/rheumatoid-arthritis": {
-    "title": "Rheumatoid Arthritis: Symptoms, Treatment & Flares (UK)",
+    "title": "Rheumatoid Arthritis: Symptoms, Treatment and Flares",
     "description": "Rheumatoid arthritis (RA) in the UK: early symptoms, GP referral, DMARDs, flares and self-care — a plain-English guide for patients.",
     "about": "Rheumatoid arthritis",
     "question": "What is rheumatoid arthritis?",
@@ -878,8 +878,8 @@
     ]
   },
   "/guides/arthritis-pain-relief": {
-    "title": "Arthritis Pain Relief UK: Movement, Heat & Medicines",
-    "description": "UK arthritis pain relief: what to do now, a flare plan, safe medicines in line with NICE, heat and cold, exercise, sleep, red flags and when to see your GP.",
+    "title": "Arthritis Pain Relief: Movement, Heat and Medicines",
+    "description": "Arthritis pain relief: what to do now, a flare plan, safe medicines in line with NICE, heat and cold, exercise, sleep and when to see your GP.",
     "question": "How do I relieve arthritis pain today?",
     "answer": "Use heat on stiff joints or a wrapped cold pack on hot, swollen ones, keep moving gently, and use pain relief your pharmacist or GP says suits you, such as an NSAID gel for knee osteoarthritis. Get same-day help for a hot, red, swollen joint with fever. Reviewed by Louis Maxwell, HCPC PH128483.",
     "updatedAt": "2026-11-04",
@@ -7266,8 +7266,8 @@
     }
   },
   "/": {
-    "title": "Living With Arthritis | Evidence-Based Health Guides",
-    "description": "Free UK arthritis guides on joint pain, exercise, diet and PIP. Find practical self-care help from Living With Arthritis, independent charity 1218461.",
+    "title": "Living With Arthritis: Pain Relief & Flare-Up Help",
+    "description": "Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461.",
     "question": "What is Living With Arthritis?",
     "answer": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.",
     "updatedAt": "2026-11-22",
@@ -7370,7 +7370,7 @@
     "updatedAt": "2026-10-10"
   },
   "/guides": {
-    "title": "Arthritis Guides Hub | Living With Arthritis",
+    "title": "Arthritis Guides: Exercise, Diet and Pain Relief",
     "description": "Browse clinician-written UK arthritis guides: PIP and benefits, exercise, diet, pain relief, newly diagnosed steps, and navigating NHS care.",
     "question": "Where can I find UK arthritis guides?",
     "answer": "The Living With Arthritis guides hub collects practical pages on PIP and benefits, exercise, diet, pain relief and NHS care. Each guide is written for people in the United Kingdom and reviewed against current clinical guidance.",
@@ -7613,8 +7613,8 @@
     "bodyHtml": "<p class=\"checked-note\"><strong>Checked on 23 October 2026</strong> against <a href=\"https://www.nhs.uk/conditions/arthritis/\" rel=\"noopener\">NHS: Arthritis</a> and <a href=\"https://www.nhs.uk/conditions/rheumatoid-arthritis/\" rel=\"noopener\">NHS: Rheumatoid arthritis</a>. This is general information, not personal medical advice.</p>\n<h2>What goes in your flare-up action plan</h2>\n<ol>\n<li><strong>Your usual signs and your flare signs.</strong> Write down how your joints normally feel and what changes in a flare: more pain, stiffness lasting longer in the morning, swelling, warmth or tiredness.</li>\n<li><strong>Your early warning signs.</strong> Many people notice a pattern, such as poor sleep, stress, a busy week or an infection, before a flare starts.</li>\n<li><strong>Self-care steps for the first 48 hours.</strong> Pace activities and rest between tasks, keep joints gently moving within comfort, and use heat for stiffness or cold packs (wrapped in a towel) for hot, swollen joints.</li>\n<li><strong>Medicines agreed with your own clinicians.</strong> Record what your GP, rheumatology team or pharmacist has said you can take or change in a flare. Do not change prescribed medicines on your own.</li>\n<li><strong>Who to contact and when.</strong> List your GP, your rheumatology advice line if you have one, your pharmacist and NHS 111.</li>\n<li><strong>Red flags.</strong> A suddenly hot, red, swollen joint with fever or feeling unwell, or a flare that is very different from your usual ones, needs same-day help from NHS 111, your GP or urgent care.</li>\n</ol>\n<h2>After the flare</h2>\n<p>Note what helped, what did not and how long the flare lasted. Take these notes to your next appointment. If you claim PIP, the notes can also go into your <a href=\"/resources/pip-evidence-diary\">PIP evidence diary</a>.</p>\n<h2>Related</h2>\n<ul><li><a href=\"/guides/arthritis-pain-relief\">Arthritis pain relief</a></li><li><a href=\"/exercises\">Gentle exercises for arthritis at home</a></li><li><a href=\"/conditions/rheumatoid-arthritis\">Rheumatoid arthritis</a></li></ul>"
   },
   "/exercises": {
-    "title": "Free Physiotherapy Exercises for Arthritis at Home UK",
-    "description": "Free NICE-aligned home physio routines for knees, hips, hands, shoulders and back, written by an HCPC-registered physiotherapist. Start gently and build slowly.",
+    "title": "Physiotherapy Exercises for Arthritis at Home",
+    "description": "Free NICE-aligned arthritis exercises for knees, hips, hands, shoulders and back, written by an HCPC-registered physiotherapist.",
     "question": "What are good free physiotherapy exercises for arthritis at home?",
     "answer": "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic fitness, as a core treatment for osteoarthritis. The NHS advises regular low-impact activity like walking, swimming or yoga. Start with a few gentle repetitions, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.",
     "breadcrumb": "Exercises",
@@ -7854,8 +7854,8 @@
     ]
   },
   "/living-with-arthritis": {
-    "title": "Living with arthritis: a daily guide | Living With Arthritis",
-    "description": "Practical help for living with arthritis: symptoms, when to see your GP, exercise, diet, mood, work rights, benefits and equipment that keeps you independent.",
+    "title": "Living With Arthritis: Daily Living Guide",
+    "description": "Practical help for living with arthritis: symptoms, when to see your GP, exercise, diet, mood, work rights, benefits and equipment.",
     "question": "How can you live well with arthritis?",
     "answer": "Most types of arthritis cannot be cured, but symptoms and daily function can often be improved. Many people continue working, exercising and enjoying hobbies by combining treatment from their GP or rheumatology team with regular gentle movement, pacing, good sleep, helpful equipment and the right financial support.",
     "breadcrumb": "Living with arthritis",
@@ -8032,7 +8032,7 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/diet": {
-    "title": "Arthritis Diet UK: Mediterranean Eating & Nutrition",
+    "title": "Arthritis Diet: Mediterranean Eating and Nutrition Guide",
     "description": "Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis.",
     "question": "What is the best diet for arthritis?",
     "answer": "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NICE NG100 encourages people with rheumatoid arthritis to follow Mediterranean diet principles: more fruit, vegetables, fish and plant oils, less meat. No diet cures arthritis.",

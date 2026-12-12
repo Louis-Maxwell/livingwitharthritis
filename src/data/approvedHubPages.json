@@ -1,7 +1,7 @@
 {
   "/exercises": {
-    "title": "Exercise and gentle movement",
-    "description": "Find a starting point for movement that suits your joints, your health and how you feel. You do not need to follow the same routine as someone else.",
+    "title": "Arthritis exercises at home",
+    "description": "Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -170,8 +170,8 @@
     ]
   },
   "/living-with-arthritis": {
-    "title": "Daily living support",
-    "description": "Practical ways to make daily tasks more manageable, with support for pacing, fatigue, sleep, equipment and work.",
+    "title": "Living with arthritis",
+    "description": "Practical help for living with arthritis: pacing, fatigue, sleep, equipment, work, benefits and everyday tasks, from Living With Arthritis.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -338,8 +338,8 @@
     ]
   },
   "/guides/arthritis-pain-relief": {
-    "title": "Pain management",
-    "description": "Understand your options for symptom relief, plan for flares and know when pain needs medical attention. The right plan depends on your type of arthritis and other health conditions.",
+    "title": "Arthritis pain relief",
+    "description": "Arthritis pain relief options: movement, heat and cold, medicines, planning for flares and knowing when pain needs medical attention.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -486,8 +486,8 @@
     ]
   },
   "/guides/free-arthritis-advice-websites-compared": {
-    "title": "Free arthritis advice websites compared",
-    "description": "Different websites answer different questions. Use this guide to choose a starting point, not to decide which organisation is best. The public pages linked here are free to read; some organisations also offer membership services.",
+    "title": "Free arthritis advice websites",
+    "description": "Compare free arthritis advice websites and choose the right starting point for symptoms, treatment, benefits and everyday support.",
     "note": "Written for Living With Arthritis. This is its own comparison, not an independent assessment, and no endorsement by another organisation is implied. Pages checked 29 November 2026. Service details can change. No ranking, sponsorship claim or promise about response times is made.",
     "sections": [
       {
@@ -1662,8 +1662,8 @@
     ]
   },
   "/symptoms": {
-    "title": "Arthritis symptoms: signs, types and when to get help",
-    "description": "Plain-English guide to the symptoms of arthritis in the UK: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help, based on NICE and NHS guidance.",
+    "title": "Arthritis symptoms: signs and help",
+    "description": "Arthritis symptoms explained: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.",
     "sections": [
       {
