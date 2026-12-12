@@ -10,7 +10,7 @@ export const surgeryOptions: HubGuide = {
     "Surgery is usually considered when arthritis pain or stiffness is seriously limiting your life and non-surgical treatment has been tried properly. Joint replacement is the most common operation, but fusion, realignment and smaller procedures also have a place. The right choice depends on the joint, your symptoms, your health and what matters most to you.",
   breadcrumbs: [
     { label: "Home", href: "/" },
-    { label: "Treatments", href: "/blog/arthritis-treatment-hub" },
+    { label: "Treatments", href: "/conditions/arthritis-treatment" },
     { label: "Surgery options", href: "/treatments/surgery-options" },
   ],
   updated: "2026-09-25",

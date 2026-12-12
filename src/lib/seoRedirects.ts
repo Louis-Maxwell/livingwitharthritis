@@ -134,6 +134,16 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // /arthritis is already a client-side Navigate in App.tsx; listed here
   // so the shared map (and public/_redirects) is the single registry.
   "/arthritis": "/conditions/arthritis",
+  // Arthritis treatment consolidation (Dec 2026, clinically reviewed by
+  // Louis): the blog treatment hub retires into the dedicated
+  // /conditions/arthritis-treatment page. Source post stays published in
+  // data, as with the flagship consolidation above; gate, sitemap and
+  // listings treat it as retired. Bare/archive slugs are exact entries
+  // too, or the map/resolver lockstep test fails.
+  "/blog/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/blog/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
+  "/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
   "/about-us": "/about",
   "/trust-credibility": "/trust",
   "/medical-disclaimer": "/disclaimer",
