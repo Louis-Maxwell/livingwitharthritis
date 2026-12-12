@@ -2,19 +2,60 @@
         var GA_ID = 'G-ZLLSD3PXZ9';
         // The router reads this exact configured target, never a second ID literal.
         Object.defineProperty(window, '__LWA_GA4_ID__', { value: GA_ID, writable: false, configurable: false });
-        var loaded = false;
+        var optionalLoaded = false;
 
-        function hasAnalyticsConsent() {
+        function readChoice() {
           try {
             var raw = localStorage.getItem('lwa_cv3');
-            // A current structured choice wins over any stale legacy flag.
             if (raw !== null) {
               var choice = JSON.parse(raw);
-              return !!choice && choice.a === true;
+              if (!choice || typeof choice !== 'object') return null;
+              return {
+                a: choice.a === true,
+                m: choice.m === true,
+                stored: true
+              };
             }
-            return localStorage.getItem('cookie-consent') === 'accepted';
-          } catch (e) { return false; }
+            if (localStorage.getItem('cookie-consent') === 'accepted') return { a: true, m: false, stored: true };
+            if (localStorage.getItem('cookie-consent') === 'declined') return { a: false, m: false, stored: true };
+            return null;
+          } catch (e) { return null; }
         }
+
+        function hasAnalyticsConsent() {
+          var choice = readChoice();
+          return !!(choice && choice.a);
+        }
+
+        // Google Consent Mode v2 (advanced). Defaults are denied and are queued
+        // before js/config and before gtag.js is requested, so the first
+        // cookieless ping can carry gcs=G100. Accept All stores analytics and
+        // marketing, which updates both signals (gcs=G111). Essential Only
+        // leaves them denied. Analytics without marketing is gcs=G101.
+        function applyConsentUpdate() {
+          var choice = readChoice();
+          if (!choice) return;
+          var ads = choice.m ? 'granted' : 'denied';
+          window.gtag('consent', 'update', {
+            analytics_storage: choice.a ? 'granted' : 'denied',
+            ad_storage: ads,
+            ad_user_data: ads,
+            ad_personalization: ads
+          });
+        }
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+          wait_for_update: 500,
+          url_passthrough: false,
+          ads_data_redaction: true
+        });
+        applyConsentUpdate();
 
         // Clarity runs only on public informational pages. Everything else
         // (chat, tools, quizzes, trackers, search, contact, donate, results,
@@ -47,7 +88,6 @@
           if (!hasAnalyticsConsent()) return;
           var ok = clarityRouteAllowed();
           if (!ok) {
-            // Leaving the allowlist stops recording for the rest of this page load.
             if (clarityLoaded && !clarityStopped && typeof window.clarity === 'function') {
               clarityStopped = true;
               try { window.clarity('stop'); } catch (e) {}
@@ -56,8 +96,6 @@
           }
           if (clarityLoaded || clarityStopped) return;
           clarityLoaded = true;
-          // Consent signal is set before the tag: analytics storage granted,
-          // ad storage always denied. Project ID is public, not a secret.
           window.clarity = window.clarity || function () {
             (window.clarity.q = window.clarity.q || []).push(arguments);
           };
@@ -68,21 +106,8 @@
           (document.head || document.documentElement).appendChild(cl);
         }
 
-        function loadAnalytics() {
-          // Recheck even for explicit calls/events; their names are not consent.
-          if (loaded || !hasAnalyticsConsent()) return;
-          loaded = true;
-
-          // GA4 — send_page_view:false; the SPA router sends page_view itself.
-          window.dataLayer = window.dataLayer || [];
-          window.gtag = function () { window.dataLayer.push(arguments); };
-          window.gtag('js', new Date());
-          // Do not let automatic events inherit search queries, contact data or fragments.
-          // Keep only plain-token UTM campaign tags (same rule as src/lib/analytics-url.ts)
-          // so GA4 can attribute tagged visits such as WhatsApp shares.
+        function safePage() {
           var safeLocation = new URL(window.location.href);
-          // Keep only well-formed UTM campaign tags (e.g. WhatsApp shares,
-          // clinic-pack QR codes); drop every other query value and the hash.
           var campaign = [];
           ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
             var v = safeLocation.searchParams.get(k);
@@ -92,24 +117,32 @@
           safeLocation.search = campaign.join('&'); safeLocation.hash = '';
           var privatePath = false;
           try {
-            // Match the central URL policy, including encoded contact identifiers.
             var decodedPath = decodeURIComponent(safeLocation.pathname);
             privatePath = /[^\s/@]+@[^\s/@]+\.[^\s/@]+/.test(decodedPath) || /\+?\d[\d ()-]{8,}\d/.test(decodedPath);
           } catch (e) { privatePath = true; }
           if (privatePath) safeLocation.pathname = '/';
           var safeReferrer = '';
           try { safeReferrer = new URL(document.referrer).origin + '/'; } catch (e) {}
-          window.gtag('config', GA_ID, {
-            send_page_view: false,
-            page_location: safeLocation.href,
-            page_referrer: safeReferrer
-          });
-          var ga = document.createElement('script');
-          ga.async = true;
-          ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-          (document.head || document.documentElement).appendChild(ga);
+          return { location: safeLocation.href, referrer: safeReferrer };
+        }
 
-          // Evarist analytics
+        // GA4 loads on every page. Consent default is already queued.
+        var page = safePage();
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID, {
+          send_page_view: false,
+          page_location: page.location,
+          page_referrer: page.referrer
+        });
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        (document.head || document.documentElement).appendChild(ga);
+
+        function loadOptional() {
+          if (optionalLoaded || !hasAnalyticsConsent()) return;
+          optionalLoaded = true;
+
           window.evarist = window.evarist || function () {
             (window.evarist.q = window.evarist.q || []).push(arguments);
           };
@@ -118,7 +151,6 @@
           ev.setAttribute('data-evarist', '11C6BZx6hg');
           (document.head || document.documentElement).appendChild(ev);
 
-          // Searchable Analytics — AI-search visibility tracking.
           window.sa = window.sa || function () {
             (window.sa.q = window.sa.q || []).push(arguments);
           };
@@ -129,8 +161,6 @@
           saScript.setAttribute('data-site-token', 'pst_ddc284b40b4fbac5ee4030fc');
           (document.head || document.documentElement).appendChild(saScript);
 
-          // Microsoft Clarity (session analytics): allowlisted public pages only.
-          // See clarityRouteAllowed(); it also follows client-side navigation.
           syncClarity();
           if (window.history && !window.__LWA_CLARITY_NAV__) {
             window.__LWA_CLARITY_NAV__ = true;
@@ -150,7 +180,21 @@
           window.dispatchEvent(new Event('analytics-ready'));
         }
 
-        window.__loadAnalytics = loadAnalytics;
-        window.addEventListener('cookie-consent-accepted', loadAnalytics);
-        if (hasAnalyticsConsent()) loadAnalytics();
+        function onAccept() {
+          applyConsentUpdate();
+          loadOptional();
+        }
+        function onDecline() {
+          window.gtag('consent', 'update', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+        }
+
+        window.__loadAnalytics = loadOptional;
+        window.addEventListener('cookie-consent-accepted', onAccept);
+        window.addEventListener('cookie-consent-declined', onDecline);
+        if (hasAnalyticsConsent()) loadOptional();
       })();
