@@ -73,7 +73,7 @@ export default function TopicClusterNav({
           <li>
             <Link
               to={cluster.toolPath}
-              className="inline-flex rounded-full border border-border bg-primary/10 px-3 py-1.5 font-medium text-primary hover:bg-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="inline-flex rounded-full border border-border bg-background px-3 py-1.5 font-medium text-primary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               {cluster.toolLabel}
             </Link>

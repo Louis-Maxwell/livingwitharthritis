@@ -290,7 +290,7 @@ export default function Donate() {
             {DONATION_OPTIONS.map((opt) => (
               <div key={opt.amount} className={`rounded-2xl border p-6 text-center ${opt.color}`}>
                 <span className="text-3xl font-extrabold">{opt.amount}</span>
-                <p className="text-sm mt-3 leading-relaxed opacity-90">{opt.impact}</p>
+                <p className="text-sm mt-3 leading-relaxed">{opt.impact}</p>
               </div>
             ))}
           </div>

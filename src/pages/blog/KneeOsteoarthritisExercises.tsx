@@ -235,7 +235,7 @@ export default function KneeOsteoarthritisExercises() {
       />
 
       {/* Hero */}
-      <section className="bg-secondary/30 border-b border-border/15 py-12">
+      <section className="bg-secondary/20 border-b border-border/15 py-12">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-6">
             <Badge variant="secondary" className="bg-background text-primary border-0">
@@ -289,7 +289,7 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-y border-border/15 py-10">
+      <section className="bg-secondary/20 border-y border-border/15 py-10">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <img
             src={heroImage}
@@ -347,7 +347,7 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* Tier 2 */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
@@ -402,7 +402,7 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Frequently asked questions
@@ -466,7 +466,7 @@ export default function KneeOsteoarthritisExercises() {
           <div className="grid md:grid-cols-3 gap-5">
             <Link
               to="/diet/foods-to-avoid-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Foods to avoid with arthritis</h3>
               <p className="text-sm text-muted-foreground">
@@ -475,7 +475,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/supplements"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Supplements for joint support</h3>
               <p className="text-sm text-muted-foreground">
@@ -484,7 +484,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/conditions/knee-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Knee arthritis overview</h3>
               <p className="text-sm text-muted-foreground">
@@ -493,7 +493,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/conditions/osteoarthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Osteoarthritis guide</h3>
               <p className="text-sm text-muted-foreground">
@@ -502,7 +502,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/diet/mediterranean-diet-for-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Mediterranean 7-day plan</h3>
               <p className="text-sm text-muted-foreground">
@@ -511,7 +511,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/living-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Living with arthritis</h3>
               <p className="text-sm text-muted-foreground">

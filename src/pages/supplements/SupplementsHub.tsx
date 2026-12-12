@@ -375,19 +375,19 @@ export default function SupplementsHub() {
               </Link>
               <Link
                 to="/exercises"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors"
               >
                 Exercise hub
               </Link>
               <Link
                 to="/blog/best-supplement-for-knee-joint"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors"
               >
                 Knee joint supplements (educational)
               </Link>
               <Link
                 to="/conditions/osteoarthritis"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors"
               >
                 Osteoarthritis guide
               </Link>

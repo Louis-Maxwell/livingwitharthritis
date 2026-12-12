@@ -120,7 +120,7 @@ export default function MediterraneanDietForArthritis() {
         <EducationalDisclaimerBox lastReviewed="2026-09-16" />
       </div>
 
-      <section className="bg-secondary/30 border-y border-border/15">
+      <section className="bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img
@@ -140,7 +140,7 @@ export default function MediterraneanDietForArthritis() {
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(MED_DIET_HTML) }} />
       </article>
 
-      <section className="py-16 lg:py-20 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-20 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Mediterranean Diet for Arthritis: FAQs

@@ -238,7 +238,7 @@ export default function FoodsToAvoidWithArthritis() {
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img
@@ -305,7 +305,7 @@ export default function FoodsToAvoidWithArthritis() {
       </section>
 
       {/* What to eat instead */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
@@ -361,7 +361,7 @@ export default function FoodsToAvoidWithArthritis() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Frequently asked questions
@@ -390,7 +390,7 @@ export default function FoodsToAvoidWithArthritis() {
           <div className="grid md:grid-cols-3 gap-5">
             <Link
               to="/diet/mediterranean-diet-for-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Mediterranean diet plan
@@ -402,7 +402,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/supplements"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Arthritis supplements: evidence and safety
@@ -414,7 +414,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/guides/exercise"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Exercise for arthritis
@@ -425,7 +425,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/conditions/knee-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Knee arthritis
@@ -437,7 +437,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/conditions/osteoarthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Osteoarthritis overview
@@ -449,7 +449,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/living-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Living with arthritis

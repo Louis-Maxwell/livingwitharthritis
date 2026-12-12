@@ -46,10 +46,10 @@ const TOKENS = {
   background: [0, 0, 97],          // off-white #F8F8F8
   foreground: [0, 0, 0],           // pure black
   card: [0, 0, 100],               // pure white
-  primary: [0, 100, 42],           // brand red #D60000
+  primary: [0, 100, 32],           // brand red #A30000
   primaryForeground: [0, 0, 100],  // white on red buttons
   mutedForeground: [0, 0, 20],
-  destructive: [0, 100, 35],       // brand secondary red #B30000
+  destructive: [0, 100, 29],       // brand secondary red #940000
 } as const;
 
 const rgb = (t: readonly [number, number, number]) =>
@@ -77,14 +77,13 @@ describe("ContactSection contrast (WCAG AA)", () => {
     expect(contrast(rgb(TOKENS.mutedForeground), rgb(TOKENS.background))).toBeGreaterThanOrEqual(AA_NORMAL);
   });
 
-  // Verified against the confirmed red/white/black rebrand (2026-07-28):
-  // #D60000 (--primary) on white gives 5.4:1, comfortably clearing 4.5:1 —
-  // see src/index.css.
-  it("primary-foreground on primary (Open email draft button) meets AA (4.5:1)", () => {
-    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(AA_NORMAL);
+  // Reds darkened 2026-12-12 for WCAG AAA enhanced contrast (1.4.6):
+  // #A30000 (--primary) with white text gives 8.2:1 — see src/index.css.
+  it("primary-foreground on primary (Open email draft button) meets AAA (7:1)", () => {
+    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(7);
   });
-  it("destructive error text on white card meets AA (4.5:1)", () => {
-    expect(contrast(rgb(TOKENS.destructive), rgb(TOKENS.card))).toBeGreaterThanOrEqual(AA_NORMAL);
+  it("destructive error text on white card meets AAA (7:1)", () => {
+    expect(contrast(rgb(TOKENS.destructive), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
   });
 
   // The channel-card labels use text-foreground/70 (opacity 0.7). Even
@@ -102,7 +101,7 @@ describe("ContactSection contrast (WCAG AA)", () => {
   // Same red used directly as body-text colour (e.g. the mailto link),
   // not just as a button background — verified separately from the
   // button-contrast test above since it's a distinct usage.
-  it("primary red text on white card meets AA (4.5:1)", () => {
-    expect(contrast(rgb(TOKENS.primary), rgb(TOKENS.card))).toBeGreaterThanOrEqual(AA_NORMAL);
+  it("primary red text on white card meets AAA (7:1)", () => {
+    expect(contrast(rgb(TOKENS.primary), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
   });
 });

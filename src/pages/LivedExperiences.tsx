@@ -274,7 +274,7 @@ export default function LivedExperiences() {
                 {situations.map((s) => (
                   <Card key={s.title} className="border border-border/40">
                     <CardContent className="p-6 space-y-3">
-                      <Badge className="bg-primary/10 text-primary hover:bg-primary/20">{s.condition}</Badge>
+                      <Badge className="bg-primary/10 text-primary hover:text-foreground">{s.condition}</Badge>
                       <h3 className="text-xl font-bold text-foreground">{s.title}</h3>
                       <p className="text-foreground/85 leading-relaxed">{s.text}</p>
                       <Button asChild variant="outline">

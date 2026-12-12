@@ -207,7 +207,7 @@ const ExerciseConditionPage = () => {
                   </h3>
                   <Link
                     to={`/exercises/${p.slug}`}
-                    className="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full whitespace-nowrap hover:bg-primary/20 transition-colors"
+                    className="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full whitespace-nowrap hover:text-foreground transition-colors"
                   >
                     Full guide →
                   </Link>

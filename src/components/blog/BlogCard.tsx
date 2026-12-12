@@ -43,7 +43,7 @@ interface BlogCardProps {
 }
 
 const TOPIC_CHIP =
-  "inline-flex items-center rounded-full bg-primary/[0.07] px-2.5 py-0.5 text-xs font-semibold text-primary dark:bg-primary/15";
+  "inline-flex items-center rounded-full bg-primary/[0.07] px-2.5 py-0.5 text-xs font-semibold text-primary dark:bg-primary/10";
 
 /**
  * Blog card — one consistent shape everywhere: cover, topic, title, excerpt,
