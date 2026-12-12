@@ -3855,7 +3855,7 @@ Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/r
 Reference: NICE rheumatoid arthritis (NG100) — https://www.nice.org.uk/guidance/ng100
 
 ## Arthritis Treatment — Your Complete Guide to Managing Joint Pain
-URL: https://livingwitharthritis.org.uk/blog/arthritis-treatment-hub
+URL: https://livingwitharthritis.org.uk/conditions/arthritis-treatment
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)

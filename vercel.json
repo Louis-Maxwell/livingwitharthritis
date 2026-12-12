@@ -3088,11 +3088,6 @@
       "statusCode": 301
     },
     {
-      "source": "/arthritis-treatment-hub",
-      "destination": "/blog/arthritis-treatment-hub",
-      "statusCode": 301
-    },
-    {
       "source": "/biologic-side-effects-infections-injections-and-monitoring",
       "destination": "/blog/biologic-side-effects-infections-injections-and-monitoring",
       "statusCode": 301
@@ -5548,11 +5543,6 @@
       "statusCode": 301
     },
     {
-      "source": "/lwa-archive-arthritis-treatment-options",
-      "destination": "/blog/lwa-archive-arthritis-treatment-options",
-      "statusCode": 301
-    },
-    {
       "source": "/lwa-archive-pain-medication-for-arthritis",
       "destination": "/blog/lwa-archive-pain-medication-for-arthritis",
       "statusCode": 301
@@ -6443,11 +6433,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/lwa-archive-arthritis-treatment-options",
-      "destination": "/blog/arthritis-treatment-hub",
-      "statusCode": 301
-    },
-    {
       "source": "/arthritis-exercise-for-beginners",
       "destination": "/blog/arthritis-exercise-for-beginners",
       "statusCode": 301
@@ -6529,7 +6514,7 @@
     },
     {
       "source": "/articles/013-arthritis-treatment-hub.pdf",
-      "destination": "/blog/arthritis-treatment-hub",
+      "destination": "/conditions/arthritis-treatment",
       "statusCode": 301
     },
     {
@@ -9655,6 +9640,31 @@
     {
       "source": "/can-you-claim-pip-for-osteoarthritis",
       "destination": "/blog/can-you-claim-pip-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arthritis-treatment-hub",
+      "destination": "/conditions/arthritis-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-treatment-hub",
+      "destination": "/conditions/arthritis-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-arthritis-treatment-options",
+      "destination": "/conditions/arthritis-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/lwa-archive-arthritis-treatment-options",
+      "destination": "/conditions/arthritis-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/arthritis-treatment",
+      "destination": "/conditions/arthritis-treatment",
       "statusCode": 301
     },
     {

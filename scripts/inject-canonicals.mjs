@@ -582,6 +582,18 @@ function headDataForRaw(route, override) {
     const paragraphs = (items) => items.map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(item => `<li>${escText(item.slice(2))}</li>`).join("")}</ul>` : `<p>${escText(p)}</p>`).join("");
     return { ...editorial, title: flagship.title, description: flagship.description, question: flagship.h1, answer: flagship.answer, summaryReviewNote: flagship.note, bodyHtml: flagship.sections.map(s => `<section><h2>${escText(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join(""), faqs: flagship.faqs, sources: flagship.sources, updatedAt: "2026-11-26", relatedLinks: flagship.links };
   }
+  if (route === "/conditions/arthritis-treatment") {
+    // Clinically reviewed by Louis Maxwell 12 Dec 2026. Same approved JSON
+    // the React page renders, so static and runtime wording cannot drift.
+    const treatment = readJson(resolve("src/data/arthritisTreatmentApproved.json"));
+    const inline = (text) => escText(text)
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\[([^\]]+)\]\((\/[^)]+)\)/g, (m, label, href) => `<a href="${escAttr(href)}">${label}</a>`)
+      .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, (m, label, href) => `<a href="${escAttr(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`);
+    const paragraphs = (items) => items.map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(item => `<li>${inline(item.slice(2))}</li>`).join("")}</ul>` : `<p>${inline(p)}</p>`).join("");
+    const { reviewedBy: _r, reviewerCredentials: _c, lastReviewed: _l, reviewLine: _rl, ...editorial } = data || {};
+    return { ...editorial, title: treatment.title, description: treatment.description, question: treatment.h1, answer: treatment.answer, summaryReviewNote: treatment.note, bodyHtml: treatment.sections.map(s => `<section><h2>${escText(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join(""), faqs: treatment.faqs, sources: treatment.sources, updatedAt: "2026-12-12", lastReviewed: "2026-12-12", reviewedBy: "Louis Maxwell", about: "Arthritis", breadcrumb: "Arthritis treatment", breadcrumbParent: { name: "Conditions", item: "/conditions/arthritis" }, ogImage: `${BASE}/og/conditions-arthritis.png`, relatedLinks: treatment.links };
+  }
   const approved = readJson(resolve("scripts/clinical-head-overrides.json"))[route];
   if (readJson(resolve("src/data/approvedClinicalRewrites.json"))[route] && approved?.bodyHtml && data) {
     const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
