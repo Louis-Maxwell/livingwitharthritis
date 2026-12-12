@@ -53,8 +53,8 @@ const Contact = () => (
             "hoursAvailable": [{
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-              "opens": "09:00",
-              "closes": "17:00"
+              "opens": "10:00",
+              "closes": "16:00"
             }]
           }]
         }

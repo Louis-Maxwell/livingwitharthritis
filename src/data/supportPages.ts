@@ -8,9 +8,9 @@
  *
  * Fact rules: our phone number, free, confidential and "no medical advice"
  * are existing service statements on this site. Helpline hours (Monday to
- * Friday, 9am to 5pm) and Connect Groups' size (up to 30 people) and
- * physiotherapist facilitation were confirmed by Louis Maxwell on
- * 29 November 2026. Other organisations' numbers and hours were read from
+ * Friday, 10am to 4pm; corrected 12 December 2026) and Connect Groups'
+ * size (up to 30 people) and physiotherapist facilitation were confirmed
+ * by Louis Maxwell on 29 November 2026. Other organisations' numbers and hours were read from
  * their own sites on 29 November 2026. Do not add group format, frequency,
  * places or names until they are confirmed.
  */
@@ -35,7 +35,7 @@ const UPDATED = "2026-11-28";
 
 export const HELPLINE_PAGE: SupportPageCopy = {
   path: "/helpline",
-  title: `Arthritis Helpline: Call ${CONTACT_PHONE}, Mon–Fri 9am–5pm`,
+  title: `Arthritis Helpline: Call ${CONTACT_PHONE}, Mon–Fri 10am–4pm`,
   h1: "Arthritis helpline",
   description: `UK arthritis helpline from charity 1218461: call ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}, for free, confidential advice on your diagnosis and benefits.`,
   answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}, to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.`,
@@ -129,7 +129,7 @@ export const CARERS_PAGE: SupportPageCopy = {
   faqs: [
     {
       question: "Who can I contact for practical support when caring for someone with arthritis?",
-      answer: "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits.",
+      answer: "Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 10am to 4pm) offers advice about diagnosis and benefits.",
     },
     {
       question: "Can I claim Carer's Allowance?",
