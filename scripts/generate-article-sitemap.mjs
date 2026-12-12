@@ -78,9 +78,8 @@ const index = requiredFile(INDEX_PATH);
 if (!/<sitemapindex\b/.test(index)) throw new Error(`${INDEX_PATH} is not a sitemap index.`);
 // sitemap.xml already lists these article URLs. Keep the file for image metadata
 // checks, but do not advertise it from the index (that double-counted URLs).
-const articleLoc = `${BASE_URL}/sitemap-articles.xml`;
 const updatedIndex = index.replace(
-  new RegExp(`\\s*<sitemap>\\s*<loc>${articleLoc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>(?:\\s*<lastmod>[^<]*</lastmod>)?\\s*</sitemap>`, 'g'),
+  /\s*<sitemap>\s*<loc>https:\/\/livingwitharthritis\.org\.uk\/sitemap-articles\.xml<\/loc>(?:\s*<lastmod>[^<]*<\/lastmod>)?\s*<\/sitemap>/g,
   '\n',
 );
 writeFileSync(INDEX_PATH, updatedIndex);
