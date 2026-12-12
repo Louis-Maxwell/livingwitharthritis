@@ -177,6 +177,41 @@ const GuidesHub = () => {
             </div>
           </section>
 
+          <section aria-labelledby="condition-guides-heading" className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <h2 id="condition-guides-heading" className="text-lg font-semibold mb-1">
+              Condition guides
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
+              Start with the two main types of arthritis, then explore the topic guides below.
+            </p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <Link
+                to="/conditions/osteoarthritis"
+                className="group rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                <p className="text-xs font-bold uppercase tracking-wide text-primary mb-1">Condition</p>
+                <p className="font-semibold text-foreground group-hover:text-primary">
+                  Osteoarthritis: symptoms, causes and treatment
+                </p>
+                <p className="text-sm text-muted-foreground mt-1">
+                  Symptoms, causes and diagnosis, treatment options, and when to seek help.
+                </p>
+              </Link>
+              <Link
+                to="/conditions/rheumatoid-arthritis"
+                className="group rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                <p className="text-xs font-bold uppercase tracking-wide text-primary mb-1">Condition</p>
+                <p className="font-semibold text-foreground group-hover:text-primary">
+                  Rheumatoid arthritis: symptoms, causes and treatment
+                </p>
+                <p className="text-sm text-muted-foreground mt-1">
+                  Symptoms, causes and diagnosis, treatment options, and when to seek help.
+                </p>
+              </Link>
+            </div>
+          </section>
+
           {CLUSTER_ORDER.map((cluster) => {
             const guides = byCluster(cluster);
             if (!guides.length) return null;
