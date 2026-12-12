@@ -25,12 +25,9 @@ import { CONTACT_EMAILS, CONTACT_PHONE } from "@/config/contact";
 /**
  * My Flare Plan builder page.
  *
- * Review status: PENDING. The draft's clinical review by Louis Maxwell
- * (HCPC PH128483) of every question, help text and the printed output is
- * still required before launch. This page therefore makes NO clinical-review
- * claim: no reviewedBy in JSON-LD, no "clinically reviewed" line, and the
- * disclaimer box uses reviewStatus="pending". Do not add a review claim
- * until the review is recorded with a date.
+ * Review status: clinically reviewed by Louis Maxwell, Band 8 Advanced
+ * Physiotherapy Practitioner (HCPC PH128483), on 12 December 2026. The
+ * disclaimer box and JSON-LD carry that recorded review.
  */
 export default function FlarePlanBuilderPage() {
   const [copied, setCopied] = useState(false);
@@ -64,6 +61,13 @@ export default function FlarePlanBuilderPage() {
       name: "Living With Arthritis",
       url: "https://livingwitharthritis.org.uk",
     },
+    reviewedBy: {
+      "@type": "Person",
+      name: "Louis Maxwell",
+      jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
+      identifier: "HCPC PH128483",
+    },
+    lastReviewed: "2026-12-12",
   };
 
   return (
@@ -114,8 +118,8 @@ export default function FlarePlanBuilderPage() {
         <main id="main-content" className="container mx-auto px-5 md:px-10 pb-16 md:pb-24 max-w-3xl">
           <div className="no-print">
             <EducationalDisclaimerBox
-              reviewStatus="pending"
-              pendingText="Educational resource. This flare-plan builder is awaiting clinical review — its content is based on the charity's flare action plan and pain-relief guide, aligned to NICE guidelines NG226 and NG100. It is not a diagnosis or a personal treatment plan."
+              lastReviewed="2026-12-12"
+              reviewer="Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483"
             />
           </div>
 

@@ -4,17 +4,17 @@
  * Source: 100,000 Backlinks Plan, Flare-Plan Builder draft (28 Nov 2026),
  * which is itself a guided, interactive version of the charity's existing
  * printable flare action plan (/resources/flare-action-plan) and pain-relief
- * guide (/guides/arthritis-pain-relief), aligned to NICE NG226 and NG100.
+ * guide (/guides/arthritis-pain-relief). Exercise and core-treatment content
+ * is aligned to NICE NG226 and NG100; NG226 gives no heat/cold timing, so the
+ * heat/cold figures below follow the charity's flare-specific guidance.
  *
  * Guardrails: every line below is taken from, or is consistent with, those
  * sources. Nothing here is new medical advice. The tool never suggests a
  * medicine, a dose, a timescale, a diagnosis, or a flare severity rating.
  *
- * Review status: the draft's clinical review by Louis Maxwell
- * (HCPC PH128483) is still required before launch. This page therefore makes
- * NO clinical-review claim — see FlarePlanBuilderPage.tsx, which uses
- * reviewStatus="pending". Do not add reviewedBy / lastReviewed here until
- * that review is recorded with a date.
+ * Review status: clinically reviewed by Louis Maxwell, Band 8 Advanced
+ * Physiotherapy Practitioner (HCPC PH128483), on 12 December 2026 — see
+ * FlarePlanBuilderPage.tsx for the recorded review.
  */
 
 import { FLARE_HOT_JOINT_ADVICE } from "@/data/resources/flareActionPlanContent";
@@ -97,12 +97,11 @@ export const FLARE_SIGN_OPTIONS: FlareBuilderOption[] = [
 
 /**
  * Heat/cold guidance [FLARE]. Flare-specific figures are printed:
- * cold around 10–15 minutes, warmth around 15–20 minutes.
- * NOTE (clinical-review flag, draft §3): the pain-relief guide [PAIN] says
- * heat or cold "up to about 20 minutes at a time" generally. The flare-plan
- * figures are used here because they are the flare-specific ones; Louis to
- * confirm, or to align the two guides first. The safety line below is the
- * pain-relief guide's wording.
+ * cold around 10–15 minutes, warmth around 15–20 minutes (Option A,
+ * clinically reviewed by Louis Maxwell on 12 December 2026). The printed
+ * safety line (FLARE_HEAT_COLD_SAFETY) uses the same split. Note the
+ * pain-relief guide [PAIN] still says heat or cold "up to about 20 minutes
+ * at a time" generally — aligning that guide is a separate follow-up.
  */
 export const HELPS_OPTIONS: FlareBuilderOption[] = [
   {
@@ -284,7 +283,7 @@ export const FLARE_URGENT_CHECK_BOX =
 export const FLARE_URGENT_CARE_TEXT = UK_URGENT_CARE[4].a;
 
 export const FLARE_HEAT_COLD_SAFETY =
-  "Always wrap packs in cloth, use them for up to about 20 minutes, check your skin, do not use them on numb or broken skin, and never fall asleep with a heat pack.";
+  "Always wrap packs in cloth. Use warmth for around 15 to 20 minutes and cold for around 10 to 15 minutes at a time. Check your skin, do not use them on numb or broken skin, never use heat on a hot, swollen joint, and never fall asleep with a heat pack.";
 
 export const FLARE_MOVEMENT_TEXT =
   "Reduce intensity and duration — do gentle range-of-motion exercises rather than strengthening or aerobic work. Focus on affected joints — gentle stretching and movement to prevent stiffness. Listen to your body — if pain is much worse the next day, you have done too much; do less next time. Avoid complete rest — prolonged inactivity during flares leads to muscle wasting and longer recovery times. NICE recommends exercise, including muscle strengthening and general fitness, as a core treatment for osteoarthritis. Regular activity also helps people with inflammatory arthritis. Some aching when you start is normal and should settle; pain that lasts into the next day means do a bit less next time.";

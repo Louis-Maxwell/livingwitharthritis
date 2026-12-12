@@ -329,8 +329,9 @@ export default function FlarePlanBuilder() {
             </p>
             <p className="mt-1 text-foreground/85">
               Based on the Living With Arthritis flare action plan and pain-relief
-              guide (NICE NG226, NG100). Clinical review: pending — see the
-              review note on the tool page.
+              guide (NICE NG226, NG100). Clinically reviewed by Louis Maxwell,
+              Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), on
+              12 December 2026.
             </p>
           </header>
 

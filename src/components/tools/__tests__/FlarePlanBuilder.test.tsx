@@ -8,6 +8,7 @@ import {
   EMPTY_FLARE_ANSWERS,
   FLARE_BUILDER_URL,
   FLARE_EMBED_SNIPPET,
+  FLARE_HEAT_COLD_SAFETY,
   FLARE_QUESTIONS,
   FLARE_RED_FLAGS,
   HELPS_OPTIONS,
@@ -92,11 +93,11 @@ describe("Flare-Plan Builder content safety", () => {
     const cold = HELPS_OPTIONS.find((o) => o.value === "cold");
     expect(warmth?.guidance).toContain("15 to 20 minutes");
     expect(cold?.guidance).toContain("10 to 15 minutes");
-    // The pain-relief guide's "up to about 20 minutes" discrepancy is flagged
-    // in a code comment for clinical review, not printed as advice. The
-    // safety line itself lives in the data file and is rendered on the plan.
-    expect(dataSource).toContain("up to about 20 minutes");
-    expect(dataSource).toContain("Always wrap packs in cloth");
+    // Safety line must match the reviewed Option A split exactly, not the
+    // pain-relief guide's general "up to about 20 minutes" wording.
+    expect(FLARE_HEAT_COLD_SAFETY).toContain("warmth for around 15 to 20 minutes");
+    expect(FLARE_HEAT_COLD_SAFETY).toContain("cold for around 10 to 15 minutes");
+    expect(FLARE_HEAT_COLD_SAFETY).not.toContain("up to about 20 minutes");
   });
 
   it("prints the red flags in full, unchanged from the existing plan", () => {
@@ -120,10 +121,13 @@ describe("Flare-Plan Builder content safety", () => {
     expect(dataSource).toContain("never sent to a server");
   });
 
-  it("makes no clinical-review claim on the page or in its schema", () => {
-    expect(pageSource).toContain('reviewStatus="pending"');
-    expect(pageSource).not.toMatch(/reviewedBy|lastReviewed|Clinically reviewed by/i);
-    expect(pageSource).toContain("awaiting clinical review");
+  it("carries the recorded clinical review on the page and in its schema", () => {
+    expect(pageSource).not.toContain('reviewStatus="pending"');
+    expect(pageSource).not.toContain("awaiting clinical review");
+    expect(pageSource).toContain('lastReviewed="2026-12-12"');
+    expect(pageSource).toContain("Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483");
+    expect(pageSource).toContain("reviewedBy");
+    expect(componentSource).toContain("Clinically reviewed by Louis Maxwell");
   });
 
   it("embeds with a titled iframe, the canonical URL and a normal credit link", () => {
