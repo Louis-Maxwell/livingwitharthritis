@@ -199,7 +199,7 @@ function StandardComparisonPage() {
                 <h2 className="text-2xl font-bold mb-4">At a glance</h2>
                 <div className="overflow-x-auto rounded-2xl border border-border">
                   <table className="w-full text-sm">
-                    <thead className="bg-secondary/60">
+                    <thead className="bg-secondary/20">
                       <tr>
                         <th scope="col" className="text-left p-3 font-bold"> </th>
                         <th scope="col" className="text-left p-3 font-bold">{article.optionA.name}</th>
@@ -233,7 +233,7 @@ function StandardComparisonPage() {
             </>
           )}
 
-          <section className="rounded-2xl border border-border p-6 bg-secondary/40 mb-12">
+          <section className="rounded-2xl border border-border p-6 bg-secondary/20 mb-12">
             <h2 className="text-lg font-bold mb-2">Talk to your clinician</h2>
             <p className="text-sm text-muted-foreground">
               {article?.disclaimer ?? <>This is general information, not medical advice. Discuss {a} and {b} with your GP, rheumatology team or pharmacist before starting, stopping or switching treatment.</>}

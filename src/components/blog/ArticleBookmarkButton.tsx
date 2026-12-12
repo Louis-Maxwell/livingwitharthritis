@@ -42,7 +42,7 @@ const ArticleBookmarkButton = ({
   const tone = saved
     ? "border-primary/50 bg-primary text-primary-foreground shadow-sm hover:bg-primary/90"
     : prominent
-      ? "border-primary/40 bg-primary/10 text-primary hover:bg-primary/15 dark:border-primary/50 dark:bg-primary/15"
+      ? "border-primary/40 bg-primary/10 text-primary hover:text-foreground dark:border-primary/50 dark:bg-primary/10"
       : "border-border/50 bg-card text-muted-foreground hover:border-primary/30 hover:text-primary dark:border-border/60";
 
   return (

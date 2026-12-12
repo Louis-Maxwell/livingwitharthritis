@@ -583,7 +583,7 @@ function AchievementBadge({ ach, unlocked, delay = 0 }: { ach: Achievement; unlo
       </div>
       <div className="text-[10px] text-muted-foreground leading-tight">{ach.desc}</div>
       {unlocked && (
-        <div className="text-[9px] bg-primary/15 text-primary rounded px-1.5 py-0.5 font-bold tracking-wider">
+        <div className="text-[9px] bg-primary/10 text-primary rounded px-1.5 py-0.5 font-bold tracking-wider">
           UNLOCKED
         </div>
       )}

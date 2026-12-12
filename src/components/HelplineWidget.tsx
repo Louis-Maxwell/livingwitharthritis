@@ -73,11 +73,11 @@ export default function HelplineWidget() {
         <div className="text-center mb-10">
           <h2
             id="helpline-heading"
-            className="font-display text-3xl md:text-4xl font-black tracking-tight"
+            className="font-display text-3xl md:text-4xl font-black tracking-tight text-primary-foreground"
           >
             We’re here to help
           </h2>
-          <p className="mt-3 text-sm md:text-base text-primary-foreground/90 max-w-2xl mx-auto">
+          <p className="mt-3 text-sm md:text-base text-primary-foreground max-w-2xl mx-auto">
             Choose a contact option below. Our contact form prepares an email
             draft for you to review and send from your own email app.
           </p>

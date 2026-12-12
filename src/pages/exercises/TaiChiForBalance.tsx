@@ -171,7 +171,7 @@ export default function TaiChiForBalance() {
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="Older and younger person practising tai chi together outdoors" width={1600} height={900} className="w-full h-auto object-cover" loading="eager" decoding="async" />
@@ -203,7 +203,7 @@ export default function TaiChiForBalance() {
       </section>
 
       {/* The routine */}
-      <section id="routine" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section id="routine" className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">15 minutes · 5 movements</Badge>
@@ -295,7 +295,7 @@ export default function TaiChiForBalance() {
       </section>
 
       {/* 8-week plan */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-3">An 8-week build-up</h2>
           <p className="text-muted-foreground leading-relaxed mb-10 max-w-2xl">A realistic ramp from "never tried it" to a sustainable habit. Adjust to how you feel — progress is not linear with arthritis.</p>

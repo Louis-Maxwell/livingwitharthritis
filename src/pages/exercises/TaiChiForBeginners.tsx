@@ -143,7 +143,7 @@ export default function TaiChiForBeginners() {
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="Beginner practising tai chi outdoors with an experienced partner" className="w-full h-auto object-cover" loading="eager" decoding="async" width={1600} height={900} />
@@ -170,7 +170,7 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* What you need */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-8">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">Zero equipment</Badge>
@@ -253,7 +253,7 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* Common mistakes */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-8">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><AlertCircle aria-hidden="true" className="h-3 w-3 mr-1 inline" />Avoid these</Badge>
@@ -298,7 +298,7 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">Tai Chi for Beginners: FAQs</h2>
           <FaqAccordion

@@ -152,7 +152,7 @@ export default function TaiChiForArthritis() {
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="Older and younger person practising tai chi together outdoors in a UK park" className="w-full h-auto object-cover" loading="eager" decoding="async" width={1600} height={900} />
@@ -193,7 +193,7 @@ export default function TaiChiForArthritis() {
       </section>
 
       {/* Joint-specific links */}
-      <section id="joints" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section id="joints" className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">By joint</Badge>
@@ -255,7 +255,7 @@ export default function TaiChiForArthritis() {
       </section>
 
       {/* Movement video library */}
-      <section id="library" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section id="library" className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><Library aria-hidden="true" className="h-3 w-3 mr-1 inline" />Video library</Badge>
@@ -352,7 +352,7 @@ export default function TaiChiForArthritis() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">Tai Chi for Arthritis: FAQs</h2>
           <FaqAccordion

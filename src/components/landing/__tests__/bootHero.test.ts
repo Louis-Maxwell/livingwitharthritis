@@ -48,7 +48,7 @@ describe("homepage boot hero", () => {
       expect(source).not.toContain("home-practical-hero bg-white");
     }
     const css = readFileSync(resolve(here, "../../../index.css"), "utf8");
-    expect(css).toContain(".home-practical-hero.band-red { background: #d60000; color: #fff; }");
+    expect(css).toContain(".home-practical-hero.band-red { background: #a30000; color: #fff; }");
     expect(css).toContain(".home-practical-hero .hero-help-primary { background: #fff; color: #000; }");
     expect(css).toContain(".home-practical-hero.band-red a:focus-visible { outline-color: #fff; }");
   });
