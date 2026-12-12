@@ -56,7 +56,7 @@ export default function HealthTools() {
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <Sparkles className="w-3.5 h-3.5 mr-1.5" /> Interactive Tools
+              <Sparkles aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Interactive Tools
             </Badge>
           }
           title={<>Your Arthritis <span className="text-primary">Health Toolkit</span></>}
@@ -74,7 +74,7 @@ export default function HealthTools() {
                     value={tool.id}
                     className="flex flex-col min-w-0 whitespace-normal break-words text-center items-center gap-1 py-3 px-2 rounded-lg data-[state=active]:bg-background data-[state=active]:shadow-sm text-xs sm:text-sm"
                   >
-                    <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
+                    <Icon aria-hidden="true" className="w-4 h-4 sm:w-5 sm:h-5" />
                     <span className="font-semibold leading-tight">{tool.label}</span>
                     <span className="text-[10px] text-muted-foreground hidden sm:block">{tool.desc}</span>
                   </TabsTrigger>

@@ -47,7 +47,7 @@ export default function MedicalReviewBadge({
   if (compact) {
     return (
       <div className="flex items-start gap-2 text-xs text-muted-foreground my-4">
-        <CheckCircle2 className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+        <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-primary mt-0.5 shrink-0" />
         <span>
           {reviewLead}{" "}
           <Link to={href} className="font-semibold text-foreground underline hover:text-primary">
@@ -70,7 +70,7 @@ export default function MedicalReviewBadge({
       className="border-l-4 border-primary bg-accent/40 p-4 md:p-5 my-6 rounded-r-lg"
     >
       <div className="flex items-start gap-3">
-        <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+        <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-primary mt-0.5 shrink-0" />
         <div>
           <p className="font-semibold text-sm text-foreground">
             {reviewLead}{" "}

@@ -93,7 +93,7 @@ export default function HelplineWidget() {
                   className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:scale-110 transition-all duration-300"
                   aria-hidden
                 >
-                  <Icon className="w-7 h-7 text-primary group-hover:text-white transition-colors" />
+                  <Icon aria-hidden="true" className="w-7 h-7 text-primary group-hover:text-white transition-colors" />
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-muted-foreground">
                   {eyebrow}

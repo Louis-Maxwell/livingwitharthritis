@@ -94,11 +94,11 @@ export default function RoutineBuilder() {
                     >
                       {activeStep === i ? (
                         <>
-                          <RotateCcw className="mr-2 h-4 w-4" /> Stop
+                          <RotateCcw aria-hidden="true" className="mr-2 h-4 w-4" /> Stop
                         </>
                       ) : (
                         <>
-                          <Play className="mr-2 h-4 w-4" /> Start {step.timerSeconds}s timer
+                          <Play aria-hidden="true" className="mr-2 h-4 w-4" /> Start {step.timerSeconds}s timer
                         </>
                       )}
                     </Button>

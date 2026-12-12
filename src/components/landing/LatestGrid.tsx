@@ -43,7 +43,7 @@ export default function LatestGrid() {
             to="/blog"
             className="inline-flex items-center gap-2 font-bold uppercase tracking-[0.08em] text-sm text-foreground hover:text-primary"
           >
-            All articles <ArrowRight className="w-4 h-4" />
+            All articles <ArrowRight aria-hidden="true" className="w-4 h-4" />
           </Link>
         </header>
 
@@ -75,7 +75,7 @@ export default function LatestGrid() {
                 </div>
                 <div className="p-5 md:p-6">
                   <h3 className="font-display uppercase text-xl md:text-2xl tracking-tight text-foreground leading-tight group-hover:text-primary transition-colors">
-                    {a.title} <ArrowRight className="inline w-4 h-4" />
+                    {a.title} <ArrowRight aria-hidden="true" className="inline w-4 h-4" />
                   </h3>
                   <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
                     <span className="text-foreground/70">{formatDate(a.date)}</span>

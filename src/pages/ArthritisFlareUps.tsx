@@ -59,7 +59,7 @@ const SectionHeading = ({ id, icon: Icon, children }: { id: string; icon: React.
     viewport={{ once: true }}
   >
     <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary/10 text-primary shrink-0">
-      <Icon className="w-5 h-5" />
+      <Icon aria-hidden="true" className="w-5 h-5" />
     </span>
     {children}
   </motion.h2>
@@ -70,7 +70,7 @@ const TriggerCard = ({ icon: Icon, title, desc, color }: { icon: React.ElementTy
   <Card className="border-0 shadow-sm hover:shadow-md transition-shadow">
     <CardContent className="p-5 flex gap-4 items-start">
       <span className={`flex items-center justify-center w-10 h-10 rounded-lg shrink-0`} style={{ background: defined(color) }}>
-        <Icon className="w-5 h-5 text-foreground/70" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-foreground/70" />
       </span>
       <div>
         <h3 className="font-semibold text-foreground mb-1">{title}</h3>
@@ -83,7 +83,7 @@ const TriggerCard = ({ icon: Icon, title, desc, color }: { icon: React.ElementTy
 /* ---------- Quick-tip pill ---------- */
 const Tip = ({ children }: { children: React.ReactNode }) => (
   <li className="flex items-start gap-2 text-muted-foreground leading-relaxed">
-    <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+    <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-primary shrink-0 mt-0.5" />
     <span>{children}</span>
   </li>
 );
@@ -130,7 +130,7 @@ export default function ArthritisFlareUps() {
       <PageHero
         badge={
           <Badge variant="outline" className="text-sm font-medium border-primary/30 text-primary bg-primary/5">
-            <BookOpen className="w-3.5 h-3.5 mr-1.5" /> Pillar Guide · 12 min read
+            <BookOpen aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Pillar Guide · 12 min read
           </Badge>
         }
         title={
@@ -281,17 +281,17 @@ export default function ArthritisFlareUps() {
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg">
                 <Link to="/self-help">
-                  Self Help Tool <ChevronRight className="w-4 h-4 ml-1" />
+                  Self Help Tool <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link to="/exercises">
-                  Exercise Hub <ChevronRight className="w-4 h-4 ml-1" />
+                  Exercise Hub <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link to="/chat">
-                  Help Chat <ChevronRight className="w-4 h-4 ml-1" />
+                  Help Chat <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
             </div>

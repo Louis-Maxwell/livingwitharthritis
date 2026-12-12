@@ -114,7 +114,7 @@ const CityArthritisPage = () => {
           {/* Hero */}
           <div className="mb-10">
             <div className="flex items-center gap-2 text-primary mb-3">
-              <MapPin className="w-5 h-5" />
+              <MapPin aria-hidden="true" className="w-5 h-5" />
               <span className="text-sm font-medium">{cityData.region}</span>
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -140,7 +140,7 @@ const CityArthritisPage = () => {
           <section className="bg-card border border-border rounded-2xl p-6 mb-8">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Hospital className="w-5 h-5 text-primary" />
+                <Hospital aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="text-xl font-semibold text-foreground">Rheumatology Services</h2>
             </div>
@@ -154,14 +154,14 @@ const CityArthritisPage = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-primary hover:underline text-sm font-medium"
             >
-              Visit {cityData.localTrust} website <ArrowRight className="w-4 h-4" />
+              Visit {cityData.localTrust} website <ArrowRight aria-hidden="true" className="w-4 h-4" />
             </a>
           </section>
 
           {/* Local Resources */}
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <Users className="w-5 h-5 text-primary" /> Local Resources in {cityData.name}
+              <Users aria-hidden="true" className="w-5 h-5 text-primary" /> Local Resources in {cityData.name}
             </h2>
             <ul className="space-y-3">
               {cityData.localResources.map((resource, i) => (
@@ -185,12 +185,12 @@ const CityArthritisPage = () => {
               ].map(({ icon: Icon, title, desc, link, linkText }) => (
                 <div key={title} className="bg-card border border-border rounded-xl p-5">
                   <div className="flex items-center gap-2 mb-2">
-                    <Icon className="w-5 h-5 text-primary" />
+                    <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
                     <h3 className="font-semibold text-foreground">{title}</h3>
                   </div>
                   <p className="text-sm text-muted-foreground mb-2">{desc}</p>
                   <Link to={link} className="text-sm text-primary hover:underline inline-flex items-center gap-1">
-                    {linkText} <ArrowRight className="w-3 h-3" />
+                    {linkText} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </Link>
                 </div>
               ))}
@@ -227,7 +227,7 @@ const CityArthritisPage = () => {
           {/* How to Get Help */}
           <section className="bg-primary/5 border border-primary/20 rounded-2xl p-6 mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
-              <Phone className="w-5 h-5 text-primary" /> How to Get an GP Referral in {cityData.name}
+              <Phone aria-hidden="true" className="w-5 h-5 text-primary" /> How to Get an GP Referral in {cityData.name}
             </h2>
             <ol className="list-decimal list-inside space-y-2 text-muted-foreground">
               <li>Visit your GP and describe your symptoms (pain, stiffness, swelling)</li>
@@ -241,7 +241,7 @@ const CityArthritisPage = () => {
           {/* Condition guides — real unique pages, not thin city×condition templates */}
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <Stethoscope className="w-5 h-5 text-primary" /> Arthritis Types in {cityData.name}
+              <Stethoscope aria-hidden="true" className="w-5 h-5 text-primary" /> Arthritis Types in {cityData.name}
             </h2>
             <div className="grid sm:grid-cols-3 gap-3">
               {arthritisConditions.map((c) => (

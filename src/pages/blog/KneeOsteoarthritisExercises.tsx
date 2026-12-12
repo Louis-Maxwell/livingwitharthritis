@@ -251,7 +251,7 @@ export default function KneeOsteoarthritisExercises() {
           </p>
           <div className="flex flex-wrap gap-3">
             <Button asChild>
-              <a href="#tier1">See best exercises <ArrowRight className="ml-2 h-4 w-4" /></a>
+              <a href="#tier1">See best exercises <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a>
             </Button>
             <Button asChild variant="outline">
               <Link to="/diet/foods-to-avoid-with-arthritis">Diet guide for knee pain</Link>
@@ -308,7 +308,7 @@ export default function KneeOsteoarthritisExercises() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Zap className="h-3 w-3 mr-1 inline" /> Tier 1
+              <Zap aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Tier 1
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Core exercises to consider
@@ -322,7 +322,7 @@ export default function KneeOsteoarthritisExercises() {
             {tier1Exercises.map((ex) => (
               <Card key={ex.title} className="p-8 border border-border/40">
                 <div className="flex items-start gap-4 mb-4">
-                  <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-0.5" />
+                  <CheckCircle2 aria-hidden="true" className="h-6 w-6 text-primary shrink-0 mt-0.5" />
                   <div className="flex-1">
                     <h3 className="font-display text-2xl font-bold mb-2">{ex.title}</h3>
                     <Badge variant="outline" className="mb-4">
@@ -351,7 +351,7 @@ export default function KneeOsteoarthritisExercises() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Droplet className="h-3 w-3 mr-1 inline" /> Tier 2
+              <Droplet aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Tier 2
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Additional strength exercises
@@ -377,7 +377,7 @@ export default function KneeOsteoarthritisExercises() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-destructive/10 text-destructive border-0">
-              <AlertCircle className="h-3 w-3 mr-1 inline" /> Avoid
+              <AlertCircle aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Avoid
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Exercises to modify when needed

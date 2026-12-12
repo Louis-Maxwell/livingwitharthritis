@@ -165,7 +165,7 @@ const CrossLinkBanner = memo(({ preset = "blog", links, exclude, title }: CrossL
               className="group flex items-start gap-3.5 rounded-xl border border-border/60 bg-card p-4 hover:shadow-md hover:border-primary/25 transition-all duration-300"
             >
               <span className="flex items-center justify-center w-9 h-9 rounded-lg bg-primary/8 text-primary shrink-0 group-hover:bg-primary/15 transition-colors">
-                <Icon className="w-4.5 h-4.5" />
+                <Icon aria-hidden="true" className="w-4.5 h-4.5" />
               </span>
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight mb-0.5">
@@ -175,7 +175,7 @@ const CrossLinkBanner = memo(({ preset = "blog", links, exclude, title }: CrossL
                   {item.description}
                 </p>
               </div>
-              <ArrowRight className="w-3.5 h-3.5 text-muted-foreground/40 group-hover:text-primary shrink-0 mt-1 group-hover:translate-x-0.5 transition-all" />
+              <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-muted-foreground/40 group-hover:text-primary shrink-0 mt-1 group-hover:translate-x-0.5 transition-all" />
             </Link>
           );
         })}

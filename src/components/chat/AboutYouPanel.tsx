@@ -37,11 +37,11 @@ export function AboutYouPanel({ profile, onChange }: AboutYouPanelProps) {
         aria-expanded={open}
       >
         <div className="flex items-center gap-2 text-xs">
-          <User2 className="h-3.5 w-3.5 text-primary" />
+          <User2 aria-hidden="true" className="h-3.5 w-3.5 text-primary" />
           <span className="font-medium text-foreground">About you</span>
           {filled && (
             <span className="inline-flex items-center gap-0.5 text-[10px] text-primary bg-primary/8 px-1.5 py-0.5 rounded">
-              <Check className="h-2.5 w-2.5" />
+              <Check aria-hidden="true" className="h-2.5 w-2.5" />
               Personalised
             </span>
           )}
@@ -49,7 +49,7 @@ export function AboutYouPanel({ profile, onChange }: AboutYouPanelProps) {
             <span className="text-[10px] text-muted-foreground">Optional — for tailored answers</span>
           )}
         </div>
-        <ChevronDown
+        <ChevronDown aria-hidden="true"
           className={cn("h-3.5 w-3.5 text-muted-foreground transition-transform", open && "rotate-180")}
         />
       </button>

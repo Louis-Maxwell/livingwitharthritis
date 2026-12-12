@@ -145,7 +145,7 @@ export default function TaiChiForArthritis() {
         subtitle={STANDALONE_ANSWER_CAPSULES["/exercises/tai-chi-for-arthritis"]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg"><Link to="/exercises/tai-chi-for-beginners">New to tai chi? Start the 7-day plan <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+          <Button asChild size="lg"><Link to="/exercises/tai-chi-for-beginners">New to tai chi? Start the 7-day plan <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></Link></Button>
           <Button asChild variant="outline" size="lg"><a href="#joints">Find your joint</a></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/seated-tai-chi-for-arthritis">Try seated tai chi</Link></Button>
         </div>
@@ -207,7 +207,7 @@ export default function TaiChiForArthritis() {
                 <Card className="p-6 h-full border border-border/40 group-hover:border-primary/40 group-hover:shadow-md transition-all">
                   <div className="flex items-center justify-between mb-3">
                     <h3 className="font-display text-xl font-semibold">{j.joint}</h3>
-                    <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" />
+                    <ArrowRight aria-hidden="true" className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" />
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">{j.note}</p>
                 </Card>
@@ -227,7 +227,7 @@ export default function TaiChiForArthritis() {
       <section className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
-            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><MapPin className="h-3 w-3 mr-1 inline" />UK resources</Badge>
+            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><MapPin aria-hidden="true" className="h-3 w-3 mr-1 inline" />UK resources</Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">How to start in the UK</h2>
             <p className="text-muted-foreground leading-relaxed">Free and low-cost ways to begin — no equipment, no membership.</p>
           </div>
@@ -244,7 +244,7 @@ export default function TaiChiForArthritis() {
           </div>
 
           <Card className="mt-8 p-6 bg-primary/5 border-primary/20">
-            <h3 className="font-display text-lg font-semibold mb-3 flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" />A simple first month</h3>
+            <h3 className="font-display text-lg font-semibold mb-3 flex items-center gap-2"><CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary" />A simple first month</h3>
             <ol className="space-y-2 text-sm text-muted-foreground leading-relaxed list-decimal list-inside">
               <li><strong className="text-foreground">Week 1–2:</strong> 10 minutes a day of standing rooted + weight-shift drills. Follow our <Link to="/exercises/tai-chi-for-balance" className="text-primary underline underline-offset-2">15-minute beginner routine</Link>.</li>
               <li><strong className="text-foreground">Week 3:</strong> Add Cloud Hands and Brush Knee. Try a free YouTube class from the Tai Chi for Health Institute.</li>
@@ -258,7 +258,7 @@ export default function TaiChiForArthritis() {
       <section id="library" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
-            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><Library className="h-3 w-3 mr-1 inline" />Video library</Badge>
+            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><Library aria-hidden="true" className="h-3 w-3 mr-1 inline" />Video library</Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">Tai chi movement library</h2>
             <p className="text-muted-foreground leading-relaxed">Five core movements most beginner tai chi programmes build on. Watch the slow demo, then try it in our Balance or Seated routine.</p>
           </div>
@@ -291,7 +291,7 @@ export default function TaiChiForArthritis() {
                   </p>
                   <div className="p-5 flex flex-col gap-3 flex-1">
                     <div className="flex items-start gap-2">
-                      <PlayCircle className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                      <PlayCircle aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                       <h3 className="font-display text-lg font-semibold leading-snug">{m.name}</h3>
                     </div>
                     <p className="text-sm text-muted-foreground leading-relaxed">{m.brief}</p>
@@ -324,7 +324,7 @@ export default function TaiChiForArthritis() {
                 <Badge variant="secondary" className="mb-3 bg-background text-primary border-0">Standing · 15 min</Badge>
                 <h3 className="font-display text-2xl font-semibold mb-3">Tai Chi for Balance</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-4">Best for anyone who can stand safely with light support. The 15-minute routine focused on fall prevention and knee/hip pain reduction.</p>
-                <span className="inline-flex items-center text-primary font-semibold text-sm">Start the routine <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
+                <span className="inline-flex items-center text-primary font-semibold text-sm">Start the routine <ArrowRight aria-hidden="true" className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
               </Card>
             </Link>
             <Link to="/exercises/seated-tai-chi-for-arthritis" className="group">
@@ -332,7 +332,7 @@ export default function TaiChiForArthritis() {
                 <Badge variant="secondary" className="mb-3 bg-background text-primary border-0">Seated · 13 min</Badge>
                 <h3 className="font-display text-2xl font-semibold mb-3">Seated Tai Chi</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-4">Best for severe OA, post-surgery weeks, fall risk, or low-energy days. Same flowing principles from a sturdy chair.</p>
-                <span className="inline-flex items-center text-primary font-semibold text-sm">Try seated routine <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
+                <span className="inline-flex items-center text-primary font-semibold text-sm">Try seated routine <ArrowRight aria-hidden="true" className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
               </Card>
             </Link>
           </div>

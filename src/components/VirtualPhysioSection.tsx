@@ -51,7 +51,7 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
           {/* Myth */}
           <div className="flex items-start gap-3">
             <div className="flex-shrink-0 w-9 h-9 rounded-full bg-destructive/10 flex items-center justify-center mt-0.5">
-              <X className="w-4.5 h-4.5 text-destructive" strokeWidth={2.5} />
+              <X aria-hidden="true" className="w-4.5 h-4.5 text-destructive" strokeWidth={2.5} />
             </div>
             <div className="flex-1">
               <span className="text-[10px] font-semibold text-destructive uppercase tracking-[0.15em] mb-1 block">
@@ -68,7 +68,7 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
           {/* Fact */}
           <div className="flex items-start gap-3">
             <div className="flex-shrink-0 w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
-              <Check className="w-4.5 h-4.5 text-primary" strokeWidth={2.5} />
+              <Check aria-hidden="true" className="w-4.5 h-4.5 text-primary" strokeWidth={2.5} />
             </div>
             <div className="flex-1">
               <span className="text-[10px] font-semibold text-primary uppercase tracking-[0.15em] mb-1 block">
@@ -80,7 +80,7 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
 
           {/* Review line (no per-card source labels: we cannot tie a named source to each CMS card) */}
           <div className="flex items-center gap-2 pt-2 border-t border-border/20">
-            <ShieldCheck className="w-3.5 h-3.5 text-primary flex-shrink-0" />
+            <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary flex-shrink-0" />
             <p className="text-[11px] text-muted-foreground italic">
               Reviewed by Louis Maxwell (HCPC PH128483). Educational, not personal advice.
             </p>
@@ -117,7 +117,7 @@ const VirtualPhysioSection = memo(() => {
           className="text-center mb-16"
         >
           <div className="inline-flex items-center gap-2 bg-primary/5 border border-primary/10 rounded-full px-5 py-2 mb-6">
-            <BookOpen className="w-4 h-4 text-primary" />
+            <BookOpen aria-hidden="true" className="w-4 h-4 text-primary" />
             <span className="text-xs font-semibold text-primary uppercase tracking-[0.15em]">
               Physiotherapy Education
             </span>
@@ -137,17 +137,17 @@ const VirtualPhysioSection = memo(() => {
           {/* Trust badges */}
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-muted-foreground">
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               HCPC Registered
             </span>
             <span className="w-1 h-1 rounded-full bg-border" />
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               Clinically Aligned
             </span>
             <span className="w-1 h-1 rounded-full bg-border" />
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               Evidence-Based
             </span>
           </div>
@@ -228,7 +228,7 @@ const VirtualPhysioSection = memo(() => {
                 trigger={
                   <Button size="lg" className="bg-background text-primary hover:bg-background/90 px-8 h-13 rounded-full text-sm font-semibold tracking-wide shadow-lg">
                     Book a Free Consultation
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight aria-hidden="true" className="ml-2 w-4 h-4" />
                   </Button>
                 }
               />

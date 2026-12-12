@@ -81,7 +81,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -121,7 +121,7 @@ const RheumatoidArthritis = () => (
       <PageHero
         badge={
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase border border-primary/20">
-            <Shield className="w-3.5 h-3.5" /> Autoimmune Condition
+            <Shield aria-hidden="true" className="w-3.5 h-3.5" /> Autoimmune Condition
           </span>
         }
         title={<>Rheumatoid <span className="text-gradient">Arthritis</span></>}
@@ -130,7 +130,7 @@ const RheumatoidArthritis = () => (
         pattern="grid"
       >
         <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 hover:gap-2.5 transition-all">
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+          <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
         </Link>
       </PageHero>
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
@@ -173,10 +173,10 @@ const RheumatoidArthritis = () => (
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Rheumatoid Arthritis at a Glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="400K" label="People with RA in the UK" icon={<Users className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3×" label="More common in women" icon={<Heart className="w-6 h-6" />} color="rose" />
-            <StatCounter value="12" suffix=" wks" label="Window of opportunity for treatment" icon={<Clock className="w-6 h-6" />} color="amber" />
-            <StatCounter value="30" suffix="+" label="Minutes morning stiffness" icon={<AlertCircle className="w-6 h-6" />} color="violet" />
+            <StatCounter value="400K" label="People with RA in the UK" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="3×" label="More common in women" icon={<Heart aria-hidden="true" className="w-6 h-6" />} color="rose" />
+            <StatCounter value="12" suffix=" wks" label="Window of opportunity for treatment" icon={<Clock aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="30" suffix="+" label="Minutes morning stiffness" icon={<AlertCircle aria-hidden="true" className="w-6 h-6" />} color="violet" />
           </div>
         </div>
       </section>

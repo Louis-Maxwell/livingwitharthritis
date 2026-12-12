@@ -174,7 +174,7 @@ export default function GpPrepSheet() {
           </fieldset>
 
           <Button type="button" className="min-h-12 w-full sm:w-auto" onClick={() => setBuilt(true)}>
-            <ClipboardList className="mr-2 h-4 w-4" /> Build my one-page sheet
+            <ClipboardList aria-hidden="true" className="mr-2 h-4 w-4" /> Build my one-page sheet
           </Button>
         </div>
       </div>
@@ -184,7 +184,7 @@ export default function GpPrepSheet() {
           <div className="mb-3 flex items-center justify-between gap-3 no-print">
             <h3 className="text-lg font-bold text-foreground">Your GP appointment sheet</h3>
             <Button type="button" variant="outline" className="min-h-12" onClick={handlePrint}>
-              <Printer className="mr-2 h-4 w-4" /> Print
+              <Printer aria-hidden="true" className="mr-2 h-4 w-4" /> Print
             </Button>
           </div>
           <h3 className="print-only text-lg font-bold">GP appointment sheet</h3>

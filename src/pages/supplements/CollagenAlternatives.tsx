@@ -140,10 +140,10 @@ export default function CollagenAlternatives() {
               to="/supplements"
               className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Back to supplements
+              <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to supplements
             </Link>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Leaf className="w-3 h-3" /> Supplement Guide
+              <Leaf aria-hidden="true" className="w-3 h-3" /> Supplement Guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Collagen alternatives for joints
@@ -183,7 +183,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <ShieldAlert className="w-5 h-5 text-primary" />
+                <ShieldAlert aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Why look for an alternative to collagen?
@@ -222,7 +222,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <FlaskConical className="w-5 h-5 text-primary" />
+                <FlaskConical aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 What are the evidence-based alternatives?
@@ -310,7 +310,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Scale className="w-5 h-5 text-primary" />
+                <Scale aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Which alternative suits which diet or allergy?
@@ -347,7 +347,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Dumbbell className="w-5 h-5 text-primary" />
+                <Dumbbell aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 What actually outperforms every supplement?
@@ -392,7 +392,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <HelpCircle className="w-5 h-5 text-primary" />
+                <HelpCircle aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Frequently asked questions

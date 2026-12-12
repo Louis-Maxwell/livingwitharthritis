@@ -150,7 +150,7 @@ const ExerciseConditionPage = () => {
         {/* Hero */}
         <header className="mb-10">
           <div className="flex items-center gap-2 text-primary mb-3">
-            <Dumbbell className="w-5 h-5" />
+            <Dumbbell aria-hidden="true" className="w-5 h-5" />
             <span className="text-sm font-medium">
               {jointName} Exercises • {cond.shortName}
             </span>
@@ -175,7 +175,7 @@ const ExerciseConditionPage = () => {
         {/* Why these exercises work */}
         <section aria-labelledby="exerciseconditionpage-section-1" className="mb-10 bg-primary/5 rounded-xl p-6">
           <h2 id="exerciseconditionpage-section-1" className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
-            <CheckCircle className="w-5 h-5 text-primary" />
+            <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" />
             Why these {jointName.toLowerCase()} exercises work for {cond.name.toLowerCase()}
           </h2>
           <p className="text-foreground mb-3">
@@ -195,7 +195,7 @@ const ExerciseConditionPage = () => {
         {/* Exercise picks */}
         <section aria-labelledby="exerciseconditionpage-section-2" className="mb-10">
           <h2 id="exerciseconditionpage-section-2" className="section-header-left text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-            <BookOpen className="w-5 h-5 text-primary" />
+            <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
             Recommended {jointName.toLowerCase()} exercises
           </h2>
           <div className="space-y-4">
@@ -229,7 +229,7 @@ const ExerciseConditionPage = () => {
         {/* Warning */}
         {cond.warning && (
           <div className="mb-10 bg-destructive/5 border border-destructive/20 rounded-xl p-5 flex gap-3">
-            <AlertTriangle className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
+            <AlertTriangle aria-hidden="true" className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
             <p className="text-sm text-foreground">
               <strong>Important:</strong> {cond.warning}
             </p>
@@ -244,7 +244,7 @@ const ExerciseConditionPage = () => {
               className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
             >
               <span className="text-foreground font-medium">Read the full {cond.name} guide</span>
-              <ArrowRight className="w-4 h-4 text-primary" />
+              <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
             </Link>
           )}
           <Link
@@ -252,21 +252,21 @@ const ExerciseConditionPage = () => {
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Browse all arthritis exercises</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/guides/diet"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Anti-inflammatory diet guide</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/chat"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Ask our help &amp; support team</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
         </section>
 

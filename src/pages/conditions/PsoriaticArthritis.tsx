@@ -76,7 +76,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -116,7 +116,7 @@ const PsoriaticArthritis = () => (
       <PageHero
         badge={
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase border border-primary/20">
-            <Fingerprint className="w-3.5 h-3.5" /> Joint & Skin Condition
+            <Fingerprint aria-hidden="true" className="w-3.5 h-3.5" /> Joint & Skin Condition
           </span>
         }
         title={<>Psoriatic <span className="text-gradient">Arthritis</span></>}
@@ -125,7 +125,7 @@ const PsoriaticArthritis = () => (
         pattern="diagonal"
       >
         <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 hover:gap-2.5 transition-all">
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+          <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
         </Link>
       </PageHero>
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
@@ -148,10 +148,10 @@ const PsoriaticArthritis = () => (
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Psoriatic Arthritis at a Glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="150K" label="People with PsA in the UK" icon={<Users className="w-6 h-6" />} color="violet" />
-            <StatCounter value="30" suffix="%" label="Of psoriasis patients develop PsA" icon={<Percent className="w-6 h-6" />} color="amber" />
-            <StatCounter value="5" label="Distinct PsA patterns" icon={<Fingerprint className="w-6 h-6" />} color="sky" />
-            <StatCounter value="80" suffix="%" label="Develop skin symptoms first" icon={<Eye className="w-6 h-6" />} color="rose" />
+            <StatCounter value="150K" label="People with PsA in the UK" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="violet" />
+            <StatCounter value="30" suffix="%" label="Of psoriasis patients develop PsA" icon={<Percent aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="5" label="Distinct PsA patterns" icon={<Fingerprint aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="80" suffix="%" label="Develop skin symptoms first" icon={<Eye aria-hidden="true" className="w-6 h-6" />} color="rose" />
           </div>
         </div>
       </section>

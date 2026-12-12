@@ -228,7 +228,7 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg">
             <a href="#triggers">
-              See food choices <ArrowRight className="ml-2 h-4 w-4" />
+              See food choices <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
@@ -277,7 +277,7 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <AlertTriangle className="h-3 w-3 mr-1 inline" /> Food choices
+              <AlertTriangle aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Food choices
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Food choices to consider when you have arthritis
@@ -309,7 +309,7 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Leaf className="h-3 w-3 mr-1 inline" /> Balanced eating
+              <Leaf aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Balanced eating
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Ideas for your meals
@@ -322,7 +322,7 @@ export default function FoodsToAvoidWithArthritis() {
             <ul className="space-y-4">
               {eatInstead.map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 shrink-0" />
+                  <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                   <span className="text-base leading-relaxed">{item}</span>
                 </li>
               ))}
@@ -331,7 +331,7 @@ export default function FoodsToAvoidWithArthritis() {
               <Button asChild>
                 <Link to="/diet/mediterranean-diet-for-arthritis">
                   See the full 7-day Mediterranean plan{" "}
-                  <ArrowRight className="ml-2 h-4 w-4" />
+                  <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
             </div>

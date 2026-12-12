@@ -222,7 +222,7 @@ export default function NeckArthritisExercises() {
                   className="group flex items-center justify-between p-4 rounded-xl border border-border hover:border-primary/40 hover:bg-muted/40 transition-colors"
                 >
                   <span className="font-medium">{r.label}</span>
-                  <ArrowRight
+                  <ArrowRight aria-hidden="true"
                     size={16}
                     className="text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all"
                   />

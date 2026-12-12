@@ -67,7 +67,7 @@ export default function HomeJobRouter() {
                     className="row-span-2 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary"
                     aria-hidden="true"
                   >
-                    <Icon className="h-5 w-5" />
+                    <Icon aria-hidden="true" className="h-5 w-5" />
                   </span>
                   <h3 className="text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
                     {job.title}
@@ -89,7 +89,7 @@ export default function HomeJobRouter() {
                     className="row-span-2 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary"
                     aria-hidden="true"
                   >
-                    <Icon className="h-5 w-5" />
+                    <Icon aria-hidden="true" className="h-5 w-5" />
                   </span>
                   <h3 className="text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
                     {job.title}

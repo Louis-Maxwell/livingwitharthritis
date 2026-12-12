@@ -209,7 +209,7 @@ export default function SiteSearch() {
   return (
     <div ref={containerRef} className="relative">
       <div className="flex items-center gap-2 bg-background border border-primary/30 rounded-lg px-3 py-1.5 shadow-lg min-w-[240px] sm:min-w-[300px]">
-        <Search className="w-4 h-4 text-muted-foreground shrink-0" />
+        <Search aria-hidden="true" className="w-4 h-4 text-muted-foreground shrink-0" />
         <Input
           ref={inputRef}
           value={query}
@@ -219,7 +219,7 @@ export default function SiteSearch() {
           className="border-0 bg-transparent p-0 h-auto text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
         />
         <button onClick={() => { setOpen(false); setQuery(""); }} className="shrink-0" aria-label="Close search">
-          <X className="w-4 h-4 text-muted-foreground hover:text-foreground" />
+          <X aria-hidden="true" className="w-4 h-4 text-muted-foreground hover:text-foreground" />
         </button>
       </div>
 
@@ -233,12 +233,12 @@ export default function SiteSearch() {
                 onClick={() => goTo(item.href)}
                 className="w-full flex items-center gap-3 px-4 py-3 hover:bg-muted/50 transition-colors text-left border-b border-border/20"
               >
-                <Icon className="w-4 h-4 text-primary shrink-0" />
+                <Icon aria-hidden="true" className="w-4 h-4 text-primary shrink-0" />
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-medium text-foreground truncate">{item.label}</p>
                   <p className="text-xs text-muted-foreground">{item.category}</p>
                 </div>
-                <ArrowRight className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
+                <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
               </button>
             );
           })}

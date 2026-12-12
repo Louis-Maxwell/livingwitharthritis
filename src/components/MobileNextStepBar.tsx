@@ -5,7 +5,7 @@ import { ClipboardCheck, Dumbbell, Stethoscope, Salad, HeartHandshake, Sparkles,
 type Action = {
   label: string;
   href: string;
-  Icon: React.ComponentType<{ className?: string }>;
+  Icon: React.ComponentType<{ className?: string; "aria-hidden"?: boolean | "true" | "false" }>;
 };
 
 type StepConfig = {
@@ -198,7 +198,7 @@ const MobileNextStepBar = memo(() => {
               aria-label="Dismiss"
               className="min-h-11 min-w-11 inline-flex items-center justify-center -mr-1 text-muted-foreground hover:text-foreground active:scale-95 transition"
             >
-              <X className="w-3.5 h-3.5" />
+              <X aria-hidden="true" className="w-3.5 h-3.5" />
             </button>
           </div>
           <div className="flex flex-col items-stretch gap-2 px-2 pb-2 pt-1.5">
@@ -209,7 +209,7 @@ const MobileNextStepBar = memo(() => {
               rel="noopener noreferrer"
               className="w-full min-w-0 min-h-[44px] inline-flex items-center justify-center gap-2 rounded-xl bg-primary text-primary-foreground text-sm font-semibold px-3 active:scale-[0.98] transition"
             >
-              <primary.Icon className="w-4 h-4 shrink-0" />
+              <primary.Icon aria-hidden="true" className="w-4 h-4 shrink-0" />
               <span className="min-w-0 whitespace-normal break-words text-center">{primary.label}</span>
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
@@ -219,9 +219,9 @@ const MobileNextStepBar = memo(() => {
               onClick={() => navigate(primary.href)}
               className="w-full min-w-0 min-h-[44px] inline-flex items-center justify-center gap-2 rounded-xl bg-primary text-primary-foreground text-sm font-semibold px-3 active:scale-[0.98] transition"
             >
-              <primary.Icon className="w-4 h-4 shrink-0" />
+              <primary.Icon aria-hidden="true" className="w-4 h-4 shrink-0" />
               <span className="min-w-0 whitespace-normal break-words text-center">{primary.label}</span>
-              <ArrowRight className="w-3.5 h-3.5 shrink-0 opacity-80" />
+              <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 shrink-0 opacity-80" />
             </button>
             )}
             {secondary && (
@@ -230,7 +230,7 @@ const MobileNextStepBar = memo(() => {
                 onClick={() => navigate(secondary.href)}
                 className="w-full min-w-0 min-h-[44px] inline-flex items-center justify-center gap-1.5 rounded-xl bg-secondary text-secondary-foreground text-xs font-semibold px-2 active:scale-[0.98] transition"
               >
-                <secondary.Icon className="w-3.5 h-3.5 shrink-0" />
+                <secondary.Icon aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
                 <span className="min-w-0 whitespace-normal break-words text-center">{secondary.label}</span>
               </button>
             )}

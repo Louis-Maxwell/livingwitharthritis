@@ -286,12 +286,12 @@ export default function ExpertArticles() {
                         <Badge variant="secondary" className="gap-1">
                           <article.icon className="w-3 h-3" />{article.category}
                         </Badge>
-                        <Badge variant="outline"><Clock className="w-3 h-3 mr-1" />{article.readTime}</Badge>
+                        <Badge variant="outline"><Clock aria-hidden="true" className="w-3 h-3 mr-1" />{article.readTime}</Badge>
                         <span className="text-xs text-muted-foreground ml-auto">{article.date}</span>
                       </div>
                       <CardTitle className="text-xl leading-tight">{article.title}</CardTitle>
                       <div className="flex items-center gap-2 mt-2">
-                        <Shield className="w-4 h-4 text-primary" />
+                        <Shield aria-hidden="true" className="w-4 h-4 text-primary" />
                         <span className="text-sm text-muted-foreground">{article.author} — <span className="text-primary">{REVIEW_STATUS_LABEL}</span></span>
                       </div>
                     </CardHeader>
@@ -339,7 +339,7 @@ export default function ExpertArticles() {
             <div className="container mx-auto px-4 text-center max-w-2xl space-y-4">
               <h2 className="text-2xl font-bold text-foreground">Looking for more guides?</h2>
               <p className="text-muted-foreground">Our blog has plain-English guides on pain, exercise, diet, work and benefits in the UK.</p>
-              <Button asChild><Link to="/blog">Browse All Articles <ArrowRight className="w-4 h-4 ml-1" /></Link></Button>
+              <Button asChild><Link to="/blog">Browse All Articles <ArrowRight aria-hidden="true" className="w-4 h-4 ml-1" /></Link></Button>
             </div>
           </section>
         </main>

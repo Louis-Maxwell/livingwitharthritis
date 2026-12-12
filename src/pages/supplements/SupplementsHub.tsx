@@ -171,7 +171,7 @@ export default function SupplementsHub() {
         <div className="relative bg-gradient-to-br from-primary/8 via-background to-primary/5 border-b border-border/20 overflow-hidden">
           <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Pill className="w-3 h-3" /> Supplement Hub
+              <Pill aria-hidden="true" className="w-3 h-3" /> Supplement Hub
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Arthritis supplements: what actually works
@@ -218,7 +218,7 @@ export default function SupplementsHub() {
                 className="group rounded-xl border border-border/40 px-5 py-5 hover:bg-accent transition-colors flex flex-col"
               >
                 <span className="text-base font-semibold text-foreground group-hover:text-primary transition-colors flex items-center gap-1.5">
-                  {s.label} <ArrowRight className="w-3.5 h-3.5" />
+                  {s.label} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
                 </span>
                 <span className="block text-sm text-muted-foreground mt-2 leading-relaxed">
                   {s.desc}

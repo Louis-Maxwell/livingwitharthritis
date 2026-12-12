@@ -86,7 +86,7 @@ export default function SelfHelpTool() {
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <HeartPulse className="w-3.5 h-3.5 mr-1.5" /> Personalised Self Help
+              <HeartPulse aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Personalised Self Help
             </Badge>
           }
           title={<>Your Virtual <span className="text-primary">Physio Assistant</span></>}

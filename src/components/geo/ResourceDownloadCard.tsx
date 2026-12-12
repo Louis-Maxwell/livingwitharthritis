@@ -49,7 +49,7 @@ export default function ResourceDownloadCard({
     >
       <div className="flex items-start gap-3">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary" aria-hidden="true">
-          <FileText className="h-5 w-5" />
+          <FileText aria-hidden="true" className="h-5 w-5" />
         </span>
         <div>
           <p id={`resource-card-${sequence}`} className="m-0 text-base font-semibold text-foreground">

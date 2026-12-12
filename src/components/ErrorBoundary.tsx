@@ -77,7 +77,7 @@ class ErrorBoundary extends Component<Props, State> {
           <div className="min-h-[300px] flex items-center justify-center p-12">
             <div className="text-center max-w-md space-y-4">
               <div className="mx-auto w-14 h-14 rounded-2xl bg-destructive/10 flex items-center justify-center">
-                <AlertTriangle className="w-7 h-7 text-destructive" />
+                <AlertTriangle aria-hidden="true" className="w-7 h-7 text-destructive" />
               </div>
               <h3 className="text-lg font-bold text-foreground">Something went wrong</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -90,7 +90,7 @@ class ErrorBoundary extends Component<Props, State> {
                   onClick={this.handleRetry}
                   className="gap-2"
                 >
-                  <RefreshCw className="w-3.5 h-3.5" />
+                  <RefreshCw aria-hidden="true" className="w-3.5 h-3.5" />
                   Try Again
                 </Button>
                 <Button

@@ -132,7 +132,7 @@ const NotFound = () => {
                   <p className="font-semibold text-foreground">{a.title}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{a.blurb}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                    Read now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    Read now <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </Link>
               </li>

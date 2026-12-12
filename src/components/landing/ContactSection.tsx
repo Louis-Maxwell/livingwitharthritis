@@ -314,7 +314,7 @@ const ContactSection = memo(() => {
                   className="w-14 h-14 shrink-0 rounded-full border border-primary/40 bg-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-all duration-300"
                   aria-hidden
                 >
-                  <Icon className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
+                  <Icon aria-hidden="true" className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-foreground/70">
                   {label}

@@ -66,7 +66,7 @@ const ArthritisSupportIndex = () => {
 
           {/* Search */}
           <div className="relative mb-8">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+            <Search aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
             <input
               type="text"
               placeholder="Search by city or region..."
@@ -86,7 +86,7 @@ const ArthritisSupportIndex = () => {
                   className="bg-card border border-border rounded-xl p-5 hover:border-primary/50 hover:shadow-md transition-all group"
                 >
                   <div className="flex items-center gap-2 mb-2">
-                    <MapPin className="w-4 h-4 text-primary" />
+                    <MapPin aria-hidden="true" className="w-4 h-4 text-primary" />
                     <h2 className="font-semibold text-foreground group-hover:text-primary transition-colors">{city.name}</h2>
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">{city.region}</p>
@@ -110,7 +110,7 @@ const ArthritisSupportIndex = () => {
                           to={`/arthritis-support/${city.slug}`}
                           className="flex items-center gap-2 group"
                         >
-                          <MapPin className="w-4 h-4 text-primary shrink-0" />
+                          <MapPin aria-hidden="true" className="w-4 h-4 text-primary shrink-0" />
                           <div>
                             <span className="font-medium text-foreground group-hover:text-primary transition-colors">{city.name}</span>
                             <p className="text-xs text-muted-foreground">{city.localTrust}</p>

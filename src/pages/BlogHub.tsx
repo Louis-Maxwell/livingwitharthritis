@@ -328,11 +328,11 @@ const BlogHub = () => {
           badge={
             <div className="flex items-center gap-3">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
-                <Newspaper className="w-3 h-3 mr-1.5" />
+                <Newspaper aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Advice Hub
               </Badge>
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Evidence-Based
               </Badge>
             </div>
@@ -400,7 +400,7 @@ const BlogHub = () => {
                 </div>
 
                 <h3 className="text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground mb-3 flex items-center gap-1.5">
-                  <HelpCircle className="w-3.5 h-3.5" /> People often ask
+                  <HelpCircle aria-hidden="true" className="w-3.5 h-3.5" /> People often ask
                 </h3>
                 <ul className="space-y-2 mb-6">
                   {questions.map((q) => (
@@ -409,7 +409,7 @@ const BlogHub = () => {
                         to={q.to}
                         className="group flex items-start gap-2 text-sm text-foreground hover:text-primary transition-colors leading-snug"
                       >
-                        <ArrowRight className="w-3.5 h-3.5 mt-1 text-primary group-hover:translate-x-0.5 transition-transform shrink-0" />
+                        <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 mt-1 text-primary group-hover:translate-x-0.5 transition-transform shrink-0" />
                         <span>{q.label}</span>
                       </Link>
                     </li>
@@ -419,7 +419,7 @@ const BlogHub = () => {
                 <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-border/30">
                   <Button asChild size="sm" className="rounded-full">
                     <Link to={primary.to}>
-                      {primary.label} <ArrowRight className="w-3.5 h-3.5 ml-1" />
+                      {primary.label} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 ml-1" />
                     </Link>
                   </Button>
                   {related.map((r) => (

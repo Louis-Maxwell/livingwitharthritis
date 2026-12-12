@@ -101,7 +101,7 @@ const ExerciseJointPage = () => {
           {/* Hero */}
           <div className="mb-10">
             <div className="flex items-center gap-2 text-primary mb-3">
-              <Dumbbell className="w-5 h-5" />
+              <Dumbbell aria-hidden="true" className="w-5 h-5" />
               <span className="text-sm font-medium">{page.exercise} • {page.joint} Arthritis</span>
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -113,7 +113,7 @@ const ExerciseJointPage = () => {
           {/* Benefits */}
           <section aria-labelledby="exercisejointpage-section-1" className="mb-10">
             <h2 id="exercisejointpage-section-1" className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <CheckCircle className="w-5 h-5 text-primary" /> Benefits of {page.exercise} for {page.joint} Arthritis
+              <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" /> Benefits of {page.exercise} for {page.joint} Arthritis
             </h2>
             <ul className="space-y-2">
               {page.benefits.map((b, i) => (
@@ -128,7 +128,7 @@ const ExerciseJointPage = () => {
           {/* Exercises */}
           <section aria-labelledby="exercisejointpage-section-2" className="mb-10">
             <h2 id="exercisejointpage-section-2" className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-primary" /> Recommended {page.joint} Exercises
+              <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" /> Recommended {page.joint} Exercises
             </h2>
             <p className="text-sm text-muted-foreground mb-4">Repetitions below are examples, not a personal prescription. Start with what is comfortable and ask your physiotherapist how to adapt them.</p>
             <div className="space-y-4">
@@ -147,7 +147,7 @@ const ExerciseJointPage = () => {
           {/* Safety Tips */}
           <section aria-labelledby="exercisejointpage-section-3" className="mb-10">
             <h2 id="exercisejointpage-section-3" className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <AlertTriangle className="w-5 h-5 text-destructive" /> Safety Tips
+              <AlertTriangle aria-hidden="true" className="w-5 h-5 text-destructive" /> Safety Tips
             </h2>
             <blockquote data-callout="note" className="bg-destructive/5 border border-destructive/20 rounded-xl p-5">
               <p className="font-semibold mb-3">Note</p>
@@ -167,7 +167,7 @@ const ExerciseJointPage = () => {
           {/* When to Avoid */}
           <section aria-labelledby="exercisejointpage-section-4" className="mb-10">
             <h2 id="exercisejointpage-section-4" className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-              <ShieldAlert className="w-5 h-5 text-destructive" /> When to Avoid {page.exercise}
+              <ShieldAlert aria-hidden="true" className="w-5 h-5 text-destructive" /> When to Avoid {page.exercise}
             </h2>
             <div className="bg-destructive/5 border border-destructive/20 rounded-xl p-5">
               <ul className="space-y-2">

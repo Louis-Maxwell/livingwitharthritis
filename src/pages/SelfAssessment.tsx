@@ -83,7 +83,7 @@ const SelfAssessment = () => {
             <Card className="border-primary/40">
               <CardContent className="p-8 space-y-6">
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="h-8 w-8 text-primary" />
+                  <CheckCircle2 aria-hidden="true" className="h-8 w-8 text-primary" />
                   <div>
                     <p className="text-sm text-muted-foreground">Your assessment score</p>
                     <p className="text-3xl font-serif font-semibold">{result.triageScore} / 100</p>
@@ -112,7 +112,7 @@ const SelfAssessment = () => {
                       {result.recommendations.exercises.map((e) => (
                         <li key={e.href}>
                           <Link to={e.href} className="text-primary underline-offset-4 hover:underline inline-flex items-center gap-1">
-                            {e.label} <ArrowRight className="h-3 w-3" />
+                            {e.label} <ArrowRight aria-hidden="true" className="h-3 w-3" />
                           </Link>
                         </li>
                       ))}
@@ -124,7 +124,7 @@ const SelfAssessment = () => {
                       {result.recommendations.resources.map((r) => (
                         <li key={r.href}>
                           <Link to={r.href} className="text-primary underline-offset-4 hover:underline inline-flex items-center gap-1">
-                            {r.label} <ArrowRight className="h-3 w-3" />
+                            {r.label} <ArrowRight aria-hidden="true" className="h-3 w-3" />
                           </Link>
                         </li>
                       ))}
@@ -216,7 +216,7 @@ const SelfAssessment = () => {
 
               <div className="flex justify-end">
                 <Button type="submit" size="lg" disabled={submitting}>
-                  {submitting && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+                  {submitting && <Loader2 aria-hidden="true" className="h-4 w-4 mr-2 animate-spin" />}
                   Get my recommendations
                 </Button>
               </div>

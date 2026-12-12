@@ -47,7 +47,7 @@ const PrivacyPolicy = () => (
         pattern="grid"
         badge={
           <Badge className="bg-muted text-muted-foreground border-0 text-xs font-bold px-3 py-1.5">
-            <Shield className="w-3 h-3 mr-1.5" /> Last updated: 1 December 2026
+            <Shield aria-hidden="true" className="w-3 h-3 mr-1.5" /> Last updated: 1 December 2026
           </Badge>
         }
         title="Privacy Policy"
