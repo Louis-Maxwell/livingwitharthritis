@@ -106,21 +106,6 @@ const HeaderContent = () => {
 
   const navLinks: NavLink[] = [
     {
-      label: "Guides",
-      href: "/guides",
-      action: () => navigate("/guides"),
-      subs: [
-        { label: "Guides hub", desc: "Start here: every topic", icon: BookOpen, href: "/guides", action: () => navigate("/guides"), color: "text-primary bg-primary/10" },
-        { label: "All guides A–Z", desc: "Browse the full archive", icon: BookOpen, href: "/blog/archive", action: () => navigate("/blog/archive"), color: "text-primary bg-primary/10" },
-        { label: "Pain & flares", desc: "Flare plans and pain relief", icon: BookOpen, href: "/blog/category/pain-flares", action: () => navigate("/blog/category/pain-flares"), color: "text-primary bg-primary/10" },
-        { label: "Exercise & movement", desc: "Physio routines and walking", icon: BookOpen, href: "/blog/category/exercise", action: () => navigate("/blog/category/exercise"), color: "text-primary bg-primary/10" },
-        { label: "Conditions", desc: "OA, RA, PsA, gout and more", icon: BookOpen, href: "/blog/category/conditions", action: () => navigate("/blog/category/conditions"), color: "text-primary bg-primary/10" },
-        { label: "Diet & daily living", desc: "Food, aids and home", icon: BookOpen, href: "/blog/category/diet-lifestyle", action: () => navigate("/blog/category/diet-lifestyle"), color: "text-primary bg-primary/10" },
-        { label: "Benefits, PIP & work", desc: "Claims and your rights", icon: BookOpen, href: "/blog/category/benefits-work", action: () => navigate("/blog/category/benefits-work"), color: "text-primary bg-primary/10" },
-        { label: "Symptom & flare tracker", desc: "Free printable PDF", icon: BookOpen, href: "/resources/symptom-flare-tracker", action: () => navigate("/resources/symptom-flare-tracker"), color: "text-primary bg-primary/10" },
-      ],
-    },
-    {
       label: "About Arthritis",
       href: "/conditions/arthritis",
       action: () => navigate("/conditions/arthritis"),
@@ -168,6 +153,13 @@ const HeaderContent = () => {
         { label: "Events & Webinars", desc: "Free monthly online events", icon: Globe, href: "/events", action: () => navigate("/events"), color: "text-primary bg-primary/10" },
         { label: "Patient Stories", desc: "Lived experience from real people", icon: Heart, href: "/stories", action: () => navigate("/stories"), color: "text-primary bg-primary/10" },
         { label: "Guides Hub", desc: "PIP, exercise, diet & pain relief", icon: BookOpen, href: "/guides", action: () => navigate("/guides"), color: "text-primary bg-primary/10" },
+        { label: "All guides A–Z", desc: "Browse the full archive", icon: BookOpen, href: "/blog/archive", action: () => navigate("/blog/archive"), color: "text-primary bg-primary/10" },
+        { label: "Pain & flares", desc: "Flare plans and pain relief", icon: BookOpen, href: "/blog/category/pain-flares", action: () => navigate("/blog/category/pain-flares"), color: "text-primary bg-primary/10" },
+        { label: "Exercise & movement", desc: "Physio routines and walking", icon: BookOpen, href: "/blog/category/exercise", action: () => navigate("/blog/category/exercise"), color: "text-primary bg-primary/10" },
+        { label: "Conditions", desc: "OA, RA, PsA, gout and more", icon: BookOpen, href: "/blog/category/conditions", action: () => navigate("/blog/category/conditions"), color: "text-primary bg-primary/10" },
+        { label: "Diet & daily living", desc: "Food, aids and home", icon: BookOpen, href: "/blog/category/diet-lifestyle", action: () => navigate("/blog/category/diet-lifestyle"), color: "text-primary bg-primary/10" },
+        { label: "Benefits, PIP & work", desc: "Claims and your rights", icon: BookOpen, href: "/blog/category/benefits-work", action: () => navigate("/blog/category/benefits-work"), color: "text-primary bg-primary/10" },
+        { label: "Symptom & flare tracker", desc: "Free printable PDF", icon: BookOpen, href: "/resources/symptom-flare-tracker", action: () => navigate("/resources/symptom-flare-tracker"), color: "text-primary bg-primary/10" },
         { label: "Resource Centre", desc: "Guides, tools, PIP, exercise & chat", icon: BookOpen, href: "/resource-centre", action: () => navigate("/resource-centre"), color: "text-primary bg-primary/10" },
         { label: "Monthly Magazine", desc: "Free NGO magazine to download", icon: BookMarked, href: "/magazine", action: () => navigate("/magazine"), color: "text-primary bg-primary/10" },
         { label: "Healthcare Professionals", desc: "Clinic pack & shareable patient pages", icon: Stethoscope, href: "/healthcare-professionals", action: () => navigate("/healthcare-professionals"), color: "text-primary bg-primary/10" },
@@ -207,8 +199,8 @@ const HeaderContent = () => {
   ];
 
   /* Exactly one top-level nav item shows active at a time. Dropdowns share
-     destinations (e.g. "Guides Hub" lives under both Guides and Community &
-     Support), so per-item matching highlighted several items on most pages.
+     destinations (e.g. "Ways to Help" is both Get Involved's destination
+     and one of its sub-links), so per-item matching highlighted several items on most pages.
      Score every item and let the single best match win: an exact route match
      beats a prefix match, a longer href beats a shorter one, and ties go to
      the earliest item in nav order. Everything else stays neutral. Dropdown
@@ -610,7 +602,6 @@ const HeaderContent = () => {
                 >
                   Ways to Help
                 </Link>
-                <Link to="/about" className="ms-2 inline-flex min-h-11 shrink-0 items-center whitespace-nowrap text-[12px] font-semibold hover:underline">About Us</Link>
               </nav>
 
             </div>
@@ -744,3 +735,4 @@ export default function Header() {
   const insideSiteLayout = useContext(SiteHeaderContext);
   return insideSiteLayout ? null : <HeaderContent />;
 }
+
