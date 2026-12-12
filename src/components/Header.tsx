@@ -139,7 +139,7 @@ const HeaderContent = () => {
       ],
     },
     {
-      label: "Living Well",
+      label: "Managing Arthritis",
       href: "/living-with-arthritis",
       action: () => navigate("/living-with-arthritis"),
       subs: [
@@ -190,7 +190,6 @@ const HeaderContent = () => {
         { label: "Ways to Help", desc: "All the ways you can support us", icon: Heart, href: "/ways-to-help", action: () => navigate("/ways-to-help"), color: "text-primary bg-primary/10" },
       ],
     },
-    { label: "Shop", href: SHOP_URL },
     {
       label: "Research",
       href: "/research",
@@ -204,6 +203,7 @@ const HeaderContent = () => {
       ],
     },
     { label: "Resources", href: "#resources", action: () => setResourceDrawerOpen(true) },
+    { label: "Shop", href: SHOP_URL },
   ];
 
   /* Exactly one top-level nav item shows active at a time. Dropdowns share
@@ -439,7 +439,7 @@ const HeaderContent = () => {
             <div className="hidden xl:flex justify-between items-center h-[46px]">
 
               {/* Desktop nav */}
-              <nav className="hidden xl:flex items-center gap-0.5 mx-auto" aria-label="Main navigation">
+              <nav className="hidden xl:flex items-center gap-0.5 mx-auto tracking-normal" aria-label="Main navigation">
                 {navLinks.map((link) => {
                   const active = link.label === activeNavLabel;
                   const open = activeDropdown === link.label;
@@ -468,7 +468,7 @@ const HeaderContent = () => {
                     "aria-expanded": link.subs ? open : undefined,
                     "aria-haspopup": link.subs ? ("true" as const) : undefined,
                     "aria-current": active ? ("page" as const) : undefined,
-                    className: `relative px-2 xl:px-3.5 py-1.5 text-[13px] font-semibold rounded-lg transition-all duration-200 cursor-pointer flex items-center gap-1 ${
+                    className: `relative shrink-0 whitespace-nowrap px-1.5 2xl:px-3 py-1.5 text-[12px] 2xl:text-[13px] font-semibold rounded-lg transition-all duration-200 cursor-pointer flex items-center gap-1 ${
                       open
                         ? "text-primary bg-primary/5"
                         : active
@@ -593,14 +593,24 @@ const HeaderContent = () => {
                   );
                 })}
 
-                <Link to="/about" className="ms-3 inline-flex min-h-11 items-center text-[12px] font-semibold hover:underline">About Us</Link>
+                <a
+                  href={GOFUNDME_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-destructive px-3 2xl:px-4 text-[12px] font-bold text-destructive-foreground hover:bg-destructive/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                >
+                  <Heart className="h-3.5 w-3.5" aria-hidden="true" />
+                  Donate Now
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
                 {/* Ways to Help */}
                 <Link
                   to="/ways-to-help"
-                  className="ms-3 inline-flex items-center gap-1 text-[12px] font-semibold text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
+                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap text-[12px] font-semibold text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
                 >
                   Ways to Help
                 </Link>
+                <Link to="/about" className="ms-2 inline-flex min-h-11 shrink-0 items-center whitespace-nowrap text-[12px] font-semibold hover:underline">About Us</Link>
               </nav>
 
             </div>
