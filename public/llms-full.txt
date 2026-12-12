@@ -3265,24 +3265,16 @@ Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-w
 
 ## Best Exercises for Arthritis: Safe Movements for Painful Joints
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercises-uk-clinical
-Last updated: 2026-11-29
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Best Exercises for Arthritis: Safe Movements for Painful Joints
-A: The best exercises for arthritis are activities that can be adapted to your ability, such as walking, swimming, cycling, gentle mobility work and muscle strengthening. Start gently, move within a comfortable range and build up gradually. Stop if pain becomes sharp, severe or unusual, and ask a physiotherapist for advice if you are unsure.
-> [!NOTE]
-> Walking, swimming, cycling, mobility work and strengthening are common options that can be adapted to your ability.
-> [!NOTE]
-> Start gently and build up; stop if pain is sharp, severe or unusual.
-> [!NOTE]
-> NICE recommends therapeutic exercise, including muscle strengthening, for osteoarthritis.
-> [!NOTE]
-> A physiotherapist can help if you are unsure where to start.
+A: The best exercises for arthritis are usually activities that can be adapted to your ability, such as walking, swimming, cycling, gentle mobility work and muscle strengthening. Start gently, move within a comfortable range and build up gradually. Stop if pain becomes sharp, severe or unusual, and ask a physiotherapist for advice if you are unsure.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
-Reference: NHS arthritis Pilates video — https://www.nhs.uk/live-well/exercise/pilates-and-yoga/arthritis-pilates-exercise-video/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NHS arthritis Pilates — https://www.nhs.uk/live-well/exercise/pilates-and-yoga/arthritis-pilates-exercise-video/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
@@ -3619,23 +3611,15 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Arthritis Pain Management: What Actually Helps Day to Day?
 URL: https://livingwitharthritis.org.uk/blog/arthritis-pain-management-day-by-day
-Last updated: 2026-11-29
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Arthritis Pain Management: What Actually Helps Day to Day?
-A: Arthritis pain management is rarely about finding one thing that makes pain disappear. Day to day, a combination of pacing, appropriate rest, gentle movement, heat or cold, practical adaptations and professional support can make symptoms more manageable. The right balance changes from person to person, and from one day to the next.
-> [!NOTE]
-> Day-to-day arthritis pain care is usually a mix of pacing, movement, rest and practical help, not one single fix.
-> [!NOTE]
-> NICE recommends therapeutic exercise and other core treatments for osteoarthritis.
-> [!NOTE]
-> Heat, cold, sleep and activity pacing can help some people, but the mix varies from day to day.
-> [!NOTE]
-> See a GP or NHS 111 if pain is sudden, severe, or comes with a hot, swollen joint.
+A: Arthritis pain management is rarely about finding one thing that makes pain disappear. Day to day, a combination of pacing, appropriate rest, gentle movement, heat or cold, practical adaptations and professional support may make symptoms more manageable.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: Osteoarthritis: living with — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
@@ -4031,6 +4015,21 @@ Last clinically reviewed: 2026-10-23
 Q: Berries and Antioxidants: Food Medicine for Inflammation
 A: Evidence in this guide frames arthritis pain as multifactorial, with inflammatory and degenerative patterns needing different management. It highlights structured movement, Mediterranean-style anti-inflammatory eating, weight management, heat or cold, and sleep habits as helpful. Start small and track simple weekly outcomes. If you have joint pain and the skin around the joint is swollen and hot, ask for an urgent GP appointment or get help from NHS 111. Seek GP or physiotherapy advice for the other symptoms listed below.
 
+## Best Anti-Inflammatory Foods for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/best-anti-inflammatory-foods-for-arthritis
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Best Anti-Inflammatory Foods for Arthritis
+A: The best anti-inflammatory foods for arthritis are generally foods that fit within a healthy Mediterranean-style eating pattern, such as vegetables, fruit, beans, lentils, wholegrains, nuts, seeds, oily fish and unsaturated fats such as olive or rapeseed oil. No individual food can treat or cure arthritis, so diet should complement, not replace, medical care.
+Reference: NHS healthy balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS fish and shellfish guidance — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NHS fats and nutrition — https://www.nhs.uk/live-well/eat-well/food-types/different-fats-nutrition/
+Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng226
+
 ## What Are the Best Arthritis Information Resources Online? A UK Guide to Where to Look First
 URL: https://livingwitharthritis.org.uk/blog/best-arthritis-information-resources-online
 Last updated: 2026-12-05
@@ -4124,6 +4123,27 @@ Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/
 Reference: NHS fish and shellfish guidance — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: NHS fats and nutrition — https://www.nhs.uk/live-well/eat-well/food-types/different-fats-nutrition/
 Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226
+
+## Best Low-Impact Exercises for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/best-low-impact-exercises-for-arthritis
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Best Low-Impact Exercises for Arthritis
+A: Low-impact exercises for arthritis can include walking, swimming, water-based exercise, cycling, gentle strengthening, mobility exercises and adapted tai chi or yoga. The best choice depends on your joints, fitness and health. Start gently, stay within a comfortable range and increase activity gradually rather than pushing through severe pain.
+> [!NOTE]
+> Walking is one of the simplest low-impact exercises for arthritis.
+> [!NOTE]
+> Swimming and water exercise can reduce weight-bearing while you move.
+> [!NOTE]
+> Cycling offers controlled, repetitive lower-impact movement.
+> [!NOTE]
+> Strengthening is an important part of staying active.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS exercise — https://www.nhs.uk/live-well/exercise/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Best Low-Impact Exercises for Arthritis in the UK
 URL: https://livingwitharthritis.org.uk/blog/best-low-impact-exercises
@@ -4572,6 +4592,28 @@ Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+
+## Can Physiotherapy Help Arthritis? A Patient Guide
+URL: https://livingwitharthritis.org.uk/blog/can-physiotherapy-help-arthritis
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Can Physiotherapy Help Arthritis? A Patient Guide
+A: Physiotherapy can help some people with arthritis improve movement, muscle strength, fitness and confidence with everyday activity. A physiotherapist can assess how arthritis affects you and help develop an activity or exercise approach suited to your symptoms and abilities. Physiotherapy does not cure arthritis or reverse joint changes, and the right programme depends on your condition and individual needs.
+> [!NOTE]
+> Physiotherapy can be a useful part of arthritis care.
+> [!NOTE]
+> It may support movement, muscle strength, fitness and everyday function.
+> [!NOTE]
+> It does not cure arthritis or reverse joint changes.
+> [!NOTE]
+> Treatment should be tailored to the individual.
+Reference: NHS physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Can You Claim PIP for Osteoarthritis? Who Qualifies
 URL: https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis
@@ -5544,6 +5586,20 @@ Q: Early Signs of Gout in the Big Toe UK
 A: Early gout in the big toe: intense pain developing over 6-12 hours, joint becomes exquisitely tender (even sheet weight intolerable), swells, turns red and hot. See GP urgently — prescription NSAIDs or colchicine reduce severity. Apply ice, rest, elevate, drink plenty of water.
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
+
+## Early Signs of Arthritis: When Joint Pain Should Not Be Ignored
+URL: https://livingwitharthritis.org.uk/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Early Signs of Arthritis: When Joint Pain Should Not Be Ignored
+A: Early signs of arthritis can include persistent joint pain, stiffness, swelling, tenderness and difficulty moving a joint. These symptoms do not automatically mean arthritis. Joint pain that persists, worsens, keeps returning or interferes with normal activities should be checked. A suddenly hot, swollen or severely painful joint, especially if you feel unwell, may need urgent medical assessment.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: NICE rheumatoid arthritis guidance — https://www.nice.org.uk/guidance/ng100
 
 ## Easy Meals for Arthritis When Your Hands Hurt
 URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
@@ -6886,17 +6942,25 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips
 URL: https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk
-Last updated: 2026-11-16
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips
 A: Arthritis in the hips can cause pain, stiffness and reduced movement, often affecting walking, stairs, getting out of a chair and putting on shoes or socks. Management may include therapeutic exercise, physiotherapy, pacing, weight management where appropriate, pain management and medical treatment. Gentle strengthening and regular comfortable movement can support mobility when adapted to the individual.
+> [!NOTE]
+> Arthritis in the hips can cause pain, stiffness and reduced mobility.
+> [!NOTE]
+> Hip arthritis pain may be felt in the groin, thigh, buttock or sometimes around the knee.
+> [!NOTE]
+> Not every painful hip is caused by arthritis.
+> [!NOTE]
+> Appropriate therapeutic exercise is an important part of osteoarthritis management.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS hip pain — https://www.nhs.uk/symptoms/hip-pain/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NHS hip pain in adults — https://www.nhs.uk/symptoms/hip-pain/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Hip Mobility Exercises for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/hip-mobility-exercises-for-arthritis
@@ -7959,17 +8023,25 @@ Reference: NHS: Side effects of allopurinol — https://www.nhs.uk/medicines/all
 
 ## Arthritis in the Hands: Symptoms, Exercises and Daily Tips
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis
-Last updated: 2026-11-16
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Arthritis in the Hands: Symptoms, Exercises and Daily Tips
 A: Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical adaptations may make everyday tasks easier. Persistent, worsening or unusual symptoms should be assessed by an appropriate healthcare professional.
+> [!NOTE]
+> Arthritis in the hands can cause pain, stiffness, swelling and reduced movement.
+> [!NOTE]
+> Osteoarthritis often affects finger joints and the base of the thumb.
+> [!NOTE]
+> Rheumatoid arthritis commonly affects small joints in the hands and often, but not always, affects both sides.
+> [!NOTE]
+> Gentle hand exercises can support movement and function.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
 Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: University Hospitals Sussex hand osteoarthritis exercises — https://www.uhsussex.nhs.uk/resources/range-of-movement-exercises-if-you-have-osteoarthritis-of-the-hand/
+Reference: University Hospitals Sussex hand osteoarthritis exercises: — https://www.uhsussex.nhs.uk/resources/range-of-movement-exercises-if-you-have-osteoarthritis-of-the-hand/
 
 ## Inflammation and Arthritis
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-inflammation-and-arthritis
@@ -8020,18 +8092,26 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 
 ## Arthritis in the Knees: Symptoms, Treatment and Self-Care
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis
-Last updated: 2026-11-16
+Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
 Q: Arthritis in the Knees: Symptoms, Treatment and Self-Care
-A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can support day-to-day function.
+A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can also support day-to-day function.
+> [!NOTE]
+> Arthritis in the knees can cause pain, stiffness, swelling and reduced mobility.
+> [!NOTE]
+> Osteoarthritis is a common cause, but other forms of arthritis can affect the knees.
+> [!NOTE]
+> Persistent symptoms should be assessed rather than self-diagnosed.
+> [!NOTE]
+> Appropriate exercise is an important part of knee osteoarthritis management.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
 
 ## Long-Term Outlook for Rheumatoid Arthritis
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-long-term-outlook-for-rheumatoid-arthritis
