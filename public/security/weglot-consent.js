@@ -1,7 +1,7 @@
 (function () {
   // Weglot translation switcher. Loads only after preferences consent, because it
   // sends page content to Weglot and stores the chosen language in the browser.
-  var KEY = 'wg_292d072b0dbd669209c149d73f1b9f503'; // public client-side key
+  var KEY = 'wg_6ef1b781625dc5d16a9c607cb9a4fbb13'; // public client-side key
   var started = false;
 
   function hasConsent() {

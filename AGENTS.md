@@ -74,6 +74,9 @@ in this section remain unchanged.
 
 ## Technical SEO
 
+- Keep Weglot initialization in `public/security/weglot-consent.js` so
+  preferences consent and single initialization remain enforced.
+
 - Share/canonical URL and JSON-LD sanitation rules live in technicalSeo.mjs;
   static and React metadata must use the same rules to prevent drift.
 - Static route heads are finalised after generation, including reused
