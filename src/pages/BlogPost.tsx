@@ -615,7 +615,7 @@ const BlogPost = () => {
           </aside>
           <div className="md:hidden no-print print:hidden space-y-3 mb-6">
             {slug && <ArticleBookmarkButton slug={slug} title={article.title} prominent />}
-            <ArticleVoiceover slug={article.slug} text={htmlContent} className="max-w-[640px]" />
+            <ArticleVoiceover id="listen-mobile" slug={article.slug} text={htmlContent} className="max-w-[640px]" />
             {slug && <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header-mobile" variant="compact" />}
           </div>
           {keyTakeaways.length >= 3 && (

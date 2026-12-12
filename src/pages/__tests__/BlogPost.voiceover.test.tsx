@@ -123,9 +123,12 @@ describe("BlogPost ArticleVoiceover", () => {
     });
     renderBlogPost("test-article");
     const player = document.getElementById("listen");
+    const mobilePlayer = document.getElementById("listen-mobile");
     expect(player).toBeTruthy();
+    expect(mobilePlayer).toBeTruthy();
     expect(player).toHaveAttribute("aria-label", "Listen to this article");
-    expect(screen.getByText(/Listen to this article/i)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /play article audio|pause article audio/i })).toBeInTheDocument();
+    expect(mobilePlayer).toHaveAttribute("aria-label", "Listen to this article");
+    expect(screen.getAllByText(/Listen to this article/i)).toHaveLength(2);
+    expect(screen.getAllByRole("button", { name: /play article audio|pause article audio/i })).toHaveLength(2);
   });
 });
