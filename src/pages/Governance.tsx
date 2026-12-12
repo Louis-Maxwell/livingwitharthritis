@@ -44,19 +44,7 @@ const Governance = () => {
           name: "Governance & Constitution",
           url: `${CHARITY.siteUrl}/governance`,
           isPartOf: { "@id": `${CHARITY.siteUrl}/#website` },
-          about: {
-            "@id": `${CHARITY.siteUrl}/#organization`,
-            "@type": "NGO",
-            name: CHARITY.legalName,
-            
-            identifier: {
-              "@type": "PropertyValue",
-              propertyID: "GB-CHC",
-              value: CHARITY.number,
-              url: CHARITY.registerUrl,
-            },
-            areaServed: { "@type": "Country", name: "United Kingdom" },
-          }
+          about: { "@id": `${CHARITY.siteUrl}/#organization` }
         })}</script>
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={`Governance & Constitution | ${CHARITY.shortName} Charity`} />

@@ -152,6 +152,7 @@ export default function ArthritisMentalHealth() {
   }, [pillar.metaDescription, pillar.route, pillar.title]);
 
   return (
+    <main id="main-content" tabIndex={-1}>
     <article className="max-w-4xl mx-auto py-12 px-4">
       <SeoHead
         title="Arthritis & Mental Health Guide"
@@ -233,5 +234,6 @@ export default function ArthritisMentalHealth() {
         </Link>
       </aside>
     </article>
+    </main>
   );
 }

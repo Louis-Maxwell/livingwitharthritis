@@ -189,27 +189,8 @@ const AboutUs = () => {
           "inLanguage": "en-GB",
           "image": ABOUT_LOGO_OBJECT,
           "primaryImageOfPage": ABOUT_LOGO_OBJECT,
-          "mainEntity": {
-            "@id": `${CHARITY.siteUrl}/#organization`,
-            "@type": "NGO",
-            "name": CHARITY.legalName,
-            "foundingDate": String(CHARITY.foundedYear),
-            "url": CHARITY.siteUrl,
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "GB-CHC",
-              "value": CHARITY.number,
-              "url": CHARITY.registerUrl,
-            },
-            "areaServed": { "@type": "Country", "name": "United Kingdom" },
-            "founder": { "@type": "Person", "name": "David Williams" },
-            "employee": {
-              "@type": "Person",
-              "@id": `${CHARITY.siteUrl}/authors/maxwell#person`,
-              "name": "Louis Maxwell",
-              "jobTitle": "Operations Director",
-            },
-            "hasOfferCatalog": {
+          "mainEntity": { "@id": `${CHARITY.siteUrl}/#organization` },
+          "hasOfferCatalog": {
               "@type": "OfferCatalog",
               "name": "Free arthritis resources",
               "itemListElement": FREE_OFFER.map((item) => ({
@@ -218,8 +199,7 @@ const AboutUs = () => {
                 "priceCurrency": "GBP",
                 "itemOffered": { "@type": "CreativeWork", "name": item.label, "url": `${CHARITY.siteUrl}${item.href}` },
               })),
-            },
-          }
+          },
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -233,6 +213,7 @@ const AboutUs = () => {
 
       <div className="min-h-dvh bg-background">
         <Header />
+        <main id="main-content" tabIndex={-1}>
         <PageHero
           gradient="from-primary/8 via-background to-primary/5"
           pattern="dots"
@@ -803,6 +784,7 @@ const AboutUs = () => {
         <InternalLinks />
 
         <NextReadStrip currentPath="/about" />
+        </main>
         <Footer />
       </div>
     </>

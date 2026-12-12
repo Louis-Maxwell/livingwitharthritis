@@ -6990,13 +6990,15 @@
       "foundingDate": "2026-06-15",
       "founder": {
         "@type": "Person",
-        "name": "David Williams"
+        "@id": "https://livingwitharthritis.org.uk/about#david-williams",
+        "name": "David Williams",
+        "url": "https://livingwitharthritis.org.uk/about"
       },
       "employee": {
         "@type": "Person",
         "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
         "name": "Louis Maxwell",
-        "jobTitle": "Operations Director"
+        "jobTitle": ["Operations Director", "Band 8 Advanced Physiotherapy Practitioner"]
       },
       "description": "Living With Arthritis is a registered charity in England and Wales no. 1218461, not part of any other arthritis organisation, publishing free educational guidance about arthritis, exercise, diet, benefits and self-management for people across the United Kingdom.",
       "email": "info@livingwitharthritis.org.uk",
@@ -8899,7 +8901,7 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/home-exercises-for-arthritis": {
-    "title": "Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis",
+    "title": "Home Exercises for Arthritis You Can Do in a Chair",
     "description": "Simple strength and flexibility exercises you can do at home with arthritis, based on NHS and NICE guidance. Plain steps, and when to speak to your GP.",
     "question": "Home exercises for arthritis",
     "answer": "Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.",
@@ -9065,7 +9067,7 @@
     ]
   },
   "/guides/self-management-arthritis": {
-    "title": "Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis",
+    "title": "Self-Management for Arthritis in Day-to-Day Life",
     "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",
     "question": "Self-management for arthritis: what helps day to day",
     "answer": "Self-management means the things you do yourself, alongside your treatment, to live well with arthritis. The NHS advises keeping active, keeping to a healthy weight, pacing activities and using pain relief sensibly. The mix differs by type: exercise and weight matter most in osteoarthritis, while prescribed medicines control inflammation in rheumatoid arthritis.",
@@ -9221,7 +9223,7 @@
     ]
   },
   "/guides/hand-exercises-arthritis": {
-    "title": "Hand Exercises for Arthritis: Gentle Hand and Finger Exercises | Living With Arthritis",
+    "title": "Gentle Hand and Finger Exercises for Arthritis",
     "description": "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
     "question": "Hand exercises for arthritis",
     "answer": "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",

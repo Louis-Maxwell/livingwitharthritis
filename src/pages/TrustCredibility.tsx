@@ -44,19 +44,11 @@ const TrustCredibility = () => {
   useEffect(() => injectJsonLd("ld-charity-trust", buildCharitySchema()), []);
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NGO",
-    "@id": `${CHARITY.siteUrl}/#organization`,
-    name: CHARITY.legalName,
-    url: CHARITY.siteUrl,
-    identifier: {
-      "@type": "PropertyValue",
-      propertyID: "GB-CHC",
-      value: CHARITY.number,
-      url: CHARITY.registerUrl,
-    },
-    description: "UK registered charity publishing free educational arthritis guidance and practical self-management resources.",
-    areaServed: { "@type": "Country", name: "United Kingdom" },
-    knowsAbout: ["Arthritis", "Physiotherapy", "Anti-inflammatory diet", "Osteoarthritis", "Rheumatoid arthritis"],
+    "@type": "WebPage",
+    name: "Trust and credibility",
+    url: `${CHARITY.siteUrl}/trust`,
+    isPartOf: { "@id": `${CHARITY.siteUrl}/#website` },
+    about: { "@id": `${CHARITY.siteUrl}/#organization` },
   };
 
   return (

@@ -123,6 +123,7 @@ export default function ArthritisFlareUps() {
 </Helmet>
 
       <Header />
+      <main id="main-content" tabIndex={-1}>
       <PageBreadcrumb segments={[{ label: "Arthritis Flare-Ups" }]} />
 
       {/* ─── Hero ─── */}
@@ -374,6 +375,7 @@ export default function ArthritisFlareUps() {
 
       <InternalLinks />
       <NextReadStrip currentPath="/arthritis-flare-ups" />
+      </main>
       <Footer />
     </>
   );

@@ -37,7 +37,9 @@ export const ORGANIZATION_PAYLOAD = {
     ORGANIZATION_DESCRIPTION,
   founder: {
     "@type": "Person",
+    "@id": `${BASE}/about#david-williams`,
     name: "David Williams",
+    url: `${BASE}/about`,
   },
   description:
     ORGANIZATION_DESCRIPTION,

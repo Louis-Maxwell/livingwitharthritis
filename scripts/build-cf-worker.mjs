@@ -42,6 +42,32 @@ for (const line of readFileSync("public/_redirects", "utf8").split("\n")) {
   exact[norm(from)] = to;
 }
 
+
+function headerBlocks(text) {
+  const blocks = [];
+  let current = null;
+  for (const line of text.split("\n")) {
+    if (!line.trim() || line.trim().startsWith("#")) continue;
+    if (!/^\s/.test(line)) {
+      current = { pattern: line.trim(), headers: {} };
+      blocks.push(current);
+    } else if (current) {
+      const idx = line.indexOf(":");
+      if (idx < 0) continue;
+      current.headers[line.slice(0, idx).trim()] = line.slice(idx + 1).trim();
+    }
+  }
+  return blocks;
+}
+const headerFile = headerBlocks(readFileSync("public/_headers", "utf8"));
+const siteHeaders = headerFile.find((b) => b.pattern === "/*")?.headers;
+if (!siteHeaders?.["Content-Security-Policy"] || !siteHeaders["X-Frame-Options"]) {
+  throw new Error("public/_headers is missing the /* security header block");
+}
+if (/script-src[^;]*unsafe-inline/.test(siteHeaders["Content-Security-Policy"])) {
+  throw new Error("refusing to copy a script-src that allows unsafe-inline");
+}
+
 // App screens that are not prerendered. Content prefixes are NOT listed here:
 // an unknown /blog, /faq, /es/... or /blog/category slug must be able to 404.
 const spaPrefixes = ["/admin/", "/auth/", "/dashboard/", "/checkout/", "/callback/", "/debug/", "/donation-result/", "/account/"];
@@ -54,6 +80,7 @@ const VALID = new Set(${JSON.stringify([...valid].sort())});
 const REDIRECTS = ${JSON.stringify(exact)};
 const SPLAT_PREFIXES = ${JSON.stringify(splat)};
 const SPA_PREFIXES = ${JSON.stringify(spaPrefixes)};
+const SITE_HEADERS = ${JSON.stringify(siteHeaders)};
 const NOT_FOUND_HTML = ${JSON.stringify(`<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -74,6 +101,30 @@ const NOT_FOUND_HTML = ${JSON.stringify(`<!DOCTYPE html>
 
 const norm = (p) => (p.length > 1 ? p.replace(/\\/+$/, "") : p).toLowerCase();
 
+
+function applyEdgeHeaders(headers, path) {
+  for (const [key, value] of Object.entries(SITE_HEADERS)) {
+    if (key === "Cache-Control" || key === "CDN-Cache-Control" || key === "Cloudflare-CDN-Cache-Control") continue;
+    headers.set(key, value);
+  }
+  const last = path.split("/").pop() || "";
+  const feed = path === "/robots.txt" || path === "/ai.txt" || /^\\/llms.*\\.txt$/.test(path) || /^\\/sitemap.*\\.xml$/.test(path);
+  if (feed) {
+    headers.set("Cache-Control", "public, max-age=86400");
+    if (path.endsWith(".txt")) headers.set("Content-Type", "text/plain; charset=utf-8");
+  } else if (!last.includes(".")) {
+    headers.set("Cache-Control", SITE_HEADERS["Cache-Control"]);
+    headers.set("CDN-Cache-Control", SITE_HEADERS["CDN-Cache-Control"]);
+    headers.set("Cloudflare-CDN-Cache-Control", SITE_HEADERS["Cloudflare-CDN-Cache-Control"]);
+  }
+}
+
+function withEdge(response, path) {
+  const next = new Response(response.body, response);
+  applyEdgeHeaders(next.headers, path);
+  return next;
+}
+
 function known(path) {
   if (VALID.has(path) || SPA_PREFIXES.some((p) => path === p.slice(0, -1) || path.startsWith(p))) return true;
   return false;
@@ -87,19 +138,27 @@ export default {
     const path = norm(raw);
     const last = path.split("/").pop();
     if (!isRead || (last.includes(".") && path !== "/index.html") || path.startsWith("/assets/") || path.startsWith("/.well-known/")) {
-      return fetch(request);
+      return withEdge(await fetch(request), path);
     }
     if (path === "/index.html") {
-      if (MODE === "enforce") return new Response(null, { status: 301, headers: { Location: "/" + url.search } });
+      if (MODE === "enforce") {
+        const headers = new Headers({ Location: "/" + url.search });
+        applyEdgeHeaders(headers, path);
+        return new Response(null, { status: 301, headers });
+      }
       const r = await fetch(request);
-      const h = new Response(r.body, r);
+      const h = withEdge(r, path);
       h.headers.set("x-lwa-edge", "would-301 /");
       return h;
     }
     if (raw !== raw.toLowerCase() && known(path)) {
-      if (MODE === "enforce") return new Response(null, { status: 301, headers: { Location: path + url.search } });
+      if (MODE === "enforce") {
+        const headers = new Headers({ Location: path + url.search });
+        applyEdgeHeaders(headers, path);
+        return new Response(null, { status: 301, headers });
+      }
       const r = await fetch(request);
-      const h = new Response(r.body, r);
+      const h = withEdge(r, path);
       h.headers.set("x-lwa-edge", "would-301 " + path);
       return h;
     }
@@ -114,24 +173,28 @@ export default {
       const targetKnown = target.startsWith("http") || known(targetPath) || REDIRECTS[targetPath];
       if (targetKnown) {
         if (MODE === "enforce") {
-          return new Response(null, { status: 301, headers: { Location: target + url.search } });
+          const headers = new Headers({ Location: target + url.search });
+          applyEdgeHeaders(headers, path);
+          return new Response(null, { status: 301, headers });
         }
         const r = await fetch(request);
-        const h = new Response(r.body, r);
+        const h = withEdge(r, path);
         h.headers.set("x-lwa-edge", "would-301 " + target);
         return h;
       }
     }
-    if (known(path)) return fetch(request);
+    if (known(path)) return withEdge(await fetch(request), path);
     if (MODE === "enforce") {
+      const headers = new Headers({ "content-type": "text/html; charset=utf-8", "x-lwa-edge": "404" });
+      applyEdgeHeaders(headers, path);
       return new Response(request.method === "HEAD" ? null : NOT_FOUND_HTML, {
         status: 404,
         statusText: "Not Found",
-        headers: { "content-type": "text/html; charset=utf-8", "x-lwa-edge": "404" },
+        headers,
       });
     }
     const r = await fetch(request);
-    const h = new Response(r.body, r);
+    const h = withEdge(r, path);
     h.headers.set("x-lwa-edge", "would-404");
     return h;
   },

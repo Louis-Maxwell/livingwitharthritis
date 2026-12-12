@@ -70,7 +70,7 @@ export const NHS_GOUT_PAGE = { name: "NHS: Gout", url: "https://www.nhs.uk/condi
 
 export const SELF_MANAGEMENT_PAGE: AnswerGuideCopy = {
   path: "/guides/self-management-arthritis",
-  title: "Self-Management for Arthritis: Techniques That Help Day to Day",
+  title: "Self-Management for Arthritis in Day-to-Day Life",
   h1: "Self-management for arthritis: what helps day to day",
   breadcrumb: "Self-management for arthritis",
   description: "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",
