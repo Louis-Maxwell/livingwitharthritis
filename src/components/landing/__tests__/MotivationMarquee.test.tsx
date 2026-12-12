@@ -19,10 +19,10 @@ describe("encouragement banner", () => {
     expect(track).toHaveAttribute("data-paused", "false");
   });
 
-  it("places the ribbon directly after the hero, before the job router", () => {
+  it("places the ribbon directly after the hero, before the trust strip", () => {
     const page = readFileSync("src/pages/Index.tsx", "utf8");
     expect(page).toMatch(/<OAHero \/>\s*<MotivationMarquee \/>/);
-    expect(page.indexOf("<MotivationMarquee />")).toBeLessThan(page.indexOf("<HomeJobRouter />"));
+    expect(page.indexOf("<MotivationMarquee />")).toBeLessThan(page.indexOf("<HomeTrustStrip />"));
   });
 
   it("uses large text, a dark solid background, and respects reduced motion", () => {

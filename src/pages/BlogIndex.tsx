@@ -35,6 +35,8 @@ import {
 import { TOPIC_CLUSTERS } from "@/data/topicClusters";
 import BlogCard from "@/components/blog/BlogCard";
 import BlogSoftCTAs from "@/components/blog/BlogSoftCTAs";
+import HomeJobRouter from "@/components/landing/HomeJobRouter";
+import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
 import { getBookmarks } from "@/lib/bookmarkedArticles";
 import { getLastRead, type LastReadArticle } from "@/lib/lastReadArticle";
 
@@ -108,6 +110,13 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
   const [activeAuthor, setActiveAuthor] = useState<string | null>(null);
   const [bookmarkSlugs, setBookmarkSlugs] = useState<string[]>([]);
   const [lastRead, setLastReadState] = useState<LastReadArticle | null>(null);
+
+  useEffect(() => {
+    if (initialCategory || window.location.hash !== "#find-help") return;
+    const section = document.getElementById("find-help");
+    section?.scrollIntoView({ behavior: "instant", block: "start" });
+    section?.querySelector<HTMLElement>("h2")?.focus({ preventScroll: true });
+  }, [initialCategory]);
 
   const { data: blogPosts = [], isLoading } = useBlogArticlesList();
   const { data: editorPicks = [] } = useFeaturedArticles(6);
@@ -870,6 +879,12 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
 
           <BlogSoftCTAs variant="banner" />
         </div>
+        {!initialCategory && (
+          <>
+            <HomeJobRouter />
+            <HomeTopicGuides />
+          </>
+        )}
         </main>
         <InternalLinks />
         <Footer />
