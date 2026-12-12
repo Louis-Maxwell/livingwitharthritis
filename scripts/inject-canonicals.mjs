@@ -186,6 +186,7 @@ export function mergeHeadLayers(...layers) {
 // visible FAQ set mirrored in ai-head-data.json) is never wiped.
 import { medicalEntityForRoute } from "../src/lib/routeSchema.ts";
 import { PAGE_AEO } from "../src/data/page-aeo.ts";
+import { OSTEOARTHRITIS_FAQS } from "../src/data/osteoarthritisFaqs.ts";
 import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules.ts";
 const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
 import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
@@ -594,7 +595,11 @@ function headDataForRaw(route, override) {
   return withBlogPeers(route, data);
 }
 function headDataFor(route, override) {
-  return withRouteOgImage(route, headDataForRaw(route, override));
+  const data = headDataForRaw(route, override);
+  const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
+    ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
+    : data;
+  return withRouteOgImage(route, withFaqs);
 }
 function headDataForInner(route, override) {
 
@@ -1169,6 +1174,32 @@ function writeRouteFiles() {
     description: 'Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
+  // Root is excluded from collectRoutes, so it never received the static
+  // WebPage/FAQPage blocks other routes get from buildJsonLd. Add them from
+  // the same head data (HOMEPAGE_FAQS via page-aeo) without duplicating the
+  // template's home breadcrumb or the sitewide Organization/WebSite nodes.
+  const rootHead = headDataFor("/");
+  if (rootHead?.faqs?.length && !rootHtml.includes(`${BASE}/#faq`)) {
+    const rootGraphs = [
+      {
+        "@context": "https://schema.org", "@type": "WebPage", "@id": `${BASE}/#webpage`,
+        url: `${BASE}/`, name: rootData.title, description: rootData.description,
+        inLanguage: "en-GB", isPartOf: { "@id": `${BASE}/#website` },
+        publisher: { "@id": `${BASE}/#organization` },
+      },
+      {
+        "@context": "https://schema.org", "@type": "FAQPage", "@id": `${BASE}/#faq`,
+        mainEntity: rootHead.faqs.map((f) => ({
+          "@type": "Question", name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ];
+    const rootScripts = rootGraphs
+      .map((g) => `  <script type="application/ld+json" data-static-route-schema>${JSON.stringify(g).replace(/</g, "\\u003c")}</script>`)
+      .join("\n");
+    rootHtml = rootHtml.replace(/<\/head>/i, `${rootScripts}\n</head>`);
+  }
   writeFileAtomicSync(SRC, rootHtml);
   const routes = collectRoutes();
   let written = 0;
