@@ -8,6 +8,8 @@
  */
 
 import { ORGANIZATION_DESCRIPTION, HOMEPAGE_FAQS } from "./reviewedPublicCopy.ts";
+import { OSTEOARTHRITIS_FAQS } from "./osteoarthritisFaqs.ts";
+
 
 export interface AeoPage {
   question: string;
@@ -34,6 +36,23 @@ const withDefaults = (p: Omit<AeoPage, "reviewer" | "updatedAt"> & Partial<Pick<
 
 export const PAGE_AEO: Record<string, AeoPage> = {
   // â”€â”€ Conditions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // Flagship: copy is verbatim from arthritisFlagshipApproved.json. No
+  // reviewer is claimed — the page states it awaits Louis Maxwell's final
+  // clinical review, so withDefaults' reviewer is explicitly cleared.
+  "/conditions/arthritis": withDefaults({
+    question: "What is arthritis? Types, symptoms and next steps",
+    answer: "Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.",
+    faqs: [
+      { q: "Is arthritis just a normal part of getting older?", a: "No. Risk varies by type and arthritis can affect younger adults and children. New or unexplained symptoms deserve assessment rather than being dismissed because of age." },
+      { q: "Can normal blood tests rule out rheumatoid arthritis?", a: "No. NICE says suspected persistent joint-lining inflammation can still require specialist referral despite normal or negative tests. A clinician considers the whole assessment." },
+      { q: "Does everyone need an X-ray?", a: "No. Osteoarthritis can often be diagnosed without imaging. Tests depend on the suspected cause and examination findings." },
+      { q: "Can arthritis symptoms come and go?", a: "Yes. Symptoms and flares vary by condition. Osteoarthritis does not inevitably worsen. A new hot or suddenly very painful joint still needs urgent assessment rather than being assumed to be a familiar flare." },
+      { q: "Can arthritis be cured?", a: "There is currently no cure for arthritis, but treatment can help manage symptoms and function. Some medicines for inflammatory arthritis also aim to reduce joint damage. Your care plan depends on the diagnosis." },
+      { q: "Can exercise replace medicines?", a: "No. Exercise can support symptoms and function, but does not replace disease-controlling treatment when needed. Discuss changes with your own team." },
+    ],
+    reviewer: undefined,
+    updatedAt: "2026-11-26",
+  }),
   "/conditions/osteoarthritis": withDefaults({
         synonyms: [
       { term: "Wear-and-tear arthritis", variants: "Common informal name for osteoarthritis." },
@@ -49,13 +68,7 @@ question: "What is osteoarthritis?",
       "Osteoarthritis can usually be diagnosed without an X-ray if you are 45 or over, have activity-related joint pain and morning stiffness of 30 minutes or less (NICE NG226).",
       "A suddenly hot, red, swollen joint with fever needs same-day help from NHS 111 or your GP."
     ],
-    faqs: [
-      { q: "Can osteoarthritis be cured?", a: "There is no cure that reverses osteoarthritis, but many people manage symptoms with exercise, pacing, weight advice where relevant and the right pain relief. Severe symptoms may lead to a discussion about joint surgery." },
-      { q: "What's the best exercise for osteoarthritis?", a: "NICE recommends therapeutic exercise including muscle strengthening and general fitness. Walking, swimming, cycling, seated strength and tai chi are common starting points — start small and build up." },
-      { q: "Do I need an X-ray for osteoarthritis?", a: "Often no. NICE says osteoarthritis can usually be diagnosed clinically; imaging is used when the diagnosis is unclear, red flags are present, or surgery is being planned." },
-      { q: "What pain relief does NICE recommend for osteoarthritis?", a: "NICE says medicines should be used alongside exercise, at the lowest effective dose for the shortest time. A topical NSAID is offered first for knee osteoarthritis and can be considered for other joints. Paracetamol and weak opioids are not routinely recommended, as there is no strong evidence that paracetamol helps. Ask a pharmacist or GP before starting any medicine." },
-      { q: "When should I see a GP?", a: "If joint pain is not improving after a few weeks, wakes you most nights, comes with swelling or morning stiffness over 30 minutes, or limits daily life. A suddenly hot, red, swollen joint with fever needs same-day help from NHS 111 or your GP." },
-    ],
+    faqs: OSTEOARTHRITIS_FAQS,
   }),
   "/conditions/rheumatoid-arthritis": withDefaults({
         synonyms: [
