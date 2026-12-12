@@ -1,6 +1,6 @@
-import { memo, type MouseEvent } from "react";
+import { memo } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowDown, HeartPulse } from "lucide-react";
+import { ArrowRight, HeartPulse } from "lucide-react";
 import { onCoverImgError } from "@/lib/coverFallback";
 import { trackStartHereCard } from "@/lib/ga-events";
 import { MEDICAL_DISCLAIMER_SHORT } from "@/lib/medicalDisclaimer";
@@ -10,23 +10,12 @@ import { MEDICAL_DISCLAIMER_SHORT } from "@/lib/medicalDisclaimer";
  *
  * - One H1 (brand line kept for branded search, audience line visually primary).
  * - Exactly one primary action (pain relief — the most urgent visitor job)
- *   and one secondary action (jump to the visitor-job router below).
+ *   and one secondary action (open the visitor-job router on the Blog index).
  * - No entrance animation on the copy or the LCP image: both paint on first
  *   frame instead of waiting for a fade-in or an IntersectionObserver.
  */
 
-const ROUTER_ID = "find-help";
-
-const scrollToRouter = (event: MouseEvent<HTMLAnchorElement>) => {
-  const target = document.getElementById(ROUTER_ID);
-  if (!target) return;
-  event.preventDefault();
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-  // Move focus for keyboard / screen-reader users without a second scroll.
-  const heading = target.querySelector<HTMLElement>("h2");
-  heading?.focus({ preventScroll: true });
-};
+const HELP_LINK = "/blog#find-help";
 
 // Hero photo, compressed locally to WebP at 400/800 square variants.
 // Imported so the production URLs are content-hashed under /assets/* (the
@@ -74,15 +63,12 @@ const OAHero = memo(() => (
               />
             </Link>
             <a
-              href={`#${ROUTER_ID}`}
-              onClick={(e) => {
-                trackStartHereCard("Hero: find help for my situation", `#${ROUTER_ID}`);
-                scrollToRouter(e);
-              }}
+              href={HELP_LINK}
+              onClick={() => trackStartHereCard("Hero: find help for my situation", HELP_LINK)}
               className="btn-map w-full sm:w-auto justify-center min-h-12 hero-help-secondary focus-visible:outline-white"
             >
               Find help for my situation
-              <ArrowDown className="w-4 h-4 ml-2" aria-hidden="true" />
+              <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
             </a>
           </div>
 
