@@ -33,7 +33,10 @@ export function classifyLink(a: Pick<HTMLAnchorElement, "getAttribute" | "textCo
       { name: "email_click", params: { method: "email" } },
     ];
   }
-  if (/gofundme\.com/i.test(lower)) {
+  let parsed: URL | null = null;
+  try { parsed = new URL(raw, origin); } catch { parsed = null; }
+  const host = parsed ? parsed.hostname.replace(/^www\./, "").toLowerCase() : "";
+  if (host === "gofundme.com" || host.endsWith(".gofundme.com")) {
     return [{ name: "donation_click", params: { method: "gofundme", source: "site_link" } }];
   }
   if (SHARE_RE.test(raw)) {
