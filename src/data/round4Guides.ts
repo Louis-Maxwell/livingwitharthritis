@@ -36,7 +36,7 @@ export const NHS_RA_LIVING_WITH = { name: "NHS: Living with rheumatoid arthritis
 
 export const HAND_EXERCISES_PAGE: AnswerGuideCopy = {
   path: "/guides/hand-exercises-arthritis",
-  title: "Hand Exercises for Arthritis: Gentle Hand and Finger Exercises",
+  title: "Gentle Hand and Finger Exercises for Arthritis",
   h1: "Hand exercises for arthritis",
   breadcrumb: "Hand exercises for arthritis",
   description: "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",

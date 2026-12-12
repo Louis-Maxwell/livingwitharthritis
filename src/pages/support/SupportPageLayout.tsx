@@ -8,11 +8,12 @@ import PageSchema from "@/components/seo/PageSchema";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { CHARITY } from "@/config/charity";
 import type { SupportPageCopy } from "@/data/supportPages";
+import { fitSeoTitle } from "@/lib/technicalSeo.mjs";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
 /** Reviewer as stated on reviewed answer guides. */
-const PAGE_REVIEWER = { name: "Louis Maxwell", jobTitle: "Operations Director", identifier: "HCPC PH128483" };
+const PAGE_REVIEWER = { name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" };
 
 interface SupportPageLayoutProps {
   page: SupportPageCopy;
@@ -35,7 +36,7 @@ export default function SupportPageLayout({ page, badge, breadcrumbs, children, 
   return (
     <>
       <Helmet>
-        <title>{`${page.title} | Living With Arthritis`}</title>
+        <title>{fitSeoTitle(page.title)}</title>
         <meta name="description" content={page.description} />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />

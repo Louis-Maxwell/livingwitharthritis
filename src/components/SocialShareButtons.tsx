@@ -31,7 +31,7 @@ interface SocialShareButtonsProps {
   path?: string;
   image?: string;
   excerpt?: string;
-  instance?: "header" | "footer";
+  instance?: "header" | "header-mobile" | "footer";
   variant?: "full" | "compact";
 }
 

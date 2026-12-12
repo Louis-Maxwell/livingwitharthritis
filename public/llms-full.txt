@@ -1621,7 +1621,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Hand Exercises for Arthritis: Gentle Hand and Finger Exercises | Living With Arthritis
+## Gentle Hand and Finger Exercises for Arthritis
 URL: https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
@@ -1694,7 +1694,7 @@ Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
-## Home Exercises for Arthritis: Gentle Chair and Standing Routines | Living With Arthritis
+## Home Exercises for Arthritis You Can Do in a Chair
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
@@ -2106,7 +2106,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Self-Management for Arthritis: Techniques That Help Day to Day | Living With Arthritis
+## Self-Management for Arthritis in Day-to-Day Life
 URL: https://livingwitharthritis.org.uk/guides/self-management-arthritis
 Last updated: 2026-12-01
 Clinical review: check the status displayed on the source page.
@@ -3818,13 +3818,13 @@ Q: Living With Arthritis in the UK: A Guide for Refugees, Asylum Seekers and Div
 A: If you are new to the UK and living with arthritis, registering with a GP is a useful first step. Ask for an interpreter if needed and seek help for persistent joint pain or swelling.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
-## Early Signs of Arthritis: When Joint Pain Should Not Be Ignored
+## Early Signs of Arthritis and What to Do Next
 URL: https://livingwitharthritis.org.uk/blog/arthritis-symptoms-what-to-do-next
 Last updated: 2026-11-16
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Last clinically reviewed: 2026-11-17
-Q: Early Signs of Arthritis: When Joint Pain Should Not Be Ignored
+Q: Early Signs of Arthritis and What to Do Next
 A: Early signs of arthritis can include persistent joint pain, stiffness, swelling, tenderness and difficulty moving a joint. These symptoms do not automatically mean arthritis. But joint pain that persists, worsens, keeps returning or interferes with normal activities should be checked. A suddenly hot, swollen or severely painful joint, especially if you feel unwell, may need urgent medical assessment.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
@@ -8572,13 +8572,13 @@ Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/stre
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
-## Morning Stiffness and Frailty: A Slower Start That Still Starts (UK)
+## How to Start the Day with Morning Stiffness and Frailty
 URL: https://livingwitharthritis.org.uk/blog/morning-stiffness-frailty-routine-uk
 Last updated: 2026-12-07
 Author: Living With Arthritis
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. Expanded edition published on Louis Maxwell's approval on 7 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
 Clinical review: no named reviewer recorded.
-Q: Morning Stiffness and Frailty: A Slower Start That Still Starts (UK)
+Q: How to Start the Day with Morning Stiffness and Frailty
 A: Morning stiffness can make it harder to get moving after sleep, particularly when arthritis, muscle weakness, fatigue or frailty are also present. Try allowing extra time, changing position slowly, warming stiff joints, beginning with gentle movements and sitting down for tasks that cause tiredness or unsteadiness. Keep the routine individual and manageable. If stiffness is new, worsening, unusually prolonged or accompanied by swollen joints or other symptoms, speak to your GP or rheumatology team. Do not assume every change is simply part of ageing.
 > [!NOTE]
 > Morning stiffness can be harder to manage when arthritis and frailty occur together.

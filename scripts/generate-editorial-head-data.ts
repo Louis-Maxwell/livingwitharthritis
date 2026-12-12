@@ -19,7 +19,7 @@ for (const tip of dailyTips) {
 const tipHubs: Array<[string, string, string, string]> = [
   ['daily-living', dailyLivingIntro.title, dailyLivingIntro.subtitle, dailyLivingIntro.content],
   ['health-tips', 'Everyday arthritis tips for joint health', 'Short, practical everyday tips for living with arthritis in the UK — movement, food, pacing and sleep.', dailyLivingIntro.tipsOverview],
-  ['overview', 'Daily Living Tips', 'Browse the published daily-living tips from Living With Arthritis.', 'Browse the published daily-living tips from Living With Arthritis.'],
+  ['overview', 'Daily Living Tips', 'Browse practical daily-living tips for arthritis: pacing, sleep, food and home tasks.', 'Browse the published daily-living tips from Living With Arthritis.'],
 ];
 for (const [slug, title, description, content] of tipHubs) {
   entries[`/daily-tips/${slug}`] = {

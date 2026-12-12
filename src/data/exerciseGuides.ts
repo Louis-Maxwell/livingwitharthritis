@@ -18,7 +18,7 @@ export const NICE_NG226 = { name: "NICE NG226: Osteoarthritis in over 16s (recom
 
 export const HOME_EXERCISES_PAGE: AnswerGuideCopy = {
   path: "/guides/home-exercises-for-arthritis",
-  title: "Home Exercises for Arthritis: Gentle Chair and Standing Routines",
+  title: "Home Exercises for Arthritis You Can Do in a Chair",
   h1: "Home exercises for arthritis",
   breadcrumb: "Home exercises",
   description: "Simple strength and flexibility exercises you can do at home with arthritis, based on NHS and NICE guidance. Plain steps, and when to speak to your GP.",

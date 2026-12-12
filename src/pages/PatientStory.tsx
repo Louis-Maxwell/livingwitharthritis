@@ -28,6 +28,7 @@ export default function PatientStory() {
   if (!story) return <Navigate to="/" replace />;
 
   return (
+    <main id="main-content" tabIndex={-1}>
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={story.title}
@@ -60,5 +61,6 @@ export default function PatientStory() {
         </Link>
       </aside>
     </article>
+    </main>
   );
 }
