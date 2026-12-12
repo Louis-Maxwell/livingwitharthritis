@@ -31,7 +31,6 @@ if (!existsSync(file)) {
   }
   for (const sitemap of [
     "Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml",
-    "Sitemap: https://livingwitharthritis.org.uk/sitemap.xml",
   ]) {
     if (!robots.includes(sitemap)) errors.push("missing " + sitemap);
   }

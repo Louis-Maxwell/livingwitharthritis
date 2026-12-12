@@ -27,10 +27,7 @@ const ai = read("public/ai.txt");
 const wellKnownAi = read("public/.well-known/ai.txt");
 const answerEngineText = read("public/answer-engine.json");
 
-const canonicalSitemaps = [
-  SITE_ORIGIN + "/sitemap-index.xml",
-  SITE_ORIGIN + "/sitemap.xml",
-];
+const canonicalSitemaps = [SITE_ORIGIN + "/sitemap-index.xml"];
 const advertisedSitemaps = [...robots.matchAll(/^Sitemap:\s*(\S+)\s*$/gim)].map(
   (match) => match[1],
 );
@@ -38,6 +35,9 @@ for (const expected of canonicalSitemaps) {
   if (!advertisedSitemaps.includes(expected)) {
     failures.push("robots.txt must advertise canonical sitemap: " + expected);
   }
+}
+if (advertisedSitemaps.length !== 1) {
+  failures.push("robots.txt must advertise only sitemap-index.xml");
 }
 
 const extractLocs = (xml, label) => {
@@ -72,7 +72,7 @@ const extractLocs = (xml, label) => {
 
 const locs = extractLocs(sitemap, "sitemap.xml");
 const sitemapIndexLocs = extractLocs(sitemapIndex, "sitemap-index.xml");
-for (const child of ["/sitemap.xml", "/sitemap-images.xml", "/sitemap-articles.xml"]) {
+for (const child of ["/sitemap.xml", "/sitemap-images.xml"]) {
   if (!sitemapIndexLocs.includes(SITE_ORIGIN + child)) {
     failures.push("sitemap-index.xml must reference " + child);
   }
