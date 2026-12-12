@@ -4,14 +4,7 @@ import SeoHead from '@/components/SeoHead';
 import SocialShareButtons from '@/components/SocialShareButtons';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisFlagshipApproved.json';
-const links = [
-  ['/guides/uk-arthritis', 'Arthritis guide for the UK'],
-  ['/conditions/osteoarthritis', 'Osteoarthritis'],
-  ['/conditions/rheumatoid-arthritis', 'Rheumatoid arthritis'],
-  ['/conditions/psoriatic-arthritis', 'Psoriatic arthritis'],
-  ['/conditions/gout', 'Gout'],
-  ['/living-with-arthritis', 'Living with arthritis'],
-];
+const links = copy.links.map(({ path, title }) => [path, title] as const);
 export default function Arthritis() {
   useEffect(() => {
     const clearArticle = injectJsonLd('arthritis-article', { '@context': 'https://schema.org', '@type': 'MedicalWebPage', headline: copy.title, description: copy.description, dateModified: '2026-12-09', mainEntityOfPage: 'https://livingwitharthritis.org.uk/conditions/arthritis', publisher: { '@type': 'Organization', name: 'Living With Arthritis' } });
@@ -31,7 +24,9 @@ export default function Arthritis() {
       <h2 className="text-2xl font-bold mb-4">{section.heading}</h2>
       {section.paragraphs.map(p => p.startsWith('- ') ? <ul key={p} className="list-disc pl-6 space-y-2 mb-4">{p.split('\n').map(item => <li key={item}>{item.slice(2)}</li>)}</ul> : <p key={p} className="mb-4 leading-relaxed">{p}</p>)}
     </section>)}
-    <nav aria-label="Related arthritis guides" className="flex flex-col gap-3 mb-10">{links.map(([to,label]) => <Link key={to} to={to} className="text-foreground underline">{label}</Link>)}</nav>
+    <section aria-labelledby="related-arthritis-guides" className="mb-10"><h2 id="related-arthritis-guides" className="text-2xl font-bold mb-4">Related arthritis guides</h2>
+    <ul className="flex flex-col gap-3">{links.map(([to,label]) => <li key={to}><Link to={to} className="text-foreground underline">{label}</Link></li>)}</ul>
+    </section>
     <section className="mb-10"><h2 className="text-2xl font-bold mb-4">Frequently asked questions</h2>{copy.faqs.map(f => <div key={f.q} className="mb-6"><h3 className="text-lg font-semibold mb-2">{f.q}</h3><p>{f.a}</p></div>)}</section>
     <section className="mb-10"><h2 className="text-2xl font-bold mb-4">Sources for this text</h2><ul className="list-disc pl-6 space-y-2">{copy.sources.map(s => <li key={s.url}><a href={s.url} className="text-foreground underline">{s.name}</a></li>)}</ul></section>
     <p className="text-sm text-muted-foreground">General information from Living With Arthritis, not a diagnosis or personal treatment plan.</p>
