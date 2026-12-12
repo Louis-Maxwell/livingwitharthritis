@@ -176,6 +176,7 @@ const Contact = lazyWithRetry(() => import("./pages/Contact"));
 const RegionHub = lazyWithRetry(() => import("./pages/regions/RegionHub"));
 const WaitingListHelp = lazyWithRetry(() => import("./pages/WaitingListHelp"));
 const WaitingTimeCalculator = lazyWithRetry(() => import("./pages/tools/WaitingTimeCalculator"));
+const FlarePlanBuilderPage = lazyWithRetry(() => import("./pages/tools/FlarePlanBuilderPage"));
 const Gallery = lazyWithRetry(() => import("./pages/Gallery"));
 const Credits = lazyWithRetry(() => import("./pages/Credits"));
 const TaiChiForBalance = lazyWithRetry(() => import("./pages/exercises/TaiChiForBalance"));
@@ -496,6 +497,7 @@ function AnimatedRoutes() {
         <Route path="/regions/:region" element={<RegionHub />} />
         <Route path="/arthritis-waiting-list-help" element={<WaitingListHelp />} />
         <Route path="/tools/waiting-time" element={<WaitingTimeCalculator />} />
+        <Route path="/tools/flare-plan-builder" element={<FlarePlanBuilderPage />} />
         <Route path="/pedometer" element={<Pedometer />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/credits" element={<Credits />} />

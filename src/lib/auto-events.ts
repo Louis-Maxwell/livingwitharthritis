@@ -73,6 +73,7 @@ export const TOOL_PATHS: Record<string, string> = {
   "/symptom-checker": "symptom_checker",
   "/self-assessment": "self_assessment",
   "/tools/waiting-time": "waiting_time_calculator",
+  "/tools/flare-plan-builder": "flare_plan_builder",
   "/tools/find-specialist": "find_specialist",
   "/pedometer": "pedometer",
   "/resources/symptom-flare-tracker": "symptom_flare_tracker",

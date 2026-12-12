@@ -879,6 +879,13 @@
     "answer": "This page does not calculate or predict your appointment date. Ask your GP surgery or the hospital's booking team about your referral and expected wait.",
     "breadcrumb": "Referral and Waiting Time Information"
   },
+  "/tools/flare-plan-builder": {
+    "title": "My Flare Plan Builder",
+    "description": "Make your free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, agreed medicines, contacts and red flags.",
+    "question": "How do I make an arthritis flare plan?",
+    "answer": "Answer 8 plain-English questions about your arthritis, what helps, medicines your own clinician has agreed, and who to contact, and get a one-page plan to print or save as a PDF. It is general information, not a diagnosis or a personal treatment plan.",
+    "breadcrumb": "My Flare Plan"
+  },
   "/trust": {
     "title": "Trust & Credibility | Living With Arthritis Charity",
     "description": "Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims.",

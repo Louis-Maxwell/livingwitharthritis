@@ -131,6 +131,7 @@ const CURATED = [
   "/guides/arthritis-pain-relief",
   "/arthritis-waiting-list-help",
   "/tools/waiting-time",
+  "/tools/flare-plan-builder",
   "/arthritis-support",
   "/editorial-standards",
   "/healthcare-professionals",
