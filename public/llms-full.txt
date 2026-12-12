@@ -6589,6 +6589,21 @@ A: For acute gout attacks, common treatments include NSAIDs like naproxen (500mg
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
 
+## Living With Gout: Symptoms, Treatment and Self-Management
+URL: https://livingwitharthritis.org.uk/blog/gout-symptoms-treatment-self-management
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-12
+Q: Living With Gout: Symptoms, Treatment and Self-Management
+A: Gout is a type of inflammatory arthritis caused by urate crystals in and around a joint. A flare can cause sudden, severe pain, swelling and heat, often at the base of the big toe. Treatment for a flare eases inflammation. Long-term urate-lowering treatment can prevent future flares and help protect your joints.
+Reference: NICE NG219 – Gout: diagnosis and management, recommendations — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS – Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS – Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NICE NG219 – Gout: diagnosis and management, rationale and impact — https://www.nice.org.uk/guidance/ng219/chapter/Rationale-and-impact
+Reference: NHS – About allopurinol — https://www.nhs.uk/medicines/allopurinol/about-allopurinol/
+Reference: NHS – Side effects of allopurinol — https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/
+
 ## Gout in winter: dehydration, uric acid and flares (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/gout-winter-dehydration-frailty-uk
 Last updated: 2026-10-13
