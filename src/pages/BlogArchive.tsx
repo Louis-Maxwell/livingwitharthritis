@@ -73,7 +73,10 @@ const BlogArchive = () => {
       url: SITE,
     },
     about: { "@type": "MedicalCondition", name: "Arthritis" },
-    numberOfItems: blogPosts.length,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: blogPosts.length,
+    },
   };
 
   const breadcrumbLd = {
