@@ -16,12 +16,12 @@ describe("GA4 conversion events", () => {
     expect(vi.mocked(window.gtag!).mock.calls.map(call => call[1])).toEqual(["generate_lead"]);
   });
 
-  it("emits only sign_up for one newsletter completion", () => {
+  it("emits only email_signup for one newsletter completion", () => {
     trackNewsletterSignup();
     const names = vi.mocked(window.gtag as (...args: unknown[]) => void).mock.calls.map(
       (c) => c[1],
     );
-    expect(names).toEqual(["sign_up"]);
+    expect(names).toEqual(["email_signup"]);
   });
 
   it("emits only purchase for one donation completion", () => {

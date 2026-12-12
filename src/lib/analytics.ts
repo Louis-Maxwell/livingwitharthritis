@@ -138,7 +138,9 @@ export const trackEvent = (
   params: Record<string, unknown> = {},
 ): boolean => {
   try {
-    if (!hasAnalyticsConsent() || typeof window.gtag !== "function") return false;
+    // page_view is sent even before a choice. Consent Mode keeps that hit
+    // cookieless (gcs=G100) until analytics storage is granted.
+    if ((name !== "page_view" && !hasAnalyticsConsent()) || typeof window.gtag !== "function") return false;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(name)) return false;
     const safeParams = Object.fromEntries(Object.entries(canonicalParams(name, params)).flatMap(([key, value]) => {
       const clean = cleanAnalyticsValue(key, value);
@@ -226,7 +228,7 @@ export const trackContactSubmit = (opts: { topic?: string } = {}): void => {
 };
 
 export const trackNewsletterSignup = (context: { sequence_id?: string } = {}): void => {
-  trackEvent("sign_up", { method: "newsletter", ...context });
+  trackEvent("email_signup", { method: "newsletter", ...context });
 };
 
 /**
@@ -472,7 +474,7 @@ export const initWebVitals = (): CoreWebVitalsMetrics => {
 
   onLCP((metric) => {
     metricsCache.lcp = metric.value;
-    trackEvent("page_view_lcp", {
+    trackEvent("web_vitals_lcp", {
       value: Math.round(metric.value),
       event_category: "Web Vitals",
       rating: getRating("lcp", metric.value),
@@ -481,7 +483,7 @@ export const initWebVitals = (): CoreWebVitalsMetrics => {
 
   onFCP((metric) => {
     metricsCache.fcp = metric.value;
-    trackEvent("page_view_fcp", {
+    trackEvent("web_vitals_fcp", {
       value: Math.round(metric.value),
       event_category: "Web Vitals",
       rating: getRating("fcp", metric.value),
@@ -490,7 +492,7 @@ export const initWebVitals = (): CoreWebVitalsMetrics => {
 
   onCLS((metric) => {
     metricsCache.cls = metric.value;
-    trackEvent("page_view_cls", {
+    trackEvent("web_vitals_cls", {
       value: Math.round(metric.value * 1000),
       event_category: "Web Vitals",
       rating: getRating("cls", metric.value),
@@ -499,7 +501,7 @@ export const initWebVitals = (): CoreWebVitalsMetrics => {
 
   onINP((metric) => {
     metricsCache.inp = metric.value;
-    trackEvent("page_view_inp", {
+    trackEvent("web_vitals_inp", {
       value: Math.round(metric.value),
       event_category: "Web Vitals",
       rating: getRating("inp", metric.value),
@@ -508,7 +510,7 @@ export const initWebVitals = (): CoreWebVitalsMetrics => {
 
   onTTFB((metric) => {
     metricsCache.ttfb = metric.value;
-    trackEvent("page_view_ttfb", {
+    trackEvent("web_vitals_ttfb", {
       value: Math.round(metric.value),
       event_category: "Web Vitals",
       rating: getRating("ttfb", metric.value),
