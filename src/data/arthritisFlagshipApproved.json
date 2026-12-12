@@ -1,9 +1,9 @@
 {
-  "title": "Arthritis: types, symptoms, causes and treatment (UK guide)",
+  "title": "Arthritis: Types, Symptoms, Causes and Treatment",
   "description": "Understand the main types of arthritis, symptoms, urgent warning signs, diagnosis and treatment. Find UK guidance on getting assessed and everyday support.",
   "h1": "What is arthritis? Types, symptoms and next steps",
   "answer": "Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.",
-  "note": "Prepared by Living With Arthritis after checks against the NHS and NICE sources listed below. This revised text is awaiting Louis Maxwell's final clinical review. No independent clinical review is claimed. A publication approval is not a separate independent review.",
+  "note": "Prepared by Living With Arthritis after checks against the NHS and NICE sources listed below. Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 12 December 2026. No independent clinical review is claimed. A publication approval is not a separate independent review.",
   "sections": [
     {
       "heading": "What happens in a joint?",
@@ -164,7 +164,39 @@
     },
     {
       "path": "/living-with-arthritis",
-      "title": "Living with arthritis"
+      "title": "Living with arthritis: daily living support"
+    },
+    {
+      "path": "/symptoms",
+      "title": "Arthritis symptoms: signs and when to get help"
+    },
+    {
+      "path": "/guides/arthritis-pain-relief",
+      "title": "Arthritis pain relief: movement, heat and medicines"
+    },
+    {
+      "path": "/exercises",
+      "title": "Arthritis exercises at home: gentle routines by joint"
+    },
+    {
+      "path": "/guides/diet",
+      "title": "Arthritis diet: Mediterranean eating guide"
+    },
+    {
+      "path": "/conditions/juvenile-arthritis",
+      "title": "Juvenile arthritis (JIA): symptoms and treatment"
+    },
+    {
+      "path": "/guides/newly-diagnosed-rheumatoid-arthritis",
+      "title": "Newly diagnosed with rheumatoid arthritis: first steps"
+    },
+    {
+      "path": "/guides/work-with-arthritis",
+      "title": "Working with arthritis: rights and adjustments"
+    },
+    {
+      "path": "/helpline",
+      "title": "Living With Arthritis helpline: Monday to Friday, 10am to 4pm"
     }
   ]
 }
