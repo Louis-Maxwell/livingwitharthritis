@@ -218,7 +218,7 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet: Mediterranean Eating Guide</title>
+        <title>Arthritis Diet: Mediterranean Eating and Nutrition Guide</title>
         <meta name="description" content="Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />

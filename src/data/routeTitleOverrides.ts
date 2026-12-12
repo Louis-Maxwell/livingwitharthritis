@@ -12,7 +12,7 @@ export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
   "/conditions/polymyalgia-rheumatica": "Polymyalgia Rheumatica (PMR): Symptoms & Treatment (2026)",
   "/conditions/reactive-arthritis": "Reactive Arthritis: Symptoms, Causes & Recovery (UK)",
   "/exercises/tai-chi-for-arthritis": "Tai Chi for Arthritis: Gentle Movements & Safety (UK)",
-  "/guides/diet": "Arthritis Diet: Mediterranean Eating Guide",
+  "/guides/diet": "Arthritis Diet: Mediterranean Eating and Nutrition Guide",
   "/exercises/yoga-for-hip-arthritis": "Yoga for Hip Arthritis: 3 Exercises & Safety Guide",
   "/exercises/strength-training-for-knee-arthritis": "Strength Training for Knee Arthritis: 3 Exercise Examples",
   "/exercises/strength-training-for-hip-arthritis": "Strength Training for Hip Arthritis: 3 Exercise Examples",
