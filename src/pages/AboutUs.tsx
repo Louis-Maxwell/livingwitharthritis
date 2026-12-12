@@ -189,8 +189,10 @@ const AboutUs = () => {
           "inLanguage": "en-GB",
           "image": ABOUT_LOGO_OBJECT,
           "primaryImageOfPage": ABOUT_LOGO_OBJECT,
-          "mainEntity": { "@id": `${CHARITY.siteUrl}/#organization` },
-          "hasOfferCatalog": {
+          "mainEntity": {
+            "@id": `${CHARITY.siteUrl}/#organization`,
+            "@type": "Organization",
+            "hasOfferCatalog": {
               "@type": "OfferCatalog",
               "name": "Free arthritis resources",
               "itemListElement": FREE_OFFER.map((item) => ({
@@ -199,6 +201,7 @@ const AboutUs = () => {
                 "priceCurrency": "GBP",
                 "itemOffered": { "@type": "CreativeWork", "name": item.label, "url": `${CHARITY.siteUrl}${item.href}` },
               })),
+            },
           },
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
