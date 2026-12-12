@@ -534,6 +534,10 @@ function headDataForRaw(route, override) {
   if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
+  if (route === "/blog" && data) {
+    const movedGrids = readJson(resolve("scripts/data/blog-help-grids.json"));
+    data = { ...data, bodyHtml: `${data.bodyHtml || ""}${movedGrids}` };
+  }
   if (data && TECHNICAL_PAGES[route]) {
     const technical = TECHNICAL_PAGES[route];
     data = {...data, title:technical.title, updatedAt:technical.updatedAt, ...(route === "/resources/pip-evidence-diary" ? {faqs:PIP_DIARY_FAQS.map(f=>({q:f.question,a:f.answer}))} : PRIORITY_PAGE_FAQS[route] ? {faqs:PRIORITY_PAGE_FAQS[route]} : {})};
