@@ -216,7 +216,7 @@ export const CARER_PRACTICAL_PAGE: AnswerGuideCopy = {
   h1: "Supporting someone with arthritis: practical help at home",
   breadcrumb: "Supporting someone with arthritis",
   description: "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to call for advice.",
-  answer: "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday 9am to 5pm) and Carers UK can advise you too.",
+  answer: "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday, 10am to 4pm) and Carers UK can advise you too.",
   updatedAt: CHECKED,
   sourceLabel: "the NHS pages and organisations' own websites listed below",
   sources: [NHS_CARER_ASSESSMENT, SRC_CARERS_UK, NHS_OA_LIVING_WITH],
@@ -239,7 +239,7 @@ export const CARER_PRACTICAL_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Who can I contact for practical support as a carer?",
-      answer: "Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice.",
+      answer: "Our helpline on 07760 512 084 (Monday to Friday, 10am to 4pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice.",
     },
     {
       question: "How do I look after myself as a carer?",

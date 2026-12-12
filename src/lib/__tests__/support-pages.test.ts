@@ -28,8 +28,8 @@ describe("support pages (helpline, Connect Groups, carers)", () => {
     expect(all).not.toMatch(/drop-in|training pack|trained (volunteer|facilitator|people)|chatbot|\bAI\b|\bbot\b|\[CONFIRM/i);
     expect(all).not.toMatch(/Living With Arthritis UK/);
     expect(HELPLINE_PAGE.answer).toContain("07760 512 084");
-    // Owner-confirmed on 29 November 2026.
-    expect(HELPLINE_PAGE.answer).toContain("Monday to Friday, 9am to 5pm");
+    // Owner-corrected on 12 December 2026.
+    expect(HELPLINE_PAGE.answer).toContain("Monday to Friday, 10am to 4pm");
     expect(CONNECT_GROUPS_PAGE.answer).toContain("up to 30 people");
     expect(CONNECT_GROUPS_PAGE.answer).toContain("physiotherapist");
     expect(all).not.toMatch(/\[(HOURS|verify|Confirm)\]/i);

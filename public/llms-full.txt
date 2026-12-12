@@ -1336,7 +1336,7 @@ A: Contact adult social services at your local council and ask for one. The NHS 
 Q: Can I take time off work to care?
 A: GOV.UK says employees are entitled to up to one week of unpaid carer's leave every 12 months to give or arrange care for a dependant, from their first day with an employer. You can take it as a whole week or as individual days or half days.
 Q: Who can I talk to as a carer?
-A: Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for arthritis and benefits questions.
+A: Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm, for arthritis and benefits questions.
 Reference: GOV.UK: Carer's Allowance — https://www.gov.uk/carers-allowance
 Reference: mygov.scot: Carer Support Payment — https://www.mygov.scot/carer-support-payment
 Reference: nidirect: Carer's Allowance — https://www.nidirect.gov.uk/articles/carers-allowance
@@ -1351,7 +1351,7 @@ Clinical review: check the status displayed on the source page.
 Q: Caring for someone with arthritis: who to contact
 A: If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.
 Q: Who can I contact for practical support when caring for someone with arthritis?
-A: Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits.
+A: Citizens Advice can help with money and benefits. The person's GP or pharmacist can answer medical and pain relief questions, and NHS 111 gives urgent advice. Your local council's adult social services can do a carer's assessment, and Carers UK runs a free helpline on 0808 808 7777. Our helpline on 07760 512 084 (Monday to Friday, 10am to 4pm) offers advice about diagnosis and benefits.
 Q: Can I claim Carer's Allowance?
 A: GOV.UK says you could get £86.45 a week if you care for someone for at least 35 hours a week and they get a qualifying benefit, such as the daily living part of PIP or Attendance Allowance. You do not have to be related to them or live with them. In Scotland, carers apply for Carer Support Payment instead.
 Q: How do I get a carer's assessment?
@@ -1521,7 +1521,7 @@ A: The NHS says speak to a GP first if you have not exercised for some time or h
 Q: What should I do after a fall?
 A: Call 999 if someone may have injured their head, back, neck or hip, or cannot get up. Contact NHS 111 if they may be in pain, injured or unwell. See a GP if you have had a fall or are worried about your balance: they may refer you to a falls service for strength and balance training, a home check and a medicines review.
 Q: Who can I call for help and advice?
-A: Your GP is the first contact for health concerns. Age UK's free Advice Line is 0800 678 1602, open 8am to 7pm every day of the year. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for advice about arthritis and benefits.
+A: Your GP is the first contact for health concerns. Age UK's free Advice Line is 0800 678 1602, open 8am to 7pm every day of the year. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm, for advice about arthritis and benefits.
 Reference: NHS England: Supporting people living with frailty — https://www.england.nhs.uk/ourwork/clinical-policy/older-people/frailty/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-older-adults/
@@ -1571,11 +1571,11 @@ URL: https://livingwitharthritis.org.uk/guides/free-arthritis-resources-uk
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Q: What free arthritis resources do UK charities offer?
-A: Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK, NRAS and the NHS also offer free information.
+A: Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 10am to 4pm. Arthritis UK, NRAS and the NHS also offer free information.
 Q: Which UK arthritis charities offer free resources?
 A: Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are not part of any other arthritis organisation — use each organisation for what it does best.
 Q: How do the main free UK arthritis support services differ?
-A: Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares, and runs a helpline (07760 512 084, Monday to Friday, 9am to 5pm). Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site.
+A: Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares, and runs a helpline (07760 512 084, Monday to Friday, 10am to 4pm). Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site.
 Q: Are Living With Arthritis resources really free?
 A: Yes. Every guide, exercise routine and printable tool on this site is free to use. We are funded by donations and healthcare partnerships; clinical content stays editorially independent.
 Q: Do I need to sign up or create an account?
@@ -1583,7 +1583,7 @@ A: No. You can read every guide and use every tool without signing up or giving 
 Q: Can I print the tools?
 A: Yes. The PIP evidence diary, flare action plan and symptom and flare tracker are designed to print, so you can fill them in by hand and take them to appointments. The clinic pack is a printable one-page sheet of links to our guides.
 Q: Who can I talk to for free about arthritis?
-A: Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Arthritis UK's free helpline is 0800 5200 520 and NRAS is on 0800 298 7650 for rheumatoid arthritis. Our guide to UK arthritis helplines compares these and other services, including Carers UK, Citizens Advice and Age UK.
+A: Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Arthritis UK's free helpline is 0800 5200 520 and NRAS is on 0800 298 7650 for rheumatoid arthritis. Our guide to UK arthritis helplines compares these and other services, including Carers UK, Citizens Advice and Age UK.
 Q: Are you the same as Arthritis UK (formerly Versus Arthritis)?
 A: No. Living With Arthritis is an independent UK charity (1218461). We are not Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation.
 Reference: Living With Arthritis — About us — https://livingwitharthritis.org.uk/about
@@ -1806,7 +1806,7 @@ Clinical review: check the status displayed on the source page.
 Q: What should I do after an arthritis diagnosis?
 A: Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.
 Q: What support is available when you are newly diagnosed with arthritis?
-A: Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 9am to 5pm, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650.
+A: Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions), Arthritis UK on 0800 5200 520 and, for rheumatoid arthritis, NRAS on 0800 298 7650.
 Q: I’ve just been diagnosed — what should I do first?
 A: Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Don’t rush major treatment decisions in the first week.
 Q: Will I become disabled?
@@ -2166,7 +2166,7 @@ URL: https://livingwitharthritis.org.uk/guides/supporting-someone-with-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: Supporting someone with arthritis: practical help at home
-A: Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday 9am to 5pm) and Carers UK can advise you too.
+A: Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday, 10am to 4pm) and Carers UK can advise you too.
 Q: How can I help someone with arthritis manage pain at home?
 A: Help them keep to the pain relief plan agreed with their GP or pharmacist, and ask the pharmacist what is safe alongside their other medicines. Heat can ease stiff joints and a cold pack can calm a hot, swollen one. Pacing helps too: spreading tasks through the day with rest breaks, rather than doing everything on a good day and paying for it afterwards.
 Q: What should I do when the person I care for has a flare?
@@ -2176,7 +2176,7 @@ A: Keep walkways and stairs clear, make sure lighting is good, and put everyday 
 Q: How do I help with medicines safely?
 A: You can organise medicines, set reminders and keep a list of what they take and when, which is also useful at appointments. Never change a dose or stop a medicine yourself: if side effects or the routine are a problem, ask their pharmacist or GP for a medicines review. A pharmacist can also check new over-the-counter products are safe with their prescriptions.
 Q: Who can I contact for practical support as a carer?
-A: Our helpline on 07760 512 084 (Monday to Friday, 9am to 5pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice.
+A: Our helpline on 07760 512 084 (Monday to Friday, 10am to 4pm) offers advice about diagnosis and benefits. Carers UK's free helpline is 0808 808 7777. Your local council can give you a free carer's assessment, which looks at what would help you in your caring role. For medical or pain relief questions, their GP or pharmacist is the right contact, and NHS 111 gives urgent advice.
 Q: How do I look after myself as a carer?
 A: Caring is tiring, and your health matters too. A carer's assessment from your local council can recommend a break from caring, help at home or local support groups for carers. Tell your own GP that you are a carer, accept offers of help from family and friends, and look at the money and rights guides on this site: Carer's Allowance and carer's leave may apply to you.
 Reference: NHS: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
@@ -2236,13 +2236,13 @@ URL: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-suppor
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
 Q: UK arthritis helplines and support: who to call
-A: For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.
+A: For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.
 Q: Which arthritis helpline should I call?
 A: It depends on what you need. Arthritis UK (0800 5200 520) gives information on over 200 conditions. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice.
 Q: Are arthritis helplines free to call?
 A: Arthritis UK says calls to its 0800 number are free from within the UK. Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies.
 Q: What are the helpline opening hours?
-A: As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 9am to 5pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.
+A: As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.
 Q: Is there an arthritis helpline open at weekends?
 A: Of the helplines on this page, the Age UK Advice Line (0800 678 1602) is open 8am to 7pm every day of the year, for older people and their families, friends and carers. Citizens Advice's Advicelink in Wales (0800 702 2020) is also open 9am to 1pm on Saturdays. For urgent medical advice at any time, contact NHS 111.
 Q: Can a helpline give me medical advice?
@@ -2332,16 +2332,16 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Helpline: Call 07760 512 084, Mon–Fri 9am–5pm | Living With Arthritis
+## Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/helpline
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Q: Arthritis helpline
-A: Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.
+A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.
 Q: How do I contact the helpline?
-A: Call 07760 512 084, Monday to Friday, 9am to 5pm (UK time). If you would rather write, email info@livingwitharthritis.org.uk.
+A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time). If you would rather write, email info@livingwitharthritis.org.uk.
 Q: What are the helpline opening hours?
-A: Monday to Friday, 9am to 5pm (UK time).
+A: Monday to Friday, 10am to 4pm (UK time).
 Q: Who can call the helpline?
 A: Anyone in the UK living with arthritis or joint pain, whether you are newly diagnosed, waiting for a diagnosis or have lived with it for years. Family members, friends and carers can call too. You do not need a referral.
 Q: What can the helpline help with?

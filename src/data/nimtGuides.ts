@@ -141,7 +141,7 @@ export const FRAILTY_ARTHRITIS_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Who can I call for help and advice?",
-      answer: "Your GP is the first contact for health concerns. Age UK's free Advice Line is 0800 678 1602, open 8am to 7pm every day of the year. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for advice about arthritis and benefits.",
+      answer: "Your GP is the first contact for health concerns. Age UK's free Advice Line is 0800 678 1602, open 8am to 7pm every day of the year. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm, for advice about arthritis and benefits.",
     },
   ],
 };
@@ -159,7 +159,7 @@ export const HELPLINES_COMPARED_PAGE: AnswerGuideCopy = {
   h1: "UK arthritis helplines and support: who to call",
   breadcrumb: "UK arthritis helplines compared",
   description: "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
-  answer: "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
+  answer: "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
   updatedAt: CHECKED,
   sourceLabel: "organisations' own websites",
   sources: [SRC_ARTHRITIS_UK, SRC_NRAS, SRC_CARERS_UK, SRC_AGE_UK, SRC_CITIZENS_ADVICE, SRC_CITIZENS_ADVICE_WALES],
@@ -174,7 +174,7 @@ export const HELPLINES_COMPARED_PAGE: AnswerGuideCopy = {
     },
     {
       question: "What are the helpline opening hours?",
-      answer: "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 9am to 5pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.",
+      answer: "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.",
     },
     {
       question: "Is there an arthritis helpline open at weekends?",
@@ -227,7 +227,7 @@ export const CARER_SUPPORT_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Who can I talk to as a carer?",
-      answer: "Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 9am to 5pm, for arthritis and benefits questions.",
+      answer: "Carers UK's helpline is 0808 808 7777, Monday to Friday, 9am to 6pm. Age UK's Advice Line is 0800 678 1602, 8am to 7pm every day. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm, for arthritis and benefits questions.",
     },
   ],
 };
