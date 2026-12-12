@@ -76,12 +76,12 @@ try {
 
 const index = requiredFile(INDEX_PATH);
 if (!/<sitemapindex\b/.test(index)) throw new Error(`${INDEX_PATH} is not a sitemap index.`);
+// sitemap.xml already lists these article URLs. Keep the file for image metadata
+// checks, but do not advertise it from the index (that double-counted URLs).
 const articleLoc = `${BASE_URL}/sitemap-articles.xml`;
-const updatedIndex = index.includes(`<loc>${articleLoc}</loc>`)
-  ? index
-  : index.replace('</sitemapindex>', `  <sitemap><loc>${articleLoc}</loc></sitemap>\n</sitemapindex>`);
-if (updatedIndex === index && !index.includes(`<loc>${articleLoc}</loc>`)) {
-  throw new Error('Could not register article sitemap in sitemap index.');
-}
+const updatedIndex = index.replace(
+  new RegExp(`\\s*<sitemap>\\s*<loc>${articleLoc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>(?:\\s*<lastmod>[^<]*</lastmod>)?\\s*</sitemap>`, 'g'),
+  '\n',
+);
 writeFileSync(INDEX_PATH, updatedIndex);
-console.log(`[article-sitemap] Wrote ${entries.length} canonical article URLs.`);
+console.log(`[article-sitemap] Wrote ${entries.length} canonical article URLs (not listed in the sitemap index).`);

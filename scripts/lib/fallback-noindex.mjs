@@ -56,7 +56,8 @@ export function knownPathPatterns(exactPaths, spaPrefixes = []) {
 }
 
 export function buildFallbackScript(patterns) {
-  return `<script id="fallback-noindex">(function(){try{var p=location.pathname;if(p==="/"||p==="/index.html")return;var r=${JSON.stringify(patterns).replace(/</g, '\\u003c')};for(var i=0;i<r.length;i++){if(new RegExp(r[i]).test(p))return;}var h=document.head,m=h.querySelectorAll('meta[name="robots"],meta[name="googlebot"],link[rel="canonical"]');for(var j=0;j<m.length;j++)m[j].parentNode.removeChild(m[j]);var n=document.createElement("meta");n.name="robots";n.content="noindex, follow";h.appendChild(n);}catch(e){}})();</script>`;
+  const list = JSON.stringify(patterns).replace(/</g, '\\u003c');
+  return `<script id="fallback-noindex">(function(){try{var p=location.pathname;if(p==="/")return;if(p==="/index.html"){location.replace("/"+location.search+location.hash);return;}var r=${list};var lower=p.toLowerCase();if(lower!==p){for(var k=0;k<r.length;k++){if(new RegExp(r[k]).test(lower)){location.replace(lower+location.search+location.hash);return;}}}for(var i=0;i<r.length;i++){if(new RegExp(r[i]).test(p))return;}document.title="Page not found | Living With Arthritis";var h=document.head,m=h.querySelectorAll('meta[name="robots"],meta[name="googlebot"],link[rel="canonical"],meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[name="twitter:title"],meta[name="twitter:description"]');for(var j=0;j<m.length;j++)m[j].parentNode.removeChild(m[j]);var n=document.createElement("meta");n.name="robots";n.content="noindex, follow";h.appendChild(n);var d=document.createElement("meta");d.name="description";d.content="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.";h.appendChild(d);}catch(e){}})();</script>`;
 }
 
 /** Insert the guard at the end of <head>, after the static robots/canonical tags it replaces. Idempotent. */
