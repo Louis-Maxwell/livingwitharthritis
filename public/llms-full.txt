@@ -6393,6 +6393,18 @@ A: For acute gout attacks, common treatments include NSAIDs like naproxen (500mg
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
 
+## Living With Gout: Symptoms, Treatment and Self-Management
+URL: https://livingwitharthritis.org.uk/blog/gout-symptoms-treatment-self-management
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483) on 12 December 2026.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: Living With Gout: Symptoms, Treatment and Self-Management
+A: Gout is a type of inflammatory arthritis caused by urate crystals in and around a joint. A flare can cause sudden, severe pain, swelling and heat, often at the base of the big toe. Treatment for a flare eases inflammation. Long-term urate-lowering treatment can prevent future flares and help protect your joints.
+Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+
 ## Gout in winter: dehydration, uric acid and flares (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/gout-winter-dehydration-frailty-uk
 Last updated: 2026-10-13
@@ -11754,6 +11766,20 @@ Reference: NHS: Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: NICE NG100: Rheumatoid arthritis referral and diagnosis — https://www.nice.org.uk/guidance/ng100/chapter/recommendations
+
+## What Is Glucosamine? Does It Really Work for Joint Pain?
+URL: https://livingwitharthritis.org.uk/blog/what-is-glucosamine-does-it-work-for-joint-pain
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483) on 12 December 2026.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-12-12
+Q: What Is Glucosamine? Does It Really Work for Joint Pain?
+A: Glucosamine is a substance the body makes and uses as a building block in cartilage, the tissue that cushions joints. It is also sold as a supplement. Research has found mixed results, particularly for knee osteoarthritis. NICE recommends against offering glucosamine for osteoarthritis because there is no strong evidence it helps. It has not been shown to rebuild damaged cartilage.
+Reference: NICE NG226 recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: BNF: Glucosamine — https://bnf.nice.org.uk/drugs/glucosamine/
+Reference: NCCIH: Glucosamine and chondroitin — https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know
 
 ## What Causes Arthritis Pain to Get Worse?
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
