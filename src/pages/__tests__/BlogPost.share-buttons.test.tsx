@@ -83,7 +83,9 @@ beforeAll(async () => {
 });
 
 const HEADER_ID = "share-url-header-test-article";
+const MOBILE_ID = "share-url-header-mobile-test-article";
 const FOOTER_ID = "share-url-footer-test-article";
+const SHARE_IDS = [HEADER_ID, MOBILE_ID, FOOTER_ID];
 const EXPECTED_URL = "https://livingwitharthritis.org.uk/blog/test-article";
 
 function shareBlocks() {
@@ -100,31 +102,29 @@ describe("BlogPost SocialShareButtons regression", () => {
     });
   });
 
-  it("renders SocialShareButtons twice with unique input ids for header and footer", async () => {
+  it("renders SocialShareButtons three times with unique input ids for header, mobile and footer", async () => {
     await renderBlogPost("test-article");
 
     const blocks = shareBlocks();
-    expect(blocks).toHaveLength(2);
+    expect(blocks).toHaveLength(3);
 
-    const headerInput = document.getElementById(HEADER_ID);
-    const footerInput = document.getElementById(FOOTER_ID);
-    expect(headerInput).toBeInstanceOf(HTMLInputElement);
-    expect(footerInput).toBeInstanceOf(HTMLInputElement);
-    expect(headerInput).not.toBe(footerInput);
+    for (const id of SHARE_IDS) {
+      const input = document.getElementById(id);
+      expect(input).toBeInstanceOf(HTMLInputElement);
+      expect(input).toHaveValue(EXPECTED_URL);
+    }
 
     const ids = [...document.querySelectorAll<HTMLInputElement>('input[id^="share-url-"]')].map(
       (el) => el.id,
     );
-    expect(ids).toEqual([HEADER_ID, FOOTER_ID]);
-    expect(new Set(ids).size).toBe(2);
-    expect(headerInput).toHaveValue(EXPECTED_URL);
-    expect(footerInput).toHaveValue(EXPECTED_URL);
+    expect(ids).toEqual(SHARE_IDS);
+    expect(new Set(ids).size).toBe(3);
   });
 
   it("points each Copy link label htmlFor at the matching share URL input", async () => {
     await renderBlogPost("test-article");
 
-    for (const id of [HEADER_ID, FOOTER_ID]) {
+    for (const id of SHARE_IDS) {
       const label = document.querySelector<HTMLLabelElement>(`label[for="${id}"]`);
       expect(label, `missing Copy link label for ${id}`).not.toBeNull();
       expect(label).toHaveTextContent("Copy link");
@@ -138,16 +138,14 @@ describe("BlogPost SocialShareButtons regression", () => {
   it("keeps share buttons and copy inputs keyboard-navigable with aria-labels in both locations", async () => {
     await renderBlogPost("test-article");
     const blocks = shareBlocks();
-    expect(blocks).toHaveLength(2);
+    expect(blocks).toHaveLength(3);
 
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
-    blocks.forEach((block, index) => {
-      const instance = index === 0 ? "header" : "footer";
-      const inputId = instance === "header" ? HEADER_ID : FOOTER_ID;
+    blocks.forEach((block) => {
       const input = within(block).getByRole("textbox", { name: "Article URL" });
-      expect(input).toHaveAttribute("id", inputId);
+      expect(SHARE_IDS).toContain(input.getAttribute("id"));
       expect(input).not.toHaveAttribute("tabindex", "-1");
       expect(input).not.toBeDisabled();
       input.focus();
@@ -179,9 +177,9 @@ describe("BlogPost SocialShareButtons regression", () => {
 
     await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
-    for (const [index, id] of [HEADER_ID, FOOTER_ID].entries()) {
+    for (const [index, id] of SHARE_IDS.entries()) {
       await act(async () => { fireEvent.click(copyButtons[index]); });
       await vi.waitFor(() => {
         expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
@@ -202,7 +200,7 @@ describe("BlogPost SocialShareButtons regression", () => {
 
     await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
     await act(async () => { fireEvent.click(copyButtons[0]); });
     await vi.waitFor(() => {

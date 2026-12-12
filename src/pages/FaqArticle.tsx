@@ -102,6 +102,7 @@ export default function FaqArticle() {
   return (
     <>
     <Header />
+    <main id="main-content" tabIndex={-1}>
     <PageBreadcrumb
       segments={[
         { label: 'FAQ', href: '/faq' },
@@ -200,6 +201,7 @@ export default function FaqArticle() {
         </Link>
       </section>
     </article>
+    </main>
     <Footer />
     </>
   );

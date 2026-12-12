@@ -31,6 +31,7 @@ import { htmlToPlainText } from "@/lib/sanitize";
 import { useBlogArticle } from "@/hooks/useBlogArticle";
 import { useBlogViews } from "@/hooks/useBlogViews";
 import SocialShareButtons from "@/components/SocialShareButtons";
+import { FACEBOOK_PAGE_URL, SOCIAL_LINKS } from "@/config/social-media";
 import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import ArticleBookmarkButton from "@/components/blog/ArticleBookmarkButton";
@@ -459,18 +460,18 @@ const BlogPost = () => {
         <header className="border-b border-border/30">
           <div className="container mx-auto px-5 sm:px-6 md:px-10 max-w-[1100px]">
           <div className="max-w-[760px]">
-            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden">
-              <Link to="/" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link to="/blog" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Guides</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
+            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden whitespace-nowrap overflow-hidden">
+              <Link to="/" className="hidden sm:inline hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
+              <ChevronRight className="hidden sm:inline w-3 h-3" aria-hidden="true" />
+              <Link to="/blog" className={`${topicKey ? "hidden sm:inline" : ""} hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm`}>Guides</Link>
+              <ChevronRight className={`${topicKey ? "hidden sm:inline" : ""} w-3 h-3`} aria-hidden="true" />
               {topicKey && (
                 <>
-                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
-                  <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm shrink-0">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
+                  <ChevronRight className="w-3 h-3 shrink-0" aria-hidden="true" />
                 </>
               )}
-              <span className="text-foreground/70 truncate max-w-[200px]" aria-current="page">{article.title}</span>
+              <span className="text-foreground/70 truncate" aria-current="page">{article.title}</span>
             </nav>
 
             <div className="pb-6 md:pb-8">
@@ -558,16 +559,16 @@ const BlogPost = () => {
                 )}
 
                 {slug && (
-                  <div className="sm:ml-auto no-print print:hidden">
+                  <div className="hidden md:block sm:ml-auto no-print print:hidden">
                     <ArticleBookmarkButton slug={slug} title={article.title} prominent />
                   </div>
                 )}
               </div>
 
-              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px]" />
+              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px] hidden md:block" />
 
               {slug && (
-                <div className="no-print print:hidden mt-4">
+                <div className="no-print print:hidden mt-4 hidden md:block">
                   <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header" variant="compact" />
                 </div>
               )}
@@ -605,6 +606,18 @@ const BlogPost = () => {
               {readableParagraphs(directAnswer).map((paragraph, index) => <p key={index} className="mb-4 last:mb-0">{paragraph}</p>)}
             </AnswerBox>
           )}
+          <aside className="my-6 rounded-xl border border-border bg-muted/40 p-4 text-sm" aria-label="Follow Living With Arthritis">
+            <p className="font-medium text-foreground">Follow Living With Arthritis for free, NHS-based tips on joints, strength and healthy ageing.</p>
+            <p className="mt-2 flex flex-wrap gap-3">
+              <a className="underline" href={FACEBOOK_PAGE_URL}>Facebook</a>
+              <a className="underline" href={SOCIAL_LINKS.youtube.url}>YouTube</a>
+            </p>
+          </aside>
+          <div className="md:hidden no-print print:hidden space-y-3 mb-6">
+            {slug && <ArticleBookmarkButton slug={slug} title={article.title} prominent />}
+            <ArticleVoiceover id="listen-mobile" slug={article.slug} text={htmlContent} className="max-w-[640px]" />
+            {slug && <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header-mobile" variant="compact" />}
+          </div>
           {keyTakeaways.length >= 3 && (
             <KeyTakeaways html="" title={article.title} items={keyTakeaways} heading={editorialReviewNote ? "Key takeaways" : "Key clinical takeaways"} />
           )}

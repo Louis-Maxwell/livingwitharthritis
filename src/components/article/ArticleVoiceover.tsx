@@ -39,6 +39,8 @@ interface ArticleVoiceoverProps {
   className?: string;
   /** Optional narration (plain text or HTML). When omitted, the article DOM is read. */
   text?: string;
+  /** Defaults to "listen". A second player on the same page needs its own id. */
+  id?: string;
 }
 
 function formatTime(seconds: number): string {
@@ -168,7 +170,7 @@ function resolveNarration(textProp?: string): string {
  * Speaks immediately via the Web Speech API (no network request).
  * Uses a recorded `/audio/{slug}.mp3` instead for guides in the audio registry.
  */
-export default function ArticleVoiceover({ slug, className, text }: ArticleVoiceoverProps) {
+export default function ArticleVoiceover({ slug, className, text, id = "listen" }: ArticleVoiceoverProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const narrationRef = useRef('');
@@ -581,7 +583,7 @@ export default function ArticleVoiceover({ slug, className, text }: ArticleVoice
 
   return (
     <section
-      id="listen"
+      id={id}
       aria-label="Listen to this article"
       className={cn(
         'no-print min-w-0 max-w-full overflow-hidden rounded-2xl bg-card bg-gradient-to-br from-primary/[0.07] via-card to-card',

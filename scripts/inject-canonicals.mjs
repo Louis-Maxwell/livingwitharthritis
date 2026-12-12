@@ -963,10 +963,10 @@ export function buildJsonLd(route, url, d) {
     });
   }
 
-  // Organization — the About page restates the charity entity (founder,
-  // Operations Director, charity number, free offer) as its main entity.
-  if (d.organization && d.organization["@id"]) {
-    graphs.push({ "@context": "https://schema.org", ...d.organization });
+  // The About page points mainEntity at the sitewide Organization. Emit only
+  // the page-specific offer catalog so a second NGO node is not created.
+  if (d.organization?.hasOfferCatalog) {
+    graphs.push({ "@context": "https://schema.org", ...d.organization.hasOfferCatalog });
   }
 
   if (d.digitalDocument) graphs.push({ "@context": "https://schema.org", ...d.digitalDocument });
