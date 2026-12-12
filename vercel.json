@@ -9738,6 +9738,11 @@
       "statusCode": 301
     },
     {
+      "source": "/gout-symptoms-treatment-self-management",
+      "destination": "/blog/gout-symptoms-treatment-self-management",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
