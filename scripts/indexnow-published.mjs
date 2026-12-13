@@ -108,7 +108,7 @@ async function main() {
     ...['public/sitemap.xml', 'public/sitemap-articles.xml'].filter((file) => files.includes(file)).flatMap((file) => changedSitemapPaths(readText(`${revision}^`, file), readText(revision, file))),
   ])].sort();
   if (!paths.length) return summary('## IndexNow: no updated or newly published URLs to notify.');
-  if (paths.length > 100) throw new Error('More than 100 changed URLs: review the batch before submitting');
+  if (paths.length > 50) throw new Error('More than 50 changed URLs: review the batch before submitting (IndexNow batch cap)');
   const urls = paths.map(path => ORIGIN + path);
   if (process.env.INDEXNOW !== '1') return summary(`## IndexNow dry run: ${urls.length} changed URLs. No submission.\n${urls.join('\n')}`);
   const maxWait = Number(process.env.PUBLICATION_WAIT_SECONDS || 1200);

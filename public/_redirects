@@ -2195,3 +2195,7 @@
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /gout-symptoms-treatment-self-management /blog/gout-symptoms-treatment-self-management 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/connect /community/connect-groups 301
+/nhs-waiting-list-help /arthritis-waiting-list-help 301

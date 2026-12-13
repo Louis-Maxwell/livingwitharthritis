@@ -291,7 +291,7 @@ describe("static blog HTML for Soft 404s", () => {
 
   it("unknown blog slug ships Page not found + noindex (never homepage OG)", () => {
     const html = rewriteHead(TEMPLATE, "/blog/this-slug-is-not-published-xyz");
-    expect(html).toContain("Page not found | Living With Arthritis");
+    expect(html).toContain("Page Not Found (404) | Living With Arthritis");
     expect(html).toContain('content="noindex, follow"');
     expect(html).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     expect(html).toContain(
@@ -305,7 +305,7 @@ describe("static blog HTML for Soft 404s", () => {
       "/uk/london/waiting-list-help",
     ]) {
       const html = rewriteHead(TEMPLATE, route);
-      expect(html, route).toContain("Page not found | Living With Arthritis");
+      expect(html, route).toContain("Page Not Found (404) | Living With Arthritis");
       expect(html, route).toContain('content="noindex, follow"');
       expect(html, route).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     }

@@ -263,7 +263,7 @@ function blogArchiveHeadData() {
 }
 
 const NOT_FOUND_HEAD = {
-  title: "Page not found | Living With Arthritis",
+  title: "Page Not Found (404) | Living With Arthritis",
   description:
     "The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.",
   question: "Page not found",
