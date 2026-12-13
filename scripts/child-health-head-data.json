@@ -55,7 +55,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/treatment": {
-    "title": "Juvenile Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Juvenile Arthritis Treatment: NHS Options and Self-Care",
     "description": "How juvenile arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Juvenile arthritis treatment",
     "answer": "Juvenile arthritis treatment is planned by a paediatric rheumatology team and may include medicines, physiotherapy and practical support. Controlling inflammation helps protect joint function while a child grows and develops. Follow the individual treatment and monitoring plan, and discuss changes in symptoms or activity with the team.",
@@ -110,7 +110,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/exercises": {
-    "title": "Best Exercises for Juvenile Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Juvenile Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for juvenile arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Activity and exercise for a child with JIA",
     "answer": "Children with juvenile arthritis can benefit from activity adapted to their symptoms, abilities and treatment plan. Suitable movement helps maintain joint mobility and muscle strength while supporting participation in play. Ask the paediatric physiotherapy team about appropriate activities and how to adjust them when symptoms change.",
@@ -165,7 +165,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/diet": {
-    "title": "Diet for Juvenile Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Juvenile Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with juvenile arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for juvenile arthritis",
     "answer": "Children with juvenile arthritis need a varied, age-appropriate diet rather than restrictive arthritis diets or unverified supplements. Adequate energy and nutrients support growth, muscle function and bone health during treatment. Discuss poor appetite, weight changes or supplement questions with the paediatric team or a registered dietitian.",
@@ -221,7 +221,7 @@
   },
   "/conditions/juvenile-arthritis": {
     "title": "Juvenile Arthritis (JIA): Symptoms & Treatment in the UK",
-    "description": "Child-specific JIA information: when to get help for a limp or joint symptoms, eye screening, paediatric treatment and adapted activity. Living With Arthritis.",
+    "description": "Child-specific JIA information: when to get help for a limp or joint symptoms, eye screening, paediatric treatment and adapted activity. Living With…",
     "question": "What is juvenile arthritis?",
     "answer": "Juvenile idiopathic arthritis (JIA) is a group of conditions causing joint inflammation that starts before age 16. A child with joint problems or an unexplained limp needs assessment; do not wait for symptoms to last a set number of weeks.",
     "breadcrumb": "Juvenile Arthritis",

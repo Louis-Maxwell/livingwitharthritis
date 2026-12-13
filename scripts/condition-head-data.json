@@ -1,6 +1,6 @@
 {
   "/conditions/osteoarthritis/symptoms": {
-    "title": "Osteoarthritis Symptoms: Early Signs and When to See a GP | Living With Arthritis",
+    "title": "Osteoarthritis Symptoms: Early Signs and When to See a GP",
     "description": "Early signs of osteoarthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Osteoarthritis symptoms — what to look for",
     "answer": "Osteoarthritis commonly causes joint pain, stiffness and reduced movement, often affecting knees, hips or hands. Changes in cartilage and other joint tissues can make everyday loading uncomfortable. See your GP for persistent symptoms, and seek urgent advice for a suddenly painful, hot or swollen joint.",
@@ -31,7 +31,7 @@
     ]
   },
   "/conditions/osteoarthritis/treatment": {
-    "title": "Osteoarthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Osteoarthritis Treatment: NHS Options and Self-Care",
     "description": "How osteoarthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Osteoarthritis treatment options",
     "answer": "Osteoarthritis treatment usually combines therapeutic exercise, weight support where appropriate and carefully chosen pain relief. Strengthening surrounding muscles and reducing excess joint loading can improve function without reversing the condition. Ask your clinician about a tailored plan, medicine safety and further options if daily activities remain difficult.",
@@ -62,7 +62,7 @@
     ]
   },
   "/conditions/osteoarthritis/exercises": {
-    "title": "Best Exercises for Osteoarthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Osteoarthritis: Safe Routines (UK)",
     "description": "Safe exercises for osteoarthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for osteoarthritis",
     "answer": "Exercise is a core treatment for osteoarthritis, combining muscle strengthening with activity that improves general fitness. Stronger muscles support affected joints, while regular movement helps maintain function. Start at a manageable level and ask a physiotherapist to adapt the exercises to your symptoms and abilities.",
@@ -93,7 +93,7 @@
     ]
   },
   "/conditions/osteoarthritis/diet": {
-    "title": "Diet for Osteoarthritis: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Osteoarthritis: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with osteoarthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for osteoarthritis",
     "answer": "A balanced diet and weight management can support osteoarthritis care, but no food rebuilds damaged cartilage. Excess body weight places additional strain on weight-bearing joints, while varied meals support general health. If weight loss is appropriate, discuss a sustainable eating and activity plan with your healthcare team.",
@@ -124,7 +124,7 @@
     ]
   },
   "/conditions/rheumatoid-arthritis/symptoms": {
-    "title": "Rheumatoid Arthritis Symptoms: Early Signs & Tests (2026) | Living With Arthritis",
+    "title": "Rheumatoid Arthritis Symptoms: Early Signs & Tests (2026)",
     "description": "Rheumatoid arthritis symptoms: early joint signs, morning stiffness and fatigue, plus how GPs diagnose and when to seek help. NICE and NHS based.",
     "question": "Rheumatoid arthritis symptoms",
     "answer": "Rheumatoid arthritis can cause painful, swollen joints and prolonged stiffness, often affecting the hands and feet. The immune system attacks joint tissues, producing inflammation that can damage joints without treatment. See your GP promptly for persistent swelling or stiffness so assessment and specialist referral are not delayed.",
@@ -155,7 +155,7 @@
     ]
   },
   "/conditions/rheumatoid-arthritis/treatment": {
-    "title": "Rheumatoid Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Rheumatoid Arthritis Treatment: NHS Options and Self-Care",
     "description": "How rheumatoid arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Rheumatoid arthritis treatment",
     "answer": "Rheumatoid arthritis treatment usually includes disease-modifying medicines alongside support for symptoms and everyday function. These medicines reduce immune-driven inflammation and can slow joint damage, rather than simply masking pain. Follow your rheumatology plan, attend monitoring appointments and discuss side effects before changing or stopping prescribed treatment.",
@@ -186,7 +186,7 @@
     ]
   },
   "/conditions/rheumatoid-arthritis/exercises": {
-    "title": "Best Exercises for Rheumatoid Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Rheumatoid Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for rheumatoid arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for rheumatoid arthritis",
     "answer": "Exercise can help people with rheumatoid arthritis maintain joint movement and strengthen muscles around affected joints. Balancing activity with rest limits deconditioning without ignoring active inflammation or fatigue. Start gradually, adapt the programme with your physiotherapist and seek urgent advice for new hot, swollen or suddenly severely painful joints.",
@@ -217,7 +217,7 @@
     ]
   },
   "/conditions/rheumatoid-arthritis/diet": {
-    "title": "Diet for Rheumatoid Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Rheumatoid Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with rheumatoid arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for rheumatoid arthritis",
     "answer": "A healthy balanced diet supports general wellbeing with rheumatoid arthritis, but does not replace disease-modifying medicines. Maintaining an appropriate weight can reduce extra strain on joints and support cardiovascular health. Discuss dietary changes, weight concerns and supplements with your healthcare team, particularly if you take regular medicines.",
@@ -248,7 +248,7 @@
     ]
   },
   "/conditions/psoriatic-arthritis/symptoms": {
-    "title": "Psoriatic Arthritis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Psoriatic Arthritis Symptoms and When to See a GP",
     "description": "Early signs of psoriatic arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Psoriatic arthritis symptoms",
     "answer": "Psoriatic arthritis can cause painful, swollen joints, stiffness and swollen fingers or toes, sometimes alongside psoriasis or nail changes. Immune-system inflammation affects joints and related tissues, not only the skin. See your GP for recurring joint symptoms, even if you have never been diagnosed with psoriasis.",
@@ -279,7 +279,7 @@
     ]
   },
   "/conditions/psoriatic-arthritis/treatment": {
-    "title": "Psoriatic Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Psoriatic Arthritis Treatment: NHS Options and Self-Care",
     "description": "How psoriatic arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Psoriatic arthritis treatment",
     "answer": "Psoriatic arthritis is treated with medicines that control symptoms and, when needed, reduce disease activity. Immune-driven inflammation can affect both joints and skin, so treatment is tailored to the pattern of illness. Tell your rheumatology team about persistent symptoms, side effects and difficulties with daily activities.",
@@ -310,7 +310,7 @@
     ]
   },
   "/conditions/psoriatic-arthritis/exercises": {
-    "title": "Best Exercises for Psoriatic Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Psoriatic Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for psoriatic arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for psoriatic arthritis",
     "answer": "Low-impact exercise can support joint strength and function in people with psoriatic arthritis. Moving regularly helps maintain mobility, while strengthening supports muscles around affected joints. Choose activities you can manage, increase gradually and ask your physiotherapist how to adapt movements when pain, swelling or fatigue changes.",
@@ -341,7 +341,7 @@
     ]
   },
   "/conditions/psoriatic-arthritis/diet": {
-    "title": "Diet for Psoriatic Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Psoriatic Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with psoriatic arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for psoriatic arthritis",
     "answer": "A healthy balanced diet supports wellbeing with psoriatic arthritis, but food changes do not replace prescribed treatment. Keeping to an appropriate weight reduces additional pressure on joints and supports general health. Discuss weight support with your healthcare team and check supplements or herbal products for medicine interactions.",
@@ -372,7 +372,7 @@
     ]
   },
   "/conditions/gout/symptoms": {
-    "title": "Gout Symptoms: Early Signs and When to See a GP | Living With Arthritis",
+    "title": "Gout Symptoms: Early Signs and When to See a GP",
     "description": "Early signs of gout, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Gout symptoms",
     "answer": "Gout can cause sudden severe joint pain with hot, swollen skin, commonly affecting the big toe. Urate crystals in and around a joint trigger a strong inflammatory response. Seek medical assessment rather than self-diagnosing, with urgent GP or NHS 111 advice for sudden severe symptoms or feeling unwell.",
@@ -403,7 +403,7 @@
     ]
   },
   "/conditions/gout/treatment": {
-    "title": "Gout Treatment: NHS Options, Medicines and Self-Care | Living With Arthritis",
+    "title": "Gout Treatment: NHS Options, Medicines and Self-Care",
     "description": "How gout is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Gout treatment",
     "answer": "Gout treatment addresses both painful attacks and, where needed, long-term urate control to prevent recurrence. Urate-lowering medicines reduce the crystal burden that drives attacks, while other treatments manage inflammation. Follow your prescribed plan and ask your GP about ongoing symptoms, repeated attacks or medicine side effects.",
@@ -434,7 +434,7 @@
     ]
   },
   "/conditions/gout/exercises": {
-    "title": "Best Exercises for Gout: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Gout: Safe Routines (UK)",
     "description": "Safe exercises for gout: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for gout",
     "answer": "Gentle regular activity between gout attacks supports fitness and weight management, but painful joints need protection during an attack. Pressure on an inflamed joint can increase pain rather than help recovery. Avoid strenuous loading during an attack and discuss suitable activity and flare treatment with your clinician.",
@@ -465,7 +465,7 @@
     ]
   },
   "/conditions/gout/diet": {
-    "title": "Diet for Gout: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Gout: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with gout: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for gout",
     "answer": "A healthy diet, appropriate weight and adequate fluids can help reduce gout attacks alongside medical treatment. Gout develops when urate crystals form around joints, so dietary changes alone may not control the condition. Avoid crash diets and discuss alcohol, food choices and urate-lowering treatment with your GP.",
@@ -496,7 +496,7 @@
     ]
   },
   "/conditions/ankylosing-spondylitis/symptoms": {
-    "title": "Ankylosing Spondylitis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Ankylosing Spondylitis Symptoms and When to See a GP",
     "description": "Early signs of ankylosing spondylitis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Ankylosing spondylitis symptoms",
     "answer": "Ankylosing spondylitis commonly causes persistent back pain and stiffness, sometimes with fatigue or pain in other joints. Inflammation affects the spine and areas where tendons attach to bone. See your GP for ongoing symptoms so a rheumatologist can assess whether inflammatory back disease is the cause.",
@@ -527,7 +527,7 @@
     ]
   },
   "/conditions/ankylosing-spondylitis/treatment": {
-    "title": "Ankylosing Spondylitis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Ankylosing Spondylitis Treatment: NHS Options and Self-Care",
     "description": "How ankylosing spondylitis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Ankylosing spondylitis treatment",
     "answer": "Ankylosing spondylitis treatment usually combines exercise, physiotherapy and medicines to relieve symptoms and control inflammation. Keeping the spine moving helps maintain flexibility, while medicines address inflammatory activity that exercise alone cannot treat. Follow your rheumatology plan and discuss persistent pain, stiffness or treatment concerns with your team.",
@@ -558,7 +558,7 @@
     ]
   },
   "/conditions/ankylosing-spondylitis/exercises": {
-    "title": "Exercises for Ankylosing Spondylitis: Safe Routines to Try | Living With Arthritis",
+    "title": "Exercises for Ankylosing Spondylitis: Safe Routines to Try",
     "description": "Safe exercises for ankylosing spondylitis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for ankylosing spondylitis",
     "answer": "Regular exercise and physiotherapy are important parts of managing ankylosing spondylitis alongside medical treatment. Mobility work helps maintain spinal flexibility and posture, while suitable activity supports general fitness. Ask your physiotherapist for an individual programme and adapt it if symptoms change rather than forcing painful movements.",
@@ -589,7 +589,7 @@
     ]
   },
   "/conditions/ankylosing-spondylitis/diet": {
-    "title": "Diet for Ankylosing Spondylitis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Ankylosing Spondylitis: Foods to Eat and Limit",
     "description": "What to favour and limit with ankylosing spondylitis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for ankylosing spondylitis",
     "answer": "A balanced diet supports general health with ankylosing spondylitis, but there is no established dietary cure. Adequate nutrition supports muscles and bones, while an appropriate weight avoids additional strain on joints. Discuss dietary restrictions, weight changes and any supplement use with your healthcare team alongside your treatment plan.",
@@ -620,7 +620,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/symptoms": {
-    "title": "Juvenile Arthritis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Juvenile Arthritis Symptoms and When to See a GP",
     "description": "Early signs of juvenile arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Juvenile arthritis symptoms",
     "answer": "Juvenile idiopathic arthritis can cause persistent joint pain, swelling, stiffness or changes in how a child moves. Inflammation can affect joint function and interfere with everyday play and activities. Arrange a GP assessment for a child with joint problems rather than assuming they are ordinary growing pains.",
@@ -675,7 +675,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/treatment": {
-    "title": "Juvenile Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Juvenile Arthritis Treatment: NHS Options and Self-Care",
     "description": "How juvenile arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Juvenile arthritis treatment",
     "answer": "Juvenile arthritis treatment is planned by a paediatric rheumatology team and may include medicines, physiotherapy and practical support. Controlling inflammation helps protect joint function while a child grows and develops. Follow the individual treatment and monitoring plan, and discuss changes in symptoms or activity with the team.",
@@ -730,7 +730,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/exercises": {
-    "title": "Best Exercises for Juvenile Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Juvenile Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for juvenile arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Activity and exercise for a child with JIA",
     "answer": "Children with juvenile arthritis can benefit from activity adapted to their symptoms, abilities and treatment plan. Suitable movement helps maintain joint mobility and muscle strength while supporting participation in play. Ask the paediatric physiotherapy team about appropriate activities and how to adjust them when symptoms change.",
@@ -785,7 +785,7 @@
     ]
   },
   "/conditions/juvenile-arthritis/diet": {
-    "title": "Diet for Juvenile Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Juvenile Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with juvenile arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for juvenile arthritis",
     "answer": "Children with juvenile arthritis need a varied, age-appropriate diet rather than restrictive arthritis diets or unverified supplements. Adequate energy and nutrients support growth, muscle function and bone health during treatment. Discuss poor appetite, weight changes or supplement questions with the paediatric team or a registered dietitian.",
@@ -840,7 +840,7 @@
     ]
   },
   "/conditions/fibromyalgia/symptoms": {
-    "title": "Fibromyalgia Symptoms: Early Signs and When to See a GP | Living With Arthritis",
+    "title": "Fibromyalgia Symptoms: Early Signs and When to See a GP",
     "description": "Early signs of fibromyalgia, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Fibromyalgia symptoms",
     "answer": "Fibromyalgia commonly causes widespread pain, fatigue, sleep problems and difficulties with concentration, rather than swollen joints from arthritis. It is associated with changes in how the nervous system processes pain signals. See your GP for assessment because other conditions can cause similar symptoms and may need different treatment.",
@@ -871,7 +871,7 @@
     ]
   },
   "/conditions/fibromyalgia/treatment": {
-    "title": "Fibromyalgia Treatment: NHS Options, Medicines and Self-Care | Living With Arthritis",
+    "title": "Fibromyalgia Treatment: NHS Options, Medicines and Self-Care",
     "description": "How fibromyalgia is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Fibromyalgia treatment",
     "answer": "Fibromyalgia management usually combines activity, support for sleep and wellbeing, and other treatments tailored to symptoms. Changes in pain processing mean symptoms are real even without joint damage or inflammation. Discuss a manageable care plan with your GP, including exercise, talking therapies and medicines where appropriate.",
@@ -902,7 +902,7 @@
     ]
   },
   "/conditions/fibromyalgia/exercises": {
-    "title": "Best Exercises for Fibromyalgia: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Fibromyalgia: Safe Routines (UK)",
     "description": "Safe exercises for fibromyalgia: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for fibromyalgia",
     "answer": "Exercise can help manage fibromyalgia symptoms when it is introduced at a level the person can tolerate. Gradual activity supports physical function without relying on long periods of inactivity that can reduce fitness. Start gently, pace activities and ask a healthcare professional for help adapting the programme.",
@@ -933,7 +933,7 @@
     ]
   },
   "/conditions/fibromyalgia/diet": {
-    "title": "Diet for Fibromyalgia: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Fibromyalgia: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with fibromyalgia: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for fibromyalgia",
     "answer": "A balanced diet can support general wellbeing with fibromyalgia, but no specific diet is an established cure. Regular varied meals provide energy and nutrients, while sleep and activity also affect day-to-day symptoms. Discuss persistent digestive problems, restrictive diets or unexplained weight changes with your GP or dietitian.",
@@ -964,7 +964,7 @@
     ]
   },
   "/conditions/lupus/symptoms": {
-    "title": "Lupus Symptoms: Early Warning Signs & When to Get Help | Living With Arthritis",
+    "title": "Lupus Symptoms: Early Warning Signs & When to Get Help",
     "description": "Lupus symptoms explained: joint pain, fatigue, skin rashes and early warning signs, plus when to seek help. Plain-English UK guide based on NHS advice.",
     "question": "Lupus symptoms",
     "answer": "Lupus can cause joint and muscle pain, persistent tiredness and skin rashes, with symptoms that may fluctuate. The immune system attacks healthy tissues and can affect organs as well as joints. See your GP for recurring symptoms and follow specialist advice if lupus is already diagnosed.",
@@ -995,7 +995,7 @@
     ]
   },
   "/conditions/lupus/treatment": {
-    "title": "Lupus Treatment: NHS Options, Medicines and Self-Care | Living With Arthritis",
+    "title": "Lupus Treatment: NHS Options, Medicines and Self-Care",
     "description": "How lupus is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Lupus treatment",
     "answer": "Lupus treatment is tailored to symptoms and the organs involved, often using medicines such as hydroxychloroquine or steroids. Reducing immune-driven inflammation helps limit symptoms and protect affected tissues. Follow your specialist plan, attend monitoring appointments and report new symptoms rather than changing prescribed medicines on your own.",
@@ -1026,7 +1026,7 @@
     ]
   },
   "/conditions/lupus/exercises": {
-    "title": "Best Exercises for Lupus: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Lupus: Safe Routines (UK)",
     "description": "Safe exercises for lupus: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for lupus",
     "answer": "Staying active can support wellbeing with lupus, but activity needs to be balanced with rest and symptom management. Gentle movement helps maintain muscle and joint function while pacing limits excessive fatigue. Discuss a suitable programme with your healthcare team and protect yourself from sunlight during outdoor activity.",
@@ -1057,7 +1057,7 @@
     ]
   },
   "/conditions/lupus/diet": {
-    "title": "Diet for Lupus: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Lupus: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with lupus: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for lupus",
     "answer": "A healthy balanced diet supports lupus care but cannot replace medicines that control the disease. Calcium and vitamin D contribute to bone health, which is important when steroid treatment is needed. Ask your healthcare team about suitable food choices, supplements and any restrictions related to kidney involvement.",
@@ -1088,7 +1088,7 @@
     ]
   },
   "/conditions/knee-arthritis/symptoms": {
-    "title": "Knee Arthritis Symptoms: Pain, Stiffness & When to See GP | Living With Arthritis",
+    "title": "Knee Arthritis Symptoms: Pain, Stiffness & When to See GP",
     "description": "Knee arthritis symptoms: pain on walking, swelling, morning stiffness and giving way, plus when to see your GP. Plain-English guide based on NHS advice.",
     "question": "Knee arthritis symptoms",
     "answer": "Knee osteoarthritis commonly causes pain, stiffness and difficulty with walking, stairs or getting up from a chair. Changes in joint tissues and surrounding muscle function can make loading the knee uncomfortable. See your GP for persistent symptoms, with urgent advice for sudden severe pain or a hot swollen joint.",
@@ -1119,7 +1119,7 @@
     ]
   },
   "/conditions/knee-arthritis/treatment": {
-    "title": "Knee Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Knee Arthritis Treatment: NHS Options and Self-Care",
     "description": "How knee arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Knee arthritis treatment",
     "answer": "Knee osteoarthritis treatment usually starts with therapeutic exercise, weight support where appropriate and suitable pain relief. Strengthening muscles around the knee and reducing excess loading can improve everyday function. Ask your clinician about an individual plan, medicine safety and further options if symptoms continue to limit daily life.",
@@ -1150,7 +1150,7 @@
     ]
   },
   "/conditions/knee-arthritis/exercises": {
-    "title": "Best Exercises for Knee Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Knee Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for knee arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for knee arthritis",
     "answer": "Knee osteoarthritis exercise programmes usually combine strengthening the surrounding muscles with activity that improves general fitness. Stronger thigh and hip muscles help support the knee during walking and everyday tasks. Start with manageable movements and ask your physiotherapist about progression, especially if symptoms or balance are changing.",
@@ -1181,7 +1181,7 @@
     ]
   },
   "/conditions/knee-arthritis/diet": {
-    "title": "Diet for Knee Arthritis: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Knee Arthritis: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with knee arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for knee arthritis",
     "answer": "A balanced diet and appropriate weight management can support knee osteoarthritis care, without promising to repair cartilage. Excess body weight increases the load carried through the knees during everyday movement. Discuss sustainable weight support where appropriate and combine eating changes with an exercise plan suited to your abilities.",
@@ -1212,7 +1212,7 @@
     ]
   },
   "/conditions/hand-arthritis/symptoms": {
-    "title": "Hand Arthritis Symptoms: Early Signs and When to See a GP | Living With Arthritis",
+    "title": "Hand Arthritis Symptoms: Early Signs and When to See a GP",
     "description": "Early signs of hand arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Hand arthritis symptoms",
     "answer": "Hand arthritis can cause painful, stiff fingers or thumbs and make gripping, writing and opening containers difficult. Osteoarthritis and inflammatory arthritis affect joint tissues differently, so similar symptoms do not always have the same cause. See your GP for persistent symptoms or swelling rather than self-diagnosing.",
@@ -1243,7 +1243,7 @@
     ]
   },
   "/conditions/hand-arthritis/treatment": {
-    "title": "Hand Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Hand Arthritis Treatment: NHS Options and Self-Care",
     "description": "How hand arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Hand arthritis treatment",
     "answer": "Hand arthritis treatment depends on whether symptoms arise from osteoarthritis or an inflammatory condition such as rheumatoid arthritis. Joint protection, suitable exercises and pain relief support function, while inflammatory disease may need disease-modifying treatment. Ask your clinician about diagnosis, hand therapy and aids for difficult daily tasks.",
@@ -1274,7 +1274,7 @@
     ]
   },
   "/conditions/hand-arthritis/exercises": {
-    "title": "Best Exercises for Hand Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Hand Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for hand arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for hand arthritis",
     "answer": "Gentle hand exercises can help maintain movement and support everyday activities affected by arthritis. Range-of-motion movements address stiffness, while appropriate strengthening supports grip and muscle function around the joints. Start gently and ask a hand therapist or physiotherapist how to adapt exercises to pain, swelling or reduced function.",
@@ -1305,7 +1305,7 @@
     ]
   },
   "/conditions/hand-arthritis/diet": {
-    "title": "Diet for Hand Arthritis: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Hand Arthritis: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with hand arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for hand arthritis",
     "answer": "No particular food is proven to repair arthritic hand joints, but a balanced diet supports overall health. Adequate nutrition helps maintain muscles and bones alongside exercises, joint protection and prescribed treatment. Choose varied meals and discuss supplements with your pharmacist or healthcare team, especially alongside regular medicines.",
@@ -1336,7 +1336,7 @@
     ]
   },
   "/conditions/shoulder-arthritis/symptoms": {
-    "title": "Shoulder Arthritis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Shoulder Arthritis Symptoms and When to See a GP",
     "description": "Early signs of shoulder arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Shoulder arthritis symptoms",
     "answer": "Shoulder arthritis can cause pain, stiffness and difficulty reaching, dressing or lifting the arm. Changes within the shoulder joint can restrict movement, but tendon problems and other conditions can produce similar symptoms. See your GP for persistent problems, and seek urgent assessment for sudden severe symptoms or injury.",
@@ -1367,7 +1367,7 @@
     ]
   },
   "/conditions/shoulder-arthritis/treatment": {
-    "title": "Shoulder Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Shoulder Arthritis Treatment: NHS Options and Self-Care",
     "description": "How shoulder arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Shoulder arthritis treatment",
     "answer": "Shoulder arthritis treatment may include suitable exercises, activity adjustments and pain relief, with further options considered individually. Maintaining comfortable movement supports function, while treatment choices depend on the cause and severity of symptoms. Ask your clinician about assessment and a tailored plan if daily activities remain difficult.",
@@ -1398,7 +1398,7 @@
     ]
   },
   "/conditions/shoulder-arthritis/exercises": {
-    "title": "Best Exercises for Shoulder Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Shoulder Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for shoulder arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for shoulder arthritis",
     "answer": "Gentle shoulder movement and appropriate strengthening can support function when arthritis makes reaching or dressing difficult. Mobility exercises help maintain range, while strengthening supports the muscles controlling the shoulder. Ask your physiotherapist which movements suit your diagnosis and avoid forcing the arm through sharp or worsening pain.",
@@ -1429,7 +1429,7 @@
     ]
   },
   "/conditions/shoulder-arthritis/diet": {
-    "title": "Diet for Shoulder Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Shoulder Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with shoulder arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for shoulder arthritis",
     "answer": "A balanced diet supports general health with shoulder arthritis, but no specific food repairs an affected joint. Adequate nutrition supports muscle and bone health alongside an appropriate exercise and treatment plan. Choose varied meals and discuss supplements, weight concerns or dietary restrictions with your healthcare team if needed.",
@@ -1460,7 +1460,7 @@
     ]
   },
   "/conditions/polymyalgia-rheumatica/symptoms": {
-    "title": "Polymyalgia Rheumatica Symptoms: Early Signs & Treatment | Living With Arthritis",
+    "title": "Polymyalgia Rheumatica Symptoms: Early Signs & Treatment",
     "description": "Polymyalgia rheumatica (PMR) symptoms: morning stiffness in shoulders and hips, early signs and when to see a GP. UK guidance based on NHS advice.",
     "question": "Polymyalgia rheumatica symptoms",
     "answer": "Polymyalgia rheumatica (PMR) causes pain and stiffness in the muscles around the shoulders, neck and hips. The main symptom is morning stiffness that lasts longer than 45 minutes. It is very rare before 50 and most people diagnosed are over 65. A GP looks at your symptoms, blood tests for inflammation and rules out other conditions. Prednisolone, a steroid, is the main treatment.",
@@ -1499,7 +1499,7 @@
     ]
   },
   "/conditions/polymyalgia-rheumatica/treatment": {
-    "title": "Polymyalgia Rheumatica Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Polymyalgia Rheumatica Treatment: NHS Options and Self-Care",
     "description": "How polymyalgia rheumatica is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Polymyalgia rheumatica treatment",
     "answer": "Polymyalgia rheumatica is usually treated with prednisolone, with the dose reduced gradually under medical supervision. Steroids reduce inflammation and symptoms, but treatment often continues for many months to prevent relapse. Follow the prescribed schedule and discuss returning symptoms or side effects rather than altering the dose yourself.",
@@ -1530,7 +1530,7 @@
     ]
   },
   "/conditions/polymyalgia-rheumatica/exercises": {
-    "title": "Exercises for Polymyalgia Rheumatica: Safe Routines to Try | Living With Arthritis",
+    "title": "Exercises for Polymyalgia Rheumatica: Safe Routines to Try",
     "description": "Safe exercises for polymyalgia rheumatica: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for polymyalgia rheumatica",
     "answer": "Gentle activity can help maintain function with polymyalgia rheumatica when it is matched to symptoms and treatment. Moving regularly supports joint mobility and muscle function, while pacing helps manage tiredness. Discuss a suitable programme with your clinician or physiotherapist and report significant worsening rather than pushing through it.",
@@ -1561,7 +1561,7 @@
     ]
   },
   "/conditions/polymyalgia-rheumatica/diet": {
-    "title": "Diet for Polymyalgia Rheumatica: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Polymyalgia Rheumatica: Foods to Eat and Limit",
     "description": "What to favour and limit with polymyalgia rheumatica: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for polymyalgia rheumatica",
     "answer": "A balanced diet supports bone and muscle health during treatment for polymyalgia rheumatica, especially when steroids are prescribed. Calcium, vitamin D and adequate nutrition matter because treatment and reduced activity can affect bone health. Ask your healthcare team about dietary needs and whether supplements are appropriate for you.",
@@ -1592,7 +1592,7 @@
     ]
   },
   "/conditions/reactive-arthritis/symptoms": {
-    "title": "Reactive Arthritis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Reactive Arthritis Symptoms and When to See a GP",
     "description": "Early signs of reactive arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Reactive arthritis symptoms",
     "answer": "Reactive arthritis can cause sore, stiff and swollen joints after an infection, sometimes alongside eye or urinary symptoms. The immune system begins attacking joints after the original infection, which may already have settled. Seek assessment for unusual joint swelling, with urgent GP or NHS 111 advice for severe or associated symptoms.",
@@ -1623,7 +1623,7 @@
     ]
   },
   "/conditions/reactive-arthritis/treatment": {
-    "title": "Reactive Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Reactive Arthritis Treatment: NHS Options and Self-Care",
     "description": "How reactive arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Reactive arthritis treatment",
     "answer": "Reactive arthritis treatment may include anti-inflammatory medicines, physiotherapy and antibiotics if the triggering infection is still present. Inflammation can continue after an infection has cleared, so treatment depends on current symptoms and findings. Follow your care plan and tell your clinician about persistent joint, eye or urinary symptoms.",
@@ -1654,7 +1654,7 @@
     ]
   },
   "/conditions/reactive-arthritis/exercises": {
-    "title": "Best Exercises for Reactive Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Reactive Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for reactive arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for reactive arthritis",
     "answer": "Gentle movement can support recovery from reactive arthritis, while strenuous loading may be unsuitable when joints are swollen. Regular comfortable movement helps limit stiffness, and strengthening can be introduced when inflammation allows. Follow your care team's flare advice and seek urgent assessment for new severe or hot swollen joints.",
@@ -1685,7 +1685,7 @@
     ]
   },
   "/conditions/reactive-arthritis/diet": {
-    "title": "Diet for Reactive Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Reactive Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with reactive arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for reactive arthritis",
     "answer": "A healthy balanced diet supports general recovery with reactive arthritis, but it does not replace assessment or prescribed treatment. Symptoms follow an immune response to infection, not a need for detox diets. Eat varied meals and discuss ongoing digestive symptoms, weight loss or dietary restrictions with your clinician.",
@@ -1716,7 +1716,7 @@
     ]
   },
   "/conditions/hip-arthritis/symptoms": {
-    "title": "Hip Arthritis Symptoms: Groin Pain, Stiffness & Next Steps | Living With Arthritis",
+    "title": "Hip Arthritis Symptoms: Groin Pain, Stiffness & Next Steps",
     "description": "Hip arthritis symptoms: groin and thigh pain, morning stiffness, limping and trouble with socks and shoes, plus when to see a GP. NHS and NICE based.",
     "question": "Hip arthritis symptoms",
     "answer": "Hip osteoarthritis can cause pain around the groin, hip or thigh and make walking or everyday tasks difficult. Joint changes and reduced muscle function can affect how comfortably the hip moves and bears weight. See your GP for persistent symptoms rather than assuming all hip pain is arthritis.",
@@ -1747,7 +1747,7 @@
     ]
   },
   "/conditions/hip-arthritis/treatment": {
-    "title": "Hip Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Hip Arthritis Treatment: NHS Options and Self-Care",
     "description": "How hip arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Hip arthritis treatment",
     "answer": "Hip osteoarthritis treatment usually combines therapeutic exercise, weight support where appropriate and suitable pain relief. Stronger supporting muscles and reduced excess loading can improve function, while surgery may be considered when symptoms remain disabling. Discuss an individual plan and referral options with your clinician if daily life is affected.",
@@ -1778,7 +1778,7 @@
     ]
   },
   "/conditions/hip-arthritis/exercises": {
-    "title": "Best Exercises for Hip Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Hip Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for hip arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for hip arthritis",
     "answer": "Exercise for hip osteoarthritis usually combines strengthening with activity that improves general fitness, adapted to symptoms and ability. Supporting muscles help control the hip during walking, stairs and getting out of chairs. Start at a manageable level and ask your physiotherapist how to progress without forcing painful movements.",
@@ -1809,7 +1809,7 @@
     ]
   },
   "/conditions/hip-arthritis/diet": {
-    "title": "Diet for Hip Arthritis: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Hip Arthritis: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with hip arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for hip arthritis",
     "answer": "A balanced diet and weight support where appropriate can help people managing hip osteoarthritis, but cannot rebuild cartilage. Excess body weight increases loading through the hips, while varied meals support general health. Discuss sustainable changes with your healthcare team and combine them with an exercise plan suited to you.",
@@ -1840,7 +1840,7 @@
     ]
   },
   "/conditions/elbow-arthritis/symptoms": {
-    "title": "Elbow Arthritis Symptoms: Early Signs and When to See a GP | Living With Arthritis",
+    "title": "Elbow Arthritis Symptoms: Early Signs and When to See a GP",
     "description": "Early signs of elbow arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Elbow arthritis symptoms",
     "answer": "Elbow arthritis can cause aching, stiffness and difficulty straightening the arm or rotating the forearm. Changes in joint tissues may restrict movement, but injuries and other conditions can cause similar problems. See your GP for persistent symptoms, with urgent assessment for sudden severe pain or a hot swollen joint.",
@@ -1871,7 +1871,7 @@
     ]
   },
   "/conditions/elbow-arthritis/treatment": {
-    "title": "Elbow Arthritis Treatment: NHS Options and Self-Care | Living With Arthritis",
+    "title": "Elbow Arthritis Treatment: NHS Options and Self-Care",
     "description": "How elbow arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Elbow arthritis treatment",
     "answer": "Elbow arthritis treatment may include adapting activities, maintaining comfortable movement and choosing suitable pain relief with a clinician. The plan depends on the cause of arthritis and how symptoms affect function. Ask about assessment, physiotherapy and further options if pain, locking or restricted movement persist despite initial care.",
@@ -1902,7 +1902,7 @@
     ]
   },
   "/conditions/elbow-arthritis/exercises": {
-    "title": "Best Exercises for Elbow Arthritis: Safe Routines (UK) | Living With Arthritis",
+    "title": "Best Exercises for Elbow Arthritis: Safe Routines (UK)",
     "description": "Safe exercises for elbow arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for elbow arthritis",
     "answer": "Gentle elbow movement and suitable strengthening can help maintain function when arthritis affects bending, straightening or forearm rotation. Moving within a comfortable range supports mobility without forcing a stiff joint. Ask a physiotherapist how to adapt exercises and seek assessment for sharp catching pain or worsening symptoms.",
@@ -1933,7 +1933,7 @@
     ]
   },
   "/conditions/elbow-arthritis/diet": {
-    "title": "Diet for Elbow Arthritis: Foods to Eat and Limit (UK Guide) | Living With Arthritis",
+    "title": "Diet for Elbow Arthritis: Foods to Eat and Limit (UK Guide)",
     "description": "What to favour and limit with elbow arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for elbow arthritis",
     "answer": "No specific diet rebuilds an arthritic elbow joint, but balanced eating supports general health during treatment. Adequate nutrition supports muscles and bones alongside movement, activity changes and suitable pain relief. Choose varied meals and discuss supplements or restrictive diets with your healthcare team, particularly if you take regular medicines.",
@@ -1964,7 +1964,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis/symptoms": {
-    "title": "Foot & Ankle Arthritis Symptoms and When to See a GP | Living With Arthritis",
+    "title": "Foot & Ankle Arthritis Symptoms and When to See a GP",
     "description": "Early signs of foot & ankle arthritis, common symptoms and when to see your GP. Plain-English UK guidance based on NHS and NICE advice. Not a diagnosis.",
     "question": "Foot and ankle arthritis symptoms",
     "answer": "Foot and ankle arthritis can cause pain, stiffness or swelling that affects walking and the fit of shoes. Different joints and types of arthritis can be involved, so symptoms need individual assessment. See your GP for persistent problems, with urgent advice for sudden severe pain or a hot swollen joint.",
@@ -1995,7 +1995,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis/treatment": {
-    "title": "Foot & Ankle Arthritis Treatment: NHS & Self-Care | Living With Arthritis",
+    "title": "Foot & Ankle Arthritis Treatment: NHS & Self-Care",
     "description": "How foot & ankle arthritis is treated in the UK: NHS care, common medicines, pain relief and self-care. Educational only; your clinician decides treatment.",
     "question": "Foot and ankle arthritis treatment",
     "answer": "Foot and ankle arthritis care may combine suitable footwear, exercise, pain relief and specialist advice about supports. Reducing uncomfortable loading and maintaining movement can help daily function, but treatment depends on the joints involved. Ask your clinician or podiatrist about a plan if walking remains painful or limited.",
@@ -2026,7 +2026,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis/exercises": {
-    "title": "Foot & Ankle Arthritis Exercises: Safe Routines | Living With Arthritis",
+    "title": "Foot & Ankle Arthritis Exercises: Safe Routines",
     "description": "Safe exercises for foot & ankle arthritis: movements to try, what to ease off and how to build a weekly routine. Check with your GP or physio if unsure.",
     "question": "Best exercises for foot and ankle arthritis",
     "answer": "Gentle ankle and toe movement, suitable strengthening and balance work can support function with foot and ankle arthritis. These activities help maintain mobility and control for everyday walking when adapted to symptoms. Ask your physiotherapist about suitable exercises and footwear, rather than forcing painful movements or unstable positions.",
@@ -2057,7 +2057,7 @@
     ]
   },
   "/conditions/foot-and-ankle-arthritis/diet": {
-    "title": "Diet for Foot & Ankle Arthritis: Foods to Eat and Limit | Living With Arthritis",
+    "title": "Diet for Foot & Ankle Arthritis: Foods to Eat and Limit",
     "description": "What to favour and limit with foot & ankle arthritis: anti-inflammatory eating ideas and evidence notes. General UK guidance, not a personal meal plan.",
     "question": "Diet for foot and ankle arthritis",
     "answer": "A balanced diet supports general health with foot and ankle arthritis, but cannot rebuild damaged joint cartilage. Appropriate weight management can reduce extra loading through the feet during walking and standing. Discuss sustainable eating changes where needed and combine them with suitable footwear, activity and your prescribed treatment plan.",

@@ -39,7 +39,7 @@
     ]
   },
   "/daily-tips/walk-20-minutes": {
-    "title": "20-Minute Daily Walk for Arthritis: Simple Pain Relief Routine — Daily Living Tips",
+    "title": "20-Minute Daily Walk for Arthritis",
     "description": "A steady 20-minute walk can ease stiffness, lift mood and support joint health — start gently.",
     "question": "Walk 20 Minutes",
     "bodyHtml": "<p>A daily 20-minute walk is one of the simplest ways to keep joints moving, support heart health and lift mood. NHS and Arthritis UK (formerly Versus Arthritis) guidance both encourage regular, low-impact activity for arthritis.</p><p>Keep the pace comfortable — you should still be able to talk. Choose flat routes when joints are sore; parks and quiet streets often feel easier than busy pavements.</p><p>Build up gradually:<br>• Start with shorter walks if 20 minutes is too much<br>• Use supportive shoes<br>• On wet or cold days, try a shopping centre, treadmill or marching on the spot at home<br>• Walking poles can steady balance and share load through the arms</p><p>Consistency matters more than speed. If pain spikes sharply during or after walking (beyond normal muscle ache), shorten the next session and check with a physiotherapist or your clinical team.</p>",
@@ -277,8 +277,8 @@
     ]
   },
   "/faq/best-exercises-arthritis": {
-    "title": "What are the best exercises for people with arthritis? | Living With Arthritis",
-    "description": "Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.",
+    "title": "What are the best exercises for people with arthritis?",
+    "description": "Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around…",
     "question": "What are the best exercises for people with arthritis?",
     "answer": "Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.",
     "breadcrumb": "Best Exercises for Arthritis Sufferers",
@@ -302,8 +302,8 @@
     ]
   },
   "/faq/reduce-arthritis-pain-naturally": {
-    "title": "How can I reduce arthritis pain naturally? | Living With Arthritis",
-    "description": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team.",
+    "title": "How can I reduce arthritis pain naturally?",
+    "description": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do…",
     "question": "How can I reduce arthritis pain naturally?",
     "answer": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team.",
     "breadcrumb": "How to Reduce Arthritis Pain Naturally",
@@ -482,7 +482,7 @@
     ]
   },
   "/faq/arthritis-and-sleep": {
-    "title": "Why does arthritis cause sleep problems? | Living With Arthritis",
+    "title": "Why does arthritis cause sleep problems?",
     "description": "Pain and inflammation keep you awake and reduce sleep quality. Poor sleep worsens arthritis. Breaking this cycle is important.",
     "question": "Why does arthritis cause sleep problems?",
     "answer": "Pain and inflammation keep you awake and reduce sleep quality. Poor sleep worsens arthritis. Breaking this cycle is important.",
@@ -507,7 +507,7 @@
     ]
   },
   "/faq/returning-to-work-arthritis": {
-    "title": "How do I return to work after arthritis diagnosis? | Living With Arthritis",
+    "title": "How do I return to work after arthritis diagnosis?",
     "description": "Work with occupational health, request reasonable adjustments, plan gradual return, communicate with your manager, and take breaks as needed.",
     "question": "How do I return to work after arthritis diagnosis?",
     "answer": "Work with occupational health, request reasonable adjustments, plan gradual return, communicate with your manager, and take breaks as needed.",
@@ -532,8 +532,8 @@
     ]
   },
   "/faq/arthritis-support-groups-uk": {
-    "title": "Where can I find arthritis support groups in the UK? | Living With Arthritis",
-    "description": "Arthritis UK (formerly Versus Arthritis) runs local groups, online communities, and telephone support. Local hospital rheumatology services also run groups.",
+    "title": "Where can I find arthritis support groups in the UK?",
+    "description": "Arthritis UK (formerly Versus Arthritis) runs local groups, online communities, and telephone support. Local hospital rheumatology services also run…",
     "question": "Where can I find arthritis support groups in the UK?",
     "answer": "Arthritis UK (formerly Versus Arthritis) runs local groups, online communities, and telephone support. Local hospital rheumatology services also run groups.",
     "breadcrumb": "Arthritis Support Groups in the UK",
@@ -557,7 +557,7 @@
     ]
   },
   "/faq/arthritis-pain-management": {
-    "title": "What are the best ways to manage arthritis pain? | Living With Arthritis",
+    "title": "What are the best ways to manage arthritis pain?",
     "description": "A combination approach works best: medication, exercise, heat/cold, lifestyle changes, and psychological support.",
     "question": "What are the best ways to manage arthritis pain?",
     "answer": "A combination approach works best: medication, exercise, heat/cold, lifestyle changes, and psychological support.",
@@ -582,7 +582,7 @@
     ]
   },
   "/faq/arthritis-and-mental-health": {
-    "title": "How does arthritis affect mental health? | Living With Arthritis",
+    "title": "How does arthritis affect mental health?",
     "description": "Chronic pain, fatigue, and lifestyle changes often lead to depression and anxiety. These are common, treatable, and important to address.",
     "question": "How does arthritis affect mental health?",
     "answer": "Chronic pain, fatigue, and lifestyle changes often lead to depression and anxiety. These are common, treatable, and important to address.",
@@ -607,7 +607,7 @@
     ]
   },
   "/faq/arthritis-medication-explained": {
-    "title": "What medications are used to treat arthritis? | Living With Arthritis",
+    "title": "What medications are used to treat arthritis?",
     "description": "Medications range from pain relief to disease-modifying drugs (DMARDs) and biologics. Each works differently and has different benefits/risks.",
     "question": "What medications are used to treat arthritis?",
     "answer": "Medications range from pain relief to disease-modifying drugs (DMARDs) and biologics. Each works differently and has different benefits/risks.",
@@ -632,7 +632,7 @@
     ]
   },
   "/faq/living-well-arthritis-tips": {
-    "title": "What are practical tips for living well with arthritis? | Living With Arthritis",
+    "title": "What are practical tips for living well with arthritis?",
     "description": "Exercise regularly, manage weight, eat anti-inflammatory foods, pace activities, sleep well, manage stress, maintain relationships, and seek support.",
     "question": "What are practical tips for living well with arthritis?",
     "answer": "Exercise regularly, manage weight, eat anti-inflammatory foods, pace activities, sleep well, manage stress, maintain relationships, and seek support.",
@@ -657,7 +657,7 @@
     ]
   },
   "/faq/arthritis-and-cold-weather": {
-    "title": "Why does arthritis get worse in cold weather? | Living With Arthritis",
+    "title": "Why does arthritis get worse in cold weather?",
     "description": "Cold reduces blood flow, thickens joint fluid, tightens muscles, and lowers activity levels — all of which stiffen joints and amplify pain signals.",
     "question": "Why does arthritis get worse in cold weather?",
     "answer": "Cold reduces blood flow, thickens joint fluid, tightens muscles, and lowers activity levels — all of which stiffen joints and amplify pain signals.",
@@ -682,7 +682,7 @@
     ]
   },
   "/faq/best-pain-relief-creams-arthritis": {
-    "title": "What pain relief creams work for arthritis? | Living With Arthritis",
+    "title": "What pain relief creams work for arthritis?",
     "description": "Topical NSAIDs, capsaicin and menthol-based rubs all have evidence in arthritis — they work locally with far fewer side effects than tablets.",
     "question": "What pain relief creams work for arthritis?",
     "answer": "Topical NSAIDs, capsaicin and menthol-based rubs all have evidence in arthritis — they work locally with far fewer side effects than tablets.",
@@ -707,8 +707,8 @@
     ]
   },
   "/faq/arthritis-exercise-myths": {
-    "title": "What are common myths about exercise and arthritis? | Living With Arthritis",
-    "description": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable.",
+    "title": "What are common myths about exercise and arthritis?",
+    "description": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help…",
     "question": "What are common myths about exercise and arthritis?",
     "answer": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable.",
     "breadcrumb": "Common Myths About Exercise and Arthritis",
@@ -763,7 +763,7 @@
   },
   "/faq/weight-management-osteoarthritis": {
     "title": "Does weight loss help arthritis? | Living With Arthritis",
-    "description": "Yes. Losing 5-10% of body weight typically reduces knee pain by 20-50% and lowers systemic inflammation — one of the most effective non-drug treatments available.",
+    "description": "Yes. Losing 5-10% of body weight typically reduces knee pain by 20-50% and lowers systemic inflammation — one of the most effective non-drug treatments…",
     "question": "Does weight loss help arthritis?",
     "answer": "Yes. Losing 5-10% of body weight typically reduces knee pain by 20-50% and lowers systemic inflammation — one of the most effective non-drug treatments available.",
     "breadcrumb": "How Weight Loss Helps Osteoarthritis",
@@ -787,8 +787,8 @@
     ]
   },
   "/faq/arthritis-driving-adaptations": {
-    "title": "What adaptations help with driving and arthritis? | Living With Arthritis",
-    "description": "Power steering, automatic transmission, swivel cushions, hand controls and steering aids can keep most people with arthritis driving safely for years longer.",
+    "title": "What adaptations help with driving and arthritis?",
+    "description": "Power steering, automatic transmission, swivel cushions, hand controls and steering aids can keep most people with arthritis driving safely for years…",
     "question": "What adaptations help with driving and arthritis?",
     "answer": "Power steering, automatic transmission, swivel cushions, hand controls and steering aids can keep most people with arthritis driving safely for years longer.",
     "breadcrumb": "Driving Adaptations for Arthritis",
@@ -838,7 +838,7 @@
   },
   "/faq/arthritis-hand-exercises": {
     "title": "What hand exercises help arthritis? | Living With Arthritis",
-    "description": "Daily gentle range-of-motion, grip and pinch exercises maintain dexterity, preserve grip strength and reduce pain in both osteoarthritis and rheumatoid arthritis of the hands.",
+    "description": "Daily gentle range-of-motion, grip and pinch exercises maintain dexterity, preserve grip strength and reduce pain in both osteoarthritis and rheumatoid…",
     "question": "What hand exercises help arthritis?",
     "answer": "Daily gentle range-of-motion, grip and pinch exercises maintain dexterity, preserve grip strength and reduce pain in both osteoarthritis and rheumatoid arthritis of the hands.",
     "breadcrumb": "Hand Exercises for Arthritis",
@@ -863,7 +863,7 @@
   },
   "/faq/osteoarthritis-vs-rheumatoid-arthritis": {
     "title": "Osteoarthritis vs Rheumatoid Arthritis: Key Differences",
-    "description": "OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and can affect any age.",
+    "description": "OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and…",
     "question": "What is the difference between osteoarthritis and rheumatoid arthritis?",
     "answer": "OA is mechanical wear of cartilage, usually in older adults and a few joints; RA is an autoimmune disease that attacks the joint lining symmetrically and can affect any age.",
     "breadcrumb": "Osteoarthritis vs Rheumatoid Arthritis",
@@ -888,7 +888,7 @@
   },
   "/faq/arthritis-and-nutrition": {
     "title": "What nutrients help with arthritis? | Living With Arthritis",
-    "description": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment. NICE advises against offering glucosamine. Do not replace prescribed arthritis treatment with diet or supplements.",
+    "description": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment…",
     "question": "What nutrients help with arthritis?",
     "answer": "A balanced diet supports general health. For osteoarthritis, NICE recommends weight management where appropriate, rather than supplements as a treatment. NICE advises against offering glucosamine. Do not replace prescribed arthritis treatment with diet or supplements.",
     "breadcrumb": "Nutrients That Help Arthritis",
@@ -917,7 +917,7 @@
     ]
   },
   "/faq/arthritis-walking-aids": {
-    "title": "When should I use a walking aid with arthritis? | Living With Arthritis",
+    "title": "When should I use a walking aid with arthritis?",
     "description": "Use a walking aid as soon as it lets you walk further, more confidently and with less pain — it preserves independence rather than reducing it.",
     "question": "When should I use a walking aid with arthritis?",
     "answer": "Use a walking aid as soon as it lets you walk further, more confidently and with less pain — it preserves independence rather than reducing it.",
@@ -942,7 +942,7 @@
     ]
   },
   "/faq/arthritis-return-to-work": {
-    "title": "How do I return to work after an arthritis flare? | Living With Arthritis",
+    "title": "How do I return to work after an arthritis flare?",
     "description": "A phased return, occupational health input, reasonable adjustments and honest pacing in the first month protect both your health and your job.",
     "question": "How do I return to work after an arthritis flare?",
     "answer": "A phased return, occupational health input, reasonable adjustments and honest pacing in the first month protect both your health and your job.",
@@ -968,7 +968,7 @@
   },
   "/faq/arthritis-footwear": {
     "title": "What footwear helps arthritis pain? | Living With Arthritis",
-    "description": "A wide toe box, cushioned sole, rigid mid-foot, low heel and secure fastening cut foot, knee, hip and back pain in arthritis — far more than any 'orthopaedic' label.",
+    "description": "A wide toe box, cushioned sole, rigid mid-foot, low heel and secure fastening cut foot, knee, hip and back pain in arthritis — far more than any…",
     "question": "What footwear helps arthritis pain?",
     "answer": "A wide toe box, cushioned sole, rigid mid-foot, low heel and secure fastening cut foot, knee, hip and back pain in arthritis — far more than any 'orthopaedic' label.",
     "breadcrumb": "Footwear That Helps Arthritis Pain",
@@ -993,7 +993,7 @@
   },
   "/faq/arthritis-travel-tips": {
     "title": "How do I travel with arthritis? | Living With Arthritis",
-    "description": "With planning — medication, insurance, accessible transport, pacing and a flare kit — most people with arthritis can travel comfortably and safely worldwide.",
+    "description": "With planning — medication, insurance, accessible transport, pacing and a flare kit — most people with arthritis can travel comfortably and safely…",
     "question": "How do I travel with arthritis?",
     "answer": "With planning — medication, insurance, accessible transport, pacing and a flare kit — most people with arthritis can travel comfortably and safely worldwide.",
     "breadcrumb": "How to Travel With Arthritis",
@@ -1017,8 +1017,8 @@
     ]
   },
   "/faq/when-to-see-a-rheumatologist": {
-    "title": "When should I ask my GP for a rheumatology referral? | Living With Arthritis",
-    "description": "Ask for urgent referral if you have joint swelling lasting more than six weeks, morning stiffness over an hour, or multiple symmetrical joints affected — early specialist review prevents permanent damage.",
+    "title": "When should I ask my GP for a rheumatology referral?",
+    "description": "Ask for urgent referral if you have joint swelling lasting more than six weeks, morning stiffness over an hour, or multiple symmetrical joints affected…",
     "question": "When should I ask my GP for a rheumatology referral?",
     "answer": "Ask for urgent referral if you have joint swelling lasting more than six weeks, morning stiffness over an hour, or multiple symmetrical joints affected — early specialist review prevents permanent damage.",
     "breadcrumb": "When to Ask for a Rheumatology Referral",
@@ -1043,7 +1043,7 @@
   },
   "/faq/what-causes-arthritis": {
     "title": "What causes arthritis? | Living With Arthritis",
-    "description": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down.",
+    "description": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the…",
     "question": "What causes arthritis?",
     "answer": "The causes depend on the type, and for several types the exact cause is not known. For osteoarthritis, the NHS describes the protective cartilage on the ends of the bones breaking down.",
     "breadcrumb": "What Causes Arthritis?",
@@ -1089,7 +1089,7 @@
   },
   "/faq/is-there-a-cure-for-arthritis": {
     "title": "Is there a cure for arthritis? | Living With Arthritis",
-    "description": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them.",
+    "description": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active…",
     "question": "Is there a cure for arthritis?",
     "answer": "There is currently no cure for arthritis. There are, however, treatments and self-management steps that help many people to control symptoms, stay active and keep doing what matters to them.",
     "breadcrumb": "Is There a Cure for Arthritis?",
@@ -1188,8 +1188,8 @@
     ]
   },
   "/faq/what-medicines-are-used-for-arthritis": {
-    "title": "What medicines are used for arthritis? | Living With Arthritis",
-    "description": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you.",
+    "title": "What medicines are used for arthritis?",
+    "description": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or…",
     "question": "What medicines are used for arthritis?",
     "answer": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you.",
     "breadcrumb": "What Medicines Are Used for Arthritis?",
@@ -1247,7 +1247,7 @@
   },
   "/faq/does-exercise-help-arthritis": {
     "title": "Does exercise help arthritis? | Living With Arthritis",
-    "description": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis.",
+    "description": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to…",
     "question": "Does exercise help arthritis?",
     "answer": "Exercise is one of the most important things you can do for arthritis, whatever your age or fitness level. NICE says therapeutic exercise tailored to your needs, such as local muscle strengthening and general aerobic fitness, should be offered to everyone with osteoarthritis.",
     "breadcrumb": "Does Exercise Help Arthritis?",
@@ -1289,7 +1289,7 @@
   },
   "/faq/can-diet-cure-arthritis": {
     "title": "Can diet cure arthritis? | Living With Arthritis",
-    "description": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips.",
+    "description": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on…",
     "question": "Can diet cure arthritis?",
     "answer": "No diet cures arthritis. The NHS advises eating a healthy, balanced diet and keeping to a healthy weight, because being overweight puts extra strain on the joints, particularly the knees and hips.",
     "breadcrumb": "Can Diet Cure Arthritis?",
@@ -1350,8 +1350,8 @@
     ]
   },
   "/faq/are-hot-and-cold-packs-good-for-arthritis": {
-    "title": "Are hot and cold packs good for arthritis? | Living With Arthritis",
-    "description": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used.",
+    "title": "Are hot and cold packs good for arthritis?",
+    "description": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can…",
     "question": "Are hot and cold packs good for arthritis?",
     "answer": "The NHS says hot or cold packs can relieve osteoarthritis pain in some people. A hot water bottle filled with hot or cold water, or a gel pack that can be cooled or warmed, can be used.",
     "breadcrumb": "Are Hot and Cold Packs Good for Arthritis?",
@@ -1400,8 +1400,8 @@
     ]
   },
   "/faq/what-benefits-can-you-get-for-arthritis": {
-    "title": "What benefits can you get for arthritis? | Living With Arthritis",
-    "description": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
+    "title": "What benefits can you get for arthritis?",
+    "description": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your…",
     "question": "What benefits can you get for arthritis?",
     "answer": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
     "breadcrumb": "What Benefits Can You Get for Arthritis?",
@@ -1439,7 +1439,7 @@
   },
   "/faq/do-i-need-surgery-for-arthritis": {
     "title": "Do I need surgery for arthritis? | Living With Arthritis",
-    "description": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable.",
+    "description": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms…",
     "question": "Do I need surgery for arthritis?",
     "answer": "Surgery is needed only for a small number of people. NICE says joint replacement can be considered for hip, knee or shoulder osteoarthritis when symptoms are substantially affecting quality of life and non-surgical treatment has not worked or is unsuitable.",
     "breadcrumb": "Do I Need Surgery for Arthritis?",
@@ -1484,8 +1484,8 @@
     ]
   },
   "/faq/what-conditions-go-with-arthritis": {
-    "title": "What other conditions go with arthritis? | Living With Arthritis",
-    "description": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke.",
+    "title": "What other conditions go with arthritis?",
+    "description": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in…",
     "question": "What other conditions go with arthritis?",
     "answer": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke.",
     "breadcrumb": "What Other Conditions Go With Arthritis?",
@@ -1539,7 +1539,7 @@
   },
   "/faq/what-is-gout": {
     "title": "What is gout? | Living With Arthritis",
-    "description": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
+    "description": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood…",
     "question": "What is gout?",
     "answer": "Gout causes sudden, severe joint pain, often in the big toe, with hot, swollen, red skin over the joint. It is caused by too much uric acid in the blood, which can form crystals around a joint.",
     "breadcrumb": "What Is Gout?",
@@ -1617,7 +1617,7 @@
   },
   "/faq/what-is-psoriatic-arthritis": {
     "title": "What is psoriatic arthritis? | Living With Arthritis",
-    "description": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
+    "description": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some…",
     "question": "What is psoriatic arthritis?",
     "answer": "Psoriatic arthritis causes joint pain, swelling and stiffness, and may come with swollen fingers or toes, changes to the nails, and tiredness. Some people with the skin condition psoriasis go on to develop it, but you should see a GP about these joint symptoms even if you do not have psoriasis.",
     "breadcrumb": "What Is Psoriatic Arthritis?",
@@ -1694,8 +1694,8 @@
     ]
   },
   "/faq/how-do-i-plan-for-an-arthritis-flare": {
-    "title": "How do I plan for an arthritis flare? | Living With Arthritis",
-    "description": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
+    "title": "How do I plan for an arthritis flare?",
+    "description": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal…",
     "question": "How do I plan for an arthritis flare?",
     "answer": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
     "breadcrumb": "How Do I Plan for an Arthritis Flare?",
@@ -1748,8 +1748,8 @@
     ]
   },
   "/faq/what-do-physiotherapists-and-occupational-therapists-do-for-arthritis": {
-    "title": "What do physiotherapists and occupational therapists do for arthritis? | Living With Arthritis",
-    "description": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
+    "title": "What do physiotherapists and occupational therapists do…",
+    "description": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says…",
     "question": "What do physiotherapists and occupational therapists do for arthritis?",
     "answer": "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
     "breadcrumb": "What Do Physiotherapists and Occupational Therapists Do for Arthritis?",
@@ -1860,8 +1860,8 @@
     ]
   },
   "/faq/do-you-need-an-xray-to-diagnose-arthritis": {
-    "title": "Do you need an X-ray to diagnose arthritis? | Living With Arthritis",
-    "description": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else.",
+    "title": "Do you need an X-ray to diagnose arthritis?",
+    "description": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that…",
     "question": "Do you need an X-ray to diagnose arthritis?",
     "answer": "For osteoarthritis, NICE says it should be diagnosed from your symptoms and an examination, without imaging, if you are 45 or over, have joint pain that is related to activity, and have either no morning stiffness or stiffness that lasts no longer than 30 minutes. NICE advises against routine imaging unless there are unusual features that suggest something else.",
     "breadcrumb": "Do You Need an X-ray to Diagnose Arthritis?",
@@ -1910,7 +1910,7 @@
     ]
   },
   "/glossary/etanercept": {
-    "title": "Etanercept: meaning and arthritis care | Living With Arthritis",
+    "title": "Etanercept: meaning and arthritis care",
     "description": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
     "question": "Etanercept",
     "answer": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
@@ -1948,7 +1948,7 @@
     ]
   },
   "/glossary/adalimumab": {
-    "title": "Adalimumab: meaning and arthritis care | Living With Arthritis",
+    "title": "Adalimumab: meaning and arthritis care",
     "description": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
     "question": "Adalimumab",
     "answer": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
@@ -1990,7 +1990,7 @@
     ]
   },
   "/glossary/facet-joint-injection": {
-    "title": "Facet joint injection: meaning and arthritis care | Living With Arthritis",
+    "title": "Facet joint injection: meaning and arthritis care",
     "description": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
     "question": "Facet joint injection",
     "answer": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
@@ -2020,7 +2020,7 @@
     ]
   },
   "/glossary/methotrexate": {
-    "title": "Methotrexate: meaning and arthritis care | Living With Arthritis",
+    "title": "Methotrexate: meaning and arthritis care",
     "description": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
     "question": "Methotrexate",
     "answer": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
@@ -2054,7 +2054,7 @@
     ]
   },
   "/glossary/pain-scale": {
-    "title": "Pain scale: meaning and arthritis care | Living With Arthritis",
+    "title": "Pain scale: meaning and arthritis care",
     "description": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
     "question": "Pain scale",
     "answer": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
@@ -2088,7 +2088,7 @@
     ]
   },
   "/glossary/self-referral": {
-    "title": "Self-referral: meaning and arthritis care | Living With Arthritis",
+    "title": "Self-referral: meaning and arthritis care",
     "description": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
     "question": "Self-referral",
     "answer": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
@@ -2118,7 +2118,7 @@
     ]
   },
   "/glossary/bone-density": {
-    "title": "Bone density: meaning and arthritis care | Living With Arthritis",
+    "title": "Bone density: meaning and arthritis care",
     "description": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
     "question": "Bone density",
     "answer": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
@@ -2220,7 +2220,7 @@
     ]
   },
   "/glossary/bisphosphonates": {
-    "title": "Bisphosphonates: meaning and arthritis care | Living With Arthritis",
+    "title": "Bisphosphonates: meaning and arthritis care",
     "description": "Medicines that slow bone loss and help maintain bone strength, used to treat or prevent osteoporosis in suitable people.",
     "question": "Bisphosphonates",
     "answer": "Medicines that slow bone loss and help maintain bone strength, used to treat or prevent osteoporosis in suitable people.",
@@ -2254,7 +2254,7 @@
     ]
   },
   "/glossary/hydroxychloroquine": {
-    "title": "Hydroxychloroquine: meaning and arthritis care | Living With Arthritis",
+    "title": "Hydroxychloroquine: meaning and arthritis care",
     "description": "A prescription disease-modifying anti-rheumatic drug used for rheumatoid arthritis, lupus and some other inflammatory conditions.",
     "question": "Hydroxychloroquine",
     "answer": "A prescription disease-modifying anti-rheumatic drug used for rheumatoid arthritis, lupus and some other inflammatory conditions.",
@@ -2284,7 +2284,7 @@
     ]
   },
   "/glossary/dass-score": {
-    "title": "DASS score (not DAS28): meaning and arthritis care | Living With Arthritis",
+    "title": "DASS score (not DAS28): meaning and arthritis care",
     "description": "DASS measures symptoms of depression, anxiety and stress. It is different from DAS28, a rheumatoid arthritis disease-activity assessment.",
     "question": "DASS score (not DAS28)",
     "answer": "DASS measures symptoms of depression, anxiety and stress. It is different from DAS28, a rheumatoid arthritis disease-activity assessment.",
@@ -2314,7 +2314,7 @@
     ]
   },
   "/glossary/cfs": {
-    "title": "Chronic fatigue syndrome (ME/CFS): meaning and arthritis care | Living With Arthritis",
+    "title": "Chronic fatigue syndrome (ME/CFS)",
     "description": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
     "question": "Chronic fatigue syndrome (ME/CFS)",
     "answer": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
@@ -2340,7 +2340,7 @@
     ]
   },
   "/glossary/passive-vs-active-movement": {
-    "title": "Passive and active movement: meaning and arthritis care | Living With Arthritis",
+    "title": "Passive and active movement: meaning and arthritis care",
     "description": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
     "question": "Passive and active movement",
     "answer": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
@@ -2400,7 +2400,7 @@
     ]
   },
   "/glossary/sulfasalazine": {
-    "title": "Sulfasalazine: meaning and arthritis care | Living With Arthritis",
+    "title": "Sulfasalazine: meaning and arthritis care",
     "description": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
     "question": "Sulfasalazine",
     "answer": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
@@ -2442,7 +2442,7 @@
     ]
   },
   "/glossary/raynauds": {
-    "title": "Raynaud's phenomenon: meaning and arthritis care | Living With Arthritis",
+    "title": "Raynaud's phenomenon: meaning and arthritis care",
     "description": "Episodes of reduced blood flow, usually in fingers or toes, often triggered by cold or stress and causing colour changes, pain or numbness.",
     "question": "Raynaud's phenomenon",
     "answer": "Episodes of reduced blood flow, usually in fingers or toes, often triggered by cold or stress and causing colour changes, pain or numbness.",
@@ -2594,7 +2594,7 @@
     ]
   },
   "/glossary/corticosteroid": {
-    "title": "Corticosteroid: meaning and arthritis care | Living With Arthritis",
+    "title": "Corticosteroid: meaning and arthritis care",
     "description": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
     "question": "Corticosteroid",
     "answer": "Powerful anti-inflammatory steroid — as tablets, injections or joint injections — used to calm flares.",
@@ -2658,7 +2658,7 @@
     ]
   },
   "/glossary/cartilage": {
-    "title": "Cartilage: meaning and arthritis care | Living With Arthritis",
+    "title": "Cartilage: meaning and arthritis care",
     "description": "The smooth, rubbery cushion that caps the ends of bones inside a joint.",
     "question": "Cartilage",
     "answer": "The smooth, rubbery cushion that caps the ends of bones inside a joint.",
@@ -2722,7 +2722,7 @@
     ]
   },
   "/glossary/rheumatoid-factor": {
-    "title": "Rheumatoid factor: meaning and arthritis care | Living With Arthritis",
+    "title": "Rheumatoid factor: meaning and arthritis care",
     "description": "A blood-test antibody found in most, but not all, people with rheumatoid arthritis.",
     "question": "Rheumatoid factor",
     "answer": "A blood-test antibody found in most, but not all, people with rheumatoid arthritis.",
@@ -2850,7 +2850,7 @@
     ]
   },
   "/glossary/joint-effusion": {
-    "title": "Joint effusion: meaning and arthritis care | Living With Arthritis",
+    "title": "Joint effusion: meaning and arthritis care",
     "description": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
     "question": "Joint effusion",
     "answer": "A build-up of extra fluid inside a joint — often felt as swelling and tightness.",
@@ -2944,7 +2944,7 @@
     ]
   },
   "/glossary/remission": {
-    "title": "Remission: meaning and arthritis care | Living With Arthritis",
+    "title": "Remission: meaning and arthritis care",
     "description": "When inflammatory arthritis is calm enough that symptoms and lab tests are near-normal.",
     "question": "Remission",
     "answer": "When inflammatory arthritis is calm enough that symptoms and lab tests are near-normal.",
@@ -2974,7 +2974,7 @@
     ]
   },
   "/glossary/seronegative": {
-    "title": "Seronegative: meaning and arthritis care | Living With Arthritis",
+    "title": "Seronegative: meaning and arthritis care",
     "description": "Inflammatory arthritis where the usual rheumatoid blood-test antibodies are absent.",
     "question": "Seronegative",
     "answer": "Inflammatory arthritis where the usual rheumatoid blood-test antibodies are absent.",
@@ -3008,7 +3008,7 @@
     ]
   },
   "/glossary/enthesitis": {
-    "title": "Enthesitis: meaning and arthritis care | Living With Arthritis",
+    "title": "Enthesitis: meaning and arthritis care",
     "description": "Inflammation where a tendon or ligament joins onto bone — a hallmark of spondyloarthritis.",
     "question": "Enthesitis",
     "answer": "Inflammation where a tendon or ligament joins onto bone — a hallmark of spondyloarthritis.",
@@ -3038,7 +3038,7 @@
     ]
   },
   "/glossary/dactylitis": {
-    "title": "Dactylitis: meaning and arthritis care | Living With Arthritis",
+    "title": "Dactylitis: meaning and arthritis care",
     "description": "'Sausage' swelling of a whole finger or toe — very typical of psoriatic and reactive arthritis.",
     "question": "Dactylitis",
     "answer": "'Sausage' swelling of a whole finger or toe — very typical of psoriatic and reactive arthritis.",
@@ -3068,7 +3068,7 @@
     ]
   },
   "/glossary/morning-stiffness": {
-    "title": "Morning stiffness: meaning and arthritis care | Living With Arthritis",
+    "title": "Morning stiffness: meaning and arthritis care",
     "description": "Joint stiffness on waking — the length of it helps tell inflammatory arthritis from osteoarthritis.",
     "question": "Morning stiffness",
     "answer": "Joint stiffness on waking — the length of it helps tell inflammatory arthritis from osteoarthritis.",
@@ -3110,7 +3110,7 @@
     ]
   },
   "/glossary/osteophyte": {
-    "title": "Osteophyte: meaning and arthritis care | Living With Arthritis",
+    "title": "Osteophyte: meaning and arthritis care",
     "description": "A bony spur that grows around a worn joint — a classic osteoarthritis finding on X-ray.",
     "question": "Osteophyte",
     "answer": "A bony spur that grows around a worn joint — a classic osteoarthritis finding on X-ray.",
@@ -3140,7 +3140,7 @@
     ]
   },
   "/glossary/subchondral": {
-    "title": "Subchondral bone: meaning and arthritis care | Living With Arthritis",
+    "title": "Subchondral bone: meaning and arthritis care",
     "description": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
     "question": "Subchondral bone",
     "answer": "The layer of bone just beneath cartilage — where osteoarthritis changes are often first seen.",
@@ -3200,7 +3200,7 @@
     ]
   },
   "/glossary/ankylosis": {
-    "title": "Ankylosis: meaning and arthritis care | Living With Arthritis",
+    "title": "Ankylosis: meaning and arthritis care",
     "description": "Complete stiffening of a joint as it fuses — the end-stage picture in advanced ankylosing spondylitis.",
     "question": "Ankylosis",
     "answer": "Complete stiffening of a joint as it fuses — the end-stage picture in advanced ankylosing spondylitis.",
@@ -3230,7 +3230,7 @@
     ]
   },
   "/glossary/uric-acid": {
-    "title": "Uric acid: meaning and arthritis care | Living With Arthritis",
+    "title": "Uric acid: meaning and arthritis care",
     "description": "A waste chemical whose crystals cause gout when levels stay too high.",
     "question": "Uric acid",
     "answer": "A waste chemical whose crystals cause gout when levels stay too high.",
@@ -3286,7 +3286,7 @@
     ]
   },
   "/glossary/musculoskeletal": {
-    "title": "Musculoskeletal (MSK): meaning and arthritis care | Living With Arthritis",
+    "title": "Musculoskeletal (MSK): meaning and arthritis care",
     "description": "Anything involving muscles, bones, joints, tendons or ligaments.",
     "question": "Musculoskeletal (MSK)",
     "answer": "Anything involving muscles, bones, joints, tendons or ligaments.",
@@ -3312,7 +3312,7 @@
     ]
   },
   "/glossary/physiotherapy-triage": {
-    "title": "Physiotherapy triage: meaning and arthritis care | Living With Arthritis",
+    "title": "Physiotherapy triage: meaning and arthritis care",
     "description": "First-contact UK healthcare physio assessment — often replacing the traditional GP referral route.",
     "question": "Physiotherapy triage",
     "answer": "First-contact UK healthcare physio assessment — often replacing the traditional GP referral route.",

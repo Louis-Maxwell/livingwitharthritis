@@ -1,6 +1,6 @@
 {
   "/supplements/msm": {
-    "title": "MSM for joint pain: evidence and safety | Living With Arthritis",
+    "title": "MSM for joint pain: evidence and safety",
     "description": "MSM evidence is limited. Read about uncertainty, safety and why supplements should not replace recommended osteoarthritis treatment.",
     "question": "MSM for joint pain: evidence and safety",
     "answer": "MSM is a supplement sold for joint pain. Small, short studies suggest possible benefit, but they do not establish reliable long-term benefit or safety. NICE NG226 does not include a recommendation on MSM. It advises against offering glucosamine. Do not replace prescribed treatment with either supplement.",
@@ -105,7 +105,7 @@
     "illustratedStandfirst": "<p>A UK guide to the evidence for osteoarthritis, the safety checks to make and what may help instead.</p><figure><img src=\"/images/glucosamine-capsule-knee-joint-illustration.webp\" alt=\"Illustration of a supplement capsule beside a knee joint with the cartilage layer highlighted.\" width=\"1672\" height=\"941\" loading=\"eager\" decoding=\"async\" class=\"w-full h-auto rounded-xl\"></figure>"
   },
   "/supplements/turmeric": {
-    "title": "Turmeric and curcumin for arthritis: uncertainty and safety | Living With Arthritis",
+    "title": "Turmeric and curcumin for arthritis: uncertainty and safety",
     "description": "Turmeric and curcumin are not proven replacements for arthritis medicines. Read about uncertain benefits, dosing and interactions.",
     "question": "Turmeric and curcumin for arthritis: uncertainty and safety",
     "answer": "Some small studies suggest turmeric or curcumin may help arthritis symptoms, but the evidence does not establish a reliable benefit, an effective dose or equivalence to anti-inflammatory medicines. NICE NG226 does not include a recommendation on turmeric. Do not replace prescribed medicines with a supplement. Ask a pharmacist about interactions.",
@@ -177,7 +177,7 @@
     "summaryReviewNote": "Editorial safety update: 24 November 2026. Awaiting separate clinical review."
   },
   "/faq/arthritis-exercise-myths": {
-    "title": "What are common myths about exercise and arthritis? | Living With Arthritis",
+    "title": "What are common myths about exercise and arthritis?",
     "description": "Exercise and osteoarthritis: NICE advice on tailored strengthening, aerobic activity, building up gradually and getting help with your plan.",
     "question": "What are common myths about exercise and arthritis?",
     "answer": "NICE recommends exercise tailored to your needs for osteoarthritis, including local muscle strengthening and aerobic activity. Regular exercise can help pain and function. Start at a manageable level and ask a physiotherapist if you are unsure what is suitable.",
@@ -192,7 +192,7 @@
     "summaryReviewNote": "Editorial safety update: 24 November 2026. Awaiting separate clinical review."
   },
   "/faq/reduce-arthritis-pain-naturally": {
-    "title": "How can I reduce arthritis pain naturally? | Living With Arthritis",
+    "title": "How can I reduce arthritis pain naturally?",
     "description": "Non-drug osteoarthritis care: tailored exercise and weight support where appropriate, alongside medicines and specialist treatment when needed.",
     "question": "How can I reduce arthritis pain naturally?",
     "answer": "For osteoarthritis, NICE recommends exercise tailored to your needs and weight management if appropriate. These can help pain and function, but they do not replace medicines or specialist care when needed. Discuss a plan with your healthcare team.",
@@ -228,7 +228,7 @@
     "summaryReviewNote": "Editorial safety update: 24 November 2026. Awaiting separate clinical review."
   },
   "/symptom-checker": {
-    "title": "Arthritis symptom checker: educational guide finder | Living With Arthritis",
+    "title": "Arthritis symptom checker: educational guide finder",
     "description": "Educational arthritis guide finder, not a diagnosis. NHS urgent and emergency advice, persistent joint swelling assessment and links to further reading.",
     "question": "Can this symptom checker diagnose arthritis?",
     "answer": "No. This tool only suggests educational guides and cannot diagnose arthritis or rule out an emergency. A hot swollen joint or sudden severe joint pain needs urgent GP assessment or NHS 111, even without fever. Go to A&E or call 999 for very bad joint pain after injury, inability to bear weight, or new bladder/bowel changes or saddle numbness with back pain. Call 999 for life-threatening symptoms.",
