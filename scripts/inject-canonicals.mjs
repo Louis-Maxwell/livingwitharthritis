@@ -606,7 +606,7 @@ function headDataForRaw(route, override) {
   const safety = NICE_SAFETY[route];
   if (safety && data) {
     const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
-    return withBlogPeers(route, { ...editorial, ...safety });
+    return withBlogPeers(route, route === "/supplements/glucosamine" ? withReviewRecord(route, { ...editorial, ...safety }) : { ...editorial, ...safety });
   }
   return withBlogPeers(route, data);
 }

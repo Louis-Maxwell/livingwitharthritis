@@ -114,6 +114,11 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // route. 301 to the closest live canonical page; kept out of sitemaps.
   "/connect": "/community/connect-groups",
   "/nhs-waiting-list-help": "/arthritis-waiting-list-help",
+  "/about-arthritis": "/conditions/arthritis",
+  "/pain-journal": "/resources/symptom-flare-tracker",
+  "/ai-safety": "/ai-guidelines",
+  // Superseded by Louis's reviewed gout guide (12 Dec 2026).
+  "/blog/lwa-archive-gout-causes-symptoms-and-treatment": "/blog/gout-symptoms-treatment-self-management",
   "/exercise-hub": "/exercises",
   "/conditions": "/conditions/arthritis",
   // Flagship consolidation (Dec 2026, confirmed by Louis): "arthritis" /

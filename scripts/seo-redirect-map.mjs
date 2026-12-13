@@ -193,7 +193,21 @@ export function exactRedirects() {
 
   for (const { from, to } of wrongPrefixBlogRedirects()) add(from, to);
 
-  return pairs;
+  // Flatten chains (A->B->C becomes A->C) so legacy URLs land on the final
+  // canonical page in one hop; cycle-safe.
+  const byFrom = new Map(pairs.map((r) => [r.from, r.to]));
+  const resolveFinal = (to) => {
+    const seen = new Set();
+    let current = to;
+    while (byFrom.has(current) && !seen.has(current)) {
+      seen.add(current);
+      current = byFrom.get(current);
+    }
+    return current;
+  };
+  return pairs
+    .map((r) => ({ from: r.from, to: resolveFinal(r.to) }))
+    .filter((r) => r.from !== r.to);
 }
 
 export function exactRedirectPathSet() {

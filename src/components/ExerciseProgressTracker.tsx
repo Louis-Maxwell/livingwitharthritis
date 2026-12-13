@@ -268,7 +268,7 @@ export default function ExerciseProgressTracker() {
                     >
                       <CardContent className="px-5 pb-5 pt-0">
                         {/* Day header row */}
-                        <div className="overflow-x-auto">
+                        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Exercise progress table">
                           <table className="w-full text-xs min-w-[520px]">
                             <thead>
                               <tr>

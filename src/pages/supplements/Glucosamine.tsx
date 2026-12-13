@@ -12,27 +12,27 @@ const path = '/supplements/glucosamine';
 const url = `https://livingwitharthritis.org.uk${path}`;
 const illustrations = [
   {
-    "src": "/images/glucosamine-capsule-knee-joint-illustration.png",
+    "src": "/images/glucosamine-capsule-knee-joint-illustration.webp",
     "alt": "Illustration of a supplement capsule beside a knee joint with the cartilage layer highlighted."
   },
   {
-    "src": "/images/glucosamine-supplement-bottle-illustration.png",
+    "src": "/images/glucosamine-supplement-bottle-illustration.webp",
     "alt": "Illustration of a plain supplement bottle, capsules and a shopping basket."
   },
   {
-    "src": "/images/glucosamine-research-evidence-illustration.png",
+    "src": "/images/glucosamine-research-evidence-illustration.webp",
     "alt": "Illustration of a magnifying glass over research papers with simple charts, representing weighing up mixed evidence."
   },
   {
-    "src": "/images/glucosamine-pharmacist-check-illustration.png",
+    "src": "/images/glucosamine-pharmacist-check-illustration.webp",
     "alt": "Illustration of a pharmacist showing a supplement bottle to a customer holding a medicines list."
   },
   {
-    "src": "/images/glucosamine-seated-exercise-illustration.png",
+    "src": "/images/glucosamine-seated-exercise-illustration.webp",
     "alt": "Illustration of a person doing a gentle seated leg-strengthening exercise at home."
   },
   {
-    "src": "/images/glucosamine-park-walk-illustration.png",
+    "src": "/images/glucosamine-park-walk-illustration.webp",
     "alt": "Illustration of a person walking comfortably on a park path with a walking stick."
   }
 ];

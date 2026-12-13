@@ -16,8 +16,8 @@ test.describe("Blog smoke (must fail CI)", () => {
     await page.goto("/blog", { waitUntil: "domcontentloaded" });
     const guides = page.getByRole("navigation", { name: "Popular practical guides" });
     for (const [name, href, cover] of [
-      [/Gout and Living With Arthritis/i, "/blog/lwa-archive-gout-causes-symptoms-and-treatment", "/openverse/gout-flare-big-toe-illustration.png"],
-      [/What Is Glucosamine/i, "/supplements/glucosamine", "/images/glucosamine-capsule-knee-joint-illustration.png"],
+      [/Living With Gout/i, "/blog/gout-symptoms-treatment-self-management", "/openverse/gout-flare-big-toe-illustration.webp"],
+      [/What Is Glucosamine/i, "/supplements/glucosamine", "/images/glucosamine-capsule-knee-joint-illustration.webp"],
     ] as const) {
       const link = guides.getByRole("link", { name });
       await expect(link).toHaveAttribute("href", href);
