@@ -6998,7 +6998,10 @@
         "@type": "Person",
         "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
         "name": "Louis Maxwell",
-        "jobTitle": ["Operations Director", "Band 8 Advanced Physiotherapy Practitioner"]
+        "jobTitle": [
+          "Operations Director",
+          "Band 8 Advanced Physiotherapy Practitioner"
+        ]
       },
       "description": "Living With Arthritis is a registered charity in England and Wales no. 1218461, not part of any other arthritis organisation, publishing free educational guidance about arthritis, exercise, diet, benefits and self-management for people across the United Kingdom.",
       "email": "info@livingwitharthritis.org.uk",
@@ -8269,8 +8272,8 @@
     "bodyHtml": "<p>Living With Arthritis publishes educational information about arthritis and related everyday concerns. Articles, exercises, tools, downloads and help-chat responses do not replace an individual assessment, diagnosis or treatment plan from a qualified healthcare professional.</p><p>People&#x27;s symptoms, medicines and circumstances differ. Discuss treatment decisions with your GP, pharmacist, rheumatology team, physiotherapist or other appropriate clinician. Follow your prescriber&#x27;s instructions and medicine information; this website does not determine your dose or how to start, stop or change a medicine.</p><p>Check each guide&#x27;s sources, date and stated review status. An editorial source check is not the same as specialist clinical or welfare-rights review, and an author&#x27;s self-review is not independent review. Information and official rules can change. Use current official guidance and seek individual advice when needed.</p><p>Tools and help chat cannot examine you or provide emergency care. Do not wait for an online response if you need medical help. Follow the urgent-care guidance on this page, using the service for the part of the UK where you are.</p><p>External links lead to other organisations&#x27; information and services. Check their current guidance and whether it applies to your location and circumstances. Questions about the website can be sent through its current contact page; that is not an urgent medical-care route.</p><h2>When to seek urgent care</h2><h3>Call 999 for a life-threatening emergency</h3><p>Examples include a suspected heart attack or stroke, severe difficulty breathing, unconsciousness, severe uncontrolled bleeding or a severe allergic reaction. Follow the emergency call handler&#x27;s instructions. Do not use this website or wait for a charity response instead of seeking help.</p><h3>Back pain with new neurological warning signs</h3><p>If you have back pain with new bladder or bowel changes, loss of feeling around the genitals or anus, or pain, tingling, weakness or numbness in both legs, call 999 or go to A&amp;E immediately.</p><h3>A suddenly painful, hot or swollen joint</h3><p>Ask for an urgent GP appointment or urgent clinical advice if a joint becomes suddenly severely painful and swollen, the skin is hot or red, or joint pain comes with fever, shivering or feeling unwell. Use 111 where available, or your local urgent-care route in Northern Ireland. Call 999 if there are life-threatening symptoms.</p><h3>Mental health danger and urgent support</h3><p>Call 999 or go to A&amp;E if someone&#x27;s life is at risk or you cannot keep yourself or someone else safe. For urgent mental health help without immediate danger, use your local NHS or health-service crisis route. Emotional-support lines are not a replacement for emergency care.</p><h3>Urgent non-emergency help across the UK</h3><p>England: NHS 111. Scotland: NHS 24 on 111, with your own GP the usual route for urgent advice during normal working hours. Wales: NHS 111 Wales. Northern Ireland: contact your GP or local GP out-of-hours service; Phone First is available in some Trust areas.</p>"
   },
   "/helpline": {
-    "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm",
-    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 10am to 4pm, for free, confidential advice on your diagnosis and…",
+    "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm | Living With Arthritis",
+    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 10am to 4pm, for free, confidential advice on your diagnosis and benefits.",
     "question": "Arthritis helpline",
     "answer": "Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
     "updatedAt": "2026-11-29",
@@ -8337,7 +8340,7 @@
     ]
   },
   "/community/connect-groups": {
-    "title": "Arthritis Peer Support Groups: Connect Groups and UK Options",
+    "title": "Arthritis Peer Support Groups: Connect Groups and UK Options | Living With Arthritis",
     "description": "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
     "question": "Arthritis peer support groups",
     "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
@@ -8397,8 +8400,8 @@
     ]
   },
   "/guides/caring-for-someone-with-arthritis": {
-    "title": "Caring for Someone With Arthritis: Who to Contact in the UK",
-    "description": "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS…",
+    "title": "Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis",
+    "description": "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS links.",
     "question": "Caring for someone with arthritis: who to contact",
     "answer": "If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.",
     "updatedAt": "2026-11-28",
@@ -8449,8 +8452,8 @@
     ]
   },
   "/guides/what-causes-joint-pain": {
-    "title": "What Causes Joint Pain? Causes and When to Get Help",
-    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP, based…",
+    "title": "What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis",
+    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP, based on NHS advice.",
     "question": "What causes joint pain?",
     "answer": "Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.",
     "updatedAt": "2026-11-29",
@@ -8496,8 +8499,8 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/can-arthritis-be-prevented": {
-    "title": "Can Arthritis Be Prevented? What Lowers Your Risk",
-    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change…",
+    "title": "Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis",
+    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change, and how to stop it getting worse.",
     "question": "Can arthritis be prevented?",
     "answer": "Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.",
     "updatedAt": "2026-11-29",
@@ -8555,8 +8558,8 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/newly-diagnosed-rheumatoid-arthritis": {
-    "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do",
-    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team…",
+    "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis",
+    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team, with NHS and NICE links.",
     "question": "Newly diagnosed with rheumatoid arthritis: what to do",
     "answer": "If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.",
     "updatedAt": "2026-11-29",
@@ -8606,8 +8609,8 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/pip-assessment-arthritis": {
-    "title": "How Does the PIP Assessment Work for Arthritis? (UK)",
-    "description": "How the PIP assessment works if you have arthritis: the 12 activities, how points add up, the 'reliably' test, what happens on the day and explaining…",
+    "title": "How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis",
+    "description": "How the PIP assessment works if you have arthritis: the 12 activities, how points add up, the 'reliably' test, what happens on the day and explaining flares.",
     "question": "How does the PIP assessment work for arthritis?",
     "answer": "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.",
     "updatedAt": "2026-11-29",
@@ -8669,7 +8672,7 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/causes-of-joint-pain-over-50": {
-    "title": "Causes of Joint Pain Over 50: When to See a GP (UK)",
+    "title": "Causes of Joint Pain Over 50: When to See a GP (UK) | Living With Arthritis",
     "description": "Common causes of joint pain after 50, from osteoarthritis to polymyalgia rheumatica, gout and rheumatoid arthritis, and NHS advice on when to see a GP.",
     "question": "What causes joint pain over 50?",
     "answer": "Joint pain is common as you get older. Osteoarthritis is the most common type of arthritis in the UK, and a GP may suspect it from age 45. Polymyalgia rheumatica is rare under 50. Gout, rheumatoid arthritis, bursitis and menopause can also cause joint pain. See a GP if pain stops normal activities or lasts more than 2 weeks.",
@@ -8724,8 +8727,8 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/frailty-and-arthritis": {
-    "title": "Frailty and Arthritis: Staying Strong and Steady (UK)",
-    "description": "What frailty is, how arthritis pain and stiffness can add to it, and NHS advice on strength, balance, preventing falls and getting help, plus free UK…",
+    "title": "Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis",
+    "description": "What frailty is, how arthritis pain and stiffness can add to it, and NHS advice on strength, balance, preventing falls and getting help, plus free UK support.",
     "question": "Frailty and arthritis: how to stay strong and steady",
     "answer": "NHS England describes frailty as losing your in-built reserves, so a minor illness or a fall can have a big effect. It is more common with age, and arthritis can make staying active harder. The NHS advises being active every day, doing strength and balance activities on at least 2 days a week, and seeing a GP after a fall.",
     "updatedAt": "2026-11-29",
@@ -8779,7 +8782,7 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/uk-arthritis-helplines-and-support": {
-    "title": "UK Arthritis Helplines Compared: Who to Call (UK guide)",
+    "title": "UK Arthritis Helplines Compared: Who to Call (UK guide) | Living With Arthritis",
     "description": "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
     "question": "UK arthritis helplines and support: who to call",
     "answer": "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
@@ -8838,7 +8841,7 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/carer-support-arthritis-uk": {
-    "title": "Support for Carers of Someone With Arthritis (UK guide)",
+    "title": "Support for Carers of Someone With Arthritis (UK guide) | Living With Arthritis",
     "description": "Help for you as a carer of someone with arthritis: Carer's Allowance (Carer Support Payment in Scotland), Carer's Credit, assessments, leave and helplines.",
     "question": "Support for you as a carer of someone with arthritis",
     "answer": "If you care for someone with arthritis for at least 35 hours a week, you may get Carer's Allowance (Carer Support Payment in Scotland), up to £86.45 a week. Carer's Credit can protect your State Pension if you care for 20 hours or more. A free carer's assessment from your council can lead to breaks and practical help.",
@@ -8901,7 +8904,7 @@
     "lastReviewed": "2026-11-29"
   },
   "/guides/home-exercises-for-arthritis": {
-    "title": "Home Exercises for Arthritis You Can Do in a Chair",
+    "title": "Home Exercises for Arthritis You Can Do in a Chair | Living With Arthritis",
     "description": "Simple strength and flexibility exercises you can do at home with arthritis, based on NHS and NICE guidance. Plain steps, and when to speak to your GP.",
     "question": "Home exercises for arthritis",
     "answer": "Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.",
@@ -8956,7 +8959,7 @@
     "lastReviewed": "2026-11-30"
   },
   "/guides/osteoarthritis-exercise-older-adults": {
-    "title": "Gentle Exercise for Older Adults With Osteoarthritis",
+    "title": "Gentle Exercise for Older Adults With Osteoarthritis | Living With Arthritis",
     "description": "How much activity adults aged 65 and over should aim for, how to start gently with osteoarthritis and where to get a plan. Based on NHS and NICE guidance.",
     "question": "Gentle exercise for older adults with osteoarthritis",
     "answer": "The NHS says adults aged 65 and over should be active every day, even lightly, and do strength, balance and flexibility activities on at least 2 days a week. For osteoarthritis, exercise is one of the most important treatments at any age. Start gently and agree a plan with your GP.",
@@ -9011,8 +9014,8 @@
     "lastReviewed": "2026-11-30"
   },
   "/guides/pip-resources-compared": {
-    "title": "PIP Help Compared: Where to Get PIP Guidance in the UK",
-    "description": "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how…",
+    "title": "PIP Help Compared: Where to Get PIP Guidance in the UK | Living With Arthritis",
+    "description": "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how the PIP assessment process works for arthritis.",
     "question": "PIP help compared: where to get guidance",
     "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
     "updatedAt": "2026-12-01",
@@ -9067,8 +9070,8 @@
     ]
   },
   "/guides/self-management-arthritis": {
-    "title": "Self-Management for Arthritis in Day-to-Day Life",
-    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares…",
+    "title": "Self-Management for Arthritis in Day-to-Day Life | Living With Arthritis",
+    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",
     "question": "Self-management for arthritis: what helps day to day",
     "answer": "Self-management means the things you do yourself, alongside your treatment, to live well with arthritis. The NHS advises keeping active, keeping to a healthy weight, pacing activities and using pain relief sensibly. The mix differs by type: exercise and weight matter most in osteoarthritis, while prescribed medicines control inflammation in rheumatoid arthritis.",
     "updatedAt": "2026-12-01",
@@ -9119,7 +9122,7 @@
     ]
   },
   "/guides/arthritis-diagnosis-guide": {
-    "title": "Arthritis Blood Tests Explained: What They Show (2026)",
+    "title": "Arthritis Blood Tests Explained: What They Show (2026) | Living With Arthritis",
     "description": "Which blood tests show arthritis? ESR, CRP, rheumatoid factor and anti-CCP explained in plain English, plus what results can and cannot prove. UK guide.",
     "question": "How is arthritis diagnosed?",
     "answer": "Arthritis is usually diagnosed by a GP or rheumatologist from your symptoms, an examination of your joints and, where needed, blood tests or scans. Osteoarthritis is often diagnosed from symptoms alone. Inflammatory types such as rheumatoid arthritis need blood tests and a prompt specialist referral, because early treatment protects joints.",
@@ -9175,8 +9178,8 @@
     ]
   },
   "/guides/first-rheumatology-appointment": {
-    "title": "Your First Rheumatology Appointment: How to Prepare",
-    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask, and what…",
+    "title": "Your First Rheumatology Appointment: How to Prepare | Living With Arthritis",
+    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask, and what happens at the appointment and afterwards.",
     "question": "How to prepare for your first rheumatology appointment",
     "answer": "Prepare for your first rheumatology appointment by tracking your symptoms for a few weeks: where it hurts, morning stiffness and how long it lasts, swelling and what helps. Take a list of your medicines, your questions and any recent test results. The specialist will examine your joints and may arrange blood tests or scans.",
     "updatedAt": "2026-12-01",
@@ -9223,7 +9226,7 @@
     ]
   },
   "/guides/hand-exercises-arthritis": {
-    "title": "Gentle Hand and Finger Exercises for Arthritis",
+    "title": "Gentle Hand and Finger Exercises for Arthritis | Living With Arthritis",
     "description": "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
     "question": "Hand exercises for arthritis",
     "answer": "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",
@@ -9271,7 +9274,7 @@
     ]
   },
   "/guides/hip-exercises-arthritis": {
-    "title": "Hip Exercises for Arthritis: A Gentle Home Exercise Guide",
+    "title": "Hip Exercises for Arthritis: A Gentle Home Exercise Guide | Living With Arthritis",
     "description": "Gentle hip exercises for arthritis to do at home: strengthening and mobility moves, how to progress safely, walking aids, and when to get help.",
     "question": "Hip exercises for arthritis at home",
     "answer": "The best hip exercises for arthritis strengthen the buttock and thigh muscles and keep the joint moving: bridges, sit-to-stands, side leg lifts and supported standing exercises, done little and often at home. Use a chair or worktop for balance, build up gradually, and keep pain at a manageable level.",
@@ -9319,8 +9322,8 @@
     ]
   },
   "/guides/arthritis-peer-support": {
-    "title": "Arthritis Peer Support: Finding a Support Group in the UK",
-    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our…",
+    "title": "Arthritis Peer Support: Finding a Support Group in the UK | Living With Arthritis",
+    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect Groups work.",
     "question": "Arthritis peer support groups: how to find and join one",
     "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and Arthritis UK, NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
     "updatedAt": "2026-12-02",
@@ -9371,8 +9374,8 @@
     ]
   },
   "/guides/supporting-someone-with-arthritis": {
-    "title": "Supporting Someone With Arthritis: Practical Help for Carers",
-    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to…",
+    "title": "Supporting Someone With Arthritis: Practical Help for Carers | Living With Arthritis",
+    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to call for advice.",
     "question": "Supporting someone with arthritis: practical help at home",
     "answer": "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday, 10am to 4pm) and Carers UK can advise you too.",
     "updatedAt": "2026-12-02",
