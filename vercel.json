@@ -9773,6 +9773,336 @@
       "statusCode": 301
     },
     {
+      "source": "/nhs-arthritis-exercises",
+      "destination": "/blog/arthritis-exercises-uk-clinical",
+      "statusCode": 301
+    },
+    {
+      "source": "/nhs-rheumatology-waiting-times-uk",
+      "destination": "/blog/rheumatology-waiting-times-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/food-supplements-for-joint-pain",
+      "destination": "/blog/best-supplements-joint-pain",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-medication-uk",
+      "destination": "/blog/arthritis-medication-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-and-weight-management-uk",
+      "destination": "/blog/weight-management-arthritis-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/swimming-for-arthritis-uk",
+      "destination": "/blog/swimming-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/turmeric-for-arthritis-uk",
+      "destination": "/blog/turmeric-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/mindfulness-meditation-chronic-pain",
+      "destination": "/blog/mindfulness-chronic-pain-arthritis-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/vitamin-d-arthritis-uk-risk",
+      "destination": "/blog/vitamin-d-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-and-cold-weather-uk",
+      "destination": "/blog/cold-weather-arthritis-uk-winter",
+      "statusCode": 301
+    },
+    {
+      "source": "/cold-weather-and-arthritis",
+      "destination": "/blog/cold-weather-arthritis-uk-winter",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-and-sleep-uk",
+      "destination": "/blog/how-to-sleep-with-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/glucosamine-vs-collagen-arthritis",
+      "destination": "/blog/glucosamine-vs-collagen",
+      "statusCode": 301
+    },
+    {
+      "source": "/hand-arthritis-exercises-uk",
+      "destination": "/blog/hand-exercises-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/hand-exercises-arthritis",
+      "destination": "/blog/hand-exercises-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-and-mental-health",
+      "destination": "/blog/arthritis-and-mental-health-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-diet-myths-debunked",
+      "destination": "/blog/arthritis-and-diet-myths-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-fatigue-management",
+      "destination": "/blog/arthritis-fatigue-management-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-exercises",
+      "destination": "/blog/arthritis-exercises-uk-clinical",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-supplements-uk",
+      "destination": "/blog/best-supplements-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/gardening-with-arthritis-uk",
+      "destination": "/blog/arthritis-and-gardening-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/meal-planning-arthritis-uk",
+      "destination": "/blog/arthritis-meal-planning-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/mindfulness-for-chronic-pain-uk",
+      "destination": "/blog/mindfulness-chronic-pain-arthritis-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/natural-pain-relief-arthritis-uk",
+      "destination": "/blog/arthritis-pain-relief-natural",
+      "statusCode": 301
+    },
+    {
+      "source": "/all-over-body-pain-possible-causes",
+      "destination": "/blog/arthritis-symptoms-what-to-do-next",
+      "statusCode": 301
+    },
+    {
+      "source": "/ankylosing-spondylitis-in-men-signs-and-age-of-onset",
+      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/ankylosing-spondylitis-meaning-and-symptoms",
+      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/ankylosing-spondylitis-stages-is-there-a-stage-4",
+      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/anti-inflammatory-diet-for-knee-and-hip-arthritis",
+      "destination": "/blog/anti-inflammatory-diet",
+      "statusCode": 301
+    },
+    {
+      "source": "/anxiety-and-joint-pain-understanding-the-connection",
+      "destination": "/blog/anxiety-arthritis-uk-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-in-the-shoulder-symptoms-and-treatment",
+      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/arthritis-new-to-uk-guide",
+      "destination": "/blog/arthritis-health-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/biologics-for-rheumatoid-arthritis-in-the-uk",
+      "destination": "/blog/nhs-access-to-biologics-how-the-approval-pathway-works",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-you-work-with-osteoarthritis-practical-uk-advice",
+      "destination": "/blog/arthritis-and-work-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/dla-for-arthritis-uk",
+      "destination": "/blog/lwa-archive-disability-living-allowance-and-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/dmard-blood-tests-why-monitoring-matters",
+      "destination": "/blog/arthritis-blood-tests-explained-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/dmards-vs-biologics-arthritis-treatment-explained",
+      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/early-signs-of-arthritis",
+      "destination": "/blog/arthritis-symptoms-what-to-do-next",
+      "statusCode": 301
+    },
+    {
+      "source": "/enthesitis-and-arthritis-why-tendon-attachments-hurt",
+      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/fibro-fog-what-helps-concentration-problems",
+      "destination": "/blog/arthritis-fatigue-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/ginger-root-for-arthritis-pain-evidence-and-precautions",
+      "destination": "/blog/ginger-root-natural-anti-inflammatory",
+      "statusCode": 301
+    },
+    {
+      "source": "/good-exercises-for-knee-arthritis",
+      "destination": "/blog/knee-exercises-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/hand-exercises-for-arthritis-imported-batch8",
+      "destination": "/blog/hand-exercises-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-is-fibromyalgia-diagnosed",
+      "destination": "/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-claim-pip-for-arthritis",
+      "destination": "/blog/pip-for-arthritis-how-to-build-a-strong-application",
+      "statusCode": 301
+    },
+    {
+      "source": "/is-arthritis-a-disability-uk",
+      "destination": "/blog/your-workplace-rights-with-arthritis-the-equality-act-2010",
+      "statusCode": 301
+    },
+    {
+      "source": "/is-turmeric-good-for-knee-pain",
+      "destination": "/blog/turmeric-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/living-with-gout",
+      "destination": "/blog/gout-symptoms-treatment-self-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/living-with-osteoarthritis-everyday-ways-to-stay-active",
+      "destination": "/blog/walking-with-arthritis-start-build-up-keep-going",
+      "statusCode": 301
+    },
+    {
+      "source": "/medical-management-of-arthritis",
+      "destination": "/blog/arthritis-medication-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/pip-for-arthritis-eligibility",
+      "destination": "/blog/pip-for-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/polymyalgia-rheumatica-alternatives-and-safe-treatment",
+      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/pregnancy-and-arthritis",
+      "destination": "/blog/pregnancy-and-arthritis-what-uk-guidelines-recommend",
+      "statusCode": 301
+    },
+    {
+      "source": "/protein-and-joint-pain-what-you-need-to-know",
+      "destination": "/blog/protein-requirements-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/psoriatic-arthritis-in-the-uk-symptoms-and-support",
+      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/shoulder-pain-causes-treatment",
+      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/spondylitis-and-lower-back-pain-recognising-inflammation",
+      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/tens-machine-cancer-safety",
+      "destination": "/blog/tens-machines-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/tens-machine-for-joint-muscle-pain",
+      "destination": "/blog/tens-machines-arthritis-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/turmeric-and-ibs-could-it-affect-digestion",
+      "destination": "/blog/turmeric-curcumin-arthritis-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/turmeric-for-arthritis-pain-inflammation",
+      "destination": "/blog/turmeric-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/turmeric-for-fibromyalgia-pain-what-is-known",
+      "destination": "/blog/turmeric-curcumin-arthritis-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/water-aerobics-for-arthritis-benefits-and-safety",
+      "destination": "/blog/aquatic-therapy-arthritis-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/weight-training-with-arthritis",
+      "destination": "/blog/arthritis-friendly-gym-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-causes-gout",
+      "destination": "/blog/gout-symptoms-treatment-self-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/coventry/waiting-list-help",
+      "destination": "/arthritis-support/coventry",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

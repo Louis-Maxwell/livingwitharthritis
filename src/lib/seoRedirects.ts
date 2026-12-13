@@ -295,10 +295,17 @@ function resolveOnce(path: string): string | null {
     return base === path ? "/" : base;
   }
 
-  // Bare /{published-slug} (missing /blog/) — common soft-404 share typo.
+  // Bare /{slug} (missing /blog/) — common soft-404 share typo. Legacy
+  // renamed slugs resolve straight to the current article in one hop
+  // (mirrors the bare-legacy stubs in scripts/seo-redirect-map.mjs);
+  // published slugs resolve to themselves under /blog/.
   const bareBlog = path.match(/^\/([^/]+)$/);
-  if (bareBlog && PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
-    return `/blog/${bareBlog[1]}`;
+  if (bareBlog) {
+    const legacyDest = BLOG_SLUG_REDIRECTS[bareBlog[1]];
+    if (legacyDest) return `/blog/${legacyDest}`;
+    if (PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
+      return `/blog/${bareBlog[1]}`;
+    }
   }
 
   const blogMatch = path.match(/^\/blog\/([^/]+)$/);
