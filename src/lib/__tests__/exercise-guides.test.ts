@@ -1,5 +1,6 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
+import { fitSeoDescription } from "../technicalSeo.mjs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { EXERCISE_GUIDES } from "@/data/exerciseGuides";
@@ -12,7 +13,7 @@ describe("exercise guides (30 Nov 2026)", () => {
   it("static head matches the visible answer and FAQ exactly (run bun scripts/sync-support-head.ts)", () => {
     for (const page of EXERCISE_GUIDES) {
       expect(head[page.path]?.answer, page.path).toBe(page.answer);
-      expect(head[page.path]?.description).toBe(page.description);
+      expect(head[page.path]?.description).toBe(fitSeoDescription(page.description));
       expect(head[page.path]?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
     }
   });

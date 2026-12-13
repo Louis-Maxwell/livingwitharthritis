@@ -1,5 +1,6 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
+import { fitSeoDescription } from "../technicalSeo.mjs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ROUND2_GUIDES } from "@/data/round2Guides";
@@ -16,7 +17,7 @@ describe("Round-2 guides from Searchable and NIMT gaps (1 Dec 2026)", () => {
     for (const page of ROUND2_GUIDES) {
       const h = head[page.path];
       expect(h?.answer, page.path).toBe(page.answer);
-      expect(h?.description).toBe(page.description);
+      expect(h?.description).toBe(fitSeoDescription(page.description));
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       // No clinical-review record for these guides: Louis has not reviewed
       // them yet, so neither the records nor the static head may claim one.
