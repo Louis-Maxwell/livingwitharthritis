@@ -156,6 +156,15 @@ export function exactRedirects() {
     add(`/blog/${slug}`, `/blog/${dest}`);
   }
 
+  // Bare legacy slugs (missing /blog/ prefix) → renamed article in one hop.
+  // Without a stub these soft-404 as the homepage shell on Lovable, which
+  // ignores _redirects. First-wins add() above protects any collision with
+  // an exact entry; verified zero collisions with live routes/published
+  // slugs (legacy keys are by definition unpublished).
+  for (const [slug, dest] of Object.entries(BLOG_SLUG_REDIRECTS)) {
+    add(`/${slug}`, `/blog/${dest}`);
+  }
+
   for (const [alias, city] of Object.entries(CITY_HUB_ALIASES)) {
     add(`/arthritis-support/${alias}`, `/arthritis-support/${city}`);
   }

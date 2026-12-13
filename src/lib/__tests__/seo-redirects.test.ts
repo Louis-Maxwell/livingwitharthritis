@@ -226,4 +226,15 @@ describe("isIndexableCityHubPath", () => {
     );
   });
 
+  it("301s bare legacy (renamed) blog slugs onto the current article in one hop", () => {
+    // Legacy keys are unpublished, so without this they soft-404ed as the
+    // homepage shell; the destination is the renamed slug, not /blog/{legacy}.
+    expect(resolveSeoRedirect("/cycling-with-arthritis")).toBe(
+      "/blog/arthritis-and-cycling-uk",
+    );
+    expect(resolveSeoRedirect("/psoriatic-vs-rheumatoid-arthritis")).toBe(
+      "/blog/psoriatic-arthritis-vs-rheumatoid-arthritis-tests-treatments",
+    );
+  });
+
 });
