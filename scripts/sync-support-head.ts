@@ -15,6 +15,7 @@ import { EXERCISE_GUIDES } from "../src/data/exerciseGuides";
 import { ROUND2_GUIDES } from "../src/data/round2Guides";
 import { ROUND3_GUIDES } from "../src/data/round3Guides";
 import { ROUND4_GUIDES } from "../src/data/round4Guides";
+import { fitSeoTitle, fitSeoDescription } from "../src/lib/technicalSeo.mjs";
 const REVIEWED = (JSON.parse(readFileSync("src/data/reviewRecords.json", "utf8")) as { pages: Record<string, string> }).pages;
 
 const PATH = "scripts/ai-head-data.json";
@@ -51,8 +52,8 @@ const BREADCRUMB: Record<string, string> = {
 
 for (const page of SUPPORT_PAGES) {
   data[page.path] = {
-    title: `${page.title} | Living With Arthritis`,
-    description: page.description,
+    title: fitSeoTitle(`${page.title} | Living With Arthritis`, { brand: false }),
+    description: fitSeoDescription(page.description),
     question: page.h1,
     answer: page.answer,
     updatedAt: page.updatedAt,
@@ -63,8 +64,8 @@ for (const page of SUPPORT_PAGES) {
 }
 for (const page of [...ANSWER_GUIDES, ...NIMT_GUIDES, ...EXERCISE_GUIDES, ...ROUND2_GUIDES, ...ROUND3_GUIDES, ...ROUND4_GUIDES]) {
   data[page.path] = {
-    title: `${page.title} | Living With Arthritis`,
-    description: page.description,
+    title: fitSeoTitle(`${page.title} | Living With Arthritis`, { brand: false }),
+    description: fitSeoDescription(page.description),
     question: page.h1,
     answer: page.answer,
     updatedAt: page.updatedAt,

@@ -12,6 +12,7 @@ import { healthTopics, type HealthTopicSection } from "../src/data/healthTopics"
 import { getLibraryTopicSeo, type ExtraSection } from "../src/data/libraryTopicSeo";
 import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
 import { LIBRARY_META_DESCRIPTIONS } from "../src/data/libraryMetaDescriptions";
+import { fitSeoDescription, fitSeoTitle } from "../src/lib/technicalSeo.mjs";
 
 const OUT = resolve("scripts/library-head-data.json");
 
@@ -62,16 +63,16 @@ export function buildLibraryHeadData() {
 
     const seo = getLibraryTopicSeo(topic.slug);
     const heading = seo?.h1 ?? topic.title;
-    const title = (seo?.title ?? `${topic.title} | Living With Arthritis`).slice(
-      0,
-      115,
+    const title = fitSeoTitle(
+      seo?.title ?? `${topic.title} | Living With Arthritis`,
+      { brand: false },
     );
-    const description = (
+    const description = fitSeoDescription(
       seo?.description ||
-      LIBRARY_META_DESCRIPTIONS[topic.slug] ||
-      topic.subtitle ||
-      `${topic.title} — plain-English information from Living With Arthritis.`
-    ).slice(0, 158);
+        LIBRARY_META_DESCRIPTIONS[topic.slug] ||
+        topic.subtitle ||
+        `${topic.title} — plain-English information from Living With Arthritis.`,
+    );
     const extra = seo?.extraSections ?? [];
     const bodyHtml = [...topic.sections, ...extra].map(sectionHtml).join("");
 

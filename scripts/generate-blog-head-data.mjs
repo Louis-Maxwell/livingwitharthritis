@@ -34,7 +34,7 @@ import { stripTags } from './lib/strip-tags.mjs';
 import { htmlToPlainText } from '../src/lib/plainText.mjs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fitSeoTitle } from '../src/lib/technicalSeo.mjs';
+import { fitSeoDescription, fitSeoTitle } from '../src/lib/technicalSeo.mjs';
 
 export function extractBlogFaqs(content) {
     if (!content) return [];
@@ -192,7 +192,7 @@ export function buildEntry(row, extractFaqs, coverMap) {
 
   const entry = {
     title: buildPageTitle(headline),
-    description: clipText(description, 158),
+    description: fitSeoDescription(clipText(description, 158)),
     question: row.title,
     answer: answer ? clipText(answer, 600) : undefined,
     breadcrumb: headline,

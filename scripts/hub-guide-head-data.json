@@ -1,7 +1,7 @@
 {
   "/treatments/drug-guide": {
-    "title": "Arthritis Medicines Explained: A Plain-English UK Guide | Living With Arthritis",
-    "description": "What each type of arthritis medicine does, from painkillers to DMARDs and biologics, how long they take to work, typical monitoring and what to ask your team.",
+    "title": "Arthritis Medicines Explained: A Plain-English UK Guide",
+    "description": "What each type of arthritis medicine does, from painkillers to DMARDs and biologics, how long they take to work, typical monitoring and what to ask your…",
     "question": "Arthritis medicines explained: a plain-English guide",
     "answer": "Arthritis medicines fall into two broad groups: those that ease symptoms such as pain and stiffness, and those that calm the underlying disease in inflammatory arthritis. Painkillers work within hours; disease-modifying medicines usually take weeks to months. Your rheumatology team or GP will choose and adjust them with you, so never start, stop or change a dose on your own.",
     "breadcrumb": "Medicines guide",
@@ -61,7 +61,7 @@
   },
   "/treatments/surgery-options": {
     "title": "Arthritis Surgery Options | Living With Arthritis",
-    "description": "An overview of arthritis operations in the UK, from arthroscopy and fusion to joint replacement: who they help, recovery times and what to ask your surgeon.",
+    "description": "An overview of arthritis operations in the UK, from arthroscopy and fusion to joint replacement: who they help, recovery times and what to ask your…",
     "question": "Arthritis surgery options: from keyhole to joint replacement",
     "answer": "Surgery is usually considered when arthritis pain or stiffness is seriously limiting your life and non-surgical treatment has been tried properly. Joint replacement is the most common operation, but fusion, realignment and smaller procedures also have a place. The right choice depends on the joint, your symptoms, your health and what matters most to you.",
     "breadcrumb": "Surgery options",
@@ -97,8 +97,8 @@
     ]
   },
   "/treatments/complementary-therapies": {
-    "title": "Complementary Therapies for Arthritis: What Evidence Says | Living With Arthritis",
-    "description": "Acupuncture, massage, supplements, tai chi and more: an honest guide to complementary therapies for arthritis, their evidence, costs, safety and interactions.",
+    "title": "Complementary Therapies for Arthritis: What Evidence Says",
+    "description": "Acupuncture, massage, supplements, tai chi and more: an honest guide to complementary therapies for arthritis, their evidence, costs, safety and…",
     "question": "Complementary therapies for arthritis: what the evidence says",
     "answer": "Recommendations depend on the condition. For osteoarthritis, NICE recommends tailored exercise and advises against offering acupuncture, dry needling, TENS or glucosamine. For rheumatoid arthritis, some complementary therapies may give short-term symptom relief, but evidence for long-term benefit is limited. None should replace prescribed treatment. Ask your pharmacist or healthcare team about safety and interactions before trying a therapy.",
     "breadcrumb": "Complementary therapies",
@@ -206,8 +206,8 @@
     ]
   },
   "/guides/travel-with-arthritis": {
-    "title": "Travelling With Arthritis: Plan Ahead and Enjoy the Trip | Living With Arthritis",
-    "description": "Travel with arthritis made easier: packing medicines and biologics, airport and rail assistance, insurance, travel vaccines, pacing long journeys and flares abroad.",
+    "title": "Travelling With Arthritis: Plan Ahead and Enjoy the Trip",
+    "description": "Travel with arthritis made easier: packing medicines and biologics, airport and rail assistance, insurance, travel vaccines, pacing long journeys and…",
     "question": "Travelling with arthritis: plan ahead and enjoy the trip",
     "answer": "With some planning, most people with arthritis can travel comfortably. Carry your medicines in hand luggage with a copy of your prescription, book free assistance at airports and stations, declare your condition on travel insurance, check vaccine advice early if you take immunosuppressants, and build rest into your plans so a long journey does not trigger a flare.",
     "breadcrumb": "Travel",

@@ -1,5 +1,6 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
+import { fitSeoDescription } from "../technicalSeo.mjs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ANSWER_GUIDES, NEWLY_DIAGNOSED_SUPPORT_FAQ } from "@/data/answerGuides";
@@ -13,7 +14,7 @@ describe("answer-first guides for unbranded questions (29 Nov 2026)", () => {
   it("static head matches the visible answer and FAQ exactly (run bun scripts/sync-support-head.ts)", () => {
     for (const page of ANSWER_GUIDES) {
       expect(head[page.path]?.answer, page.path).toBe(page.answer);
-      expect(head[page.path]?.description).toBe(page.description);
+      expect(head[page.path]?.description).toBe(fitSeoDescription(page.description));
       expect(head[page.path]?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
     }
     expect(head["/guides/newly-diagnosed"].faqs?.[0]).toEqual({ q: NEWLY_DIAGNOSED_SUPPORT_FAQ.question, a: NEWLY_DIAGNOSED_SUPPORT_FAQ.answer });

@@ -1,5 +1,6 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
+import { fitSeoDescription } from "../technicalSeo.mjs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { NIMT_GUIDES } from "@/data/nimtGuides";
@@ -16,7 +17,7 @@ describe("AI-search plan guides (29 Nov 2026)", () => {
     for (const page of NIMT_GUIDES) {
       const h = head[page.path];
       expect(h?.answer, page.path).toBe(page.answer);
-      expect(h?.description).toBe(page.description);
+      expect(h?.description).toBe(fitSeoDescription(page.description));
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       expect(records.pages[page.path], page.path).toBe("2026-11-29");
       expect(h?.reviewedBy).toBe("Louis Maxwell");
