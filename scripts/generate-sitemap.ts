@@ -5,14 +5,13 @@
 // Growth-lever policy (not SEO theatre):
 //   - List indexable visitor-job URLs Google should crawl.
 //   - Omit thin/utility shells (search UI, AI meta pages, product SKUs, etc.).
-//   - Emit <lastmod> on every URL, in W3C date form (YYYY-MM-DD).
+//   - Emit <lastmod> in W3C date form (YYYY-MM-DD) for evidenced dates only.
 //   - Prefer the last git commit that touched the page's source file.
 //     Fall back to a real content date (blog JSON, head-data updatedAt /
 //     lastReviewed / dateModified, a literal date in the page source, or a
 //     shared review date the template actually renders). Do not keep a
 //     previous sitemap date just because an earlier run wrote one.
-//   - When none of those exist, use the build date. Do not replace a real
-//     content date with the build date.
+//   - When none of those exist, omit this optional field. Never use build day.
 //   - Omit <priority> and <changefreq> — Google ignores them.
 //
 // Run manually:  bun scripts/generate-sitemap.ts
@@ -25,15 +24,12 @@ import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
 // @ts-expect-error plain .mjs helper
 import { reviewRecordFor } from "./lib/review-records.mjs";
 import { readBlogCatalog } from "./lib/blog-posts.mjs";
-import { todayInLondon } from "./lib/london-date.mjs";
 import { blogContentLastmod } from "./lib/content-lastmod.mjs";
 import {
   BLOG_CATEGORY_KEYS,
   canonicalBlogCategoryKey,
 } from "../src/data/blogCategories";
 const BASE_URL = "https://livingwitharthritis.org.uk";
-/** W3C date (YYYY-MM-DD) for URLs with no content date. Stable for this run. */
-const BUILD_DATE = todayInLondon();
 
 /** Newest commit date per tracked path. First sighting wins because git log is newest-first. */
 function gitFileDates(): Map<string, string> {
@@ -575,16 +571,16 @@ function build(entries: SitemapEntry[]): string {
     seen.add(e.path);
     return true;
   });
-  // Every URL has a W3C lastmod. Google ignores priority/changefreq.
+  // lastmod is optional. Preserve the URL if we cannot date it.
   const urls = unique.map((e) => {
-    const lastmod = e.lastmod ?? BUILD_DATE;
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(lastmod)) {
+    const lastmod = e.lastmod;
+    if (lastmod && !/^\d{4}-\d{2}-\d{2}$/.test(lastmod)) {
       throw new Error(`[sitemap] invalid lastmod for ${e.path}: ${lastmod}`);
     }
     return [
       "  <url>",
       `    <loc>${BASE_URL}${e.path}</loc>`,
-      `    <lastmod>${lastmod}</lastmod>`,
+      ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
       "  </url>",
     ].join("\n");
   });
@@ -610,7 +606,7 @@ async function main() {
   const extraHeadDates = ["scripts/condition-head-data.json", "scripts/library-head-data.json",
     "scripts/editorial-head-data.json"].map(headDataLastmods);
 
-  function lastmodFor(path: string, extra?: string): string {
+  function lastmodFor(path: string, extra?: string): string | undefined {
     const file = sourceFileFor(path, routeFiles);
     const git = file ? asIsoDate(gitDates.get(file)) : undefined;
     if (git) return git;
@@ -625,7 +621,7 @@ async function main() {
         contentDates.get(path),
         review,
         ...extraHeadDates.map((m) => m.get(path)),
-      ) ?? BUILD_DATE
+      )
     );
   }
 
@@ -701,7 +697,8 @@ async function main() {
   for (const p of posts) {
     const postDate = asIsoDate(p.lastmod);
     const gitPost = asIsoDate(gitDates.get(`src/content/blog/posts/${p.slug}.json`));
-    entries.push({ path: `/blog/${p.slug}`, lastmod: gitPost ?? postDate ?? BUILD_DATE });
+    const lastmod = gitPost ?? postDate;
+    entries.push({ path: `/blog/${p.slug}`, ...(lastmod ? { lastmod } : {}) });
     newestPost = maxIsoDate(newestPost, postDate);
     if (p.category) {
       const category = canonicalBlogCategoryKey(p.category);
@@ -796,23 +793,14 @@ async function main() {
       !blogNoindex.has(e.path),
   );
 
-  for (const entry of cleaned) {
-    if (!entry.lastmod) entry.lastmod = BUILD_DATE;
-  }
-
   const xml = build(cleaned);
   writeFileSync(resolve("public/sitemap.xml"), xml);
   console.log(
     `[sitemap] wrote ${cleaned.length} entries (dropped ${entries.length - cleaned.length} locale/redirect URLs) -> public/sitemap.xml`,
   );
 
-  // Honest index (no fake locale sitemaps). lastmod = newest URL date.
-  // Keep the image and article sitemaps registered here so a regen cannot drop them.
-  const newest = cleaned
-    .map((e) => e.lastmod)
-    .filter((d): d is string => Boolean(d))
-    .sort()
-    .at(-1) ?? BUILD_DATE;
+  // An index lastmod would date the child XML file, not its newest page.
+  // Do not infer a child file modification date or change index membership.
   const indexXml = [
     `<?xml version="1.0" encoding="UTF-8"?>`,
     `<!-- Locale sitemaps removed: /es, /fr, /de and /pt were empty stubs that`,
@@ -820,14 +808,13 @@ async function main() {
     `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
     `  <sitemap>`,
     `    <loc>${BASE_URL}/sitemap.xml</loc>`,
-    `    <lastmod>${newest}</lastmod>`,
     `  </sitemap>`,
-    `  <sitemap><loc>${BASE_URL}/sitemap-images.xml</loc><lastmod>${newest}</lastmod></sitemap>`,
+    `  <sitemap><loc>${BASE_URL}/sitemap-images.xml</loc></sitemap>`,
     `</sitemapindex>`,
     "",
   ].join("\n");
   writeFileSync(resolve("public/sitemap-index.xml"), indexXml);
-  console.log(`[sitemap] wrote public/sitemap-index.xml` + (newest ? ` (lastmod ${newest})` : ""));
+  console.log(`[sitemap] wrote public/sitemap-index.xml`);
 
   // Also emit a slug list for the prerender pipeline. Sorted newest-first by
   // lastmod so `PRERENDER_LIMIT` can trim to the freshest N without missing
