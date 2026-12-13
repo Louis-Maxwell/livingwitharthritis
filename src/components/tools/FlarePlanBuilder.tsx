@@ -474,7 +474,7 @@ export default function FlarePlanBuilder() {
               section to your GP, pharmacist or rheumatology nurse. Ask them to
               agree what you can use during a flare, at what dose and for how long.
             </p>
-            <div className="mt-3 overflow-x-auto">
+            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Flare plan table">
               <table className="w-full min-w-[42rem] border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-border/60 text-left">
@@ -559,7 +559,7 @@ export default function FlarePlanBuilder() {
             <h3 id="flare-plan-part-7" className="font-display text-lg font-bold text-foreground">
               Part 7: Flare tracking table (7 days)
             </h3>
-            <div className="mt-3 overflow-x-auto">
+            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Flare plan table">
               <table className="w-full min-w-[42rem] border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-border/60 text-left">
@@ -753,7 +753,7 @@ function QuestionStep({
               This tool does not suggest any medicine or dose. It only writes down
               what your own clinician has already agreed with you.
             </p>
-            <div className="mt-4 space-y-6 overflow-x-auto">
+            <div className="mt-4 space-y-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Flare plan details">
               {answers.medicines.map((row, rowIndex) => (
                 <div key={rowIndex} className="min-w-[36rem] rounded-lg border border-border/50 p-4">
                   <p className="mb-3 text-sm font-semibold text-foreground">

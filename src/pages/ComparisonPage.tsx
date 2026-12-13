@@ -197,7 +197,7 @@ function StandardComparisonPage() {
 
               <section className="mb-12">
                 <h2 className="text-2xl font-bold mb-4">At a glance</h2>
-                <div className="overflow-x-auto rounded-2xl border border-border">
+                <div className="overflow-x-auto rounded-2xl border border-border" tabIndex={0} role="region" aria-label="Comparison table">
                   <table className="w-full text-sm">
                     <thead className="bg-secondary/20">
                       <tr>

@@ -12,7 +12,7 @@ export default function KeyFactsTable({
   sources: KeyFactSource[];
 }) {
   return (
-    <div className="my-6 overflow-x-auto">
+    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Key facts table">
       <table className="w-full text-sm border-collapse">
         <caption className="text-left font-semibold text-foreground mb-2">{caption}</caption>
         <thead>

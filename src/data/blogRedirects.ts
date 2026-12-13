@@ -237,7 +237,7 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "how-to-claim-pip-for-arthritis": "pip-for-arthritis-how-to-build-a-strong-application",
   "is-arthritis-a-disability-uk": "your-workplace-rights-with-arthritis-the-equality-act-2010",
   "is-turmeric-good-for-knee-pain": "turmeric-for-arthritis",
-  "living-with-gout": "lwa-archive-gout-causes-symptoms-and-treatment",
+  "living-with-gout": "gout-symptoms-treatment-self-management",
   "living-with-osteoarthritis-everyday-ways-to-stay-active": "walking-with-arthritis-start-build-up-keep-going",
   "medical-management-of-arthritis": "arthritis-medication-guide",
   "pip-for-arthritis-eligibility": "pip-for-arthritis-uk",
@@ -254,5 +254,5 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "turmeric-for-fibromyalgia-pain-what-is-known": "turmeric-curcumin-arthritis-evidence",
   "water-aerobics-for-arthritis-benefits-and-safety": "aquatic-therapy-arthritis-guide",
   "weight-training-with-arthritis": "arthritis-friendly-gym-guide",
-  "what-causes-gout": "lwa-archive-gout-causes-symptoms-and-treatment",
+  "what-causes-gout": "gout-symptoms-treatment-self-management",
 };

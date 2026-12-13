@@ -253,7 +253,7 @@ const ConditionSubpagePage = () => {
             </section>
             {(sub as typeof content.symptoms).table && (
               <section className="mb-10">
-                <div className="overflow-x-auto rounded-xl border border-border">
+                <div className="overflow-x-auto rounded-xl border border-border" tabIndex={0} role="region" aria-label="Data table">
                   <table className="w-full text-sm text-left">
                     <caption className="caption-top px-4 py-3 text-left font-semibold text-foreground">
                       {(sub as typeof content.symptoms).table!.caption}

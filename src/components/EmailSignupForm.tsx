@@ -160,7 +160,7 @@ const EmailSignupForm = memo(({
             <label htmlFor={inputId} className="block text-sm font-semibold text-foreground mb-2">
               {label}
             </label>
-            <p className="text-xs text-foreground/60 mb-3">
+            <p className="text-xs text-foreground mb-3">
               Practical guides and campaign updates when we have something useful to share. Unsubscribe anytime.
             </p>
           </div>
