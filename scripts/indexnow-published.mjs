@@ -5,7 +5,8 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ORIGIN, sitemapUrls, submitUrls } from './indexnow-ping.mjs';
 
-/** URLs added since the parent commit, or still present with a different lastmod. */
+/** New URLs, or existing URLs with a new explicit lastmod. Removing an
+ * unsupported optional date is not evidence that the page changed. */
 export function changedSitemapPaths(previousXml, currentXml) {
   const dates = (xml) => {
     const map = new Map();
@@ -25,7 +26,8 @@ export function changedSitemapPaths(previousXml, currentXml) {
   };
   const previous = dates(previousXml);
   const current = dates(currentXml);
-  return [...current.keys()].filter((path) => previous.get(path) !== current.get(path)).sort();
+  return [...current].filter(([path, date]) => !previous.has(path) ||
+    Boolean(date && previous.get(path) !== date)).map(([path]) => path).sort();
 }
 
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 5 * 1024 * 1024 }).trim();
