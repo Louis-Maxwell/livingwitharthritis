@@ -86,7 +86,7 @@ const NOT_FOUND_HTML = ${JSON.stringify(`<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found | Living With Arthritis</title>
+<title>Page Not Found (404) | Living With Arthritis</title>
 <meta name="description" content="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.">
 <meta name="robots" content="noindex, nofollow">
 </head>

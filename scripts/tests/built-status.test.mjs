@@ -66,7 +66,7 @@ test("redirects win over a stub file and unknown paths are a real 404", async ()
     );
     writeFileSync(
       join(dist, "404.html"),
-      '<!doctype html><title>Page not found | Living With Arthritis</title><meta name="robots" content="noindex, nofollow" /><h1>We could not find that page</h1>',
+      '<!doctype html><title>Page Not Found (404) | Living With Arthritis</title><meta name="robots" content="noindex, nofollow" /><h1>We could not find that page</h1>',
     );
     writeFileSync(
       join(dist, "shop/index.html"),

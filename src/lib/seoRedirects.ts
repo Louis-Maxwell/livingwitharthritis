@@ -110,6 +110,10 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/buddy": "/community/connect-groups",
   "/buddy/match": "/community/connect-groups",
   "/podcasts": "/community",
+  // Bing Webmaster 13 Dec 2026: legacy URLs Bing still crawls with no
+  // route. 301 to the closest live canonical page; kept out of sitemaps.
+  "/connect": "/community/connect-groups",
+  "/nhs-waiting-list-help": "/arthritis-waiting-list-help",
   "/exercise-hub": "/exercises",
   "/conditions": "/conditions/arthritis",
   // Flagship consolidation (Dec 2026, confirmed by Louis): "arthritis" /

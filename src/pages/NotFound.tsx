@@ -71,7 +71,7 @@ const NotFound = () => {
   return (
     <div className="min-h-dvh bg-background flex flex-col">
       <SeoHead
-        title="Page not found | Living With Arthritis"
+        title="Page Not Found (404) | Living With Arthritis"
         includeSiteName={false}
         description="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead."
         path={location.pathname}

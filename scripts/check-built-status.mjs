@@ -115,7 +115,7 @@ export async function checkBuiltSite(root) {
     if (!/noindex,\s*nofollow/i.test(unknown.body)) {
       failures.push("unknown route body is missing noindex, nofollow");
     }
-    if (!unknown.body.includes("Page not found")) {
+    if (!unknown.body.includes("Page Not Found (404)")) {
       failures.push("unknown route body is missing the not-found title");
     }
     if (homeTitle && unknown.body.includes(homeTitle)) {

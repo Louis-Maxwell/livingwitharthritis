@@ -9743,6 +9743,16 @@
       "statusCode": 301
     },
     {
+      "source": "/connect",
+      "destination": "/community/connect-groups",
+      "statusCode": 301
+    },
+    {
+      "source": "/nhs-waiting-list-help",
+      "destination": "/arthritis-waiting-list-help",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
