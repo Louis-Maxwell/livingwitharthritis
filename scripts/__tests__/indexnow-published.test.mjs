@@ -19,6 +19,11 @@ describe('production-gated IndexNow', () => {
     const current = `<urlset><url><loc>${ORIGIN}/guides/diet</loc><lastmod>2026-12-05</lastmod></url><url><loc>${ORIGIN}/guides/exercise</loc><lastmod>2026-11-01</lastmod></url><url><loc>${ORIGIN}/guides/benefits-pip</loc><lastmod>2026-12-05</lastmod></url></urlset>`;
     expect(changedSitemapPaths(previous, current)).toEqual(['/guides/benefits-pip', '/guides/diet']);
   });
+  it('does not submit an existing URL just because an unsupported lastmod was removed', () => {
+    const previous = `<urlset><url><loc>${ORIGIN}/guides/diet</loc><lastmod>2026-11-01</lastmod></url></urlset>`;
+    const current = `<urlset><url><loc>${ORIGIN}/guides/diet</loc></url><url><loc>${ORIGIN}/guides/new</loc></url></urlset>`;
+    expect(changedSitemapPaths(previous, current)).toEqual(['/guides/new']);
+  });
   it('selects changed published blog sources and changed ledger paths, not all URLs', () => {
     const files = ['src/content/blog/posts/example.json','src/content/blog/posts/draft.json','src/pages/App.tsx','src/data/content-modifications.json'];
     const current = file => file.includes('example') ? { slug: 'example', is_published: true } : file.includes('draft') ? { slug: 'draft', is_published: false } : { '/resources/tracker': { modified: '2026-11-17' }, '/same': { modified: '2026-01-01' }, '//foreign.test': {} };
