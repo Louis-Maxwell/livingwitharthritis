@@ -26,7 +26,6 @@ export const ARCHIVE_GUIDE_LINKS: HubArticleLink[] = [
   { slug: "lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment", title: "Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment", category: "Treatments & medicines" },
   { slug: "lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks", title: "Fractures and Arthritis: Understanding Bone Injury Risks", category: "Conditions" },
   { slug: "lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence", title: "Frailty and Arthritis: Maintaining Strength, Mobility and Independence", category: "Exercise & movement" },
-  { slug: "lwa-archive-gout-causes-symptoms-and-treatment", title: "Gout and Living With Arthritis: Symptoms, Treatment and Self-Management", category: "Treatments & medicines" },
   { slug: "lwa-archive-hand-osteoarthritis", title: "Arthritis in the Hands: Symptoms, Exercises and Daily Tips", category: "Conditions" },
   { slug: "lwa-archive-inflammation-and-arthritis", title: "Inflammation and Arthritis", category: "Conditions" },
   { slug: "lwa-archive-is-arthritis-hereditary", title: "Is Arthritis Hereditary?", category: "Conditions" },

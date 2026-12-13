@@ -16,8 +16,14 @@ describe('source-checked NICE safety corrections', () => {
         expect(data.faqs).toEqual([]);
       }
       expect(data.summaryReviewNote).toBe(safety[route].summaryReviewNote);
-      expect(data.reviewedBy).toBeUndefined();
-      expect(data.lastReviewed).toBeUndefined();
+      if (route === '/supplements/glucosamine') {
+        // Clinically reviewed by Louis Maxwell 12 Dec 2026 (reviewRecords).
+        expect(data.reviewedBy).toBe('Louis Maxwell');
+        expect(data.lastReviewed).toBe('2026-12-12');
+      } else {
+        expect(data.reviewedBy).toBeUndefined();
+        expect(data.lastReviewed).toBeUndefined();
+      }
       expect(JSON.stringify(data)).not.toMatch(/30[–-]50%|1,500|3,000|2,000%/);
     });
   }
