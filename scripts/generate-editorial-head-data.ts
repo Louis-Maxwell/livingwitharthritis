@@ -44,12 +44,12 @@ for (const [slug, term] of Object.entries(GLOSSARY_CONTENT)) {
   entries[`/glossary/${slug}`] = {
     title: fitSeoTitle(`${term.label}: meaning and arthritis care | Living With Arthritis`, { brand: false }),
     description: fitSeoDescription(term.short), question: term.label, answer: term.short,
-    breadcrumb: term.label, bodyHtml: `<p>${esc(term.body)}</p>`,
+    breadcrumb: term.label, bodyHtml: `<p>${esc(term.body)}</p>` + (term.context ? `<h2>Where you may see this term</h2><p>${esc(term.context)}</p>` : ''),
     definedTerm: { name: term.label, description: term.body },
     ...(term.editorialUpdatedAt ? { updatedAt: term.editorialUpdatedAt } : {}),
     ...(term.reviewNote ? { summaryReviewNote: term.reviewNote } : {}),
     ...(term.sources ? { sources: term.sources } : {}),
-    relatedLinks: [{ path: '/glossary', title: 'Arthritis glossary' }, ...(term.related || [])
+    relatedLinks: [{ path: '/glossary', title: 'Arthritis glossary' }, ...(term.guideLinks || []).map((l) => ({ path: l.path, title: l.label })), ...(term.related || [])
       .filter((s) => GLOSSARY_CONTENT[s]).map((s) => ({ path: `/glossary/${s}`, title: GLOSSARY_CONTENT[s].label }))],
   };
 }

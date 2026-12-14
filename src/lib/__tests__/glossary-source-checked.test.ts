@@ -12,7 +12,7 @@ describe("source-checked glossary replacements", () => {
       expect(GLOSSARY_ROUTES).toContain(`/glossary/${slug}`);
       expect(entry.body.split(/\s+/).length).toBeGreaterThanOrEqual(50);
       expect(entry.body.split(/\s+/).length).toBeLessThanOrEqual(100);
-      expect(entry.editorialUpdatedAt).toBe("2026-11-17");
+      expect(entry.editorialUpdatedAt).toBe("2026-12-14");
       expect(entry.reviewNote).toContain("not yet had an independent clinical review");
       expect(entry.sources?.length).toBeGreaterThanOrEqual(2);
       for (const source of entry.sources || []) expect(new URL(source.url).hostname).toMatch(/(^|\.)nhs\.uk$/);
@@ -27,7 +27,7 @@ describe("source-checked glossary replacements", () => {
         sources: entry.sources, summaryReviewNote: entry.reviewNote });
       expect(html).toContain(entry.body);
       expect(html).toContain(entry.reviewNote);
-      expect(html).toContain("Last updated 2026-11-17");
+      expect(html).toContain("Last updated 2026-12-14");
       expect(html).not.toContain("Clinically reviewed");
       for (const source of entry.sources || []) expect(html).toContain(source.url);
     }
