@@ -44,6 +44,17 @@ describe("library head data for GSC indexing", () => {
     expect(wordCount(page.bodyHtml)).toBeGreaterThan(500);
   });
 
+  it("keeps the approved knee urgent advice in the committed snapshot and first response", () => {
+    const path = "/library/knee-pain";
+    const committed = JSON.parse(readFileSync(resolve(process.cwd(), "scripts/library-head-data.json"), "utf8"));
+    expect(committed[path]).toEqual(data[path]);
+    expect(data[path].faqs?.at(-1)?.a).toContain("even without a fever");
+    const html = rewriteHead(TEMPLATE, path, data[path]);
+    expect(html).toContain("Do not wait for a fever.");
+    expect(html).toContain("Use NHS 111 in England or Wales");
+    expect(html).toContain("https://www.nhs.uk/conditions/septic-arthritis/");
+  });
+
   it("skips redirected library slugs such as glucosamine", () => {
     expect(data["/library/glucosamine"]).toBeUndefined();
     expect(data["/library/lupus"]).toBeTruthy();

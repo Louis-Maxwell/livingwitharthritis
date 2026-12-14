@@ -59,6 +59,14 @@ function pageJsonLd(): string {
     .join("\n");
 }
 
+it("renders knee urgent advice, official references and the matching FAQ schema", () => {
+  renderTopic("knee-pain");
+  expect(screen.getByText(/Do not wait for a fever/)).toBeTruthy();
+  expect(screen.getByRole("link", { name: "NHS: Septic arthritis" })).toBeTruthy();
+  expect(pageJsonLd()).toContain("even without a fever");
+  cleanup();
+});
+
 describe("library review status data", () => {
   it("keeps the three November25 revisions pending separate clinical review", () => {
     const pending = Object.entries(LIBRARY_REVIEW_STATUS)
