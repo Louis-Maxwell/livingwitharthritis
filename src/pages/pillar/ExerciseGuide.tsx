@@ -117,11 +117,11 @@ export default function ExerciseGuide() {
     <>
       <Helmet>
         <title>{enforceTitle(meta.title, { includeSiteName: false, route: "/guides/exercise" })}</title>
-        <meta name="description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
+        <meta name="description" content="How to exercise safely with arthritis: choosing activity types, pacing during flares, progressing gradually and knowing when to stop and get advice." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
       <meta property="og:title" content={meta.title} />
-      <meta property="og:description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
+      <meta property="og:description" content="How to exercise safely with arthritis: choosing activity types, pacing during flares, progressing gradually and knowing when to stop and get advice." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/exercise" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -131,13 +131,13 @@ export default function ExerciseGuide() {
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={meta.title} />
-      <meta name="twitter:description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
+      <meta name="twitter:description" content="How to exercise safely with arthritis: choosing activity types, pacing during flares, progressing gradually and knowing when to stop and get advice." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <PageSchema
         url="/guides/exercise"
         name="Exercising safely with arthritis: flares & progression"
-        description="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice."
+        description="How to exercise safely with arthritis: choosing activity types, pacing during flares, progressing gradually and knowing when to stop and get advice."
         medical={{ condition: "Arthritis" }}
         speakableSelector=".speakable-intro"
         breadcrumbs={[
@@ -196,7 +196,6 @@ export default function ExerciseGuide() {
         <EducationalDisclaimerBox lastReviewed="2026-11-10" />
         <TopicClusterNav path="/guides/exercise" />
       </div>
-      <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/exercise" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>

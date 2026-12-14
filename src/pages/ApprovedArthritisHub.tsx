@@ -30,7 +30,6 @@ interface HubSection {
 }
 interface HubPage {
   title: string;
-  seoTitle?: string;
   description: string;
   note: string;
   sections: HubSection[];
@@ -42,7 +41,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
   return <>
-    <SeoHead title={page.seoTitle ?? page.title} description={page.description} path={path} includeSiteName={!page.seoTitle} />
+    <SeoHead title={page.title} description={page.description} path={path} />
     {page.faqs.length > 0 && <Helmet><script type="application/ld+json">{JSON.stringify(faq)}</script></Helmet>}
     <Header />
     <main id="main-content">
@@ -68,7 +67,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
           {/* FAQPage JSON-LD is emitted above via Helmet; the accordion only renders the visible questions and answers so the schema matches the page content. */}
           <FaqAccordion idPrefix={faqIdPrefix} items={page.faqs.map(item => ({ question: item.q, answer: item.a }))} injectSchema={false} />
         </section>}
-        <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3"><li><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></li>{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
+        <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3">{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
       </div>
     </main>
     <Footer />

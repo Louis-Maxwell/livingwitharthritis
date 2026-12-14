@@ -55,8 +55,8 @@
     "updatedAt": "2026-12-02"
   },
   "/conditions/osteoarthritis": {
-    "title": "Osteoarthritis Guide: Symptoms, Treatment & Exercises",
-    "description": "Osteoarthritis symptoms, diagnosis and treatment: tailored exercise, weight management, pain relief, aids and when surgery may be considered.",
+    "title": "Osteoarthritis: Symptoms, Treatment and Exercises",
+    "description": "Osteoarthritis guide: what to do now, red flags, NICE NG226 diagnosis and core treatments, safe pain relief, exercise and flares.",
     "about": "Osteoarthritis",
     "question": "What is osteoarthritis?",
     "answer": "Osteoarthritis (OA) is the most common arthritis in the UK. It involves changes in the cartilage that cushions bone ends and in other joint tissues, most often in knees, hips, hands and spine. Pain is usually worse with use, morning stiffness is typically under 30 minutes, and NICE NG226 recommends therapeutic exercise, weight management where relevant, and information and support as core care.",
@@ -125,7 +125,7 @@
   },
   "/conditions/rheumatoid-arthritis": {
     "title": "Rheumatoid Arthritis: Symptoms, Treatment and Flares",
-    "description": "Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients.",
+    "description": "Rheumatoid arthritis (RA) in the UK: early symptoms, GP referral, DMARDs, flares and self-care — a plain-English guide for patients.",
     "about": "Rheumatoid arthritis",
     "question": "What is rheumatoid arthritis?",
     "answer": "Rheumatoid arthritis (RA) is an autoimmune condition where the immune system attacks the joint lining, causing pain, swelling and stiffness, usually first in the small joints of the hands and feet (NHS). If you are newly diagnosed, NICE NG100 says you should be offered a DMARD such as methotrexate as soon as possible, ideally within 3 months of persistent symptoms.",
@@ -878,8 +878,8 @@
     ]
   },
   "/guides/arthritis-pain-relief": {
-    "title": "Arthritis Pain Relief: What Helps & When to Get Help",
-    "description": "Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.",
+    "title": "Arthritis Pain Relief: Movement, Heat and Medicines",
+    "description": "Arthritis pain relief: what to do now, a flare plan, safe medicines in line with NICE, heat and cold, exercise, sleep and when to see your GP.",
     "question": "How do I relieve arthritis pain today?",
     "answer": "Use heat on stiff joints or a wrapped cold pack on hot, swollen ones, keep moving gently, and use pain relief your pharmacist or GP says suits you, such as an NSAID gel for knee osteoarthritis. Get same-day help for a hot, red, swollen joint with fever. Reviewed by Louis Maxwell, HCPC PH128483.",
     "updatedAt": "2026-11-04",
@@ -7094,8 +7094,8 @@
     }
   },
   "/guides/exercise": {
-    "title": "Exercising With Arthritis: Flares, Pacing & Safety",
-    "description": "How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice.",
+    "title": "Exercising safely with arthritis: flares & progression",
+    "description": "How to exercise safely with arthritis: choosing activity types, pacing during flares, progressing gradually and knowing when to stop and get advice.",
     "question": "What exercise is best for arthritis?",
     "answer": "Exercise is first-line care for osteoarthritis in the UK. Combine low-impact aerobic activity (walking, cycling, swimming), strengthening work for the muscles around the affected joint, and flexibility or balance work. Build up gradually; some discomfort that settles within 24 hours is expected and does not mean harm.",
     "breadcrumb": "Exercising safely",
@@ -7103,7 +7103,7 @@
   },
   "/guides/benefits-pip": {
     "title": "PIP for Arthritis: Points & Claims | Living With Arthritis",
-    "description": "How to claim PIP for arthritis: daily living and mobility points, the evidence that strengthens your claim, assessments, decisions and appeals.",
+    "description": "PIP for arthritis: how daily living and mobility points are scored, the evidence that helps your claim, and how to appeal a decision.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     "breadcrumb": "Benefits and PIP guide",
@@ -7270,7 +7270,7 @@
   },
   "/": {
     "title": "Living With Arthritis: Pain Relief & Flare-Up Help",
-    "description": "Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461.",
+    "description": "Free arthritis exercises, PIP guidance and practical support for joint pain and frailty, from Living With Arthritis, registered charity 1218461.",
     "question": "What is Living With Arthritis?",
     "answer": "Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.",
     "updatedAt": "2026-11-22",
@@ -7617,7 +7617,7 @@
   },
   "/exercises": {
     "title": "Arthritis exercises by joint | Living With Arthritis",
-    "description": "Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.",
+    "description": "Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.",
     "question": "What are good free physiotherapy exercises for arthritis at home?",
     "answer": "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic fitness, as a core treatment for osteoarthritis. The NHS advises regular low-impact activity like walking, swimming or yoga. Start with a few gentle repetitions, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.",
     "breadcrumb": "Exercises",
@@ -7858,7 +7858,7 @@
   },
   "/living-with-arthritis": {
     "title": "Daily living with arthritis | Living With Arthritis",
-    "description": "Daily living with arthritis: pacing, fatigue, sleep, equipment, work and benefits — practical, free daily-living help from Living With Arthritis.",
+    "description": "Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.",
     "question": "How can you live well with arthritis?",
     "answer": "Most types of arthritis cannot be cured, but symptoms and daily function can often be improved. Many people continue working, exercising and enjoying hobbies by combining treatment from their GP or rheumatology team with regular gentle movement, pacing, good sleep, helpful equipment and the right financial support.",
     "breadcrumb": "Daily living with arthritis",
@@ -8035,8 +8035,8 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/diet": {
-    "title": "Arthritis Diet: Mediterranean Foods, Limits and Meal Plan",
-    "description": "Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow.",
+    "title": "Arthritis Diet: Mediterranean Eating and Nutrition Guide",
+    "description": "Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis.",
     "question": "What is the best diet for arthritis?",
     "answer": "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NICE NG100 encourages people with rheumatoid arthritis to follow Mediterranean diet principles: more fruit, vegetables, fish and plant oils, less meat. No diet cures arthritis.",
     "breadcrumb": "Arthritis diet",
