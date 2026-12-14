@@ -1,6 +1,7 @@
 import ChildArthritisSafety from "@/components/conditions/ChildArthritisSafety";
 import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
 import { hasPriorityDirectAnswer } from "@/lib/priorityDirectAnswer";
+import { recordedRouteReview } from "@/lib/routeSchema";
 import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
 import { Suspense, type ReactNode, type ElementType } from "react";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
@@ -147,6 +148,15 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
   const ogUrl = data.slug === "ankylosing-spondylitis" && pathname.replace(/\/$/, "") === "/conditions/axial-spondyloarthritis"
     ? `${BASE}/conditions/axial-spondyloarthritis`
     : url;
+  // Clinical-review stamps only where src/data/reviewRecords.json records
+  // a review for this exact condition route. A pending revision, a priority
+  // direct-answer update, or simply no record all mean no review claim —
+  // never a hardcoded default date.
+  const recordedReview = recordedRouteReview(`/conditions/${data.slug}`);
+  const reviewPending =
+    data.reviewStatus === "pending" ||
+    hasPriorityDirectAnswer(`/conditions/${data.slug}`) ||
+    !recordedReview;
   const pageTitle = enforceTitle(distinctSeoTitle(data.metaTitle, data.name), { includeSiteName: true, route: `/conditions/${data.slug}` });
   const pageDescription = enforceDescription(data.metaDescription, `/conditions/${data.slug}`);
   const ogImage = resolveOgImage(data.slug, data.ogImage);
@@ -164,8 +174,8 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           signOrSymptom: data.symptoms,
           riskFactor: data.causes,
           image: ogImage,
-          lastReviewed: (data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : "2026-10-26",
-          reviewedBy: (data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : { name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483", profileUrl: "https://livingwitharthritis.org.uk/authors/maxwell" },
+          lastReviewed: reviewPending ? undefined : recordedReview,
+          reviewedBy: reviewPending ? undefined : { name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483", profileUrl: "https://livingwitharthritis.org.uk/authors/maxwell" },
         }}
         faqs={data.faqs}
         // No breadcrumbs prop: <PageBreadcrumb> below already injects its
@@ -444,7 +454,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           </div>
           <ClusterGpAndLinks path={`/conditions/${data.slug}`} badge />
           <UrgentHelpAndSources path={`/conditions/${data.slug}`} />
-          <EducationalDisclaimerBox lastReviewed={(data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? undefined : "2026-09-17"} reviewStatus={(data.reviewStatus === "pending" || hasPriorityDirectAnswer(`/conditions/${data.slug}`)) ? "pending" : "reviewed"} pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
+          <EducationalDisclaimerBox lastReviewed={reviewPending ? undefined : recordedReview} reviewStatus={reviewPending ? "pending" : "reviewed"} pendingText={recordedReview ? "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." : "Clinical review status: not yet recorded for this page."} />
           <TopicClusterNav path={`/conditions/${data.slug}`} />
         </main>
         <Suspense fallback={null}>
