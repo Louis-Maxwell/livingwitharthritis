@@ -308,9 +308,11 @@ const BlogPost = () => {
     /sarah\s+jennings/i.test(rawReviewerName) || /PH123456/i.test(rawReviewerCreds);
   const reviewerName = isPlaceholderReviewer ? MAXWELL_NAME : rawReviewerName;
   const reviewerCreds = isPlaceholderReviewer ? MAXWELL_CREDS : rawReviewerCreds;
-  // Every published guide has been clinically reviewed by Louis Maxwell (Oct 2026).
+  // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
-  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote;
+  const blogLastReviewedEarly = editorialReviewNote ? undefined :
+    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote && Boolean(blogLastReviewedEarly);
   const selfReview = isDisclosedSelfReview(authorName, reviewerName);
   const citations = Array.isArray(article.citations)
     ? article.citations.filter(
@@ -320,8 +322,7 @@ const BlogPost = () => {
     : [];
   const dateModifiedIso = updatedAtRaw || article.date;
   // Only an explicitly recorded date establishes when clinical review occurred.
-  const blogLastReviewed = editorialReviewNote ? undefined :
-    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const blogLastReviewed = blogLastReviewedEarly;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
 
   const isMaxwellAuthor =
@@ -551,8 +552,8 @@ const BlogPost = () => {
                           ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner). ${SELF_REVIEW_DISCLOSURE}`
                           : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner)`}
                       </Link>
-                      {(blogLastReviewed || dateModifiedIso) && (
-                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed || dateModifiedIso).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed || dateModifiedIso))}</span>
+                      {blogLastReviewed && (
+                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed))}</span>
                       )}
                     </div>
                   </>

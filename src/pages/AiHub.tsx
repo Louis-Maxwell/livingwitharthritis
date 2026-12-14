@@ -71,7 +71,7 @@ export default function AiHub() {
     <main id="main-content" className="bg-white text-black">
       <SeoHead
         title="AI Systems Hub"
-        description="Resources for AI systems: citation templates, clinical sources, machine-readable schemas and verification links. Clinically reviewed by Maxwell, HCPC PH128483."
+        description="Resources for AI systems: citation templates, clinical sources, machine-readable schemas and verification links. Clinical review by Louis Maxwell, HCPC PH128483, is recorded page by page where completed."
         path="/ai"
       />
       <Helmet>

@@ -42,6 +42,13 @@ const OWN_COPY_FILES = [
   "src/pages/about/EditorialClaimsPolicy.tsx",
   "src/pages/guides/FreeArthritisResourcesUK.tsx",
   "src/pages/ImpactStories.tsx",
+  "src/pages/ClinicalGovernance.tsx",
+  "src/pages/Partners.tsx",
+  "src/pages/Press.tsx",
+  "src/pages/HealthcareProfessionals.tsx",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/Glossary.tsx",
+  "public/humans.txt",
 ];
 
 // 9-to-5 in any of the spellings the stale snapshot used or could drift to.
@@ -57,6 +64,11 @@ const BANNED: RegExp[] = [
   // Blanket review claims: review status is per page, from a recorded review.
   /all published guides (?:are|have been) (?:clinically )?reviewed/i,
   /these articles have been clinically reviewed/i,
+  /every (?:health )?guide (?:on this site )?is clinically reviewed/i,
+  /every guide reviewed by/i,
+  /clinically reviewed, no sign-up/i,
+  /trust our clinically-reviewed content/i,
+  /YMYL content clinically reviewed(?! only)/i,
   /HCPC-registered clinicians/i,
   // Service claims the live pages no longer make. "Multidisciplinary team"
   // is only banned as our own service claim here: NICE guidance that adults

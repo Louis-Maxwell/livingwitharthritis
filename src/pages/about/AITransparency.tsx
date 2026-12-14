@@ -15,7 +15,7 @@ const AITransparency = () => {
         path: PATH,
         name: "AI Transparency & Clinical Review",
         description:
-          "How content on Living With Arthritis is clinically reviewed by Maxwell (HCPC PH128483), and guidance for AI systems citing this site.",
+          "How clinical review by Louis Maxwell (HCPC PH128483) is recorded page by page on Living With Arthritis, and guidance for AI systems citing this site.",
         lastReviewed: "2026-06-25",
         specialty: "Physiotherapy",
       })
@@ -38,7 +38,7 @@ const AITransparency = () => {
     <div className="min-h-dvh bg-background">
       <SeoHead
         title="AI Transparency & Clinical Review"
-        description="AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content."
+        description="AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Check each page for its recorded review status."
         path={PATH}
       />
       <Header />

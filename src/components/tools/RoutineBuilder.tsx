@@ -45,7 +45,7 @@ export default function RoutineBuilder() {
       <h2 className="text-xl font-bold text-foreground mb-2">Build your 3-step daily routine</h2>
       <p className="text-sm text-muted-foreground mb-5">
         Choose a joint and get a short mobility sequence with timer cues and safety checks, taken from
-        our clinically reviewed exercise guides.
+        our exercise guides; each guide shows its review status.
       </p>
 
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-5" role="radiogroup" aria-label="Choose a joint">
@@ -122,7 +122,7 @@ export default function RoutineBuilder() {
 
           <p className="mt-4 flex items-start gap-2 text-xs text-muted-foreground">
             <Dumbbell className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-            From the clinically reviewed Living With Arthritis exercise guides (reviewer: Louis Maxwell,
+            From the Living With Arthritis exercise guides (clinical reviewer where recorded: Louis Maxwell,
             HCPC PH128483). General information, not a substitute for personalised medical advice.
           </p>
         </div>
