@@ -1,7 +1,9 @@
 ﻿import { Helmet } from "react-helmet-async";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import Header from "@/components/Header";
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, useState } from "react";
+import { Link2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Link, useLocation } from "react-router-dom";
 import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
@@ -129,6 +131,41 @@ const CONTENT = `
 </ul>
 `;
 
+const NAPROXEN_SECTION_URL = "https://livingwitharthritis.org.uk/guides/painkillers-and-nsaids#naproxen";
+
+function NaproxenSectionLink() {
+  const [status, setStatus] = useState<"idle" | "copied" | "manual">("idle");
+  async function copySectionLink() {
+    try {
+      await navigator.clipboard.writeText(NAPROXEN_SECTION_URL);
+      setStatus("copied");
+    } catch {
+      setStatus("manual");
+    }
+  }
+  return (
+    <div className="not-prose mt-3 mb-5 print:hidden">
+      <Button type="button" variant="outline" className="min-h-11" onClick={copySectionLink}>
+        <Link2 className="mr-2 h-4 w-4" aria-hidden="true" />
+        Copy section link
+      </Button>
+      <div role="status" className="mt-1 text-sm">
+        {status === "copied" && "Section link copied."}
+        {status === "manual" && "Copy this link manually:"}
+      </div>
+      {status === "manual" && (
+        <input
+          aria-label="Naproxen section link"
+          className="mt-1 w-full rounded-md border border-input px-3 py-2 text-sm"
+          onFocus={(event) => event.currentTarget.select()}
+          readOnly
+          value={NAPROXEN_SECTION_URL}
+        />
+      )}
+    </div>
+  );
+}
+
 export default function PainkillersNsaidsGuide() {
   const { hash } = useLocation();
   useEffect(() => {
@@ -196,7 +233,7 @@ export default function PainkillersNsaidsGuide() {
             </p>
           </AnswerBox>
           <TableOfContents html={html} />
-          <ArticleHtmlWithNextStep html={html} path="/guides/painkillers-and-nsaids" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
+          <ArticleHtmlWithNextStep html={html} path="/guides/painkillers-and-nsaids" afterHeading={{ id: "naproxen", content: <NaproxenSectionLink /> }} className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">
@@ -226,5 +263,4 @@ export default function PainkillersNsaidsGuide() {
     </>
   );
 }
-
 
