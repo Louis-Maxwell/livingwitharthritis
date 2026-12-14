@@ -188,6 +188,44 @@ export function exactRedirects() {
     }
   }
 
+  // Finite exercise-matrix stubs (/exercises/:joint and
+  // /exercises/:joint/for/:condition). Client-side SeoRedirectGate already
+  // redirects these, but without a static stub the Lovable SPA fallback
+  // serves an indexable clone to crawlers (Bing duplicate descriptions,
+  // 14 Dec 2026). Destinations mirror JOINT_EXERCISE_HUB in seoRedirects.ts.
+  const JOINT_EXERCISE_HUB = {
+    neck: "/exercises/neck-arthritis-exercises",
+    ankle: "/exercises/ankle-arthritis-exercises",
+    knee: "/guides/knee-exercises-for-osteoarthritis",
+    hip: "/conditions/hip-arthritis",
+    shoulder: "/conditions/shoulder-arthritis",
+    hand: "/conditions/hand-arthritis",
+    back: "/exercises",
+  };
+  const EXERCISE_MATRIX_CONDITIONS = [
+    "osteoarthritis",
+    "rheumatoid-arthritis",
+    "psoriatic-arthritis",
+    "ankylosing-spondylitis",
+    "axial-spondyloarthritis",
+    "fibromyalgia",
+    "gout",
+    "juvenile-arthritis",
+    "polymyalgia-rheumatica",
+    "hand-arthritis",
+    "hip-arthritis",
+    "knee-arthritis",
+    "shoulder-arthritis",
+    "elbow-arthritis",
+    "foot-and-ankle-arthritis",
+  ];
+  for (const [joint, hub] of Object.entries(JOINT_EXERCISE_HUB)) {
+    add(`/exercises/${joint}`, hub);
+    for (const condition of EXERCISE_MATRIX_CONDITIONS) {
+      add(`/exercises/${joint}/for/${condition}`, hub);
+    }
+  }
+
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.
   try {
     const blogSlugs = JSON.parse(read("src/data/blog-slugs.generated.json"));

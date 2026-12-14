@@ -337,6 +337,9 @@ function resolveOnce(path: string): string | null {
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);
   if (exerciseSlug) {
     const slug = exerciseSlug[1];
+    if (JOINT_EXERCISE_HUB[slug] && !LIVE_PATHS.has(path)) {
+      return JOINT_EXERCISE_HUB[slug];
+    }
     const short = slug.match(/^([a-z0-9-]+)-for-([a-z]+)$/);
     if (
       short &&

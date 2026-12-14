@@ -696,6 +696,16 @@ async function main() {
   const cardiacBooklet = JSON.parse(read("src/data/cardiacBookletRelease.json")) as { path: string; pdfPath: string };
   if (!existsSync(resolve(`public${cardiacBooklet.pdfPath}`))) throw new Error("Cardiac rehab booklet PDF missing");
   for (const path of [cardiacBooklet.path, cardiacBooklet.pdfPath]) entries.push({ path, lastmod: "2026-12-10" });
+  // Downloadable PDF guides linked from the Resource Centre (Bing flagged
+  // these two as important pages missing from sitemaps, 14 Dec 2026).
+  // lastmod is each file's genuine last-change date in git history.
+  for (const pdfPath of [
+    "/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf",
+    "/downloads/orthotics-insoles-arthritis-frailty.pdf",
+  ]) {
+    if (!existsSync(resolve(`public${pdfPath}`))) throw new Error(`Downloadable PDF missing: ${pdfPath}`);
+    entries.push({ path: pdfPath, lastmod: "2026-12-04" });
+  }
   for (const p of parseStaticRoutes()) {
     const lastmod = lastmodFor(p);
     entries.push({ path: p, ...(lastmod ? { lastmod } : {}) });
