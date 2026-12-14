@@ -1,0 +1,97 @@
+{
+  "london": {
+    "checkedAt": "2026-12-14",
+    "heading": "Rheumatology at Guy's and St Thomas' in London",
+    "paragraphs": [
+      "London has several hospital rheumatology services. One verified starting point is Guy's and St Thomas' NHS Foundation Trust: its rheumatology department is based on the fourth floor of Tower Wing at Guy's Hospital, Great Maze Pond, and the trust also runs rheumatology and lupus clinics there, including physiotherapy and pharmacist clinics for people referred by the rheumatology team.",
+      "The trust says it accepts referrals for inflammatory arthritis such as rheumatoid and psoriatic arthritis, axial spondyloarthritis, gout and connective tissue diseases such as lupus. It does not accept referrals for fibromyalgia, hypermobility syndrome or mechanical back pain, so your GP may suggest a different local service for those problems."
+    ],
+    "referralNote": "Guy's and St Thomas' says GP and hospital referrals are accepted, and NHS GP referrals must be submitted through the NHS e-Referral Service. Ask your GP which London rheumatology service fits your symptoms and where you live.",
+    "sources": [
+      {
+        "name": "Guy's and St Thomas': Rheumatology",
+        "url": "https://www.guysandstthomas.nhs.uk/our-services/rheumatology"
+      },
+      {
+        "name": "Guy's and St Thomas': Rheumatology referrals",
+        "url": "https://www.guysandstthomas.nhs.uk/referral-guide/rheumatology"
+      },
+      {
+        "name": "Guy's and St Thomas': Rheumatology clinics",
+        "url": "https://www.guysandstthomas.nhs.uk/our-services/rheumatology/clinics"
+      }
+    ]
+  },
+  "birmingham": {
+    "checkedAt": "2026-12-14",
+    "heading": "Rheumatology across University Hospitals Birmingham",
+    "paragraphs": [
+      "University Hospitals Birmingham NHS Foundation Trust says its rheumatology team serves Birmingham, Solihull, parts of Warwickshire and South Staffordshire. Services are offered across four hospital sites: Queen Elizabeth Hospital, Heartlands Hospital, Good Hope Hospital and Solihull Hospital, so check your appointment letter for the site rather than assuming Queen Elizabeth Hospital.",
+      "At Queen Elizabeth Hospital Birmingham, the trust describes rheumatology clinics in Area 1a of outpatients on Level 0, with blood tests, X-ray and scanning in the area or a short walk away. Therapy services at that site include podiatry, physiotherapy and occupational therapy."
+    ],
+    "referralNote": "Ask your GP for a rheumatology referral and which University Hospitals Birmingham site is likely to see you. If your symptoms change while you wait, contact your GP rather than waiting for the appointment date.",
+    "sources": [
+      {
+        "name": "University Hospitals Birmingham: Rheumatology",
+        "url": "https://www.uhb.nhs.uk/services/rheumatology/"
+      },
+      {
+        "name": "University Hospitals Birmingham: About rheumatology at Queen Elizabeth Hospital",
+        "url": "https://www.uhb.nhs.uk/services/rheumatology/queen-elizabeth-hospital-birmingham-services/about-rheumatology-at-qehb/"
+      }
+    ]
+  },
+  "manchester": {
+    "checkedAt": "2026-12-14",
+    "heading": "The Kellgren Centre at Manchester Royal Infirmary",
+    "paragraphs": [
+      "Manchester University NHS Foundation Trust runs rheumatology at the Kellgren Centre for Rheumatology, a self-contained unit on the ground floor of Manchester Royal Infirmary on Oxford Road. The trust says the team manages inflammatory rheumatic diseases including rheumatoid arthritis, psoriatic arthritis, axial spondyloarthritis, gout and connective tissue diseases such as lupus.",
+      "The Kellgren Centre also provides specialist tertiary and regional services for Greater Manchester and the wider North West. Clinics are by appointment, and the trust lists a nurse helpline and email for its current patients, so use those contact details only if you are already under the service."
+    ],
+    "referralNote": "New patients normally reach the Kellgren Centre through a GP or hospital referral. Ask your GP whether Manchester Royal Infirmary is the right service for your symptoms, or whether a community musculoskeletal service should assess you first.",
+    "sources": [
+      {
+        "name": "Manchester University NHS Foundation Trust: Rheumatology",
+        "url": "https://mft.nhs.uk/shared-services/rheumatology-kellgren-centre/"
+      }
+    ]
+  },
+  "leeds": {
+    "checkedAt": "2026-12-14",
+    "heading": "Rheumatology based at Chapel Allerton Hospital, Leeds",
+    "paragraphs": [
+      "Leeds Teaching Hospitals NHS Trust says city-wide musculoskeletal clinical services are centrally based at Chapel Allerton Hospital, with services also provided across other sites in Leeds. Rheumatology outpatients at Chapel Allerton include a diagnostics suite with MRI, high-resolution ultrasound and other facilities listed by the trust.",
+      "The trust also describes rheumatology occupational therapy and physiotherapy at Chapel Allerton, including help with daily activities, equipment, splints, hand exercises and exercise plans. Those therapy appointments may be face to face, by video call or by phone, depending on the service."
+    ],
+    "referralNote": "Ask your GP for a referral to Leeds rheumatology or the local musculoskeletal service, and check your appointment letter for the hospital site, as not every appointment is at Chapel Allerton.",
+    "sources": [
+      {
+        "name": "Leeds Teaching Hospitals: Rheumatology",
+        "url": "https://www.leedsth.nhs.uk/services/rheumatology/"
+      },
+      {
+        "name": "Leeds Teaching Hospitals: Rheumatology occupational therapy and physiotherapy",
+        "url": "https://www.leedsth.nhs.uk/patients/resources/rheumatology-occupational-therapy-and-physiotherapy/"
+      }
+    ]
+  },
+  "glasgow": {
+    "checkedAt": "2026-12-14",
+    "heading": "Rheumatology and MSK physiotherapy in Glasgow",
+    "paragraphs": [
+      "NHS Greater Glasgow and Clyde lists rheumatology wards and a rheumatology day ward at Glasgow Royal Infirmary, and describes the Centre for Rheumatic Diseases as based at the Royal Infirmary. That makes Glasgow Royal Infirmary a verified hospital starting point, although your GP may refer you to a different site in the board area.",
+      "For muscle, bone and joint problems, NHS inform says physiotherapy in NHS Greater Glasgow and Clyde can be accessed by self-referral using the form on the health board website. Self-referral rules and exclusions apply, so read the board's current guidance before you submit a form."
+    ],
+    "referralNote": "For suspected inflammatory arthritis, ask your GP about a rheumatology referral. For suitable musculoskeletal problems, check the NHS Greater Glasgow and Clyde physiotherapy self-referral route first; if you are already under rheumatology, follow that team's advice instead.",
+    "sources": [
+      {
+        "name": "NHS Greater Glasgow and Clyde: Glasgow Royal Infirmary",
+        "url": "https://www.nhsggc.scot/hospitals-services/main-hospitals/glasgow-royal-infirmary/"
+      },
+      {
+        "name": "NHS inform: How to access MSK services",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/how-to-access-msk-services"
+      }
+    ]
+  }
+}

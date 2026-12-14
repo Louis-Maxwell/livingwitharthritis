@@ -15,6 +15,7 @@ import { CITY_HUBS, SITE } from "./seo-redirect-map.mjs";
 
 // Near-duplicate city templates Google never crawled: noindex,follow and out of the sitemap.
 const ROUTE_NOINDEX = new Set(JSON.parse(readFileSync(resolve("src/data/route-noindex.json"), "utf8")));
+const CITY_PILOT = JSON.parse(readFileSync(resolve("src/data/city-pilot.json"), "utf8"));
 import { normalizeStaticMeta } from "./lib/meta-lengths.mjs";
 import { finalizeTechnicalHead } from './lib/technical-head.mjs';
 import { patchEnglishAlternates } from './lib/english-alternates.mjs';
@@ -49,6 +50,32 @@ function assetTagsFromIndex(indexHtml) {
   ]
     .map((m) => `    ${m[0]}`)
     .join("\n");
+}
+
+// Snapshot bodies predate the pilot: drop unsourced population figures and the
+// uniform review date so static HTML cannot contradict the React page.
+function sanitizeCityBody(html, slug) {
+  let out = html.replace(/<(\/?)h1\b/gi, "<$1h2");
+  out = out.replace(/<p[^>]*>\s*Population:[^<]*<\/p>/gi, "");
+  out = out.replace(/<p[^>]*>\s*Last reviewed[\s\S]*?<\/p>/gi, "");
+  if (CITY_PILOT[slug]) {
+    // Pilot pages get verified content below; drop snapshot local-resource
+    // lists and generic trust links that may name unverified services.
+    out = out.replace(/<section[^>]*>[\s\S]*?Local Resources in[\s\S]*?<\/section>/i, "");
+  }
+  return out;
+}
+
+function pilotSectionHtml(slug) {
+  const pilot = CITY_PILOT[slug];
+  if (!pilot) return "";
+  const paras = pilot.paragraphs.map((t) => `<p>${escapeHtml(t)}</p>`).join("\n        ");
+  const sources = pilot.sources.map((src) =>
+    `<li><a href="${escapeHtml(src.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)}</a></li>`).join("");
+  return `<section><h2>${escapeHtml(pilot.heading)}</h2>${paras}` +
+    `<p><strong>Referral route:</strong> ${escapeHtml(pilot.referralNote)}</p>` +
+    `<p>Local service details checked against these sources on <time datetime="${pilot.checkedAt}">${pilot.checkedAt}</time>.</p>` +
+    `<ul>${sources}</ul></section>`;
 }
 
 export function buildCityHubHtml(city, assetTags = "") {
@@ -118,7 +145,8 @@ ${assetTags}
     <div id="root">
       <main id="main-content" role="main" tabindex="-1" style="max-width:42rem;margin:0 auto;padding:4rem 1.5rem;font-family:Inter,system-ui,sans-serif;">
         <h1>Arthritis Support in ${escapeHtml(city.name)}</h1>
-        ${(RENDERED_BODIES[`/arthritis-support/${city.slug}`] || `<p>${escapeHtml(description)}</p>`).replace(/<(\/?)h1\b/gi, '<$1h2')}
+        ${sanitizeCityBody(RENDERED_BODIES[`/arthritis-support/${city.slug}`] || `<p>${escapeHtml(description)}</p>`, city.slug)}
+        ${pilotSectionHtml(city.slug)}
         <p>Living With Arthritis is a <strong>UK national charity</strong> offering free educational guides for people in ${escapeHtml(city.name)}${regionBit} and across the country. We do not run a local clinic list on this page — use the hubs below for evidence-based information, then speak with your GP or rheumatology team about local care.</p>
         <ul>
           <li><a href="/exercises">Exercise hub</a> — joint-friendly movement guides</li>

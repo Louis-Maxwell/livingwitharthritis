@@ -1,4 +1,4 @@
-﻿import { useParams, Link } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
 import { Helmet } from "react-helmet-async";
 import routeNoindex from "@/data/route-noindex.json";
@@ -11,21 +11,20 @@ import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import { distinctSeoTitle } from "@/lib/technicalSeo.mjs";
 import { ukCities } from "@/data/ukCities";
+import { CITY_PILOT, CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { arthritisConditions } from "@/data/arthritisConditions";
 import { MapPin, Hospital, Phone, BookOpen, ArrowRight, Users, Dumbbell, Apple, Heart, Stethoscope, Timer } from "lucide-react";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
-const LAST_REVIEWED_ISO = "2026-07-11";
-const LAST_REVIEWED_LABEL = new Date(LAST_REVIEWED_ISO).toLocaleDateString("en-GB", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
+const pilotLabel = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", {
+  day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
 });
 
 const CityArthritisPage = () => {
   const { city } = useParams<{ city: string }>();
   const cityData = ukCities.find((c) => c.slug === city);
+  const pilot = city ? CITY_PILOT[city] : undefined;
 
   // Unknown city: real not-found (noindex) — do not soft-land on the index.
   if (!cityData) return <NotFound />;
@@ -53,7 +52,7 @@ const CityArthritisPage = () => {
         containedInPlace: { "@type": "Country", name: "United Kingdom" },
       },
     },
-    dateModified: LAST_REVIEWED_ISO,
+    ...(pilot ? { dateModified: pilot.checkedAt } : {}),
   };
 
   const faqLd = {
@@ -62,7 +61,7 @@ const CityArthritisPage = () => {
     mainEntity: [
       { "@type": "Question", name: `Where can I get arthritis treatment in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: `${cityData.name} patients are typically referred to ${cityData.localTrust} for rheumatology. Ask your GP for a referral.` } },
       { "@type": "Question", name: `How long is the rheumatology waiting list in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: `NHS rheumatology waits vary by trust and change over time. Check ${cityData.localTrust}'s published waiting times and ask your GP surgery about cancellation lists.` } },
-      { "@type": "Question", name: `Are there free arthritis support groups in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: `Local resources include ${cityData.localResources.slice(0, 2).join(" and ")}. Living With Arthritis also offers a free online community that people in ${cityData.name} can join from home.` } },
+      { "@type": "Question", name: `Where can I find arthritis help in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: pilot ? `${pilot.referralNote} Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` : `Ask your GP about local rheumatology and musculoskeletal services in ${cityData.name}. Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` } },
     ],
   };
 
@@ -123,17 +122,16 @@ const CityArthritisPage = () => {
             <AeoEnhancement
               route={`/arthritis-support/${cityData.slug}`}
               question={`Where can I get arthritis support in ${cityData.name}?`}
-              answer={`In ${cityData.name} (${cityData.region}), UK healthcare rheumatology referrals are typically made via ${cityData.localTrust}. Local resources include ${cityData.localResources.slice(0, 2).join(" and ")}. Living With Arthritis also runs a free online community and exercise programme accessible from anywhere.`}
-              updatedAt={LAST_REVIEWED_ISO}
+              answer={pilot ? `${pilot.paragraphs[0]} ${pilot.referralNote}` : `In ${cityData.name} (${cityData.region}), ask your GP about referral to local rheumatology or musculoskeletal services. Living With Arthritis also publishes free guides and exercise information accessible from anywhere.`}
+              updatedAt={pilot?.checkedAt}
             />
             <p className="text-lg text-muted-foreground leading-relaxed">{cityData.description}</p>
-            <p className="text-sm text-muted-foreground mt-2">Population: approx. {cityData.population}</p>
-            <p className="text-xs text-muted-foreground mt-3">
-              Last reviewed{" "}
-              <time dateTime={LAST_REVIEWED_ISO} className="font-medium text-foreground/80">
-                {LAST_REVIEWED_LABEL}
-              </time>
-            </p>
+            {pilot && (
+              <p className="text-xs text-muted-foreground mt-3">
+                Local service details checked against the sources below on{" "}
+                <time dateTime={pilot.checkedAt} className="font-medium text-foreground/80">{pilotLabel(pilot.checkedAt)}</time>.
+              </p>
+            )}
           </div>
 
           {/* Local Health Trust */}
@@ -145,8 +143,8 @@ const CityArthritisPage = () => {
               <h2 className="text-xl font-semibold text-foreground">Rheumatology Services</h2>
             </div>
             <p className="text-muted-foreground mb-3">
-              Your local health trust for rheumatology referrals in {cityData.name} is <strong>{cityData.localTrust}</strong>.
-              Ask your GP for a referral if you're experiencing persistent joint pain, stiffness, or swelling.
+              {pilot ? <>A verified rheumatology service for {cityData.name} is <strong>{cityData.localTrust}</strong>.</> : <>Rheumatology and musculoskeletal services for {cityData.name} are arranged locally; ask your GP which service covers your address.</>}
+              {" "}Ask your GP for a referral if you are experiencing persistent joint pain, stiffness or swelling.
             </p>
             <a
               href={cityData.trustUrl}
@@ -154,11 +152,28 @@ const CityArthritisPage = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-primary hover:underline text-sm font-medium"
             >
-              Visit {cityData.localTrust} website <ArrowRight aria-hidden="true" className="w-4 h-4" />
+              {pilot ? `Visit the ${cityData.localTrust} rheumatology page` : "Find NHS services"} <ArrowRight aria-hidden="true" className="w-4 h-4" />
             </a>
           </section>
 
-          {/* Local Resources */}
+          {pilot && (
+            <section className="mb-8" aria-labelledby="local-service-detail">
+              <h2 id="local-service-detail" className="text-xl font-semibold text-foreground mb-3">{pilot.heading}</h2>
+              {pilot.paragraphs.map((para) => (
+                <p key={para.slice(0, 32)} className="text-muted-foreground leading-relaxed mb-3">{para}</p>
+              ))}
+              <p className="text-muted-foreground leading-relaxed mb-3"><strong className="text-foreground">Referral route:</strong> {pilot.referralNote}</p>
+              <h3 className="font-semibold text-foreground mb-2">Sources checked {pilotLabel(pilot.checkedAt)}</h3>
+              <ul className="list-disc pl-5 space-y-1 text-sm">
+                {pilot.sources.map((source) => (
+                  <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">{source.name}</a></li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {/* Local Resources — verified pilot cities only */}
+          {pilot && (
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
               <Users aria-hidden="true" className="w-5 h-5 text-primary" /> Local Resources in {cityData.name}
@@ -172,6 +187,7 @@ const CityArthritisPage = () => {
               ))}
             </ul>
           </section>
+          )}
 
           {/* What You Can Do */}
           <section className="mb-8">
@@ -203,15 +219,14 @@ const CityArthritisPage = () => {
               While you wait for rheumatology in {cityData.name}
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-3">
-              Many people in {cityData.name} ({cityData.region}) spend weeks or months waiting after a GP referral to{" "}
-              <strong>{cityData.localTrust}</strong>. Use that time to prepare: write down which joints hurt, how long morning
+              Waiting after a GP referral in {cityData.name} ({cityData.region}) can be difficult.
+              Use that time to prepare: write down which joints hurt, how long morning
               stiffness lasts, what you can no longer do at home or work, and which pain relief you have already tried.
               Bring a current medicine list, including pharmacy gels and supplements, to every appointment.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-3">
               Ask your GP surgery about community physiotherapy, exercise referral schemes, and whether you can join a
-              cancellation list at {cityData.localTrust}. Local starting points include{" "}
-              {cityData.localResources.slice(0, 2).join(" and ")}. If pain, swelling or function suddenly worsens, contact
+              cancellation list for your appointment. If pain, swelling or function suddenly worsens, contact
               your GP or NHS 111 rather than waiting for the original appointment date.
             </p>
             <p className="text-muted-foreground leading-relaxed">
@@ -232,7 +247,7 @@ const CityArthritisPage = () => {
             <ol className="list-decimal list-inside space-y-2 text-muted-foreground">
               <li>Visit your GP and describe your symptoms (pain, stiffness, swelling)</li>
               <li>Ask specifically for a referral to rheumatology</li>
-              <li>You may be referred to <strong>{cityData.localTrust}</strong></li>
+              <li>{pilot ? <>You may be referred to <strong>{cityData.localTrust}</strong> or another local service</> : "Your GP will refer you to the local service that covers your address"}</li>
               <li>Waiting times vary — ask your GP about the current wait</li>
               <li>While waiting, try our <Link to="/self-help" className="text-primary underline underline-offset-2">self-help tools</Link></li>
             </ol>
@@ -261,7 +276,8 @@ const CityArthritisPage = () => {
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4">Arthritis Support in Other UK Cities</h2>
             <div className="flex flex-wrap gap-2">
-              {ukCities
+              {[...ukCities]
+                .sort((a, b) => Number(CITY_PILOT_SLUGS.includes(b.slug)) - Number(CITY_PILOT_SLUGS.includes(a.slug)))
                 .filter((c) => c.slug !== cityData.slug)
                 .slice(0, 12)
                 .map((c) => (
