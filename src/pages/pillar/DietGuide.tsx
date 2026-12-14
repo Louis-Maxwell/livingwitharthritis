@@ -219,11 +219,11 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet: Mediterranean Foods, Limits & Meal Plan</title>
+        <title>Arthritis Diet: Mediterranean Foods, Limits and Meal Plan</title>
         <meta name="description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
-      <meta property="og:title" content="Arthritis Diet: Mediterranean Foods, Limits & Meal Plan" />
+      <meta property="og:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
       <meta property="og:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/diet" />
@@ -233,7 +233,7 @@ export default function DietGuide() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Arthritis Diet: Mediterranean Foods, Limits & Meal Plan" />
+      <meta name="twitter:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
       <meta name="twitter:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>

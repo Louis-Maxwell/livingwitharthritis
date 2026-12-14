@@ -1420,7 +1420,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Diet: Mediterranean Foods, Limits & Meal Plan
+## Arthritis Diet: Mediterranean Foods, Limits and Meal Plan
 URL: https://livingwitharthritis.org.uk/guides/diet
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
