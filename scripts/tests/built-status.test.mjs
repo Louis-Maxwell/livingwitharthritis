@@ -47,10 +47,18 @@ test("vercel.json is the redirect map, with no SPA rewrite and no locale splat",
       asVercel,
     );
   }
-  assert.equal(
-    committed.redirects.some((rule) => rule.source === "/es/conditions/osteoarthritis"),
-    false,
-  );
+  // Retired translated stubs: exact locale routes 301 to the English
+  // equivalents, while the locale splats above stay out of vercel.json.
+  for (const locale of ["/es", "/fr", "/de", "/pt"]) {
+    assert.deepEqual(
+      committed.redirects.find((rule) => rule.source === locale),
+      { source: locale, destination: "/", statusCode: 301 },
+    );
+    assert.deepEqual(
+      committed.redirects.find((rule) => rule.source === `${locale}/conditions/osteoarthritis`),
+      { source: `${locale}/conditions/osteoarthritis`, destination: "/conditions/osteoarthritis", statusCode: 301 },
+    );
+  }
   assert.ok(committed.redirects.some((rule) => rule.source === "/product/:path*" && rule.destination === "/supplements"));
 });
 
