@@ -232,7 +232,7 @@ export default function FreeArthritisResourcesUK() {
               </Link>{" "}
               lists more services, including Carers UK, Citizens Advice and Age UK.
             </p>
-            <div className="overflow-x-auto rounded-xl border border-border/30">
+            <div className="overflow-x-auto rounded-xl border border-border/30" tabIndex={0} role="region" aria-label="Free resources table">
               <table className="w-full text-left text-sm">
                 <caption className="sr-only">
                   Free UK arthritis information and support services compared

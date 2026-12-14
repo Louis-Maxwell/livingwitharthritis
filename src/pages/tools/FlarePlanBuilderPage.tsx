@@ -149,7 +149,7 @@ export default function FlarePlanBuilderPage() {
             <p className="mt-2 text-sm text-muted-foreground" role="status">
               {copied ? "Embed snippet copied to your clipboard." : ""}
             </p>
-            <pre className="mt-4 overflow-x-auto rounded-lg border border-border/50 bg-muted/30 p-4 text-xs leading-relaxed">
+            <pre tabIndex={0} role="region" aria-label="Embed code" className="mt-4 overflow-x-auto rounded-lg border border-border/50 bg-muted/30 p-4 text-xs leading-relaxed">
               <code>{FLARE_EMBED_SNIPPET}</code>
             </pre>
             <h3 className="font-display mt-6 mb-2 text-lg font-bold text-foreground">
