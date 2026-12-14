@@ -68,13 +68,20 @@ const data: ConditionPageData = {
       <p>
         There is no cure-by-diet for PMR, but a <strong>Mediterranean, anti-inflammatory
         pattern</strong> supports steroid treatment and protects bones during a long taper.
+        A balanced diet supports bone and muscle health during treatment for polymyalgia
+        rheumatica, especially when steroids are prescribed. Calcium, vitamin D and adequate
+        nutrition matter because treatment and reduced activity can affect bone health. Ask
+        your healthcare team about dietary needs and whether supplements are appropriate
+        for you.
       </p>
       <h3>Eat more</h3>
       <ul>
         <li>Oily fish (salmon, sardines, mackerel) for omega-3</li>
         <li>Leafy greens, broccoli and tinned fish for calcium</li>
         <li>Fortified milk, eggs and 10–20 minutes of daylight for vitamin D</li>
+        <li>Lean protein to protect muscle mass</li>
         <li>Olive oil, nuts, seeds and pulses</li>
+        <li>Plenty of fruit and vegetables, wholegrains and pulses</li>
         <li>Plenty of water and herbal teas</li>
       </ul>
       <h3>Limit</h3>

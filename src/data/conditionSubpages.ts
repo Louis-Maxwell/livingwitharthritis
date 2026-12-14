@@ -17,6 +17,31 @@ export interface ExtraSection {
   heading: string;
   body: string;
   bullets?: string[];
+  /** Condition-specific onward links rendered after the section body. */
+  links?: Array<{ label: string; to: string }>;
+}
+
+/**
+ * Subpages consolidated into their parent condition page (approved
+ * 14 Dec 2026, diet-subpages decision pack Option A). These URLs 301 to
+ * the parent (src/lib/seoRedirects.ts) and must stay out of the sitemap,
+ * static head data and internal subpage navigation. Their content data
+ * below is retained as the source of the wording folded into the parents.
+ */
+export const RETIRED_CONDITION_SUBPAGES: Record<string, SubpageSlug[]> = {
+  "elbow-arthritis": ["exercises", "diet"],
+  "polymyalgia-rheumatica": ["diet"],
+};
+
+export function isRetiredConditionSubpage(
+  conditionSlug: string,
+  subpage: SubpageSlug,
+): boolean {
+  return (RETIRED_CONDITION_SUBPAGES[conditionSlug] ?? []).includes(subpage);
+}
+
+export function liveSubpageSlugsFor(conditionSlug: string): SubpageSlug[] {
+  return subpageSlugs.filter((s) => !isRetiredConditionSubpage(conditionSlug, s));
 }
 
 export interface SummaryTable {
@@ -336,6 +361,17 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         "Shellfish and oily fish in large amounts",
         "Game meats and large amounts of red meat",
       ],
+      extraSections: [
+        {
+          heading: "Diet alongside gout treatment",
+          body: "Avoid crash diets and discuss alcohol, food choices and urate-lowering treatment with your GP. Dietary changes alone may not control the condition, so this page sits alongside — not instead of — medical treatment.",
+          links: [
+            { label: "Gout treatment", to: "/conditions/gout/treatment" },
+            { label: "Full gout guide", to: "/conditions/gout" },
+            { label: "Anti-inflammatory diet hub", to: "/guides/diet" },
+          ],
+        },
+      ],
     },
   },
 
@@ -366,6 +402,15 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         {
           heading: "What your GP can do before rheumatology",
           body: "Ask for a CRP or ESR, and discuss HLA-B27 if the history is typical — a negative gene test does not rule AS out. MRI of the sacroiliac joints is more useful than a plain lumbar X-ray in early disease, because X-rays can stay normal for years. Keep a two-week note of night waking, morning stiffness length, and what movement does to the pain. That note is more useful than another generic 'back pain' leaflet.",
+        },
+        {
+          heading: "From symptoms to treatment and daily movement",
+          body: "See your GP for ongoing symptoms so a rheumatologist can assess whether inflammatory back disease is the cause. Treatment and exercise for ankylosing spondylitis are covered on the pages below.",
+          links: [
+            { label: "Ankylosing spondylitis treatment", to: "/conditions/ankylosing-spondylitis/treatment" },
+            { label: "Ankylosing spondylitis exercises", to: "/conditions/ankylosing-spondylitis/exercises" },
+            { label: "Full ankylosing spondylitis guide", to: "/conditions/ankylosing-spondylitis" },
+          ],
         },
       ],
     },
@@ -539,6 +584,18 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         { name: "Amitriptyline or duloxetine", description: "Low-dose medications used for pain and sleep, prescribed by your GP." },
         { name: "Sleep hygiene", description: "Targeted improvements often reduce pain and fatigue significantly." },
         { name: "Pain management programmes", description: "Multidisciplinary UK healthcare programmes for complex cases." },
+      ],
+      extraSections: [
+        {
+          heading: "Building a manageable care plan",
+          body: "Discuss a manageable care plan with your GP, including exercise, talking therapies and medicines where appropriate. Pacing, sleep support and flare planning are covered across the pages below.",
+          links: [
+            { label: "Fibromyalgia exercises", to: "/conditions/fibromyalgia/exercises" },
+            { label: "Fibromyalgia diet", to: "/conditions/fibromyalgia/diet" },
+            { label: "Full fibromyalgia guide", to: "/conditions/fibromyalgia" },
+            { label: "My Flare Plan builder", to: "/tools/flare-plan-builder" },
+          ],
+        },
       ],
     },
     exercises: {
@@ -755,6 +812,17 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         "Sugary drinks",
         "Excess alcohol",
         "Foods high in saturated fat",
+      ],
+      extraSections: [
+        {
+          heading: "Knee diet alongside strengthening activity",
+          body: "Discuss sustainable weight support where appropriate and combine eating changes with an exercise plan suited to your abilities. For the general eating pattern behind this page, see our diet hub rather than repeating it here.",
+          links: [
+            { label: "Knee arthritis exercises", to: "/conditions/knee-arthritis/exercises" },
+            { label: "Anti-inflammatory diet hub", to: "/guides/diet" },
+            { label: "Full knee arthritis guide", to: "/conditions/knee-arthritis" },
+          ],
+        },
       ],
     },
   },
@@ -1035,6 +1103,16 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
         {
           heading: "Heel and Achilles care",
           body: "Enthesitis hates sudden hills and barefoot walking on hard floors. Cushioned shoes, a short calf stretch after warmth (not first thing on a cold floor), and avoiding plyometrics until the insertion is quiet are the practical steps. If the heel stays sore after the knee has settled, ask physio about a targeted tendon-loading plan rather than resting it completely for months.",
+        },
+        {
+          heading: "Pacing recovery and returning to activity",
+          body: "Follow your care team's flare advice and seek urgent assessment for new severe or hot swollen joints. Symptoms, treatment and diet for reactive arthritis are covered on the pages below.",
+          links: [
+            { label: "Reactive arthritis symptoms", to: "/conditions/reactive-arthritis/symptoms" },
+            { label: "Reactive arthritis treatment", to: "/conditions/reactive-arthritis/treatment" },
+            { label: "Reactive arthritis diet", to: "/conditions/reactive-arthritis/diet" },
+            { label: "Full reactive arthritis guide", to: "/conditions/reactive-arthritis" },
+          ],
         },
       ],
     },

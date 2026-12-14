@@ -197,6 +197,12 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // Thin / low-value paths discovered-not-indexed — point to live hubs.
   // Alternate canonical — no dedicated hip exercises subpage; send to the guide.
   "/conditions/hip-arthritis/exercises": "/guides/hip-exercises-for-osteoarthritis",
+  // Diet-subpages consolidation (approved 14 Dec 2026, Option A): thin
+  // subpages folded into their parent condition pages, which already
+  // cover exercises/diet. Out of sitemap and internal subpage nav.
+  "/conditions/elbow-arthritis/exercises": "/conditions/elbow-arthritis",
+  "/conditions/elbow-arthritis/diet": "/conditions/elbow-arthritis",
+  "/conditions/polymyalgia-rheumatica/diet": "/conditions/polymyalgia-rheumatica",
   "/exercises/knee": "/guides/knee-exercises-for-osteoarthritis",
   // Guessed diet guide URL served the homepage shell (soft 404); send to the diet hub.
   "/guides/arthritis-diet": "/guides/diet",

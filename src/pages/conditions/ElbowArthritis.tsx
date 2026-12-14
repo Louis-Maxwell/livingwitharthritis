@@ -222,11 +222,12 @@ const ElbowArthritis = () => (
             <li><strong>Banded biceps curls</strong> — light resistance band, full range, slow tempo. 2 sets of 12.</li>
           </ul>
           <p><strong>Avoid:</strong> heavy bench press, dips, kettlebell snatches, locked-out triceps extensions and any throwing — all spike compressive load through the elbow.</p>
+          <p>Gentle elbow movement and suitable strengthening can help maintain function when arthritis affects bending, straightening or forearm rotation. Moving within a comfortable range supports mobility without forcing a stiff joint. Daily gentle work can reduce morning stiffness, support recovery after a flare without total rest, and improve grip strength for jars and kettles. Ask a physiotherapist how to adapt exercises and seek assessment for sharp catching pain or worsening symptoms.</p>
           <p>For joint-by-joint routines that pair with elbow care, browse our <Link to="/exercises" className="text-primary underline">exercise hub</Link>.</p>
         </Section>
 
         <Section icon={Apple} title="What diet and lifestyle changes help elbow arthritis?">
-          <p>The same anti-inflammatory eating pattern that helps every form of arthritis applies — see our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>. For elbows specifically:</p>
+          <p>No specific diet rebuilds an arthritic elbow joint, but balanced eating supports general health during treatment. Adequate nutrition supports muscles and bones alongside movement, activity changes and suitable pain relief. Favour oily fish or omega-3 sources most weeks, lean protein to support forearm and upper-body strength work, fruit, vegetables, pulses and wholegrains, and water around exercise sessions. Limit ultra-processed snacks that crowd out useful meals, excess alcohol, and very high-dose supplement stacks marketed for 'cartilage repair' without evidence. Choose varied meals and discuss supplements or restrictive diets with your healthcare team, particularly if you take regular medicines — see our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>. For elbows specifically:</p>
           <ul>
             <li>Switch a heavy shoulder bag for a backpack to take load off the arm</li>
             <li>Use a thicker pen, kitchen-knife handle or gardening-tool grip — wider grips reduce flexor-tendon strain</li>
