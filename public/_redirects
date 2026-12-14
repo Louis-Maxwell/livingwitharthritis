@@ -2390,3 +2390,6 @@
 /conditions/elbow-arthritis/exercises /conditions/elbow-arthritis 301
 /conditions/elbow-arthritis/diet /conditions/elbow-arthritis 301
 /conditions/polymyalgia-rheumatica/diet /conditions/polymyalgia-rheumatica 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/insurance-coverage /guides/insurance-coverage 301
