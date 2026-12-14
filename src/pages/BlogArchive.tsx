@@ -176,7 +176,7 @@ const BlogArchive = () => {
               <div
                 role="group"
                 aria-label="Filter by category"
-                tabIndex={0} role="region" aria-label="Blog categories" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
+                tabIndex={0} className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
               >
                 {CATEGORY_FILTERS.map((cat) => (
                   <button
