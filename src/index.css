@@ -37,11 +37,11 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
-    --primary: 356.2 97.5% 45.3%;              /* #A30000 brand primary red — white text on it 8.2:1, WCAG AAA */
-    --primary-text: 356.2 97.5% 45.3%;         /* #940000 red for text — 9.3:1 on white, 7.2:1 on primary/10 chips over page background, WCAG AAA */
+    --primary: 356.2 97.5% 45.3%;              /* #E40311 brand primary red — white text on it 4.9:1, WCAG AA */
+    --primary-text: 356.2 97.5% 45.3%;         /* #E40311 red for text — 4.9:1 on white; small labels on tints use #BF020E for WCAG AA */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 356.2 97.5% 45.3%;            /* #940000 brand secondary red — 9.3:1 on white, WCAG AAA */
+    --secondary: 356.2 97.5% 45.3%;            /* #E40311 brand secondary red — 4.9:1 on white, WCAG AA */
     --secondary-foreground: 0 0% 100%;
 
     --accent: 356 90% 96%;                /* light red wash — tint of primary, not a foreign hue */
@@ -58,43 +58,43 @@
     --ring: 356.2 97.5% 45.3%;
 
     /* Legacy aliases — all collapsed into the red/white/black palette */
-    --gold: 0 100% 32%;
+    --gold: 356.2 97.5% 45.3%;
     --gold-foreground: 0 0% 100%;
-    --gold-muted: 0 90% 96%;
-    --amber: 0 100% 29%;
+    --gold-muted: 356 90% 96%;
+    --amber: 356.1 97.9% 37.3%;
 
-    --navy: 0 100% 29%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
+    --navy: 356.1 97.9% 37.3%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
     --navy-foreground: 0 0% 100%;
 
     --warm: 0 0% 92%;
 
-    --tint-blue: 0 90% 95%;
-    --tint-green: 0 90% 95%;
-    --tint-amber: 0 90% 95%;
-    --tint-rose: 0 90% 95%;
-    --tint-violet: 0 90% 95%;
-    --tint-cyan: 0 90% 95%;
-    --tint-peach: 0 90% 95%;
-    --tint-mint: 0 90% 95%;
-    --tint-lavender: 0 90% 95%;
-    --tint-coral: 0 90% 95%;
+    --tint-blue: 356 90% 95%;
+    --tint-green: 356 90% 95%;
+    --tint-amber: 356 90% 95%;
+    --tint-rose: 356 90% 95%;
+    --tint-violet: 356 90% 95%;
+    --tint-cyan: 356 90% 95%;
+    --tint-peach: 356 90% 95%;
+    --tint-mint: 356 90% 95%;
+    --tint-lavender: 356 90% 95%;
+    --tint-coral: 356 90% 95%;
 
-    --emerald: 0 100% 32%;
-    --sky: 0 100% 32%;
-    --violet: 0 100% 32%;
-    --coral: 0 100% 32%;
-    --teal: 0 100% 32%;
-    --magenta: 0 100% 32%;
-    --indigo: 0 100% 32%;
-    --lime: 0 100% 32%;
+    --emerald: 356.2 97.5% 45.3%;
+    --sky: 356.2 97.5% 45.3%;
+    --violet: 356.2 97.5% 45.3%;
+    --coral: 356.2 97.5% 45.3%;
+    --teal: 356.2 97.5% 45.3%;
+    --magenta: 356.2 97.5% 45.3%;
+    --indigo: 356.2 97.5% 45.3%;
+    --lime: 356.2 97.5% 45.3%;
 
     /* Gradients — red on white only */
     --gradient-mesh: radial-gradient(at 18% 22%, hsl(356.2 97.5% 45.3% / 0.05) 0px, transparent 50%),
                      radial-gradient(at 82% 78%, hsl(356.2 97.5% 45.3% / 0.04) 0px, transparent 50%);
-    --gradient-aurora: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-sunset: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-ocean: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-cosmic: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
+    --gradient-aurora: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-sunset: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-ocean: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-cosmic: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
 
     /* Shadows — soft warm grey, no garish red glow */
     --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.06), 0 1px 2px -1px hsl(0 0% 0% / 0.04);
@@ -117,7 +117,7 @@
     --sidebar-foreground: 0 0% 0%;
     --sidebar-primary: 356.2 97.5% 45.3%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 0 90% 96%;
+    --sidebar-accent: 356 90% 96%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
     --sidebar-ring: 356.2 97.5% 45.3%;
@@ -145,7 +145,7 @@
     --border: 0 0% 88%;
     --input: 0 0% 85%;
     --ring: 356.2 97.5% 45.3%;
-    --navy: 0 100% 29%;
+    --navy: 356.1 97.9% 37.3%;
     --navy-foreground: 0 0% 100%;
     --sidebar-background: 0 0% 97%;
     --sidebar-foreground: 0 0% 0%;
