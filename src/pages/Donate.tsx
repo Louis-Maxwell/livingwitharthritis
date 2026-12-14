@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
@@ -116,6 +116,24 @@ export default function Donate() {
   const activeAmount = customAmount !== "" ? (isCustomValid ? customNum : 0) : selectedAmount;
   const canDonate = activeAmount >= MIN_AMOUNT && activeAmount <= MAX_AMOUNT;
   const isMonthly = frequency === "monthly";
+  const frequencyRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const showCustomError = customAmount !== "" && !isCustomValid;
+
+  // Radiogroup keyboard pattern: arrow keys move selection and focus
+  // together (wrapping), Home/End jump to first/last. Only the checked
+  // radio is in the tab order (roving tabindex below).
+  const onFrequencyKeyDown = (e: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    const options = ["one-time", "monthly"] as const;
+    let next: number | null = null;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown") next = (index + 1) % options.length;
+    else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = (index - 1 + options.length) % options.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = options.length - 1;
+    if (next === null) return;
+    e.preventDefault();
+    setFrequency(options[next]);
+    frequencyRefs.current[next]?.focus();
+  };
 
 
   return (
@@ -183,14 +201,20 @@ export default function Donate() {
               aria-label="Donation frequency"
               className="grid grid-cols-2 gap-1 p-1 bg-muted/50 rounded-full mb-6"
             >
-              {(["one-time", "monthly"] as const).map((f) => {
+              {(["one-time", "monthly"] as const).map((f, index) => {
                 const active = frequency === f;
                 const Icon = f === "monthly" ? RefreshCw : Heart;
                 return (
                   <button
                     key={f}
+                    ref={(el) => {
+                      frequencyRefs.current[index] = el;
+                    }}
+                    type="button"
                     role="radio"
                     aria-checked={active}
+                    tabIndex={active ? 0 : -1}
+                    onKeyDown={(e) => onFrequencyKeyDown(e, index)}
                     onClick={() => setFrequency(f)}
                     className={`inline-flex items-center justify-center gap-2 min-h-11 h-12 rounded-full text-sm font-semibold transition-all ${
                       active
@@ -206,15 +230,23 @@ export default function Donate() {
             </div>
 
             {/* Amount picker */}
-            <label className="block text-xs font-bold text-muted-foreground tracking-wider uppercase mb-3">
+            <p
+              id="donation-amount-label"
+              className="block text-xs font-bold text-muted-foreground tracking-wider uppercase mb-3"
+            >
               Amount {isMonthly && <span className="text-primary">(per month)</span>}
-            </label>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3">
+            </p>
+            <div
+              role="group"
+              aria-labelledby="donation-amount-label"
+              className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3"
+            >
               {PRESET_AMOUNTS.map((amt) => {
                 const active = customAmount === "" && selectedAmount === amt;
                 return (
                   <button
                     key={amt}
+                    type="button"
                     aria-pressed={active}
                     onClick={() => {
                       setSelectedAmount(amt);
@@ -236,6 +268,7 @@ export default function Donate() {
             <div className="relative mb-4">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground font-semibold">£</span>
               <Input
+                id="custom-donation-amount"
                 type="number"
                 inputMode="decimal"
                 min={MIN_AMOUNT}
@@ -245,11 +278,13 @@ export default function Donate() {
                 onChange={(e) => setCustomAmount(e.target.value)}
                 className="pl-9 h-12 rounded-xl"
                 aria-label="Custom donation amount in pounds"
+                aria-invalid={showCustomError || undefined}
+                aria-describedby={showCustomError ? "custom-donation-amount-error" : undefined}
               />
             </div>
 
-            {customAmount !== "" && !isCustomValid && (
-              <p className="text-xs text-destructive mb-3" role="alert">
+            {showCustomError && (
+              <p id="custom-donation-amount-error" className="text-xs text-destructive mb-3" role="alert">
                 Please enter an amount between £{MIN_AMOUNT} and £{MAX_AMOUNT.toLocaleString()}.
               </p>
             )}
