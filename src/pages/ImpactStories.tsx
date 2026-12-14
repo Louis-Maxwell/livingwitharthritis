@@ -257,11 +257,11 @@ const ImpactStories = () => {
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
               </Button>
-              <Link to="/governance">
-                <Button variant="outline" className="rounded-full px-6 h-10 text-sm font-medium">
+              <Button asChild variant="outline" className="rounded-full px-6 h-11 min-h-[44px] text-sm font-medium">
+                <Link to="/governance">
                   <Shield aria-hidden="true" className="w-4 h-4 mr-2" /> Our Governance
-                </Button>
-              </Link>
+                </Link>
+              </Button>
             </div>
           </div>
         </section>
