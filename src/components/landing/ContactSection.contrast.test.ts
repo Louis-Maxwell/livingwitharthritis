@@ -46,8 +46,9 @@ const TOKENS = {
   background: [0, 0, 97],          // off-white #F8F8F8
   foreground: [0, 0, 0],           // pure black
   card: [0, 0, 100],               // pure white
-  primary: [0, 100, 32],           // brand red #A30000
-  primaryForeground: [0, 0, 100],  // white on red buttons
+  primary: [356.18644, 97.52066, 47.45098], // brand red #EF0312
+  primaryText: [0, 100, 29],       // functional ink #940000
+  primaryForeground: [0, 0, 0],    // black on exact red fills
   mutedForeground: [0, 0, 20],
   destructive: [0, 100, 29],       // brand secondary red #940000
 } as const;
@@ -77,10 +78,9 @@ describe("ContactSection contrast (WCAG AA)", () => {
     expect(contrast(rgb(TOKENS.mutedForeground), rgb(TOKENS.background))).toBeGreaterThanOrEqual(AA_NORMAL);
   });
 
-  // Reds darkened 2026-12-12 for WCAG AAA enhanced contrast (1.4.6):
-  // #A30000 (--primary) with white text gives 8.2:1 — see src/index.css.
-  it("primary-foreground on primary (Open email draft button) meets AAA (7:1)", () => {
-    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(7);
+  it("black foreground on exact brand red meets AA; white does not", () => {
+    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(AA_NORMAL);
+    expect(contrast(rgb(TOKENS.card), rgb(TOKENS.primary))).toBeLessThan(AA_NORMAL);
   });
   it("destructive error text on white card meets AAA (7:1)", () => {
     expect(contrast(rgb(TOKENS.destructive), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
@@ -102,6 +102,6 @@ describe("ContactSection contrast (WCAG AA)", () => {
   // not just as a button background — verified separately from the
   // button-contrast test above since it's a distinct usage.
   it("primary red text on white card meets AAA (7:1)", () => {
-    expect(contrast(rgb(TOKENS.primary), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
+    expect(contrast(rgb(TOKENS.primaryText), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
   });
 });

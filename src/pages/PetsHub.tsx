@@ -75,7 +75,7 @@ export default function PetsHub() {
                 onClick={() => setFilter(s)}
                 className={`px-4 py-2 rounded-full text-sm font-semibold border transition ${
                   filter === s
-                    ? "bg-primary text-white border-primary"
+                    ? "bg-primary text-primary-foreground border-primary"
                     : "bg-white text-gray-700 border-gray-300 hover:border-primary"
                 }`}
               >
@@ -138,7 +138,7 @@ export default function PetsHub() {
               guides cover gentle exercise, pain relief and daily living aids.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link to="/exercises" className="px-5 py-2.5 rounded-lg bg-primary text-white font-semibold hover:bg-secondary">
+              <Link to="/exercises" className="px-5 py-2.5 rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-secondary">
                 Exercise Hub
               </Link>
               <Link to="/glossary" className="px-5 py-2.5 rounded-lg border border-gray-300 font-semibold hover:border-primary">
