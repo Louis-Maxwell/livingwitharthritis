@@ -317,7 +317,7 @@
   },
   "/conditions/osteoarthritis": {
     "path": "/conditions/osteoarthritis",
-    "title": "Osteoarthritis: symptoms, assessment and treatment",
+    "title": "Osteoarthritis Guide: Symptoms, Treatment & Exercises",
     "change": "Replace page clinical copy and FAQ. Remove the old secondary prevalence number; preserve navigation and existing useful tools.",
     "sections": [
       {

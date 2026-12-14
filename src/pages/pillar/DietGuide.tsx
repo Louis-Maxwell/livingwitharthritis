@@ -219,12 +219,12 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet: Mediterranean Eating and Nutrition Guide</title>
-        <meta name="description" content="Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis." />
+        <title>Arthritis Diet: Mediterranean Foods, Limits and Meal Plan</title>
+        <meta name="description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
-      <meta property="og:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta property="og:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta property="og:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta property="og:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/diet" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -233,8 +233,8 @@ export default function DietGuide() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta name="twitter:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta name="twitter:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta name="twitter:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <PageSchema
@@ -316,6 +316,7 @@ export default function DietGuide() {
         <ArticleCitations citations={CITATIONS_DIET} />
         <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       </div>
+      <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/diet" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>

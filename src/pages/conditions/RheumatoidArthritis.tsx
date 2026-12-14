@@ -31,7 +31,7 @@ const BASE = "https://livingwitharthritis.org.uk";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Rheumatoid Arthritis – Symptoms, Causes & Treatment | Living With Arthritis",
+  "name": "Rheumatoid Arthritis: Symptoms, Treatment and Flares | Living With Arthritis",
   "description": "Complete guide to rheumatoid arthritis (RA): an autoimmune condition causing joint inflammation. Learn about symptoms, diagnosis, treatment, exercises and diet for UK patients.",
   "url": `${BASE}/conditions/rheumatoid-arthritis`,
   "inLanguage": "en-GB",
@@ -94,11 +94,11 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const RheumatoidArthritis = () => (
   <>
     <Helmet>
-      <title>Rheumatoid Arthritis: Symptoms, Treatment & Flares (UK)</title>
-      <meta name="description" content="Rheumatoid arthritis (RA) in the UK: early symptoms, GP referral, DMARDs, flares and self-care — a plain-English guide for patients." />
+      <title>Rheumatoid Arthritis: Symptoms, Treatment and Flares</title>
+      <meta name="description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta name="keywords" content="rheumatoid arthritis, what is rheumatoid arthritis, rheumatoid arthritis symptoms, rheumatoid arthritis treatment, RA, autoimmune arthritis, DMARDs, methotrexate, biologic therapy, rheumatoid arthritis UK, rheumatoid arthritis diet, anti-inflammatory diet, difference between osteoarthritis and rheumatoid arthritis, is rheumatoid arthritis curable, early signs of RA, rheumatoid arthritis hands, joint inflammation" />
-      <meta property="og:title" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment" />
-      <meta property="og:description" content="Rheumatoid arthritis treatment: Inflammatory arthritis guide covering medications, flare management & achieving remission. Expert care plan." />
+      <meta property="og:title" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares" />
+      <meta property="og:description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta property="og:url" content={`${BASE}/conditions/rheumatoid-arthritis`} />
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
@@ -106,10 +106,10 @@ const RheumatoidArthritis = () => (
       <meta property="og:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment guide" />
+      <meta property="og:image:alt" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares guide" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment" />
-      <meta name="twitter:description" content="Rheumatoid arthritis treatment: Inflammatory arthritis guide covering medications, flare management & achieving remission. Expert care plan." />
+      <meta name="twitter:title" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares" />
+      <meta name="twitter:description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta name="twitter:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta name="geo.region" content="GB" />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -419,7 +419,7 @@ const RheumatoidArthritis = () => (
         </div>
         <div className="max-w-6xl mx-auto px-6">
           <nav aria-label="Arthritis treatment overview" className="pb-8">
-            <Link className="underline" to="/conditions/arthritis-treatment">Arthritis treatment: exercise, medicines and surgery</Link>
+            <Link className="underline" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link>{" · "}<Link className="underline" to="/conditions/arthritis-treatment">Arthritis treatment: exercise, medicines and surgery</Link>
           </nav>
           <RelatedArticles
             currentSlug=""
