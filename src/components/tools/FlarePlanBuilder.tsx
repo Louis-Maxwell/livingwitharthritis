@@ -58,8 +58,15 @@ export default function FlarePlanBuilder() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<FlarePlanAnswers>(EMPTY_FLARE_ANSWERS);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const previousStepRef = useRef(step);
 
+  // Move focus to the new step heading when the user advances or goes
+  // back, but never steal focus on initial mount — the page heading and
+  // skip link must keep their place for keyboard/screen-reader users
+  // arriving on the page.
   useEffect(() => {
+    if (previousStepRef.current === step) return;
+    previousStepRef.current = step;
     headingRef.current?.focus();
   }, [step]);
 
@@ -135,7 +142,7 @@ export default function FlarePlanBuilder() {
             <h2
               ref={headingRef}
               tabIndex={-1}
-              className="font-display text-2xl font-bold text-foreground outline-none"
+              className="font-display text-2xl font-bold text-foreground rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               My Flare Plan — make your free, printable arthritis flare plan
             </h2>
@@ -186,7 +193,7 @@ export default function FlarePlanBuilder() {
             <h2
               ref={headingRef}
               tabIndex={-1}
-              className="font-display text-2xl font-bold text-foreground outline-none"
+              className="font-display text-2xl font-bold text-foreground rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               Your flare plan is ready
             </h2>
@@ -474,7 +481,7 @@ export default function FlarePlanBuilder() {
               section to your GP, pharmacist or rheumatology nurse. Ask them to
               agree what you can use during a flare, at what dose and for how long.
             </p>
-            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Flare plan table">
+            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="flare-plan-part-4">
               <table className="w-full min-w-[42rem] border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-border/60 text-left">
@@ -559,7 +566,7 @@ export default function FlarePlanBuilder() {
             <h3 id="flare-plan-part-7" className="font-display text-lg font-bold text-foreground">
               Part 7: Flare tracking table (7 days)
             </h3>
-            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Flare plan table">
+            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="flare-plan-part-7">
               <table className="w-full min-w-[42rem] border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-border/60 text-left">
@@ -633,7 +640,7 @@ function QuestionStep({
       <h2
         ref={headingRef}
         tabIndex={-1}
-        className="font-display text-2xl font-bold text-foreground outline-none"
+        className="font-display text-2xl font-bold text-foreground rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
       >
         {question.title}
       </h2>

@@ -216,6 +216,16 @@ describe("Flare-Plan Builder flow", () => {
     fetchSpy.mockRestore();
   });
 
+  it("does not steal focus on initial mount, but focuses each new step heading", () => {
+    renderBuilder();
+    const introHeading = screen.getByRole("heading", { name: /make your free, printable/i });
+    expect(introHeading).not.toHaveFocus();
+    expect(document.activeElement).toBe(document.body);
+
+    clickButton(/Start my flare plan/i);
+    expect(screen.getByRole("heading", { name: /what type of arthritis/i })).toHaveFocus();
+  });
+
   it("shows the privacy statement on the intro screen", () => {
     renderBuilder();
     expect(screen.getByText(/never sent to a server/i)).toBeTruthy();
