@@ -1,9 +1,10 @@
-import { memo } from "react";
-import { Link } from "react-router-dom";
-import { ArrowRight, HeartPulse } from "lucide-react";
+import { memo, useState, type FormEvent } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import { ArrowRight, ArrowUp, HeartPulse, Search } from "lucide-react";
 import { onCoverImgError } from "@/lib/coverFallback";
 import { trackStartHereCard } from "@/lib/ga-events";
 import { MEDICAL_DISCLAIMER_SHORT } from "@/lib/medicalDisclaimer";
+import "./heroArticleSearch.css";
 
 /**
  * Homepage hero — customer-first.
@@ -27,10 +28,33 @@ const HERO_IMG = hero800;
 const HERO_SRCSET = `${hero400} 400w, ${hero800} 800w`;
 const HERO_SIZES = "(min-width: 1024px) 300px, (min-width: 640px) 240px, 160px";
 
+function HeroArticleSearch() {
+  const navigate = useNavigate();
+  const [query, setQuery] = useState("");
+  const trimmedQuery = query.trim();
+  const submitSearch = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (trimmedQuery) navigate(`/search?${new URLSearchParams({ q: trimmedQuery })}`);
+  };
+
+  return (
+    <form action="/search" method="get" role="search" aria-label="Homepage search" className="hero-article-search" onSubmit={submitSearch}>
+      <Search size={20} aria-hidden="true" className="shrink-0" />
+      <label htmlFor="hero-article-search-input" className="sr-only">Search Living With Arthritis</label>
+      <input id="hero-article-search-input" className="hero-article-search__input" name="q" type="search"
+        placeholder="Search arthritis guides" value={query} onChange={event => setQuery(event.target.value)} required />
+      <button type="submit" className="hero-article-search__submit" aria-label="Search" disabled={!trimmedQuery}>
+        <ArrowUp size={20} aria-hidden="true" />
+      </button>
+    </form>
+  );
+}
+
 const OAHero = memo(() => (
   <section aria-labelledby="oa-hero" className="home-practical-hero band-red relative w-full max-w-full overflow-hidden">
     <div className="container mx-auto px-5 sm:px-8 lg:px-16 max-w-7xl py-7 sm:py-9 lg:py-12">
       <div className="grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] gap-6 lg:gap-12 items-center w-full">
+        <HeroArticleSearch />
         <div className="min-w-0">
           <h1 id="oa-hero" className="text-balance break-words leading-[1.12]">
             <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em] opacity-95">
@@ -78,7 +102,7 @@ const OAHero = memo(() => (
         </div>
 
         {/* Octagon image — MAP signature shape. Sits after the copy on mobile
-            (small) so the CTAs stay above the fold. */}
+            (small) so the primary and secondary actions stay ahead of the photo. */}
         <div className="relative aspect-square w-full max-w-[160px] sm:max-w-[240px] lg:max-w-[300px] mx-auto lg:mx-0 lg:justify-self-end min-w-0">
           <img
             src={HERO_IMG}
