@@ -5,7 +5,7 @@ import { describe, it, expect } from "vitest";
 import { STANDALONE_ANSWER_CAPSULES } from "@/data/standaloneAnswerCapsules";
 import { LIBRARY_ANSWER_CAPSULES } from "@/data/libraryAnswerCapsules";
 import { buildLibraryHeadData } from "../../../scripts/generate-library-head-data";
-import { conditionSubpages } from "@/data/conditionSubpages";
+import { conditionSubpages, isRetiredConditionSubpage, type SubpageSlug } from "@/data/conditionSubpages";
 import { ROUTE_TITLE_OVERRIDES } from "@/data/routeTitleOverrides";
 import { EXERCISE_URGENT_ADVICE, EXERCISE_EMERGENCY_ADVICE } from "@/data/exerciseSafety";
 import { exerciseJointPages } from "@/data/exerciseJointMatrix";
@@ -41,10 +41,13 @@ describe("crawler passage semantics", () => {
       expect(headDataFor(route).answer).toBe(answer);
     }
   });
-  it("uses complete 40-52 word source introductions for all 64 condition subpages", () => {
+  it("uses complete 40-52 word source introductions for all 61 live condition subpages", () => {
     let count = 0;
     for (const [condition, sections] of Object.entries(conditionSubpages)) {
       for (const [section, data] of Object.entries(sections)) {
+        // Consolidated into the parent page (14 Dec 2026): data retained as
+        // the folded wording source, but no crawler head answer is served.
+        if (isRetiredConditionSubpage(condition, section as SubpageSlug)) continue;
         const words = data.intro.split(/\s+/).length;
         expect(words, `${condition}/${section}`).toBeGreaterThanOrEqual(40);
         expect(words, `${condition}/${section}`).toBeLessThanOrEqual(52);
@@ -53,10 +56,10 @@ describe("crawler passage semantics", () => {
         count++;
       }
     }
-    expect(count).toBe(64);
+    expect(count).toBe(61);
   });
   it("uses the same specific editorial title in the build data", () => {
-    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(115);
+    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(121);
     for (const [route, title] of Object.entries(ROUTE_TITLE_OVERRIDES)) {
       const approved = approvedKeywordCopy[route.split("/").pop() as keyof typeof approvedKeywordCopy];
       if (approved) expect(title).toBe(approved.title);

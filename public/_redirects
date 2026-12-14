@@ -2385,3 +2385,8 @@
 /exercises/back/for/shoulder-arthritis /exercises 301
 /exercises/back/for/elbow-arthritis /exercises 301
 /exercises/back/for/foot-and-ankle-arthritis /exercises 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/conditions/elbow-arthritis/exercises /conditions/elbow-arthritis 301
+/conditions/elbow-arthritis/diet /conditions/elbow-arthritis 301
+/conditions/polymyalgia-rheumatica/diet /conditions/polymyalgia-rheumatica 301

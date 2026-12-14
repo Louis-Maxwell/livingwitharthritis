@@ -55,6 +55,43 @@ const SUBPAGE_META_OVERRIDES: Record<string, { title: string; description: strin
     description:
       "Knee arthritis symptoms: pain on walking, swelling, morning stiffness and giving way, plus when to see your GP. Plain-English guide based on NHS advice.",
   },
+  // Diet-subpages decision pack Option A (approved 14 Dec 2026): unique
+  // titles/descriptions for the differentiated and light-touch pages.
+  "reactive-arthritis/exercises": {
+    title: "Reactive Arthritis Exercises: Pacing, Heel & Foot Care",
+    description:
+      "Gentle movement for reactive arthritis recovery: pacing a swollen joint, heel and Achilles care, and when to seek urgent assessment. UK guidance.",
+  },
+  "reactive-arthritis/diet": {
+    title: "Diet for Reactive Arthritis: Eating During Recovery",
+    description:
+      "Diet for reactive arthritis: eating during recovery after a gut or urinary trigger, NSAIDs with food, and when gut symptoms need a doctor.",
+  },
+  "ankylosing-spondylitis/symptoms": {
+    title: "Ankylosing Spondylitis Symptoms: Night Pain & Stiffness",
+    description:
+      "Ankylosing spondylitis symptoms: back pain that eases with movement, morning stiffness, night waking, and eye or heel signs to tell your GP about.",
+  },
+  "ankylosing-spondylitis/diet": {
+    title: "Diet for Ankylosing Spondylitis: Bones & Balanced Eating",
+    description:
+      "Diet for ankylosing spondylitis: balanced eating, calcium and vitamin D for bone health, weight, alcohol and supplement evidence notes. UK guidance.",
+  },
+  "knee-arthritis/diet": {
+    title: "Diet for Knee Arthritis: Weight, Food & Joint Load",
+    description:
+      "Diet for knee arthritis: balanced eating, weight support and joint load, plus foods to favour and limit alongside an exercise plan. UK guidance.",
+  },
+  "fibromyalgia/treatment": {
+    title: "Fibromyalgia Treatment: Pacing, Sleep & Self-Care Guide",
+    description:
+      "Fibromyalgia treatment in the UK: graded exercise, pacing, sleep support, talking therapies and medicines discussed with your GP. Educational only.",
+  },
+  "gout/diet": {
+    title: "Diet for Gout: Food, Hydration & Alcohol Advice (UK)",
+    description:
+      "Diet for gout: foods and drinks to limit, hydration and alcohol advice, and why diet sits alongside urate-lowering treatment. UK guidance.",
+  },
 };
 
 export function conditionSubpageTitle(name: string, subpage: SubpageSlug): string {

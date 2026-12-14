@@ -194,7 +194,13 @@ describe("SEO build safety", () => {
     expect(xml).toContain("/chat");
     expect(xml).toContain("/about");
     expect(xml).toContain("/conditions/fibromyalgia/exercises");
-    expect(xml).toContain("/conditions/polymyalgia-rheumatica/diet");
+    // Consolidated into the parent page 14 Dec 2026: retired subpages
+    // must stay out of the sitemap.
+    expect(xml).not.toContain("/conditions/polymyalgia-rheumatica/diet");
+    expect(xml).not.toContain("/conditions/elbow-arthritis/exercises");
+    expect(xml).not.toContain("/conditions/elbow-arthritis/diet");
+    expect(xml).toContain("/conditions/polymyalgia-rheumatica</loc>");
+    expect(xml).toContain("/conditions/elbow-arthritis</loc>");
     expect(xml).toContain("/conditions/shoulder-arthritis");
     expect(xml).toContain("/conditions/gout/diet");
     expect(xml).toContain("/conditions/knee-arthritis/treatment");

@@ -180,6 +180,18 @@ describe("resolveSeoRedirect", () => {
     );
   });
 
+  it("301s consolidated condition subpages onto their parent pages", () => {
+    expect(resolveSeoRedirect("/conditions/elbow-arthritis/exercises")).toBe(
+      "/conditions/elbow-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/elbow-arthritis/diet")).toBe(
+      "/conditions/elbow-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/polymyalgia-rheumatica/diet")).toBe(
+      "/conditions/polymyalgia-rheumatica",
+    );
+  });
+
   it("301s GSC locale soft-404 glossary URLs onto English glossary pages", () => {
     expect(resolveSeoRedirect("/es/glossary/nice")).toBe("/glossary/nice");
     expect(resolveSeoRedirect("/fr/glossary/nice")).toBe("/glossary/nice");

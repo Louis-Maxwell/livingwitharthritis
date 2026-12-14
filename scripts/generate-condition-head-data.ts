@@ -9,6 +9,7 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
   conditionSubpages,
+  isRetiredConditionSubpage,
   subpageSlugs,
   type SubpageSlug,
   type ConditionSubpages,
@@ -55,7 +56,12 @@ function extraSectionsHtml(
       const bullets = section.bullets?.length
         ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
         : "";
-      return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
+      const links = section.links?.length
+        ? `<ul>${section.links
+            .map((l) => `<li><a href="${esc(l.to)}">${esc(l.label)}</a></li>`)
+            .join("")}</ul>`
+        : "";
+      return `<h2>${esc(section.heading)}</h2>${paras}${links}${bullets}`;
     })
     .join("");
 }
@@ -142,6 +148,9 @@ for (const [slug, pages] of Object.entries(conditionSubpages)) {
   const cond = conditionBySlug.get(slug);
   if (!cond) continue;
   for (const subpage of subpageSlugs) {
+    // Consolidated into the parent page: no static head data, so the
+    // redirect stub is what crawlers see for the retired URL.
+    if (isRetiredConditionSubpage(slug, subpage)) continue;
     const sub = pages[subpage];
     const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, slug);
     const route = `/conditions/${slug}/${subpage}`;
