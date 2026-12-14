@@ -1,0 +1,44 @@
+.hero-article-search {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  max-width: 760px;
+  min-height: 64px;
+  margin-inline: auto;
+  padding: 8px 9px 8px 16px;
+  color: #39292c;
+  background: #fff;
+  border: 1px solid #d6c1bc;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px #46050033;
+}
+.hero-article-search:focus-within { outline: 2px solid white; outline-offset: 3px; }
+.hero-article-search__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: #39292c;
+  font-size: 16px;
+}
+.hero-article-search__input::placeholder { color: #6b555a; opacity: 1; }
+.hero-article-search__input:focus { outline: none; }
+.hero-article-search__submit {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #7e1e28;
+  color: white;
+}
+.hero-article-search__submit:focus-visible { outline: 2px solid #7e1e28; outline-offset: 2px; }
+.hero-article-search__submit:disabled { background: #e4d7da; color: #655158; }
+@media (min-width: 1024px) {
+  .hero-article-search { grid-column: 1 / -1; }
+}
