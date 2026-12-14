@@ -2,7 +2,7 @@ import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
-import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
+import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useEffect, useState } from "react";
@@ -299,15 +299,12 @@ const BlogPost = () => {
   const authorCreds = /PH123456/i.test(rawAuthorCreds)
     ? "Editorial content"
     : rawAuthorCreds;
-  const MAXWELL_NAME = "Louis Maxwell";
-  const MAXWELL_CREDS = "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member";
-  const rawReviewerName = article.reviewed_by || "";
-  const rawReviewerCreds = article.reviewer_credentials || "";
-  // Normalise any legacy placeholder credentials to the verified clinician
-  const isPlaceholderReviewer =
-    /sarah\s+jennings/i.test(rawReviewerName) || /PH123456/i.test(rawReviewerCreds);
-  const reviewerName = isPlaceholderReviewer ? MAXWELL_NAME : rawReviewerName;
-  const reviewerCreds = isPlaceholderReviewer ? MAXWELL_CREDS : rawReviewerCreds;
+  // Reviewer identity is taken exactly as recorded on the post. A legacy
+  // placeholder reviewer must never be normalised into the verified
+  // clinician: without a verified name, credentials and review date the
+  // post simply does not claim clinical review.
+  const reviewerName = article.reviewed_by || "";
+  const reviewerCreds = article.reviewer_credentials || "";
   // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
   const blogLastReviewedEarly = editorialReviewNote ? undefined :
@@ -323,6 +320,15 @@ const BlogPost = () => {
   const dateModifiedIso = updatedAtRaw || article.date;
   // Only an explicitly recorded date establishes when clinical review occurred.
   const blogLastReviewed = blogLastReviewedEarly;
+  // PDF/print stamp: "Last reviewed" only for a verified, recorded review.
+  // Unrecorded posts get an honest status plus their update date, never a
+  // modified date relabelled as a review date.
+  const pdfDateLine = `${
+    editorialReviewNote ||
+    (hasVerifiedReviewer && blogLastReviewed
+      ? `Last reviewed: ${String(blogLastReviewed).slice(0, 10)}`
+      : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
+  } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
 
   const isMaxwellAuthor =
@@ -639,7 +645,7 @@ const BlogPost = () => {
           </div>
 
           <div className="no-print mb-6 flex flex-wrap justify-end gap-2">
-            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} dateLine={`${editorialReviewNote || `Last reviewed: ${blogLastReviewed || dateModifiedIso || article.date}`} · Downloaded: ${new Date().toLocaleDateString("en-GB")}`} />
+            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} dateLine={pdfDateLine} />
             <Button
               variant="outline"
               size="sm"
@@ -815,7 +821,7 @@ const BlogPost = () => {
               html={htmlContent}
               slug={slug ?? "article"}
               label="Download this guide (PDF)"
-              dateLine={`${editorialReviewNote || `Last reviewed: ${blogLastReviewed || dateModifiedIso || article.date}`} · Downloaded: ${new Date().toLocaleDateString("en-GB")}`}
+              dateLine={pdfDateLine}
             />
           </section>
 

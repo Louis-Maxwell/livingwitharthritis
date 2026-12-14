@@ -103,7 +103,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Living With Arthritis",
       heroTitle: "Evidence-based arthritis support — for everyone",
       heroSubtitle:
-        "Free guides, exercises and clinical content reviewed by a HCPC-registered chartered physiotherapist.",
+        "Free guides and exercises. Where a guide has been clinically reviewed by Louis Maxwell (HCPC PH128483), the reviewer and review date are recorded on that page.",
       ctaPrimary: "Explore conditions",
       ctaSecondary: "Find exercises",
       sectionConditions: "Conditions we cover",
@@ -148,7 +148,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Vivir con Artritis",
       heroTitle: "Apoyo basado en evidencia para la artritis — para todos",
       heroSubtitle:
-        "Guías, ejercicios y contenido clínico gratuito revisado por un fisioterapeuta colegiado HCPC.",
+        "Guías y ejercicios gratuitos. Cuando una guía ha sido revisada clínicamente por Louis Maxwell (HCPC PH128483), el revisor y la fecha de revisión constan en esa página.",
       ctaPrimary: "Explorar condiciones",
       ctaSecondary: "Buscar ejercicios",
       sectionConditions: "Condiciones que cubrimos",
@@ -193,7 +193,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Vivre avec l'arthrite",
       heroTitle: "Un soutien fondé sur des preuves pour l'arthrite — pour tous",
       heroSubtitle:
-        "Guides, exercices et contenu clinique gratuits, validés par un kinésithérapeute agréé HCPC.",
+        "Guides et exercices gratuits. Lorsqu'un guide a été relu cliniquement par Louis Maxwell (HCPC PH128483), le relecteur et la date de relecture sont indiqués sur cette page.",
       ctaPrimary: "Explorer les pathologies",
       ctaSecondary: "Trouver des exercices",
       sectionConditions: "Les pathologies couvertes",
@@ -238,7 +238,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Leben mit Arthritis",
       heroTitle: "Evidenzbasierte Unterstützung bei Arthritis — für alle",
       heroSubtitle:
-        "Kostenlose Anleitungen, Übungen und klinische Inhalte, geprüft von einem HCPC-registrierten Physiotherapeuten.",
+        "Kostenlose Anleitungen und Übungen. Wurde ein Ratgeber klinisch von Louis Maxwell (HCPC PH128483) geprüft, sind Prüfer und Prüfdatum auf dieser Seite vermerkt.",
       ctaPrimary: "Erkrankungen entdecken",
       ctaSecondary: "Übungen finden",
       sectionConditions: "Behandelte Erkrankungen",
@@ -283,7 +283,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Viver com Artrite",
       heroTitle: "Apoio baseado em evidências para a artrite — para todos",
       heroSubtitle:
-        "Guias, exercícios e conteúdo clínico gratuitos, revistos por um fisioterapeuta registado pela HCPC.",
+        "Guias e exercícios gratuitos. Quando um guia foi revisto clinicamente por Louis Maxwell (HCPC PH128483), o revisor e a data de revisão estão registados nessa página.",
       ctaPrimary: "Explorar condições",
       ctaSecondary: "Encontrar exercícios",
       sectionConditions: "Condições que cobrimos",
