@@ -75,12 +75,13 @@ const RESOURCE_GROUPS: { need: string; items: { title: string; href: string; blu
       { title: "Knee exercises for osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis", blurb: "8-move NICE-aligned home routine for knee OA." },
       { title: "Hip exercises for osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis", blurb: "8-move physio-aligned hip OA routine." },
       { title: "Physiotherapy exercises at home", href: "/guides/exercise", blurb: "Pillar exercise guide with joint index." },
-      { title: "Exercise hub", href: "/exercises", blurb: "Interactive library of joint-friendly routines." },
+      { title: "Free arthritis exercise guides", href: "/exercises", blurb: "Find gentle movement guides organised by joint, including chair exercises." },
     ],
   },
   {
     need: "Flares and everyday pain",
     items: [
+      { title: "Arthritis pain relief and flare-up guidance", href: "/guides/arthritis-pain-relief", blurb: "Read the Living With Arthritis guide to pain, flares and when to get help." },
       { title: "Flare action plan", href: "/resources/flare-action-plan", blurb: "Printable plan for managing flares at home." },
       { title: "Symptom and flare tracker", href: "/resources/symptom-flare-tracker", blurb: "Printable 7-day tracker for pain, stiffness, fatigue and sleep to take to your GP or physio." },
     ],
@@ -102,6 +103,7 @@ const RESOURCE_GROUPS: { need: string; items: { title: string; href: string; blu
   {
     need: "A new diagnosis and appointments",
     items: [
+      { title: "Arthritis symptoms and when to get help", href: "/symptoms", blurb: "Read about common symptoms, how they vary and when to get medical help." },
       { title: "Newly diagnosed with arthritis", href: "/guides/newly-diagnosed", blurb: "Your first weeks, with a four-week checklist." },
       { title: "Newly diagnosed rheumatoid arthritis", href: "/guides/newly-diagnosed-rheumatoid-arthritis", blurb: "First steps after an RA diagnosis." },
       { title: "Clinic pack", href: "/resources/clinic-pack", blurb: "Free printable pack for appointments." },
