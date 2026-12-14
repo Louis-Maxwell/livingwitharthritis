@@ -116,7 +116,7 @@ describe("central analytics consent and privacy boundary", () => {
     }]);
   });
   it.each([
-    ["donation_click", "donate_click", { method: "gofundme", amount: 5, frequency: "one-time" }, { destination: "gofundme", tier: 5, frequency: "single", interaction_type: "intent" }],
+    ["donation_click", "donation_click", { method: "gofundme", amount: 5, frequency: "one-time" }, { destination: "gofundme", tier: 5, frequency: "single", interaction_type: "intent" }],
     ["file_download", "resource_download", { file_name: "example.pdf", file_extension: "pdf" }, { file_name: "example.pdf", format: "pdf", guide_title: "example.pdf" }],
     ["phone_click", "helpline_engagement", { phone: "07700900123" }, { channel: "phone", interaction_type: "intent" }],
     ["email_click", "helpline_engagement", { email: "private@example.test" }, { channel: "email", interaction_type: "intent" }],
@@ -126,7 +126,7 @@ describe("central analytics consent and privacy boundary", () => {
     expect(sent()[0]).toEqual(["event", canonical, expect.objectContaining(expected)]);
   });
   it("does not send unknown donation frequency or raw error messages", () => {
-    allow(); trackEvent("donate_click", { frequency: "unspecified" });
+    allow(); trackEvent("donation_click", { frequency: "unspecified" });
     expect(sent()[0][2]).not.toHaveProperty("frequency");
     trackAppError("js_error", "a visitor's private form contents");
     expect(JSON.stringify(sent())).not.toContain("private form");

@@ -59,7 +59,7 @@ const EmailSignupForm = memo(({
     try {
       const result = await subscribeNewsletter({ email: addr, source: sequence, consent: true });
       if (result.ok && result.via === "formsubmit") {
-        trackEvent("newsletter_request_accepted", { sequence, via: "formsubmit" });
+        trackEvent("email_signup", { method: "newsletter", sequence_id: sequence });
         setSuccessCopy(
           "Request accepted by the email service. Newsletter membership is not yet confirmed.",
         );

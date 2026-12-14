@@ -105,7 +105,7 @@ describe("GeoPageActions", () => {
     expect(events("lead_magnet_conversion")[0]).toEqual(
       expect.objectContaining({ sequence_id: "knee-exercise-guide", page_path: "/guides/knee-exercises-for-osteoarthritis" }),
     );
-    expect(events("newsletter_request_accepted")[0]).toEqual(expect.objectContaining({ sequence: "knee-exercise-guide" }));
+    expect(events("email_signup")[0]).toEqual(expect.objectContaining({ sequence_id: "knee-exercise-guide" }));
     // No email address leaves in any event.
     expect(JSON.stringify(gtag.mock.calls)).not.toContain("reader@example.org");
   });
