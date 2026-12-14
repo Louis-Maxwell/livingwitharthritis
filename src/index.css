@@ -37,14 +37,14 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
-    --primary: 0 100% 32%;              /* #A30000 brand primary red — white text on it 8.2:1, WCAG AAA */
-    --primary-text: 0 100% 29%;         /* #940000 red for text — 9.3:1 on white, 7.2:1 on primary/10 chips over page background, WCAG AAA */
+    --primary: 356.2 97.5% 45.3%;              /* #E40311 brand primary red — white text on it 4.9:1, WCAG AA */
+    --primary-text: 356.2 97.5% 45.3%;         /* #E40311 red for text — 4.9:1 on white; small labels on tints use #BF020E for WCAG AA */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 100% 29%;            /* #940000 brand secondary red — 9.3:1 on white, WCAG AAA */
+    --secondary: 356.2 97.5% 45.3%;            /* #E40311 brand secondary red — 4.9:1 on white, WCAG AA */
     --secondary-foreground: 0 0% 100%;
 
-    --accent: 0 90% 96%;                /* light red wash — tint of primary, not a foreign hue */
+    --accent: 356 90% 96%;                /* light red wash — tint of primary, not a foreign hue */
     --accent-foreground: 0 0% 0%;
 
     --muted: 0 0% 92%;                  /* neutral light grey band (greyscale, not an off-palette hue) */
@@ -55,46 +55,46 @@
 
     --border: 0 0% 88%;                 /* neutral grey border */
     --input: 0 0% 85%;
-    --ring: 0 100% 32%;
+    --ring: 356.2 97.5% 45.3%;
 
     /* Legacy aliases — all collapsed into the red/white/black palette */
-    --gold: 0 100% 32%;
+    --gold: 356.2 97.5% 45.3%;
     --gold-foreground: 0 0% 100%;
-    --gold-muted: 0 90% 96%;
-    --amber: 0 100% 29%;
+    --gold-muted: 356 90% 96%;
+    --amber: 356.1 97.9% 37.3%;
 
-    --navy: 0 100% 29%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
+    --navy: 356.1 97.9% 37.3%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
     --navy-foreground: 0 0% 100%;
 
     --warm: 0 0% 92%;
 
-    --tint-blue: 0 90% 95%;
-    --tint-green: 0 90% 95%;
-    --tint-amber: 0 90% 95%;
-    --tint-rose: 0 90% 95%;
-    --tint-violet: 0 90% 95%;
-    --tint-cyan: 0 90% 95%;
-    --tint-peach: 0 90% 95%;
-    --tint-mint: 0 90% 95%;
-    --tint-lavender: 0 90% 95%;
-    --tint-coral: 0 90% 95%;
+    --tint-blue: 356 90% 95%;
+    --tint-green: 356 90% 95%;
+    --tint-amber: 356 90% 95%;
+    --tint-rose: 356 90% 95%;
+    --tint-violet: 356 90% 95%;
+    --tint-cyan: 356 90% 95%;
+    --tint-peach: 356 90% 95%;
+    --tint-mint: 356 90% 95%;
+    --tint-lavender: 356 90% 95%;
+    --tint-coral: 356 90% 95%;
 
-    --emerald: 0 100% 32%;
-    --sky: 0 100% 32%;
-    --violet: 0 100% 32%;
-    --coral: 0 100% 32%;
-    --teal: 0 100% 32%;
-    --magenta: 0 100% 32%;
-    --indigo: 0 100% 32%;
-    --lime: 0 100% 32%;
+    --emerald: 356.2 97.5% 45.3%;
+    --sky: 356.2 97.5% 45.3%;
+    --violet: 356.2 97.5% 45.3%;
+    --coral: 356.2 97.5% 45.3%;
+    --teal: 356.2 97.5% 45.3%;
+    --magenta: 356.2 97.5% 45.3%;
+    --indigo: 356.2 97.5% 45.3%;
+    --lime: 356.2 97.5% 45.3%;
 
     /* Gradients — red on white only */
-    --gradient-mesh: radial-gradient(at 18% 22%, hsl(0 100% 32% / 0.05) 0px, transparent 50%),
-                     radial-gradient(at 82% 78%, hsl(0 100% 32% / 0.04) 0px, transparent 50%);
-    --gradient-aurora: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-sunset: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-ocean: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
-    --gradient-cosmic: linear-gradient(135deg, hsl(0 100% 32%), hsl(0 100% 29%));
+    --gradient-mesh: radial-gradient(at 18% 22%, hsl(356.2 97.5% 45.3% / 0.05) 0px, transparent 50%),
+                     radial-gradient(at 82% 78%, hsl(356.2 97.5% 45.3% / 0.04) 0px, transparent 50%);
+    --gradient-aurora: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-sunset: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-ocean: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
+    --gradient-cosmic: linear-gradient(135deg, hsl(356.2 97.5% 45.3%), hsl(356.1 97.9% 37.3%));
 
     /* Shadows — soft warm grey, no garish red glow */
     --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.06), 0 1px 2px -1px hsl(0 0% 0% / 0.04);
@@ -102,9 +102,9 @@
     --shadow-large: 0 24px 60px -16px hsl(0 0% 0% / 0.12), 0 8px 24px -8px hsl(0 0% 0% / 0.06);
     --shadow-xl: 0 36px 72px -20px hsl(0 0% 0% / 0.14), 0 16px 40px -12px hsl(0 0% 0% / 0.08);
     --shadow-2xl: 0 56px 100px -30px hsl(0 0% 0% / 0.16), 0 24px 56px -16px hsl(0 0% 0% / 0.1);
-    --shadow-primary: 0 12px 36px -8px hsl(0 100% 32% / 0.28);
-    --shadow-glow: 0 0 56px -16px hsl(0 100% 32% / 0.2);
-    --shadow-gold: 0 12px 36px -8px hsl(0 100% 32% / 0.25);
+    --shadow-primary: 0 12px 36px -8px hsl(356.2 97.5% 45.3% / 0.28);
+    --shadow-glow: 0 0 56px -16px hsl(356.2 97.5% 45.3% / 0.2);
+    --shadow-gold: 0 12px 36px -8px hsl(356.2 97.5% 45.3% / 0.25);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.06), inset 0 1px 0 rgb(255 255 255 / 0.9);
 
     --radius: 0.625rem;
@@ -115,12 +115,12 @@
 
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 32%;
+    --sidebar-primary: 356.2 97.5% 45.3%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 0 90% 96%;
+    --sidebar-accent: 356 90% 96%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 32%;
+    --sidebar-ring: 356.2 97.5% 45.3%;
   }
 
   /* Dark mode aliased to light — site is always white bg / near-black ink / red accent */
@@ -131,12 +131,12 @@
     --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
-    --primary: 0 100% 32%;
-    --primary-text: 0 100% 29%;
+    --primary: 356.2 97.5% 45.3%;
+    --primary-text: 356.2 97.5% 45.3%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 100% 29%;
+    --secondary: 356.2 97.5% 45.3%;
     --secondary-foreground: 0 0% 100%;
-    --accent: 0 90% 96%;
+    --accent: 356 90% 96%;
     --accent-foreground: 0 0% 0%;
     --muted: 0 0% 92%;
     --muted-foreground: 0 0% 20%;
@@ -144,17 +144,17 @@
     --destructive-foreground: 0 0% 100%;
     --border: 0 0% 88%;
     --input: 0 0% 85%;
-    --ring: 0 100% 32%;
-    --navy: 0 100% 29%;
+    --ring: 356.2 97.5% 45.3%;
+    --navy: 356.1 97.9% 37.3%;
     --navy-foreground: 0 0% 100%;
     --sidebar-background: 0 0% 97%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 32%;
+    --sidebar-primary: 356.2 97.5% 45.3%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 92%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 32%;
+    --sidebar-ring: 356.2 97.5% 45.3%;
   }
 }
 
@@ -1502,7 +1502,7 @@ details[open] > :not(summary) {
 .duotone-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, hsl(0 100% 32% / 0.0), hsl(0 100% 32% / 0.0));
+  background: linear-gradient(135deg, hsl(356.2 97.5% 45.3% / 0.0), hsl(356.2 97.5% 45.3% / 0.0));
   mix-blend-mode: multiply;
   pointer-events: none;
   transition: background 0.7s ease-out;
@@ -1514,7 +1514,7 @@ details[open] > :not(summary) {
   transform: scale(1.03);
 }
 .duotone.group:hover .duotone-overlay {
-  background: linear-gradient(135deg, hsl(0 100% 32% / 0.15), hsl(0 100% 32% / 0.0));
+  background: linear-gradient(135deg, hsl(356.2 97.5% 45.3% / 0.15), hsl(356.2 97.5% 45.3% / 0.0));
 }
 
 /* SVG illustration stroke draw-in */
@@ -1699,14 +1699,29 @@ details[open] > :not(summary) {
 
   /* Restore the requested red/white hero in both the boot and hydrated page.
      Scope the palette here so other sections and theme colours stay unchanged. */
-  .home-practical-hero.band-red { background: #a30000; color: #fff; }
+  .home-practical-hero.band-red { background: #E40311; color: #fff; }
   .home-practical-hero.band-red h1,
   .home-practical-hero.band-red p { color: #fff; }
   .home-practical-hero .hero-help-primary { background: #fff; color: #000; }
   .home-practical-hero .hero-help-primary:hover { background: #f2f2f2; color: #000; }
   .home-practical-hero .hero-help-secondary { background: transparent; color: #fff; border: 2px solid #fff; }
-  .home-practical-hero .hero-help-secondary:hover { background: #940000; color: #fff; }
+  .home-practical-hero .hero-help-secondary:hover { background: #BC020E; color: #fff; }
   .home-practical-hero.band-red a:focus-visible { outline-color: #fff; }
+  /* Donation CTAs use the brand red (error/destructive semantics stay #940000). */
+  .donate-now-btn { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+  html:not(.high-contrast) .donate-now-btn:hover { background: #BC020E; }
+  /* Tonal red for small text on light brand tints: #E40311 measures 3.8:1 on
+     bg-primary/10 (needs 4.5), so those combinations use the deeper same-hue red. */
+  html:not(.high-contrast) :where(.bg-primary\/10.text-primary, .bg-primary\/\[0\.07\].text-primary, .bg-primary\/5.text-primary) { color: #BF020E; }
+  /* Small labels and editorial links on other tints sampled by axe. */
+  html:not(.high-contrast) :where(
+    button[aria-current="page"].text-primary > span,
+    [aria-label="Cookie consent"] a.text-primary[href="/privacy"],
+    .text-primary.tabular-nums,
+    .text-primary.tracking-widest,
+    a.text-primary.font-medium.hover\:no-underline,
+    a.text-primary.underline-offset-2[href^="/authors/"]
+  ) { color: #BF020E; }
 
   /* Softer octagon for inline cards / thumbnails */
   .clip-octagon-soft {
