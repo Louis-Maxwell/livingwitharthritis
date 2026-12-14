@@ -31,7 +31,7 @@
 // Run manually:  bun scripts/generate-sitemap.ts
 
 import { execFileSync } from "node:child_process";
-import { writeFileSync, readFileSync, existsSync } from "node:fs";
+import { writeFileSync, readFileSync, existsSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { assertSafeBlogInventory } from "../src/lib/seoBuildSafety";
 import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
@@ -714,15 +714,17 @@ async function main() {
   const cardiacBooklet = JSON.parse(read("src/data/cardiacBookletRelease.json")) as { path: string; pdfPath: string };
   if (!existsSync(resolve(`public${cardiacBooklet.pdfPath}`))) throw new Error("Cardiac rehab booklet PDF missing");
   for (const path of [cardiacBooklet.path, cardiacBooklet.pdfPath]) entries.push({ path, lastmod: "2026-12-10" });
-  // Downloadable PDF guides linked from the Resource Centre (Bing flagged
-  // these two as important pages missing from sitemaps, 14 Dec 2026).
-  // lastmod is each file's genuine last-change date in git history.
-  for (const pdfPath of [
-    "/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf",
-    "/downloads/orthotics-insoles-arthritis-frailty.pdf",
-  ]) {
-    if (!existsSync(resolve(`public${pdfPath}`))) throw new Error(`Downloadable PDF missing: ${pdfPath}`);
-    entries.push({ path: pdfPath, lastmod: "2026-12-04" });
+  // Every downloadable PDF guide in public/downloads (linked from the
+  // Resource Centre). Bing flagged PDFs as "important pages missing in
+  // sitemaps" on 14 Dec 2026 when only two were listed; scanning the
+  // directory means new guides are advertised automatically and cannot
+  // drift out of the sitemap. lastmod is each file's genuine last-change
+  // date in git history (omitted when history is unavailable, e.g. a
+  // shallow hosting build — the prior-sitemap floor then applies).
+  for (const file of readdirSync(resolve("public/downloads")).sort()) {
+    if (!file.endsWith(".pdf")) continue;
+    const lastmod = gitDates.get(`public/downloads/${file}`);
+    entries.push({ path: `/downloads/${file}`, ...(lastmod ? { lastmod } : {}) });
   }
   for (const p of parseStaticRoutes()) {
     const lastmod = lastmodFor(p);
