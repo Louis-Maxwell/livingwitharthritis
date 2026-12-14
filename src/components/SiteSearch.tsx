@@ -61,7 +61,6 @@ const tailIndex: SearchItem[] = [
   { label: "Shoulder Arthritis Exercises UK", href: "/blog/shoulder-arthritis-exercises-uk", category: "Blog", icon: Dumbbell },
   { label: "Arthritis Exercises", href: "/blog/arthritis-exercises-uk-clinical", category: "Blog", icon: Dumbbell },
   { label: "Swimming for Arthritis (UK)", href: "/blog/swimming-for-arthritis", category: "Blog", icon: Dumbbell },
-  { label: "Yoga for Arthritis Beginners", href: "/blog/yoga-for-arthritis-beginners", category: "Blog", icon: Dumbbell },
   { label: "Arthritis & Sleep Problems", href: "/blog/arthritis-and-sleep-problems", category: "Blog", icon: FileText },
   { label: "Arthritis & Mental Health", href: "/blog/arthritis-and-mental-health-uk", category: "Blog", icon: FileText },
   { label: "Natural Arthritis Pain Relief (UK)", href: "/blog/arthritis-pain-relief-natural", category: "Blog", icon: FileText },

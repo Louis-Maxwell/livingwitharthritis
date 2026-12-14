@@ -863,11 +863,6 @@
       "statusCode": 301
     },
     {
-      "source": "/yoga-for-arthritis-beginners",
-      "destination": "/blog/yoga-for-arthritis-beginners",
-      "statusCode": 301
-    },
-    {
       "source": "/sleep-quality-arthritis-pain",
       "destination": "/blog/sleep-quality-arthritis-pain",
       "statusCode": 301
@@ -5020,11 +5015,6 @@
     {
       "source": "/articles/065-arthritis-and-sleep-problems.pdf",
       "destination": "/blog/arthritis-and-sleep-problems",
-      "statusCode": 301
-    },
-    {
-      "source": "/articles/066-yoga-for-arthritis-beginners.pdf",
-      "destination": "/blog/yoga-for-arthritis-beginners",
       "statusCode": 301
     },
     {
