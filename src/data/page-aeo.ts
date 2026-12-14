@@ -122,7 +122,7 @@ question: "What is gout?",
       { q: "Is gout curable?", a: "Gout itself is a long-term condition, but with allopurinol or febuxostat plus diet and lifestyle changes, most people stop having attacks completely." },
       { q: "What foods should I avoid with gout?", a: "Limit red meat, organ meats, shellfish, oily fish (anchovies, sardines), beer, spirits and sugary drinks. Cherries, water and low-fat dairy can help reduce attacks." },
       { q: "How long does a gout attack last?", a: "An untreated attack peaks at 24 hours and usually settles within 3 to 10 days. NSAIDs or colchicine started early can shorten and ease attacks." },
-      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)." },
+      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis, a condition of the whole joint, or rheumatoid arthritis (autoimmune)." },
     ],
   }),
   "/conditions/fibromyalgia": withDefaults({

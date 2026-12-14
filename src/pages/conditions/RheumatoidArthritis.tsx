@@ -189,7 +189,7 @@ const RheumatoidArthritis = () => (
           <p>RA typically affects joints <strong>symmetrically</strong> — if one wrist is affected, the other usually is too. It most commonly begins in the small joints of the hands, wrists, and feet, but can affect larger joints and even other body systems including the skin, eyes, lungs, heart, and blood vessels.</p>
           <h3>RA vs Osteoarthritis: Key Differences</h3>
           <ul>
-            <li><strong>Cause:</strong> RA is autoimmune; OA is degenerative wear-and-tear</li>
+            <li><strong>Cause:</strong> Osteoarthritis affects the whole joint, including cartilage and bone; rheumatoid arthritis is an autoimmune condition that attacks the lining of the joints</li>
             <li><strong>Pattern:</strong> RA is symmetrical; OA often affects one side more</li>
             <li><strong>Morning stiffness:</strong> RA lasts over 30 minutes; OA usually under 30 minutes</li>
             <li><strong>Age of onset:</strong> RA can start at any age (commonly 30-60); OA typically after 50</li>

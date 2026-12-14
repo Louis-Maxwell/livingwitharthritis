@@ -162,7 +162,7 @@ const data: ConditionPageData = {
     {
       question: "Is gout the same as arthritis?",
       answer:
-        "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune).",
+        "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis, a condition of the whole joint, or rheumatoid arthritis (autoimmune).",
     },
     {
       question: "Which drinks make gout worse?",

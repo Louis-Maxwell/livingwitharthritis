@@ -113,7 +113,7 @@ export const translations: Record<Lang, Dict> = {
     osteoarthritis: {
       title: "Osteoarthritis",
       intro:
-        "Osteoarthritis is the most common form of arthritis — a wear-and-tear condition where joint cartilage breaks down over time, causing pain, stiffness and reduced movement.",
+        "Osteoarthritis is the most common form of arthritis — a condition of the whole joint, not only thinning of the cartilage, causing pain, stiffness and reduced movement.",
       symptomsHeading: "Common symptoms",
       symptoms: [
         "Joint pain that worsens with activity",

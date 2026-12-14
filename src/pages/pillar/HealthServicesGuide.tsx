@@ -44,7 +44,7 @@ const CONTENT = `
 <p>To access an FCP, simply contact your GP practice and ask to book an appointment with the musculoskeletal physiotherapist or first contact practitioner. Not all practices have one, but the number is growing rapidly.</p>
 
 <h2 id="rheumatology-referral">Getting a Rheumatology Referral</h2>
-<p>If your GP or FCP suspects an inflammatory type of arthritis (such as RA, PsA or ankylosing spondylitis), they should refer you to a <strong>rheumatologist</strong> — a hospital-based consultant who specialises in inflammatory joint diseases. NICE guidelines (NG100) state that suspected RA should be referred <strong>urgently</strong>, ideally within <strong>3 working days</strong>, because early treatment with DMARDs within the first 12 weeks of symptom onset significantly improves long-term outcomes.</p>
+<p>If your GP or FCP suspects an inflammatory type of arthritis (such as RA, PsA or ankylosing spondylitis), they should refer you to a <strong>rheumatologist</strong> — a hospital-based consultant who specialises in inflammatory joint diseases. NICE guideline NG100 recommends urgent referral for suspected persistent synovitis. NICE quality standard QS33 sets a target for referral within three working days of presenting in primary care when more than one joint, or the small joints of the hands and feet, are affected. Early diagnosis and treatment improve long-term outcomes.</p>
 <p>What to expect at your first rheumatology appointment:</p>
 <ul>
 <li>A thorough clinical examination of your joints</li>
