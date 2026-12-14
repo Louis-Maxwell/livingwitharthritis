@@ -69,15 +69,15 @@
 /de/404 / 301
 /pt/404 / 301
 
-# --- Real translated routes: pass through (do not splat-redirect) ---
-/es /es 200
-/fr /fr 200
-/de /de 200
-/pt /pt 200
-/es/conditions/osteoarthritis /es/conditions/osteoarthritis 200
-/fr/conditions/osteoarthritis /fr/conditions/osteoarthritis 200
-/de/conditions/osteoarthritis /de/conditions/osteoarthritis 200
-/pt/conditions/osteoarthritis /pt/conditions/osteoarthritis 200
+# --- Retired translated stubs (14 Dec 2026) → English equivalents ---
+/es / 301
+/fr / 301
+/de / 301
+/pt / 301
+/es/conditions/osteoarthritis /conditions/osteoarthritis 301
+/fr/conditions/osteoarthritis /conditions/osteoarthritis 301
+/de/conditions/osteoarthritis /conditions/osteoarthritis 301
+/pt/conditions/osteoarthritis /conditions/osteoarthritis 301
 
 # --- Empty locale stubs → English equivalent ---
 /es/* /:splat 301

@@ -42,35 +42,27 @@ describe("Hreflang", () => {
     });
   });
 
-  it("emits language cluster plus regional English variants on a translated universal page", async () => {
+  it("emits only the English cluster on the osteoarthritis page (translated stubs retired)", async () => {
     mount(<></>, "/conditions/osteoarthritis");
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en-GB", "es", "fr", "de", "pt", "x-default", "en-US", "en-CA", "en-AU", "en-IN"],
+        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+      );
+      expect(new Set(links.map((l) => l.getAttribute("href")))).toEqual(
+        new Set(["https://livingwitharthritis.org.uk/conditions/osteoarthritis"]),
       );
     });
   });
 
-  it("emits the full language cluster on a translated route", async () => {
+  it("emits no locale alternates for a retired translated route", async () => {
     mount(<></>, "/de/conditions/osteoarthritis");
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en-GB", "es", "fr", "de", "pt", "x-default", "en-US", "en-CA", "en-AU", "en-IN"],
+        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
       );
-      expect(links.map((l) => l.getAttribute("href"))).toEqual([
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/es/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/fr/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/de/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/pt/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-        "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
-      ]);
+      expect(links.some((l) => /\/(es|fr|de|pt)(\/|$)/.test(l.getAttribute("href") || ""))).toBe(false);
     });
   });
 });

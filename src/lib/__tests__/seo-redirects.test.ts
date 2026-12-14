@@ -39,9 +39,15 @@ describe("resolveSeoRedirect", () => {
     );
   });
 
-  it("does not redirect real translated routes", () => {
-    expect(resolveSeoRedirect("/es")).toBeNull();
-    expect(resolveSeoRedirect("/fr/conditions/osteoarthritis")).toBeNull();
+  it("redirects retired translated stubs to their English equivalents", () => {
+    expect(resolveSeoRedirect("/es")).toBe("/");
+    expect(resolveSeoRedirect("/fr")).toBe("/");
+    expect(resolveSeoRedirect("/de")).toBe("/");
+    expect(resolveSeoRedirect("/pt")).toBe("/");
+    expect(resolveSeoRedirect("/es/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/fr/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/de/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/pt/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
     expect(resolveSeoRedirect("/")).toBeNull();
     expect(resolveSeoRedirect("/donate")).toBeNull();
     expect(resolveSeoRedirect("/community")).toBeNull();
