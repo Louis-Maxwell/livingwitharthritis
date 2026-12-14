@@ -100,7 +100,7 @@ export default function PipEvidenceDiary() {
 
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(PIP_DIARY_HTML_BEFORE) }} />
 
-        <div className="mb-10 overflow-x-auto print:overflow-visible">
+        <div className="mb-10 overflow-x-auto print:overflow-visible" tabIndex={0} role="region" aria-label="PIP evidence diary table">
           <table className="w-full min-w-[640px] border-collapse text-left text-xs">
             <thead>
               <tr>
