@@ -24,7 +24,7 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
+Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
 
 Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
@@ -488,7 +488,7 @@ A: There is no single test. A GP can start blood and urine tests, including an A
 Reference: NHS: Lupus — https://www.nhs.uk/conditions/lupus/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Osteoarthritis: Symptoms, Treatment and Exercises
+## Osteoarthritis Guide: Symptoms, Treatment & Exercises
 URL: https://livingwitharthritis.org.uk/conditions/osteoarthritis
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
@@ -637,7 +637,7 @@ Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
 Q: Arthritis exercises by joint
-A: Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
+A: Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -1103,13 +1103,13 @@ Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
-## Arthritis pain relief | Living With Arthritis
+## Arthritis Pain Relief: What Helps & When to Get Help
 URL: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
 Q: Arthritis pain relief
-A: Arthritis pain relief options: movement, heat and cold, medicines, planning for flares and knowing when pain needs medical attention.
+A: Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.
 Q: What should I do when pain flares?
 A: First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis.
 Q: Can heat or cold help?
@@ -1420,7 +1420,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Diet: Mediterranean Eating and Nutrition Guide
+## Arthritis Diet: Mediterranean Foods, Limits and Meal Plan
 URL: https://livingwitharthritis.org.uk/guides/diet
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -1468,7 +1468,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Exercising safely with arthritis: flares & progression
+## Exercising With Arthritis: Flares, Pacing & Safety
 URL: https://livingwitharthritis.org.uk/guides/exercise
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -2373,7 +2373,7 @@ Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
 Q: Daily living with arthritis
-A: Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.
+A: Daily living with arthritis: pacing, fatigue, sleep, equipment, work and benefits — practical, free daily-living help from Living With Arthritis.
 Q: How can I pace everyday tasks?
 A: Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy.
 Q: What can help when fatigue changes my plans?
