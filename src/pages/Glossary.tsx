@@ -47,7 +47,7 @@ export default function Glossary() {
     <>
       <SeoHead
         title="Arthritis Glossary A–Z"
-        description="Plain-English definitions of arthritis, rheumatology and MSK terms — from DMARDs to synovium — reviewed for UK patients."
+        description="Plain-English definitions of arthritis, rheumatology and MSK terms — from DMARDs to synovium — for UK patients. Each term page shows its own review status."
         path="/glossary"
       />
       <Helmet>
@@ -57,7 +57,7 @@ export default function Glossary() {
           "@id": "https://livingwitharthritis.org.uk/glossary#termset",
           name: "Arthritis & Musculoskeletal Glossary",
           description:
-            "Plain-English UK definitions of arthritis, rheumatology and musculoskeletal terminology reviewed for patients.",
+            "Plain-English UK definitions of arthritis, rheumatology and musculoskeletal terminology for patients. Each term page shows its own review status.",
           url: "https://livingwitharthritis.org.uk/glossary",
           inLanguage: "en-GB",
           // Inventory, visible links and DefinedTermSet aligned on this date.

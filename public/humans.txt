@@ -17,6 +17,6 @@ Site: https://livingwitharthritis.org.uk/
 Disambiguation: Independent charity, not part of any other arthritis organisation.
 
 /* SITE */
-Standards: NICE-aligned patient information where applicable; YMYL content clinically reviewed
+Standards: NICE-aligned patient information where applicable; YMYL content clinically reviewed only where a reviewer and review date are recorded on the page (only verified reviewer: Louis Maxwell, HCPC PH128483)
 Languages: en-GB
 Last update: 2026-12-12

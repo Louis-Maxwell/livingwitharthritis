@@ -14,7 +14,7 @@ const keyFacts = [
   { icon: Users, stat: "1218461", label: "Registered charity number (England and Wales)" },
   { icon: Heart, stat: "Free", label: "Guides and printable resources, no cost to readers" },
   { icon: Shield, stat: "NHS & NICE", label: "Guides cite NHS and NICE sources" },
-  { icon: Award, stat: "HCPC", label: "Guides reviewed by Louis Maxwell (PH128483)" },
+  { icon: Award, stat: "HCPC", label: "Clinical reviewer Louis Maxwell (PH128483); review recorded page by page" },
 ];
 
 const spokespeople = [
@@ -94,7 +94,7 @@ export default function Press() {
               Living With Arthritis is a registered charity in England and Wales (no. 1218461), founded by David Williams. We publish free, educational arthritis information: exercise routines, diet guides, benefits help and self-management tools for people living with arthritis and the people who care for them.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Our guides are reviewed by Louis Maxwell, Operations Director and HCPC-registered physiotherapist (PH128483), and cite NHS and NICE guidance. They are educational, not a diagnosis, and do not replace advice from your GP, physiotherapist or rheumatology team.
+              Louis Maxwell, Operations Director and HCPC-registered physiotherapist (PH128483), is our only clinical reviewer; a guide counts as clinically reviewed only where his name and a review date are recorded on that page. Our guides cite NHS and NICE guidance. They are educational, not a diagnosis, and do not replace advice from your GP, physiotherapist or rheumatology team.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               From printable exercise routines and flare-up plans to a PIP evidence diary, everything we publish is free to read and share. We are an independent charity, not part of any other arthritis organisation.

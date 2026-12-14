@@ -51,7 +51,7 @@ describe("M2 trust sweep — /expert-articles", () => {
 
   it("states the real authorship, review status and charity details", () => {
     expect(page).toMatch(/Living With Arthritis editorial team/);
-    expect(page).toMatch(/Clinically reviewed/);
+    expect(page).toMatch(/only articles that name a reviewer and a review date have a recorded clinical review/);
     expect(page).not.toMatch(/pending clinical review/i);
     expect(page).toMatch(/1218461/);
     expect(page).toMatch(/PH128483/);
@@ -70,7 +70,7 @@ describe("clinical review transparency", () => {
   });
 
   it("distinguishes content update dates from completed clinical review", () => {
-    expect(standards).toMatch(/clinically reviewed by Louis Maxwell[\s\S]*HCPC PH128483/);
+    expect(standards).toMatch(/Clinical review is carried out by Louis Maxwell[\s\S]*HCPC PH128483/);
     expect(standards).toMatch(/An update date[\s\S]*is not a clinical review date/);
     expect(standards).not.toMatch(/Pending clinical review/);
   });
