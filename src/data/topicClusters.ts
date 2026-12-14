@@ -114,7 +114,6 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
       "/blog/walking-with-arthritis-start-build-up-keep-going",
       "/blog/best-walking-shoes-arthritis-uk",
       "/conditions/hip-arthritis",
-      "/library/osteoarthritis",
       "/conditions/arthritis",
       "/conditions/knee-arthritis",
       "/conditions/hand-arthritis",

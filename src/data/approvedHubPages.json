@@ -1,7 +1,7 @@
 {
   "/exercises": {
-    "title": "Arthritis exercises at home",
-    "description": "Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.",
+    "title": "Arthritis exercises by joint",
+    "description": "Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -170,8 +170,8 @@
     ]
   },
   "/living-with-arthritis": {
-    "title": "Living with arthritis",
-    "description": "Practical help for living with arthritis: pacing, fatigue, sleep, equipment, work, benefits and everyday tasks, from Living With Arthritis.",
+    "title": "Daily living with arthritis",
+    "description": "Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {

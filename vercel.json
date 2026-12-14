@@ -8503,6 +8503,16 @@
       "statusCode": 301
     },
     {
+      "source": "/library/osteoarthritis",
+      "destination": "/conditions/osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/library/rheumatoid-arthritis",
+      "destination": "/conditions/rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/conditions/elbow-arthritis/exercises",
       "destination": "/conditions/elbow-arthritis",
       "statusCode": 301

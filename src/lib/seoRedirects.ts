@@ -128,6 +128,11 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // redirect tables and catalog stay consistent; the gate, sitemap and
   // listings all treat these as retired.
   "/library/arthritis": "/conditions/arthritis",
+  // OA/RA cannibalisation consolidation (14 Dec 2026, approved by Louis):
+  // the condition pages are the primaries; the thin library notes retire
+  // here. Source topics stay in data, as with /library/arthritis above.
+  "/library/osteoarthritis": "/conditions/osteoarthritis",
+  "/library/rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
   "/blog/what-is-arthritis": "/conditions/arthritis",
   "/blog/lwa-archive-what-is-arthritis": "/conditions/arthritis",
   // The statistics archive post was merged into "what is arthritis" in

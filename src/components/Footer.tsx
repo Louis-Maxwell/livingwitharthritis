@@ -46,7 +46,7 @@ const columns = [
       { label: "Blog & Research", href: "/blog" },
       { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
       { label: "Health Services Guide", href: "/guides/health-services" },
-      { label: "Exercise Guide", href: "/guides/exercise" },
+      { label: "Exercising Safely", href: "/guides/exercise" },
       { label: "Search", href: "/search" },
       { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "Azathioprine Guide", href: "/guides/azathioprine-for-arthritis" },

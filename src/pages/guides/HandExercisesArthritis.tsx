@@ -73,7 +73,7 @@ export default function HandExercisesArthritis() {
         <ul>
           <li><Link to="/conditions/hand-arthritis">Hand arthritis: symptoms and treatment</Link></li>
           <li><Link to="/guides/hip-exercises-arthritis">Hip exercises for arthritis at home</Link></li>
-          <li><Link to="/guides/home-exercises-for-arthritis">Home exercises for arthritis</Link></li>
+          <li><Link to="/guides/home-exercises-for-arthritis">Chair exercises at home for arthritis</Link></li>
           <li><Link to="/exercises">Exercise hub: all our exercise guides</Link></li>
         </ul>
       </AnswerGuideShell>

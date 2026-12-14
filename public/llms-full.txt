@@ -24,7 +24,7 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.
+Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
 
 Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
@@ -631,13 +631,13 @@ A: Yes, if you are a UK taxpayer. Tick Gift Aid when you donate and we reclaim 2
 Q: What is your charity number?
 A: Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation.
 
-## Arthritis exercises at home | Living With Arthritis
+## Arthritis exercises by joint | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/exercises
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis exercises at home
-A: Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.
+Q: Arthritis exercises by joint
+A: Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -1468,7 +1468,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Exercises at Home: Knee, Hip & Hand Routines
+## Exercising safely with arthritis: flares & progression
 URL: https://livingwitharthritis.org.uk/guides/exercise
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -1694,7 +1694,7 @@ Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
-## Home Exercises for Arthritis You Can Do in a Chair
+## Chair exercises at home for arthritis: NHS routines
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
@@ -2367,13 +2367,13 @@ Clinical review: check the status displayed on the source page.
 Q: What is in the arthritis health library?
 A: The health library lists plain-English notes on arthritis conditions, medicines, supplements and treatments, and links onward to exercise, pain relief and benefits guides.
 
-## Living with arthritis | Living With Arthritis
+## Daily living with arthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/living-with-arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Living with arthritis
-A: Practical help for living with arthritis: pacing, fatigue, sleep, equipment, work, benefits and everyday tasks, from Living With Arthritis.
+Q: Daily living with arthritis
+A: Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.
 Q: How can I pace everyday tasks?
 A: Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy.
 Q: What can help when fatigue changes my plans?

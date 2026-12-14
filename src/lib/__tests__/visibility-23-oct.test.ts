@@ -19,7 +19,7 @@ describe("23 Oct visibility pass", () => {
     const data = JSON.parse(read("scripts/ai-head-data.json"));
     expect(data["/resources/pip-evidence-diary"].title).toMatch(/PIP Evidence Diary/);
     expect(data["/resources/flare-action-plan"].title).toMatch(/Flare-Up Action Plan/);
-    expect(data["/exercises"].title).toMatch(/Physiotherapy Exercises for Arthritis at Home/);
+    expect(data["/exercises"].title).toMatch(/Arthritis exercises by joint/);
     expect(data["/guides/benefits-pip"].answer).toMatch(/Personal Independence Payment/);
   });
 

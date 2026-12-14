@@ -26,9 +26,10 @@ describe("crawler passage semantics", () => {
   });
   it("uses full library answers and preserves approved clinical wording without length-driven truncation", () => {
     const generated = buildLibraryHeadData();
-    // 53, not 54: /library/arthritis is a redirect source since the Dec 2026
-    // flagship consolidation, and buildLibraryHeadData skips redirect sources.
-    expect(Object.keys(generated)).toHaveLength(53);
+    // 51, not 54: /library/arthritis, /library/osteoarthritis and
+    // /library/rheumatoid-arthritis are redirect sources since the Dec 2026
+    // consolidations, and buildLibraryHeadData skips redirect sources.
+    expect(Object.keys(generated)).toHaveLength(51);
     for (const [route, data] of Object.entries(generated)) {
       const answer = LIBRARY_ANSWER_CAPSULES[route.split("/").pop()!];
       expect(answer, route).toBeTruthy();
@@ -59,7 +60,7 @@ describe("crawler passage semantics", () => {
     expect(count).toBe(61);
   });
   it("uses the same specific editorial title in the build data", () => {
-    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(121);
+    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(120);
     for (const [route, title] of Object.entries(ROUTE_TITLE_OVERRIDES)) {
       const approved = approvedKeywordCopy[route.split("/").pop() as keyof typeof approvedKeywordCopy];
       if (approved) expect(title).toBe(approved.title);
