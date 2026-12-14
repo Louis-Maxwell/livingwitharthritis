@@ -4406,7 +4406,7 @@ Reference: Yellow Card reporting guidance — https://www.gov.uk/guidance/the-ye
 
 ## Biologics for RA: A Realistic Year-One Roadmap
 URL: https://livingwitharthritis.org.uk/blog/biologics-for-ra-a-realistic-year-one-roadmap
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -4885,7 +4885,7 @@ Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Clinical Trials for Arthritis: How to Find and Join One
 URL: https://livingwitharthritis.org.uk/blog/clinical-trials-for-arthritis-how-to-find-and-join-one
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -5448,7 +5448,7 @@ Reference: NHS England: Discharge — https://www.england.nhs.uk/patient-safety/
 
 ## DMARDs Explained: How Methotrexate Slows Rheumatoid Arthritis
 URL: https://livingwitharthritis.org.uk/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -5914,7 +5914,7 @@ Reference: Physical activity guidelines for adults aged 19 to 64 — https://www
 
 ## Expert Q&A: How Do I Know If Surgery Is Right for Me?
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -5950,7 +5950,7 @@ A: Open communication with your GP about medication is vital for long-term condi
 
 ## Expert Q&A: Is It Too Soon for Joint Replacement?
 URL: https://livingwitharthritis.org.uk/blog/expert-qa-is-it-too-soon-for-joint-replacement
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -7576,7 +7576,7 @@ Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guida
 
 ## Knee Arthroscopy for Osteoarthritis: Helpful or Hype?
 URL: https://livingwitharthritis.org.uk/blog/knee-arthroscopy-for-osteoarthritis-helpful-or-hype
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -9031,7 +9031,7 @@ Navigation only. Article summary and references are withheld from this discovery
 
 ## NSAIDs and Arthritis: Benefits, Risks and Safer Use
 URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks-and-safer-use
-Last updated: 2026-12-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -9681,7 +9681,7 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 
 ## Prehabilitation: How Pre-Op Exercise Speeds Recovery
 URL: https://livingwitharthritis.org.uk/blog/prehabilitation-how-pre-op-exercise-speeds-recovery
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -9709,7 +9709,7 @@ Reference: NHS: Alcohol units — https://www.nhs.uk/live-well/alcohol-advice/ca
 
 ## Prescription Costs and Arthritis: NHS Prepayment Certificate
 URL: https://livingwitharthritis.org.uk/blog/prescription-costs-and-arthritis-nhs-prepayment-certificates
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -9752,7 +9752,7 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 
 ## Private Rheumatology in the UK: When It's Worth Considering
 URL: https://livingwitharthritis.org.uk/blog/private-rheumatology-in-the-uk-when-its-worth-considering
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -10976,7 +10976,7 @@ Reference: Northern Ireland GP out-of-hours — https://www.nidirect.gov.uk/arti
 
 ## Stopping Arthritis Medication Safely: A Step-By-Step Guide
 URL: https://livingwitharthritis.org.uk/blog/stopping-arthritis-medication-safely-a-step-by-step-guide
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -11421,7 +11421,7 @@ Reference: MHRA Yellow Card: report a side effect — https://yellowcard.mhra.go
 
 ## Topical NSAIDs: Often Overlooked, Often Effective
 URL: https://livingwitharthritis.org.uk/blog/topical-nsaids-often-overlooked-often-effective
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -11430,7 +11430,7 @@ A: Topical anti-inflammatory gels and creams can be effective for joint pain, pa
 
 ## Total Knee Replacement: A UK Patient's Guide for 2026
 URL: https://livingwitharthritis.org.uk/blog/total-knee-replacement-a-uk-patients-guide-for-2026
-Last updated: 2026-09-05
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -12275,7 +12275,7 @@ Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
 ## Your Workplace Rights With Arthritis: The Equality Act 2010
 URL: https://livingwitharthritis.org.uk/blog/your-workplace-rights-with-arthritis-the-equality-act-2010
-Last updated: 2026-11-29
+Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -12295,3 +12295,4 @@ Reference: Reasonable adjustments for disabled workers — https://www.gov.uk/re
 Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Statutory Sick Pay — https://www.gov.uk/statutory-sick-pay
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+Reference: Disability: Equality Act 2010 guidance — https://www.gov.uk/government/publications/equality-act-guidance/disability-equality-act-2010-guidance-on-matters-to-be-taken-into-account-in-determining-questions-relating-to-the-definition-of-disability-html

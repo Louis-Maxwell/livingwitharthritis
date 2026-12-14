@@ -155,7 +155,7 @@ export default function NeckArthritisExercises() {
           <h2 className="font-serif text-2xl font-semibold mb-6">Who these exercises are for</h2>
           <ul className="space-y-2 mb-12">
             {[
-              "Cervical osteoarthritis (wear-and-tear of the neck joints)",
+              "Cervical osteoarthritis (a condition of the whole neck joint, not only thinning of the cartilage)",
               "General neck stiffness from desk work or poor posture",
               "Rheumatoid arthritis affecting the cervical spine (under physio guidance)",
               "Recovery from a neck strain once acute pain has settled",

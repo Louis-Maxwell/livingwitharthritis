@@ -613,7 +613,7 @@ export const healthTopics: HealthTopic[] = [
     "sections": [
       {
         "heading": "What is Rheumatoid Arthritis?",
-        "body": "Rheumatoid arthritis (RA) is a chronic autoimmune disease in which the immune system attacks the lining of joints (the synovium), causing inflammation, pain, swelling, and eventually joint damage. Unlike osteoarthritis, which results from wear and tear, RA is an inflammatory condition driven by the immune system. It can affect people of all ages, including children, but most commonly develops between the ages of 40 and 60. Women are two to three times more likely to develop RA than men.",
+        "body": "Rheumatoid arthritis (RA) is a chronic autoimmune disease in which the immune system attacks the lining of joints (the synovium), causing inflammation, pain, swelling, and eventually joint damage. Osteoarthritis affects the whole joint, including cartilage and bone; rheumatoid arthritis is an autoimmune condition that attacks the lining of the joints. It can affect people of all ages, including children, but most commonly develops between the ages of 40 and 60. Women are two to three times more likely to develop RA than men.",
         "bullets": []
       },
       {
@@ -1258,7 +1258,7 @@ export const healthTopics: HealthTopic[] = [
         "heading": "Common Causes",
         "body": "",
         "bullets": [
-          "Osteoarthritis — wear and tear of the knee joint cartilage",
+          "Osteoarthritis — a condition of the whole knee joint, not only thinning of the cartilage",
           "Ligament injuries — such as ACL or MCL tears",
           "Meniscus tears — damage to the cartilage pads in the knee",
           "Bursitis — inflammation of the fluid-filled sacs",
