@@ -1,4 +1,5 @@
-import { memo, useState, type FormEvent } from "react";
+import { memo, useEffect, useState, type FormEvent } from "react";
+import mostRead from "@/data/blogMostRead.generated.json";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, ArrowUp, HeartPulse, Search } from "lucide-react";
 import { onCoverImgError } from "@/lib/coverFallback";
@@ -28,10 +29,38 @@ const HERO_IMG = hero800;
 const HERO_SRCSET = `${hero400} 400w, ${hero800} 800w`;
 const HERO_SIZES = "(min-width: 1024px) 300px, (min-width: 640px) 240px, 160px";
 
+const BLOG_TITLES: string[] = (mostRead as { title: string }[]).slice(0, 5).map(item => item.title);
+
+/** Types out real published blog titles, one at a time. Stops for reduced motion. */
+function useTypedBlogTitle(active: boolean) {
+  const [text, setText] = useState(BLOG_TITLES[0] ?? "");
+  useEffect(() => {
+    if (!active || BLOG_TITLES.length === 0) return;
+    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    let index = 0, chars = 0, deleting = false;
+    let timer: ReturnType<typeof setTimeout>;
+    const tick = () => {
+      const title = BLOG_TITLES[index];
+      chars += deleting ? -2 : 1;
+      setText(title.slice(0, Math.max(chars, 0)));
+      let delay = deleting ? 18 : 42;
+      if (!deleting && chars >= title.length) { deleting = true; delay = 1600; }
+      else if (deleting && chars <= 0) { deleting = false; index = (index + 1) % BLOG_TITLES.length; delay = 350; }
+      timer = setTimeout(tick, delay);
+    };
+    chars = 0; setText("");
+    timer = setTimeout(tick, 600);
+    return () => clearTimeout(timer);
+  }, [active]);
+  return text;
+}
+
 function HeroArticleSearch() {
   const navigate = useNavigate();
   const [query, setQuery] = useState("");
+  const [focused, setFocused] = useState(false);
   const trimmedQuery = query.trim();
+  const animatedTitle = useTypedBlogTitle(!focused && query === "");
   const submitSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (trimmedQuery) navigate(`/search?${new URLSearchParams({ q: trimmedQuery })}`);
@@ -41,8 +70,14 @@ function HeroArticleSearch() {
     <form action="/search" method="get" role="search" aria-label="Homepage search" className="hero-article-search" onSubmit={submitSearch}>
       <Search size={20} aria-hidden="true" className="shrink-0" />
       <label htmlFor="hero-article-search-input" className="sr-only">Search Living With Arthritis</label>
-      <input id="hero-article-search-input" className="hero-article-search__input" name="q" type="search"
-        placeholder="Search arthritis guides" value={query} onChange={event => setQuery(event.target.value)} required />
+      <span className="hero-article-search__field">
+        <input id="hero-article-search-input" className="hero-article-search__input" name="q" type="search"
+          placeholder="Search arthritis guides" value={query} onChange={event => setQuery(event.target.value)}
+          onFocus={() => setFocused(true)} onBlur={() => setFocused(false)} required />
+        {!focused && query === "" && animatedTitle && (
+          <span className="hero-article-search__typed" aria-hidden="true">{animatedTitle}</span>
+        )}
+      </span>
       <button type="submit" className="hero-article-search__submit" aria-label="Search" disabled={!trimmedQuery}>
         <ArrowUp size={20} aria-hidden="true" />
       </button>
