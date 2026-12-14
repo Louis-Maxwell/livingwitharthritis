@@ -14,6 +14,7 @@ export interface ExtraSection {
   heading: string;
   body: string;
   bullets?: string[];
+  afterBullets?: string;
 }
 
 export interface LibraryTopicSeo {
@@ -23,6 +24,7 @@ export interface LibraryTopicSeo {
   related?: { label: string; href: string }[];
   extraSections?: ExtraSection[];
   faqs?: { q: string; a: string }[];
+  sources?: { name: string; url: string }[];
 }
 
 export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
