@@ -1,4 +1,5 @@
 import { Component, type ReactNode } from "react";
+import posthog from "posthog-js";
 import { reportError } from "@/lib/errorReporting";
 import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -29,6 +30,17 @@ class ErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(error: Error, _info: { componentStack: string }) {
+    // React swallows render errors, so they never reach window.onerror; send them to PostHog here.
+    try {
+      posthog.captureException(error, { $exception_source: "react_error_boundary" });
+      posthog.logger.error("react error boundary caught a render error", {
+        error_name: error.name,
+        is_chunk_load_error: isChunkLoadError(error),
+        route_path: typeof window !== "undefined" ? window.location.pathname : undefined,
+      });
+    } catch {
+      // Analytics must never break the fallback UI.
+    }
     // A missing chunk after a deploy is fixed by fetching the new index.html.
     // reloadOnce() is guarded, so a persistent failure falls through to the
     // fallback UI below instead of looping.
