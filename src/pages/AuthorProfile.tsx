@@ -129,6 +129,7 @@ export default function AuthorProfile({ variant }: AuthorProfileProps) {
           "@context": "https://schema.org",
           "@type": "ProfilePage",
           url: canonicalUrl,
+          dateModified: "2026-12-14",
           mainEntity: personLd,
           inLanguage: "en-GB",
         })}</script>

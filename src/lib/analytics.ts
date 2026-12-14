@@ -60,7 +60,6 @@ function cleanAnalyticsValue(key: string, value: unknown, depth = 0): unknown {
 }
 
 const EVENT_ALIASES: Record<string, string> = {
-  donation_click: "donate_click",
   file_download: "resource_download",
   search: "site_search",
   phone_click: "helpline_engagement",
@@ -84,7 +83,7 @@ function canonicalParams(name: string, params: Record<string, unknown>): Record<
       guide_title: params.guide_title ?? params.link_text ?? params.file_name,
     };
   }
-  if (name === "donation_click" || name === "donate_click") {
+  if (name === "donation_click" || name === "donation_click") {
     const frequency = params.frequency === "one-time" ? "single" : params.frequency;
     return {
       ...params,
@@ -147,7 +146,7 @@ export const trackEvent = (
       return clean === undefined ? [] : [[key, clean]];
     }));
     const eventName = EVENT_ALIASES[name] ?? name;
-    if (currentGesture && currentGesture.eventPhase !== Event.NONE && ["resource_download", "donate_click", "social_media_click", "helpline_engagement"].includes(eventName)) {
+    if (currentGesture && currentGesture.eventPhase !== Event.NONE && ["resource_download", "donation_click", "social_media_click", "helpline_engagement"].includes(eventName)) {
       const identity = eventName === "resource_download" ? safeParams.file_name : safeParams.platform ?? safeParams.channel ?? safeParams.destination ?? "";
       const key = `${eventName}:${String(identity).toLowerCase()}`;
       const seen = gestureEvents.get(currentGesture) ?? new Set<string>();
