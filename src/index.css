@@ -1716,6 +1716,7 @@ details[open] > :not(summary) {
   /* Small labels and editorial links on other tints sampled by axe. */
   html:not(.high-contrast) :where(
     button[aria-current="page"].text-primary > span,
+    [aria-label="Cookie consent"] a.text-primary[href="/privacy"],
     .text-primary.tabular-nums,
     .text-primary.tracking-widest,
     a.text-primary.font-medium.hover\:no-underline,
