@@ -230,7 +230,8 @@ export default function BenefitsPIPGuide() {
         <ArticleCitations citations={CITATIONS_PIP_CLAIM} />
         <EducationalDisclaimerBox reviewStatus="pending" pendingText="Clinical review date not recorded." />
       </div>
-<GuideOnwardJourney currentPath="/guides/benefits-pip" />
+<nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
+      <GuideOnwardJourney currentPath="/guides/benefits-pip" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>
   );
