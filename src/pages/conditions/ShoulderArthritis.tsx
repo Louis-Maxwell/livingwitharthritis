@@ -14,8 +14,6 @@ import ConditionSubpageLinks from "@/components/ConditionSubpageLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
-import ArticleCitations from "@/components/blog/ArticleCitations";
-import { CITATIONS_SHOULDER } from "@/data/clinical/ukCitations";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 
@@ -308,7 +306,6 @@ const ShoulderArthritis = () => (
         </div>
       </main>
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
-        <ArticleCitations citations={CITATIONS_SHOULDER} />
         <EducationalDisclaimerBox lastReviewed={REVIEW_RECORDS.pages["/conditions/shoulder-arthritis"]} />
         <TopicClusterNav path="/conditions/shoulder-arthritis" />
       </div>
