@@ -1,7 +1,7 @@
 {
   "/about/ai-transparency": {
     "title": "AI Transparency & Clinical Review",
-    "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content.",
+    "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Check each page for its recorded review status.",
     "question": "AI Transparency & Clinical Review",
     "answer": "Louis Maxwell's HCPC credentials (PH128483), the clinical review process and the evidence sources behind Living With Arthritis guides.",
     "breadcrumb": "AI Transparency & Clinical Review"
@@ -80,7 +80,7 @@
     "title": "Clinical Governance | Living With Arthritis",
     "description": "How we clinically review our arthritis guides: reviewer Louis Maxwell (HCPC PH128483), NHS and NICE sources, a 12-month review cycle and error reporting.",
     "question": "Clinical governance",
-    "answer": "Every health guide on this site is clinically reviewed by Louis Maxwell, an HCPC-registered physiotherapist (registration number PH128483). You can read more on his reviewer profile. Each guide shows who reviewed it, the date it was last reviewed and the date its next review is due.",
+    "answer": "Louis Maxwell, an HCPC-registered physiotherapist (registration number PH128483), is currently the only clinical reviewer for this site. A guide is clinically reviewed only where its page names the reviewer and records a review date; pages without that record have not had a recorded clinical review.",
     "breadcrumb": "Clinical governance"
   },
   "/community": {
