@@ -693,6 +693,10 @@ async function main() {
   // A standalone, directly served resource is not declared in the SPA router.
   // Indexing metadata changed on this date; this is not a clinical-review date.
   entries.push({ path: "/resources/knee-joint-map.html", lastmod: "2026-11-17" });
+  const ankleGuide = "/resources/ankle-exercise-programme.html";
+  if (!existsSync(resolve(`public${ankleGuide}`))) throw new Error("Standalone ankle exercise guide missing");
+  // Keep the asset's last real Git update, not the date the URL entered this sitemap.
+  entries.push({ path: ankleGuide, lastmod: asIsoDate(gitDates.get(`public${ankleGuide}`)) ?? "2026-11-29" });
   const cardiacBooklet = JSON.parse(read("src/data/cardiacBookletRelease.json")) as { path: string; pdfPath: string };
   if (!existsSync(resolve(`public${cardiacBooklet.pdfPath}`))) throw new Error("Cardiac rehab booklet PDF missing");
   for (const path of [cardiacBooklet.path, cardiacBooklet.pdfPath]) entries.push({ path, lastmod: "2026-12-10" });
