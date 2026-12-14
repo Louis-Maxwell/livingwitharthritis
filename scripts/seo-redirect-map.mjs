@@ -181,6 +181,12 @@ export function exactRedirects() {
   }
 
   for (const lang of ["es", "fr", "de", "pt"]) add(`/${lang}/404`, "/");
+  // Retired translated stubs (14 Dec 2026): static redirect documents so
+  // hosts ignoring _redirects still send readers/crawlers to English.
+  for (const lang of ["es", "fr", "de", "pt"]) {
+    add(`/${lang}`, "/");
+    add(`/${lang}/conditions/osteoarthritis`, "/conditions/osteoarthritis");
+  }
 
   for (const type of EXERCISE_TYPES) {
     for (const joint of EXERCISE_JOINTS) {

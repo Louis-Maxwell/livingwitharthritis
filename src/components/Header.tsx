@@ -6,7 +6,6 @@ import { Menu, X, Heart, BookOpen, BookMarked, ChevronDown, Stethoscope, Activit
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { createPortal } from "react-dom";
 import ThemeToggle from "@/components/ThemeToggle";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SiteLogo from "@/components/SiteLogo";
 
 
@@ -370,16 +369,14 @@ const HeaderContent = () => {
             {/* Desktop: search + theme on right of logo */}
             <div className="hidden xl:flex items-center gap-2 flex-1 justify-end">
               <Suspense fallback={null}><SiteSearch /></Suspense>
-              <LanguageSwitcher />
               <ThemeToggle />
             </div>
 
             {/* Mobile: search icon + hamburger */}
             <div className="flex items-center gap-1.5 xl:hidden min-w-0">
-              {/* Language + theme move into the drawer on narrow phones so the
+              {/* Theme moves into the drawer on narrow phones so the
                   header row never overflows the viewport. */}
               <span className="hidden sm:flex items-center gap-1.5">
-                <LanguageSwitcher />
                 <ThemeToggle />
               </span>
               <Button
@@ -629,7 +626,6 @@ const HeaderContent = () => {
                 {/* On narrow phones these controls live here instead of the
                     header row, which would otherwise overflow the viewport. */}
                 <span className="flex sm:hidden items-center gap-1.5">
-                  <LanguageSwitcher />
                   <ThemeToggle />
                   <Button
                     variant="ghost"

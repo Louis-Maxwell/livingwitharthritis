@@ -40,10 +40,14 @@ export const HREFLANG_CODES: Record<Lang, string> = {
  * (blog posts, other conditions, comparisons, city pages, glossary,
  * etc.) does NOT and must not get a hreflang cluster.
  */
-export const TRANSLATED_BASE_PATHS: string[] = [
-  "/",
-  "/conditions/osteoarthritis",
-];
+// Retired 14 Dec 2026 (Louis approved removal of the translated stubs):
+// the eight machine-translated routes (/es, /fr, /de, /pt and their
+// osteoarthritis pages) are no longer registered in App.tsx and 301 to
+// their English equivalents. The dictionary below stays dormant so a
+// future funded translation project with named native clinician
+// reviewers does not start from zero. Only add a path back here once
+// its translated routes genuinely exist again for every locale.
+export const TRANSLATED_BASE_PATHS: string[] = [];
 
 type Dict = {
   nav: {

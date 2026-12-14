@@ -298,6 +298,46 @@
       "statusCode": 301
     },
     {
+      "source": "/es",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/de",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/conditions/osteoarthritis",
+      "destination": "/conditions/osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/conditions/osteoarthritis",
+      "destination": "/conditions/osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/conditions/osteoarthritis",
+      "destination": "/conditions/osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/conditions/osteoarthritis",
+      "destination": "/conditions/osteoarthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/nhs-arthritis-exercises",
       "destination": "/blog/arthritis-exercises-uk-clinical",
       "statusCode": 301

@@ -33,8 +33,6 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 import Index from "./pages/Index";
 import GuideLayout from "./components/layouts/GuideLayout";
 const ApprovedArthritisHub = lazyWithRetry(() => import("./pages/ApprovedArthritisHub"));
-const LocalizedHome = lazyWithRetry(() => import("./pages/LocalizedHome"));
-const LocalizedOsteoarthritis = lazyWithRetry(() => import("./pages/LocalizedOsteoarthritis"));
 
 const ChatBotWidget = lazyWithRetry(() => import("./components/ChatBotWidget"));
 const CookieBanner = lazyWithRetry(() => import("./components/landing/CookieBanner"));
@@ -307,17 +305,10 @@ function AnimatedRoutes() {
     <PageTransition key={location.pathname}>
       <Routes location={location}>
         <Route path="/" element={<Index />} />
-        {/* Localized landing pages (ES/FR/DE/PT). Foundation set —
-            other localized routes fall through to English until
-            translated equivalents exist. */}
-        <Route path="/es" element={<LocalizedHome />} />
-        <Route path="/fr" element={<LocalizedHome />} />
-        <Route path="/de" element={<LocalizedHome />} />
-        <Route path="/pt" element={<LocalizedHome />} />
-        <Route path="/es/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/fr/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/de/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/pt/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
+        {/* Translated stubs retired 14 Dec 2026: /es, /fr, /de, /pt and
+            their osteoarthritis pages 301 to the English equivalents
+            (SeoRedirectGate + public/_redirects). Dictionary and page
+            components stay dormant in the codebase. */}
         <Route path="/chat" element={<Chat />} />
         <Route path="/blog" element={withRouteBoundary(<BlogIndex />)} />
         <Route path="/library" element={<Library />} />
