@@ -77,7 +77,7 @@ const AICitations = () => {
 
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">APA-style citation</h2>
-          <pre className="bg-muted p-4 rounded text-sm overflow-x-auto">
+          <pre tabIndex={0} role="region" aria-label="Citation text" className="bg-muted p-4 rounded text-sm overflow-x-auto">
 {`Maxwell. (2026). [Article title]. Living With Arthritis.
 Retrieved from https://livingwitharthritis.org.uk/[slug]`}
           </pre>
@@ -85,7 +85,7 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
 
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">BibTeX (researchers)</h2>
-          <pre className="bg-muted p-4 rounded text-sm overflow-x-auto">
+          <pre tabIndex={0} role="region" aria-label="Citation text" className="bg-muted p-4 rounded text-sm overflow-x-auto">
 {`@misc{lwa2026,
   author       = {Maxwell},
   title        = {{[Article title]}},

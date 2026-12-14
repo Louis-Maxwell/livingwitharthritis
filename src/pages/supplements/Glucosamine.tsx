@@ -46,7 +46,7 @@ function Illustration({ index }: { index: number }) {
 }
 
 function DecisionTable() {
-  return <div className="overflow-x-auto my-6"><table className="w-full border-collapse text-left">
+  return <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Glucosamine evidence table"><table className="w-full border-collapse text-left">
     <caption className="text-lg font-semibold text-left mb-3">{guide.tableTitle}</caption>
     <thead className="bg-muted"><tr>{guide.tableColumns.map(label => <th className="p-3 border" scope="col" key={label}>{label}</th>)}</tr></thead>
     <tbody>{guide.tableRows.map(([situation, action]) => <tr key={situation}><th className="p-3 border align-top" scope="row">{situation}</th><td className="p-3 border align-top">{action}</td></tr>)}</tbody>
