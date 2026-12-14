@@ -14,8 +14,8 @@
   "authoredPagesAudited": 700,
   "statusCounts": {
     "phrase_present": 562,
-    "intent_review": 28392,
-    "content_gap": 75649
+    "intent_review": 28347,
+    "content_gap": 75694
   },
   "invalidDeclaredTargetKeywords": 12192,
   "searchAliases": 501,
