@@ -11,7 +11,6 @@ import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
-import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 import { CITATIONS_STEROIDS } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
@@ -185,8 +184,6 @@ export default function SteroidsGuide() {
           </p>
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/steroids-for-arthritis" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
-          {/* Visible copy for the FAQPage schema PageSchema emits from STEROID_FAQS. */}
-          <ArticleFaqSection faqs={STEROID_FAQS} />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">
