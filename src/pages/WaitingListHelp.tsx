@@ -9,8 +9,6 @@ import FaqAccordion from "@/components/faq/FaqAccordion";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
-import ArticleCitations from "@/components/blog/ArticleCitations";
-import { CITATIONS_WAITING_LIST } from "@/data/clinical/ukCitations";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import {
   WAIT_LIST_DESCRIPTION,
@@ -102,7 +100,6 @@ const WaitingListHelp = () => {
             </Link>
           ))}
         </section>
-        <ArticleCitations citations={CITATIONS_WAITING_LIST} />
         <TopicClusterNav path={PATH} />
       </main>
       <Footer />

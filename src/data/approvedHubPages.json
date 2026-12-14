@@ -1,7 +1,7 @@
 {
   "/exercises": {
     "title": "Arthritis exercises by joint",
-    "description": "Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.",
+    "description": "Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -171,7 +171,7 @@
   },
   "/living-with-arthritis": {
     "title": "Daily living with arthritis",
-    "description": "Daily living with arthritis: pacing, fatigue, sleep, equipment, work and benefits — practical, free daily-living help from Living With Arthritis.",
+    "description": "Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -339,8 +339,7 @@
   },
   "/guides/arthritis-pain-relief": {
     "title": "Arthritis pain relief",
-    "seoTitle": "Arthritis Pain Relief: What Helps & When to Get Help",
-    "description": "Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.",
+    "description": "Arthritis pain relief options: movement, heat and cold, medicines, planning for flares and knowing when pain needs medical attention.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {

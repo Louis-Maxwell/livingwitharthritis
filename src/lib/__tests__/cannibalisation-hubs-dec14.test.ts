@@ -27,7 +27,7 @@ describe("exercise hub and brand cannibalisation (14 Dec 2026)", () => {
 
   it("differentiates the safety guide and chair routines from the primary", () => {
     expect(ROUTE_TITLE_OVERRIDES["/guides/exercise"]).toBe(
-      "Exercising With Arthritis: Flares, Pacing & Safety",
+      "Exercising safely with arthritis: flares & progression",
     );
     expect(ROUTE_TITLE_OVERRIDES["/guides/exercise"].length).toBeLessThanOrEqual(60);
     expect(HOME_EXERCISES_PAGE.title).toBe(
