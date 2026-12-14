@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { ukCities } from "@/data/ukCities";
+import { CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { MapPin, Search } from "lucide-react";
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -63,6 +64,16 @@ const ArthritisSupportIndex = () => {
             , or{" "}
             <Link to="/blog" className="text-primary underline underline-offset-2">arthritis blog</Link>.
           </p>
+
+          <section aria-labelledby="pilot-cities" className="mb-10">
+            <h2 id="pilot-cities" className="text-xl font-semibold text-foreground mb-3">Detailed local guides</h2>
+            <p className="text-muted-foreground mb-4">These five city guides include rheumatology service details checked against the named NHS service pages.</p>
+            <ul className="flex flex-wrap gap-2">
+              {ukCities.filter((c) => CITY_PILOT_SLUGS.includes(c.slug)).map((city) => (
+                <li key={city.slug}><Link to={`/arthritis-support/${city.slug}`} className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/20">Arthritis support in {city.name}</Link></li>
+              ))}
+            </ul>
+          </section>
 
           {/* Search */}
           <div className="relative mb-8">
