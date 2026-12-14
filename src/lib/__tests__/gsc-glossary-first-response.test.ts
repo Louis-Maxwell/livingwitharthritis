@@ -14,7 +14,7 @@ describe("Google soft-404 glossary repairs", () => {
       expect(entry.body.split(/\s+/).length).toBeGreaterThanOrEqual(50);
       expect(entry.body.split(/\s+/).length).toBeLessThanOrEqual(110);
       expect(entry.sources?.length).toBeGreaterThan(0);
-      expect(entry.editorialUpdatedAt).toBe("2026-11-18");
+      expect(entry.editorialUpdatedAt).toBe("2026-12-14");
       expect(entry.reviewNote).toContain("not yet had an independent clinical review");
       expect(entry.body).not.toMatch(/fuller definition|being written|clinical team/);
     }
