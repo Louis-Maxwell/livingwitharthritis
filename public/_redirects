@@ -2389,3 +2389,6 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /library/osteoarthritis /conditions/osteoarthritis 301
 /library/rheumatoid-arthritis /conditions/rheumatoid-arthritis 301
+/conditions/elbow-arthritis/exercises /conditions/elbow-arthritis 301
+/conditions/elbow-arthritis/diet /conditions/elbow-arthritis 301
+/conditions/polymyalgia-rheumatica/diet /conditions/polymyalgia-rheumatica 301

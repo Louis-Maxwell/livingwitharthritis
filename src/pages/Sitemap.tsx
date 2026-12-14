@@ -66,12 +66,20 @@ const exerciseMatrixLinks: SitemapLink[] = EXERCISE_TYPES.flatMap(([exSlug, exLa
   })),
 );
 
+// Subpages consolidated into their parent page (14 Dec 2026) 301 to the
+// parent and must not be listed here. Mirrors RETIRED_CONDITION_SUBPAGES
+// in src/data/conditionSubpages.ts.
+const RETIRED_SUBPAGE_PATHS = new Set([
+  "/conditions/elbow-arthritis/exercises",
+  "/conditions/elbow-arthritis/diet",
+  "/conditions/polymyalgia-rheumatica/diet",
+]);
 const conditionSubpageLinks: SitemapLink[] = CONDITION_SUBPAGE_SLUGS.flatMap(
   ([condSlug, condLabel]) =>
     SUBPAGE_KINDS.map(([subSlug, subLabel]) => ({
       label: `${condLabel} – ${subLabel}`,
       href: `/conditions/${condSlug}/${subSlug}`,
-    })),
+    })).filter((link) => !RETIRED_SUBPAGE_PATHS.has(link.href)),
 );
 
 const cityLinks: SitemapLink[] = ukCities.map((c) => ({

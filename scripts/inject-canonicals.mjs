@@ -191,8 +191,8 @@ import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules
 const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
 import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
 const LIBRARY_ANSWER_LAYER = Object.fromEntries(Object.entries(LIBRARY_ANSWER_CAPSULES).map(([slug, answer]) => [`/library/${slug}`, { answer }]));
-import { conditionSubpages } from "../src/data/conditionSubpages.ts";
-const CONDITION_ANSWER_LAYER = Object.fromEntries(Object.entries(conditionSubpages).flatMap(([condition, sections]) => Object.entries(sections).map(([section, data]) => [`/conditions/${condition}/${section}`, { answer: data.intro }])));
+import { conditionSubpages, isRetiredConditionSubpage } from "../src/data/conditionSubpages.ts";
+const CONDITION_ANSWER_LAYER = Object.fromEntries(Object.entries(conditionSubpages).flatMap(([condition, sections]) => Object.entries(sections).filter(([section]) => !isRetiredConditionSubpage(condition, section)).map(([section, data]) => [`/conditions/${condition}/${section}`, { answer: data.intro }])));
 import { ROUTE_TITLE_OVERRIDES } from "../src/data/routeTitleOverrides.ts";
 const EDITORIAL_TITLE_LAYER = Object.fromEntries(Object.entries(ROUTE_TITLE_OVERRIDES).map(([route, title]) => [route, { title }]));
 import { exerciseJointPages } from "../src/data/exerciseJointMatrix.ts";

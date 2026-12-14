@@ -430,10 +430,28 @@ function regionSlugs(): string[] {
   return ["north-west", "midlands", "scotland", "wales"];
 }
 
+// Subpages consolidated into their parent (RETIRED_CONDITION_SUBPAGES in
+// conditionSubpages.ts) redirect to the parent and must stay out of the
+// sitemap and prerender routes.
+function retiredConditionSubpagePaths(): Set<string> {
+  const src = read("src/data/conditionSubpages.ts");
+  const block = src.match(
+    /export const RETIRED_CONDITION_SUBPAGES[^=]*= \{([\s\S]*?)\n\};/,
+  )?.[1];
+  const paths = new Set<string>();
+  if (!block) return paths;
+  for (const m of block.matchAll(/"([a-z0-9-]+)":\s*\[([^\]]+)\]/g)) {
+    for (const s of extractAll(/"([a-z]+)"/g, m[2])) {
+      paths.add(`/conditions/${m[1]}/${s}`);
+    }
+  }
+  return paths;
+}
+
 // Unique /conditions/:slug/:subpage URLs that have written copy in
 // conditionSubpages.ts. Do not invent combinations for remaining hub-only
 // conditions (for example calcific-periarthritis) — those would be empty
-// templates. Hip and elbow now have written subpages.
+// templates.
 function conditionSubpageSlugs(): string[] {
   const src = read("src/data/conditionSubpages.ts");
   const start = src.indexOf("export const conditionSubpages");
@@ -742,9 +760,11 @@ async function main() {
   // Foot/ankle hub lands via App.tsx + conditionSubpages when PR #70 merges;
   // do not invent that URL while the route is absent from this branch.
   const SUBPAGES = ["symptoms", "treatment", "exercises", "diet"];
+  const retiredSubpages = retiredConditionSubpagePaths();
   for (const c of conditionSubpageSlugs())
     for (const s of SUBPAGES) {
       const path = `/conditions/${c}/${s}`;
+      if (retiredSubpages.has(path)) continue;
       const lastmod = lastmodFor(path);
       entries.push({ path, ...(lastmod ? { lastmod } : {}) });
     }

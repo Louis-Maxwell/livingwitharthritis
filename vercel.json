@@ -8513,6 +8513,21 @@
       "statusCode": 301
     },
     {
+      "source": "/conditions/elbow-arthritis/exercises",
+      "destination": "/conditions/elbow-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/conditions/elbow-arthritis/diet",
+      "destination": "/conditions/elbow-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/conditions/polymyalgia-rheumatica/diet",
+      "destination": "/conditions/polymyalgia-rheumatica",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
