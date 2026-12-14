@@ -388,6 +388,10 @@ const RENDERED_BODIES = {
   ...JSON.parse(readFileSync(resolve('scripts/data/priority-rendered-bodies.json'), 'utf8')),
   ...readJson(resolve("scripts/data/transparency-rendered-bodies.json")),
 };
+// The blog archive body is generated from the live catalog in
+// blogArchiveHeadData(); a rendered snapshot goes stale as posts publish
+// (18 posts missing at 14 Dec 2026), so never let one override it.
+delete RENDERED_BODIES["/blog/archive"];
 // These independently rewritten articles must use their current authored bodies,
 // never the longer historical rendered snapshot.
 for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk"]) {

@@ -104,6 +104,17 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/exercise-hub")).toBe("/exercises");
   });
 
+  it("301s library OA/RA notes onto the condition primaries", () => {
+    expect(resolveSeoRedirect("/library/osteoarthritis")).toBe(
+      "/conditions/osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/library/rheumatoid-arthritis")).toBe(
+      "/conditions/rheumatoid-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/osteoarthritis")).toBeNull();
+    expect(resolveSeoRedirect("/conditions/rheumatoid-arthritis")).toBeNull();
+  });
+
   it("301s unrouted library cluster hubs onto real condition or guide pages", () => {
     expect(resolveSeoRedirect("/library/osteoarthritis-hub")).toBe(
       "/conditions/osteoarthritis",

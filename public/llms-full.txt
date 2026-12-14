@@ -24,9 +24,9 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.
+Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
 
-Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://www.111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
+Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
 ### Knee osteoarthritis exercises
 Canonical: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
@@ -202,7 +202,7 @@ Clinical review: check the status displayed on the source page.
 Q: How do I manage methotrexate side effects?
 A: Follow your team’s dose and timing. Folic acid often reduces some side effects. Report fever, severe mouth ulcers, breathlessness or persistent vomiting promptly.
 
-## Working with Arthritis: UK Rights | Equality Act & Access to Work
+## Working with Arthritis: UK Rights
 URL: https://livingwitharthritis.org.uk/blog/working-with-arthritis-uk-rights
 Clinical review: check the status displayed on the source page.
 Q: What workplace rights do people with arthritis have in the UK?
@@ -214,7 +214,7 @@ Clinical review: check the status displayed on the source page.
 Q: How can I get arthritis help and support?
 A: Ask the Living With Arthritis help chat about joint pain, exercises, diet and UK support. You can also message on WhatsApp or call 07760 512 084. This is educational information, not a diagnosis.
 
-## Arthritis Peer Support Groups: Connect Groups and UK Options | Living With Arthritis
+## Arthritis Peer Support Groups: Connect Groups and UK Options
 URL: https://livingwitharthritis.org.uk/community/connect-groups
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
@@ -264,7 +264,7 @@ A: There is no single test. Your GP looks at the pattern of symptoms, then blood
 Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
 Reference: NICE guidance — https://www.nice.org.uk/guidance
 
-## Best Exercises for Ankylosing Spondylitis | Living With Arthritis
+## Best Exercises for Ankylosing Spondylitis
 URL: https://livingwitharthritis.org.uk/conditions/ankylosing-spondylitis/exercises
 Last updated: 2026-09-19
 Clinical review: check the status displayed on the source page.
@@ -492,7 +492,7 @@ Reference: NICE guidance — https://www.nice.org.uk/guidance
 URL: https://livingwitharthritis.org.uk/conditions/osteoarthritis
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
-## Polymyalgia Rheumatica: Symptoms & Treatment | Living With Arthritis
+## Polymyalgia Rheumatica: Symptoms & Treatment
 URL: https://livingwitharthritis.org.uk/conditions/polymyalgia-rheumatica
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -631,13 +631,13 @@ A: Yes, if you are a UK taxpayer. Tick Gift Aid when you donate and we reclaim 2
 Q: What is your charity number?
 A: Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation.
 
-## Arthritis exercises at home | Living With Arthritis
+## Arthritis exercises by joint | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/exercises
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis exercises at home
-A: Free arthritis exercises for knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop and seek help.
+Q: Arthritis exercises by joint
+A: Arthritis exercise routines by joint: knees, hips, hands, shoulders and back, with gentle starting points and advice on when to stop.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -650,7 +650,7 @@ Q: Can I trust online advice about arthritis exercises?
 A: Use online exercise advice as a starting point, not a personal prescription: look for named sources, a clear review process and advice about when to stop or get help. Check that it applies to your type of arthritis, and ask a physiotherapist if you are unsure. Living With Arthritis explains its sources, but this page has not had independent clinical review.
 Reference: NHS: joint pain and when to get help — https://www.nhs.uk/symptoms/joint-pain/
 Reference: Scotland urgent care — https://www.nhsinform.scot/campaigns/right-care-right-place/
-Reference: NHS 111 Wales — https://www.111.wales.nhs.uk/Calling111.aspx
+Reference: NHS 111 Wales — https://111.wales.nhs.uk/Calling111.aspx
 Reference: Northern Ireland GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: Northern Ireland urgent care — https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services
 Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/
@@ -1081,7 +1081,7 @@ Clinical review: check the status displayed on the source page.
 Q: Where can I find UK arthritis guides?
 A: The Living With Arthritis guides hub collects practical pages on PIP and benefits, exercise, diet, pain relief and NHS care. Each guide is written for people in the United Kingdom and reviewed against current clinical guidance.
 
-## Arthritis Blood Tests Explained: What They Show (2026) | Living With Arthritis
+## Arthritis Blood Tests Explained: What They Show (2026)
 URL: https://livingwitharthritis.org.uk/guides/arthritis-diagnosis-guide
 Last updated: 2026-12-01
 Clinical review: check the status displayed on the source page.
@@ -1122,7 +1122,7 @@ Q: Is the advice the same for rheumatoid arthritis?
 A: No. Rheumatoid arthritis needs treatment to control the disease as well as help with symptoms. Keep taking prescribed treatment as instructed, even when you feel better, unless your healthcare team tells you otherwise. Check with them before adding over-the-counter painkillers or supplements because these can interfere with your medicines.
 Reference: NHS: joint pain and when to get help — https://www.nhs.uk/symptoms/joint-pain/
 Reference: Scotland urgent care — https://www.nhsinform.scot/campaigns/right-care-right-place/
-Reference: NHS 111 Wales — https://www.111.wales.nhs.uk/Calling111.aspx
+Reference: NHS 111 Wales — https://111.wales.nhs.uk/Calling111.aspx
 Reference: Northern Ireland GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: Northern Ireland urgent care — https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services
 Reference: NHS: rheumatoid arthritis and daily life — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
@@ -1132,7 +1132,7 @@ Reference: Wye Valley NHS: managing a flare — https://www.wyevalley.nhs.uk/vis
 Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/
 Reference: NICE: rheumatoid arthritis information for the public — https://www.nice.org.uk/guidance/ng100/informationforpublic
 
-## Arthritis Peer Support: Finding a Support Group in the UK | Living With Arthritis
+## Arthritis Peer Support: Finding a Support Group in the UK
 URL: https://livingwitharthritis.org.uk/guides/arthritis-peer-support
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
@@ -1283,7 +1283,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Can Arthritis Be Prevented? What Lowers Your Risk | Living With Arthritis
+## Can Arthritis Be Prevented? What Lowers Your Risk
 URL: https://livingwitharthritis.org.uk/guides/can-arthritis-be-prevented
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1319,7 +1319,7 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
 
-## Support for Carers of Someone With Arthritis (UK guide) | Living With Arthritis
+## Support for Carers of Someone With Arthritis (UK guide)
 URL: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1344,7 +1344,7 @@ Reference: GOV.UK: Carer's Credit — https://www.gov.uk/carers-credit
 Reference: GOV.UK: Carer's leave — https://www.gov.uk/carers-leave
 Reference: NHS: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
 
-## Caring for Someone With Arthritis: Who to Contact in the UK | Living With Arthritis
+## Caring for Someone With Arthritis: Who to Contact in the UK
 URL: https://livingwitharthritis.org.uk/guides/caring-for-someone-with-arthritis
 Last updated: 2026-11-28
 Clinical review: check the status displayed on the source page.
@@ -1366,7 +1366,7 @@ Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowa
 Reference: NHS: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
 Reference: mygov.scot: Carer Support Payment — https://www.mygov.scot/carer-support-payment
 
-## Causes of Joint Pain Over 50: When to See a GP (UK) | Living With Arthritis
+## Causes of Joint Pain Over 50: When to See a GP (UK)
 URL: https://livingwitharthritis.org.uk/guides/causes-of-joint-pain-over-50
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1468,7 +1468,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Exercises at Home: Knee, Hip & Hand Routines
+## Exercising safely with arthritis: flares & progression
 URL: https://livingwitharthritis.org.uk/guides/exercise
 Last updated: 2026-11-10
 Clinical review: check the status displayed on the source page.
@@ -1484,7 +1484,7 @@ A: Strength and balance training (tai chi, Otago programme) cuts falls by around
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
-## Your First Rheumatology Appointment: How to Prepare | Living With Arthritis
+## Your First Rheumatology Appointment: How to Prepare
 URL: https://livingwitharthritis.org.uk/guides/first-rheumatology-appointment
 Last updated: 2026-12-01
 Clinical review: check the status displayed on the source page.
@@ -1506,7 +1506,7 @@ Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoi
 Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
-## Frailty and Arthritis: Staying Strong and Steady (UK) | Living With Arthritis
+## Frailty and Arthritis: Staying Strong and Steady (UK)
 URL: https://livingwitharthritis.org.uk/guides/frailty-and-arthritis
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1659,7 +1659,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Hip Exercises for Arthritis: A Gentle Home Exercise Guide | Living With Arthritis
+## Hip Exercises for Arthritis: A Gentle Home Exercise Guide
 URL: https://livingwitharthritis.org.uk/guides/hip-exercises-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
@@ -1694,7 +1694,7 @@ Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 
-## Home Exercises for Arthritis You Can Do in a Chair
+## Chair exercises at home for arthritis: NHS routines
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
@@ -1831,7 +1831,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
-## Newly Diagnosed With Rheumatoid Arthritis: What to Do | Living With Arthritis
+## Newly Diagnosed With Rheumatoid Arthritis: What to Do
 URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed-rheumatoid-arthritis
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1869,7 +1869,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Gentle Exercise for Older Adults With Osteoarthritis | Living With Arthritis
+## Gentle Exercise for Older Adults With Osteoarthritis
 URL: https://livingwitharthritis.org.uk/guides/osteoarthritis-exercise-older-adults
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
@@ -1956,7 +1956,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## How Does the PIP Assessment Work for Arthritis? (UK) | Living With Arthritis
+## How Does the PIP Assessment Work for Arthritis? (UK)
 URL: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -1982,7 +1982,7 @@ Reference: GOV.UK: PIP assessment guide part 1, the assessment process — https
 Reference: GOV.UK: PIP assessment guide part 2, the assessment criteria — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria
 Reference: GOV.UK: Mandatory reconsideration — https://www.gov.uk/mandatory-reconsideration
 
-## PIP Help Compared: Where to Get PIP Guidance in the UK | Living With Arthritis
+## PIP Help Compared: Where to Get PIP Guidance in the UK
 URL: https://livingwitharthritis.org.uk/guides/pip-resources-compared
 Last updated: 2026-12-01
 Clinical review: check the status displayed on the source page.
@@ -2161,7 +2161,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Supporting Someone With Arthritis: Practical Help for Carers | Living With Arthritis
+## Supporting Someone With Arthritis: Practical Help for Carers
 URL: https://livingwitharthritis.org.uk/guides/supporting-someone-with-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
@@ -2231,7 +2231,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## UK Arthritis Helplines Compared: Who to Call (UK guide) | Living With Arthritis
+## UK Arthritis Helplines Compared: Who to Call (UK guide)
 URL: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -2296,7 +2296,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## What Causes Joint Pain? Causes and When to Get Help | Living With Arthritis
+## What Causes Joint Pain? Causes and When to Get Help
 URL: https://livingwitharthritis.org.uk/guides/what-causes-joint-pain
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
@@ -2332,7 +2332,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm | Living With Arthritis
+## Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm
 URL: https://livingwitharthritis.org.uk/helpline
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
@@ -2367,13 +2367,13 @@ Clinical review: check the status displayed on the source page.
 Q: What is in the arthritis health library?
 A: The health library lists plain-English notes on arthritis conditions, medicines, supplements and treatments, and links onward to exercise, pain relief and benefits guides.
 
-## Living with arthritis | Living With Arthritis
+## Daily living with arthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/living-with-arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Living with arthritis
-A: Practical help for living with arthritis: pacing, fatigue, sleep, equipment, work, benefits and everyday tasks, from Living With Arthritis.
+Q: Daily living with arthritis
+A: Pacing, fatigue, sleep, equipment, work and benefits: practical daily-living help for people with arthritis, from Living With Arthritis.
 Q: How can I pace everyday tasks?
 A: Break a job into smaller parts, spread demanding tasks through the day or week, and plan breaks before you are exhausted. Decide what needs doing, what can wait and what someone else could help with. A short activity diary may help you spot which tasks take the most energy.
 Q: What can help when fatigue changes my plans?
@@ -2386,7 +2386,7 @@ Q: How can I make work more manageable?
 A: Start with the tasks that are difficult: gripping, sitting, standing, lifting or travelling. Discuss whether a different way of doing a task, equipment or planned breaks would help. An occupational therapist can advise on activities at work. For workplace rights or benefits, use a dedicated guide for your nation.
 Reference: NHS: joint pain and when to get help — https://www.nhs.uk/symptoms/joint-pain/
 Reference: Scotland urgent care — https://www.nhsinform.scot/campaigns/right-care-right-place/
-Reference: NHS 111 Wales — https://www.111.wales.nhs.uk/Calling111.aspx
+Reference: NHS 111 Wales — https://111.wales.nhs.uk/Calling111.aspx
 Reference: Northern Ireland GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: Northern Ireland urgent care — https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services
 Reference: NHS Bristol rheumatology: fatigue — https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/staying-well/fatigue/
@@ -2484,7 +2484,7 @@ A: No. Collagen is a food supplement, not a licensed medicine, and it is not rec
 Q: Is there vegan collagen?
 A: Real collagen only comes from animals or fish. Products sold as vegan or plant-based collagen contain ingredients meant to help your body make its own collagen, and there is very little research on whether they help joints.
 
-## Collagen Alternatives for Joints: UK Evidence Guide | Living With Arthritis
+## Collagen Alternatives for Joints: UK Evidence Guide
 URL: https://livingwitharthritis.org.uk/supplements/collagen-alternatives
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -2503,7 +2503,7 @@ A: For knees specifically, some trials have looked at curcumin, glucosamine sulf
 Q: Can diet replace a collagen supplement?
 A: Largely, yes. Your body builds its own collagen from amino acids and vitamin C, so adequate protein (roughly 1.0–1.2 g per kg of body weight a day for older adults) plus fruit and vegetables covers the raw materials. A Mediterranean-style anti-inflammatory pattern also helps with weight and inflammation, which matter more than any capsule.
 
-## Glucosamine for Arthritis: Does It Work? UK Guide | Living With Arthritis
+## Glucosamine for Arthritis: Does It Work? UK Guide
 URL: https://livingwitharthritis.org.uk/supplements/glucosamine
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -7999,7 +7999,7 @@ Reference: UK Chief Medical Officers' physical activity guidelines — https://w
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Gout and Living With Arthritis: Symptoms, Treatment and Self-Management
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-gout-causes-symptoms-and-treatment
+URL: https://livingwitharthritis.org.uk/blog/gout-symptoms-treatment-self-management
 Last updated: 2026-12-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: Editorial source check completed on 10 December 2026. Independent clinical review has not been done.
