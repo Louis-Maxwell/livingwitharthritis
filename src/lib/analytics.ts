@@ -1,5 +1,6 @@
 import { analyticsUrl } from "./analytics-url";
 import { onCLS, onFCP, onLCP, onINP, onTTFB } from 'web-vitals';
+import posthog from "posthog-js";
 
 type GtagFn = (command: "event" | "config" | "set" | "js", ...args: unknown[]) => void;
 
@@ -131,6 +132,19 @@ export function beginAnalyticsGesture(event: Event): void {
   window.setTimeout(() => { if (currentGesture === event) currentGesture = undefined; }, 0);
 }
 
+// Business-value events mirrored to PostHog. Pageviews are captured by posthog-js itself,
+// and clicks/forms by its autocapture, so timers, scroll, vitals and page_view stay out.
+const POSTHOG_EVENTS = new Set([
+  "email_signup", "newsletter_attempt", "newsletter_mailto_open", "lead_magnet_conversion",
+  "generate_lead", "contact_form_submit", "buddy_scheme_signup", "support_group_join",
+  "testimonial_submit", "donation_click", "begin_checkout", "purchase",
+  "fundraiser_interest", "volunteer_interest", "resource_download", "guide_download_success",
+  "guide_download_failure", "site_search", "helpline_engagement", "social_media_click",
+  "article_feedback", "chat_start", "reading_complete", "pedometer_start",
+  "pedometer_goal_reached", "start_path_result", "whatsapp_share_click", "whatsapp_share_copy",
+  "social_share", "medical_reference_click", "tool_use", "print_newly_diagnosed",
+]);
+
 // One dispatch boundary for client events. No pre-consent replay queue, new vendor or library.
 export const trackEvent = (
   name: string,
@@ -139,7 +153,7 @@ export const trackEvent = (
   try {
     // page_view is sent even before a choice. Consent Mode keeps that hit
     // cookieless (gcs=G100) until analytics storage is granted.
-    if ((name !== "page_view" && !hasAnalyticsConsent()) || typeof window.gtag !== "function") return false;
+    if (name !== "page_view" && !hasAnalyticsConsent()) return false;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(name)) return false;
     const safeParams = Object.fromEntries(Object.entries(canonicalParams(name, params)).flatMap(([key, value]) => {
       const clean = cleanAnalyticsValue(key, value);
@@ -154,6 +168,15 @@ export const trackEvent = (
       seen.add(key);
       gestureEvents.set(currentGesture, seen);
     }
+    // Same consent gate, name aliasing and sanitised params as the GA4 hit. Personless: no identity exists.
+    if (POSTHOG_EVENTS.has(eventName) && posthog.__loaded) {
+      try {
+        posthog.capture(eventName, safeParams);
+      } catch {
+        /* analytics must never break the page */
+      }
+    }
+    if (typeof window.gtag !== "function") return false;
     const pageTitle = window.location.pathname.toLowerCase().replace(/\/+$/, "") === "/search" ? "Search | Living With Arthritis" : document.title;
     window.gtag("event", eventName, {
       ...safeParams,

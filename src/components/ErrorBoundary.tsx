@@ -1,4 +1,5 @@
 import { Component, type ReactNode } from "react";
+import posthog from "posthog-js";
 import { reportError } from "@/lib/errorReporting";
 import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -34,6 +35,18 @@ class ErrorBoundary extends Component<Props, State> {
     // fallback UI below instead of looping.
     const chunkError = isChunkLoadError(error);
     reportError(chunkError ? "chunk_load" : "react_render", error, { fatal: true });
+    // React swallows render errors, so they never reach window.onerror; send them to PostHog here.
+    try {
+      if (posthog.__loaded) {
+        posthog.captureException(error, { react_component_stack: _info.componentStack });
+        posthog.logger.error(chunkError ? "chunk_load_failed" : "react_render_failed", {
+          error_name: error.name,
+          path: window.location.pathname,
+        });
+      }
+    } catch {
+      // Error reporting must never break the page.
+    }
     if (chunkError) reloadOnce();
   }
 
