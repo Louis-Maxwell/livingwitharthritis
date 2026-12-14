@@ -16,6 +16,7 @@ Allow: /
 User-agent: archive.org_bot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -35,6 +36,7 @@ Allow: /
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -54,6 +56,7 @@ Allow: /
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -73,6 +76,7 @@ Allow: /
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -90,6 +94,7 @@ Disallow: /*&*_r=
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -107,6 +112,7 @@ Disallow: /*&*_r=
 User-agent: Twitterbot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -124,6 +130,7 @@ Disallow: /*&*_r=
 User-agent: facebookexternalhit
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -141,6 +148,7 @@ Disallow: /*&*_r=
 User-agent: LinkedInBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -158,6 +166,7 @@ Disallow: /*&*_r=
 User-agent: Slackbot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -175,6 +184,7 @@ Disallow: /*&*_r=
 User-agent: GPTBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -192,6 +202,7 @@ Disallow: /*&*_r=
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -209,6 +220,7 @@ Disallow: /*&*_r=
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -226,6 +238,7 @@ Disallow: /*&*_r=
 User-agent: CCBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -243,6 +256,7 @@ Disallow: /*&*_r=
 User-agent: anthropic-ai
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -260,6 +274,7 @@ Disallow: /*&*_r=
 User-agent: Claude-Web
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -295,6 +310,7 @@ Disallow: /debug/
 User-agent: ClaudeBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -312,6 +328,7 @@ Disallow: /*&*_r=
 User-agent: Google-Extended
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -329,6 +346,7 @@ Disallow: /*&*_r=
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -346,6 +364,7 @@ Disallow: /*&*_r=
 User-agent: Perplexity-User
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -364,6 +383,7 @@ Disallow: /*&*_r=
 User-agent: FacebookBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -382,6 +402,7 @@ Disallow: /*&*_r=
 User-agent: Amazonbot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -399,6 +420,7 @@ Disallow: /*&*_r=
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -416,6 +438,7 @@ Disallow: /*&*_r=
 User-agent: Google-CloudVertexBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -433,6 +456,7 @@ Disallow: /*&*_r=
 User-agent: meta-externalagent
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -450,6 +474,7 @@ Disallow: /*&*_r=
 User-agent: YouBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -467,6 +492,7 @@ Disallow: /*&*_r=
 User-agent: cohere-ai
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -485,6 +511,7 @@ Disallow: /*&*_r=
 User-agent: SemrushBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -502,6 +529,7 @@ Disallow: /*&*_r=
 User-agent: SemrushBot-SA
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -519,6 +547,7 @@ Disallow: /*&*_r=
 User-agent: SemrushBot-BA
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -536,6 +565,7 @@ Disallow: /*&*_r=
 User-agent: AhrefsBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -553,6 +583,7 @@ Disallow: /*&*_r=
 User-agent: AhrefsSiteAudit
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -570,6 +601,7 @@ Disallow: /*&*_r=
 User-agent: MJ12bot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -587,6 +619,7 @@ Disallow: /*&*_r=
 User-agent: DotBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -604,6 +637,7 @@ Disallow: /*&*_r=
 User-agent: DataForSeoBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -621,6 +655,7 @@ Disallow: /*&*_r=
 User-agent: serpstatbot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -638,6 +673,7 @@ Disallow: /*&*_r=
 User-agent: rogerbot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -655,6 +691,7 @@ Disallow: /*&*_r=
 User-agent: SiteAuditBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -672,6 +709,7 @@ Disallow: /*&*_r=
 User-agent: YandexBot
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -689,6 +727,7 @@ Disallow: /*&*_r=
 User-agent: Baiduspider
 Allow: /
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe
@@ -751,6 +790,7 @@ Allow: /.well-known/ai.txt
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
+Disallow: /admin$
 Disallow: /auth$
 Disallow: /donation-result
 Disallow: /unsubscribe

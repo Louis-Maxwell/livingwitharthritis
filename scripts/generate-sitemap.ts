@@ -197,12 +197,11 @@ const STATIC_EXCLUDE = new Set([
   "/buddy",
   // Draft StubPage routes are useful to visitors but are noindex until their
   // service claims and editorial content have been approved.
-  "/guides/insurance-coverage",
+  // Promoted to indexable 14 Dec 2026 (full website check item 6, approved
+  // by Louis): /guides/insurance-coverage, /events, /volunteer, /advocacy
+  // and /research now render index,follow via StubPage's `indexable` prop
+  // and are advertised here. The three below remain noindex drafts.
   "/tools/find-specialist",
-  "/events",
-  "/volunteer",
-  "/advocacy",
-  "/research",
   "/research/clinical-trials",
   "/research/grants",
 ]);
@@ -721,10 +720,15 @@ async function main() {
   // drift out of the sitemap. lastmod is each file's genuine last-change
   // date in git history (omitted when history is unavailable, e.g. a
   // shallow hosting build — the prior-sitemap floor then applies).
-  for (const file of readdirSync(resolve("public/downloads")).sort()) {
-    if (!file.endsWith(".pdf")) continue;
-    const lastmod = gitDates.get(`public/downloads/${file}`);
-    entries.push({ path: `/downloads/${file}`, ...(lastmod ? { lastmod } : {}) });
+  // Same directory scan for the other published PDF folders: the four
+  // /resources/*.pdf guides and the /magazine/*.pdf issue were missing from
+  // the sitemap (full website check item 6, 14 Dec 2026).
+  for (const dir of ["downloads", "resources", "magazine"]) {
+    for (const file of readdirSync(resolve(`public/${dir}`)).sort()) {
+      if (!file.endsWith(".pdf")) continue;
+      const lastmod = gitDates.get(`public/${dir}/${file}`);
+      entries.push({ path: `/${dir}/${file}`, ...(lastmod ? { lastmod } : {}) });
+    }
   }
   for (const p of parseStaticRoutes()) {
     const lastmod = lastmodFor(p);

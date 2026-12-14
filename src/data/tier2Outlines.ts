@@ -250,7 +250,7 @@ const osteoarthritis: Tier2Outline[] = [
   outline(
     'osteoarthritis',
     'osteoarthritis-and-aging',
-    'Osteoarthritis & Aging',
+    'Osteoarthritis & Ageing',
     ['arthritis and aging', 'osteoarthritis in older adults'],
     [
       { title: 'Age-related joint changes', keyPoints: ['Cartilage thinning', 'Muscle loss'] },

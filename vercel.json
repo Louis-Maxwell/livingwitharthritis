@@ -8518,6 +8518,11 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/insurance-coverage",
+      "destination": "/guides/insurance-coverage",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

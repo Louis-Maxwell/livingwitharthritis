@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     q: 'What should I take instead of collagen for knee osteoarthritis?',
-    a: 'For knees specifically, some trials have looked at curcumin, glucosamine sulfate and MSM. Effects are modest at best, and NICE advises against glucosamine on the NHS. Check with your GP or pharmacist before starting any of them. A progressive quadriceps and glute strengthening programme reliably outperforms any of them.',
+    a: 'For knees specifically, some trials have looked at curcumin, glucosamine sulphate and MSM. Effects are modest at best, and NICE advises against glucosamine on the NHS. Check with your GP or pharmacist before starting any of them. A progressive quadriceps and glute strengthening programme reliably outperforms any of them.',
   },
   {
     q: 'Can diet replace a collagen supplement?',
@@ -74,7 +74,7 @@ export default function CollagenAlternatives() {
       lastReviewed: REVIEWED,
       about: [
         { '@type': 'Substance', name: 'Curcumin', alternateName: ['Turmeric'] },
-        { '@type': 'Substance', name: 'Glucosamine sulfate' },
+        { '@type': 'Substance', name: 'Glucosamine sulphate' },
         { '@type': 'Substance', name: 'Methylsulfonylmethane', alternateName: ['MSM'] },
         { '@type': 'Substance', name: 'Omega-3 fatty acids', alternateName: ['Algal oil', 'Fish oil'] },
         { '@type': 'Substance', name: 'Vitamin C' },
@@ -172,7 +172,7 @@ export default function CollagenAlternatives() {
               There is no such thing as vegan collagen, but you do not need collagen to
               support your joints. <strong>Turmeric/curcumin (~1,000 mg/day)</strong> has the
               strongest anti-inflammatory evidence,{' '}
-              <strong>glucosamine sulfate (1,500 mg/day)</strong> has the most data,{' '}
+              <strong>glucosamine sulphate (1,500 mg/day)</strong> has the most data,{' '}
               <strong>MSM (1.5–3 g/day)</strong> gives modest knee relief, and{' '}
               <strong>omega-3, vitamin C and vitamin D</strong> cover the nutritional side.
               Adequate protein plus vitamin C lets your body build its own collagen. None of
@@ -242,9 +242,9 @@ export default function CollagenAlternatives() {
                 .
               </p>
 
-              <h3>Glucosamine sulfate — the most-studied option</h3>
+              <h3>Glucosamine sulphate — the most-studied option</h3>
               <p>
-                <strong>1,500 mg/day</strong> of glucosamine sulfate is the form with the best
+                <strong>1,500 mg/day</strong> of glucosamine sulphate is the form with the best
                 data, though results across trials are inconsistent and NICE does not
                 recommend it. Most glucosamine is made from shellfish shells; vegetarian
                 corn-fermented versions exist. Avoid it if you take warfarin, as it can raise
