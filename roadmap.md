@@ -9,3 +9,6 @@
 - [x] Red surface readability: pure-white foregrounds, AA-calibrated red fills, 24 focused tests, desktop/mobile and hover/focus checks passed; wider-suite infrastructure guards repaired
 
 - [x] Repair six infrastructure guard failures: 2,039 tests across 348 files passed; dependency-security checks passed (two existing optional comparisons skipped); all 24 readability regressions passed
+
+- [x] Click-through pass (15 Dec): five untouched low-click article listings reworded from their reviewed answers (PIP for fibromyalgia, gout diet, glucosamine vs collagen, vitamin D, night pain); listings the owner rewrote 5-14 Dec left to gather data
+- [ ] Re-measure click-through for all reworded listings after 28 days of data (from about 12 Jan 2027) before any further rewrites
