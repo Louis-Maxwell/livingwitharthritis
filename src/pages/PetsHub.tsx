@@ -45,7 +45,7 @@ export default function PetsHub() {
           <div className="max-w-5xl mx-auto text-center">
             <PawPrint className="w-12 h-12 mx-auto mb-4" aria-hidden="true" />
             <h1 className="text-3xl md:text-5xl font-bold mb-4">Pets Get Arthritis Too</h1>
-            <p className="text-lg text-white/90 max-w-2xl mx-auto">
+            <p className="text-lg text-white max-w-2xl mx-auto">
               Around 80% of dogs over 8 and up to 90% of cats over 12 show arthritic changes.
               Practical, vet-aligned guides for dogs, cats, horses, llamas and alpacas.
             </p>

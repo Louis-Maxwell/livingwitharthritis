@@ -80,3 +80,8 @@ in this section remain unchanged.
   snapshots and city documents, so inherited homepage tags cannot survive.
 - Keep redirects in the existing shared redirect map; Lovable hosting does
   not execute `_redirects`, so never claim those rules deliver HTTP 301s here.
+
+## Red surface foregrounds
+
+- Pair solid red surfaces with pure-white semantic foreground tokens; keep pale and white surfaces dark so colour inheritance cannot create white-on-white text.
+- Calibrate red reading surfaces for normal-text AA, including hover alpha blending; keep initial HTML and React using the same stylesheet rules to avoid a colour flash.

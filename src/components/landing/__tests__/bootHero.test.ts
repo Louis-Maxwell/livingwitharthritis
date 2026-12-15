@@ -40,7 +40,7 @@ describe("homepage boot hero", () => {
     expect(MEDICAL_DISCLAIMER_SHORT).toContain("Call 999 for a life-threatening emergency");
   });
 
-  it("uses exact brand red and readable ink without reverting the current content or help routes", () => {
+  it("uses accessible red and white ink without reverting the current content or help routes", () => {
     for (const source of [hero, html]) {
       expect(source).toContain("home-practical-hero band-red");
       expect(source).toContain("hero-help-primary");
@@ -48,8 +48,8 @@ describe("homepage boot hero", () => {
       expect(source).not.toContain("home-practical-hero bg-white");
     }
     const css = readFileSync(resolve(here, "../../../index.css"), "utf8");
-    expect(css).toContain("--primary: 356.18644 97.52066% 47.45098%;");
-    expect(css).toContain("--primary-foreground: 0 0% 0%;");
+    expect(css).toContain("--primary: 356.03524 97.42489% 45.68627%;");
+    expect(css).toContain("--primary-foreground: 0 0% 100%;");
     expect(css).toContain(".home-practical-hero .hero-help-primary { background: #fff; color: #000; }");
     expect(css).toContain(".home-practical-hero.band-red a:focus-visible { outline-color: hsl(var(--primary-foreground)); }");
   });
