@@ -85,3 +85,7 @@ in this section remain unchanged.
 
 - Pair solid red surfaces with pure-white semantic foreground tokens; keep pale and white surfaces dark so colour inheritance cannot create white-on-white text.
 - Calibrate red reading surfaces for normal-text AA, including hover alpha blending; keep initial HTML and React using the same stylesheet rules to avoid a colour flash.
+
+## Retired-feature test guards
+
+- Allow only exact platform-managed Cloud paths and their required client package in infrastructure guards; scan application imports and calls separately so generated files cannot falsely imply that retired features were restored.

@@ -6,4 +6,6 @@
 - [x] Bing report: checked against the built site; items already resolved or deliberate (see chat, 15 Dec)
 - [ ] PostHog: on hold until Louis confirms (new US service must be named in privacy and cookie policies); browser key not yet available to the site build
 
-- [x] Red surface readability: pure-white foregrounds, AA-calibrated red fills, 24 focused tests, desktop/mobile and hover/focus checks passed; six unrelated existing removed-backend tests fail in the wider suite
+- [x] Red surface readability: pure-white foregrounds, AA-calibrated red fills, 24 focused tests, desktop/mobile and hover/focus checks passed; wider-suite infrastructure guards repaired
+
+- [x] Repair six infrastructure guard failures: 2,039 tests across 348 files passed; dependency-security checks passed (two existing optional comparisons skipped); all 24 readability regressions passed

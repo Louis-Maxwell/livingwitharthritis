@@ -2,39 +2,10 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { describe, expect, it } from "vitest";
+import { removedBackendDependencies, removedBackendSignals,
+  unexpectedCloudFiles } from "@/test/removedBackendGuard";
 
 const ROOT = process.cwd();
-
-const FORBIDDEN_IMPORT = [
-  /\bfrom\s+['"]@supabase\//,
-  /\bfrom\s+['"]@\/integrations\/supabase/,
-  /\bimport\s*\(\s*['"]@supabase\//,
-  /\bimport\s*\(\s*['"]@\/integrations\/supabase/,
-  /\brequire\s*\(\s*['"]@supabase\//,
-  /\bfrom\s+['"]@vercel\//,
-  /\bfrom\s+['"]vercel\//,
-  /\bfrom\s+['"]wrangler['"]/,
-  /\bfrom\s+['"]@cloudflare\//,
-  /\bfrom\s+['"]cloudflare:(?:workers|email)['"]/,
-];
-
-/** Live backend resurrection signals (not historical denial comments). */
-const FORBIDDEN_LIVE = [
-  { label: "@supabase/ package import", re: /from\s+['"]@supabase\// },
-  { label: "@/integrations/supabase", re: /@\/integrations\/supabase/ },
-  { label: "supabase.functions path usage", re: /supabase\/functions\/[a-z]/ },
-  { label: ".vercel directory ref", re: /['"]\.vercel['"]/ },
-  { label: "vercelRedirects export use", re: /\bvercelRedirects\b/ },
-  { label: "mcpPlugin( invocation", re: /\bmcpPlugin\s*\(/ },
-  { label: "express Router API stub", re: /require\s*\(\s*['"]express['"]\s*\)/ },
-];
-
-const FORBIDDEN_PACKAGE_DEPS = [
-  "@supabase/supabase-js",
-  "@supabase/auth-js",
-  "wrangler",
-  "@cloudflare/workers-types",
-];
 
 const SCAN_ROOTS = ["src", "scripts", "public", ".github"];
 const SKIP_FILES = new Set([
@@ -48,7 +19,7 @@ function walk(dir: string, out: string[] = []): string[] {
     if (st.isDirectory()) {
       if (name === "node_modules" || name === "dist" || name === ".git") continue;
       walk(full, out);
-    } else if (/\.(ts|tsx|mts|js|jsx|mjs|cjs|yml|yaml|json|html)$/.test(name)) {
+    } else {
       out.push(full);
     }
   }
@@ -72,14 +43,16 @@ describe("no removed backends", () => {
     const hits: string[] = [];
     for (const file of files) {
       const text = readFileSync(file, "utf8");
-      for (const pattern of FORBIDDEN_IMPORT) {
-        if (pattern.test(text)) hits.push(`${relative(ROOT, file)} matches ${pattern}`);
+      const rel = relative(ROOT, file);
+      if (rel === "src/test/removedBackendGuard.ts") continue;
+      for (const signal of removedBackendSignals(rel, text)) {
+        hits.push(`${rel}: ${signal}`);
       }
     }
     expect(hits, hits.join("\n")).toEqual([]);
   });
 
-  it("allows a redirects-only vercel.json and no Vercel project or Supabase client", () => {
+  it("allows static redirects and only the managed Cloud integration", () => {
     // vercel.json is the static 301 map for the Vercel preview. It must not
     // grow a rewrite to index.html (that is the soft 404) or any serverless
     // backend. .vercel/ and @vercel imports stay forbidden.
@@ -101,19 +74,19 @@ describe("no removed backends", () => {
     expect(shop).toEqual({ source: "/shop", destination: "/supplements", statusCode: 301 });
     expect(vercel.redirects?.some((rule) => rule.destination.includes("index.html"))).toBe(false);
     expect(pathExists(".vercel")).toBe(false);
-    expect(pathExists("src/integrations")).toBe(false);
-    expect(pathExists("src/integrations/supabase")).toBe(false);
-    expect(pathExists("src/integrations/supabase/client.ts")).toBe(false);
-    expect(pathExists("src/integrations/supabase/types.ts")).toBe(false);
+    const files = pathExists("src/integrations")
+      ? walk(join(ROOT, "src/integrations")) : [];
+    expect(unexpectedCloudFiles(files.map((file) => relative(ROOT, file))))
+      .toEqual([]);
   });
 
-  it("does not keep dormant Express server.js, src/api stubs, or supabase/", () => {
+  it("rejects dormant servers and application-owned Cloud functions", () => {
     expect(pathExists("server.js")).toBe(false);
     expect(pathExists("src/api")).toBe(false);
     expect(pathExists("src/api/routes/articles.js")).toBe(false);
-    expect(pathExists("supabase")).toBe(false);
-    expect(pathExists("supabase/config.toml")).toBe(false);
-    expect(pathExists("supabase/functions")).toBe(false);
+    const files = pathExists("supabase") ? walk(join(ROOT, "supabase")) : [];
+    expect(unexpectedCloudFiles(files.map((file) => relative(ROOT, file))))
+      .toEqual([]);
     expect(pathExists(".github/workflows/edge-functions-preflight.yml")).toBe(false);
     expect(pathExists("database-optimizations.sql")).toBe(false);
     expect(pathExists("scripts/meta-descriptions-update.sql")).toBe(false);
@@ -127,13 +100,13 @@ describe("no removed backends", () => {
     }
   });
 
-  it("does not declare removed backend packages in package.json", () => {
+  it("allows the generated client dependency but rejects other removed packages", () => {
     const pkg = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8")) as {
       dependencies?: Record<string, string>;
       devDependencies?: Record<string, string>;
     };
     const deps = { ...pkg.dependencies, ...pkg.devDependencies };
-    const hits = FORBIDDEN_PACKAGE_DEPS.filter((name) => name in deps);
+    const hits = removedBackendDependencies(deps);
     expect(hits, hits.join(", ")).toEqual([]);
   });
 
@@ -148,15 +121,67 @@ describe("no removed backends", () => {
     const hits: string[] = [];
     for (const root of SCAN_ROOTS) {
       if (!pathExists(root)) continue;
-      for (const file of walk(join(ROOT, root))) {
+      for (const file of walk(join(ROOT, root)).filter((file) =>
+        /\.(?:ts|tsx|mts|js|jsx|mjs|cjs|yml|yaml|json|html)$/.test(file),
+      )) {
         const rel = relative(ROOT, file);
-        if (SKIP_FILES.has(rel)) continue;
+        if (SKIP_FILES.has(rel) || rel === "src/test/removedBackendGuard.ts") continue;
         const text = readFileSync(file, "utf8");
-        for (const { label, re } of FORBIDDEN_LIVE) {
-          if (re.test(text)) hits.push(`${rel}: ${label}`);
+        for (const signal of removedBackendSignals(rel, text)) {
+          hits.push(`${rel}: ${signal}`);
         }
       }
     }
     expect(hits, hits.join("\n")).toEqual([]);
+  });
+});
+
+
+describe('managed infrastructure guard regression cases', () => {
+  it('allows only the generated client module import', () => {
+    const source = "import { createClient } from '@supabase/supabase-js';";
+    expect(removedBackendSignals('src/integrations/supabase/client.ts', source))
+      .toEqual([]);
+    expect(removedBackendSignals('src/pages/Example.tsx', source))
+      .toEqual(['removed backend import: @supabase/supabase-js']);
+  });
+  it.each([
+    "import { supabase } from '@/integrations/supabase/client';",
+    "const client = import('@/integrations/supabase/client');",
+    "const client = require('@supabase/supabase-js');",
+    "export { supabase } from '@/integrations/supabase/client';",
+    "supabase.auth.signInWithPassword({});",
+    "supabase.functions.invoke('remote-chat');",
+    "supabase.from('profiles').select();",
+    "import twilio from 'twilio';",
+  ])('rejects retired application features: %s', (source) => {
+    expect(removedBackendSignals('src/pages/Example.tsx', source).length)
+      .toBeGreaterThan(0);
+  });
+  it('ignores historical comments, including URL-containing comments', () => {
+    const source = `// import { supabase } from '@/integrations/supabase/client';
+      /* supabase.functions.invoke('remote-chat'); https://example.org */
+      const url = 'https://example.org';`;
+    expect(removedBackendSignals('src/pages/Example.tsx', source)).toEqual([]);
+  });
+  it('does not exempt other providers in a generated file', () => {
+    expect(removedBackendSignals('src/integrations/supabase/client.ts',
+      "import twilio from 'twilio';")).toEqual(['removed backend import: twilio']);
+  });
+  it('rejects unapproved infrastructure paths', () => {
+    expect(unexpectedCloudFiles([
+      'supabase/config.toml', 'supabase/functions/_shared/cron-auth.ts',
+      'supabase/functions/remote-chat/index.ts',
+      'src/integrations/supabase/customClient.ts',
+    ])).toEqual([
+      'supabase/functions/remote-chat/index.ts',
+      'src/integrations/supabase/customClient.ts',
+    ]);
+  });
+  it('permits the required dependency, not other provider packages', () => {
+    expect(removedBackendDependencies({ '@supabase/supabase-js': '2.120.0' }))
+      .toEqual([]);
+    expect(removedBackendDependencies({ '@supabase/auth-js': '1', twilio: '1' }))
+      .toEqual(['@supabase/auth-js', 'twilio']);
   });
 });
