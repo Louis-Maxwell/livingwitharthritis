@@ -5,13 +5,13 @@ import { CITY_PILOT, CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import routeNoindex from "@/data/route-noindex.json";
 
 describe("city pilot", () => {
-  it("keeps only the five pilot cities indexable", () => {
+  it("keeps every city hub indexable", () => {
     expect(CITY_PILOT_SLUGS.sort()).toEqual(
       ["birmingham", "glasgow", "leeds", "london", "manchester"].sort(),
     );
     for (const city of ukCities) {
       const noindexed = routeNoindex.includes(`/arthritis-support/${city.slug}`);
-      expect(noindexed).toBe(!CITY_PILOT_SLUGS.includes(city.slug));
+      expect(noindexed).toBe(false);
     }
   });
 
@@ -30,7 +30,7 @@ describe("city pilot", () => {
     const sitemap = fs.readFileSync("public/sitemap.xml", "utf8");
     for (const city of ukCities) {
       const inSitemap = sitemap.includes(`/arthritis-support/${city.slug}<`);
-      expect(inSitemap).toBe(CITY_PILOT_SLUGS.includes(city.slug));
+      expect(inSitemap).toBe(true);
     }
   });
 });
