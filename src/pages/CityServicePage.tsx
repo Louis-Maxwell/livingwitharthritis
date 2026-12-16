@@ -121,7 +121,6 @@ const CityServicePage = () => {
         title={title}
         description={description}
         path={path}
-        noindex
         keywords={content.keywords}
       />
       <Header />
