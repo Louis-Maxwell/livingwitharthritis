@@ -262,6 +262,17 @@ function blogArchiveHeadData() {
   };
 }
 
+// /uk/:city/:service pages are real, indexable content (Maxwell, 16 Dec
+// 2026). Parse the service matrix from its TS source (plain node cannot
+// import the .ts data module directly).
+const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
+const UK_SERVICE_CITY_SLUGS = new Set(
+  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
+);
+const UK_SERVICE_LABELS = Object.fromEntries(
+  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+
 const NOT_FOUND_HEAD = {
   title: "Page Not Found (404) | Living With Arthritis",
   description:
@@ -348,7 +359,26 @@ function baseHeadDataFor(route, override) {
     }
     return NOT_FOUND_HEAD;
   }
-  // Legacy /uk/:city/:service matrix — thin; hosting hard-404s unknowns.
+  // /uk/:city/:service pages are real indexable content (16 Dec 2026);
+  // unknown city or service combos keep the not-found head.
+  const ukServiceMatch = /^\/uk\/([^/]+)\/([^/]+)$/.exec(route);
+  if (ukServiceMatch) {
+    const [, ukCitySlug, ukServiceSlug] = ukServiceMatch;
+    const ukCity = CITY_HUBS.find((c) => c.slug === ukCitySlug);
+    const ukServiceLabel = UK_SERVICE_LABELS[ukServiceSlug];
+    if (!ukCity || !UK_SERVICE_CITY_SLUGS.has(ukCitySlug) || !ukServiceLabel) {
+      return NOT_FOUND_HEAD;
+    }
+    return {
+      title: `${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`,
+      description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
+      question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
+      answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
+      breadcrumb: `${ukServiceLabel} in ${ukCity.name}`,
+      breadcrumbParent: { name: ukCity.name, item: `/arthritis-support/${ukCity.slug}` },
+      noindex: false,
+    };
+  }
   if (/^\/uk\//.test(route)) {
     return NOT_FOUND_HEAD;
   }
