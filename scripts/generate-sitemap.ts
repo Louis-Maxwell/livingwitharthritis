@@ -491,6 +491,29 @@ function exerciseJointSlugs(): string[] {
   return slugs;
 }
 
+function cityServiceSlugs(): string[] {
+  const src = read("src/data/city-services.ts");
+  const block = src.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function cityServiceServices(): string[] {
+  const src = read("src/data/city-services.ts");
+  const block = src.match(/export const services\s*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function exerciseConditionJoints(): string[] {
+  const src = read("src/data/exerciseConditionRecommendations.ts");
+  const block = src.match(/export const jointSlugs[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function exerciseConditionSlugs(): string[] {
+  const src = read("src/data/exerciseConditionRecommendations.ts");
+  return extractAll(/^\s{4}slug:\s*"([^"]+)"/gm, src);
+}
+
 // ---------- 3. LOCAL JSON: blog articles ----------
 function blogRedirectSlugs(): Set<string> {
   const redirectSrc = read("src/data/blogRedirects.ts");
@@ -760,9 +783,24 @@ async function main() {
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
+  // City×service and exercise×condition pages are real, indexable content
+  // (Maxwell, 16 Dec 2026: index all real pages). Listed with their hubs.
+  for (const city of cityServiceSlugs())
+    for (const service of cityServiceServices()) {
+      const path = `/uk/${city}/${service}`;
+      const lastmod = lastmodFor(path);
+      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
+    }
+  for (const joint of exerciseConditionJoints())
+    for (const cond of exerciseConditionSlugs()) {
+      const path = `/exercises/${joint}/for/${cond}`;
+      const lastmod = lastmodFor(path);
+      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
+    }
+
   // Condition sub-pages have unique written content (src/data/conditionSubpages.ts).
-  // City×condition, city×service and exercise×condition matrices are thin
-  // templates — they 301 to a hub and must not appear in the sitemap.
+  // City×condition matrix URLs still 301 to their hub and stay out of the
+  // sitemap; city×service and exercise×condition pages are listed above.
   // Foot/ankle hub lands via App.tsx + conditionSubpages when PR #70 merges;
   // do not invent that URL while the route is absent from this branch.
   const SUBPAGES = ["symptoms", "treatment", "exercises", "diet"];
