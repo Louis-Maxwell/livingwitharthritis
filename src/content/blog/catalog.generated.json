@@ -1698,7 +1698,7 @@
   "meta_title": "Attendance Allowance UK for Arthritis: Who Can Claim",
   "excerpt": "Attendance Allowance may help if arthritis means you need personal care or supervision after State Pension age. UK guide to care needs, claiming, and how it differs from PIP.",
   "date": "2026-09-03",
-  "updated_at": "2026-10-02T09:00:00.000Z",
+  "updated_at": "2026-12-16T15:38:00Z",
   "category": "Benefits, PIP & work",
   "cover": "lwa-title-attendance-allowance-arthritis-frailty-uk.webp",
   "author": "Louis Maxwell",
@@ -1706,8 +1706,8 @@
   "display_order": 4899,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/lwa-title-attendance-allowance-arthritis-frailty-uk.webp",
-  "word_count": 962,
-  "reading_minutes": 5
+  "word_count": 1080,
+  "reading_minutes": 6
  },
  {
   "slug": "carers-assessment-arthritis-frailty-uk",
@@ -5955,6 +5955,22 @@
   "image_url": "/openverse/lwa-title-best-plantar-fasciitis-shoes-women-uk.webp",
   "word_count": 599,
   "reading_minutes": 3
+ },
+ {
+  "slug": "what-is-attendance-allowance",
+  "title": "What is Attendance Allowance? | Living With Arthritis",
+  "meta_title": "What is Attendance Allowance? UK Rates and Who Can Claim",
+  "excerpt": "Attendance Allowance explained: who can claim after State Pension age, the two weekly rates (76.70 or 114.60 pounds), what it does and does not cover, and how it differs from PIP.",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T15:35:00Z",
+  "category": "Benefits, PIP & work",
+  "cover": "lwa-title-what-is-attendance-allowance.webp",
+  "author": "Living With Arthritis",
+  "keywords": "what is attendance allowance, attendance allowance uk, attendance allowance vs pip, difference between pip and attendance allowance, attendance allowance rates, attendance allowance eligibility",
+  "display_order": 0,
+  "image_url": "/openverse/lwa-title-what-is-attendance-allowance.webp",
+  "word_count": 1064,
+  "reading_minutes": 6
  },
  {
   "slug": "gout-symptoms-treatment-self-management",
