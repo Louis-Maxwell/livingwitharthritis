@@ -63,6 +63,9 @@ const LIBRARY_DATA_PATH = resolve("scripts/library-head-data.json");
 const HUB_GUIDE_DATA_PATH = resolve("scripts/hub-guide-head-data.json");
 const INTERNATIONAL_LEXICON = JSON.parse(readFileSync(resolve("src/data/international-lexicon.json"), "utf8"));
 const PRIORITY_ANSWERS = JSON.parse(readFileSync(resolve("src/data/priority-direct-answers.json"), "utf8"));
+// slug -> hero file, the same map src/lib/articleImages.ts uses for the
+// rendered cover. Used to preload the article LCP image from static HTML.
+const BLOG_COVER_MAP = JSON.parse(readFileSync(resolve("src/data/blog-cover-map.generated.json"), "utf8"));
 // Priority-page entity data (about codes / sameAs, reviewedBy, citations).
 const GEO_PAGE_SCHEMA_PATH = resolve("src/data/geo-page-schema.json");
 
@@ -1172,6 +1175,19 @@ function enrichHead(html, route, url, override) {
 
   // Discover the requested route and its dependencies in the first response,
   // avoiding the entry -> route -> dependency waterfall on mobile networks.
+  // Article hero is the LCP element on blog pages, but React only paints the
+  // <img> after boot, so the browser discovers the file late (entry -> route
+  // -> render -> fetch). Preloading it here starts the fetch with the initial
+  // HTML, in parallel with the scripts. fetchpriority=high mirrors the
+  // React-rendered image. Map key is the slug, the same source as
+  // articleImages.ts, so the preloaded file is always the rendered cover.
+  if (d.article) {
+    const coverSlug = route.split("/").filter(Boolean).pop();
+    const coverFile = coverSlug ? BLOG_COVER_MAP[coverSlug] : undefined;
+    if (coverFile && !out.includes('rel="preload" as="image"')) {
+      out = out.replace(/<\/head>/i, `    <link rel="preload" as="image" href="/openverse/${coverFile}" fetchpriority="high">\n</head>`);
+    }
+  }
   const routeEntry = d.article ? BLOG_POST_ENTRY : CRITICAL_ROUTE_ENTRIES[route];
   if (routeEntry) out = addModulePreloads(out, chunkPreloadUrls(VITE_MANIFEST, routeEntry));
   return out;
@@ -1328,4 +1344,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-            }
+                  }
