@@ -89,3 +89,7 @@ in this section remain unchanged.
 ## Retired-feature test guards
 
 - Allow only exact platform-managed Cloud paths and their required client package in infrastructure guards; scan application imports and calls separately so generated files cannot falsely imply that retired features were restored.
+
+## Chat safety detection
+
+- Match ordered emergency phrases with forward-only fragment scans, not chained wildcard regular expressions, so long messages cannot trigger catastrophic backtracking; preserve category priority and line boundaries.
