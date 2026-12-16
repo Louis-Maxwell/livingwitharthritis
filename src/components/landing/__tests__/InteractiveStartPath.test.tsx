@@ -53,7 +53,7 @@ describe("InteractiveStartPath", () => {
     fireEvent.click(screen.getByRole("button", { name: "Understand my condition" }));
     expect(screen.getByRole("link", { name: /browse condition guides/i })).toHaveAttribute(
       "href",
-      "/conditions",
+      "/conditions/arthritis",
     );
     expect(screen.queryByText(/the most common form of arthritis/i)).not.toBeInTheDocument();
   });

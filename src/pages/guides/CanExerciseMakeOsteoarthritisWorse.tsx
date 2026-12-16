@@ -11,7 +11,6 @@ import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
-import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 import { CITATIONS_EXERCISE_OA_SAFETY } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import GpPrepSheet from "@/components/tools/GpPrepSheet";
@@ -19,34 +18,6 @@ import WhatsAppShare from "@/components/share/WhatsAppShare";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
-
-const FAQS = [
-  {
-    question: "Can exercise make osteoarthritis worse?",
-    answer:
-      "No — for the vast majority of people, appropriate exercise does not wear joints out and does not accelerate osteoarthritis. UK NICE guidance (NG226) places exercise ahead of medication as the first-line treatment. Cartilage actually responds to gentle, repeated load by becoming better nourished. Problems arise from doing too much too soon, sudden high-impact loading, or ignoring acute flares — not from movement itself.",
-  },
-  {
-    question: "Is the pain I feel during exercise damaging my joints?",
-    answer:
-      "Usually not. A mild ache up to about 4/10 during or after exercise that settles within 24 hours is normal and safe. Sharp, catching, or locking pain — or swelling and pain that stays high overnight — is a signal to reduce load, not to stop moving altogether.",
-  },
-  {
-    question: "What's the difference between productive soreness and a flare?",
-    answer:
-      "Productive soreness feels diffuse, eases as you warm up, and settles within a day. A flare feels hot, swollen, sharp or stiff for more than 24–48 hours, and often comes with reduced range of motion. During a flare, switch to gentle range-of-motion work, water-based exercise, or rest the joint for 24–48 hours, then rebuild gradually.",
-  },
-  {
-    question: "Should I rest if my knees or hips hurt?",
-    answer:
-      "Short rest (24–48 hours) is reasonable during an acute flare, but prolonged rest makes osteoarthritis worse. Inactivity weakens the muscles that protect your joints, stiffens cartilage, and increases pain sensitivity. Movement — even gentle — is almost always part of the answer.",
-  },
-  {
-    question: "What exercises are safest for osteoarthritis?",
-    answer:
-      "Walking, swimming, water aerobics, stationary cycling, tai chi, and progressive strength training are all strongly evidenced for knee and hip osteoarthritis. Aim for 150 minutes of moderate activity weekly, plus two strength sessions, in line with UK Chief Medical Officer guidance.",
-  },
-];
 
 const CONTENT = `
 <h2 id="the-short-answer">The short answer</h2>
@@ -136,7 +107,6 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
           { name: "Guides", item: "/guides" },
           { name: "Can exercise make osteoarthritis worse?" },
         ]}
-        faqs={FAQS}
         lastReviewed="2026-09-15"
         idPrefix="oa-exercise-myth"
       />
@@ -160,8 +130,6 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
           </p>
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/can-exercise-make-osteoarthritis-worse" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
-          {/* Visible copy for the FAQPage schema PageSchema emits from FAQS. */}
-          <ArticleFaqSection faqs={FAQS} />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

@@ -1,0 +1,16 @@
+# Roadmap
+
+- [x] Search snippets: owner rewrote all ten on 5-6 Dec; left as they are
+- [x] Direct answer blocks: PIP guide, hand arthritis and Mediterranean diet already open with an answer summary
+- [x] Event tracking: reading progress, social clicks and downloads already recorded in Google Analytics
+- [x] Bing report: checked against the built site; items already resolved or deliberate (see chat, 15 Dec)
+- [ ] PostHog: on hold until Louis confirms (new US service must be named in privacy and cookie policies); browser key not yet available to the site build
+
+- [x] Red surface readability: pure-white foregrounds, AA-calibrated red fills, 24 focused tests, desktop/mobile and hover/focus checks passed; wider-suite infrastructure guards repaired
+
+- [x] Repair six infrastructure guard failures: 2,039 tests across 348 files passed; dependency-security checks passed (two existing optional comparisons skipped); all 24 readability regressions passed
+
+- [x] Click-through pass (15 Dec): five untouched low-click article listings reworded from their reviewed answers (PIP for fibromyalgia, gout diet, glucosamine vs collagen, vitamin D, night pain); listings the owner rewrote 5-14 Dec left to gather data
+- [x] Click-through pass (16 Dec): Search Console re-read; the five lowest-click pages were all reworded by the owner 5-14 Dec, so left alone; three untouched listings reworded (swimming, magnesium, Motability)
+- [x] "NHS" wording: rule lifted 16 Dec; the 117 listings that mention it stay as written
+- [ ] Re-measure click-through for all reworded listings after 28 days of data (from about 12 Jan 2027) before any further rewrites

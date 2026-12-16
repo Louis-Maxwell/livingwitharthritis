@@ -586,7 +586,7 @@ const HeaderContent = () => {
                   href={GOFUNDME_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-destructive px-3 2xl:px-4 text-[12px] font-bold text-destructive-foreground hover:bg-destructive/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[12px] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
                 >
                   <Heart className="h-3.5 w-3.5" aria-hidden="true" />
                   Donate Now
