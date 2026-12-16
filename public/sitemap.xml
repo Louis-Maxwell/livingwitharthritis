@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/library</loc>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/archive</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/about</loc>
@@ -3319,7 +3319,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/attendance-allowance-arthritis-frailty-uk</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-attendance-allowance-arthritis-frailty-uk.webp</image:loc>
     </image:image>
@@ -5075,6 +5075,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livingwitharthritis.org.uk/blog/what-is-attendance-allowance</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-what-is-attendance-allowance.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livingwitharthritis.org.uk/blog/gout-symptoms-treatment-self-management</loc>
     <lastmod>2026-12-12</lastmod>
     <image:image>
@@ -6706,7 +6713,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/benefits-work</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/carers-family</loc>

@@ -2011,7 +2011,7 @@ URL: https://livingwitharthritis.org.uk/guides/pip-vs-attendance-allowance
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: Should I claim PIP or Attendance Allowance?
-A: Personal Independence Payment (PIP) is for people aged 16 to State Pension age with a long-term condition affecting daily life or mobility. Attendance Allowance is for people over State Pension age who need help with personal care because of a disability or illness. You can't claim both. If you're already claiming PIP when you reach State Pension age, you can keep it.
+A: Personal Independence Payment (PIP) is for people with a long-term condition affecting daily life or mobility; new claims usually have to be made under State Pension age, unless you received PIP or Adult Disability Payment in the last 12 months. Attendance Allowance is for people over State Pension age who need help with personal care because of a disability or illness. You can't claim both. If you're already claiming PIP when you reach State Pension age, you can keep it.
 Q: When would you pick PIP (Personal Independence Payment)?
 A: Aged 16 to State Pension age; long-term condition; help needed with daily life or getting around.
 Q: When would you pick Attendance Allowance?
@@ -3890,7 +3890,7 @@ Reference: nidirect: Disabled Facilities Grants, NI-specific amounts and approva
 
 ## Attendance Allowance for Arthritis: Care Needs After State Pension Age
 URL: https://livingwitharthritis.org.uk/blog/attendance-allowance-arthritis-frailty-uk
-Last updated: 2026-10-02
+Last updated: 2026-12-16
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
@@ -11980,6 +11980,19 @@ Reference: NHS: Rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: NICE NG100: Rheumatoid arthritis referral and diagnosis — https://www.nice.org.uk/guidance/ng100/chapter/recommendations
+
+## What is Attendance Allowance? | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/blog/what-is-attendance-allowance
+Last updated: 2026-12-16
+Author: Living With Arthritis
+Review note: Publication wording approved by Louis Maxwell on 16 December 2026. Rates and rules checked against GOV.UK on 16 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What is Attendance Allowance? | Living With Arthritis
+A: Attendance Allowance is a non-means-tested UK benefit for people of State Pension age or older who need help with personal care, or supervision to stay safe, because of a disability or health condition. It pays 76.70 or 114.60 pounds a week and does not cover mobility needs.
+Reference: GOV.UK: Attendance Allowance overview — https://www.gov.uk/attendance-allowance
+Reference: GOV.UK: Attendance Allowance eligibility — https://www.gov.uk/attendance-allowance/eligibility
+Reference: GOV.UK: Attendance Allowance rates — https://www.gov.uk/attendance-allowance/what-youll-get
+Reference: GOV.UK: How to claim Attendance Allowance — https://www.gov.uk/attendance-allowance/how-to-claim
 
 ## What Causes Arthritis Pain to Get Worse?
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
