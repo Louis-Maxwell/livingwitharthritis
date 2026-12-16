@@ -23,9 +23,9 @@ const CONTENT = `
 <p>Painkillers are the most widely used treatments for arthritis in the UK — and the most widely misunderstood. The right medication, at the right dose, for the right length of time can transform daily life. The wrong one, used for too long, can cause stomach bleeding, kidney damage and avoidable cardiovascular events.</p>
 <p>This guide covers the four main groups: <strong>topical NSAIDs</strong>, <strong>oral NSAIDs</strong>, <strong>paracetamol</strong>, and <strong>weak opioids</strong>. It follows NICE guidance (NG226 for osteoarthritis) and the British National Formulary recommendations used in UK clinical practice.</p>
 
-<h2 id="first-line">First-line: topical NSAID gels</h2>
-<p>For knee and hand osteoarthritis, NICE now recommends a <strong>topical NSAID gel</strong> as the first painkiller to try. Diclofenac (Voltarol) and ibuprofen (Nurofen) gels deliver the anti-inflammatory effect directly to the joint, with only about 5% of the drug absorbed into the bloodstream.</p>
-<p>This means most of the benefit with much less of the risk: very low rates of stomach ulcers, kidney problems and cardiovascular events compared with oral tablets. They are well-suited for older adults and anyone with high blood pressure, kidney disease or stomach problems.</p>
+<h2 id="first-line">Topical NSAID gels</h2>
+<p>For knee osteoarthritis, NICE recommends offering a topical NSAID if medicine is needed. For hand osteoarthritis or osteoarthritis in other joints, a topical NSAID is an option to consider.</p>
+<p>Diclofenac gel can cause fewer side effects than tablets because less medicine gets into your body, but side effects can still occur. Check with a pharmacist or prescriber before using an NSAID gel if you have kidney, heart or stomach problems, high blood pressure, or take other medicines.</p>
 <p>To get the most from a topical NSAID:</p>
 <ul>
 <li>Follow the product leaflet for how much gel to apply and how often</li>
@@ -110,7 +110,7 @@ const CONTENT = `
 
 <h2 id="key-takeaways">Key takeaways</h2>
 <ul>
-<li>Topical NSAID gels are first-line for knee and hand osteoarthritis — most of the benefit, very little of the risk.</li>
+<li>For knee osteoarthritis, NICE recommends offering a topical NSAID if medicine is needed. For hand osteoarthritis or osteoarthritis in other joints, consider whether a topical NSAID is suitable. Gels can still cause side effects.</li>
 <li>Oral NSAIDs work but should be used at the lowest dose for the shortest time, almost always with a stomach-protector.</li>
 <li>Paracetamol is helpful as a top-up or for people who can't take NSAIDs; it is no longer first-line.</li>
 <li>Opioids have a very limited role in arthritis pain — short courses only, with a stop plan.</li>
@@ -176,12 +176,7 @@ export default function PainkillersNsaidsGuide() {
           </p>
           <AnswerBox question="What is the best painkiller for arthritis?" reviewed="2026-06-13">
             <p>
-              There is no single "best" painkiller — it depends on which joints are affected
-              and your other health conditions. NICE now recommends <strong>topical NSAID
-              gels</strong> (diclofenac or ibuprofen) as first-line for knee and hand
-              osteoarthritis, with oral NSAIDs added at the lowest effective dose if that
-              isn't enough. Paracetamol and short-course opioids are reserved for specific
-              situations, not routine daily use.
+              There is no single "best" painkiller. It depends on which joints are affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory (NSAID) gel for the knee and considering one for other joints, including the hand. If a topical medicine does not help or is unsuitable, a clinician may consider an oral NSAID after checking your risks. Paracetamol and weak opioids are not routine treatments for osteoarthritis.
             </p>
           </AnswerBox>
           <TableOfContents html={html} />
