@@ -55,8 +55,9 @@ describe('edge worker routing (enforce mode)', () => {
     expect(product.status).toBe(301);
     expect(product.headers.get('location')).toBe('/supplements');
     const exercise = await worker.fetch(request('/exercises/elbow/for/osteoarthritis'));
-    expect(exercise.status).toBe(301);
-    expect(exercise.headers.get('location')).toBe('/exercises');
+    // Invalid joint (not in the 6 real joints) with no redirect rule left:
+    // a true 404 now that valid exercise×condition pages serve directly.
+    expect(exercise.status).toBe(404);
     // Locale roots are explicit 301s to the English homepage in _redirects.
     const locale = await worker.fetch(request('/es'));
     expect(locale.status).toBe(301);

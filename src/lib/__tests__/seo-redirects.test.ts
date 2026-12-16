@@ -77,10 +77,8 @@ describe("resolveSeoRedirect", () => {
     ).toBe("/arthritis-support/manchester");
   });
 
-  it("301s UK city×service templates onto the city hub", () => {
-    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBe(
-      "/arthritis-support/coventry",
-    );
+  it("serves UK city×service pages directly, no 301 (indexable since 16 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBeNull();
   });
 
   it("301s legacy short exercise slugs onto the -arthritis canonical", () => {
@@ -156,13 +154,9 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/claims-policy")).toBe("/about/editorial-claims-policy");
   });
 
-  it("301s exercise×condition templates to a real joint/condition page", () => {
-    expect(resolveSeoRedirect("/exercises/knee/for/osteoarthritis")).toBe(
-      "/guides/knee-exercises-for-osteoarthritis",
-    );
-    expect(resolveSeoRedirect("/exercises/neck/for/rheumatoid-arthritis")).toBe(
-      "/exercises/neck-arthritis-exercises",
-    );
+  it("serves exercise×condition pages directly, no 301 (indexable since 16 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/exercises/knee/for/osteoarthritis")).toBeNull();
+    expect(resolveSeoRedirect("/exercises/neck/for/rheumatoid-arthritis")).toBeNull();
   });
 
   it("301s the thin Sheffield RA doorway onto the RA hub, not a city template", () => {
