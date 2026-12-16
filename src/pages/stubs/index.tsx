@@ -122,38 +122,10 @@ export const EventsStub = () => (
     relatedLinks={[
       { label: "Connect groups", href: "/community/connect-groups" },
       { label: "Patient stories", href: "/stories" },
-      { label: "Podcasts", href: "/podcasts" },
       { label: "Community hub", href: "/community" },
     ]}
   />
 );
-
-const PODCAST_FAQS: StubPageFAQ[] = [
-  { q: "When does the podcast launch?", a: "Our first season is in production now, with episodes scheduled to start releasing soon. Subscribe to our updates to be notified when episode one drops." },
-  { q: "What will the podcast cover?", a: "Episode topics include living with newly-diagnosed arthritis, pain management approaches that work, navigating medication choices, work and family with chronic illness, and conversations with leading UK rheumatologists and researchers." },
-  { q: "Who are the hosts?", a: "Episodes are hosted by Maxwell, a HCPC-registered physiotherapist (PH128483), alongside rotating guest experts and people sharing their own arthritis experiences." },
-  { q: "Where will it be available?", a: "Spotify, Apple Podcasts, Google Podcasts, and as a direct stream from this page. Full transcripts will be published alongside every episode for accessibility." },
-  { q: "Can I suggest a topic?", a: "Yes — we'd love to hear what you want covered. Email suggestions through our contact form and we'll add them to the editorial calendar." },
-  { q: "Will there be a video version?", a: "Yes, video episodes will be published on our YouTube channel with closed captions for those who prefer to watch rather than listen." },
-];
-
-export const PodcastsStub = () => (
-  <StubPage
-    slug="podcasts"
-    title="The Living With Arthritis Podcast"
-    description="A new UK podcast on living well with arthritis — practical advice, expert interviews and real-life stories, hosted by a HCPC-registered physiotherapist."
-    answer="Our podcast launches soon, with episodes on managing newly-diagnosed arthritis, medication choices, pain relief, work, family life, and interviews with leading UK rheumatologists. Subscribe to be notified when episode one releases."
-    breadcrumbs={[home, communityCrumb, { label: "Podcasts", href: "/podcasts" }]}
-    faqs={PODCAST_FAQS}
-    relatedLinks={[
-      { label: "Events & webinars", href: "/events" },
-      { label: "Patient stories", href: "/stories" },
-      { label: "Expert articles", href: "/expert-articles" },
-      { label: "Connect groups", href: "/community/connect-groups" },
-    ]}
-  />
-);
-
 
 // â”€â”€â”€â”€â”€ Get Involved â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 

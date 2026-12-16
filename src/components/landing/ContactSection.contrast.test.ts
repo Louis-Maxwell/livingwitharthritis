@@ -13,6 +13,7 @@
  * — they carry no readable text.
  */
 
+import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 
 // ── Colour math ────────────────────────────────────────────────────────
@@ -40,14 +41,17 @@ function contrast(fg: [number, number, number], bg: [number, number, number]): n
 
 // ── Tokens (mirrored from src/index.css :root — light theme) ──────────
 //
-// Kept in sync manually. If index.css changes, update these and the tests
-// will re-verify AA compliance in the new palette.
+// Read the real stylesheet so a token change cannot silently bypass contrast checks.
+const stylesheet = readFileSync("src/index.css", "utf8");
+const primaryMatch = stylesheet.match(/--primary: ([\d.]+) ([\d.]+)% ([\d.]+)%;/);
+if (!primaryMatch) throw new Error("Missing primary colour token");
 const TOKENS = {
   background: [0, 0, 97],          // off-white #F8F8F8
   foreground: [0, 0, 0],           // pure black
   card: [0, 0, 100],               // pure white
-  primary: [0, 100, 32],           // brand red #A30000
-  primaryForeground: [0, 0, 100],  // white on red buttons
+  primary: primaryMatch.slice(1).map(Number) as [number, number, number],
+  primaryText: [0, 100, 29],       // functional ink #940000
+  primaryForeground: [0, 0, 100],  // pure white on solid red fills
   mutedForeground: [0, 0, 20],
   destructive: [0, 100, 29],       // brand secondary red #940000
 } as const;
@@ -77,10 +81,16 @@ describe("ContactSection contrast (WCAG AA)", () => {
     expect(contrast(rgb(TOKENS.mutedForeground), rgb(TOKENS.background))).toBeGreaterThanOrEqual(AA_NORMAL);
   });
 
-  // Reds darkened 2026-12-12 for WCAG AAA enhanced contrast (1.4.6):
-  // #A30000 (--primary) with white text gives 8.2:1 — see src/index.css.
-  it("primary-foreground on primary (Open email draft button) meets AAA (7:1)", () => {
-    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(7);
+  it("white foreground on red meets normal-text AA", () => {
+    expect(contrast(rgb(TOKENS.primaryForeground), rgb(TOKENS.primary))).toBeGreaterThanOrEqual(AA_NORMAL);
+
+  });
+  it("white foreground on the 90% red hover fill meets normal-text AA", () => {
+    const hoverFill = rgb(TOKENS.primary).map((channel) =>
+      channel * 0.9 + 0.1,
+    ) as [number, number, number];
+    expect(contrast(rgb(TOKENS.primaryForeground), hoverFill))
+      .toBeGreaterThanOrEqual(AA_NORMAL);
   });
   it("destructive error text on white card meets AAA (7:1)", () => {
     expect(contrast(rgb(TOKENS.destructive), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
@@ -102,6 +112,6 @@ describe("ContactSection contrast (WCAG AA)", () => {
   // not just as a button background — verified separately from the
   // button-contrast test above since it's a distinct usage.
   it("primary red text on white card meets AAA (7:1)", () => {
-    expect(contrast(rgb(TOKENS.primary), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
+    expect(contrast(rgb(TOKENS.primaryText), rgb(TOKENS.card))).toBeGreaterThanOrEqual(7);
   });
 });

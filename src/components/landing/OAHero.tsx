@@ -33,7 +33,7 @@ const OAHero = memo(() => (
       <div className="grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] gap-6 lg:gap-12 items-center w-full">
         <div className="min-w-0">
           <h1 id="oa-hero" className="text-balance break-words leading-[1.12]">
-            <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em] opacity-95">
+            <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">
               Living With Arthritis - evidence-based health guides
             </span>
             <span className="mt-2 sm:mt-3 block text-[clamp(1.6rem,4.2vw,3rem)] font-bold">
@@ -53,7 +53,7 @@ const OAHero = memo(() => (
               onClick={() =>
                 trackStartHereCard("Hero: I'm in pain — help now", "/guides/arthritis-pain-relief")
               }
-              className="btn-map group w-full sm:w-auto justify-center min-h-12 hero-help-primary focus-visible:outline-white"
+              className="btn-map group w-full sm:w-auto justify-center min-h-12 hero-help-primary"
             >
               <HeartPulse className="w-4 h-4 mr-2" aria-hidden="true" />
               I&apos;m in pain — help now
@@ -65,7 +65,7 @@ const OAHero = memo(() => (
             <a
               href={HELP_LINK}
               onClick={() => trackStartHereCard("Hero: find help for my situation", HELP_LINK)}
-              className="btn-map w-full sm:w-auto justify-center min-h-12 hero-help-secondary focus-visible:outline-white"
+              className="btn-map w-full sm:w-auto justify-center min-h-12 hero-help-secondary"
             >
               Find help for my situation
               <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
