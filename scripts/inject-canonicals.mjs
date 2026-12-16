@@ -273,6 +273,14 @@ const UK_SERVICE_LABELS = Object.fromEntries(
   [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
 );
 
+const EX_COND_SRC = readFileSync(resolve("src/data/exerciseConditionRecommendations.ts"), "utf8");
+const EX_COND_JOINT_LABELS = Object.fromEntries(
+  [...(EX_COND_SRC.match(/export const jointLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/(\w+):\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+const EX_COND_CONDITIONS = Object.fromEntries(
+  [...EX_COND_SRC.matchAll(/^\s{4}slug:\s*"([^"]+)",\s*\n\s*name:\s*"([^"]+)"/gm)].map((m) => [m[1], m[2]]),
+);
+
 const NOT_FOUND_HEAD = {
   title: "Page Not Found (404) | Living With Arthritis",
   description:
@@ -376,6 +384,24 @@ function baseHeadDataFor(route, override) {
       answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
       breadcrumb: `${ukServiceLabel} in ${ukCity.name}`,
       breadcrumbParent: { name: ukCity.name, item: `/arthritis-support/${ukCity.slug}` },
+      noindex: false,
+    };
+  }
+  // /exercises/:joint/for/:condition pages are real indexable content
+  // (16 Dec 2026); heads mirror ExerciseConditionPage. Unknown combos keep
+  // the not-found head.
+  const exCondMatch = /^\/exercises\/([^/]+)\/for\/([^/]+)$/.exec(route);
+  if (exCondMatch) {
+    const exJoint = EX_COND_JOINT_LABELS[exCondMatch[1]];
+    const exCond = EX_COND_CONDITIONS[exCondMatch[2]];
+    if (!exJoint || !exCond) return NOT_FOUND_HEAD;
+    return {
+      title: `${exJoint} Exercises for ${exCond}`,
+      description: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}. Step-by-step instructions, benefits and modifications.`,
+      question: `What ${exJoint.toLowerCase()} exercises help ${exCond.toLowerCase()}?`,
+      answer: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}, with benefits and modifications.`,
+      breadcrumb: `${exJoint} for ${exCond}`,
+      breadcrumbParent: { name: "Exercises", item: "/exercises" },
       noindex: false,
     };
   }
@@ -1302,4 +1328,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-}
+            }
