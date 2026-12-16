@@ -8448,6 +8448,11 @@
       "statusCode": 301
     },
     {
+      "source": "/what-is-attendance-allowance",
+      "destination": "/blog/what-is-attendance-allowance",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
