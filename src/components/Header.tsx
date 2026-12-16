@@ -344,27 +344,15 @@ const HeaderContent = () => {
           }`}
         >
           <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
-            {/* Logo — stick figure mark + wordmark. The tagline sits OUTSIDE the
-                button on purpose: visible text on a control must be part of its
-                accessible name (WCAG 2.5.3 Label in Name), so the button carries
-                only the logo and names itself from its own content. */}
-            <div data-wg-notranslate="true" className="flex flex-col items-start leading-none shrink-0 select-none">
+            <div data-wg-notranslate="true" className="flex items-center leading-none shrink-0 select-none">
               <Link
                 to="/"
                 className="group inline-flex min-h-8 items-center select-none transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
               >
                 <span className="sr-only">Go to homepage: </span>
-                <SiteLogo
-                  variant="full"
-                  markClassName="h-7 sm:h-8 md:h-10"
-                  textClassName="text-[15px] sm:text-xl md:text-2xl"
-                />
+                <SiteLogo context="header" />
               </Link>
-              <span aria-hidden="true" className="mt-1 ms-9 sm:ms-11 md:ms-[3.25rem] text-[8px] sm:text-[9px] md:text-[10px] font-bold tracking-[0.18em] uppercase text-primary">
-                Motion is Lotion
-              </span>
             </div>
-
 
             {/* Desktop: search + theme on right of logo */}
             <div className="hidden xl:flex items-center gap-2 flex-1 justify-end">
@@ -619,7 +607,7 @@ const HeaderContent = () => {
           <div className="fixed inset-y-0 end-0 w-[min(88%,24rem)] max-w-sm bg-background z-[90] xl:hidden shadow-2xl flex flex-col border-s border-border/30 animate-in slide-in-from-right rtl:slide-in-from-left duration-300 pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]" id="mobile-primary-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" data-mobile-nav-panel>
             <div className="flex items-center justify-between gap-2 px-4 py-4 sm:p-6 border-b border-border/20">
               <div className="flex min-w-0 items-center gap-2.5">
-                <SiteLogo variant="mark" markClassName="h-8 w-auto" />
+                <SiteLogo context="drawer" />
                 <span className="text-lg font-extrabold text-primary max-[359px]:sr-only">Menu</span>
               </div>
               <div className="flex items-center gap-1.5">
