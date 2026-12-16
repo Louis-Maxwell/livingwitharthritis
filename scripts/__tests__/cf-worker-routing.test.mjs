@@ -21,9 +21,17 @@ describe('edge worker routing (report mode)', () => {
     const locale = await worker.fetch(request('/es/this-page-is-not-real'));
     expect(locale.headers.get('x-lwa-edge')).toBe('would-404');
     const localeStub = await worker.fetch(request('/es'));
-    expect(localeStub.headers.get('x-lwa-edge')).toBeNull();
+    expect(localeStub.headers.get('x-lwa-edge')).toBe('would-301 /');
     const home = await worker.fetch(request('/'));
     expect(home.headers.get('x-lwa-edge')).toBeNull();
+  });
+
+  it('passes the six new indexable routes through without redirect or 404', async () => {
+    for (const path of ['/arthritis-support/bristol', '/arthritis-support/liverpool', '/uk/bristol/physiotherapy', '/uk/london/waiting-list-help', '/exercises/knee/for/osteoarthritis', '/exercises/ankle/for/fibromyalgia']) {
+      const res = await worker.fetch(request(path));
+      expect(res.status, path).toBe(200);
+      expect(res.headers.get('x-lwa-edge'), path).toBeNull();
+    }
   });
 
   it('would redirect /index.html and a known mixed-case path', async () => {

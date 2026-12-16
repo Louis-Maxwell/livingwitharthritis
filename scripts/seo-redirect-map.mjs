@@ -62,13 +62,6 @@ const CONDITION_SLUGS = [
   ...read("src/data/arthritisConditions.ts").matchAll(/^\s*slug:\s*"([a-z0-9-]+)"/gm),
 ].map((m) => m[1]);
 
-const UK_CITY_SERVICES = [
-  "rheumatology",
-  "waiting-list-help",
-  "physiotherapy",
-  "support-groups",
-];
-
 const EXERCISE_TYPES = new Set(
   parseQuotedList(
     seoSrc.match(/const EXERCISE_TYPES = new Set\(\[([\s\S]*?)\]\)/)?.[1] ?? "",
@@ -169,14 +162,12 @@ export function exactRedirects() {
     add(`/arthritis-support/${alias}`, `/arthritis-support/${city}`);
   }
 
-  // Finite city×condition and /uk/:city/:service stubs so Lovable SPA
+  // Finite city×condition stubs so Lovable SPA
   // fallback cannot serve homepage OG on those GSC doorways.
+  // /uk/:city/:service pages are real indexable content (16 Dec 2026).
   for (const city of CITY_SLUGS) {
     for (const condition of CONDITION_SLUGS) {
       add(`/arthritis-support/${city}/${condition}`, `/arthritis-support/${city}`);
-    }
-    for (const service of UK_CITY_SERVICES) {
-      add(`/uk/${city}/${service}`, `/arthritis-support/${city}`);
     }
   }
 
@@ -194,11 +185,8 @@ export function exactRedirects() {
     }
   }
 
-  // Finite exercise-matrix stubs (/exercises/:joint and
-  // /exercises/:joint/for/:condition). Client-side SeoRedirectGate already
-  // redirects these, but without a static stub the Lovable SPA fallback
-  // serves an indexable clone to crawlers (Bing duplicate descriptions,
-  // 14 Dec 2026). Destinations mirror JOINT_EXERCISE_HUB in seoRedirects.ts.
+  // Finite bare-joint stubs (/exercises/:joint). Destinations mirror
+  // JOINT_EXERCISE_HUB in seoRedirects.ts.
   const JOINT_EXERCISE_HUB = {
     neck: "/exercises/neck-arthritis-exercises",
     ankle: "/exercises/ankle-arthritis-exercises",
@@ -208,28 +196,10 @@ export function exactRedirects() {
     hand: "/conditions/hand-arthritis",
     back: "/exercises",
   };
-  const EXERCISE_MATRIX_CONDITIONS = [
-    "osteoarthritis",
-    "rheumatoid-arthritis",
-    "psoriatic-arthritis",
-    "ankylosing-spondylitis",
-    "axial-spondyloarthritis",
-    "fibromyalgia",
-    "gout",
-    "juvenile-arthritis",
-    "polymyalgia-rheumatica",
-    "hand-arthritis",
-    "hip-arthritis",
-    "knee-arthritis",
-    "shoulder-arthritis",
-    "elbow-arthritis",
-    "foot-and-ankle-arthritis",
-  ];
+  // /exercises/:joint/for/:condition pages are real indexable content
+  // (16 Dec 2026); only the bare joint stubs stay redirected.
   for (const [joint, hub] of Object.entries(JOINT_EXERCISE_HUB)) {
     add(`/exercises/${joint}`, hub);
-    for (const condition of EXERCISE_MATRIX_CONDITIONS) {
-      add(`/exercises/${joint}/for/${condition}`, hub);
-    }
   }
 
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.
@@ -342,8 +312,6 @@ export function hostRedirectRules() {
     { source: "/de/404", destination: "/", permanent: true },
     { source: "/pt/404", destination: "/", permanent: true },
     { source: "/arthritis-support/:city/:condition", destination: "/arthritis-support/:city", permanent: true },
-    { source: "/uk/:city/:service", destination: "/arthritis-support/:city", permanent: true },
-    { source: "/exercises/:joint/for/:condition", destination: "/exercises", permanent: true },
   ];
   const seen = new Set(exact.map((r) => r.source));
   return [...exact, ...patterns.filter((r) => !seen.has(r.source))];

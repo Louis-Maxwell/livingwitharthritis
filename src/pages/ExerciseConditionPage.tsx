@@ -52,7 +52,7 @@ function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
 
 /**
  * Programmatic SEO page: /exercises/:joint/for/:condition
- * Generates 6 joints × 13 conditions = 78 unique pages.
+ * Generates 6 joints × 16 conditions = 96 unique pages. Served index,follow since 16 Dec 2026 (Maxwell: index all real pages).
  */
 const ExerciseConditionPage = () => {
   const { joint, condition } = useParams<{ joint: string; condition: string }>();
@@ -135,7 +135,6 @@ const ExerciseConditionPage = () => {
         title={title}
         description={description}
         path={path}
-        noindex
         keywords={`${jointName.toLowerCase()} exercises, ${cond.name.toLowerCase()}, arthritis exercises, physiotherapy, safe movement`}
       />
       <Header />

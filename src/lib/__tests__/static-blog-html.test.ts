@@ -299,16 +299,35 @@ describe("static blog HTML for Soft 404s", () => {
     );
   });
 
-  it("unknown city /uk paths ship Page not found + noindex (never homepage OG)", () => {
+  it("unknown city or service /uk paths ship Page not found + noindex (never homepage OG)", () => {
     for (const route of [
       "/arthritis-support/not-a-real-city-xyz",
-      "/uk/london/waiting-list-help",
+      "/uk/not-a-real-city-xyz/physiotherapy",
+      "/uk/london/not-a-real-service-xyz",
     ]) {
       const html = rewriteHead(TEMPLATE, route);
       expect(html, route).toContain("Page Not Found (404) | Living With Arthritis");
       expect(html, route).toContain('content="noindex, follow"');
       expect(html, route).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     }
+  });
+
+  it("valid /exercises/:joint/for/:condition pages ship unique indexable heads (16 Dec 2026)", () => {
+    const a = rewriteHead(TEMPLATE, "/exercises/knee/for/osteoarthritis");
+    expect(a).toContain("Knee Exercises for Osteoarthritis");
+    expect(a).not.toContain("noindex");
+    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/osteoarthritis");
+    expect(b).toContain("Hip Exercises for Osteoarthritis");
+    expect(b).not.toContain(a.match(/<meta name="description" content="[^"]*"/)?.[0] ?? "impossible");
+    const bad = rewriteHead(TEMPLATE, "/exercises/elbow/for/osteoarthritis");
+    expect(bad).toContain("Page Not Found (404) | Living With Arthritis");
+  });
+
+  it("valid /uk/:city/:service pages ship unique indexable heads (16 Dec 2026)", () => {
+    const html = rewriteHead(TEMPLATE, "/uk/london/waiting-list-help");
+    expect(html).toContain("Waiting-List Help for Arthritis in London");
+    expect(html).not.toContain("noindex");
+    expect(html).not.toContain("Page Not Found");
   });
 
   it("known city hubs ship unique indexable heads (never homepage OG)", async () => {

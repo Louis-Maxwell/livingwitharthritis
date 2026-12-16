@@ -337,14 +337,6 @@ function resolveOnce(path: string): string | null {
     return cityHubOrIndex(cityHub[1]);
   }
 
-  const ukService = path.match(/^\/uk\/([^/]+)\/([^/]+)$/);
-  if (ukService) return cityHubOrIndex(ukService[1]);
-
-  const exerciseCondition = path.match(/^\/exercises\/([^/]+)\/for\/([^/]+)$/);
-  if (exerciseCondition) {
-    return JOINT_EXERCISE_HUB[exerciseCondition[1]] ?? "/exercises";
-  }
-
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);
   if (exerciseSlug) {
     const slug = exerciseSlug[1];

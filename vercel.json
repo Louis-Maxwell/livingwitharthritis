@@ -8398,81 +8398,6 @@
       "statusCode": 301
     },
     {
-      "source": "/exercises/knee/for/osteoarthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/rheumatoid-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/psoriatic-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/ankylosing-spondylitis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/axial-spondyloarthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/fibromyalgia",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/gout",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/juvenile-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/polymyalgia-rheumatica",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/hand-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/hip-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/knee-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/shoulder-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/elbow-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/foot-and-ankle-arthritis",
-      "destination": "/guides/knee-exercises-for-osteoarthritis",
-      "statusCode": 301
-    },
-    {
       "source": "/exercises/hip",
       "destination": "/conditions/hip-arthritis",
       "statusCode": 301
@@ -8520,46 +8445,6 @@
     {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
-      "statusCode": 301
-    },
-    {
-      "source": "/uk/:city/:service",
-      "destination": "/arthritis-support/:city",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/knee/for/:condition",
-      "destination": "/conditions/knee-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/hip/for/:condition",
-      "destination": "/conditions/hip-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/shoulder/for/:condition",
-      "destination": "/conditions/shoulder-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/hand/for/:condition",
-      "destination": "/conditions/hand-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/neck/for/:condition",
-      "destination": "/exercises/neck-arthritis-exercises",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/ankle/for/:condition",
-      "destination": "/exercises/ankle-arthritis-exercises",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises/:joint/for/:condition",
-      "destination": "/exercises",
       "statusCode": 301
     },
     {
