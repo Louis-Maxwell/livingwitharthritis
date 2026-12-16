@@ -3632,23 +3632,23 @@
   },
   "/guides/topical-nsaid-vs-oral-nsaid-arthritis": {
     "title": "Topical NSAID Gel vs Oral NSAID: Which Is Safer?",
-    "description": "For knee and hand osteoarthritis, NICE now recommends topical NSAID gels as first-line — they work almost as well as oral NSAIDs for pain but with a…",
+    "description": "For knee osteoarthritis, NICE recommends offering an NSAID gel. For other joints, it is an option to consider. See how gels and tablets differ.",
     "breadcrumb": "Topical NSAID Gel vs Oral NSAID: Which Is Safer?",
     "question": "Is topical ibuprofen gel as good as oral ibuprofen for arthritis?",
-    "answer": "For knee and hand osteoarthritis, NICE now recommends topical NSAID gels as first-line — they work almost as well as oral NSAIDs for pain but with a fraction of the stomach, kidney and cardiovascular risk. Oral NSAIDs remain useful for deep joints (hip, spine) or widespread inflammation but should be used at the lowest effective dose for the shortest possible time.",
+    "answer": "There is no single answer for every joint or person. If medicine is needed for osteoarthritis, NICE recommends offering a topical NSAID for the knee and considering one for other joints, including the hand. Diclofenac gel can cause fewer side effects than tablets, but it can still cause side effects. If a topical medicine does not help or is unsuitable, a clinician may consider an oral NSAID after checking your risks.",
     "updatedAt": "2026-07-04",
     "faqs": [
       {
         "q": "When would you pick Topical NSAID gel?",
-        "a": "Hand or knee OA; localised joint pain; older adults; anyone on multiple medications."
+        "a": "A topical NSAID is an option for knee osteoarthritis and may be considered for other joints, including the hand. Ask a pharmacist or prescriber if you have other health conditions or take other medicines."
       },
       {
         "q": "When would you pick Oral NSAID (tablets)?",
-        "a": "Hip/spine OA; inflammatory arthritis flares; short bursts under GP supervision."
+        "a": "For osteoarthritis, a clinician may consider tablets if topical medicines do not help or are unsuitable. They check your risks and other medicines first."
       },
       {
         "q": "What should I be careful about?",
-        "a": "Topical NSAIDs still carry a small systemic absorption risk — avoid on broken skin and follow the pack instructions."
+        "a": "Gels can still cause side effects. Do not apply them to broken skin. Follow the product leaflet. Ask a pharmacist or prescriber if you are unsure whether the gel is suitable for you."
       }
     ],
     "sources": [
