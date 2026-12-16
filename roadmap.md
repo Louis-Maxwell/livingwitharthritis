@@ -11,4 +11,6 @@
 - [x] Repair six infrastructure guard failures: 2,039 tests across 348 files passed; dependency-security checks passed (two existing optional comparisons skipped); all 24 readability regressions passed
 
 - [x] Click-through pass (15 Dec): five untouched low-click article listings reworded from their reviewed answers (PIP for fibromyalgia, gout diet, glucosamine vs collagen, vitamin D, night pain); listings the owner rewrote 5-14 Dec left to gather data
+- [x] Click-through pass (16 Dec): Search Console re-read; the five lowest-click pages were all reworded by the owner 5-14 Dec, so left alone; three untouched listings reworded (swimming, magnesium, Motability)
+- [ ] Owner decision: 117 article search listings still say "NHS" (several written 5 Dec), against the standing no-"NHS" rule
 - [ ] Re-measure click-through for all reworded listings after 28 days of data (from about 12 Jan 2027) before any further rewrites
