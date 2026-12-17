@@ -6,6 +6,8 @@ import { afterPageLoad } from "@/lib/afterPageLoad";
 const SITE = "https://livingwitharthritis.org.uk";
 
 type Resolver = (pathname: string) => string | null;
+type Stripper = (search: string) => string;
+let stripper: Stripper | null = null;
 let resolverPromise: Promise<Resolver> | null = null;
 let resolver: Resolver | null = null;
 
@@ -17,6 +19,7 @@ let resolver: Resolver | null = null;
 function loadResolver(): Promise<Resolver> {
   resolverPromise ??= import("@/lib/seoRedirects").then((m) => {
     resolver = m.resolveSeoRedirect;
+      stripper = m.stripLegacyQueryParams;
     return resolver;
   });
   return resolverPromise;
@@ -63,12 +66,22 @@ export default function SeoRedirectGate({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   useEffect(() => {
-    if (!dest) return;
-    const next = `${dest}${search}${hash}`;
+    if (!dest) {
+      // Legacy WP query variants (?s=, ?output=1, ?orderby=...) of a clean
+      // page: replace with the clean URL so the variant drops out.
+      if (stripper) {
+        const clean = stripper(search);
+        if (clean !== search) {
+          window.location.replace(`${pathname}${clean}${hash}`);
+        }
+      }
+      return;
+    }
+    const next = `${dest}${stripper ? stripper(search) : search}${hash}`;
     if (`${window.location.pathname}${window.location.search}${window.location.hash}` !== next) {
       window.location.replace(next);
     }
-  }, [dest, search, hash]);
+  }, [dest, pathname, search, hash]);
 
   if (!dest) return <>{children}</>;
 
