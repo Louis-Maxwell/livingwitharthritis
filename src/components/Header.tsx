@@ -343,8 +343,8 @@ const HeaderContent = () => {
               : "bg-background border-b border-border/15"
           }`}
         >
-          <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
-            <div data-wg-notranslate="true" className="flex items-center leading-none shrink-0 select-none">
+          <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 sm:gap-4">
+            <div data-wg-notranslate="true" className="col-start-2 row-start-1 inline-flex items-center justify-self-center leading-none select-none">
               <Link
                 to="/"
                 className="group inline-flex min-h-8 items-center select-none transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
@@ -355,13 +355,13 @@ const HeaderContent = () => {
             </div>
 
             {/* Desktop: search + theme on right of logo */}
-            <div className="hidden xl:flex items-center gap-2 flex-1 justify-end">
+            <div className="hidden xl:flex col-start-3 row-start-1 min-w-0 items-center gap-2 justify-end">
               <Suspense fallback={null}><SiteSearch /></Suspense>
               <ThemeToggle />
             </div>
 
             {/* Mobile: search icon + hamburger */}
-            <div className="flex items-center gap-1.5 xl:hidden min-w-0">
+            <div className="col-start-3 row-start-1 flex min-w-0 items-center justify-self-end gap-1.5 xl:hidden">
               {/* Theme moves into the drawer on narrow phones so the
                   header row never overflows the viewport. */}
               <span className="hidden sm:flex items-center gap-1.5">
