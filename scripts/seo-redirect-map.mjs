@@ -284,7 +284,7 @@ export function buildRedirectHtml(from, to, social = null) {
     <meta name="description" content="${escapeHtml(description)}" />${socialTags}
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="${abs}" />
-    <script>location.replace(${jsDest}+location.search+location.hash);</script>
+    <script>var q=new URLSearchParams(location.search);['s','post_type','output','orderby','add-to-cart','product_cat','p','page_id','attachment_id','replytocom','_r'].forEach(function(k){q.delete(k)});var qs=q.toString();location.replace(${jsDest}+(qs?'?'+qs:'')+location.hash);</script>
   </head>
   <body>
     <main>
@@ -312,6 +312,10 @@ export function hostRedirectRules() {
     { source: "/de/404", destination: "/", permanent: true },
     { source: "/pt/404", destination: "/", permanent: true },
     { source: "/arthritis-support/:city/:condition", destination: "/arthritis-support/:city", permanent: true },
+    { source: "/product/:slug", destination: "/supplements", permanent: true },
+    { source: "/product-category/:path*", destination: "/supplements", permanent: true },
+    { source: "/my-account/:path*", destination: "/community", permanent: true },
+    { source: "/author/:slug", destination: "/authors/maxwell", permanent: true },
   ];
   const seen = new Set(exact.map((r) => r.source));
   return [...exact, ...patterns.filter((r) => !seen.has(r.source))];

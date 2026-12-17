@@ -107,6 +107,18 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // Paused placeholder pages removed 2026-09 (shop never launched, buddy
   // matching and podcast not running). 301 to the closest live page.
   "/shop": "/supplements",
+  // Legacy WordPress/WooCommerce URLs (GSC Page indexing, 14 Dec 2026 data:
+  // soft-404 + blocked-by-robots groups). No shop/account/checkout route
+  // exists on this site, so these 301 to the closest live equivalent and
+  // stay crawlable (not robots-blocked) so Google can recrawl and drop them.
+  "/cart": "/supplements",
+  "/checkout": "/donate",
+  "/my-account": "/community",
+  "/product-category": "/supplements",
+  "/author/admin": "/authors/maxwell",
+  // Duplicate without canonical (GSC: Google chose a different canonical):
+  // calcific tendinitis rendered the calcific periarthritis page verbatim.
+  "/conditions/calcific-tendinitis": "/conditions/calcific-periarthritis",
   "/buddy": "/community/connect-groups",
   "/buddy/match": "/community/connect-groups",
   "/podcasts": "/community",
@@ -297,6 +309,11 @@ function resolveOnce(path: string): string | null {
 
   // Shop never launched; old product links land on the supplements hub.
   if (/^\/product\/[^/]+$/.test(path)) return "/supplements";
+  if (/^\/product-category(\/|$)/.test(path)) return "/supplements";
+  if (/^\/my-account(\/|$)/.test(path)) return "/community";
+  if (/^\/author\/[^/]+$/.test(path)) return "/authors/maxwell";
+  if (/^\/(wp-content|wp-admin|wp-includes)(\/|$)/.test(path)) return "/";
+  if (path === "/wp-login.php" || path === "/xmlrpc.php") return "/";
 
   const lang = detectLangFromPath(path);
   if (lang !== "en") {
@@ -377,6 +394,24 @@ export function resolveSeoRedirect(pathname: string): string | null {
     current = next;
   }
   return dest;
+}
+
+/** WordPress/WooCommerce query params that only ever produced duplicate
+ * variants of a clean URL (GSC alternate-canonical ?output=1 group). */
+export const LEGACY_QUERY_PARAMS = [
+  "s", "post_type", "output", "orderby", "add-to-cart", "product_cat",
+  "p", "page_id", "attachment_id", "replytocom",
+] as const;
+
+export function stripLegacyQueryParams(search: string): string {
+  const params = new URLSearchParams(search);
+  let changed = false;
+  for (const key of LEGACY_QUERY_PARAMS) {
+    if (params.has(key)) { params.delete(key); changed = true; }
+  }
+  if (!changed) return search;
+  const rest = params.toString();
+  return rest ? `?${rest}` : "";
 }
 
 export function isIndexableCityHubPath(path: string): boolean {

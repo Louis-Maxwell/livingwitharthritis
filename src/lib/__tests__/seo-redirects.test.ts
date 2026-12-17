@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   isIndexableCityHubPath,
   resolveSeoRedirect,
+  stripLegacyQueryParams,
 } from "@/lib/seoRedirects";
 
 describe("resolveSeoRedirect", () => {
@@ -260,4 +261,28 @@ describe("isIndexableCityHubPath", () => {
     );
   });
 
+  it("301s legacy WordPress/WooCommerce paths (GSC soft-404/blocked groups)", () => {
+    expect(resolveSeoRedirect("/cart")).toBe("/supplements");
+    expect(resolveSeoRedirect("/checkout")).toBe("/donate");
+    expect(resolveSeoRedirect("/my-account")).toBe("/community");
+    expect(resolveSeoRedirect("/my-account/orders")).toBe("/community");
+    expect(resolveSeoRedirect("/product-category/supplements")).toBe("/supplements");
+    expect(resolveSeoRedirect("/author/admin")).toBe("/authors/maxwell");
+    expect(resolveSeoRedirect("/wp-content/uploads/2023/01/x.jpg")).toBe("/");
+  });
+
+  it("301s calcific tendinitis onto the canonical periarthritis page", () => {
+    expect(resolveSeoRedirect("/conditions/calcific-tendinitis")).toBe(
+      "/conditions/calcific-periarthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/calcific-periarthritis")).toBeNull();
+  });
+
+  it("strips legacy WP query params, keeps real ones", () => {
+    expect(stripLegacyQueryParams("?output=1")).toBe("");
+    expect(stripLegacyQueryParams("?s=arthritis&post_type=product")).toBe("");
+    expect(stripLegacyQueryParams("?orderby=price&utm_source=x")).toBe("?utm_source=x");
+    expect(stripLegacyQueryParams("?utm_source=x")).toBe("?utm_source=x");
+    expect(stripLegacyQueryParams("")).toBe("");
+  });
 });

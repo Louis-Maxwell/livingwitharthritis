@@ -8453,6 +8453,36 @@
       "statusCode": 301
     },
     {
+      "source": "/cart",
+      "destination": "/supplements",
+      "statusCode": 301
+    },
+    {
+      "source": "/checkout",
+      "destination": "/donate",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account",
+      "destination": "/community",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category",
+      "destination": "/supplements",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/admin",
+      "destination": "/authors/maxwell",
+      "statusCode": 301
+    },
+    {
+      "source": "/conditions/calcific-tendinitis",
+      "destination": "/conditions/calcific-periarthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
@@ -8465,6 +8495,21 @@
     {
       "source": "/articles/:path*",
       "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/:path*",
+      "destination": "/supplements",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/:path*",
+      "destination": "/community",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/authors/maxwell",
       "statusCode": 301
     }
   ]
