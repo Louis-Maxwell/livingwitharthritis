@@ -5,18 +5,22 @@ interface SiteLogoProps {
   context: 'header' | 'footer' | 'drawer';
 }
 
+const headerBadge = '/brand/lwa-motion-is-lotion-header';
 const badge = '/brand/lwa-motion-is-lotion-badge-2026-12';
 const sizes = {
-  header: '(min-width: 768px) 160px, 144px',
+  header: '(min-width: 1280px) 200px, (min-width: 375px) 176px, 152px',
   footer: '184px',
   drawer: '104px',
 };
 
 export default function SiteLogo({ className, context }: SiteLogoProps) {
+  const isHeader = context === 'header';
   return (
     <img
-      src={`${badge}-256.webp`}
-      srcSet={`${badge}-256.webp 256w, ${badge}-512.webp 512w`}
+      src={isHeader ? `${headerBadge}-200.webp` : `${badge}-256.webp`}
+      srcSet={isHeader
+        ? `${headerBadge}-200.webp 200w, ${headerBadge}-400.webp 400w, ${headerBadge}-600.webp 600w`
+        : `${badge}-256.webp 256w, ${badge}-512.webp 512w`}
       sizes={sizes[context]}
       width={256}
       height={115}
@@ -24,7 +28,7 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
       loading={context === 'footer' ? 'lazy' : 'eager'}
       decoding="async"
       className={cn('block h-auto max-w-full shrink-0 object-contain', {
-        header: 'w-36 md:w-40',
+        header: 'w-[152px] min-[375px]:w-44 xl:w-[200px]',
         footer: 'w-[184px]',
         drawer: 'w-[104px]',
       }[context], className)}
