@@ -17,3 +17,6 @@
 - [x] Homepage refresh (17 Dec): opening section fits one laptop screen, larger photo, safety note moved to a strip below the buttons, blog link in black, section fade-in; top menu untouched and guarded by a check
 - [ ] Owner decision: database speed warnings on access rules (60) and the organisation details missing from the homepage's first response - reported, not changed
 - [x] Homepage refresh (443156a5) is on `main` (17 Dec); the Lovable Cloud generated files went with it, so six guard checks need the team's decision
+- [x] Search tools pass (17 Dec): Bing connected; two PDFs wrongly listed as sitemaps removed from Bing and the main sitemap resubmitted; Google sitemaps show 0 errors; six cut-off article descriptions completed from their reviewed answers
+- [ ] Owner decision: 37 more article descriptions stop mid-sentence (list: published posts whose description is a cut of the reviewed answer ending in a false full stop); left for Louis unless he asks for them to be shortened
+- [ ] Owner action in Google Analytics: mark `purchase`, `generate_lead`, `email_signup`, `lead_magnet_conversion` and `resource_download` as key events (cannot be done from here)
