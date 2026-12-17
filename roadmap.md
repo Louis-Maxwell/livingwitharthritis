@@ -16,4 +16,4 @@
 - [ ] Re-measure click-through for all reworded listings after 28 days of data (from about 12 Jan 2027) before any further rewrites
 - [x] Homepage refresh (17 Dec): opening section fits one laptop screen, larger photo, safety note moved to a strip below the buttons, blog link in black, section fade-in; top menu untouched and guarded by a check
 - [ ] Owner decision: database speed warnings on access rules (60) and the organisation details missing from the homepage's first response - reported, not changed
-- [ ] Homepage refresh (443156a5) to GitHub `main`: checks and build pass; needs a pull request without the Lovable Cloud generated files, then review and merge by someone with write access
+- [x] Homepage refresh (443156a5) is on `main` (17 Dec); the Lovable Cloud generated files went with it, so six guard checks need the team's decision
