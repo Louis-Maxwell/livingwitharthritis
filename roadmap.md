@@ -14,3 +14,5 @@
 - [x] Click-through pass (16 Dec): Search Console re-read; the five lowest-click pages were all reworded by the owner 5-14 Dec, so left alone; three untouched listings reworded (swimming, magnesium, Motability)
 - [x] "NHS" wording: rule lifted 16 Dec; the 117 listings that mention it stay as written
 - [ ] Re-measure click-through for all reworded listings after 28 days of data (from about 12 Jan 2027) before any further rewrites
+- [x] Homepage refresh (17 Dec): opening section fits one laptop screen, larger photo, safety note moved to a strip below the buttons, blog link in black, section fade-in; top menu untouched and guarded by a check
+- [ ] Owner decision: database speed warnings on access rules (60) and the organisation details missing from the homepage's first response - reported, not changed
