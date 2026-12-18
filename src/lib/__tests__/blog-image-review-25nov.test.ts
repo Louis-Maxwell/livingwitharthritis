@@ -26,7 +26,16 @@ describe('25 November per-article image relevance review', () => {
     const assets: Record<string, {base64: string; sha256: string}> = {};
     for (let i = 1; i <= 5; i++) Object.assign(assets, JSON.parse(readFileSync(`scripts/data/editorial-image-audit-25nov-${i}.json`, 'utf8')));
     expect(Object.keys(assets)).toHaveLength(28);
-    for (const row of covers.filter(row => row.final_decision.startsWith('replace'))) {
+    // Wayne Batch 1 (Dec 2026): these four title cards were superseded by
+    // visually checked real photographs (cover-<slug>.webp), so the
+    // title-card pin below no longer applies to them.
+    const supersededByRealPhoto = new Set([
+      'hand-exercises-for-arthritis',
+      'joint-protection-easier-everyday-tasks',
+      'knee-exercises-for-arthritis',
+      'walking-with-arthritis',
+    ]);
+    for (const row of covers.filter(row => row.final_decision.startsWith('replace') && !supersededByRealPhoto.has(row.slug))) {
       const post = JSON.parse(readFileSync(`src/content/blog/posts/${row.slug}.json`, 'utf8'));
       expect(post.is_published).toBe(true);
       expect(post.cover).toBe(`lwa-title-${row.slug}.webp`);

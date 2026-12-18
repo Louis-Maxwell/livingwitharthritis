@@ -12,7 +12,7 @@ describe("BlogCard cover fallback", () => {
         <BlogCard post={{ slug: "no-such-guide-for-test", title: "A test guide", excerpt: "Short excerpt.", date: "2026-01-01", category: "Guides" }} />
       </MemoryRouter>,
     );
-    const img = container.querySelector("img") as HTMLImageElement;
+    const img = container.querySelector('img[alt="A test guide"]') as HTMLImageElement;
     expect(img).toBeTruthy();
     fireEvent.error(img);
     expect(img.getAttribute("src")).toBe(GUIDE_IMAGE_FALLBACK);
