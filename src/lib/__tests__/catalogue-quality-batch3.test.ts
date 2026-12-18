@@ -20,7 +20,9 @@ describe("medicine interaction editorial batch three", () => {
       expect(p.content).not.toMatch(/reviewed by a pharmacist|clinically approved|completely useless|stop the methotrexate from working entirely|rapid overdose|will know exactly/);
       expect(existsSync(`public/openverse/${p.cover}`)).toBe(true);
       const credits = JSON.parse(readFileSync("public/openverse/ATTRIBUTION.json", "utf8"));
-      expect(credits[p.cover]?.credit).toBe("Image: Living With Arthritis");
+      // All-589 real-photo programme: cover is a credited photograph, not a title card.
+      expect(credits[p.cover]?.credit).toBeTruthy();
+      expect(credits[p.cover]?.credit).not.toBe("Image: Living With Arthritis");
     });
   }
   it("overview gives product-specific checks without unsupported cancellation and spacing claims", () => {

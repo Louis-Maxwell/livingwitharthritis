@@ -21,7 +21,9 @@ describe("practical appointments editorial batch four", () => {
       expect(p.citations.length).toBeGreaterThanOrEqual(7);
       expect(existsSync(`public/openverse/${p.cover}`)).toBe(true);
       const credits = JSON.parse(readFileSync("public/openverse/ATTRIBUTION.json", "utf8"));
-      expect(credits[p.cover]?.credit).toBe("Image: Living With Arthritis");
+      // All-589 real-photo programme: cover is a credited photograph, not a title card.
+      expect(credits[p.cover]?.credit).toBeTruthy();
+      expect(credits[p.cover]?.credit).not.toBe("Image: Living With Arthritis");
       expect(p.content).toContain("999");
     });
   }

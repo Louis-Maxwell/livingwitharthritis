@@ -34,6 +34,6 @@ describe('steroid route comparison editorial boundaries', () => {
     expect(post.content).not.toContain('Supplements versus meals');
     expect(post.citations).toHaveLength(14);
     expect(post.key_takeaways).toHaveLength(3);
-    expect(post.cover).toBe('lwa-title-steroid-routes.webp');
+    expect(post.cover).toBe('cover-steroid-injections-vs-oral-steroids-when-each-makes-sense.webp');
   });
 });

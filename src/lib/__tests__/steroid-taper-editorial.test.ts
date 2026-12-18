@@ -34,7 +34,7 @@ describe('steroid taper editorial boundaries', () => {
     expect(post.content).not.toContain('nmol/L');
     expect(post.content).not.toContain('every other day for 2 weeks');
     expect(post.citations).toHaveLength(10);
-    expect(post.cover).toBe('lwa-title-steroid-taper.webp');
+    expect(post.cover).toBe('cover-expert-qa-are-steroid-tapers-always-necessary.webp');
     expect(post.key_takeaways).toHaveLength(3);
   });
 });

@@ -12,7 +12,7 @@ describe('Biologic taper editorial boundaries', () => {
     expect(post.reviewer_credentials).toBeNull();
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
-    expect(post.cover).toBe('lwa-title-biologic-taper.webp');
+    expect(post.cover).toBe('cover-tapering-biologics-what-the-latest-trials-show.webp');
   });
   it('keeps urgent infection routing ahead of taper information', () => {
     expect(post.content.indexOf('Call 999')).toBeLessThan(post.content.indexOf('Who this article is for'));
