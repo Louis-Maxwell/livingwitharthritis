@@ -1,3 +1,4 @@
+import PetShareLink from "@/components/pets/PetShareLink";
 import PetPhotoCredits from "@/components/pets/PetPhotoCredits";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { useState } from "react";
@@ -23,12 +24,11 @@ const HUB_FAQS = [
 /**
  * /pets — Pets & Arthritis Hub
  * Card grid of all pet arthritis articles with cover images and species filter.
- * Rename to PetsHub.tsx and register in App.tsx (see PETS-INTEGRATION-GUIDE.md).
  */
 export default function PetsHub() {
-  const species = ["All", ...Array.from(new Set(PET_ARTICLES.map((a) => a.species)))];
-  const [filter, setFilter] = useState("All");
-  const shown = filter === "All" ? PET_ARTICLES : PET_ARTICLES.filter((a) => a.species === filter);
+  const species = ["All guides", ...Array.from(new Set(PET_ARTICLES.map((a) => a.species)))];
+  const [filter, setFilter] = useState("All guides");
+  const shown = filter === "All guides" ? PET_ARTICLES : PET_ARTICLES.filter((a) => a.species === filter);
 
   return (
     <>
@@ -41,14 +41,18 @@ export default function PetsHub() {
       <main id="main-content" className="bg-white">
         <PageBreadcrumb segments={[{ label: "Pets" }]} />
         {/* Hero */}
-        <section className="bg-gradient-to-br from-primary to-secondary text-white px-6 py-16">
-          <div className="max-w-5xl mx-auto text-center">
-            <PawPrint className="w-12 h-12 mx-auto mb-4" aria-hidden="true" />
-            <h1 className="text-3xl md:text-5xl font-bold mb-4">Pets Get Arthritis Too</h1>
-            <p className="text-lg text-white max-w-2xl mx-auto">
+        <section className="border-y border-border bg-red-50 px-5 py-7 sm:px-6 md:py-10">
+          <div className="mx-auto max-w-5xl">
+            <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-red-200 bg-white text-red-800"><PawPrint className="h-5 w-5" aria-hidden="true" /></div>
+            <h1 className="mb-2 text-3xl font-bold text-foreground md:text-5xl">Pets Get Arthritis Too</h1>
+            <p className="max-w-2xl text-base leading-relaxed text-foreground md:text-lg">
               Around 80% of dogs over 8 and up to 90% of cats over 12 show arthritic changes.
               Practical, vet-aligned guides for dogs, cats, horses, llamas and alpacas.
             </p>
+            <div className="mt-5 flex flex-wrap items-start gap-2">
+              <a href="#pet-guides" className="inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Browse pet guides</a>
+              <PetShareLink path="/pets" title="Pets Get Arthritis Too" />
+            </div>
           </div>
         </section>
 
@@ -65,58 +69,57 @@ export default function PetsHub() {
         </div>
 
         {/* Species filter */}
-        <section className="max-w-5xl mx-auto px-6 pt-10">
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter by species">
+        <section id="pet-guides" aria-labelledby="pet-guides-heading" className="mx-auto max-w-5xl scroll-mt-44 px-5 pt-7 sm:px-6 lg:scroll-mt-56">
+          <h2 id="pet-guides-heading" className="mb-3 text-2xl font-bold">Pet arthritis guides</h2>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by species">
             {species.map((s) => (
               <button
                 key={s}
-                role="tab"
-                aria-selected={filter === s}
+                type="button"
+                aria-pressed={filter === s}
                 onClick={() => setFilter(s)}
-                className={`px-4 py-2 rounded-full text-sm font-semibold border transition ${
+                className={`min-h-11 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
                   filter === s
                     ? "bg-primary text-primary-foreground border-primary"
                     : "bg-white text-gray-700 border-gray-300 hover:border-primary"
                 }`}
               >
-                {s}
+                {s === "All pets" ? "General care" : s}
               </button>
             ))}
           </div>
-        </section>
-
-        {/* Article cards */}
-        <section className="max-w-5xl mx-auto px-6 py-10">
-          <div className="grid md:grid-cols-2 gap-8">
+          <p className="mt-3 text-sm text-muted-foreground" role="status">{shown.length} {shown.length === 1 ? "guide" : "guides"}</p>
+          <div className="grid gap-5 pb-8 pt-4 md:grid-cols-2 md:gap-6">
             {shown.map((a) => (
-              <Link
-                key={a.slug}
-                to={`/pets/${a.slug}`}
-                className="group rounded-xl overflow-hidden border shadow-sm hover:shadow-lg transition"
-              >
-                <img
-                  src={a.images[0].url}
-                  style={{ objectPosition: a.species === "Llamas & Alpacas" ? "center top" : "center" }}
-                  alt={a.images[0].alt}
-                  width={a.images[0].width}
-                  height={a.images[0].height}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-52 object-cover group-hover:scale-[1.02] transition"
-                />
-                <div className="p-5">
-                  <span className="text-xs font-bold uppercase tracking-wide text-primary">
-                    {a.species}
-                  </span>
-                  <h2 className="font-bold text-xl mt-1 mb-2 group-hover:text-primary transition">
-                    {a.title}
-                  </h2>
-                  <p className="text-sm text-gray-600 line-clamp-3">{a.summary}</p>
-                  <span className="inline-block mt-3 text-primary font-semibold text-sm">
-                    Read the guide →
-                  </span>
+              <article key={a.slug} className="flex min-w-0 flex-col overflow-hidden rounded-xl border bg-background shadow-sm">
+                <Link to={`/pets/${a.slug}`} className="group block flex-1 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring">
+                  <img
+                    src={a.images[0].url}
+                    style={{ objectPosition: a.species === "Llamas & Alpacas" ? "center top" : "center" }}
+                    alt={a.images[0].alt}
+                    width={a.images[0].width}
+                    height={a.images[0].height}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-44 w-full object-cover md:h-52"
+                  />
+                  <div className="p-5">
+                    <span className="text-xs font-bold uppercase tracking-wide text-primary">
+                      {a.species}
+                    </span>
+                    <h3 className="mt-1 mb-2 text-xl font-bold group-hover:text-primary transition">
+                      {a.title}
+                    </h3>
+                    <p className="text-sm text-gray-600 line-clamp-3">{a.summary}</p>
+                    <span className="inline-block mt-3 text-primary font-semibold text-sm">
+                      Read the guide →
+                    </span>
+                  </div>
+                </Link>
+                <div className="border-t border-border px-5 py-3">
+                  <PetShareLink path={`/pets/${a.slug}`} title={a.title} card />
                 </div>
-              </Link>
+              </article>
             ))}
           </div>
         </section>

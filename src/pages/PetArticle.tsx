@@ -1,4 +1,5 @@
 import relatedNavigation from "@/data/relatedNavigationLinks.json";
+import PetShareLink from "@/components/pets/PetShareLink";
 import PetPhotoCredits from "@/components/pets/PetPhotoCredits";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { Link, useParams, Navigate } from "react-router-dom";
@@ -38,6 +39,8 @@ export default function PetArticle() {
           <span className="block text-xs font-bold uppercase tracking-wide text-primary">{article.species}</span>
           <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">{article.title}</h1>
           <p className="text-lg text-gray-600 mb-6">{article.summary}</p>
+
+          <div className="mb-6"><PetShareLink key={article.slug} path={`/pets/${article.slug}`} title={article.title} /></div>
 
           {/* Lead image */}
           <figure className="mb-8">
