@@ -391,7 +391,8 @@ it.each(["arthritis-and-gardening-uk", "cooking-with-arthritis-uk"])("uses the s
   if (slug === "arthritis-and-gardening-uk") {
     expect(warning?.textContent).toContain("if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection.");
   } else {
-    expect(warning?.textContent).toContain("and call 999 for a severe burn or a fire.");
+    expect(warning?.textContent).toContain("For a very large or deep burn or scald, a burn on the face, genitals or bottom, or a chemical or electrical burn, call 999 or go to A&E immediately. Do not drive yourself. If the burn is not an emergency and you are unsure what to do, contact NHS 111 where available or your local urgent-care service.");
+    expect(fallback?.textContent).not.toContain("Get urgent advice from NHS 111 for a burn larger than your palm, or a deep burn, and call 999 for a severe burn or a fire.");
   }
 });
 
