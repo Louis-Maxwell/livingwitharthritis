@@ -21,3 +21,4 @@
 - [x] 36 more cut-off article descriptions completed from their reviewed answers (17 Dec); before-and-after list for Louis in `.lovable/reviews/cut-off-descriptions-17-dec.md`
 - [ ] Owner decision: the GP medication-worries article keeps its cut-off description because `record-links-expansion.test.ts` locks its details
 - [ ] Owner action in Google Analytics: mark `purchase`, `generate_lead`, `email_signup`, `lead_magnet_conversion` and `resource_download` as key events (cannot be done from here)
+- [ ] SEO homepage crawl record: nine fresh foundations checks pass (18 Dec); live robots.txt matches the project and allows Googlebot. Google's stored homepage inspection still reports a block. Waiting for the owner's Search Console **Test live URL** result and, if allowed, **Request indexing**; no justified site-rule change found.
