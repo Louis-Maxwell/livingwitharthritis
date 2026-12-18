@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -33,16 +33,19 @@ describe('anticholinergic burden editorial boundaries', () => {
     expect(post.content).toContain('does not provide a taper schedule');
     expect(post.content).toContain('not a list of medicines everyone should avoid or replace');
   });
-  it('materialises the exact original card and LWA credit', () => {
+  it('uses the credited real photograph with the correct credit', () => {
     const fixture = mkdtempSync(join(tmpdir(), 'lwa-anticholinergic-cover-'));
     try {
       for (const dir of ['public/openverse', 'scripts/data', 'src/data']) mkdirSync(join(fixture, dir), { recursive: true });
       for (const file of ['public/openverse/ATTRIBUTION.json', 'scripts/data/editorial-covers.json', 'scripts/data/editorial-herbs-cover.json', 'scripts/generate-cover-credits.mjs']) writeFileSync(join(fixture, file), readFileSync(file));
       materializeEditorialCovers(fixture);
+      // All-589 real-photo programme: cover is a credited photograph, not
+      // the editorial title card, so no base64 card entry exists for it.
+      expect(post.cover).toBe('cover-anticholinergic-load-arthritis-frailty-uk.webp');
+      expect(existsSync(join('public/openverse', post.cover))).toBe(true);
       const cards = JSON.parse(readFileSync('scripts/data/editorial-herbs-cover.json', 'utf8'));
-      expect(readFileSync(join(fixture, 'public/openverse', post.cover))).toEqual(Buffer.from(cards[post.cover].base64, 'base64'));
       execFileSync(process.execPath, ['scripts/generate-cover-credits.mjs'], { cwd: fixture });
-      expect(JSON.parse(readFileSync(join(fixture, 'src/data/cover-credits.generated.json'), 'utf8'))[post.cover]).toBe('Image: Living With Arthritis');
+      expect(JSON.parse(readFileSync(join(fixture, 'src/data/cover-credits.generated.json'), 'utf8'))[post.cover]).toBe('Photo by Kampus Production on Pexels');
     } finally { rmSync(fixture, { recursive: true, force: true }); }
   });
 });

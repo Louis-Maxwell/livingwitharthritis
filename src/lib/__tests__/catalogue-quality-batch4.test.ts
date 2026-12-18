@@ -2,6 +2,11 @@ import { describe, expect, it } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
 const load = (slug: string) => JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, "utf8"));
 const slugs = ["rheumatology-appointment-what-to-expect-uk", "hospital-appointments-frailty-arthritis-uk"];
+// All-589 real-photo programme: exact photographic credits (ATTRIBUTION.json).
+const expectedCredits: Record<string, string> = {
+  "rheumatology-appointment-what-to-expect-uk": "Photo: Direct Media (StockSnap) · CC0",
+  "hospital-appointments-frailty-arthritis-uk": "Photo by Los Muertos Crew on Pexels",
+};
 describe("practical appointments editorial batch four", () => {
   for (const slug of slugs) {
     it(`${slug} preserves access, printables, sources and honest review status`, () => {
@@ -22,8 +27,8 @@ describe("practical appointments editorial batch four", () => {
       expect(existsSync(`public/openverse/${p.cover}`)).toBe(true);
       const credits = JSON.parse(readFileSync("public/openverse/ATTRIBUTION.json", "utf8"));
       // All-589 real-photo programme: cover is a credited photograph, not a title card.
-      expect(credits[p.cover]?.credit).toBeTruthy();
-      expect(credits[p.cover]?.credit).not.toBe("Image: Living With Arthritis");
+      expect(p.cover).toBe(`cover-${slug}.webp`);
+      expect(credits[p.cover]?.credit).toBe(expectedCredits[slug]);
       expect(p.content).toContain("999");
     });
   }

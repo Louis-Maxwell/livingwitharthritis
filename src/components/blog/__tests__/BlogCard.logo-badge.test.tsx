@@ -54,8 +54,14 @@ describe("BlogCard logo badge", () => {
         <BlogCard post={post} />
       </MemoryRouter>,
     );
-    const link = screen.getByRole("link", { name: /A test guide/ });
-    expect(link.getAttribute("href")).toBe("/blog/no-such-guide-for-test");
-    expect(link.textContent?.toLowerCase()).not.toContain("logo");
+    // The card link and the "Listen to A test guide" audio link both match
+    // /A test guide/; select the card link by its exact href.
+    const links = screen.getAllByRole("link", { name: /A test guide/ });
+    const link = links.find(
+      (a) => a.getAttribute("href") === "/blog/no-such-guide-for-test",
+    );
+    expect(link).toBeDefined();
+    expect(link?.getAttribute("aria-label")).toBeNull();
+    expect(link?.textContent?.toLowerCase()).not.toContain("logo");
   });
 });

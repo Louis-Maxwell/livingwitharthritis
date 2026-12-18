@@ -2,6 +2,11 @@ import { describe, expect, it } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
 const load = (slug: string) => JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, "utf8"));
 const slugs = ["medication-supplement-interactions-arthritis", "turmeric-and-methotrexate-interaction"];
+// All-589 real-photo programme: exact photographic credits (ATTRIBUTION.json).
+const expectedCredits: Record<string, string> = {
+  "medication-supplement-interactions-arthritis": "Photo by Nataliya Vaitkevich on Pexels",
+  "turmeric-and-methotrexate-interaction": "Photo: Surya Prakash.S.A. · CC BY-SA 3.0 · via Wikimedia Commons",
+};
 describe("medicine interaction editorial batch three", () => {
   for (const slug of slugs) {
     it(`${slug} preserves access, source support and honest review status`, () => {
@@ -21,8 +26,8 @@ describe("medicine interaction editorial batch three", () => {
       expect(existsSync(`public/openverse/${p.cover}`)).toBe(true);
       const credits = JSON.parse(readFileSync("public/openverse/ATTRIBUTION.json", "utf8"));
       // All-589 real-photo programme: cover is a credited photograph, not a title card.
-      expect(credits[p.cover]?.credit).toBeTruthy();
-      expect(credits[p.cover]?.credit).not.toBe("Image: Living With Arthritis");
+      expect(p.cover).toBe(`cover-${slug}.webp`);
+      expect(credits[p.cover]?.credit).toBe(expectedCredits[slug]);
     });
   }
   it("overview gives product-specific checks without unsupported cancellation and spacing claims", () => {
