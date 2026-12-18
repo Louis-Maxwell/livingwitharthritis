@@ -102,6 +102,17 @@ describe("BlogPost SocialShareButtons regression", () => {
     });
   });
 
+  it("places one decorative rectangular badge in the article masthead before its title", async () => {
+    await renderBlogPost("test-article");
+    const masthead = document.querySelector("main article > header");
+    const badge = masthead?.querySelector("img[data-blog-brand-badge]");
+    const title = masthead?.querySelector("h1");
+    expect(document.querySelectorAll("[data-blog-brand-badge]")).toHaveLength(1);
+    expect(badge).toHaveAttribute("src", "/brand/lwa-blog-rectangular-logo.svg");
+    expect(badge).toHaveAttribute("alt", "");
+    expect(badge?.compareDocumentPosition(title!)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+
   it("renders SocialShareButtons three times with unique input ids for header, mobile and footer", async () => {
     await renderBlogPost("test-article");
 
