@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/library</loc>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/archive</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/about</loc>
@@ -5075,6 +5075,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livingwitharthritis.org.uk/blog/what-is-dish</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-title-what-is-dish.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livingwitharthritis.org.uk/blog/what-is-attendance-allowance</loc>
     <lastmod>2026-12-16</lastmod>
     <image:image>
@@ -6701,7 +6708,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/conditions</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/treatments</loc>
