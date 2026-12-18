@@ -1976,3 +1976,20 @@ details[open] > :not(summary) {
 .blog-prose a.evidence-27nov-source-link {
   color: inherit;
 }
+
+/* Homepage sections ease in as they scroll into view. Only where the
+   browser can tie the animation to scrolling, so content is never left
+   hidden, and never for visitors who ask for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .home-reveal {
+      animation: home-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    @keyframes home-reveal {
+      from { opacity: 0.25; }
+      to { opacity: 1; }
+    }
+  }
+}

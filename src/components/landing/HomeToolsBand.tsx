@@ -35,7 +35,7 @@ export default function HomeToolsBand() {
           </p>
           <h2
             id="home-tools-heading"
-            className="font-display font-bold text-2xl md:text-3xl text-foreground"
+            className="font-display font-bold text-3xl md:text-4xl tracking-tight text-foreground"
           >
             Practical tools to get unstuck
           </h2>

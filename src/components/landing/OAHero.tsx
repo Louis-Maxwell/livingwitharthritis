@@ -25,7 +25,7 @@ import hero800 from "../../../public/openverse/hero-friends-800.webp";
 import hero400 from "../../../public/openverse/hero-friends-400.webp";
 const HERO_IMG = hero800;
 const HERO_SRCSET = `${hero400} 400w, ${hero800} 800w`;
-const HERO_SIZES = "(min-width: 1024px) 300px, (min-width: 640px) 240px, 160px";
+const HERO_SIZES = "(min-width: 1024px) 380px, (min-width: 640px) 240px, 160px";
 
 const OAHero = memo(() => (
   <section aria-labelledby="oa-hero" className="home-practical-hero band-red relative w-full max-w-full overflow-hidden">
@@ -36,7 +36,7 @@ const OAHero = memo(() => (
             <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">
               Living With Arthritis - evidence-based health guides
             </span>
-            <span className="mt-2 sm:mt-3 block text-[clamp(1.6rem,4.2vw,3rem)] font-bold">
+            <span className="mt-2 sm:mt-3 block text-[clamp(1.5rem,3.1vw,2.5rem)] font-bold">
               Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.
             </span>
           </h1>
@@ -72,14 +72,11 @@ const OAHero = memo(() => (
             </a>
           </div>
 
-          <p className="mt-4 text-sm max-w-xl leading-relaxed">
-            {MEDICAL_DISCLAIMER_SHORT}
-          </p>
         </div>
 
         {/* Octagon image — MAP signature shape. Sits after the copy on mobile
             (small) so the CTAs stay above the fold. */}
-        <div className="relative aspect-square w-full max-w-[160px] sm:max-w-[240px] lg:max-w-[300px] mx-auto lg:mx-0 lg:justify-self-end min-w-0">
+        <div className="relative aspect-square w-full max-w-[160px] sm:max-w-[240px] lg:max-w-[380px] mx-auto lg:mx-0 lg:justify-self-end min-w-0">
           <img
             src={HERO_IMG}
             srcSet={HERO_SRCSET}
@@ -94,6 +91,12 @@ const OAHero = memo(() => (
           />
         </div>
       </div>
+
+      {/* Safety note: shown in full, below the actions so they stay on the
+          first screen. Mirrored in index.html's boot shell. */}
+      <p className="hero-safety-note mt-6 lg:mt-8 border-t border-primary-foreground/40 pt-4 text-sm leading-relaxed">
+        {MEDICAL_DISCLAIMER_SHORT}
+      </p>
     </div>
   </section>
 ));
