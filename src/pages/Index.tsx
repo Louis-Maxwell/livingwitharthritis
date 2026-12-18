@@ -60,13 +60,13 @@ function HomePage() {
 
           <HomeTrustStrip />
           <nav aria-label="Blogs" className="container mx-auto max-w-6xl px-5 py-6 md:px-10">
-            <Link to="/blog" className="inline-flex min-h-11 items-center rounded-full border border-primary px-5 font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+            <Link to="/blog" className="inline-flex min-h-11 items-center rounded-full border-2 border-primary px-5 font-semibold text-foreground underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
               Browse all blogs
             </Link>
           </nav>
 
           <ViewportSection rootMargin="200px 0px" fallback={<div className="min-h-[30rem]" aria-hidden="true" />}>
-            <HomePeopleBand />
+            <div className="home-reveal"><HomePeopleBand /></div>
           </ViewportSection>
 
           {/* Symptoms navigator: pick a joint and a need, routed to real guides.
@@ -77,8 +77,8 @@ function HomePage() {
 
           {/* 04 — Motion is Lotion: pick a joint for a home exercise plan */}
           <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-            <JointExerciseSection />
-            <HomeToolsBand />
+            <div className="home-reveal"><JointExerciseSection /></div>
+            <div className="home-reveal"><HomeToolsBand /></div>
           </ViewportSection>
 
           {/* 05 — Answer-first summary + FAQ (single FAQPage JSON-LD) */}
@@ -89,13 +89,13 @@ function HomePage() {
           {/* 06 — Conditions (target of "/#conditions" breadcrumbs) */}
           <div id="conditions" className="scroll-mt-28">
             <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-              <ConditionPillBand />
+              <div className="home-reveal"><ConditionPillBand /></div>
             </ViewportSection>
           </div>
 
           {/* 07 — Research fund appeal (live total on GoFundMe, no static meter) + donate */}
           <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-            <ImpactProgressBand />
+            <div className="home-reveal"><ImpactProgressBand /></div>
             <FinalDonateBand />
           </ViewportSection>
 
