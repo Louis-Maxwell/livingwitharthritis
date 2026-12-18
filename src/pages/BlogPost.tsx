@@ -482,6 +482,17 @@ const BlogPost = () => {
             </nav>
 
             <div className="pb-6 md:pb-8">
+              {/* The site header already announces the charity; this mark brands the article only. */}
+              <img
+                data-blog-brand-badge
+                src="/brand/lwa-blog-rectangular-logo.svg"
+                width={1440}
+                height={520}
+                alt=""
+                decoding="async"
+                {...({ fetchpriority: "low" } as Record<string, string>)}
+                className="mb-3 block h-auto w-40 max-w-full sm:w-52"
+              />
               {article.category && (
                 topicKey ? (
                   <Link
