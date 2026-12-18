@@ -6,7 +6,7 @@ export default function HomePeopleBand() {
   return (
     <section aria-labelledby="people-band-heading" className="bg-muted/40 py-12 md:py-16">
       <div className="container mx-auto px-4">
-        <h2 id="people-band-heading" className="text-center text-2xl font-bold text-foreground md:text-3xl">
+        <h2 id="people-band-heading" className="text-center font-display text-3xl font-bold tracking-tight text-foreground md:text-4xl">
           Arthritis touches many lives
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-center text-base text-muted-foreground">
