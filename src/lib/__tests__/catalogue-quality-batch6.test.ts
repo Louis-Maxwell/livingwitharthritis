@@ -1,9 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
 const p = JSON.parse(readFileSync('src/content/blog/posts/pip-for-arthritis-uk.json', 'utf8'));
 
 describe('PIP eligibility substantive source revision', () => {
@@ -17,15 +16,20 @@ describe('PIP eligibility substantive source revision', () => {
     expect(p.editorial_review_note).toContain('not had a fresh specialist welfare-rights or qualified clinical review');
     expect(p.citations.length).toBeGreaterThanOrEqual(5);
     expect(p.citations.length).toBeLessThanOrEqual(12);
-    const cards = JSON.parse(readFileSync('scripts/data/editorial-covers.json', 'utf8'));
-    const raw = Buffer.from(cards[p.cover].base64, 'base64');
-    expect(createHash('sha256').update(raw).digest('hex')).toBe(cards[p.cover].sha256);
+    // All-589 real-photo programme: the cover is now a credited photograph,
+    // not a checksum-validated editorial title card, so there is no base64
+    // title-card entry for it. Assert the photographic cover and its exact
+    // credit instead; path/review-status assertions above are unchanged.
+    expect(p.cover).toBe('cover-pip-for-arthritis-uk.webp');
+    expect(existsSync(`public/openverse/${p.cover}`)).toBe(true);
+    const attribution = JSON.parse(readFileSync('public/openverse/ATTRIBUTION.json', 'utf8'));
+    expect(attribution[p.cover]?.credit).toBe('Photo: Matt Moloney (StockSnap) · CC0');
     const fixture = mkdtempSync(join(tmpdir(), 'lwa-pip-credit-'));
     try {
       for (const dir of ['public/openverse', 'scripts/data', 'src/data']) mkdirSync(join(fixture, dir), { recursive: true });
       for (const file of ['public/openverse/ATTRIBUTION.json', 'scripts/data/editorial-covers.json', 'scripts/generate-cover-credits.mjs']) writeFileSync(join(fixture, file), readFileSync(file));
       execFileSync(process.execPath, ['scripts/generate-cover-credits.mjs'], { cwd: fixture });
-      expect(JSON.parse(readFileSync(join(fixture, 'src/data/cover-credits.generated.json'), 'utf8'))[p.cover]).toBe('Image: Living With Arthritis');
+      expect(JSON.parse(readFileSync(join(fixture, 'src/data/cover-credits.generated.json'), 'utf8'))[p.cover]).toBe('Photo: Matt Moloney (StockSnap) · CC0');
     } finally { rmSync(fixture, { recursive: true, force: true }); }
   });
   it('separates nations, components, reliability and fluctuating activity evidence', () => {

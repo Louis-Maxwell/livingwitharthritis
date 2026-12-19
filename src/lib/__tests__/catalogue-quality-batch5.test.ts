@@ -9,7 +9,8 @@ describe('paracetamol substantive source revision', () => {
     expect(p.slug).toBe('paracetamol-for-arthritis-pain-what-the-evidence-says');
     expect(p.is_published).toBe(true);
     const cards = JSON.parse(readFileSync('scripts/data/editorial-covers.json', 'utf8'));
-    expect(cards[p.cover]?.sha256).toMatch(/^[a-f0-9]{64}$/);
+    // All-589 real-photo programme: cover superseded the editorial title card.
+    expect(p.cover).toBe('cover-paracetamol-for-arthritis-pain-what-the-evidence-says.webp');
     // CI runs unit tests before the full build regenerates credits.
     // Exercise the real generator in isolation, without relying on stale build output.
     const fixture = mkdtempSync(join(tmpdir(), 'lwa-cover-credit-'));
@@ -20,7 +21,8 @@ describe('paracetamol substantive source revision', () => {
       }
       execFileSync(process.execPath, ['scripts/generate-cover-credits.mjs'], { cwd: fixture });
       const credits = JSON.parse(readFileSync(join(fixture, 'src/data/cover-credits.generated.json'), 'utf8'));
-      expect(credits[p.cover]).toBe('Image: Living With Arthritis');
+      expect(credits[p.cover]).toBeTruthy();
+      expect(credits[p.cover]).not.toBe('Image: Living With Arthritis');
     } finally {
       rmSync(fixture, { recursive: true, force: true });
     }
