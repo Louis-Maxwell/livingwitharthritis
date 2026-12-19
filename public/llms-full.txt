@@ -11994,6 +11994,23 @@ Reference: GOV.UK: Attendance Allowance eligibility — https://www.gov.uk/atten
 Reference: GOV.UK: Attendance Allowance rates — https://www.gov.uk/attendance-allowance/what-youll-get
 Reference: GOV.UK: How to claim Attendance Allowance — https://www.gov.uk/attendance-allowance/how-to-claim
 
+## What is DISH? | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/blog/what-is-dish
+Last updated: 2026-12-18
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review. No clinical review is claimed.
+Clinical review: no named reviewer recorded.
+Q: What is DISH? | Living With Arthritis
+A: Diffuse idiopathic skeletal hyperostosis, or DISH, is a condition in which extra bone forms where tissues such as ligaments and tendons attach to bone. It most often affects the middle and upper back. Some people have stiffness or pain; others find out they have it only when a scan is done for another reason.
+Reference: NICE: spinal injury, assessment and initial management — https://www.nice.org.uk/guidance/ng41/
+Reference: NICE: recognition and referral for suspected neurological conditions — https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16
+Reference: back pain — https://www.nhs.uk/conditions/back-pain/
+Reference: swallowing problems — https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/
+Reference: shortness of breath — https://www.nhs.uk/symptoms/shortness-of-breath/
+Reference: BMJ Best Practice: diffuse idiopathic skeletal hyperostosis — https://bestpractice.bmj.com/topics/en-us/3000374
+Reference: healthdirect: DISH — https://www.healthdirect.gov.au/conditions/joint-and-muscle-diseases/diffuse-idiopathic-skeletal-hyperostosis-dish
+Reference: Rigid spine injuries: clinical review — https://pmc.ncbi.nlm.nih.gov/articles/PMC11052905/
+
 ## What Causes Arthritis Pain to Get Worse?
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
 Last updated: 2026-12-12

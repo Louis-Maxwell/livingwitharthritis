@@ -2100,3 +2100,6 @@
 /product-category /supplements 301
 /author/admin /authors/maxwell 301
 /conditions/calcific-tendinitis /conditions/calcific-periarthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/what-is-dish /blog/what-is-dish 301
