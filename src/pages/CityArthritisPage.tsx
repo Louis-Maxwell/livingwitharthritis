@@ -13,6 +13,7 @@ import { distinctSeoTitle } from "@/lib/technicalSeo.mjs";
 import { ukCities } from "@/data/ukCities";
 import { CITY_PILOT, CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { arthritisConditions } from "@/data/arthritisConditions";
+import { CITY_SERVICE_SLUGS, serviceLabel, services } from "@/data/city-services";
 import { MapPin, Hospital, Phone, BookOpen, ArrowRight, Users, Dumbbell, Apple, Heart, Stethoscope, Timer } from "lucide-react";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -272,6 +273,30 @@ const CityArthritisPage = () => {
             </div>
           </section>
 
+
+          {/* City service guides — visible parity with the static hub
+              document, which links /uk/<city>/<topic> for the 26 cities
+              that have service pages (src/data/city-services.ts). */}
+          {CITY_SERVICE_SLUGS.includes(cityData.slug) && (
+          <section className="mb-8" aria-labelledby="city-services-heading">
+            <h2 id="city-services-heading" className="text-xl font-semibold text-foreground mb-4">
+              Arthritis services and support in {cityData.name}
+            </h2>
+            <div className="grid sm:grid-cols-2 gap-3">
+              {services.map((service) => (
+                <Link
+                  key={service}
+                  to={`/uk/${cityData.slug}/${service}`}
+                  className="bg-card border border-border rounded-xl p-4 hover:border-primary/50 hover:shadow-sm transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
+                  <span className="font-semibold text-foreground text-sm underline underline-offset-4">
+                    {serviceLabel[service]} for arthritis in {cityData.name}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+          )}
 
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4">Arthritis Support in Other UK Cities</h2>
