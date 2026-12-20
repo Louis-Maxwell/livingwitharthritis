@@ -80,8 +80,7 @@ export default function EditorialStandards() {
               Our editorial standards
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Each guide shows its own review status. Where Louis Maxwell, Band 8
-              Advanced Physiotherapy Practitioner (HCPC PH128483), has completed and recorded a
+              Each guide shows its own review status. Where Louis Maxwell, {maxwell.title} ({maxwell.credential}), has completed and recorded a
               clinical review, his name and the review date appear on that page;
               updated text awaiting a fresh review is labelled as such. We identify sources
               for clinical recommendations and material factual claims, and link to
@@ -97,8 +96,7 @@ export default function EditorialStandards() {
 
           <Section icon={UserCheck} title="Medical review process">
             <p>
-              Clinical review is carried out by Louis Maxwell, Band 8 Advanced
-              Physiotherapy Practitioner (HCPC PH128483), page by page. A page only shows a reviewer and
+              Clinical review is carried out by Louis Maxwell, {maxwell.title} ({maxwell.credential}), page by page. A page only shows a reviewer and
               review date when that review has been completed and recorded, and
               we revisit pages when NHS or NICE guidance changes.
             </p>
