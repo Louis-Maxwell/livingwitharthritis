@@ -100,10 +100,12 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">Schema.org / JSON-LD reference</h2>
           <p className="text-foreground/85 mb-4">
-            Every page on this site ships <code>Article</code>,
-            <code>MedicalWebPage</code>, and <code>BreadcrumbList</code>
-            JSON-LD. The <code>author</code> and <code>reviewedBy</code>
-            fields name Maxwell with HCPC identifier <code>PH128483</code>.
+            Indexable pages ship <code>BreadcrumbList</code> JSON-LD, and
+            articles and medical guides also ship <code>Article</code> and{" "}
+            <code>MedicalWebPage</code> JSON-LD. Where an <code>author</code>{" "}
+            or a recorded <code>reviewedBy</code> field names Louis Maxwell, it
+            carries his HCPC identifier <code>PH128483</code>; pages without a
+            recorded review do not claim one.
           </p>
           <p className="text-foreground/85">
             See{" "}

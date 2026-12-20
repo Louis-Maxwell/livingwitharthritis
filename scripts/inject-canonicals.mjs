@@ -1032,6 +1032,10 @@ export function buildJsonLd(route, url, d) {
     about: geo.about ? geo.about
       : medicalEntityForRoute(route, d.condition?.name || d.about || d.question || d.title) || (article ? { "@type": "MedicalCondition", name: "Arthritis" }
       : conditionNode ? conditionNode
+      // Medical guides/FAQ/supplement/diet pages without a mapped condition
+      // still name their topic (from the page's own title/question) rather
+      // than shipping a MedicalWebPage with no about entity at all.
+      : medical ? { "@type": "Thing", name: String(d.about || d.question || d.title || "Arthritis").replace(/\s*\|\s*Living With Arthritis$/i, "") }
       : d.about ? { "@type": "Thing", name: d.about } : undefined),
     dateModified: geo.dateModified || d.updatedAt,
     publisher: { "@id": `${BASE}/#organization` },

@@ -73,10 +73,13 @@ test('health advice guides are MedicalWebPage and keep recorded review fields', 
   assert.equal(hip.reviewedBy, undefined);
   assert.ok(hipGraphs.some((g) => g['@type'] === 'BreadcrumbList'));
 
-  const kneeData = headDataFor('/guides/knee-exercises-for-osteoarthritis');
   const knee = graphsFor('/guides/knee-exercises-for-osteoarthritis').find((g) => g['@type'] === 'MedicalWebPage');
-  assert.equal(knee.reviewedBy.name, 'Louis Maxwell');
-  assert.equal(knee.lastReviewed, kneeData.lastReviewed);
+  // The knee guide was revised after its recorded review, so headDataFor
+  // deliberately strips reviewedBy/lastReviewed (see inject-canonicals);
+  // schema must not re-assert that review for the current edition.
+  assert.equal(knee.reviewedBy, undefined);
+  assert.equal(knee.lastReviewed, undefined);
+  assert.ok(knee.about, 'knee guide MedicalWebPage names its topic');
 
   const flare = graphsFor('/guides/fall-prevention-older-adults').find((g) => g['@type'] === 'MedicalWebPage');
   assert.ok(flare);

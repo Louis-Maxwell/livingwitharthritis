@@ -92,4 +92,17 @@ describe('source-aligned AI discovery', () => {
     expect(facts.mainEntity['@type']).not.toContain('MedicalOrganization');
     expect(facts.usageGuidance.reviewStatus).toContain('page-specific');
   });
+
+  it('states the same helpline hours in every discovery file', () => {
+    for (const file of ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt', 'public/.well-known/ai.txt']) {
+      expect(read(file), file).toContain('07760 512 084, Monday to Friday, 10am to 4pm');
+    }
+    const facts = JSON.parse(read('public/answer-engine.json'));
+    const hours = facts.mainEntity.contactPoint[0].hoursAvailable[0];
+    expect(hours.dayOfWeek).toEqual(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']);
+    expect(hours.opens).toBe('10:00');
+    expect(hours.closes).toBe('16:00');
+    expect(facts.mainEntity.founder.name).toBe('David Williams');
+    expect(JSON.stringify(facts.mainEntity.identifier)).toContain('1218461');
+  });
 });
