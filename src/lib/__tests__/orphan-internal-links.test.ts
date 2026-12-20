@@ -47,6 +47,20 @@ describe("orphan internal linking (static layer)", () => {
     }
   });
 
+  it("relevant hubs link the striking-distance pages", () => {
+    // 20 Dec 2026 sweep inbound: hip treatment 1, shoulder relief 3,
+    // cold-weather FAQ 1. Pain relief/PIP/lupus already have 57-474.
+    expect(linkPaths("/guides/arthritis-pain-relief")).toEqual(expect.arrayContaining([
+      "/conditions/hip-arthritis/treatment",
+      "/guides/shoulder-pain-relief",
+      "/faq/arthritis-and-cold-weather",
+    ]));
+    expect(linkPaths("/library/hip-pain")).toContain("/conditions/hip-arthritis/treatment");
+    expect(linkPaths("/library/shoulder-pain")).toContain("/guides/shoulder-pain-relief");
+    expect(linkPaths("/conditions/shoulder-arthritis")).toContain("/guides/shoulder-pain-relief");
+    expect(linkPaths("/guides/travel-with-arthritis")).toContain("/faq/arthritis-and-cold-weather");
+  });
+
   it("key hubs link the under-linked key pages", () => {
     const paths = linkPaths("/guides");
     for (const p of ["/conditions/arthritis-treatment", "/guides/uk-arthritis", "/tools/flare-plan-builder", "/donate"]) {

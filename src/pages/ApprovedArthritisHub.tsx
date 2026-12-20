@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import Header from '@/components/Header';
@@ -41,7 +42,7 @@ interface HubPage {
   faqs: { q: string; a: string }[];
 }
 
-export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
+export default function ApprovedArthritisHub({ path, children }: { path: PagePath; children?: ReactNode }) {
   const page = (pages as unknown as Record<string, HubPage>)[path];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
@@ -77,6 +78,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
           {/* FAQPage JSON-LD is emitted above via Helmet; the accordion only renders the visible questions and answers so the schema matches the page content. */}
           <FaqAccordion idPrefix={faqIdPrefix} items={page.faqs.map(item => ({ question: item.q, answer: item.a }))} injectSchema={false} />
         </section>}
+        {children}
         <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3"><li><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></li>{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
       </div>
     </main>

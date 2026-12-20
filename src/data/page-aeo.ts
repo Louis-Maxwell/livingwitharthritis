@@ -66,7 +66,7 @@ question: "What is osteoarthritis?",
       "There is no cure that reverses osteoarthritis, but exercise, pacing, weight advice where relevant and the right pain relief help many people.",
       "NICE recommends therapeutic exercise, including muscle strengthening and general fitness, as core care.",
       "Osteoarthritis can usually be diagnosed without an X-ray if you are 45 or over, have activity-related joint pain and morning stiffness of 30 minutes or less (NICE NG226).",
-      "A suddenly hot, red, swollen joint with fever needs same-day help from NHS 111 or your GP."
+      "Get urgent help if you develop sudden severe pain in one joint, especially if it is swollen, hot, has changed colour or is difficult to move. Do not wait for a fever. Ask for an urgent GP appointment or get help from NHS 111."
     ],
     faqs: OSTEOARTHRITIS_FAQS,
   }),

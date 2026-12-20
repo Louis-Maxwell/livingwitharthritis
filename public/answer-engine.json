@@ -133,7 +133,7 @@
     },
     {
       "topic": "Naproxen safety",
-      "targetPage": "https://livingwitharthritis.org.uk/library/naproxen-adverse",
+      "targetPage": "https://livingwitharthritis.org.uk/library/naproxen-side-effects",
       "queries": [
         "naproxen side effects",
         "what are the side effects from naproxen",
@@ -177,7 +177,13 @@
       "name": "David Williams",
       "url": "https://livingwitharthritis.org.uk/about"
     },
-    "clinicianIdentifier": "HCPC PH128483",
+    "clinician": {
+      "@type": "Person",
+      "name": "Louis Maxwell",
+      "jobTitle": "Band 8 Advanced Physiotherapy Practitioner",
+      "identifier": "HCPC PH128483",
+      "url": "https://livingwitharthritis.org.uk/authors/maxwell"
+    },
     "areaServed": "United Kingdom",
     "disambiguation": [
       "Independent charity, not part of any other arthritis organisation",

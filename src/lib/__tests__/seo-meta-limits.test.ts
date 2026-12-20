@@ -24,6 +24,22 @@ describe("search title and description limits", () => {
     expect(shortenTitle("Morning stiffness and frailty: a slower start that still starts in the morning")).toBe("Morning stiffness and frailty");
   });
 
+  it("drops a trailing parenthetical instead of cutting mid-parenthesis", () => {
+    expect(shortenTitle("Arthritis Support Groups for Arthritis in London (Greater London) — Local UK Guide"))
+      .toBe("Arthritis Support Groups for Arthritis in London");
+    expect(shortenTitle("Physiotherapy for Arthritis in Newcastle upon Tyne (North East) — Local UK Guide"))
+      .toBe("Physiotherapy for Arthritis in Newcastle upon Tyne");
+  });
+
+  it("ends descriptions on a complete sentence, never an ellipsis", () => {
+    const out = fitSeoDescription("Keep a painful shoulder moving gently, but avoid movements that aggravate it. A pharmacist can advise on suitable pain relief. Arrange GP review if pain is worsening or has not started improving after two weeks.");
+    expect(out).toBe("Keep a painful shoulder moving gently, but avoid movements that aggravate it. A pharmacist can advise on suitable pain relief.");
+    const single = fitSeoDescription("An optional activity diary for arthritis and frailty: record symptoms and energy, discuss patterns with your care team and use a safe, individual pacing plan.");
+    expect(single.length).toBeLessThanOrEqual(SEO_DESCRIPTION_MAX);
+    expect(single.endsWith("…")).toBe(false);
+    expect(single.endsWith(" and")).toBe(false);
+  });
+
   it("caps descriptions at 155 on a word boundary", () => {
     const out = fitSeoDescription("word ".repeat(60));
     expect(out.length).toBeLessThanOrEqual(SEO_DESCRIPTION_MAX);

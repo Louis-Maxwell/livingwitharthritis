@@ -31,7 +31,7 @@ import { trimDescription } from "./route-head-fallback.mjs";
 import { withReviewRecord } from "./lib/review-records.mjs";
 import { patchEnglishAlternates } from "./lib/english-alternates.mjs";
 import { aboutShareMeta, finalizeTechnicalHead } from './lib/technical-head.mjs';
-import { canonicalPath, cleanJsonLd, isHealthAdviceGuide } from '../src/lib/technicalSeo.mjs';
+import { canonicalPath, cleanJsonLd, fitSeoTitle, isHealthAdviceGuide } from '../src/lib/technicalSeo.mjs';
 import { writeFileAtomicSync } from "./lib/atomic-write.mjs";
 import { normalizeStaticMeta } from "./lib/meta-lengths.mjs";
 import { articleJsonLd, ensureArticleJsonLd } from "./article-jsonld.mjs";
@@ -126,7 +126,7 @@ function authorHeadData() {
           ? `Medical reviewer profile`
           : `Author profile`;
       out[`/${prefix}/${record.slug}`] = {
-        title: `${record.name} — ${label}: ${record.title} | Living With Arthritis`.slice(0, 115),
+        title: `${record.name} — ${label} | Living With Arthritis`,
         description: trimDescription(
           `${role}: ${record.name}, ${record.title}${credential ? ` (${credential})` : ""}. ${bio}`
             .replace(/\s+/g, " "),
@@ -381,7 +381,7 @@ function baseHeadDataFor(route, override) {
       return NOT_FOUND_HEAD;
     }
     return {
-      title: `${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`,
+      title: fitSeoTitle(`${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`, { brand: false }),
       description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
       question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
       answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
@@ -399,7 +399,9 @@ function baseHeadDataFor(route, override) {
     const exCond = EX_COND_CONDITIONS[exCondMatch[2]];
     if (!exJoint || !exCond) return NOT_FOUND_HEAD;
     return {
-      title: `${exJoint} Exercises for ${exCond}`,
+      // Brand only the egregiously short gout/lupus titles (<30 chars);
+      // branding every matrix title would duplicate the knee OA guide.
+      title: (() => { const t = `${exJoint} Exercises for ${exCond}`; return t.length < 30 ? fitSeoTitle(t) : t; })(),
       description: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}. Step-by-step instructions, benefits and modifications.`,
       question: `What ${exJoint.toLowerCase()} exercises help ${exCond.toLowerCase()}?`,
       answer: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}, with benefits and modifications.`,
@@ -698,6 +700,29 @@ const KEY_LINK_HUBS = new Set([
 ]);
 // Standalone pages with no parent route; orphaned in raw HTML at the
 // 20 Dec 2026 scan, so the site index (and About) link them explicitly.
+// Striking-distance pages with very few inbound links in raw HTML at the
+// 20 Dec 2026 sweep (hip treatment 1, shoulder pain relief 3, cold-weather
+// FAQ 1; arthritis pain relief 474, PIP 280 and lupus 57 need no help).
+// Linked only from hubs where the topic is genuinely relevant.
+const STRIKING_LINKS = {
+  '/guides/arthritis-pain-relief': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+  '/library/hip-pain': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+  ],
+  '/library/shoulder-pain': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/conditions/shoulder-arthritis': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/guides/travel-with-arthritis': [
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+};
 const SINGLETON_LINKS = [
   { path: '/ai', title: 'AI Systems Hub' },
   { path: '/trusted-local-services', title: 'Trusted local services' },
@@ -730,6 +755,7 @@ function augmentRelatedLinks(route, data) {
   const extra = [
     ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
     ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
+    ...(STRIKING_LINKS[route] || []),
   ].filter((link) => link.path !== route && SITEMAP_PATHS.includes(link.path));
   // Approved-hub heads use {href,label}; the static renderer expects
   // {path,title}, so normalise before merging or those links never render.

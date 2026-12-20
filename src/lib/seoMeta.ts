@@ -10,7 +10,7 @@
  * violates the limits so authors see the issue in the console.
  */
 
-import { cleanBrand, shortenTitle, truncateOnWord, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX } from './technicalSeo.mjs';
+import { cleanBrand, shortenTitle, fitSeoDescription, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX } from './technicalSeo.mjs';
 const SITE_SUFFIX = " | Living With Arthritis";
 const SHORT_SITE_SUFFIX = " | LWA"; // legacy; no longer appended
 const MAX_TITLE = SEO_TITLE_MAX;
@@ -61,7 +61,7 @@ export function enforceDescription(
   const desc = cleanBrand(rawDesc).trim().replace(/\s+/g, " ");
   if (desc.length > MAX_DESC) {
     if (isDev) warnLength("description", desc.length, MAX_DESC, route, desc);
-    return truncateOnWord(desc, MAX_DESC);
+    return fitSeoDescription(desc);
   }
   if (isDev && desc.length > 0 && desc.length < MIN_DESC) {
     warnLength("description", desc.length, MIN_DESC, route, desc);
