@@ -13,8 +13,6 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_PAINKILLERS_NSAIDS } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
-import ArticleFaqSection from "@/components/article/ArticleFaqSection";
-import { PAGE_AEO } from "@/data/page-aeo";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
@@ -158,7 +156,6 @@ export default function PainkillersNsaidsGuide() {
           { name: "Painkillers & NSAIDs" },
         ]}
         lastReviewed="2026-09-15"
-        faqs={(PAGE_AEO["/guides/painkillers-and-nsaids"].faqs ?? []).map((f) => ({ question: f.q, answer: f.a }))}
         idPrefix="nsaids-guide"
       />
       <Header />
@@ -169,7 +166,7 @@ export default function PainkillersNsaidsGuide() {
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/painkillers-and-nsaids" faqs={[]} injectSchema={false} hideReviewBadge />
+          <AeoEnhancement route="/guides/painkillers-and-nsaids" injectSchema={false} hideReviewBadge />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Painkillers and NSAIDs are among the most used arthritis treatments in the UK.
             This guide explains topical gels, oral NSAIDs, paracetamol and weak opioids —
@@ -178,7 +175,6 @@ export default function PainkillersNsaidsGuide() {
           </p>
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/painkillers-and-nsaids" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
-          <ArticleFaqSection faqs={(PAGE_AEO["/guides/painkillers-and-nsaids"].faqs ?? []).map((f) => ({ question: f.q, answer: f.a }))} />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

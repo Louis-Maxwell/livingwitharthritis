@@ -403,12 +403,6 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
       "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
     reviewer: undefined,
     updatedAt: "2026-12-20",
-    faqs: [
-      { q: "Can I take ibuprofen and naproxen together?", a: "Do not combine two oral NSAIDs, such as ibuprofen and naproxen, unless a clinician explicitly directs it. Risks rise without clear extra benefit. Check with a pharmacist before adding any over-the-counter painkiller to prescribed medication." },
-      { q: "Is paracetamol still first-line for osteoarthritis?", a: "No. NICE downgraded paracetamol in 2022 after evidence reviews showed only modest benefit at best. It remains useful for short-term, mild pain, for topping up an NSAID at flare-ups, and for people who cannot take NSAIDs." },
-      { q: "Are opioids recommended for osteoarthritis?", a: "NICE no longer recommends routine opioid use for osteoarthritis. Weak opioids are reserved for short courses when other treatments have genuinely been tried, with a clear plan to stop within weeks agreed with a clinician." },
-      { q: "When should I ask for a painkiller review?", a: "Ask for a review if you have taken a daily NSAID for more than 3 months without a recent kidney and blood-pressure check, if you take an opioid without a structured review, if painkillers are not working, or if you get indigestion, black stools or unusual bruising." },
-    ],
   }),
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",

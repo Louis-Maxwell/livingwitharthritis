@@ -40,7 +40,9 @@ describe("AEO Quick Answers (20 Dec 2026 workstream B)", () => {
     }
     const page = read("src/pages/pillar/PainkillersNsaidsGuide.tsx");
     expect(page).toContain('AeoEnhancement route="/guides/painkillers-and-nsaids"');
-    expect(page).toContain("ArticleFaqSection");
+    // FAQ set withdrawn pending clinical review (aeo-visible-faq-citations guard)
+    expect(page).not.toContain("ArticleFaqSection");
+    expect(aeo.faqs ?? []).toEqual([]);
     expect(page).not.toContain("<AnswerBox");
   });
 
