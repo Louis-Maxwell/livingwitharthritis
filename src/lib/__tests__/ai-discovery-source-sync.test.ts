@@ -93,6 +93,30 @@ describe('source-aligned AI discovery', () => {
     expect(facts.usageGuidance.reviewStatus).toContain('page-specific');
   });
 
+  it('cites only canonical sitemap pages in ai.txt and answer-engine.json', () => {
+    // Discovery files must not send answer engines to redirect sources
+    // (e.g. /benefits-pip, /diet, /library/naproxen-adverse) or repeat a
+    // Preferred-Cite line; the sitemap is the canonical page list.
+    const sitemap = new Set(
+      [...read('public/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]),
+    );
+    const preferred = [...read('public/.well-known/ai.txt').matchAll(/^Preferred-Cite: (\S+)$/gm)]
+      .map((m) => m[1]);
+    expect(preferred.length).toBeGreaterThan(0);
+    expect(new Set(preferred).size).toBe(preferred.length);
+    for (const url of preferred) expect(sitemap.has(url), url).toBe(true);
+
+    const facts = JSON.parse(read('public/answer-engine.json'));
+    const cited = [
+      ...facts.mainEntity.bestSourcePages,
+      ...facts.organicKeywordFocus.map((entry: { targetPage: string }) => entry.targetPage),
+    ];
+    for (const url of cited) expect(sitemap.has(url), url).toBe(true);
+    expect(facts.mainEntity.clinician.name).toBe('Louis Maxwell');
+    expect(facts.mainEntity.clinician.jobTitle).toBe('Band 8 Advanced Physiotherapy Practitioner');
+    expect(facts.mainEntity.clinician.identifier).toContain('PH128483');
+  });
+
   it('states the same helpline hours in every discovery file', () => {
     for (const file of ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt', 'public/.well-known/ai.txt']) {
       expect(read(file), file).toContain('07760 512 084, Monday to Friday, 10am to 4pm');
