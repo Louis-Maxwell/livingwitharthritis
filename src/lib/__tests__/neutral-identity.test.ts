@@ -28,7 +28,10 @@ describe('exact LWA identity clauses', () => {
       expect(outside(result)).toEqual(outside(post));
       expect(JSON.stringify(result).match(/https?:[^\s"<>]+/g)).toEqual(JSON.stringify(post).match(/https?:[^\s"<>]+/g));
     }
-    expect(changed).toBe(275);
+    // 275 -> 272 on 20 December 2026: three of the six clinically reviewed
+    // replacement articles already use neutral identity wording, so the
+    // transform no longer changes them.
+    expect(changed).toBe(272);
   });
 
   it('keeps static HTML and embedded runtime payload aligned', () => {
