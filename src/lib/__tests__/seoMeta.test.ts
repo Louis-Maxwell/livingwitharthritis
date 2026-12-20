@@ -61,7 +61,7 @@ describe("seoMeta", () => {
       const longDesc = "This is a very long description that will definitely exceed the maximum length allowed for search engine result previews and therefore must be truncated on a word boundary for SERP safety while remaining readable for users scanning results.";
       const result = enforceDescription(longDesc);
       expect(result.length).toBeLessThanOrEqual(160);
-      expect(result.endsWith("…")).toBe(true);
+      expect(result.endsWith("…")).toBe(false); // complete-phrase cut, no ellipsis (20 Dec 2026)
     });
 
     it("normalizes whitespace", () => {
