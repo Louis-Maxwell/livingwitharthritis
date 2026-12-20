@@ -24,7 +24,7 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
+NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
 
 Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
@@ -636,8 +636,8 @@ URL: https://livingwitharthritis.org.uk/exercises
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis exercises by joint
-A: Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
+Q: What are good free physiotherapy exercises for arthritis at home?
+A: NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -670,7 +670,7 @@ URL: https://livingwitharthritis.org.uk/faq/best-exercises-arthritis
 Last updated: 2026-09-19
 Clinical review: check the status displayed on the source page.
 Q: What are the best exercises for people with arthritis?
-A: Low-impact walking, swimming and gentle strength training are ideal for most people with arthritis when progressed gradually.
+A: Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.
 
 ## Arthritis Glossary: 110+ UK Terms Explained
 URL: https://livingwitharthritis.org.uk/glossary
@@ -1108,8 +1108,8 @@ URL: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis pain relief
-A: Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.
+Q: How do I relieve arthritis pain?
+A: Use heat for stiff joints or a wrapped cold pack for hot, swollen ones, and keep moving gently. For knee osteoarthritis NICE advises an NSAID gel first, with tablets at the lowest dose for the shortest time; paracetamol and weak opioids should not be offered routinely. Inflammatory arthritis needs specialist treatment.
 Q: What should I do when pain flares?
 A: First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis.
 Q: Can heat or cold help?
@@ -2563,8 +2563,8 @@ URL: https://livingwitharthritis.org.uk/symptoms
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
-Q: Arthritis symptoms: signs and help
-A: Arthritis symptoms explained: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help.
+Q: What are the symptoms of arthritis?
+A: Arthritis symptoms are pain, swelling and stiffness in one or more joints, and difficulty moving the affected joint. Patterns differ by type: osteoarthritis stiffness is usually short, while prolonged morning stiffness can signal inflammatory arthritis. Fatigue, poor sleep and low mood are common too. See a GP if joint pain lasts more than a few days without a clear reason.
 Q: What are the early signs of arthritis?
 A: The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage.
 Q: When should I see a GP about joint pain?

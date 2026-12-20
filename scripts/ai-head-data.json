@@ -54,6 +54,14 @@
     "breadcrumb": "Sources",
     "updatedAt": "2026-12-02"
   },
+  "/conditions/arthritis": {
+    "title": "What Is Arthritis? Types, Symptoms, Causes & Treatment",
+    "description": "What is arthritis? Compare the main types, symptoms and causes, spot urgent warning signs, and learn how diagnosis and treatment work in the UK.",
+    "about": "Arthritis",
+    "question": "What is arthritis? Types, symptoms and next steps",
+    "answer": "Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.",
+    "updatedAt": "2026-11-26"
+  },
   "/conditions/osteoarthritis": {
     "title": "Osteoarthritis Guide: Symptoms, Treatment & Exercises",
     "description": "Osteoarthritis symptoms, diagnosis and treatment: tailored exercise, weight management, pain relief, aids and when surgery may be considered.",
@@ -809,6 +817,14 @@
         "a": "There is no proven natural alternative to steroids for PMR — untreated inflammation can damage tissue and increase the risk of GCA. A Mediterranean diet, exercise and bone-protection medicines support steroid treatment rather than replace it."
       }
     ]
+  },
+  "/guides/painkillers-and-nsaids": {
+    "title": "Painkillers & NSAIDs for Arthritis | UK Guide",
+    "description": "UK guide to painkillers and NSAIDs for arthritis: topical gels, ibuprofen, naproxen, paracetamol, codeine — what to use, avoid, and review.",
+    "about": "Arthritis painkillers and NSAIDs",
+    "question": "What is the best painkiller for arthritis?",
+    "answer": "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
+    "updatedAt": "2026-12-20"
   },
   "/guides/newly-diagnosed": {
     "title": "Newly Diagnosed With Arthritis: UK First Steps Checklist",
@@ -7412,9 +7428,9 @@
     "title": "Best Exercises for Arthritis | UK FAQ",
     "description": "Low-impact walking, swimming and gentle strength training for arthritis, with UK-safe tips for flares and progression.",
     "question": "What are the best exercises for people with arthritis?",
-    "answer": "Low-impact walking, swimming and gentle strength training are ideal for most people with arthritis when progressed gradually.",
+    "answer": "Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.",
     "updatedAt": "2026-09-19",
-    "bodyHtml": "<h2>What are the best exercises for people with arthritis?</h2>\n<p><strong>Quick answer:</strong> Low-impact cardio (walking, swimming, cycling), light strength training two to three times a week, and daily flexibility work are the safest starting mix for most people with osteoarthritis or inflammatory arthritis. They reduce pain, protect joints and improve day-to-day function when progressed gradually.</p>\n<h2>Low-impact cardio</h2>\n<p>Aim for about 30 minutes of walking most days if tolerated, or swimming, water aerobics, cycling or an elliptical trainer. These raise heart rate without the jarring load of running. Build time before intensity. On flare days, shorten the session rather than stopping for weeks.</p>\n<h2>Strength training</h2>\n<p>Strong muscles support arthritic joints. Use light weights, resistance bands or bodyweight (wall push-ups, sit-to-stands) two to three times a week. Start light and progress slowly. Stop for sharp joint pain; mild muscle fatigue is expected. NICE-aligned care treats exercise as a core treatment for osteoarthritis, not an optional extra.</p>\n<h2>Flexibility and stretching</h2>\n<p>Gentle yoga, tai chi and daily stretches held 15–30 seconds reduce morning stiffness and keep range of motion. Avoid forcing a hot, swollen joint to end range.</p>\n<h2>Tips for safe exercise in the UK</h2>\n<p>Warm up for five minutes, ice after if a joint swells, plan rest days between harder sessions, and consider NHS physiotherapy self-referral where available. This is general UK information, not personal medical advice. Seek urgent help for a hot swollen joint with fever or sudden inability to move a joint.</p>",
+    "bodyHtml": "<h2>What are the best exercises for people with arthritis?</h2>\n<p>Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.</p>\n<h2>Low-impact cardio</h2>\n<p>Aim for about 30 minutes of walking most days if tolerated, or swimming, water aerobics, cycling or an elliptical trainer. These raise heart rate without the jarring load of running. Build time before intensity. On flare days, shorten the session rather than stopping for weeks.</p>\n<h2>Strength training</h2>\n<p>Strong muscles support arthritic joints. Use light weights, resistance bands or bodyweight (wall push-ups, sit-to-stands) two to three times a week. Start light and progress slowly. Stop for sharp joint pain; mild muscle fatigue is expected. NICE-aligned care treats exercise as a core treatment for osteoarthritis, not an optional extra.</p>\n<h2>Flexibility and stretching</h2>\n<p>Gentle yoga, tai chi and daily stretches held 15–30 seconds reduce morning stiffness and keep range of motion. Avoid forcing a hot, swollen joint to end range.</p>\n<h2>Tips for safe exercise in the UK</h2>\n<p>Warm up for five minutes, ice after if a joint swells, plan rest days between harder sessions, and consider NHS physiotherapy self-referral where available. This is general UK information, not personal medical advice. Seek urgent help for a hot swollen joint with fever or sudden inability to move a joint.</p>",
     "breadcrumb": "Best exercises for arthritis",
     "about": "Arthritis exercise"
   },

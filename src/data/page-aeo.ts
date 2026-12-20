@@ -230,11 +230,11 @@ question: "What is knee arthritis?",
       "Foot and ankle arthritis can cause pain, stiffness and difficulty walking or finding comfortable shoes. Osteoarthritis and inflammatory arthritis can affect these joints in different ways. Supportive footwear and suitable exercise may help symptoms; ask your GP, physiotherapist or podiatrist which options fit your condition.",
   
     faqs: [
-      { q: "What are the first signs of foot or ankle arthritis?", a: "Morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling after walking, and shoes that feel tight over a bony bump on the big toe joint." },
-      { q: "What is the best footwear for foot arthritis?", a: "Choose a wide, deep toe box, firm heel counter, cushioned or rocker sole, low heel and adjustable fastenings. Removable insoles leave room for orthotics." },
-      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing, towel scrunches, gentle calf raises and single-leg balance near a counter. Warm the foot first and stop short of sharp pain." },
-      { q: "Can NHS podiatry help?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where available. Podiatrists assess biomechanics and can prescribe custom orthotics." },
-      { q: "When should I see a GP about foot or ankle pain?", a: "If pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red joint with fever." },
+      { q: "What are the first signs of foot or ankle arthritis?", a: "Early signs include morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling around the joint after walking, and shoes that suddenly feel tight over a bony bump on top of the big toe joint." },
+      { q: "What is the best footwear for foot arthritis?", a: "Look for a wide, deep toe box, a firm heel counter, cushioned sole, low heel (under 2.5 cm) and adjustable fastenings. For big toe arthritis, a stiff or rocker sole reduces bending at the painful joint. Removable insoles leave room for orthotics." },
+      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing with the big toe, towel scrunches, gentle calf raises and single-leg balance near a counter maintain mobility and stability. Stop short of sharp pain and warm the foot first. See our ankle arthritis exercises guide for a full routine." },
+      { q: "Can NHS podiatry help with foot arthritis?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where your area allows it. Podiatrists assess biomechanics, advise on footwear and can prescribe custom orthotics that redistribute pressure away from painful joints." },
+      { q: "When should I see a GP about foot or ankle pain?", a: "Book an appointment if pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red, swollen joint with fever — that can be infection or acute crystal arthritis." },
     ],
   }),
   "/conditions/juvenile-arthritis": withDefaults({
@@ -467,7 +467,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
       "Living With Arthritis is an independent UK charity (no. 1218461), founded by David Williams. Free resources support adults with arthritis and their carers through practical information, not personal medical advice. Explore arthritis and PIP guides, an evidence diary, flare plans, home exercises, a symptom tracker and community support.",
     faqs: [
-      { q: "What does Living With Arthritis offer for free?", a: "Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed." },
+      { q: "What does Living With Arthritis offer for free?", a: "Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status." },
       { q: "Who is Living With Arthritis for?", a: "Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team." },
       { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
       { q: "What is the charity number?", a: "1218461 (England and Wales)." },
@@ -512,7 +512,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
       "Arthritis can be a disability under the Equality Act 2010 when it has a substantial, long-term effect on day-to-day activities. That can trigger reasonable adjustments. Access to Work may fund equipment, travel or support. Speak to your employer or Acas for practical next steps.",
     faqs: [
-      { q: "What is Access to Work?", a: "A UK government grant that can help pay for workplace support if a disability or health condition affects your job." },
+      { q: "What is Access to Work?", a: "Access to Work is a government scheme that can help fund support or equipment you need to do your job if you have a disability or health condition. You apply on GOV.UK." },
       { q: "Do I have to tell my employer?", a: "You are not forced to disclose, but sharing enough for reasonable adjustments is often needed for legal protection to apply in practice." },
     ],
   }),
