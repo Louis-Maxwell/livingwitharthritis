@@ -96,7 +96,7 @@ export default function EditorialStandards() {
 
           <Section icon={UserCheck} title="Medical review process">
             <p>
-              Clinical review is carried out by Louis Maxwell, {maxwell.title} ({maxwell.credential}), page by page. A page only shows a reviewer and
+              Clinical review is carried out by Louis Maxwell, {maxwell.title} (HCPC PH128483), page by page. A page only shows a reviewer and
               review date when that review has been completed and recorded, and
               we revisit pages when NHS or NICE guidance changes.
             </p>
