@@ -113,7 +113,7 @@ A: Free arthritis guides, a step-by-step PIP claim guide, a printable PIP eviden
 Q: Who is Living With Arthritis for?
 A: Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team.
 Q: Who runs Living With Arthritis?
-A: Living With Arthritis was founded by David Williams. Louis Maxwell, a physiotherapist and Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content.
+A: Living With Arthritis was founded by David Williams. Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content.
 Q: What is the charity number?
 A: 1218461 (England and Wales).
 Q: Where is the charity based?
@@ -9283,7 +9283,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Painkillers in later life with arthritis: safer use and what to check (UK guide)
-A: Painkillers can still help arthritis in later life, but they need more care as you get older, because the body clears medicines more slowly, you are more likely to take other medicines that interact, and side effects such as drowsiness, constipation, stomach bleeding and kidney strain matter more. For osteoarthritis, NICE puts exercise first, recommends an anti-inflammatory gel for knee osteoarthritis, and says oral anti-inflammatories should be used at the lowest effective dose for the shortest time, with stomach protection. NICE also says paracetamol and weak opioids such as codeine should not be offered routinely. Check every label for hidden paracetamol or ibuprofen, and ask a pharmacist before adding anything new.
+A: Painkillers can still help arthritis in later life, but they need more care as you get older. For osteoarthritis, NICE puts exercise first, recommends an anti-inflammatory gel for knee osteoarthritis, and says oral anti-inflammatories should be used at the lowest effective dose for the shortest time, with stomach protection. Ask a pharmacist before adding anything new.
 Reference: NICE NG226: Osteoarthritis in over 16s — recommendations on pain medicines — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS: Paracetamol for adults — https://www.nhs.uk/medicines/paracetamol-for-adults/
 Reference: NHS: Ibuprofen for adults — https://www.nhs.uk/medicines/ibuprofen-for-adults/
