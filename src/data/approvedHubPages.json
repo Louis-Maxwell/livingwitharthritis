@@ -339,8 +339,8 @@
   },
   "/guides/arthritis-pain-relief": {
     "title": "Arthritis pain relief",
-    "seoTitle": "Arthritis Pain Relief: What Helps & When to Get Help",
-    "description": "Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.",
+    "seoTitle": "Arthritis Pain Relief: Safe Steps That Help at Home",
+    "description": "Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.",
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -391,6 +391,16 @@
           {
             "name": "Kingston and Richmond NHS: managing an RA flare",
             "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management"
+          }
+        ],
+        "links": [
+          {
+            "label": "Shoulder pain relief: safe self-care and GP advice",
+            "href": "/guides/shoulder-pain-relief"
+          },
+          {
+            "label": "Hip pain treatment: exercises, relief and GP advice",
+            "href": "/conditions/hip-arthritis"
           }
         ]
       },
