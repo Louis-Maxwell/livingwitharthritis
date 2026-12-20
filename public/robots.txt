@@ -15,6 +15,20 @@
 
 User-agent: ia_archiver
 Allow: /
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+Disallow: /search?
+Disallow: /*?q=
+Disallow: /*&q=
+Disallow: /*?_r=
+Disallow: /*&*_r=
 
 User-agent: archive.org_bot
 Allow: /
@@ -433,6 +447,57 @@ Disallow: /*?_r=
 Disallow: /*&*_r=
 
 User-agent: meta-externalagent
+Allow: /
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+Disallow: /search?
+Disallow: /*?q=
+Disallow: /*&q=
+Disallow: /*?_r=
+Disallow: /*&*_r=
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+Disallow: /search?
+Disallow: /*?q=
+Disallow: /*&q=
+Disallow: /*?_r=
+Disallow: /*&*_r=
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+Disallow: /search?
+Disallow: /*?q=
+Disallow: /*&q=
+Disallow: /*?_r=
+Disallow: /*&*_r=
+
+User-agent: MistralAI-User
 Allow: /
 Disallow: /admin/
 Disallow: /admin$
