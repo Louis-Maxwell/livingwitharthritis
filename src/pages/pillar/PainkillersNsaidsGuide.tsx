@@ -6,7 +6,6 @@ import { Link, useLocation } from "react-router-dom";
 import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
-import AnswerBox from "@/components/seo/AnswerBox";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
@@ -14,6 +13,8 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_PAINKILLERS_NSAIDS } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import ArticleFaqSection from "@/components/article/ArticleFaqSection";
+import { PAGE_AEO } from "@/data/page-aeo";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
@@ -157,6 +158,7 @@ export default function PainkillersNsaidsGuide() {
           { name: "Painkillers & NSAIDs" },
         ]}
         lastReviewed="2026-09-15"
+        faqs={(PAGE_AEO["/guides/painkillers-and-nsaids"].faqs ?? []).map((f) => ({ question: f.q, answer: f.a }))}
         idPrefix="nsaids-guide"
       />
       <Header />
@@ -167,20 +169,16 @@ export default function PainkillersNsaidsGuide() {
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/painkillers-and-nsaids" />
+          <AeoEnhancement route="/guides/painkillers-and-nsaids" faqs={[]} injectSchema={false} hideReviewBadge />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Painkillers and NSAIDs are among the most used arthritis treatments in the UK.
             This guide explains topical gels, oral NSAIDs, paracetamol and weak opioids —
             what NICE recommends, what to avoid long-term, and when to ask for a review.
             Educational information only; check with your GP or pharmacist before changing medicines.
           </p>
-          <AnswerBox question="What is the best painkiller for arthritis?" reviewed="2026-06-13">
-            <p>
-              There is no single "best" painkiller. It depends on which joints are affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory (NSAID) gel for the knee and considering one for other joints, including the hand. If a topical medicine does not help or is unsuitable, a clinician may consider an oral NSAID after checking your risks. Paracetamol and weak opioids are not routine treatments for osteoarthritis.
-            </p>
-          </AnswerBox>
           <TableOfContents html={html} />
           <ArticleHtmlWithNextStep html={html} path="/guides/painkillers-and-nsaids" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
+          <ArticleFaqSection faqs={(PAGE_AEO["/guides/painkillers-and-nsaids"].faqs ?? []).map((f) => ({ question: f.q, answer: f.a }))} />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

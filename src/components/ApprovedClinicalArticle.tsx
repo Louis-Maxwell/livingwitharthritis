@@ -155,7 +155,7 @@ export default function ApprovedClinicalArticle({
             <ul className="list-disc pl-6">
               {draft.sources.map(([url, label]) => (
                 <li key={url}>
-                  <a href={url} className="underline">
+                  <a href={url} target="_blank" rel="noopener noreferrer" className="underline">
                     {label}
                   </a>
                 </li>

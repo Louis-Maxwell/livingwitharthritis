@@ -60,7 +60,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     ],
 question: "What is osteoarthritis?",
     answer:
-      "Osteoarthritis (OA) is the UK's most common arthritis, involving changes in cartilage and other joint tissues, most often in knees, hips, hands and spine. Pain is usually worse with use; morning stiffness typically lasts under 30 minutes. NICE NG226 recommends therapeutic exercise and weight management where relevant as core care.",
+      "Osteoarthritis affects the tissues of a joint and can cause pain, stiffness and difficulty with movement. It commonly affects knees, hips and hands. Treatment is tailored to your needs; exercise and, where relevant, weight management are central parts of care. Medicines, aids or surgery may be considered when appropriate.",
     updatedAt: "2026-11-11",
     takeaways: [
       "There is no cure that reverses osteoarthritis, but exercise, pacing, weight advice where relevant and the right pain relief help many people.",
@@ -394,6 +394,22 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer: "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.",
     faqs: [{"q": "How long do arthritis flares last?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}, {"q": "Should I stop all exercise in a flare?", "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."}, {"q": "Where is the printable flare plan?", "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."}, {"q": "When is a flare an emergency?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}],
   }),
+  // Quick Answer and FAQs summarise this guide's own NICE NG226 / NHS-cited
+  // sections below. No reviewer is claimed for this summary: the route has
+  // no recorded clinical review in src/data/reviewRecords.json.
+  "/guides/painkillers-and-nsaids": withDefaults({
+    question: "What is the best painkiller for arthritis?",
+    answer:
+      "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
+    reviewer: undefined,
+    updatedAt: "2026-12-20",
+    faqs: [
+      { q: "Can I take ibuprofen and naproxen together?", a: "Do not combine two oral NSAIDs, such as ibuprofen and naproxen, unless a clinician explicitly directs it. Risks rise without clear extra benefit. Check with a pharmacist before adding any over-the-counter painkiller to prescribed medication." },
+      { q: "Is paracetamol still first-line for osteoarthritis?", a: "No. NICE downgraded paracetamol in 2022 after evidence reviews showed only modest benefit at best. It remains useful for short-term, mild pain, for topping up an NSAID at flare-ups, and for people who cannot take NSAIDs." },
+      { q: "Are opioids recommended for osteoarthritis?", a: "NICE no longer recommends routine opioid use for osteoarthritis. Weak opioids are reserved for short courses when other treatments have genuinely been tried, with a clear plan to stop within weeks agreed with a clinician." },
+      { q: "When should I ask for a painkiller review?", a: "Ask for a review if you have taken a daily NSAID for more than 3 months without a recent kidney and blood-pressure check, if you take an opioid without a structured review, if painkillers are not working, or if you get indigestion, black stools or unusual bruising." },
+    ],
+  }),
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
     answer:
@@ -459,7 +475,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     faqs: [
       { q: "What does Living With Arthritis offer for free?", a: "Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed." },
       { q: "Who is Living With Arthritis for?", a: "Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team." },
-      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, a physiotherapist and Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
+      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
       { q: "What is the charity number?", a: "1218461 (England and Wales)." },
       { q: "Where is the charity based?", a: "We are a UK charity (England and Wales, no. 1218461) serving people across the United Kingdom online. Living With Arthritis operates UK-wide online and by phone, and does not publish a street address. Contact info@livingwitharthritis.org.uk or 07760 512 084." },
     ],
