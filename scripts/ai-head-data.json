@@ -486,8 +486,8 @@
     "summaryReviewNote": "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision."
   },
   "/conditions/hip-arthritis": {
-    "title": "Hip Arthritis: Symptoms, Exercises & Treatment (UK)",
-    "description": "Groin or hip pain and stiffness? Learn the signs of hip arthritis, exercises that help, treatment options and when to see a GP.",
+    "title": "Hip Pain Treatment: Exercises, Relief and GP Advice",
+    "description": "Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks.",
     "about": "Hip osteoarthritis",
     "question": "What is hip arthritis?",
     "answer": "Hip arthritis is joint damage — usually osteoarthritis — of the hip, causing groin or buttock pain, stiffness and difficulty putting on socks or shoes. Physio-led strengthening, weight management and, when severe, hip replacement (over 100,000 done in the UK each year) provide long-term relief.",
@@ -878,8 +878,8 @@
     ]
   },
   "/guides/arthritis-pain-relief": {
-    "title": "Arthritis Pain Relief: What Helps & When to Get Help",
-    "description": "Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.",
+    "title": "Arthritis Pain Relief: Safe Steps That Help at Home",
+    "description": "Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.",
     "question": "How do I relieve arthritis pain today?",
     "answer": "Use heat on stiff joints or a wrapped cold pack on hot, swollen ones, keep moving gently, and use pain relief your pharmacist or GP says suits you, such as an NSAID gel for knee osteoarthritis. Get same-day help for a hot, red, swollen joint with fever. Reviewed by Louis Maxwell, HCPC PH128483.",
     "updatedAt": "2026-11-04",
@@ -7102,8 +7102,8 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/benefits-pip": {
-    "title": "PIP for Arthritis: Points & Claims | Living With Arthritis",
-    "description": "How to claim PIP for arthritis: daily living and mobility points, the evidence that strengthens your claim, assessments, decisions and appeals.",
+    "title": "How to Claim PIP for Arthritis: Points and Evidence",
+    "description": "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     "breadcrumb": "Benefits and PIP guide",

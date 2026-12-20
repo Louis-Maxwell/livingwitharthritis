@@ -1,7 +1,7 @@
 {
   "/guides/shoulder-pain-relief": {
     "path": "/guides/shoulder-pain-relief",
-    "title": "Shoulder pain: safe self-care and when to get help",
+    "title": "Shoulder Pain Relief: Safe Self-Care and GP Advice",
     "change": "Replace the guide and FAQ copy. Remove the universal 4/10 exercise rule, fixed medicine frequency, recovery promises and six-week wait for GP review.",
     "sections": [
       {
@@ -268,7 +268,7 @@
   },
   "/blog/best-plantar-fasciitis-shoes-women-uk": {
     "path": "/blog/best-plantar-fasciitis-shoes-women-uk",
-    "title": "Shoes for plantar fasciitis: a practical fit guide",
+    "title": "Plantar Fasciitis Shoes for Women: Fit and Comfort",
     "change": "Replace article body and metadata. Remove CKS-scope discussion and unsupported product-ranking implications; retain women-focused search route without gender-specific efficacy claims.",
     "sections": [
       {

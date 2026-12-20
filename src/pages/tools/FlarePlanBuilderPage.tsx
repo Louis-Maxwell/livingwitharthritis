@@ -10,6 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import FlarePlanBuilder from "@/components/tools/FlarePlanBuilder";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import AnswerBox from "@/components/seo/AnswerBox";
 import { enforceTitle } from "@/lib/seoMeta";
 import {
   FLARE_BUILDER_DESCRIPTION,
@@ -116,6 +117,16 @@ export default function FlarePlanBuilderPage() {
         </div>
 
         <main id="main-content" className="container mx-auto px-5 md:px-10 pb-16 md:pb-24 max-w-3xl">
+          <div className="no-print">
+            <AnswerBox question="How do I make an arthritis flare plan?">
+              <p>
+                Answer eight plain-English questions about your arthritis, what helps,
+                medicines your own clinician has agreed, and who to contact. You will get a
+                one-page flare plan to print, save as a PDF, or keep on your phone. It is
+                general information, not a diagnosis or a personal treatment plan.
+              </p>
+            </AnswerBox>
+          </div>
           <div className="no-print">
             <EducationalDisclaimerBox
               lastReviewed="2026-12-12"
