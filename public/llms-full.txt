@@ -401,7 +401,7 @@ A: Our hand exercises guide walks through a short daily routine — finger bends
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
-## Hip Arthritis: Symptoms, Exercises & Treatment (UK)
+## Hip Pain Treatment: Exercises, Relief and GP Advice
 URL: https://livingwitharthritis.org.uk/conditions/hip-arthritis
 Last updated: 2026-07-01
 Clinical review: check the status displayed on the source page.
@@ -1103,13 +1103,13 @@ Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 
-## Arthritis Pain Relief: What Helps & When to Get Help
+## Arthritis Pain Relief: Safe Steps That Help at Home
 URL: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
 Q: Arthritis pain relief
-A: Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.
+A: Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.
 Q: What should I do when pain flares?
 A: First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis.
 Q: Can heat or cold help?
@@ -1171,7 +1171,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## PIP for Arthritis: Points & Claims | Living With Arthritis
+## How to Claim PIP for Arthritis: Points and Evidence
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
