@@ -109,7 +109,7 @@ Clinical review: check the status displayed on the source page.
 Q: Who is Living With Arthritis?
 A: Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and not part of any other arthritis organisation. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.
 Q: What does Living With Arthritis offer for free?
-A: Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed.
+A: Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status.
 Q: Who is Living With Arthritis for?
 A: Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team.
 Q: Who runs Living With Arthritis?
@@ -270,6 +270,13 @@ Last updated: 2026-09-19
 Clinical review: check the status displayed on the source page.
 Q: What are the best exercises for ankylosing spondylitis?
 A: Daily spinal mobility plus low-impact cardio such as swimming are foundational for AS; treat movement as medicine and stop for sharp inflammatory pain.
+
+## What Is Arthritis? Types, Symptoms, Causes & Treatment
+URL: https://livingwitharthritis.org.uk/conditions/arthritis
+Last updated: 2026-11-26
+Clinical review: check the status displayed on the source page.
+Q: What is arthritis? Types, symptoms and next steps
+A: Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.
 
 ## Is My Back Pain Arthritis? Signs & When to See a GP
 URL: https://livingwitharthritis.org.uk/conditions/back-pain
@@ -1907,6 +1914,13 @@ A: You can have both. If new symmetrical joint swelling develops, see your GP wi
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
+
+## Painkillers & NSAIDs for Arthritis | UK Guide
+URL: https://livingwitharthritis.org.uk/guides/painkillers-and-nsaids
+Last updated: 2026-12-20
+Clinical review: check the status displayed on the source page.
+Q: What is the best painkiller for arthritis?
+A: There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.
 
 ## Paracetamol vs Ibuprofen for Arthritis Pain
 URL: https://livingwitharthritis.org.uk/guides/paracetamol-vs-ibuprofen-for-arthritis
