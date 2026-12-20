@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { PAGE_AEO } from "@/data/page-aeo";
+import { htmlToPlainText } from "@/lib/sanitize";
 import hubPages from "@/data/approvedHubPages.json";
 import { PIP_GUIDE_ANSWER } from "@/data/benefitsGuides/pipGuideContent";
 import { pipGuideVisibleFaqs } from "@/data/benefitsGuides/pipGuideHead";
@@ -20,8 +21,7 @@ const buildStaticArticleInner = buildStaticArticleInnerRaw as (data: HeadData) =
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 const read = (path: string) => readFileSync(path, "utf8");
-const textOf = (html: string) =>
-  html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+const textOf = (html: string) => htmlToPlainText(html);
 const hubs = hubPages as unknown as Record<
   string,
   {
