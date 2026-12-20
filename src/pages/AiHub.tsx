@@ -142,9 +142,11 @@ export default function AiHub() {
             </li>
           </ul>
           <p className="mt-4 text-sm">
-            Every article carries JSON-LD <code>Article</code>, <code>MedicalWebPage</code>,{" "}
-            <code>FAQPage</code> and <code>HowTo</code> schemas with <code>author</code>,{" "}
-            <code>reviewedBy</code> and <code>publisher</code> attribution.
+            Articles carry JSON-LD <code>Article</code> and <code>MedicalWebPage</code>{" "}
+            schemas with <code>author</code> and <code>publisher</code> attribution;{" "}
+            <code>FAQPage</code> and <code>HowTo</code> appear where the page shows
+            matching questions or steps. A <code>reviewedBy</code> reviewer is named
+            only where that review is recorded for the page.
           </p>
         </div>
 

@@ -90,7 +90,7 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
       delete node.reviewedBy;
       delete node.lastReviewed;
       if (review) {
-        node.reviewedBy = { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell", identifier: "HCPC PH128483" };
+        node.reviewedBy = { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" };
         node.lastReviewed = review;
       }
     }

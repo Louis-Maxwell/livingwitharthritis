@@ -98,7 +98,17 @@ function pilotSectionHtml(slug) {
     `<ul>${sources}</ul></section>`;
 }
 
-export function buildCityHubHtml(city, assetTags = "") {
+/** Root Organization/WebSite scripts from index.html, so the city hub's
+ * publisher/isPartOf @id references resolve for non-JS crawlers instead of
+ * dangling. Same id'd static copies every other route ships. */
+export function rootSchemaScripts(indexHtml) {
+  const source = indexHtml ?? readFileSync(resolve("index.html"), "utf8");
+  return [...source.matchAll(/<script id="root-(?:organization|website)-jsonld"[^>]*>[\s\S]*?<\/script>/g)]
+    .map((m) => `    ${m[0]}`)
+    .join("\n");
+}
+
+export function buildCityHubHtml(city, assetTags = "", rootSchema = rootSchemaScripts()) {
   const { title, description } = normalizeStaticMeta({
     title: `Arthritis Support in ${city.name} | Living With Arthritis`,
     description: city.description ||
@@ -154,6 +164,7 @@ export function buildCityHubHtml(city, assetTags = "") {
     <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
     <meta name="twitter:title" content="${escapeHtml(`Arthritis Support in ${city.name}`)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
+${rootSchema}
     <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
     <script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

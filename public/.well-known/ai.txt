@@ -24,6 +24,7 @@ Disambiguation: Independent charity, not part of any other arthritis organisatio
 Geographic-HQ: United Kingdom (national charity)
 Geographic-Scope: United Kingdom (England, Scotland, Wales, Northern Ireland)
 Contact: info@livingwitharthritis.org.uk
+Helpline: 07760 512 084, Monday to Friday, 10am to 4pm (UK time)
 
 # License
 License: CC-BY-4.0 (attribution required; source URL must be cited)

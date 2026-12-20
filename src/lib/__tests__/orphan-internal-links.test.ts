@@ -33,6 +33,11 @@ describe("orphan internal linking (static layer)", () => {
     });
     expect(html).toContain('href="/uk/london/physiotherapy"');
     expect(html).toContain('href="/uk/london/diet-support"');
+    // Publisher/isPartOf @ids must resolve in the static document itself.
+    expect(html).toContain('id="root-organization-jsonld"');
+    expect(html).toContain('id="root-website-jsonld"');
+    expect(html).toContain('"1218461"');
+    expect(html).not.toContain("LocalBusiness");
   });
 
   it("site index links the standalone pages", () => {
