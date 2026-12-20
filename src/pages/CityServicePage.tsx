@@ -52,7 +52,8 @@ const CityServicePage = () => {
     const sLabel = serviceLabel[service];
     const path = `/uk/${city.slug}/${service}`;
     const url = `${BASE}${path}`;
-    const title = `${sLabel} for Arthritis in ${city.name} (${city.region}) — Local UK Guide`;
+    const fullTitle = `${sLabel} for Arthritis in ${city.name} (${city.region}) — Local UK Guide`;
+  const title = fullTitle.length <= 60 ? fullTitle : `${sLabel} for Arthritis in ${city.name}`;
     const description =
       `Find ${sLabel.toLowerCase()} for arthritis in ${city.name}: local services, waiting-time tips and practical next steps near you.`;
 
@@ -108,7 +109,8 @@ const CityServicePage = () => {
   const path = `/uk/${city.slug}/${service}`;
   const url = `${BASE}${path}`;
   const sLabel = serviceLabel[service];
-  const title = `${sLabel} for Arthritis in ${city.name} (${city.region}) — Local UK Guide`;
+  const fullTitle = `${sLabel} for Arthritis in ${city.name} (${city.region}) — Local UK Guide`;
+  const title = fullTitle.length <= 60 ? fullTitle : `${sLabel} for Arthritis in ${city.name}`;
   const description =
     `Find ${sLabel.toLowerCase()} for arthritis in ${city.name}: local services, waiting-time tips and practical next steps near you.`;
   const Icon = serviceIcon[service];
