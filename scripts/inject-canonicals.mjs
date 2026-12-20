@@ -594,7 +594,7 @@ function headDataForRaw(route, override) {
     };
   }
 
-  if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
+  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, APPROVED_HUB_HEADS[route]);
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (route === "/blog" && data) {
@@ -680,16 +680,63 @@ function headDataFor(route, override) {
     : data;
   return withRouteOgImage(route, withFaqs);
 }
+// Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
+// site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
+// arthritis-treatment 19, donate 18). Descriptive anchors only; no new
+// clinical claims.
+const KEY_PAGE_LINKS = [
+  { path: '/conditions/arthritis-treatment', title: 'Arthritis treatment: exercise, medicines and surgery' },
+  { path: '/guides/uk-arthritis', title: 'Arthritis care in the UK: your next steps' },
+  { path: '/tools/flare-plan-builder', title: 'Build your arthritis flare plan' },
+  { path: '/donate', title: 'Donate to Living With Arthritis' },
+];
+const KEY_LINK_HUBS = new Set([
+  '/', '/guides', '/exercises', '/living-with-arthritis', '/arthritis-flare-ups',
+  '/conditions/osteoarthritis', '/conditions/rheumatoid-arthritis',
+]);
+// Standalone pages with no parent route; orphaned in raw HTML at the
+// 20 Dec 2026 scan, so the site index (and About) link them explicitly.
+const SINGLETON_LINKS = [
+  { path: '/ai', title: 'AI Systems Hub' },
+  { path: '/trusted-local-services', title: 'Trusted local services' },
+  { path: '/evidence-register', title: 'Evidence Register: NHS, NICE and research sources' },
+  { path: '/corrections-policy', title: 'Corrections policy' },
+  { path: '/magazine', title: 'Monthly Magazine' },
+];
+
 function headDataForInner(route, override) {
 
   const data = withRenderedBody(route, baseHeadDataFor(route, override));
   if (override || !data || data.noindex || route.startsWith('/blog/')) return data;
+  return augmentRelatedLinks(route, data);
+}
+
+function augmentRelatedLinks(route, data) {
+  if (!data || data.noindex) return data;
+  const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
   const children = SITEMAP_PATHS.filter((path) =>
-    (path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
+    (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
-    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)));
-  if (!children.length) return data;
-  const links = [...(data.relatedLinks || []), ...children.map((path) => {
+    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
+    // Exercise condition variants have no /exercises/<joint> hub route, so
+    // the exercises hub is their parent in the static link graph.
+    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)) ||
+    // City service pages live under /uk/<city>/<topic> while their hub is
+    // /arthritis-support/<city> (write-city-hub-html.mjs adds the same
+    // links, as it overwrites city hub documents after this step).
+    (cityHub && path.startsWith(`/uk/${cityHub[1]}/`)));
+  const extra = [
+    ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
+    ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
+  ].filter((link) => link.path !== route && SITEMAP_PATHS.includes(link.path));
+  // Approved-hub heads use {href,label}; the static renderer expects
+  // {path,title}, so normalise before merging or those links never render.
+  const existing = (data.relatedLinks || []).map((link) => ({
+    path: link.path || link.href,
+    title: link.title || link.label,
+  })).filter((link) => link.path && link.title);
+  if (!children.length && !extra.length) return { ...data, relatedLinks: existing };
+  const links = [...existing, ...extra, ...children.map((path) => {
     const child = baseHeadDataFor(path);
     return { path, title: child.breadcrumb || child.question || child.title };
   })];
