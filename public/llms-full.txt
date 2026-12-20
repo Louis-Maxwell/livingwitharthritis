@@ -2220,13 +2220,13 @@ URL: https://livingwitharthritis.org.uk/guides/topical-nsaid-vs-oral-nsaid-arthr
 Last updated: 2026-07-04
 Clinical review: check the status displayed on the source page.
 Q: Is topical ibuprofen gel as good as oral ibuprofen for arthritis?
-A: For knee and hand osteoarthritis, NICE now recommends topical NSAID gels as first-line — they work almost as well as oral NSAIDs for pain but with a fraction of the stomach, kidney and cardiovascular risk. Oral NSAIDs remain useful for deep joints (hip, spine) or widespread inflammation but should be used at the lowest effective dose for the shortest possible time.
+A: There is no single answer for every joint or person. If medicine is needed for osteoarthritis, NICE recommends offering a topical NSAID for the knee and considering one for other joints, including the hand. Diclofenac gel can cause fewer side effects than tablets, but it can still cause side effects. If a topical medicine does not help or is unsuitable, a clinician may consider an oral NSAID after checking your risks.
 Q: When would you pick Topical NSAID gel?
-A: Hand or knee OA; localised joint pain; older adults; anyone on multiple medications.
+A: A topical NSAID is an option for knee osteoarthritis and may be considered for other joints, including the hand. Ask a pharmacist or prescriber if you have other health conditions or take other medicines.
 Q: When would you pick Oral NSAID (tablets)?
-A: Hip/spine OA; inflammatory arthritis flares; short bursts under GP supervision.
+A: For osteoarthritis, a clinician may consider tablets if topical medicines do not help or are unsuitable. They check your risks and other medicines first.
 Q: What should I be careful about?
-A: Topical NSAIDs still carry a small systemic absorption risk — avoid on broken skin and follow the pack instructions.
+A: Gels can still cause side effects. Do not apply them to broken skin. Follow the product leaflet. Ask a pharmacist or prescriber if you are unsure whether the gel is suitable for you.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
@@ -4001,14 +4001,14 @@ Reference: GOV.UK: What to do after someone dies — https://www.gov.uk/after-a-
 Reference: GOV.UK: Bereavement Support Payment — https://www.gov.uk/bereavement-support-payment
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
-## Berries and Antioxidants: Food Medicine for Inflammation
+## Berries and Arthritis: What the Evidence Says
 URL: https://livingwitharthritis.org.uk/blog/berries-antioxidants-inflammation
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
-Q: Berries and Antioxidants: Food Medicine for Inflammation
-A: Evidence in this guide frames arthritis pain as multifactorial, with inflammatory and degenerative patterns needing different management. It highlights structured movement, Mediterranean-style anti-inflammatory eating, weight management, heat or cold, and sleep habits as helpful. Start small and track simple weekly outcomes. If you have joint pain and the skin around the joint is swollen and hot, ask for an urgent GP appointment or get help from NHS 111. Seek GP or physiotherapy advice for the other symptoms listed below.
+Q: Berries and Arthritis: What the Evidence Says
+A: Berries can be part of a healthy, balanced diet, but evidence that they reduce arthritis pain or joint inflammation is limited. Berries are not a treatment for arthritis and should not replace prescribed medicines. If a painful joint becomes hot and swollen, ask for an urgent GP appointment or contact NHS 111 where available.
 
 ## Best Anti-Inflammatory Foods for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/best-anti-inflammatory-foods-for-arthritis
@@ -7793,13 +7793,13 @@ Reference: Community Transport Association — https://ctauk.org/
 Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
-## Healthy habits for living well with arthritis as you age (UK)
+## Longevity habits with arthritis: living well as you age
 URL: https://livingwitharthritis.org.uk/blog/longevity-habits-arthritis-patients
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
-Q: Healthy habits for living well with arthritis as you age (UK)
+Q: Longevity habits with arthritis: living well as you age
 A: There is no single secret to living long with arthritis. Regular activity, strength exercise, eating well, sleep, social contact, not smoking and regular medicine reviews support health and independence.
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: Eat well — https://www.nhs.uk/live-well/eat-well/

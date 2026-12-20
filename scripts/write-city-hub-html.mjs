@@ -29,6 +29,26 @@ for (const route of Object.keys(RENDERED_BODIES)) {
   RENDERED_BODIES[route] = RENDERED_BODIES[route].replace(/<a href="\/tools\/waiting-time">[\s\S]*?<\/a>/g, '<a href="/tools/waiting-time"><p>Referral information</p><h3>Rheumatology referral information</h3><p>Check your referral and find out who to contact while you wait.</p></a>');
 }
 
+// /uk/:city/:service pages (src/data/city-services.ts) were orphaned in
+// raw HTML at the 20 Dec 2026 full site scan because this writer
+// overwrites city hub documents after inject-canonicals. Parse the
+// service matrix from its TS source (plain node cannot import it) and
+// link each city's service pages from its hub.
+const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
+const CITY_SERVICE_SLUGS = new Set(
+  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
+);
+const UK_SERVICE_LABELS = Object.fromEntries(
+  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+
+function cityServiceLinksHtml(city) {
+  if (!CITY_SERVICE_SLUGS.has(city.slug)) return "";
+  const items = Object.entries(UK_SERVICE_LABELS).map(([service, label]) =>
+    `<li><a href="/uk/${city.slug}/${service}">${escapeHtml(label)} for arthritis in ${escapeHtml(city.name)}</a></li>`).join("");
+  return `<section><h2>Arthritis services and support in ${escapeHtml(city.name)}</h2><ul>${items}</ul></section>`;
+}
+
 const DIST = resolve("dist");
 
 const DISCLAIMER =
@@ -147,6 +167,7 @@ ${assetTags}
         <h1>Arthritis Support in ${escapeHtml(city.name)}</h1>
         ${sanitizeCityBody(RENDERED_BODIES[`/arthritis-support/${city.slug}`] || `<p>${escapeHtml(description)}</p>`, city.slug)}
         ${pilotSectionHtml(city.slug)}
+        ${cityServiceLinksHtml(city)}
         <p>Living With Arthritis is a <strong>UK national charity</strong> offering free educational guides for people in ${escapeHtml(city.name)}${regionBit} and across the country. We do not run a local clinic list on this page — use the hubs below for evidence-based information, then speak with your GP or rheumatology team about local care.</p>
         <ul>
           <li><a href="/exercises">Exercise hub</a> — joint-friendly movement guides</li>
