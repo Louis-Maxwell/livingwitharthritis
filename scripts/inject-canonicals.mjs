@@ -454,8 +454,10 @@ const RENDERED_BODIES = {
 // (18 posts missing at 14 Dec 2026), so never let one override it.
 delete RENDERED_BODIES["/blog/archive"];
 // These independently rewritten articles must use their current authored bodies,
-// never the longer historical rendered snapshot.
-for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk"]) {
+// never the longer historical rendered snapshot. (driving-with-arthritis-uk:
+// the snapshot truncates the DVLA section mid-word, so its FAQ schema answer
+// was not verbatim in the static body.)
+for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk", "driving-with-arthritis-uk"]) {
   delete RENDERED_BODIES[`/blog/${slug}`];
 }
 // Same counting rule as scripts/lib/route-words.mjs (the word gate).

@@ -36,6 +36,24 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fitSeoDescription, fitSeoTitle } from '../src/lib/technicalSeo.mjs';
 
+/**
+ * FAQ schema answers must be the exact visible section text. Markdown
+ * links render as their label, citation brackets such as [1, 2] stay
+ * visible, and list markers / image tags are not visible words.
+ */
+export function faqAnswerText(raw, markdown = true) {
+  let text = String(raw ?? '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+  if (markdown) {
+    text = text
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/^\s*[-*+]\s+/gm, '')
+      .replace(/[*_`>#]/g, '');
+  }
+  return text.replace(/\s+/g, ' ').trim();
+}
+
 export function extractBlogFaqs(content) {
     if (!content) return [];
     const body = String(content).replace(/\\n/g, '\n');
@@ -46,7 +64,7 @@ export function extractBlogFaqs(content) {
       let m;
       while ((m = re.exec(body)) !== null) {
         const q = htmlToPlainText(m[1]);
-        const a = htmlToPlainText(m[2].split(/<p class="article-disclaimer">/i, 1)[0]);
+        const a = faqAnswerText(htmlToPlainText(m[2].split(/<p class="article-disclaimer">/i, 1)[0]), false);
         // class="q-heading" marks search-question body subheadings, not FAQs.
         if (/^<h[23][^>]*\bq-heading\b/i.test(m[0])) continue;
         if (q.endsWith('?') && a.length > 30) pairs.push({ q, a });
@@ -59,11 +77,7 @@ export function extractBlogFaqs(content) {
     while ((m = re.exec(body)) !== null) {
       const q = m[1].trim();
       const rest = body.slice(m.index + m[0].length);
-      const a = rest
-        .split(/^#{1,3}\s+/m)[0]
-        .replace(/[*_`>#\[\]]/g, '')
-        .replace(/\s+/g, ' ')
-        .trim();
+      const a = faqAnswerText(rest.split(/^#{1,3}\s+/m)[0]);
       if (a.length > 30) pairs.push({ q, a });
       if (pairs.length >= 6) break;
     }
@@ -230,7 +244,16 @@ export function buildEntry(row, extractFaqs, coverMap) {
   };
 
   if (typeof extractFaqs === 'function') {
-    const faqs = extractFaqs(row.content);
+    // The static body moves the direct-answer paragraph up into the Quick
+    // Answer box, so a FAQ answer starting with that exact paragraph is no
+    // longer contiguous visible text under its heading. Drop the duplicated
+    // prefix so the schema answer matches the visible section remainder.
+    const direct = String(row.direct_answer ?? '').replace(/\s+/g, ' ').trim();
+    const faqs = extractFaqs(row.content)
+      .map((f) => (direct && f.a.startsWith(direct)
+        ? { ...f, a: f.a.slice(direct.length).trim() }
+        : f))
+      .filter((f) => f.a.length > 30);
     if (faqs.length >= 2) entry.faqs = faqs;
   }
   return entry;
