@@ -1037,6 +1037,8 @@ export const faqArticles: FaqArticle[] = [
     id: 48,
     slug: 'what-do-physiotherapists-and-occupational-therapists-do-for-arthritis',
     title: 'What Do Physiotherapists and Occupational Therapists Do for Arthritis?',
+    seoTitle: 'Physiotherapy & Occupational Therapy for Arthritis',
+    metaDescription: 'Physiotherapy builds strength, fitness and flexibility with a home exercise plan. Occupational therapy helps with everyday tasks and joint protection.',
     question: 'What do physiotherapists and occupational therapists do for arthritis?',
     quickAnswer:
       "Physiotherapy can help you build strength, fitness and flexibility, and a physiotherapist can set an exercise plan you can follow at home. NICE says adults with rheumatoid arthritis should have access to specialist physiotherapy, and that supervised therapeutic exercise sessions can be considered for people with osteoarthritis.",
