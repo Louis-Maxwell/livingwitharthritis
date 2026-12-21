@@ -90,7 +90,14 @@ describe("GSC Champions 106–108 (29 Oct): flare or something else, waiting for
       const raw = read(c.slug);
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
-      if (json.editorial_review_note) {
+      if (json.editorial_review_note?.startsWith("Clinically reviewed by Louis Maxwell")) {
+        // A note recording an explicit clinical review (e.g.
+        // arthritis-exercise-programme, reviewed 20 December 2026) carries
+        // the named reviewer instead of the pending-correction pin.
+        expect(json.reviewed_by).toBe("Louis Maxwell");
+        expect(json.reviewer_credentials).toMatch(/PH128483/);
+        expect(json.editorial_review_note).toContain("20 December 2026");
+      } else if (json.editorial_review_note) {
         expect(json.reviewed_by).toBeNull();
         expect(json.reviewer_credentials).toBeNull();
         expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
@@ -190,7 +197,14 @@ describe("GSC Champions 106–108 (29 Oct): flare or something else, waiting for
     const covers = new Set<string>();
     for (const slug of slugs) {
       const json = JSON.parse(read(slug)) as Post & { cover?: string; author?: string; editorial_review_note?: string };
-      if (json.editorial_review_note) {
+      if (json.editorial_review_note?.startsWith("Clinically reviewed by Louis Maxwell")) {
+        // arthritis-exercise-programme was replaced 20 December 2026 with a
+        // version clinically reviewed by Louis Maxwell (Band 8 Advanced
+        // Physiotherapy Practitioner, HCPC PH128483).
+        expect(json.reviewed_by).toBe("Louis Maxwell");
+        expect(json.reviewer_credentials).toMatch(/PH128483/);
+        expect(json.editorial_review_note).toContain("20 December 2026");
+      } else if (json.editorial_review_note) {
         expect(json.reviewed_by).toBeNull();
         expect(json.reviewer_credentials).toBeNull();
         expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
