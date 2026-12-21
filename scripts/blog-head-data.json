@@ -663,8 +663,8 @@
         "title": "Best Supplement for Knee Joints? Evidence and Safety"
       },
       {
-        "path": "/blog/ginger-root-natural-anti-inflammatory",
-        "title": "Ginger for Arthritis: Evidence and Safety"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       }
     ]
   },
@@ -1560,12 +1560,12 @@
         "title": "Arthritis and Mental Health: Signs, Self-Help and NHS Support in the UK"
       },
       {
-        "path": "/blog/anxiety-and-arthritis-management",
-        "title": "Anxiety and Arthritis: Why It Happens and How to Manage It"
+        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
+        "title": "Talking therapies for arthritis pain in older age"
       },
       {
-        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "path": "/blog/anxiety-and-arthritis-management",
+        "title": "Anxiety and Arthritis: Why It Happens and How to Manage It"
       }
     ]
   },
@@ -2526,8 +2526,8 @@
         "title": "Depression and Arthritis: When to Ask for Help (UK)"
       },
       {
-        "path": "/blog/anxiety-arthritis-uk-guide",
-        "title": "Managing Anxiety When You Have Arthritis: A UK Guide"
+        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
+        "title": "Talking therapies for arthritis pain in older age"
       },
       {
         "path": "/blog/depression-osteoarthritis-frailty-uk",
@@ -2617,8 +2617,8 @@
         "title": "Fatty Fish and Omega-3s: The Evidence for Arthritis Pain"
       },
       {
-        "path": "/blog/turmeric-curcumin-arthritis-evidence",
-        "title": "Turmeric and Curcumin for Arthritis: What the Evidence Really Shows (UK Guide)"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       }
     ]
   },
@@ -9778,66 +9778,82 @@
         "title": "Best Supplement for Knee Joints? Evidence and Safety"
       },
       {
-        "path": "/blog/glucosamine-vs-collagen",
-        "title": "Glucosamine vs Collagen for Arthritis: Evidence and Safety"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
-        "path": "/blog/collagen-for-arthritis",
-        "title": "Collagen for Arthritis: Evidence, Benefits and Limits"
+        "path": "/blog/glucosamine-vs-collagen",
+        "title": "Glucosamine vs Collagen for Arthritis: Evidence and Safety"
       }
     ]
   },
   "/blog/best-supplements-joint-pain": {
-    "title": "Best Supplements for Joint Pain and Stiffness: UK Evidence",
-    "description": "Explore omega-3, vitamin D, turmeric and glucosamine research, limits of the evidence and supplement safety questions to discuss with a pharmacist.",
-    "question": "Best Supplements for Joint Pain and Stiffness: UK Evidence",
-    "answer": "There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.",
-    "breadcrumb": "Best Supplements for Joint Pain and Stiffness: UK Evidence",
+    "title": "Supplements for Joint Pain: Evidence and Safety",
+    "description": "Explore supplements for joint pain, what guidance says, possible benefits, side effects and medicine interactions. Check with a pharmacist before you buy.",
+    "question": "Supplements for Joint Pain: Evidence and Safety",
+    "answer": "There is no single best supplement for everyone with joint pain. Evidence is mixed or limited, NICE says not to offer glucosamine for osteoarthritis, and a Cochrane review found turmeric may make little or no difference. Vitamin D supports bone health, not arthritis pain. Check with a pharmacist and do not replace prescribed treatment.",
+    "breadcrumb": "Supplements for Joint Pain: Evidence and Safety",
     "about": "Diet & lifestyle",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-21",
     "ogImage": "https://livingwitharthritis.org.uk/openverse/cover-best-supplements-joint-pain.webp",
     "article": {
       "slug": "best-supplements-joint-pain",
-      "title": "Best Supplements for Joint Pain and Stiffness: UK Evidence",
-      "excerpt": "Explore omega-3, vitamin D, turmeric and glucosamine research, limits of the evidence and supplement safety questions to discuss with a pharmacist.",
-      "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.</p><h2>Start with the cause of joint pain</h2><p>Joint pain has different causes. A supplement study in rheumatoid arthritis does not establish a benefit for osteoarthritis or unexplained pain. Discuss persistent or changing symptoms with your GP rather than relying on a product label.</p>\n<table><caption>What current guidance can and cannot tell you</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">Evidence and limits</th><th scope=\"col\">Practical check</th></tr></thead><tbody>\n<tr><th scope=\"row\">Glucosamine</th><td>NICE says not to offer it to manage osteoarthritis because there is no strong evidence of benefit.</td><td>Do not take an online product ranking as a reason to start it. Ask a pharmacist about any product you already use.</td></tr>\n<tr><th scope=\"row\">Turmeric or curcumin</th><td>A <a href=\"https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis\">November 2026 Cochrane review</a> found low-certainty evidence of little or no improvement in knee osteoarthritis pain, function or quality of life versus placebo, with very uncertain harms. Older summaries were more positive. Products differ.</td><td>Some enhanced-absorption products have been linked to liver damage. Check the exact product and medicines first.</td></tr>\n<tr><th scope=\"row\">Ginger</th><td>May help knee osteoarthritis symptoms, but much of the research has been poor quality.</td><td>Digestive side effects and medicine interactions matter; food and extracts are different.</td></tr>\n<tr><th scope=\"row\">Omega-3</th><td>Some rheumatoid-arthritis evidence suggests possible symptom benefit as an addition to drug treatment; this does not prove a benefit for all joint pain.</td><td>Do not alter prescribed rheumatoid-arthritis medicines on this basis. Discuss supplements with your team.</td></tr>\n<tr><th scope=\"row\">Vitamin D</th><td>Important for bones and muscles. General UK vitamin-D advice is not proof that higher doses treat arthritis pain.</td><td>NHS advises considering 10 micrograms daily in autumn and winter for adults; some groups need it all year. Deficiency treatment is an individual clinical decision.</td></tr></tbody></table>\n<h2>Do not stack products or copy trial doses</h2><p>More is not necessarily better. Products may share ingredients, and a research dose may not suit your medicines or health conditions. This guide does not recommend a therapeutic dose, a brand or a supplement trial period.</p>\n<h2>What should I tell my pharmacist?</h2><ul><li>The exact product name, ingredients and amount per dose.</li><li>All prescribed and non-prescription medicines and other supplements.</li><li>Any health conditions, pregnancy or breastfeeding.</li><li>What symptom you hope to change and any side effects you have noticed.</li></ul><p>NHS SPS advises that no interaction information does not mean no interaction is possible. Do not stop conventional medicines without consulting your healthcare professional. Keep complementary products on your medicine list.</p>\n<h2>Warning signs</h2><p>Report new or worsening symptoms to a healthcare professional. If you take turmeric or curcumin and develop dark urine or yellow skin or eyes, stop the product and seek medical advice promptly. For a severe or life-threatening reaction, call 999.</p>\n<h2>Where to go next</h2><p>Read our <a href=\"/blog/medication-supplement-interactions-arthritis\">medicine and supplement interaction guide</a>, <a href=\"/blog/ginger-vs-turmeric-for-arthritis\">ginger and turmeric comparison</a> and <a href=\"/guides/diet\">arthritis diet guide</a>. Use them to prepare questions, not to replace personal advice.</p>\n<h3>Is there a best supplement for joint pain?</h3>\n<p>No. Evidence depends on the product and the type of arthritis, and supplements can interact with medicines. NICE advises against offering glucosamine for osteoarthritis.</p>\n<h3>Does turmeric help joint pain?</h3>\n<p>A Cochrane review found turmeric supplements may result in little to no improvement in pain, function or quality of life for osteoarthritis, and was very uncertain about unwanted effects. The UK Committee on Toxicity has reported rare liver injury with turmeric supplements.</p>",
+      "title": "Supplements for Joint Pain: Evidence and Safety",
+      "excerpt": "Supplements for joint pain have mixed or limited evidence. Learn what NICE and NHS guidance say, the safety checks to make, and why no single product is best for everyone.",
+      "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> There is no single best supplement for everyone with joint pain. Evidence is mixed or limited, NICE says not to offer glucosamine for osteoarthritis, and a Cochrane review found turmeric may make little or no difference. Vitamin D supports bone health, not arthritis pain. Check with a pharmacist and do not replace prescribed treatment.</p>\n<h2>Why do people take supplements for joint pain?</h2>\n<p>Joint pain can make everyday life harder, so it is understandable to look for a supplement that might help. People may consider supplements to manage joint discomfort, support bone and muscle health, address a diagnosed nutritional deficiency, or maintain general health when their diet is restricted. Some try a product because friends, family or advertisements recommended it. Supplements come as tablets, capsules, powders, liquids and oils.</p>\n<p>Natural, herbal or specially formulated for joints does not automatically mean effective or safe. Most supplements marketed for arthritis have limited or mixed evidence, and none has been shown to cure arthritis or repair damaged joints. Correcting a deficiency is different from treating arthritis symptoms: a supplement may be recommended when someone lacks a nutrient, but evidence that it reduces arthritis pain is often much less certain.</p>\n<p>Joint pain has different causes. A study in <a href=\"/conditions/rheumatoid-arthritis\">rheumatoid arthritis</a> does not establish a benefit for <a href=\"/conditions/osteoarthritis\">osteoarthritis</a> or unexplained pain. Discuss persistent or changing symptoms with your GP rather than relying on a label. See our <a href=\"/supplements\">supplements hub</a> and <a href=\"/blog/best-supplements-arthritis-uk\">supplements for arthritis guide</a> for detail by product and condition.</p>\n<h2>Which supplements are commonly used for arthritis?</h2>\n<h3>Glucosamine</h3>\n<p>Glucosamine is found naturally in the body, is involved in cartilage structure, and is often sold with chondroitin. Despite its popularity, <a href=\"https://www.nice.org.uk/guidance/ng226/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE guideline NG226</a> advises that glucosamine should not be offered to manage osteoarthritis because there is no strong evidence of benefit. The NHS agrees there is no strong evidence supporting it as an osteoarthritis treatment. It has not been shown to rebuild cartilage and is not an established arthritis treatment. Do not stop prescribed treatment to try it; ask a pharmacist about interactions first. See our <a href=\"/supplements/glucosamine\">glucosamine guide</a>.</p>\n<h3>Chondroitin</h3>\n<p>Chondroitin is also found naturally in cartilage and is marketed alongside glucosamine to support joint structure. Marketing should not be confused with proven benefit. NHS information explains that chondroitin is no longer prescribed routinely for osteoarthritis because there is no strong evidence that it is effective. Evidence of meaningful pain relief is not convincing, it does not repair damaged joints, and combination products do not automatically work better. Discuss it with a pharmacist before using it with prescribed medicines.</p>\n<h3>Omega-3 fish oil</h3>\n<p>Omega-3 fatty acids are found in oily fish such as salmon, sardines, mackerel and trout. Fish oil is sometimes considered in rheumatoid arthritis because omega-3 fats have been studied for inflammatory symptoms. Some research suggests possible benefit as an addition to drug treatment, but findings are inconsistent. It is not a replacement for rheumatoid arthritis medicines, does not prove a benefit for all joint pain, and evidence for osteoarthritis pain relief is not established. Check with a pharmacist if you take regular or blood-thinning medicines, or have a bleeding-related concern or fish allergy.</p>\n<h3>Turmeric and curcumin</h3>\n<p>Turmeric is a cooking spice; curcumin is one of its compounds and is often sold concentrated. Research has explored curcumin for joint discomfort, particularly osteoarthritis, but evidence is not strong enough to establish it as a reliable treatment. A <a href=\"https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis\" target=\"_blank\" rel=\"noopener noreferrer\">November 2026 Cochrane review</a> found low-certainty evidence of little or no improvement in knee osteoarthritis pain, function or quality of life versus placebo, with very uncertain harms. Older summaries were more positive, but products differ. Cooking with turmeric is different from a concentrated supplement, and high-strength or enhanced-absorption products are not automatically more effective.</p>\n<p>Some enhanced-absorption products have been linked to liver damage, and the <a href=\"https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary\" target=\"_blank\" rel=\"noopener noreferrer\">UK Committee on Toxicity</a> has reported rare liver injury with turmeric supplements. <strong>If you take turmeric or curcumin and develop dark urine or yellow skin or eyes, stop the product and seek medical advice promptly.</strong> Check with a pharmacist before taking concentrated products with prescribed medicines. See our <a href=\"/supplements/turmeric\">turmeric guide</a> and <a href=\"/blog/ginger-vs-turmeric-for-arthritis\">ginger and turmeric comparison</a>.</p>\n<h3>Vitamin D</h3>\n<p>Vitamin D helps regulate calcium and phosphate, important for bones, teeth and muscles. The <a href=\"https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS advises adults to consider a daily vitamin D supplement in autumn and winter</a>; some people at higher risk of deficiency should consider it all year. That advice prevents or addresses deficiency and supports bone and muscle health. It is not proof that vitamin D, or higher doses, treats arthritis pain. A deficiency may need assessment, extra vitamin D does not necessarily improve joint pain, and excessive intake can cause harmful calcium build-up.</p>\n<h3>Other supplements marketed for joints</h3>\n<p>Collagen, ginger extract, rosehip, boswellia, methylsulfonylmethane (MSM), vitamin E and herbal blends are promoted for joint comfort or mobility, but there is not enough good evidence to recommend many routinely for osteoarthritis. Ginger may help knee osteoarthritis symptoms, but much research is poor quality and digestive effects and interactions matter. A long ingredient list does not mean a product has been properly tested.</p>\n<h2>Supplement evidence at a glance</h2>\n<table><caption>Evidence at a glance: commonly marketed joint supplements</caption><thead><tr><th scope=\"col\">Supplement</th><th scope=\"col\">Common purpose</th><th scope=\"col\">Evidence and practical view</th></tr></thead><tbody>\n<tr><th scope=\"row\">Glucosamine</th><td>Osteoarthritis and joint health</td><td>NICE NG226 advises against offering it for osteoarthritis; no strong evidence of benefit.</td></tr>\n<tr><th scope=\"row\">Chondroitin</th><td>Cartilage and joint support</td><td>No strong evidence for routine osteoarthritis treatment; does not repair joints.</td></tr>\n<tr><th scope=\"row\">Omega-3 fish oil</th><td>Possible support for inflammatory symptoms</td><td>Possible benefit in rheumatoid arthritis, but findings are inconsistent; not a replacement for treatment.</td></tr>\n<tr><th scope=\"row\">Turmeric / curcumin</th><td>Joint discomfort</td><td>Limited evidence; Cochrane found low-certainty evidence of little or no difference for knee osteoarthritis. Rare liver injury reported.</td></tr>\n<tr><th scope=\"row\">Vitamin D</th><td>Bone and muscle health</td><td>Important for deficiency prevention or treatment, but not an established arthritis pain treatment.</td></tr>\n<tr><th scope=\"row\">Collagen / MSM</th><td>Joint comfort</td><td>Insufficient good evidence to recommend routinely for osteoarthritis.</td></tr>\n</tbody></table>\n<p>Popularity does not equal effectiveness. A supplement may be widely advertised without strong evidence behind it.</p>\n<h2>Are joint supplements safe?</h2>\n<p>Supplements can cause side effects and interact with prescription or over-the-counter medicines, especially if you take regular medicines for arthritis or another long-term condition. Speak to a pharmacist or GP first if you take prescribed arthritis or blood-thinning medicines, medicines for diabetes, have kidney or liver problems, are pregnant or breastfeeding, have allergies or previous supplement reactions, or are due an operation or procedure.</p>\n<p><strong>Do not stop, reduce or replace prescribed arthritis medicines because you have started a supplement.</strong> If you take methotrexate or other disease-modifying treatments, ask your rheumatology team or pharmacist to check first. NHS Specialist Pharmacy Service advice is that no interaction information does not mean no interaction is possible, so keep complementary products on your medicine list. Our <a href=\"/blog/medication-supplement-interactions-arthritis\">medicine and supplement interaction guide</a> helps you prepare questions.</p>\n<h3>Possible side effects</h3>\n<ul><li>Stomach discomfort, nausea or diarrhoea.</li><li>Allergic or skin reactions.</li><li>Changes in how prescribed medicines work.</li><li>Harm from excessive vitamins or minerals.</li></ul>\n<p>If you have an unexpected reaction, stop the supplement and seek advice from a healthcare professional. <strong>For a severe or life-threatening reaction, such as difficulty breathing or swelling of the lips, tongue or throat, call 999.</strong></p>\n<h2>Do not stack products or copy trial doses</h2>\n<p>More is not necessarily better. Products may share ingredients, and a research dose may not suit your medicines or health conditions. Do not stack joint products, duplicate vitamins, or copy trial doses. This guide does not recommend a brand, a therapeutic dose or a trial period, and a higher price does not prove a product works better.</p>\n<h2>How can you choose a supplement more safely?</h2>\n<p><strong>Check ingredients.</strong> Read the full list, including added vitamins, minerals and herbal extracts. Combination products make side effects harder to trace, so check totals across multivitamins and cod liver oil too.</p>\n<p><strong>Check dose and serving size.</strong> A large number on the packet may not show how much of each ingredient is in one serving. Do not exceed the recommended amount. Too much vitamin D over time can cause excess calcium to build up, potentially damaging kidneys and heart.</p>\n<p><strong>Check claims.</strong> Be cautious if a product promises to cure arthritis, rebuild cartilage, guarantee pain relief, or says you can stop prescribed medication. Dramatic before-and-after stories are not proof, and natural is not automatically risk-free.</p>\n<p><strong>Ask a pharmacist before buying.</strong> Tell them the exact product, ingredients and amount per dose, all medicines and supplements, health conditions, and whether you are pregnant or breastfeeding. Bring the container or a photograph of the label.</p>\n<h2>Food first: can diet provide useful nutrients?</h2>\n<p>A balanced diet is a practical starting point. Foods provide omega-3 fats, vitamin D, calcium and other nutrients also found in supplements, without a restrictive diet or expensive specialist foods.</p>\n<table><caption>Foods providing nutrients also found in supplements</caption><thead><tr><th scope=\"col\">Food</th><th scope=\"col\">Nutrients it provides</th></tr></thead><tbody>\n<tr><th scope=\"row\">Salmon, sardines and mackerel</th><td>Omega-3 fats and vitamin D</td></tr>\n<tr><th scope=\"row\">Eggs</th><td>Protein and some vitamin D</td></tr>\n<tr><th scope=\"row\">Nuts and seeds</th><td>Healthy fats and other nutrients</td></tr>\n<tr><th scope=\"row\">Leafy green vegetables</th><td>Vitamins and minerals</td></tr>\n<tr><th scope=\"row\">Milk, yoghurt and fortified alternatives</th><td>Calcium; some also provide vitamin D</td></tr>\n<tr><th scope=\"row\">Beans and lentils</th><td>Protein, fibre and minerals</td></tr>\n</tbody></table>\n<p>For rheumatoid arthritis, <a href=\"https://www.nice.org.uk/guidance/ng100/chapter/recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE guideline NG100</a> says there is no strong evidence diet change will benefit the condition, although a Mediterranean-style pattern can be encouraged. Supplements should not replace prescribed treatment, physiotherapy or other recommended care. See our <a href=\"/guides/diet\">arthritis diet guide</a>.</p>\n<h3>What about vitamin D in the UK?</h3>\n<p>Everyone should consider a daily vitamin D supplement in autumn and winter; people at higher risk of deficiency may need one all year. This is general UK public health advice, not a recommendation to treat joint pain with vitamin D.</p>\n<h2>What should you do before trying a supplement?</h2>\n<ul><li><strong>Identify your reason:</strong> known deficiency, general nutrition, or joint pain?</li><li><strong>List your medicines,</strong> including painkillers, vitamins and herbal products.</li><li><strong>Check the product</strong> ingredients and strength.</li><li><strong>Ask a pharmacist or GP</strong> whether it suits you.</li><li><strong>Keep expectations realistic:</strong> no supplement cures arthritis or reverses joint damage.</li><li><strong>Agree a review</strong> if a professional says a trial is appropriate: how you will judge benefit and when to stop or review.</li></ul>\n<p>You do not have to take a supplement because it helped someone else. Conditions, medicines, nutritional needs and responses differ.</p>\n<h2>What treatments should remain central?</h2>\n<p>For osteoarthritis, NICE recommends tailored therapeutic exercise and weight management where appropriate. For rheumatoid arthritis, medical treatment and specialist care are important. Central care can include tailored exercise and physiotherapy, medicines for pain or inflammation, disease-modifying medicines for inflammatory arthritis, occupational therapy and aids, support with sleep and fatigue, and nutritional advice where there is a specific need.</p>\n<h3>When should you seek medical advice?</h3>\n<p>Speak to a healthcare professional if joint pain is new, persistent, worsening or different from usual. Seek urgent help for a hot, very painful joint, sudden severe swelling, fever with joint symptoms, sudden inability to bear weight, or unusually severe symptoms. <strong>A joint infection can occur without a fever</strong>, so a suddenly very painful, hot or swollen joint that is difficult to move or put weight on needs urgent assessment. Do not wait to see whether a supplement helps.</p>\n<h2>Final thoughts</h2>\n<p>Arthritis pain can affect sleep, movement, work and everyday activities, so exploring options is natural. For supplements, evidence varies and is often limited. Discuss any product with your healthcare professional first, use evidence-informed treatments, stay active within your abilities, and keep your care plan at the centre of decisions.</p>\n<h2>Frequently asked questions</h2>\n<h3>Do supplements really help joint pain?</h3>\n<p>Evidence varies and many supplements have not shown reliable benefits. There is no single best supplement for everyone. NICE advises against offering glucosamine for osteoarthritis.</p>\n<h3>Does glucosamine work for arthritis?</h3>\n<p>There is no strong evidence it benefits osteoarthritis. NICE NG226 says it should not be offered for the condition, and it has not been shown to rebuild cartilage.</p>\n<h3>Is turmeric good for joint pain?</h3>\n<p>A Cochrane review found low-certainty evidence of little or no difference to knee osteoarthritis pain, function or quality of life. Concentrated supplements carry safety concerns, including rare liver injury. Stop and seek advice promptly for dark urine or yellow skin or eyes, and check with a pharmacist first.</p>\n<h3>Can fish oil help rheumatoid arthritis?</h3>\n<p>Some research suggests omega-3 fish oil may help certain symptoms in some people, but findings are inconsistent. It does not replace prescribed treatment.</p>\n<h3>Should people with arthritis take vitamin D?</h3>\n<p>Vitamin D supports bones and muscles. UK guidance advises considering it in autumn and winter, and all year for some groups. It is not a proven arthritis pain treatment.</p>\n<h3>Can supplements interact with arthritis medicines?</h3>\n<p>Yes. Supplements and herbal products can interact with prescribed medicines, and no interaction information does not mean no interaction is possible. Check the exact product with a pharmacist, GP or rheumatology team.</p>\n<h3>Are expensive joint supplements better?</h3>\n<p>Not necessarily. Higher price does not prove better effect. Look for reliable evidence, clear ingredients and safety information, and do not stack products or copy trial doses.</p>\n<h3>Can supplements replace arthritis medication?</h3>\n<p>No. Do not stop, reduce or replace prescribed medicines or specialist care to try a supplement. Speak to your healthcare professional before changing treatment.</p>\n<h2>Medical information and safety note</h2>\n<p>This article from Living With Arthritis is for general education and is not a substitute for individual medical advice, diagnosis or treatment. Supplements may not suit everyone and can interact with medicines. Speak to your GP or pharmacist before starting one, particularly with a long-term condition or prescribed medicines. Never stop or change prescribed treatment without medical advice. For a severe or life-threatening reaction, call 999.</p>\n<h2>References</h2>\n<ul><li><a href=\"https://www.nice.org.uk/guidance/ng226/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG226: Osteoarthritis in over 16s: diagnosis and management</a> (NICE).</li><li><a href=\"https://www.nice.org.uk/guidance/ng100/chapter/recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG100: Rheumatoid arthritis in adults: management</a> (NICE).</li><li><a href=\"https://www.nhs.uk/conditions/osteoarthritis/treatment/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Osteoarthritis treatment</a> (NHS).</li><li><a href=\"https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Vitamin D</a> (NHS).</li><li><a href=\"https://sps.nhs.uk/articles/managing-complementary-products-and-conventional-medicines/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS Specialist Pharmacy Service: Managing complementary products and conventional medicines</a> (NHS Specialist Pharmacy Service).</li><li><a href=\"https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS Specialist Pharmacy Service: Advising on complementary products and conventional medicines</a> (NHS Specialist Pharmacy Service).</li><li><a href=\"https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis\" target=\"_blank\" rel=\"noopener noreferrer\">Cochrane: Turmeric for osteoarthritis, 19 November 2026</a> (Cochrane).</li><li><a href=\"https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary\" target=\"_blank\" rel=\"noopener noreferrer\">UK Committee on Toxicity: Turmeric and curcumin supplements</a> (GOV.UK).</li><li><a href=\"https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Fish and shellfish</a> (NHS).</li><li><a href=\"https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Herbal medicines and complementary therapies</a> (NHS).</li></ul>",
       "date": "2026-07-24",
       "category": "Diet & lifestyle",
       "image_url": "/openverse/cover-best-supplements-joint-pain.webp",
       "cover": "cover-best-supplements-joint-pain.webp",
-      "meta_title": "Best Supplements for Joint Pain and Stiffness: UK Evidence",
-      "meta_description": "Explore omega-3, vitamin D, turmeric and glucosamine research, limits of the evidence and supplement safety questions to discuss with a pharmacist.",
-      "keywords": "best supplements joint pain, joint pain supplements uk, arthritis supplements what works",
+      "meta_title": "Supplements for Joint Pain: Evidence and Safety",
+      "meta_description": "Explore supplements for joint pain, what guidance says, possible benefits, side effects and medicine interactions. Check with a pharmacist before you buy.",
+      "keywords": "supplements for joint pain, arthritis supplements, glucosamine, chondroitin, turmeric, omega-3 fish oil, vitamin D and arthritis, joint supplement safety, supplement interactions",
       "author": "Louis Maxwell",
       "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-      "editorial_review_note": "Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.",
-      "reviewed_by": null,
-      "reviewer_credentials": null,
+      "editorial_review_note": "Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 21 December 2026.",
+      "reviewed_by": "Louis Maxwell",
+      "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
       "is_published": true,
       "display_order": 0,
-      "updated_at": "2026-11-25T00:40:00.000Z",
-      "direct_answer": "There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.",
+      "updated_at": "2026-12-21T09:51:00.000Z",
+      "last_reviewed": "2026-12-21",
+      "direct_answer": "There is no single best supplement for everyone with joint pain. Evidence is mixed or limited, NICE says not to offer glucosamine for osteoarthritis, and a Cochrane review found turmeric may make little or no difference. Vitamin D supports bone health, not arthritis pain. Check with a pharmacist and do not replace prescribed treatment.",
       "key_takeaways": [
-        "There is no single best supplement for everyone with joint pain.",
-        "NICE says not to offer glucosamine for osteoarthritis.",
-        "Ask your pharmacist or treating clinician before starting a product, especially if you take other medicines.",
-        "Do not replace prescribed treatment with a supplement."
+        "There is no single best supplement for everyone with joint pain; evidence is mixed or limited.",
+        "NICE NG226 says not to offer glucosamine for osteoarthritis, as there is no strong evidence of benefit.",
+        "Turmeric may make little or no difference for knee osteoarthritis; stop and seek advice for dark urine or yellow skin.",
+        "Check supplements with a pharmacist and never replace or stop prescribed treatment to try one."
       ],
       "citations": [
         {
-          "label": "NICE NG226: osteoarthritis recommendations",
+          "label": "NICE NG226: Osteoarthritis in over 16s: diagnosis and management",
           "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
           "publisher": "NICE"
         },
         {
-          "label": "NHS: vitamin D",
+          "label": "NICE NG100: Rheumatoid arthritis in adults: management",
+          "url": "https://www.nice.org.uk/guidance/ng100/chapter/recommendations",
+          "publisher": "NICE"
+        },
+        {
+          "label": "NHS: Osteoarthritis treatment",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/",
+          "publisher": "NHS"
+        },
+        {
+          "label": "NHS: Vitamin D",
           "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
           "publisher": "NHS"
         },
         {
-          "label": "NHS SPS: complementary products and conventional medicines",
+          "label": "NHS Specialist Pharmacy Service: Managing complementary products and conventional medicines",
+          "url": "https://sps.nhs.uk/articles/managing-complementary-products-and-conventional-medicines/",
+          "publisher": "NHS Specialist Pharmacy Service"
+        },
+        {
+          "label": "NHS Specialist Pharmacy Service: Advising on complementary products and conventional medicines",
           "url": "https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/",
-          "publisher": "NHS"
+          "publisher": "NHS Specialist Pharmacy Service"
         },
         {
           "label": "Cochrane: Turmeric for osteoarthritis, 19 November 2026",
@@ -9845,39 +9861,46 @@
           "publisher": "Cochrane"
         },
         {
-          "publisher": "GOV.UK",
-          "label": "UK Committee on Toxicity: turmeric and curcumin supplements",
-          "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary"
+          "label": "UK Committee on Toxicity: Turmeric and curcumin supplements",
+          "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary",
+          "publisher": "GOV.UK"
         },
         {
-          "publisher": "NHS",
-          "label": "NHS: fish and shellfish",
-          "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/"
+          "label": "NHS: Fish and shellfish",
+          "url": "https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/",
+          "publisher": "NHS"
         },
         {
-          "publisher": "NHS",
-          "label": "NHS: osteoarthritis treatment and support",
-          "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
-        },
-        {
-          "publisher": "NHS",
-          "label": "NHS: herbal medicines and complementary therapies",
-          "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+          "label": "NHS: Herbal medicines and complementary therapies",
+          "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/",
+          "publisher": "NHS"
         }
       ]
     },
     "faqs": [
       {
-        "q": "What should I tell my pharmacist?",
-        "a": "The exact product name, ingredients and amount per dose. All prescribed and non-prescription medicines and other supplements. Any health conditions, pregnancy or breastfeeding. What symptom you hope to change and any side effects you have noticed. NHS SPS advises that no interaction information does not mean no interaction is possible. Do not stop conventional medicines without consulting your healthcare professional. Keep complementary products on your medicine list."
+        "q": "Why do people take supplements for joint pain?",
+        "a": "Joint pain can make everyday life harder, so it is understandable to look for a supplement that might help. People may consider supplements to manage joint discomfort, support bone and muscle health, address a diagnosed nutritional deficiency, or maintain general health when their diet is restricted. Some try a product because friends, family or advertisements recommended it. Supplements come as tablets, capsules, powders, liquids and oils. Natural, herbal or specially formulated for joints does not automatically mean effective or safe. Most supplements marketed for arthritis have limited or mixed evidence, and none has been shown to cure arthritis or repair damaged joints. Correcting a deficiency is different from treating arthritis symptoms: a supplement may be recommended when someone lacks a nutrient, but evidence that it reduces arthritis pain is often much less certain. Joint pain has different causes. A study in rheumatoid arthritis does not establish a benefit for osteoarthritis or unexplained pain. Discuss persistent or changing symptoms with your GP rather than relying on a label. See our supplements hub and supplements for arthritis guide for detail by product and condition."
       },
       {
-        "q": "Is there a best supplement for joint pain?",
-        "a": "No. Evidence depends on the product and the type of arthritis, and supplements can interact with medicines. NICE advises against offering glucosamine for osteoarthritis."
+        "q": "Are joint supplements safe?",
+        "a": "Supplements can cause side effects and interact with prescription or over-the-counter medicines, especially if you take regular medicines for arthritis or another long-term condition. Speak to a pharmacist or GP first if you take prescribed arthritis or blood-thinning medicines, medicines for diabetes, have kidney or liver problems, are pregnant or breastfeeding, have allergies or previous supplement reactions, or are due an operation or procedure. Do not stop, reduce or replace prescribed arthritis medicines because you have started a supplement. If you take methotrexate or other disease-modifying treatments, ask your rheumatology team or pharmacist to check first. NHS Specialist Pharmacy Service advice is that no interaction information does not mean no interaction is possible, so keep complementary products on your medicine list. Our medicine and supplement interaction guide helps you prepare questions."
       },
       {
-        "q": "Does turmeric help joint pain?",
-        "a": "A Cochrane review found turmeric supplements may result in little to no improvement in pain, function or quality of life for osteoarthritis, and was very uncertain about unwanted effects. The UK Committee on Toxicity has reported rare liver injury with turmeric supplements."
+        "q": "How can you choose a supplement more safely?",
+        "a": "Check ingredients. Read the full list, including added vitamins, minerals and herbal extracts. Combination products make side effects harder to trace, so check totals across multivitamins and cod liver oil too. Check dose and serving size. A large number on the packet may not show how much of each ingredient is in one serving. Do not exceed the recommended amount. Too much vitamin D over time can cause excess calcium to build up, potentially damaging kidneys and heart. Check claims. Be cautious if a product promises to cure arthritis, rebuild cartilage, guarantee pain relief, or says you can stop prescribed medication. Dramatic before-and-after stories are not proof, and natural is not automatically risk-free. Ask a pharmacist before buying. Tell them the exact product, ingredients and amount per dose, all medicines and supplements, health conditions, and whether you are pregnant or breastfeeding. Bring the container or a photograph of the label."
+      },
+      {
+        "q": "Food first: can diet provide useful nutrients?",
+        "a": "A balanced diet is a practical starting point. Foods provide omega-3 fats, vitamin D, calcium and other nutrients also found in supplements, without a restrictive diet or expensive specialist foods. Foods providing nutrients also found in supplements Food Nutrients it provides Salmon, sardines and mackerel Omega-3 fats and vitamin D Eggs Protein and some vitamin D Nuts and seeds Healthy fats and other nutrients Leafy green vegetables Vitamins and minerals Milk, yoghurt and fortified alternatives Calcium; some also provide vitamin D Beans and lentils Protein, fibre and minerals For rheumatoid arthritis, NICE guideline NG100 says there is no strong evidence diet change will benefit the condition, although a Mediterranean-style pattern can be encouraged. Supplements should not replace prescribed treatment, physiotherapy or other recommended care. See our arthritis diet guide."
+      },
+      {
+        "q": "What about vitamin D in the UK?",
+        "a": "Everyone should consider a daily vitamin D supplement in autumn and winter; people at higher risk of deficiency may need one all year. This is general UK public health advice, not a recommendation to treat joint pain with vitamin D."
+      },
+      {
+        "q": "What should you do before trying a supplement?",
+        "a": "Identify your reason: known deficiency, general nutrition, or joint pain? List your medicines, including painkillers, vitamins and herbal products. Check the product ingredients and strength. Ask a pharmacist or GP whether it suits you. Keep expectations realistic: no supplement cures arthritis or reverses joint damage. Agree a review if a professional says a trial is appropriate: how you will judge benefit and when to stop or review. You do not have to take a supplement because it helped someone else. Conditions, medicines, nutritional needs and responses differ."
       }
     ],
     "relatedLinks": [
@@ -9890,12 +9913,12 @@
         "title": "Best Supplement for Knee Joints? Evidence and Safety"
       },
       {
-        "path": "/blog/magnesium-for-arthritis",
-        "title": "Magnesium for Arthritis: Can It Help Muscle and Joint Pain?"
+        "path": "/blog/turmeric-and-methotrexate-interaction",
+        "title": "Turmeric and Methotrexate: Evidence and Safety Questions"
       },
       {
-        "path": "/blog/tai-chi-arthritis-joint-pain",
-        "title": "Tai Chi for Arthritis Joint Pain: Benefits and Evidence"
+        "path": "/blog/fatty-fish-omega-3-arthritis-evidence",
+        "title": "Fatty Fish and Omega-3s: The Evidence for Arthritis Pain"
       }
     ]
   },
@@ -12560,16 +12583,16 @@
         "title": "Browse all arthritis guides"
       },
       {
+        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
+        "title": "Talking therapies for arthritis pain in older age"
+      },
+      {
         "path": "/blog/arthritis-pain-management-day-by-day",
         "title": "Arthritis Pain Management: What Actually Helps Day to Day?"
       },
       {
         "path": "/blog/weather-and-arthritis-pain-explained",
         "title": "Weather and Arthritis Pain Explained: What Helps (UK)"
-      },
-      {
-        "path": "/blog/expert-qa-occupational-therapy-hand-pain",
-        "title": "Expert Q&A: Occupational Therapy for Daily Hand Pain"
       }
     ]
   },
@@ -15994,7 +16017,7 @@
       },
       {
         "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "title": "Talking therapies for arthritis pain in older age"
       }
     ]
   },
@@ -16085,7 +16108,7 @@
       },
       {
         "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "title": "Talking therapies for arthritis pain in older age"
       }
     ]
   },
@@ -20635,12 +20658,12 @@
         "title": "Omega-3 and Fish Oil for Arthritis: An Honest Evidence Review (UK)"
       },
       {
-        "path": "/blog/berries-antioxidants-inflammation",
-        "title": "Berries and Arthritis: What the Evidence Says"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
-        "path": "/blog/weight-management-arthritis-evidence",
-        "title": "Weight Management and Arthritis: The Evidence"
+        "path": "/blog/berries-antioxidants-inflammation",
+        "title": "Berries and Arthritis: What the Evidence Says"
       }
     ]
   },
@@ -23151,12 +23174,12 @@
         "title": "Best Supplement for Knee Joints? Evidence and Safety"
       },
       {
-        "path": "/blog/collagen-for-arthritis",
-        "title": "Collagen for Arthritis: Evidence, Benefits and Limits"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
-        "path": "/blog/alcohol-arthritis-uk-guidance",
-        "title": "Alcohol and Arthritis: Evidence, Medicines and Safety"
+        "path": "/blog/collagen-for-arthritis",
+        "title": "Collagen for Arthritis: Evidence, Benefits and Limits"
       }
     ]
   },
@@ -24934,7 +24957,7 @@
       },
       {
         "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "title": "Talking therapies for arthritis pain in older age"
       },
       {
         "path": "/blog/arthritis-and-weight-loss-uk",
@@ -32582,16 +32605,16 @@
         "title": "Browse all arthritis guides"
       },
       {
+        "path": "/blog/tens-machines-arthritis-uk",
+        "title": "TENS for Arthritis: Does It Help and Is It Safe?"
+      },
+      {
         "path": "/blog/safe-daily-stretching-routine-arthritis",
         "title": "Safe Daily Stretching Routine for Arthritis: 12 Gentle Stretches (UK)"
       },
       {
         "path": "/blog/menopause-hrt-and-joint-pain",
         "title": "Menopause, HRT and Joint Pain: What Women Should Know"
-      },
-      {
-        "path": "/blog/tai-chi-arthritis-joint-pain",
-        "title": "Tai Chi for Arthritis Joint Pain: Benefits and Evidence"
       }
     ]
   },
@@ -34285,7 +34308,7 @@
       },
       {
         "path": "/blog/best-supplements-joint-pain",
-        "title": "Best Supplements for Joint Pain and Stiffness: UK Evidence"
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
         "path": "/blog/best-diet-for-joint-pain-uk",
@@ -35089,12 +35112,12 @@
         "title": "Food, Drink and Arthritis Medicines: What Not to Mix"
       },
       {
-        "path": "/blog/turmeric-and-methotrexate-interaction",
-        "title": "Turmeric and Methotrexate: Evidence and Safety Questions"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
-        "path": "/blog/jak-inhibitors-the-next-wave-of-ra-treatment",
-        "title": "JAK Inhibitors for Rheumatoid Arthritis: Benefits, Risks and Checks"
+        "path": "/blog/turmeric-and-methotrexate-interaction",
+        "title": "Turmeric and Methotrexate: Evidence and Safety Questions"
       }
     ]
   },
@@ -35785,8 +35808,8 @@
         "title": "Energy Management and Pacing: Daily Planning for Arthritis Fatigue"
       },
       {
-        "path": "/blog/morning-knee-stiffness-30-minutes",
-        "title": "Why Morning Knee Stiffness Lasts 30+ Minutes"
+        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
+        "title": "Talking therapies for arthritis pain in older age"
       }
     ]
   },
@@ -35852,12 +35875,12 @@
         "title": "Mindfulness for Arthritis: A 10-Minute Daily Practice"
       },
       {
-        "path": "/blog/loneliness-arthritis-frailty-social-contact-uk",
-        "title": "Loneliness and arthritis: rebuilding social contact when pain keeps you at home (UK guide)"
+        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
+        "title": "Talking therapies for arthritis pain in older age"
       },
       {
-        "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "path": "/blog/loneliness-arthritis-frailty-social-contact-uk",
+        "title": "Loneliness and arthritis: rebuilding social contact when pain keeps you at home (UK guide)"
       }
     ]
   },
@@ -38312,8 +38335,8 @@
         "title": "Magnesium for Arthritis: Can It Help Muscle and Joint Pain?"
       },
       {
-        "path": "/blog/fatty-fish-omega-3-arthritis-evidence",
-        "title": "Fatty Fish and Omega-3s: The Evidence for Arthritis Pain"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       }
     ]
   },
@@ -39145,7 +39168,7 @@
       },
       {
         "path": "/blog/talking-therapies-pain-older-arthritis-uk",
-        "title": "Talking therapies for arthritis pain in older age (UK)"
+        "title": "Talking therapies for arthritis pain in older age"
       },
       {
         "path": "/blog/vision-falls-arthritis-frailty-uk",
@@ -51136,38 +51159,55 @@
   },
   "/blog/talking-therapies-pain-older-arthritis-uk": {
     "title": "Talking Therapies for Arthritis Pain in Older Age",
-    "description": "How talking therapies such as CBT and acceptance and commitment therapy can help older people live with arthritis pain, and how to get them across the UK.",
-    "question": "Talking therapies for arthritis pain in older age (UK)",
-    "answer": "Talking therapies such as cognitive behavioural therapy (CBT) and acceptance and commitment therapy (ACT) do not remove arthritis pain but can help you cope, improve sleep and mood, and do more of what matters. NICE recommends them for chronic primary pain. In England you can refer yourself to NHS Talking Therapies.",
+    "description": "How CBT, ACT, mindfulness and counselling may help older adults cope with arthritis pain, stress, sleep problems and low mood, and how to get support.",
+    "question": "Talking therapies for arthritis pain in older age",
+    "answer": "Talking therapies such as cognitive behavioural therapy (CBT), acceptance and commitment therapy (ACT), mindfulness-based approaches and counselling do not remove arthritis pain or repair joints, and they do not mean pain is in your head. They may help some older adults cope with stress, low mood, poor sleep and daily disruption alongside medical care.",
     "breadcrumb": "Talking Therapies for Arthritis Pain in Older Age",
     "about": "Treatments & medicines",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-21",
     "ogImage": "https://livingwitharthritis.org.uk/openverse/cover-talking-therapies-pain-older-arthritis-uk.webp",
     "article": {
       "slug": "talking-therapies-pain-older-arthritis-uk",
-      "title": "Talking therapies for arthritis pain in older age (UK)",
-      "excerpt": "How talking therapies such as CBT and acceptance and commitment therapy can help older people live with arthritis pain, and how to get them across the UK.",
-      "content": "<p>Long-term arthritis pain affects more than joints. It can affect sleep, mood, relationships and confidence. Talking therapies can help you manage these effects, whatever your age.</p>\n<p>This guide explains what talking therapies involve, how they can help with pain, and how to get them. It is educational information, not a diagnosis.</p>\n<h2>How talking therapies can help</h2>\n<p>They do not mean the pain is \"in your head\". They help you work on the thoughts, feelings and habits that build up around pain, such as worry, low mood, avoiding activity or overdoing things. NICE recommends CBT or ACT for people with chronic primary pain, and treatment for depression and anxiety alongside other conditions.</p>\n<h2>Types of therapy</h2>\n<ul>\n<li><strong>Cognitive behavioural therapy (CBT):</strong> looks at how thoughts, feelings and actions affect each other.</li>\n<li><strong>Acceptance and commitment therapy (ACT):</strong> focuses on living according to your values while making room for pain.</li>\n<li><strong>Pain management programmes:</strong> group courses, often run by hospital pain teams, combining psychology, exercise and pacing.</li>\n<li><strong>Counselling:</strong> talking through difficulties, such as grief or changes in health.</li>\n</ul>\n<h2>Getting therapy</h2>\n<p>In England, you can refer yourself to NHS Talking Therapies online or ask your GP. In Wales, Scotland and Northern Ireland, ask your GP about local psychological therapies. Ask whether sessions can be by phone, video or at home if travel is hard.</p>\n<h2>Making it work for you</h2>\n<ul>\n<li>Tell the therapist about your arthritis and any hearing, sight or memory problems.</li>\n<li>Ask for shorter sessions or breaks if sitting is painful.</li>\n<li>Practise between sessions, even briefly.</li>\n</ul>\n<h2>When to get help</h2>\n<ul>\n<li><strong>Call 999 or go to A&amp;E if someone suddenly becomes confused.</strong> Many causes need immediate assessment. Do not assume it is a urine infection, dementia or a medicine effect. Do not drive yourself to A&amp;E; ask someone else to drive or call 999. Stay with the person and reassure them while help is arranged.</li>\n<li><strong>Call 999</strong> for chest pain, trouble breathing, signs of a stroke, or a fall with a possible serious injury.</li>\n<li><strong>Get urgent advice the same day</strong> (NHS 111 or your GP) for a sudden drop in mobility or a hot, swollen joint with fever.</li>\n<li><strong>See your GP</strong> for a steady decline over weeks, unplanned weight loss or repeated falls.</li>\n</ul>\n<p>Never stop or change a prescribed medicine yourself. Ask your GP or pharmacist for a review.</p>\n<h2>Common questions</h2>\n<h3>Am I too old for therapy?</h3>\n<p>No. Talking therapies can help at any age.</p>\n<h3>Will it stop my medicines?</h3>\n<p>No. It works alongside other treatments.</p>\n<h3>What if I do not want to talk in a group?</h3>\n<p>One-to-one, phone and video options are often available.</p>\n<h2>Sources and further reading</h2>\n<p><a href=\"https://www.nhs.uk/conditions/confusion/\" rel=\"noopener\">NHS: Sudden confusion (delirium)</a></p>\n<ul>\n<li><a href=\"https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/\" rel=\"noopener\">NHS: NHS Talking Therapies for anxiety and depression</a></li>\n<li><a href=\"https://www.nice.org.uk/guidance/ng193\" rel=\"noopener\">NICE NG193: Chronic pain (primary and secondary) in over 16s</a></li>\n<li><a href=\"https://www.nice.org.uk/guidance/ng222\" rel=\"noopener\">NICE NG222: Depression in adults</a></li>\n<li><a href=\"https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/\" rel=\"noopener\">NHS: Depression in adults</a></li>\n<li><a href=\"https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/\" rel=\"noopener\">Age UK: Understanding frailty</a></li>\n</ul>\n<p class=\"educational-disclaimer\"><em>Educational information for people in the United Kingdom — not a diagnosis or personal medical advice. Charity no. 1218461. Living With Arthritis is an independent charity and is not part of Arthritis UK (formerly Versus Arthritis). Everyone's situation is different, so follow the advice of your own GP and care team. If you feel very unwell, call 999 or go to A&amp;E. For urgent advice, contact NHS 111 (NHS 24 on 111 in Scotland; in Northern Ireland, your GP or GP out-of-hours service).</em></p>\n<section class=\"internal-links\" aria-labelledby=\"continue-reading\">\n    <h2 id=\"continue-reading\">Continue with related help</h2>\n    <ul>\n      <li><a href=\"/blog/depression-osteoarthritis-frailty-uk\">Low mood and depression</a> — signs and support</li>\n      <li><a href=\"/blog/pain-clinic-older-frail-arthritis-uk\">Pain clinics</a> — specialist pain help</li>\n      <li><a href=\"/blog/sleep-arthritis-frailty-night-pain-uk\">Sleep and night pain</a> — better nights</li>\n      <li><a href=\"/blog/activity-diary-arthritis-frailty-uk\">An activity diary</a> — pacing and goals</li>\n      <li><a href=\"/blog/loneliness-arthritis-frailty-social-contact-uk\">Loneliness and social contact</a> — staying connected</li>\n    </ul>\n  </section>\n<p><em>Living With Arthritis is independent of Arthritis UK, formerly Versus Arthritis.</em></p>\n",
+      "title": "Talking therapies for arthritis pain in older age",
+      "excerpt": "Talking therapies do not remove arthritis pain, but CBT, ACT, mindfulness and counselling may help older adults cope with stress, low mood and poor sleep. How to get support across the UK.",
+      "content": "<p>Living with arthritis can make everyday life feel harder, especially when pain, stiffness or fatigue changes from day to day. For some older adults, persistent pain also affects sleep, confidence and mood. Talking therapies for arthritis pain may help you manage these wider effects, build coping skills and feel more in control of daily life.</p>\n<p>They do not remove arthritis pain, cure arthritis or repair joint damage, and they do not replace medical treatment. They are best considered as one part of a wider plan that may also include medical care, movement, pacing, sleep support and practical help. Mention pain, mood and sleep together at your next appointment; do not wait until you feel overwhelmed.</p>\n<h2>Why can arthritis affect emotional wellbeing?</h2>\n<p>Arthritis is not one single condition. Different forms affect joints and the body in different ways, but pain, stiffness, fatigue and reduced movement can all place pressure on everyday routines. Tasks that once felt simple, such as getting dressed, shopping, cooking or meeting friends, may take more planning. For people living with frailty alongside arthritis, that extra effort can be greater still.</p>\n<p>Pain can also be unpredictable. A better day may be followed by a difficult one, making it hard to plan ahead. Some people worry about losing independence, becoming a burden or being unable to take part in activities they enjoy. Interrupted sleep and ongoing fatigue may make it harder to manage these feelings, and low mood or depression can develop alongside long-term pain.</p>\n<p>These reactions are understandable. Feeling anxious, frustrated or low does not mean that pain is imaginary or that arthritis is &quot;all in the mind&quot;. Pain is real, and it is not &quot;in your head&quot;. It can be influenced by several interacting physical, emotional and social factors. Psychological support aims to help with the impact of pain, not to dismiss it.</p>\n<h2>What are talking therapies?</h2>\n<p>Talking therapies are structured conversations with a trained practitioner. Depending on the approach, sessions may help you understand patterns of thought, respond differently to difficult feelings, set meaningful goals or develop practical coping strategies. They can take place in person, by telephone or online, depending on the service and your needs.</p>\n<p>A therapist should work with your priorities and circumstances. Older adults may wish to discuss pain, bereavement, loneliness, changes in independence, sleep or worries about the future.</p>\n<h2>Which talking therapies may help with arthritis pain?</h2>\n<h3>Cognitive behavioural therapy (CBT)</h3>\n<p>CBT looks at how thoughts, feelings, physical sensations and actions can influence one another. It does not suggest that pain is simply caused by thoughts. Instead, it can help you notice unhelpful patterns, test more balanced ways of thinking and practise coping strategies.</p>\n<p>For someone with arthritis, CBT might explore worries about movement, frustration when plans change, or the effect of pain on sleep and activity. You might work with a therapist to set manageable goals, plan activity and rest, or develop ways to respond when pain feels overwhelming. CBT is not a cure and does not work in the same way for everyone.</p>\n<h3>Acceptance and commitment therapy (ACT)</h3>\n<p>ACT focuses on making room for difficult thoughts and sensations while taking steps towards activities and values that matter. It is not about giving up or accepting poor care. It may help you spend less energy struggling with every uncomfortable thought and more energy on realistic, meaningful actions.</p>\n<p>For example, if long family outings are difficult, shorter visits, accessible venues or planned rest breaks may help you keep doing what matters while recognising real limitations.</p>\n<h3>Mindfulness-based approaches</h3>\n<p>Mindfulness involves paying attention to the present moment with curiosity rather than judgement. Some programmes use breathing, gentle awareness exercises or guided practices. These may help some people respond to stress and notice tension or worry.</p>\n<p>Mindfulness is not a way to ignore pain, and it may not suit everyone. Start with a short, comfortable practice and stop if it increases distress. It should not replace assessment or treatment for new or worsening symptoms.</p>\n<h3>Counselling and supportive therapy</h3>\n<p>Counselling offers space to talk through difficult experiences and feelings. It may be helpful when arthritis is linked with grief, isolation, relationship changes or a major life adjustment. The approach and length of support vary. A counsellor may not provide specific pain-management techniques, so it can help to ask what the service offers.</p>\n<h3>Pain management programmes</h3>\n<p>Some hospital pain teams run group pain management programmes that combine psychology, suitable exercise and pacing. These are usually reached through a referral from your GP or specialist team rather than by self-referral, and availability varies by area. If you do not want to talk in a group, ask what one-to-one, telephone or video options exist.</p>\n<h2>What does UK guidance say?</h2>\n<p>NICE guideline NG193 covers chronic primary pain, which is pain that is not adequately accounted for by another condition, or where pain itself is a primary problem. For chronic primary pain, NICE recommends considering supervised group exercise and, for some people, psychological therapies such as CBT or ACT.</p>\n<p>That scope matters. NG193 should not be read as saying that every person with arthritis-related pain should receive the same therapy, and guidance for chronic primary pain is not the same as a treatment recommendation for every type of arthritis. Arthritis-related pain may have a specific underlying cause, such as inflammation or joint damage, and it needs appropriate assessment and treatment in its own right. Ask your healthcare team which options fit your condition and circumstances.</p>\n<p>Where depression is part of the picture, NICE guideline NG222 covers depression in adults, including recognising and treating it. Treating low mood or anxiety alongside arthritis care can be just as important as treating the joint symptoms, and your GP can talk through what is available locally.</p>\n<h2>What benefits might older adults notice?</h2>\n<p>People respond differently, and no outcome is guaranteed. If a therapy is a good fit, possible benefits may include:</p>\n<ul>\n<li>more confidence in responding to difficult pain days;</li>\n<li>practical ways to manage worry, frustration or low mood;</li>\n<li>a clearer routine for balancing activity and rest;</li>\n<li>support with sleep-related worries and stress;</li>\n<li>help identifying meaningful activities and adapting them realistically; and</li>\n<li>a chance to talk about changes in independence or relationships.</li>\n</ul>\n<p>The goal is not to persuade you to tolerate untreated pain. It is to support your wellbeing while the physical aspects of arthritis are also taken seriously. You are not too old for therapy: talking therapies can help at any age.</p>\n<h2>How can an older adult find the right support?</h2>\n<p>A useful first step is to speak with your GP, rheumatology team, nurse or another healthcare professional involved in your care. Explain how pain affects your daily life, mood, sleep and relationships. Ask whether psychological support could be appropriate and what local options are available.</p>\n<p>In England, you can usually refer yourself to NHS Talking Therapies, for anxiety and depression, directly online or by phone without first seeing a GP, although local arrangements can vary. The service can assess whether it is suitable for you and explain the options. NHS Talking Therapies is an England service. In Scotland, Wales and Northern Ireland, services and referral routes differ, so ask your GP or local NHS or health and social care service about equivalent psychological therapy and how to access it.</p>\n<p>When considering a service, you may wish to ask:</p>\n<ul>\n<li>Do you have experience supporting people with long-term pain or health conditions?</li>\n<li>Can sessions be offered by telephone, online or in an accessible location?</li>\n<li>What happens in the first appointment?</li>\n<li>How many sessions might be offered, and how will progress be reviewed?</li>\n<li>Can a family member or carer help with practical arrangements if I want them to?</li>\n</ul>\n<p>Tell the therapist about your arthritis and any hearing, sight or memory problems, as well as language, transport or digital access needs. Ask about adaptations such as a hearing loop or quiet room, large-print or written summaries, reminders and notes to support memory, shorter sessions or breaks if sitting is painful, and telephone or video appointments if travel is hard. Practising what you agree between sessions, even briefly, can help the work take effect.</p>\n<h2>How can family members and carers help?</h2>\n<p>Family and friends can make it easier to seek support by listening without judgement, helping with transport or technology, or offering to write down questions before an appointment. Ask what kind of help the person wants. Support should respect their privacy, choices and independence.</p>\n<p>Do not tell someone their pain is &quot;just stress&quot;. Acknowledge that pain is real and ask what would make the day easier. Carers may also need support.</p>\n<h2>How do talking therapies fit into a wider arthritis plan?</h2>\n<p>Talking therapies are one possible part of care. Depending on the type of arthritis and your individual needs, a wider plan may involve medical review, prescribed treatment, physiotherapy, occupational therapy, suitable movement, pacing, sleep support and practical adaptations at home.</p>\n<p>Keep your healthcare team informed about changes in symptoms and how any therapy is affecting you. Do not stop or change prescribed medicine because you begin talking therapy, and never stop or change a prescribed medicine yourself. If you are unsure about treatment, ask your GP, pharmacist or specialist for a review.</p>\n<p>Before an appointment, note what has changed, what you find hardest, what helps, and what you would like to do more comfortably.</p>\n<h2>When should you seek further help?</h2>\n<p>Speak to a healthcare professional if pain is new, worsening, unusual for you, or interfering with daily activities. Talking therapy is not a substitute for urgent assessment, diagnosis or medical treatment.</p>\n<ul>\n<li><strong>Call 999 or go to A&amp;E if someone suddenly becomes confused.</strong> Sudden confusion (delirium) has many causes and needs immediate assessment. Do not assume it is a urine infection, dementia or a medicine effect. Do not drive yourself to A&amp;E; ask someone else to drive or call 999. Stay with the person and reassure them while help is arranged. Do not wait for a routine appointment to mention sudden confusion: get urgent advice the same day, through 999, NHS 111 or your GP, and call 999 if you are in any doubt.</li>\n<li><strong>Call 999</strong> for chest pain, trouble breathing, signs of a stroke, or a fall with a possible serious injury.</li>\n<li><strong>Get urgent advice the same day</strong> (NHS 111 or your GP) for a sudden drop in mobility, sudden severe pain, sudden swelling, signs of infection or fever, a hot and very painful joint, or sudden inability to bear weight. In Scotland, NHS 24 is on 111. In Northern Ireland, contact your GP or GP out-of-hours service.</li>\n<li><strong>See your GP</strong> for a steady decline over weeks, unplanned weight loss or repeated falls.</li>\n</ul>\n<p>If you feel at risk of harming yourself or cannot keep yourself safe, seek urgent mental health support straight away. If you or someone else is in immediate danger, call 999. You can also call Samaritans free, at any time of day or night, on 116 123 to talk to someone in confidence. You do not have to be in crisis to call.</p>\n<p>You deserve support for both the physical and emotional effects of arthritis.</p>\n<h2>Frequently asked questions</h2>\n<h3>Can talking therapy help arthritis pain?</h3>\n<p>It may help some people cope with the stress, worry, low mood and daily disruption linked with persistent pain. It does not remove pain, treat joint damage or replace arthritis care.</p>\n<h3>Is CBT useful for older adults with arthritis?</h3>\n<p>CBT may help some older adults develop coping strategies for pain-related worries, low mood, sleep difficulties and changes in daily activity. Discuss suitability with a qualified service; age alone is not a barrier.</p>\n<h3>Can mindfulness reduce arthritis pain?</h3>\n<p>Mindfulness may help some people manage stress and their response to difficult sensations. It is not a cure, it does not suit everyone, and it should not replace medical assessment or treatment for new or worsening symptoms.</p>\n<h3>Does needing therapy mean arthritis pain is psychological?</h3>\n<p>No. Arthritis pain is real and is not in your head. Talking therapies focus on the effects of persistent pain on thoughts, feelings, behaviour and daily life. They do not imply that pain is imagined.</p>\n<h3>Can I access NHS talking therapy where I live?</h3>\n<p>NHS Talking Therapies, for anxiety and depression, is available in England, and you can usually refer yourself without seeing a GP first. Services and referral routes differ across Scotland, Wales and Northern Ireland, so check with your local NHS service or GP.</p>\n<h3>Should I stop my arthritis medicine if I start CBT?</h3>\n<p>No. Do not stop or change prescribed medicine without speaking to the healthcare professional who manages it. Talking therapy works alongside prescribed arthritis treatment, not instead of it.</p>\n<h3>What if I cannot travel to appointments?</h3>\n<p>Ask the service whether telephone, online or other accessible options are available. Availability varies by area and service, and you can explain any hearing, sight, memory, mobility or digital access needs so adaptations can be considered.</p>\n<section class=\"internal-links\" aria-labelledby=\"continue-reading\">\n<h2 id=\"continue-reading\">Continue with related help</h2>\n<ul>\n<li><a href=\"/blog/depression-osteoarthritis-frailty-uk\">Low mood and depression</a> — signs and support</li>\n<li><a href=\"/blog/pain-clinic-older-frail-arthritis-uk\">Pain clinics</a> — specialist pain help</li>\n<li><a href=\"/blog/sleep-arthritis-frailty-night-pain-uk\">Sleep and night pain</a> — better nights</li>\n<li><a href=\"/blog/activity-diary-arthritis-frailty-uk\">An activity diary</a> — pacing and goals</li>\n<li><a href=\"/blog/loneliness-arthritis-frailty-social-contact-uk\">Loneliness and social contact</a> — staying connected</li>\n</ul>\n</section>\n<h2>Sources and further reading</h2>\n<ul>\n<li><a href=\"https://www.nhs.uk/tests-and-treatments/talking-therapies/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: NHS Talking Therapies for anxiety and depression</a></li>\n<li><a href=\"https://www.england.nhs.uk/mental-health/adults/nhs-talking-therapies/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS England: NHS Talking Therapies, for anxiety and depression</a></li>\n<li><a href=\"https://www.nhs.uk/mental-health/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Mental health and wellbeing</a></li>\n<li><a href=\"https://www.nice.org.uk/guidance/ng193\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG193: Chronic pain (primary and secondary) in over 16s</a></li>\n<li><a href=\"https://www.nice.org.uk/guidance/ng222\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG222: Depression in adults</a></li>\n<li><a href=\"https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Depression in adults</a></li>\n<li><a href=\"https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/\" target=\"_blank\" rel=\"noopener noreferrer\">Age UK: Understanding frailty</a></li>\n<li><a href=\"https://www.nhs.uk/symptoms/confusion/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Sudden confusion (delirium)</a></li>\n<li><a href=\"https://www.samaritans.org/how-we-can-help/contact-samaritan/\" target=\"_blank\" rel=\"noopener noreferrer\">Samaritans: Contact a Samaritan (116 123, free, 24 hours)</a></li>\n</ul>\n<p class=\"educational-disclaimer\"><em>Safety note: educational information for people in the United Kingdom — not a diagnosis or personal medical advice. Charity no. 1218461. Living With Arthritis is an independent charity and is not part of Arthritis UK (formerly Versus Arthritis). Everyone&rsquo;s situation is different, so follow the advice of your own GP and care team. If you feel very unwell, call 999 or go to A&amp;E. For urgent advice, contact NHS 111 (NHS 24 on 111 in Scotland; in Northern Ireland, your GP or GP out-of-hours service). If you are in immediate danger, call 999; Samaritans are available free, 24 hours a day, on 116 123.</em></p>",
       "date": "2026-09-03",
       "category": "Treatments & medicines",
       "image_url": "/openverse/cover-talking-therapies-pain-older-arthritis-uk.webp",
       "cover": "cover-talking-therapies-pain-older-arthritis-uk.webp",
       "meta_title": "Talking Therapies for Arthritis Pain in Older Age",
-      "meta_description": "How talking therapies such as CBT and acceptance and commitment therapy can help older people live with arthritis pain, and how to get them across the UK.",
-      "keywords": "talking therapies pain, CBT arthritis, ACT chronic pain, older adults, NHS Talking Therapies, pain management programme, UK",
+      "meta_description": "How CBT, ACT, mindfulness and counselling may help older adults cope with arthritis pain, stress, sleep problems and low mood, and how to get support.",
+      "keywords": "talking therapies for arthritis pain, CBT for arthritis pain, psychological support for arthritis, older adults and chronic pain, mindfulness for arthritis, acceptance and commitment therapy, arthritis and mental health, NHS Talking Therapies",
       "author": "Louis Maxwell",
       "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-      "editorial_review_note": "The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.",
-      "reviewed_by": null,
-      "reviewer_credentials": null,
+      "editorial_review_note": "Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 21 December 2026.",
+      "reviewed_by": "Louis Maxwell",
+      "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
       "is_published": true,
       "display_order": 4759,
-      "updated_at": "2026-11-20T11:30:00.000Z",
-      "direct_answer": "Talking therapies such as cognitive behavioural therapy (CBT) and acceptance and commitment therapy (ACT) do not remove arthritis pain but can help you cope, improve sleep and mood, and do more of what matters. NICE recommends them for chronic primary pain. In England you can refer yourself to NHS Talking Therapies.",
+      "updated_at": "2026-12-21T09:51:00.000Z",
+      "last_reviewed": "2026-12-21",
+      "direct_answer": "Talking therapies such as cognitive behavioural therapy (CBT), acceptance and commitment therapy (ACT), mindfulness-based approaches and counselling do not remove arthritis pain or repair joints, and they do not mean pain is in your head. They may help some older adults cope with stress, low mood, poor sleep and daily disruption alongside medical care.",
+      "key_takeaways": [
+        "Talking therapies may help some older adults manage the emotional and practical effects of persistent arthritis pain, but they do not remove pain, cure arthritis or repair joints.",
+        "Needing psychological support does not mean pain is imagined or in your head; CBT, ACT, mindfulness and counselling work on the impact of pain, alongside medical care.",
+        "NICE NG193 covers chronic primary pain, so its recommendations should not be applied automatically to every type of arthritis-related pain.",
+        "In England you can usually refer yourself to NHS Talking Therapies; in Scotland, Wales and Northern Ireland, ask your GP about local routes, and tell any service about hearing, sight or memory needs."
+      ],
       "citations": [
         {
           "label": "NHS: NHS Talking Therapies for anxiety and depression",
-          "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/",
+          "url": "https://www.nhs.uk/tests-and-treatments/talking-therapies/",
+          "publisher": "NHS"
+        },
+        {
+          "label": "NHS England: NHS Talking Therapies, for anxiety and depression",
+          "url": "https://www.england.nhs.uk/mental-health/adults/nhs-talking-therapies/",
+          "publisher": "NHS England"
+        },
+        {
+          "label": "NHS: Mental health and wellbeing",
+          "url": "https://www.nhs.uk/mental-health/",
           "publisher": "NHS"
         },
         {
@@ -51192,23 +51232,40 @@
         },
         {
           "label": "NHS: Sudden confusion (delirium)",
-          "url": "https://www.nhs.uk/conditions/confusion/",
+          "url": "https://www.nhs.uk/symptoms/confusion/",
           "publisher": "NHS"
+        },
+        {
+          "label": "Samaritans: Contact a Samaritan (116 123, free, 24 hours)",
+          "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+          "publisher": "Samaritans"
         }
       ]
     },
     "faqs": [
       {
-        "q": "Am I too old for therapy?",
-        "a": "No. Talking therapies can help at any age."
+        "q": "Why can arthritis affect emotional wellbeing?",
+        "a": "Arthritis is not one single condition. Different forms affect joints and the body in different ways, but pain, stiffness, fatigue and reduced movement can all place pressure on everyday routines. Tasks that once felt simple, such as getting dressed, shopping, cooking or meeting friends, may take more planning. For people living with frailty alongside arthritis, that extra effort can be greater still. Pain can also be unpredictable. A better day may be followed by a difficult one, making it hard to plan ahead. Some people worry about losing independence, becoming a burden or being unable to take part in activities they enjoy. Interrupted sleep and ongoing fatigue may make it harder to manage these feelings, and low mood or depression can develop alongside long-term pain. These reactions are understandable. Feeling anxious, frustrated or low does not mean that pain is imaginary or that arthritis is \"all in the mind\". Pain is real, and it is not \"in your head\". It can be influenced by several interacting physical, emotional and social factors. Psychological support aims to help with the impact of pain, not to dismiss it."
       },
       {
-        "q": "Will it stop my medicines?",
-        "a": "No. It works alongside other treatments."
+        "q": "What are talking therapies?",
+        "a": "Talking therapies are structured conversations with a trained practitioner. Depending on the approach, sessions may help you understand patterns of thought, respond differently to difficult feelings, set meaningful goals or develop practical coping strategies. They can take place in person, by telephone or online, depending on the service and your needs. A therapist should work with your priorities and circumstances. Older adults may wish to discuss pain, bereavement, loneliness, changes in independence, sleep or worries about the future."
       },
       {
-        "q": "What if I do not want to talk in a group?",
-        "a": "One-to-one, phone and video options are often available."
+        "q": "What does UK guidance say?",
+        "a": "NICE guideline NG193 covers chronic primary pain, which is pain that is not adequately accounted for by another condition, or where pain itself is a primary problem. For chronic primary pain, NICE recommends considering supervised group exercise and, for some people, psychological therapies such as CBT or ACT. That scope matters. NG193 should not be read as saying that every person with arthritis-related pain should receive the same therapy, and guidance for chronic primary pain is not the same as a treatment recommendation for every type of arthritis. Arthritis-related pain may have a specific underlying cause, such as inflammation or joint damage, and it needs appropriate assessment and treatment in its own right. Ask your healthcare team which options fit your condition and circumstances. Where depression is part of the picture, NICE guideline NG222 covers depression in adults, including recognising and treating it. Treating low mood or anxiety alongside arthritis care can be just as important as treating the joint symptoms, and your GP can talk through what is available locally."
+      },
+      {
+        "q": "What benefits might older adults notice?",
+        "a": "People respond differently, and no outcome is guaranteed. If a therapy is a good fit, possible benefits may include: more confidence in responding to difficult pain days; practical ways to manage worry, frustration or low mood; a clearer routine for balancing activity and rest; support with sleep-related worries and stress; help identifying meaningful activities and adapting them realistically; and a chance to talk about changes in independence or relationships. The goal is not to persuade you to tolerate untreated pain. It is to support your wellbeing while the physical aspects of arthritis are also taken seriously. You are not too old for therapy: talking therapies can help at any age."
+      },
+      {
+        "q": "How can an older adult find the right support?",
+        "a": "A useful first step is to speak with your GP, rheumatology team, nurse or another healthcare professional involved in your care. Explain how pain affects your daily life, mood, sleep and relationships. Ask whether psychological support could be appropriate and what local options are available. In England, you can usually refer yourself to NHS Talking Therapies, for anxiety and depression, directly online or by phone without first seeing a GP, although local arrangements can vary. The service can assess whether it is suitable for you and explain the options. NHS Talking Therapies is an England service. In Scotland, Wales and Northern Ireland, services and referral routes differ, so ask your GP or local NHS or health and social care service about equivalent psychological therapy and how to access it. When considering a service, you may wish to ask: Do you have experience supporting people with long-term pain or health conditions? Can sessions be offered by telephone, online or in an accessible location? What happens in the first appointment? How many sessions might be offered, and how will progress be reviewed? Can a family member or carer help with practical arrangements if I want them to? Tell the therapist about your arthritis and any hearing, sight or memory problems, as well as language, transport or digital access needs. Ask about adaptations such as a hearing loop or quiet room, large-print or written summaries, reminders and notes to support memory, shorter sessions or breaks if sitting is painful, and telephone or video appointments if travel is hard. Practising what you agree between sessions, even briefly, can help the work take effect."
+      },
+      {
+        "q": "How can family members and carers help?",
+        "a": "Family and friends can make it easier to seek support by listening without judgement, helping with transport or technology, or offering to write down questions before an appointment. Ask what kind of help the person wants. Support should respect their privacy, choices and independence. Do not tell someone their pain is \"just stress\". Acknowledge that pain is real and ask what would make the day easier. Carers may also need support."
       }
     ],
     "relatedLinks": [
@@ -51217,16 +51274,16 @@
         "title": "Browse all arthritis guides"
       },
       {
-        "path": "/blog/depression-osteoarthritis-frailty-uk",
-        "title": "Low mood and depression with osteoarthritis and frailty (UK)"
-      },
-      {
         "path": "/blog/arthritis-and-mental-health-uk",
         "title": "Arthritis and Mental Health: Signs, Self-Help and NHS Support in the UK"
       },
       {
-        "path": "/blog/depression-arthritis-when-to-seek-help",
-        "title": "Depression and Arthritis: When to Ask for Help (UK)"
+        "path": "/blog/anxiety-arthritis-uk-guide",
+        "title": "Managing Anxiety When You Have Arthritis: A UK Guide"
+      },
+      {
+        "path": "/blog/depression-osteoarthritis-frailty-uk",
+        "title": "Low mood and depression with osteoarthritis and frailty (UK)"
       }
     ]
   },
@@ -51523,51 +51580,67 @@
     ]
   },
   "/blog/tens-machines-arthritis-uk": {
-    "title": "TENS Machine for Arthritis: Does It Help?",
-    "description": "A TENS machine may ease pain short-term for some people, but NICE does not recommend it for osteoarthritis. Who should avoid it, and checks before you buy.",
+    "title": "TENS Machine for Arthritis: Benefits, Safety and Evidence",
+    "description": "Find out whether TENS machines help arthritis pain, what NICE and NHS guidance say, who should avoid TENS, and how to use pads safely if advised.",
     "question": "TENS for Arthritis: Does It Help and Is It Safe?",
-    "answer": "TENS may provide temporary pain relief for some people, but results vary. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. Before trying it, ask a healthcare professional whether it is appropriate for your condition and safe for you.",
-    "breadcrumb": "TENS Machine for Arthritis: Does It Help?",
+    "answer": "TENS uses mild electrical pulses through skin pads and may provide temporary pain relief for some people with arthritis, but results vary and evidence is mixed. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. It does not treat underlying disease, so ask a healthcare professional whether it is safe and suitable for you.",
+    "breadcrumb": "TENS Machine for Arthritis: Benefits, Safety and Evidence",
     "about": "Treatments & medicines",
-    "updatedAt": "2026-11-20",
+    "updatedAt": "2026-12-21",
     "ogImage": "https://livingwitharthritis.org.uk/openverse/cover-tens-machines-arthritis-uk.webp",
     "article": {
       "slug": "tens-machines-arthritis-uk",
       "title": "TENS for Arthritis: Does It Help and Is It Safe?",
       "excerpt": "Considering TENS for arthritis? Understand temporary pain relief, why NICE does not recommend it for osteoarthritis, and who should avoid using it.",
-      "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> TENS may provide temporary relief for some people, but it is not a cure. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. Check your diagnosis and suitability with a healthcare professional before buying a machine.</p>\n<h2>Arthritis-specific TENS recommendations</h2>\n<p>“Arthritis” includes different conditions. <a href=\"https://www.nice.org.uk/guidance/ng226/chapter/Recommendations\">NICE NG226</a> does not recommend TENS for osteoarthritis. The <a href=\"https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/\">NHS rheumatoid arthritis treatment page</a> describes it as an option that may help pain. Neither statement means it treats the underlying inflammatory disease or replaces prescribed care.</p>\n<p>Use our <a href=\"/conditions/osteoarthritis\">osteoarthritis guide</a> or <a href=\"/conditions/rheumatoid-arthritis\">rheumatoid arthritis guide</a> to find the relevant pathway rather than applying one recommendation to every type of arthritis.</p>\n<h2>TENS safety and reasons to avoid it</h2>\n<p>The <a href=\"https://www.nhs.uk/tests-and-treatments/transcutaneous-electrical-nerve-stimulation-tens/\">NHS TENS guide</a> says not to use it if you have epilepsy or a pacemaker. During pregnancy, use it only if your doctor or midwife advises you to. Seek advice first if the cause of your pain is uncertain.</p>\n<h2>If a clinician advises a trial</h2>\n<p>Follow the machine's instructions and ask your clinician about pad placement. Start with the machine switched off when applying pads. Stimulation should feel like comfortable tingling, not pain. Stop and remove the pads if your skin becomes irritated.</p>\n<p>A manufacturer's instructions contain additional restrictions. Do not infer that a short online guide covers every situation. Do not copy a pad arrangement from a photograph without checking that it is suitable for you.</p>\n<h2>Questions to take to your appointment</h2>\n<ul><li>Is the advice specific to my arthritis type?</li><li>Is there a reason I should avoid this device?</li><li>Which evidence-based options should I prioritise?</li><li>If a trial is appropriate, what outcome would make it useful?</li><li>When should I stop or seek further help?</li></ul>\n<h2>TENS in later life</h2>\n<p>Some older people find TENS easier to use than extra tablets. Frailty can add practical issues, such as stiff fingers, thin skin or reduced feeling.</p>\n<ul><li>Choose a machine with large, easy buttons, and ask someone to help place the pads at first.</li><li>Do not put TENS pads on irritated, broken, infected or numb skin. If your skin is fragile or you cannot feel or check it reliably, ask a healthcare professional for individual advice before trying TENS.</li><li>Do not use TENS if you have a pacemaker or epilepsy. If you have another implanted electronic device, ask your treating team about suitability; do not assume that advice about one device applies to another.</li></ul>\n<h2>Frequently asked questions</h2>\n<h3>Will a TENS machine cure arthritis?</h3><p>No. Temporary symptom relief does not establish that a treatment alters the disease.</p>\n<h3>Should I buy one for knee osteoarthritis?</h3><p>Discuss your options first. NICE advises against offering TENS for osteoarthritis; a product advertisement does not override that recommendation.</p>\n<h3>Does this page recommend a device?</h3><p>No. There is no product ranking or promise of relief.</p>\n<h2>Related help</h2><ul><li><a href=\"/guides/arthritis-pain-relief\">Arthritis pain-management guide</a></li><li><a href=\"/exercises\">Exercise information hub</a></li><li><a href=\"/blog/heat-versus-ice-frail-arthritis-uk\">Heat therapy information</a></li></ul>\n<p><em>Educational information from Living With Arthritis. Sources checked for this editorial update on 10 October 2026; this does not constitute a new clinician review.</em></p>\n<h2>When to get urgent help</h2><p>Call <strong>999</strong> or go to A&amp;E if you have chest pain, sudden weakness or numbness, severe breathlessness, a suspected broken bone after a fall, or back pain with new loss of bladder or bowel control or numbness around your bottom or genitals.</p><p>Contact <strong>NHS 111</strong> or your GP urgently if a joint suddenly becomes hot, red, swollen and very painful, especially if you feel unwell or have a fever, or if your symptoms are getting rapidly worse.</p>",
+      "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> TENS (transcutaneous electrical nerve stimulation) uses mild electrical pulses through pads on the skin. It may provide temporary pain relief for some people, but evidence for arthritis is mixed. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. It is not a cure and should not replace prescribed medicines, appropriate exercise or advice from your healthcare team.</p>\n<h2>What is TENS?</h2>\n<p>TENS stands for transcutaneous electrical nerve stimulation. A typical machine is a small battery-powered control unit connected by wires to reusable sticky electrode pads. The pads are placed on the skin and deliver mild electrical pulses that stimulate nerves and create a tingling sensation. TENS is thought to influence how pain signals travel to the brain and may encourage the release of natural pain-relieving chemicals called endorphins.</p>\n<p>Controls adjust the strength and pattern of stimulation. Designs vary, so follow your device instructions. TENS does not work for everyone; comfortable tingling, not pain, is the aim. This guide does not recommend any particular device.</p>\n<h2>Does TENS work for arthritis?</h2>\n<h3>TENS for osteoarthritis</h3>\n<p>Osteoarthritis develops when the structures within a joint change over time. It commonly affects the knees, hips, hands and spine. Some people report that TENS makes pain feel more manageable for a short period. However, research has not provided sufficiently reliable evidence to support routine use. <a href=\"https://www.nice.org.uk/guidance/ng226/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE guideline NG226</a> advises against offering TENS for osteoarthritis because the evidence of benefit is insufficient. A product advertisement or single positive experience is not proof of effectiveness.</p>\n<h3>TENS for rheumatoid arthritis</h3>\n<p>Rheumatoid arthritis is an inflammatory condition in which the immune system mistakenly attacks the lining of joints. It can cause pain, swelling, stiffness and fatigue. <a href=\"https://www.nice.org.uk/guidance/ng100/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE guideline NG100</a> includes TENS among methods people with rheumatoid arthritis may learn about through specialist physiotherapy for short-term pain relief. The <a href=\"https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS rheumatoid arthritis treatment page</a> also describes it as an option that may help pain for some people.</p>\n<p>This does not mean TENS treats the underlying inflammation. Disease-modifying medicines and appropriate specialist care remain important, because they help control inflammation and reduce the risk of joint damage. See our <a href=\"/conditions/rheumatoid-arthritis\">rheumatoid arthritis guide</a>.</p>\n<h3>What the evidence means in practice</h3>\n<ul><li><strong>Can TENS temporarily reduce pain?</strong> It may help some people, but results vary.</li><li><strong>Does it repair joint damage?</strong> No. It does not repair damaged cartilage.</li><li><strong>Does it treat rheumatoid inflammation?</strong> No, and it does not prevent arthritis from progressing.</li><li><strong>Is it routinely recommended for osteoarthritis?</strong> No. NICE says evidence of benefit is insufficient.</li><li><strong>Can it be discussed in rheumatoid arthritis physiotherapy?</strong> Yes, as a possible short-term pain-relief method within specialist physiotherapy.</li></ul>\n<p>The most realistic expectation is temporary symptom relief for some people. TENS does not change the course of arthritis, and it should never replace prescribed care.</p>\n<h2>Which arthritis symptoms might TENS help with?</h2>\n<p>TENS is intended to influence pain signals. It does not directly treat the cause of joint symptoms. Some people may find it useful when trying to manage joint discomfort, pain around the knee or another affected area, persistent musculoskeletal pain, or discomfort that makes certain daily activities more difficult.</p>\n<p>Evidence is not equally strong for every joint or type of arthritis, and one person&rsquo;s result may not apply to another. Do not use TENS to ignore new, unexplained or worsening pain; get uninvestigated symptoms assessed.</p>\n<h2>Is TENS safe for people with arthritis?</h2>\n<p>TENS is generally considered low risk when used correctly by someone for whom it is suitable, but it is not safe for everyone. The <a href=\"https://www.nhs.uk/tests-and-treatments/transcutaneous-electrical-nerve-stimulation-tens/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS TENS guide</a> advises people not to use TENS if they have epilepsy or a pacemaker. During pregnancy, use TENS only if your doctor or midwife advises you to.</p>\n<p>Do not use TENS if you have a pacemaker or epilepsy. If you have an implanted defibrillator or another implanted electrical device, ask your treating team about suitability before considering TENS; do not assume that placing the pads away from the device makes use safe, and do not assume advice about one device applies to another.</p>\n<p>Speak to a GP, physiotherapist or other appropriate healthcare professional before using a TENS machine if you:</p>\n<ul><li>have a pacemaker, implanted defibrillator or another implanted electrical device;</li><li>have epilepsy;</li><li>are pregnant;</li><li>have reduced sensation or numbness where the pads would go;</li><li>have fragile, broken, irritated, infected or damaged skin;</li><li>have a health condition that may affect whether electrical stimulation is suitable; or</li><li>are unsure why you have pain.</li></ul>\n<h3>Possible side effects</h3>\n<p>Some people experience redness where pads have been placed, skin irritation or itching, discomfort from the electrical sensation, increased pain, or skin damage if the device or pads are used incorrectly. Switch the machine off and remove the pads if you experience pain, burning, significant irritation or an unexpected reaction. Seek advice if symptoms do not settle.</p>\n<h2>How to use a TENS machine safely</h2>\n<p>If a healthcare professional confirms that TENS is suitable for you, follow the instructions supplied with your particular device and any professional guidance on pad placement. Do not copy a pad arrangement from a photograph without checking that it is suitable for you.</p>\n<ul><li>Switch the machine off before connecting wires or placing the pads.</li><li>Make sure the skin is clean and dry.</li><li>Position the pads near the painful area, following the manufacturer instructions and professional guidance.</li><li>Check the connections between the pads and the machine.</li><li>Switch the machine on and increase the intensity gradually.</li><li>Choose a comfortable setting: a noticeable tingling sensation, not pain.</li><li>Monitor your skin during and after use, and stop if you feel irritation or discomfort.</li></ul>\n<h3>Important safety precautions</h3>\n<p>Do not put TENS pads on irritated, broken, infected or numb skin. Never place pads on your eyes, mouth or neck. Never place pads on your chest and back at the same time. Never use TENS while sleeping, in a bath or shower, or while driving or operating machinery. Always follow the instructions for your particular device, which may include additional restrictions.</p>\n<h2>TENS in later life</h2>\n<p>Age alone does not determine whether TENS is suitable. Some older people find TENS easier to use than extra tablets, but frailty can add practical issues such as stiff fingers, fragile skin or reduced feeling. Medical conditions, implanted devices, skin health and sensation all need to be considered.</p>\n<ul><li>Choose a machine with large, easy buttons if grip or vision is a problem, and ask someone to help place the pads at first.</li><li>Do not put TENS pads on irritated, broken, infected or numb skin. If your skin is fragile or you cannot feel or check it reliably, ask a healthcare professional for individual advice before trying TENS.</li><li>Do not use TENS if you have a pacemaker or epilepsy. If you have another implanted electronic device, ask your treating team about suitability.</li><li>Check the skin after every session, or ask a family member, friend or carer to help you check areas you cannot see or feel well.</li></ul>\n<p>If buttons, wires or pads are hard to manage safely, pause and discuss alternatives. See our <a href=\"/guides/arthritis-pain-relief\">pain-management guide</a> and <a href=\"/exercises\">exercise hub</a>.</p>\n<h2>Can you use TENS during an arthritis flare-up?</h2>\n<p>An arthritis flare-up can involve increased pain, swelling, stiffness and fatigue. Some people may consider TENS for temporary pain relief during these periods. However, it should not be used as a substitute for assessing a flare-up or following the treatment plan provided by your healthcare team.</p>\n<p>If a joint becomes unusually hot, red or severely swollen, or you develop a fever or feel acutely unwell, seek prompt medical advice. A sudden severe change in symptoms should not simply be treated with a home pain-relief device. For rheumatoid arthritis, contact your specialist team if you are experiencing a flare or your symptoms are worsening. See <a href=\"/blog/arthritis-pain-management\">arthritis pain management</a> for pacing difficult days.</p>\n<h2>TENS compared with other arthritis pain-management approaches</h2>\n<p>TENS is only one possible approach to pain management, and other strategies have stronger roles in established arthritis care:</p>\n<ul><li><strong>Therapeutic exercise</strong> helps maintain strength, mobility and physical function.</li><li><strong>Physiotherapy</strong> supports movement, exercise planning and practical pain management.</li><li><strong>Heat therapy</strong> may help some people manage stiffness and muscle discomfort; see our <a href=\"/blog/heat-versus-ice-frail-arthritis-uk\">heat therapy information</a>.</li><li><strong>Prescribed medicines</strong> can help manage pain or, in inflammatory arthritis, control disease activity.</li><li><strong>Pacing activities</strong> helps balance activity and rest to manage symptoms and fatigue.</li><li><strong>TENS</strong> may offer temporary pain relief for some people, but evidence varies by condition.</li></ul>\n<h2>Should you buy a TENS machine for arthritis?</h2>\n<p>It is understandable to look for a home device that might make pain easier to manage, but buying a machine does not guarantee relief. This page does not recommend a device, and there is no product ranking or promise of relief. Before spending money, check suitability for your arthritis type, professional advice, pad placement, UKCA or CE marking, clear instructions, support and returns.</p>\n<p>Do not buy a device because a seller promises to cure arthritis, reverse joint damage or stop inflammation. These are not established benefits of TENS. If a trial is advised, agree beforehand what improvement would make it worthwhile and when you will stop or seek further help.</p>\n<h2>Questions to ask your physiotherapist or GP</h2>\n<ul><li>Is TENS suitable for my type of arthritis?</li><li>Could my medical history, implanted devices or medicines affect whether I can use it safely?</li><li>Where should the electrode pads be placed?</li><li>How should I recognise an uncomfortable or unsafe setting?</li><li>Is there a better-supported treatment for my particular joint pain?</li><li>How should I combine pain relief with exercise and my existing treatment plan?</li></ul>\n<h2>Frequently asked questions</h2>\n<h3>Does TENS really work for arthritis pain?</h3>\n<p>It may provide temporary pain relief for some people, but results vary. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. For rheumatoid arthritis, NICE includes it as a possible short-term pain-relief method within specialist physiotherapy.</p>\n<h3>Can I use a TENS machine every day?</h3>\n<p>The appropriate frequency and duration depend on the device, your health and the reason for using it. Follow the manufacturer instructions and ask a healthcare professional rather than assuming longer or more frequent use will provide better results.</p>\n<h3>Can TENS make arthritis worse?</h3>\n<p>TENS is not known to make the underlying arthritis progress. However, incorrect use can cause discomfort, skin irritation or increased pain. Stop using it if symptoms worsen and seek advice.</p>\n<h3>Can I use TENS on my arthritic knee?</h3>\n<p>A healthcare professional can advise whether it is appropriate and where the pads should go. Do not put TENS pads on irritated, broken, infected or numb skin. NICE advises against offering TENS for osteoarthritis, including knee osteoarthritis, because the evidence is insufficient.</p>\n<h3>Is TENS safe for older adults?</h3>\n<p>Age alone does not determine suitability. Medical conditions, implanted devices, fragile skin and reduced feeling are important considerations, so seek professional advice if you are unsure.</p>\n<h3>Can TENS replace arthritis medication?</h3>\n<p>No. TENS does not control the underlying inflammation of rheumatoid arthritis or replace medicines prescribed to manage arthritis. Do not reduce or stop prescribed treatment because you are using a TENS machine.</p>\n<h3>Can I use TENS if I have a pacemaker?</h3>\n<p>Do not use TENS if you have a pacemaker or epilepsy. If you have another implanted electrical device, ask your treating team before considering electrical stimulation.</p>\n<h3>Is TENS better than heat therapy?</h3>\n<p>There is no simple answer. They work differently, and usefulness depends on the person and symptoms. Heat may help some people with stiffness, while TENS may offer temporary pain relief for some. Neither should replace appropriate arthritis treatment.</p>\n<h2>Related help</h2>\n<ul><li><a href=\"/conditions/osteoarthritis\">Osteoarthritis guide</a></li><li><a href=\"/conditions/rheumatoid-arthritis\">Rheumatoid arthritis guide</a></li><li><a href=\"/guides/arthritis-pain-relief\">Arthritis pain-management guide</a></li><li><a href=\"/exercises\">Exercise information hub</a></li><li><a href=\"/blog/heat-versus-ice-frail-arthritis-uk\">Heat therapy information</a></li></ul>\n<p><em>Educational information from Living With Arthritis. This article was clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, on 21 December 2026. It is general information and is not a substitute for individual medical advice, diagnosis or treatment.</em></p>\n<h2>When to get urgent help</h2>\n<p>Call <strong>999</strong> or go to A&amp;E if you have chest pain, sudden weakness or numbness, severe breathlessness, a suspected broken bone after a fall, or back pain with new loss of bladder or bowel control or numbness around your bottom or genitals.</p>\n<p>Contact <strong>NHS 111</strong> or your GP urgently if a joint suddenly becomes hot, red, swollen and very painful, especially if you feel unwell or have a fever, or if your symptoms are getting rapidly worse.</p>\n<h2>References and further reading</h2>\n<ul><li><a href=\"https://www.nhs.uk/tests-and-treatments/transcutaneous-electrical-nerve-stimulation-tens/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: TENS (transcutaneous electrical nerve stimulation)</a></li><li><a href=\"https://www.nice.org.uk/guidance/ng226/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG226: Osteoarthritis in over 16s, recommendations</a></li><li><a href=\"https://www.nice.org.uk/guidance/ng100/chapter/Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">NICE NG100: Rheumatoid arthritis in adults, recommendations</a></li><li><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK589223/\" target=\"_blank\" rel=\"noopener noreferrer\">NICE evidence review for electrotherapy in osteoarthritis</a></li><li><a href=\"https://www.leedsth.nhs.uk/patients/resources/tens-for-pain-control/\" target=\"_blank\" rel=\"noopener noreferrer\">Leeds Teaching Hospitals NHS Trust: TENS for pain control</a></li><li><a href=\"https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Rheumatoid arthritis treatment</a></li><li><a href=\"https://www.nhs.uk/conditions/osteoarthritis/treatment/\" target=\"_blank\" rel=\"noopener noreferrer\">NHS: Osteoarthritis treatment and support</a></li><li><a href=\"https://cks.nice.org.uk/topics/osteoarthritis/\" target=\"_blank\" rel=\"noopener noreferrer\">NICE CKS: Osteoarthritis</a></li></ul>",
       "date": "2026-01-12",
       "category": "Treatments & medicines",
       "image_url": "/openverse/cover-tens-machines-arthritis-uk.webp",
       "cover": "cover-tens-machines-arthritis-uk.webp",
-      "meta_title": "TENS Machine for Arthritis: Does It Help?",
-      "meta_description": "A TENS machine may ease pain short-term for some people, but NICE does not recommend it for osteoarthritis. Who should avoid it, and checks before you buy.",
-      "keywords": "TENS machine arthritis UK, TENS unit joint pain, electrotherapy arthritis, TENS pad placement arthritis, best TENS machine UK, pain relief without drugs",
+      "meta_title": "TENS Machine for Arthritis: Benefits, Safety and Evidence",
+      "meta_description": "Find out whether TENS machines help arthritis pain, what NICE and NHS guidance say, who should avoid TENS, and how to use pads safely if advised.",
+      "keywords": "TENS for arthritis, TENS machine for arthritis pain, TENS therapy, TENS for osteoarthritis, TENS for rheumatoid arthritis, TENS safety, electrical nerve stimulation, drug-free pain relief",
       "author": "Louis Maxwell",
       "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-      "editorial_review_note": "TENS precautions for pacemakers, epilepsy and numb or damaged skin were corrected on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.",
-      "reviewed_by": null,
-      "reviewer_credentials": null,
+      "editorial_review_note": "Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 21 December 2026.",
+      "reviewed_by": "Louis Maxwell",
+      "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
       "is_published": true,
       "display_order": 923,
-      "updated_at": "2026-11-20T12:38:00.000Z",
-      "direct_answer": "TENS may provide temporary pain relief for some people, but results vary. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. Before trying it, ask a healthcare professional whether it is appropriate for your condition and safe for you.",
+      "updated_at": "2026-12-21T09:51:00.000Z",
+      "last_reviewed": "2026-12-21",
+      "direct_answer": "TENS uses mild electrical pulses through skin pads and may provide temporary pain relief for some people with arthritis, but results vary and evidence is mixed. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. It does not treat underlying disease, so ask a healthcare professional whether it is safe and suitable for you.",
       "key_takeaways": [
-        "TENS may give temporary pain relief for some people, but results vary.",
+        "TENS may give temporary pain relief for some people, but results vary and it does not treat underlying arthritis.",
         "NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient.",
-        "Do not use TENS if you have a pacemaker or epilepsy, and ask a clinician whether it is safe for you.",
-        "Do not put TENS pads on irritated, broken, infected or numb skin."
+        "Do not use TENS if you have a pacemaker or epilepsy; in pregnancy, use it only if your doctor or midwife advises you to.",
+        "Do not put TENS pads on irritated, broken, infected or numb skin, and stop if you feel pain or burning."
       ],
       "citations": [
-        {
-          "label": "Osteoarthritis: electrotherapy recommendations",
-          "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
-          "publisher": "NICE"
-        },
         {
           "label": "TENS: safety and use",
           "url": "https://www.nhs.uk/tests-and-treatments/transcutaneous-electrical-nerve-stimulation-tens/",
           "publisher": "NHS"
+        },
+        {
+          "label": "Osteoarthritis in over 16s: diagnosis and management (NG226) recommendations",
+          "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
+          "publisher": "NICE"
+        },
+        {
+          "label": "Rheumatoid arthritis in adults: management (NG100) recommendations",
+          "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+          "publisher": "NICE"
+        },
+        {
+          "label": "Evidence review for electrotherapy in osteoarthritis",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK589223/",
+          "publisher": "NICE"
+        },
+        {
+          "label": "TENS for pain control",
+          "url": "https://www.leedsth.nhs.uk/patients/resources/tens-for-pain-control/",
+          "publisher": "Leeds Teaching Hospitals NHS Trust"
         },
         {
           "label": "Rheumatoid arthritis: treatment",
@@ -51575,29 +51648,41 @@
           "publisher": "NHS"
         },
         {
-          "publisher": "NHS",
-          "label": "NHS: osteoarthritis treatment and support",
-          "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+          "label": "Osteoarthritis: treatment and support",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/",
+          "publisher": "NHS"
         },
         {
-          "publisher": "NICE",
-          "label": "NICE CKS: osteoarthritis",
-          "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
+          "label": "Osteoarthritis",
+          "url": "https://cks.nice.org.uk/topics/osteoarthritis/",
+          "publisher": "NICE CKS"
         }
       ]
     },
     "faqs": [
       {
-        "q": "Will a TENS machine cure arthritis?",
-        "a": "No. Temporary symptom relief does not establish that a treatment alters the disease."
+        "q": "What is TENS?",
+        "a": "TENS stands for transcutaneous electrical nerve stimulation. A typical machine is a small battery-powered control unit connected by wires to reusable sticky electrode pads. The pads are placed on the skin and deliver mild electrical pulses that stimulate nerves and create a tingling sensation. TENS is thought to influence how pain signals travel to the brain and may encourage the release of natural pain-relieving chemicals called endorphins. Controls adjust the strength and pattern of stimulation. Designs vary, so follow your device instructions. TENS does not work for everyone; comfortable tingling, not pain, is the aim. This guide does not recommend any particular device."
       },
       {
-        "q": "Should I buy one for knee osteoarthritis?",
-        "a": "Discuss your options first. NICE advises against offering TENS for osteoarthritis; a product advertisement does not override that recommendation."
+        "q": "Which arthritis symptoms might TENS help with?",
+        "a": "TENS is intended to influence pain signals. It does not directly treat the cause of joint symptoms. Some people may find it useful when trying to manage joint discomfort, pain around the knee or another affected area, persistent musculoskeletal pain, or discomfort that makes certain daily activities more difficult. Evidence is not equally strong for every joint or type of arthritis, and one person’s result may not apply to another. Do not use TENS to ignore new, unexplained or worsening pain; get uninvestigated symptoms assessed."
       },
       {
-        "q": "Does this page recommend a device?",
-        "a": "No. There is no product ranking or promise of relief."
+        "q": "Is TENS safe for people with arthritis?",
+        "a": "TENS is generally considered low risk when used correctly by someone for whom it is suitable, but it is not safe for everyone. The NHS TENS guide advises people not to use TENS if they have epilepsy or a pacemaker. During pregnancy, use TENS only if your doctor or midwife advises you to. Do not use TENS if you have a pacemaker or epilepsy. If you have an implanted defibrillator or another implanted electrical device, ask your treating team about suitability before considering TENS; do not assume that placing the pads away from the device makes use safe, and do not assume advice about one device applies to another. Speak to a GP, physiotherapist or other appropriate healthcare professional before using a TENS machine if you: have a pacemaker, implanted defibrillator or another implanted electrical device; have epilepsy; are pregnant; have reduced sensation or numbness where the pads would go; have fragile, broken, irritated, infected or damaged skin; have a health condition that may affect whether electrical stimulation is suitable; or are unsure why you have pain."
+      },
+      {
+        "q": "Can you use TENS during an arthritis flare-up?",
+        "a": "An arthritis flare-up can involve increased pain, swelling, stiffness and fatigue. Some people may consider TENS for temporary pain relief during these periods. However, it should not be used as a substitute for assessing a flare-up or following the treatment plan provided by your healthcare team. If a joint becomes unusually hot, red or severely swollen, or you develop a fever or feel acutely unwell, seek prompt medical advice. A sudden severe change in symptoms should not simply be treated with a home pain-relief device. For rheumatoid arthritis, contact your specialist team if you are experiencing a flare or your symptoms are worsening. See arthritis pain management for pacing difficult days."
+      },
+      {
+        "q": "Should you buy a TENS machine for arthritis?",
+        "a": "It is understandable to look for a home device that might make pain easier to manage, but buying a machine does not guarantee relief. This page does not recommend a device, and there is no product ranking or promise of relief. Before spending money, check suitability for your arthritis type, professional advice, pad placement, UKCA or CE marking, clear instructions, support and returns. Do not buy a device because a seller promises to cure arthritis, reverse joint damage or stop inflammation. These are not established benefits of TENS. If a trial is advised, agree beforehand what improvement would make it worthwhile and when you will stop or seek further help."
+      },
+      {
+        "q": "Does TENS really work for arthritis pain?",
+        "a": "It may provide temporary pain relief for some people, but results vary. NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient. For rheumatoid arthritis, NICE includes it as a possible short-term pain-relief method within specialist physiotherapy."
       }
     ],
     "relatedLinks": [
@@ -51606,16 +51691,16 @@
         "title": "Browse all arthritis guides"
       },
       {
-        "path": "/blog/expert-brief-activity-safety-knee-arthritis",
-        "title": "Expert Brief: How Much Activity Is Safe With Knee Arthritis?"
+        "path": "/blog/your-arthritis-care-team-who-does-what",
+        "title": "Your Arthritis Care Team: Who Does What in the NHS"
       },
       {
-        "path": "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
-        "title": "Mediterranean Diet for Arthritis: Does It Help Joint Pain?"
+        "path": "/blog/wrist-osteoarthritis-frailty-walking-aids-uk",
+        "title": "Wrist Osteoarthritis and Frailty: Choosing a Walking Aid That Does Not Hurt"
       },
       {
-        "path": "/blog/safe-daily-stretching-routine-arthritis",
-        "title": "Safe Daily Stretching Routine for Arthritis: 12 Gentle Stretches (UK)"
+        "path": "/blog/shoulder-arthritis-exercises-uk",
+        "title": "Shoulder Arthritis Exercises: A Safe UK Home Programme"
       }
     ]
   },
@@ -52612,16 +52697,16 @@
         "title": "Browse all arthritis guides"
       },
       {
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
+      },
+      {
         "path": "/blog/turmeric-for-arthritis",
         "title": "Turmeric for Arthritis: Evidence, Dose Context and UK Safety"
       },
       {
         "path": "/blog/turmeric-curcumin-arthritis-evidence",
         "title": "Turmeric and Curcumin for Arthritis: What the Evidence Really Shows (UK Guide)"
-      },
-      {
-        "path": "/blog/ginger-vs-turmeric-for-arthritis",
-        "title": "Ginger vs Turmeric for Arthritis: What Evidence Shows"
       }
     ]
   },
@@ -53776,8 +53861,8 @@
         "title": "Vitamin D and arthritis: dose, safety and evidence"
       },
       {
-        "path": "/blog/magnesium-for-arthritis",
-        "title": "Magnesium for Arthritis: Can It Help Muscle and Joint Pain?"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       }
     ]
   },
@@ -53973,8 +54058,8 @@
         "title": "Turmeric for Arthritis: Evidence, Dose Context and UK Safety"
       },
       {
-        "path": "/blog/vitamin-d-winter-arthritis-frailty-uk",
-        "title": "Vitamin D in autumn and winter with arthritis (UK guide)"
+        "path": "/blog/best-supplements-joint-pain",
+        "title": "Supplements for Joint Pain: Evidence and Safety"
       },
       {
         "path": "/blog/ginger-root-natural-anti-inflammatory",
@@ -57160,16 +57245,16 @@
         "title": "Browse all arthritis guides"
       },
       {
+        "path": "/blog/tens-machines-arthritis-uk",
+        "title": "TENS for Arthritis: Does It Help and Is It Safe?"
+      },
+      {
         "path": "/blog/podiatry-footcare-arthritis-frailty-uk",
         "title": "Podiatry and foot care with arthritis and frailty (UK)"
       },
       {
         "path": "/blog/wound-care-reaching-arthritis-frailty-uk",
         "title": "Wound care when reaching is hard with arthritis and frailty (UK)"
-      },
-      {
-        "path": "/blog/wrist-osteoarthritis-frailty-walking-aids-uk",
-        "title": "Wrist Osteoarthritis and Frailty: Choosing a Walking Aid That Does Not Hurt"
       }
     ]
   },

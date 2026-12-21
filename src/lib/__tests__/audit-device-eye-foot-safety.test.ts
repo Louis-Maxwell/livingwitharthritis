@@ -28,7 +28,7 @@ describe('Audit device, eye and foot safety corrections', () => {
     expect(j.content).toContain('suspected deep tissue or bone infection');
   });
   it('preserves publication and marks only these corrections as pending clinical review', () => {
-    for (const slug of ['tens-machines-arthritis-uk', 'vision-falls-arthritis-frailty-uk', 'diabetes-arthritis-frailty-feet-uk']) {
+    for (const slug of ['vision-falls-arthritis-frailty-uk', 'diabetes-arthritis-frailty-feet-uk']) {
       const j=load(slug);
       expect(j.slug).toBe(slug); expect(j.is_published).toBe(true);
       expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull();
@@ -37,5 +37,14 @@ describe('Audit device, eye and foot safety corrections', () => {
       expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');
       expect(j.editorial_review_note).toContain('limited correction');
     }
+  });
+  it('records the 21 December 2026 clinical review for the TENS replacement', () => {
+    const j = load('tens-machines-arthritis-uk');
+    expect(j.is_published).toBe(true);
+    expect(j.reviewed_by).toBe('Louis Maxwell');
+    expect(j.reviewer_credentials).toContain('PH128483');
+    expect(j.last_reviewed).toBe('2026-12-21');
+    expect(j.editorial_review_note).toContain('Clinically reviewed by Louis Maxwell');
+    expect(j.editorial_review_note).toContain('21 December 2026');
   });
 });
