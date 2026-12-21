@@ -65,7 +65,7 @@ export const FRAILTY_ARTICLE_LINKS: HubArticleLink[] = [
   { slug: "community-matron-arthritis-frailty-uk", title: "Community Nurses and Matrons: Arthritis and Frailty" },
   { slug: "community-ot-waiting-arthritis-frailty-uk", title: "Waiting for a community occupational therapist with arthritis: what to do in the meantime (UK guide)" },
   { slug: "covid-winter-arthritis-frailty-uk", title: "Winter viruses and arthritis medicines: a UK guide to staying safe" },
-  { slug: "diabetes-arthritis-frailty-feet-uk", title: "Diabetes, arthritis and frailty: feet at the centre (UK)" },
+  { slug: "diabetes-arthritis-frailty-feet-uk", title: "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis" },
   { slug: "direct-payments-arthritis-frailty-uk", title: "Direct Payments for Care: Arthritis and Frailty in the UK" },
   { slug: "downstairs-living-arthritis-frailty-uk", title: "Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide" },
   { slug: "end-of-life-joint-pain-frailty-uk", title: "Joint Pain, Frailty and Comfort-Focused Care" },
