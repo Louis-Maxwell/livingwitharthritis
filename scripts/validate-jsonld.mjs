@@ -88,6 +88,8 @@ const DATE_FIELDS = ['datePublished', 'dateModified', 'lastReviewed', 'foundingD
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function validDate(value) {
+  // schema.org Date allows month precision (YYYY-MM) as well as full dates.
+  if (/^\d{4}-(0[1-9]|1[0-2])$/.test(String(value))) return true;
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(value));
   if (!m) return false;
   const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));

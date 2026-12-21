@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -15,7 +14,6 @@ import {
 import { Link } from "react-router-dom";
 import { CONTACT_EMAILS } from "@/config/contact";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 
 const governancePolicies = [
@@ -26,7 +24,8 @@ const governancePolicies = [
 ];
 
 const Governance = () => {
-  useEffect(() => injectJsonLd("ld-charity-governance", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
 
   return (
     <>
