@@ -49,6 +49,12 @@ describe("seoMeta", () => {
           route: "/blog/diabetes-arthritis-frailty-feet-uk",
         }),
       ).toBe(exact);
+      // SeoDefaults path: includeSiteName:false and no route. The suffix
+      // the static head shipped must survive runtime re-enforcement.
+      expect(enforceTitle(exact, { includeSiteName: false })).toBe(exact);
+      // No double suffix when the site name would normally be appended.
+      expect(enforceTitle(exact, { includeSiteName: true })).toBe(exact);
+      expect(enforceTitle(exact)).toBe(exact);
     });
 
     it("keeps the page title without an abbreviated brand when the full suffix does not fit", () => {
