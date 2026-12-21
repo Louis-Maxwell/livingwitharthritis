@@ -161,7 +161,7 @@ export function wordCountTier(words: number): string {
  * category from article:section meta (else the URL section), word-count
  * tier and estimated reading time (200 wpm, matching the site's
  * "N min read" labels) from the article/main text. Public page metadata
- * only — no visitor input — so it is safe on the cookieless page_view.
+ * only — no visitor input. These params are sent only with analytics consent.
  */
 export function articleAnalyticsParams(pathname = window.location.pathname): Record<string, string | number> {
   if (!ARTICLE_PATH.test(pathname)) return {};
@@ -184,9 +184,8 @@ export const trackEvent = (
   params: Record<string, unknown> = {},
 ): boolean => {
   try {
-    // page_view is sent even before a choice. Consent Mode keeps that hit
-    // cookieless (gcs=G100) until analytics storage is granted.
-    if ((name !== "page_view" && !hasAnalyticsConsent()) || typeof window.gtag !== "function") return false;
+    // Do not queue any analytics event, including page_view, before consent.
+    if (!hasAnalyticsConsent() || typeof window.gtag !== "function") return false;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(name)) return false;
     const eventName = EVENT_ALIASES[name] ?? name;
     // Article/page events carry category, length tier and estimated
