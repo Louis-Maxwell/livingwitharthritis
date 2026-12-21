@@ -2,6 +2,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { trackEvent } from "../analytics";
 import { classifyLink, installAutoEvents } from "../auto-events";
+import { trackSocialMediaClick } from "@/config/social-media";
 
 const a = (href: string, extra: Record<string, string> = {}) => {
   const el = document.createElement("a");
@@ -78,5 +79,15 @@ describe("installAutoEvents", () => {
     document.body.appendChild(link);
     link.click(); link.click();
     expect(w().gtag.mock.calls.filter(call => call[1] === "resource_download")).toHaveLength(2);
+  });
+  it("records the footer social email icon once, as helpline_engagement only", () => {
+    installAutoEvents();
+    const link = a("mailto:info@livingwitharthritis.org.uk");
+    link.addEventListener("click", (e) => { e.preventDefault(); trackSocialMediaClick("email", "footer"); });
+    document.body.appendChild(link);
+    link.click();
+    const names = w().gtag.mock.calls.map((c: unknown[]) => c[1]);
+    expect(names).toEqual(["helpline_engagement"]);
+    expect(w().gtag.mock.calls[0][2]).toMatchObject({ channel: "email" });
   });
 });

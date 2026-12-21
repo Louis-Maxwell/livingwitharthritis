@@ -212,11 +212,15 @@ export const getSchemaOrgSameAs = (): string[] => {
  * Track social media clicks (analytics)
  */
 export const trackSocialMediaClick = (platform: SocialPlatform, source: string = 'unknown'): void => {
+  // The email icon is a mailto: link. Delegated auto-events already record
+  // it once as helpline_engagement (channel: email); also emitting
+  // social_media_click here would double-count one click.
+  if (platform === 'email') return;
   const link = SOCIAL_LINKS[platform];
   trackEvent("social_media_click", {
     platform: platform === "twitter" ? "x" : platform,
     link_location: source === "footer" ? "footer_connect" : source === "header" ? "site_header" : "other",
-    target_url: platform === "email" ? undefined : link?.url,
+    target_url: link?.url,
     interaction_type: "intent",
   });
 };
