@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -1705,7 +1705,7 @@ Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
-Q: Home exercises for arthritis
+Q: Chair exercises at home for arthritis
 A: Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.
 Q: Will exercise make my arthritis worse?
 A: The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly.
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -4295,30 +4295,33 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
 Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
 
-## Best Supplements for Joint Pain and Stiffness: UK Evidence
+## Supplements for Joint Pain: Evidence and Safety
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain
-Last updated: 2026-11-25
+Last updated: 2026-12-21
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell.
-Clinical review: no named reviewer recorded.
-Q: Best Supplements for Joint Pain and Stiffness: UK Evidence
-A: There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 21 December 2026.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-21
+Q: Supplements for Joint Pain: Evidence and Safety
+A: There is no single best supplement for everyone with joint pain. Evidence is mixed or limited, NICE says not to offer glucosamine for osteoarthritis, and a Cochrane review found turmeric may make little or no difference. Vitamin D supports bone health, not arthritis pain. Check with a pharmacist and do not replace prescribed treatment.
 > [!NOTE]
-> There is no single best supplement for everyone with joint pain.
+> There is no single best supplement for everyone with joint pain; evidence is mixed or limited.
 > [!NOTE]
-> NICE says not to offer glucosamine for osteoarthritis.
+> NICE NG226 says not to offer glucosamine for osteoarthritis, as there is no strong evidence of benefit.
 > [!NOTE]
-> Ask your pharmacist or treating clinician before starting a product, especially if you take other medicines.
+> Turmeric may make little or no difference for knee osteoarthritis; stop and seek advice for dark urine or yellow skin.
 > [!NOTE]
-> Do not replace prescribed treatment with a supplement.
-Reference: NICE NG226: osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: NHS: vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
-Reference: NHS SPS: complementary products and conventional medicines — https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/
+> Check supplements with a pharmacist and never replace or stop prescribed treatment to try one.
+Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100/chapter/recommendations
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+Reference: NHS Specialist Pharmacy Service: Managing complementary products and conventional medicines — https://sps.nhs.uk/articles/managing-complementary-products-and-conventional-medicines/
+Reference: NHS Specialist Pharmacy Service: Advising on complementary products and conventional medicines — https://www.sps.nhs.uk/articles/advising-on-complementary-products-and-conventional-medicines/
 Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
-Reference: UK Committee on Toxicity: turmeric and curcumin supplements — https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary
-Reference: NHS: fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
-Reference: NHS: osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS: herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
+Reference: UK Committee on Toxicity: Turmeric and curcumin supplements — https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements-lay-summary
+Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
+Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
 
 ## What Is the Best Treatment for Osteoarthritis?
 URL: https://livingwitharthritis.org.uk/blog/best-treatment-for-osteoarthritis-uk-guide
@@ -11290,20 +11293,32 @@ A: When talking to your employer about RA: focus on functional impact not diagno
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
-## Talking therapies for arthritis pain in older age (UK)
+## Talking therapies for arthritis pain in older age
 URL: https://livingwitharthritis.org.uk/blog/talking-therapies-pain-older-arthritis-uk
-Last updated: 2026-11-20
+Last updated: 2026-12-21
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
-Q: Talking therapies for arthritis pain in older age (UK)
-A: Talking therapies such as cognitive behavioural therapy (CBT) and acceptance and commitment therapy (ACT) do not remove arthritis pain but can help you cope, improve sleep and mood, and do more of what matters. NICE recommends them for chronic primary pain. In England you can refer yourself to NHS Talking Therapies.
-Reference: NHS: NHS Talking Therapies for anxiety and depression — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 21 December 2026.
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-21
+Q: Talking therapies for arthritis pain in older age
+A: Talking therapies such as cognitive behavioural therapy (CBT), acceptance and commitment therapy (ACT), mindfulness-based approaches and counselling do not remove arthritis pain or repair joints, and they do not mean pain is in your head. They may help some older adults cope with stress, low mood, poor sleep and daily disruption alongside medical care.
+> [!NOTE]
+> Talking therapies may help some older adults manage the emotional and practical effects of persistent arthritis pain, but they do not remove pain, cure arthritis or repair joints.
+> [!NOTE]
+> Needing psychological support does not mean pain is imagined or in your head; CBT, ACT, mindfulness and counselling work on the impact of pain, alongside medical care.
+> [!NOTE]
+> NICE NG193 covers chronic primary pain, so its recommendations should not be applied automatically to every type of arthritis-related pain.
+> [!NOTE]
+> In England you can usually refer yourself to NHS Talking Therapies; in Scotland, Wales and Northern Ireland, ask your GP about local routes, and tell any service about hearing, sight or memory needs.
+Reference: NHS: NHS Talking Therapies for anxiety and depression — https://www.nhs.uk/tests-and-treatments/talking-therapies/
+Reference: NHS England: NHS Talking Therapies, for anxiety and depression — https://www.england.nhs.uk/mental-health/adults/nhs-talking-therapies/
+Reference: NHS: Mental health and wellbeing — https://www.nhs.uk/mental-health/
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NICE NG222: Depression in adults — https://www.nice.org.uk/guidance/ng222
 Reference: NHS: Depression in adults — https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/
 Reference: Age UK: Understanding frailty — https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/
-Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/symptoms/confusion/
+Reference: Samaritans: Contact a Samaritan (116 123, free, 24 hours) — https://www.samaritans.org/how-we-can-help/contact-samaritan/
 
 ## Talking to Children About Your Arthritis
 URL: https://livingwitharthritis.org.uk/blog/talking-to-children-about-your-arthritis

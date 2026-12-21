@@ -32,7 +32,7 @@ describe('533-blog visual image review',()=>{
   }
  });
  it('materializes exact unique branded cover bytes',()=>{
-  expect(Object.keys(covers)).toHaveLength(337);
+  expect(Object.keys(covers)).toHaveLength(340);
   for(const [name,asset]of Object.entries(covers)){
    const bytes=readFileSync(`public/openverse/${name}`);
    expect(createHash('sha256').update(bytes).digest('hex'),name).toBe(asset.sha256);

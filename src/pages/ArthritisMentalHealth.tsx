@@ -85,7 +85,7 @@ const mentalHealthArticles = [
   },
   {
     "slug": "talking-therapies-pain-older-arthritis-uk",
-    "title": "Talking therapies for arthritis pain in older age (UK)"
+    "title": "Talking therapies for arthritis pain in older age"
   },
   {
     "slug": "arthritis-fatigue-explained",
