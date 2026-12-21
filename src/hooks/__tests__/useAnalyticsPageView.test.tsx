@@ -46,6 +46,19 @@ describe("SPA analytics page views", () => {
     expect(window.gtag).toHaveBeenCalledWith("event", "page_view", expect.objectContaining({ page_path: "/faq" }));
   });
 
+  it("does not replay or leak a prior unconsented route after opt-in", () => {
+    localStorage.setItem("lwa_cv3", JSON.stringify({ a: false }));
+    const { rerender } = renderHook(({ path }) => useAnalyticsPageView(path), { initialProps: { path: "/contact" } });
+    go("/faq");
+    rerender({ path: "/faq" });
+    expect(window.gtag).not.toHaveBeenCalled();
+    localStorage.setItem("lwa_cv3", JSON.stringify({ a: true }));
+    ready();
+    ready();
+    expect(window.gtag).toHaveBeenCalledExactlyOnceWith("event", "page_view", expect.objectContaining({ page_path: "/faq" }));
+    expect(vi.mocked(window.gtag!).mock.calls[0][2]).not.toHaveProperty("page_referrer");
+  });
+
   it("counts genuine route visits including back navigation", () => {
     const { rerender } = renderHook(({ path }) => useAnalyticsPageView(path), { initialProps: { path: "/contact" } });
     go("/faq"); rerender({ path: "/faq" });
