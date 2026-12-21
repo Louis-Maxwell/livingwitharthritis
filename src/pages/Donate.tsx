@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useRef, useState, type KeyboardEvent } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
@@ -9,7 +9,7 @@ import { useNavigate } from "react-router-dom";
 import { trackDonationClick } from "@/lib/ga-events";
 import { GOFUNDME_URL } from "@/components/landing/homeJobs";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd, type FAQItem } from "@/lib/jsonLd";
+import { type FAQItem } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 
@@ -101,7 +101,8 @@ const DONATE_FAQS: FAQItem[] = [
 ];
 
 export default function Donate() {
-  useEffect(() => injectJsonLd("ld-charity-donate", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const navigate = useNavigate();
   const [frequency, setFrequency] = useState<"one-time" | "monthly">("one-time");
   const [selectedAmount, setSelectedAmount] = useState<number>(50);

@@ -27,7 +27,7 @@ export default function ExpertArticle() {
         identifier: article.authorCredential,
       },
       datePublished: article.publishDate,
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
     };
     return injectJsonLd(`expert-${article.slug}`, payload);
   }, [article]);
