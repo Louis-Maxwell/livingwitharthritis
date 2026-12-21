@@ -285,7 +285,7 @@ const CityServicePage = () => {
           />
         </section>
 
-        <SocialShareButtons title={title} slug={`uk/${city.slug}/${service}`} />
+        <SocialShareButtons title={title} path={path} />
 
         <div className="mt-8 text-xs text-muted-foreground bg-muted/40 rounded-xl p-4">
           <strong>Note:</strong> Local service availability and waiting times change frequently.

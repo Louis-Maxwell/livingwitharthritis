@@ -323,7 +323,7 @@ const ExerciseConditionPage = () => {
           />
         </section>
 
-        <SocialShareButtons title={title} slug={`exercises/${joint}/for/${cond.slug}`} />
+        <SocialShareButtons title={title} path={path} />
 
 
         <div className="mt-8 text-xs text-muted-foreground bg-muted/40 rounded-xl p-4">
