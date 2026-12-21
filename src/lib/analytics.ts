@@ -64,6 +64,10 @@ const EVENT_ALIASES: Record<string, string> = {
   search: "site_search",
   phone_click: "helpline_engagement",
   email_click: "helpline_engagement",
+  // GA4 has both donate_click (legacy, pre-#897 code) and donation_click
+  // marked as key events. Emit only the canonical donation_click so one
+  // click is never counted twice across the two key events.
+  donate_click: "donation_click",
 };
 
 function canonicalParams(name: string, params: Record<string, unknown>): Record<string, unknown> {
@@ -77,13 +81,21 @@ function canonicalParams(name: string, params: Record<string, unknown>): Record<
     return { channel: name === "phone_click" ? "phone" : "email", interaction_type: "intent" };
   }
   if (name === "file_download" || name === "resource_download") {
+    // Generated PDFs/files have no link for GA4 enhanced measurement to
+    // read, so file_name/file_extension must always be present explicitly.
+    const fileName = typeof params.file_name === "string" ? params.file_name : undefined;
+    const derived = fileName?.includes(".") ? fileName.split(".").pop()?.toLowerCase() : undefined;
+    const file_extension = (typeof params.file_extension === "string" && params.file_extension
+      ? params.file_extension.replace(/^\./, "").toLowerCase()
+      : derived) || undefined;
     return {
       ...params,
-      format: params.format ?? params.file_extension,
+      file_extension,
+      format: params.format ?? file_extension,
       guide_title: params.guide_title ?? params.link_text ?? params.file_name,
     };
   }
-  if (name === "donation_click" || name === "donation_click") {
+  if (name === "donation_click" || name === "donate_click") {
     const frequency = params.frequency === "one-time" ? "single" : params.frequency;
     return {
       ...params,
@@ -131,6 +143,41 @@ export function beginAnalyticsGesture(event: Event): void {
   window.setTimeout(() => { if (currentGesture === event) currentGesture = undefined; }, 0);
 }
 
+// Public content sections whose detail pages count as articles for GA4
+// segmentation. Hub/index pages (no slug) are not articles.
+const ARTICLE_PATH = /^\/(blog|guides|conditions|faq|library|exercises|treatments|diet|supplements|glossary|myths)\/.+/;
+const ARTICLE_EVENTS = new Set(["page_view", "article_read_progress", "article_active_reading", "reading_complete"]);
+
+export function wordCountTier(words: number): string {
+  if (words < 500) return "under_500";
+  if (words < 1000) return "500_999";
+  if (words < 1500) return "1000_1499";
+  if (words < 2500) return "1500_2499";
+  return "2500_plus";
+}
+
+/**
+ * Article segmentation params derived from the rendered page itself:
+ * category from article:section meta (else the URL section), word-count
+ * tier and estimated reading time (200 wpm, matching the site's
+ * "N min read" labels) from the article/main text. Public page metadata
+ * only — no visitor input — so it is safe on the cookieless page_view.
+ */
+export function articleAnalyticsParams(pathname = window.location.pathname): Record<string, string | number> {
+  if (!ARTICLE_PATH.test(pathname)) return {};
+  const article_category =
+    document.querySelector('meta[property="article:section"]')?.getAttribute("content")?.trim() ||
+    pathname.split("/")[1];
+  const text = (document.querySelector("main article") ?? document.querySelector("main"))?.textContent ?? "";
+  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+  if (!words) return { article_category };
+  return {
+    article_category,
+    word_count_tier: wordCountTier(words),
+    reading_time_seconds: Math.ceil(words / 200) * 60,
+  };
+}
+
 // One dispatch boundary for client events. No pre-consent replay queue, new vendor or library.
 export const trackEvent = (
   name: string,
@@ -141,14 +188,25 @@ export const trackEvent = (
     // cookieless (gcs=G100) until analytics storage is granted.
     if ((name !== "page_view" && !hasAnalyticsConsent()) || typeof window.gtag !== "function") return false;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(name)) return false;
-    const safeParams = Object.fromEntries(Object.entries(canonicalParams(name, params)).flatMap(([key, value]) => {
+    const eventName = EVENT_ALIASES[name] ?? name;
+    // Article/page events carry category, length tier and estimated
+    // reading time unless the caller supplied its own values.
+    const withArticle = ARTICLE_EVENTS.has(eventName)
+      ? { ...articleAnalyticsParams(), ...params }
+      : params;
+    const safeParams = Object.fromEntries(Object.entries(canonicalParams(name, withArticle)).flatMap(([key, value]) => {
       const clean = cleanAnalyticsValue(key, value);
       return clean === undefined ? [] : [[key, clean]];
     }));
-    const eventName = EVENT_ALIASES[name] ?? name;
     if (currentGesture && currentGesture.eventPhase !== Event.NONE && ["resource_download", "donation_click", "social_media_click", "helpline_engagement"].includes(eventName)) {
       const identity = eventName === "resource_download" ? safeParams.file_name : safeParams.platform ?? safeParams.channel ?? safeParams.destination ?? "";
-      const key = `${eventName}:${String(identity).toLowerCase()}`;
+      // A social email icon is one mailto click: delegated tracking emits
+      // helpline_engagement (channel email) and the component handler may
+      // also emit social_media_click (platform email). Count it once.
+      const isEmailContact =
+        (eventName === "social_media_click" && safeParams.platform === "email") ||
+        (eventName === "helpline_engagement" && safeParams.channel === "email");
+      const key = isEmailContact ? "email_contact:email" : `${eventName}:${String(identity).toLowerCase()}`;
       const seen = gestureEvents.get(currentGesture) ?? new Set<string>();
       if (seen.has(key)) return false;
       seen.add(key);
@@ -172,6 +230,9 @@ export type SocialLinkLocation = "footer_connect" | "article_header" | "article_
 export type ContactChannel = "phone" | "whatsapp" | "email" | "contact_form";
 export interface ContentAnalyticsContext {
   content_category?: string;
+  article_category?: string;
+  word_count_tier?: string;
+  reading_time_seconds?: number;
   article_slug?: string;
   author_reviewer?: string;
   guide_type?: "medical_web_page" | "lifestyle" | "benefits_pip";

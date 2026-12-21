@@ -185,6 +185,11 @@
           loadOptional();
         }
         function onDecline() {
+          // Customise can save analytics off with marketing on (or any other
+          // mix). The banner stores the choice before dispatching, so honour
+          // exactly what was stored instead of overriding it with all-denied.
+          // Only hard-deny when there is no stored choice to honour.
+          if (readChoice()) { applyConsentUpdate(); return; }
           window.gtag('consent', 'update', {
             analytics_storage: 'denied',
             ad_storage: 'denied',
