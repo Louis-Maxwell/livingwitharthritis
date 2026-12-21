@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -4649,7 +4649,7 @@ Reference: GOV.UK: ask for a mandatory reconsideration — https://www.gov.uk/ma
 URL: https://livingwitharthritis.org.uk/blog/care-home-life-arthritis-pain-frailty-uk
 Last updated: 2026-12-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026. Replacement for the existing article at this slug, expanded from the reviewed PDF while preserving stricter safety wording from the previous version.
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Life in a care home with arthritis, pain and frailty
 A: People living in care homes with arthritis and frailty may need support with pain management, mobility, personal care and everyday activities. Individual care plans, regular pain assessments, suitable movement, falls prevention and medication reviews can help support comfort, safety and independence. Residents and families should be involved in decisions about care.
@@ -4665,8 +4665,8 @@ Reference: NICE: Older people with social care needs and multiple long-term cond
 Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/recommendations
 Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: NHS England: Providing proactive care for people living in care homes — https://www.england.nhs.uk/long-read/providing-proactive-care-for-people-living-in-care-homes-enhanced-health-in-care-homes-framework/
-Reference: British Geriatrics Society: Pain and joint problems — https://www.bgs.org.uk/cga-pain-and-joint-problems
-Reference: British Geriatrics Society: Frailty and care homes — https://www.bgs.org.uk/end-of-life-care-in-frailty-care-homes
+Reference: NHS: Social care and support — https://www.nhs.uk/social-care-and-support/
+Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
 
 ## Caregiver Burnout in Arthritis Families: Spot It Early
 URL: https://livingwitharthritis.org.uk/blog/caregiver-burnout-in-arthritis-families-spot-it-early
@@ -7001,7 +7001,7 @@ Reference: GOV.UK: Apply for a needs assessment by social services — https://w
 URL: https://livingwitharthritis.org.uk/blog/hip-oa-frailty-getting-into-car-uk
 Last updated: 2026-12-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026. Replacement for the existing article at this slug, expanded from the reviewed PDF while preserving stricter safety wording from the previous version.
+Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Hip osteoarthritis and frailty: getting into a car without a jolt
 A: People with hip osteoarthritis may find getting into a car easier by sitting down first and then gently turning their legs into the vehicle, rather than stepping in with a large twisting movement. Moving the passenger seat backwards, choosing a comfortable seat height and allowing enough time can also help.
@@ -7018,7 +7018,6 @@ Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.or
 Reference: NHS Inform: Osteoarthritis of the hip — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/osteoarthritis-of-the-hip/
 Reference: NHS England: Supporting people living with frailty — https://www.england.nhs.uk/ourwork/clinical-policy/older-people/frailty/
 Reference: Frimley Health NHS Foundation Trust: Getting in and out of a car — https://www.fhft.nhs.uk/media/6630/uu_028-getting-in-and-out-of-a-car.pdf
-Reference: Research Institute for Disabled Consumers: Car transfer techniques — https://www.ridc.org.uk/features-reviews/out-and-about/car-adaptations/getting-and-out-car/techniques-getting-out-car
 
 ## Hip osteoarthritis and frailty: getting out of a chair more safely (UK)
 URL: https://livingwitharthritis.org.uk/blog/hip-osteoarthritis-frailty-chair-rise-uk
@@ -12134,6 +12133,23 @@ Last clinically reviewed: 2026-10-23
 Q: Why Exercise Makes Your Arthritis Medication Work Better
 A: Regular physical activity, including strength training, can make arthritis medication more effective by reducing pain, improving physical function, and enhancing quality of life. This integrated approach, which combines medication with movement, is recommended in clinical guidelines. Exercise is thought to lower widespread inflammation, maintain healthy weight, strengthen muscles, and improve mood, all of which support treatment response.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+
+## Why is sugar unhealthy - Living With Arthritis
+URL: https://livingwitharthritis.org.uk/blog/why-is-sugar-unhealthy
+Last updated: 2026-12-20
+Author: Living With Arthritis Editorial Team
+Review note: Reviewed for publication on 20 December 2026. This article has not had a fresh clinical review recorded.
+Clinical review: no named reviewer recorded.
+Q: Why is sugar unhealthy - Living With Arthritis
+A: Sugar in a pear is different from sugar in a soft drink. The main concern is having too much free sugar too often. It increases the risk of tooth decay and can contribute to weight gain. If you live with arthritis, cutting back can support your overall health, but it is not a treatment for joint pain or a substitute for prescribed medicines.
+Reference: Harvard Health Publishing: Is sugar unhealthy? — https://www.harvardhealth.org/healthy-aging-and-longevity/is-sugar-unhealthy
+Reference: NHS: Sugar: the facts — https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/
+Reference: GOV.UK: Delivering better oral health, chapter 10 — https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-10-healthier-eating
+Reference: GOV.UK: SACN Carbohydrates and Health Report — https://www.gov.uk/government/publications/sacn-carbohydrates-and-health-report
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS: How to cut down on sugar in your diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/how-to-cut-down-on-sugar-in-your-diet/
 
 ## Cold home and arthritis: keeping warm and keeping moving (UK)
 URL: https://livingwitharthritis.org.uk/blog/winter-arthritis-frailty-cold-houses-uk

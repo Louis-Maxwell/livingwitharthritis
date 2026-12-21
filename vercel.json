@@ -8488,6 +8488,11 @@
       "statusCode": 301
     },
     {
+      "source": "/why-is-sugar-unhealthy",
+      "destination": "/blog/why-is-sugar-unhealthy",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
