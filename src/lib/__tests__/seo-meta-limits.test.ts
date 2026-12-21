@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX } from "../technicalSeo.mjs";
+import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, OWNER_APPROVED_EXACT_TITLE } from "../technicalSeo.mjs";
 // @ts-expect-error plain ESM build helper without types
 import { normalizeStaticMeta } from "../../../scripts/lib/meta-lengths.mjs";
 
@@ -16,6 +16,18 @@ describe("search title and description limits", () => {
     expect(fitSeoTitle("Living With Arthritis UK guide")).not.toMatch(/Living With Arthritis UK/);
     const long = "Asking for a GP home visit when arthritis and frailty keep you indoors (UK)";
     expect(fitSeoTitle(long).length).toBeLessThanOrEqual(SEO_TITLE_MAX);
+  });
+
+  it("keeps the owner-approved exact diabetes title verbatim, suffix included", () => {
+    const exact = "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis";
+    expect(OWNER_APPROVED_EXACT_TITLE).toBe(exact);
+    expect(exact.length).toBeGreaterThan(SEO_TITLE_MAX);
+    expect(fitSeoTitle(exact)).toBe(exact);
+    // normalizeStaticMeta calls with brand:false; the suffix must survive.
+    expect(fitSeoTitle(exact, { brand: false })).toBe(exact);
+    expect(normalizeStaticMeta({ title: exact, description: "x" }).title).toBe(exact);
+    const blog = JSON.parse(readFileSync(resolve("scripts/blog-head-data.json"), "utf8")) as Record<string, { title: string }>;
+    expect(blog["/blog/diabetes-arthritis-frailty-feet-uk"].title).toBe(exact);
   });
 
   it("shortens at a clause break before falling back to an ellipsis", () => {
@@ -50,7 +62,8 @@ describe("search title and description limits", () => {
     for (const { route, data } of entries) {
       if (!data?.title) continue;
       const out = normalizeStaticMeta(data);
-      if (out.title.length > SEO_TITLE_MAX) over.push(`${route}: title ${out.title.length}`);
+      // Sole exemption: the owner-approved exact diabetes title (74 chars).
+      if (out.title.length > SEO_TITLE_MAX && out.title !== OWNER_APPROVED_EXACT_TITLE) over.push(`${route}: title ${out.title.length}`);
       if ((out.description || "").length > SEO_DESCRIPTION_MAX) over.push(`${route}: description ${out.description.length}`);
       if (/Living With Arthritis.*Living With Arthritis/.test(out.title)) over.push(`${route}: double brand`);
     }
