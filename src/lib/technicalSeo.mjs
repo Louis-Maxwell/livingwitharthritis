@@ -103,7 +103,7 @@ export function fitSeoDescription(value) {
   if (desc.length > SEO_DESCRIPTION_MAX && desc[SEO_DESCRIPTION_MAX] !== ' ') words.pop();
   while (words.length) {
     const last = words[words.length - 1].replace(/[\s,;:—–\-.!?…]+$/, '');
-    if (!last || /^(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&)$/i.test(last)) { words.pop(); continue; }
+    if (!last || /^(?:a|an|and|as|at|based|by|explaining|for|from|how|in|into|of|on|or|plus|the|to|vs|what|when|where|which|who|why|with|without|your|&)$/i.test(last)) { words.pop(); continue; }
     words[words.length - 1] = last;
     break;
   }

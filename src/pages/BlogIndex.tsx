@@ -292,19 +292,19 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
     <>
       {!initialCategory && !heroTitle && (
       <Helmet>
-        <title>Arthritis blog UK | Exercise, diet, PIP and pain guides</title>
+        <title>Arthritis Blog: Exercise, Diet and Pain Guides</title>
         <meta
           name="description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta
           name="keywords"
           content="arthritis blog UK, joint pain advice, arthritis, anti-inflammatory diet UK, osteoarthritis exercises, arthritis help UK, joint pain diet, rheumatoid arthritis UK, swimming arthritis, yoga arthritis, turmeric arthritis, arthritis flare up"
         />
-        <meta property="og:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           property="og:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:type" content="website" />
@@ -313,13 +313,13 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
         <meta property="og:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:image:alt" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta name="twitter:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           name="twitter:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />

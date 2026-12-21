@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { canonicalPath, cleanBrand, cleanJsonLd, distinctSeoTitle,
-  breadcrumbListItems, buildShareLinks, isHealthAdviceGuide } from '../technicalSeo.mjs';
+  breadcrumbListItems, buildShareLinks, fitSeoDescription, isHealthAdviceGuide } from '../technicalSeo.mjs';
 import { resolveSeoRedirect } from '../seoRedirects';
 
 describe('technical SEO rules', () => {
@@ -69,6 +69,13 @@ describe('technical SEO rules', () => {
     expect(isHealthAdviceGuide('/guides')).toBe(false);
     expect(isHealthAdviceGuide('/about')).toBe(false);
     expect(isHealthAdviceGuide('/donate')).toBe(false);
+  });
+  it('never truncates a description onto a dangling question word', () => {
+    const fitted = fitSeoDescription(
+      'Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how the PIP assessment process works for arthritis.',
+    );
+    expect(fitted.length).toBeLessThanOrEqual(155);
+    expect(fitted).not.toMatch(/\b(?:how|what|who|explaining)$/);
   });
   it.each([
     ['/pip', '/guides/benefits-pip'],
