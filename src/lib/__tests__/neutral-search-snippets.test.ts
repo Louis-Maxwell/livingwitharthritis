@@ -15,10 +15,7 @@ describe('evidence-neutral search snippets', () => {
     expect(head.description).toBe(post.meta_description);
     expect(post.excerpt).toBe(post.meta_description);
     expect(post.meta_description).not.toMatch(/clinician compares|reduce joint pain|real evidence for joint inflammation/i);
-    if (slug === 'best-supplements-joint-pain') {
-      expect(post.reviewed_by).toBe('Louis Maxwell');
-      expect(post.last_reviewed).toBe('2026-12-21');
-    } else if (post.editorial_review_note) {
+    if (post.editorial_review_note) {
       expect(post.reviewed_by).toBeNull();
       expect(post.last_reviewed).toBeUndefined();
     } else {
