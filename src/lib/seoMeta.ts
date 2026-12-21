@@ -35,6 +35,16 @@ export function enforceTitle(
   const { includeSiteName = true, route } = opts;
   const title = cleanBrand(rawTitle).trim();
 
+  // Owner-approved exact title (Louis, 21 Dec 2026): 74 chars, kept verbatim
+  // rather than shortened, so rendered and static titles match exactly.
+  if (
+    route === "/blog/diabetes-arthritis-frailty-feet-uk" &&
+    title ===
+      "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis"
+  ) {
+    return title;
+  }
+
   if (!includeSiteName) {
     if (title.length <= MAX_TITLE) return title;
     if (isDev) warnLength("title", title.length, MAX_TITLE, route, title);
