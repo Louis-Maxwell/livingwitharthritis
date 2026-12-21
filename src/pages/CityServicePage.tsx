@@ -73,7 +73,6 @@ const CityServicePage = () => {
           containedInPlace: { "@type": "Country", name: "United Kingdom" },
         },
       },
-      dateModified: new Date().toISOString().slice(0, 10),
     };
     const placeLd = {
       "@context": "https://schema.org",

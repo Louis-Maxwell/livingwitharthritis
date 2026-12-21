@@ -40,7 +40,7 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
       headline: data.h1, description: data.description, url, mainEntityOfPage: url,
       author: LOUIS_MAXWELL_REF,
       ...(reviewDate ? { reviewedBy: LOUIS_MAXWELL_REF, lastReviewed: reviewDate } : {}),
-      publisher: { "@type": "MedicalOrganization", name: "Living With Arthritis" },
+      publisher: { "@id": "https://livingwitharthritis.org.uk/#organization" },
     };
     const faq = {
       "@context": "https://schema.org", "@type": "FAQPage",
