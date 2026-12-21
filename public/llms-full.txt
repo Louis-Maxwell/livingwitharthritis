@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -1705,7 +1705,7 @@ Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
-Q: Chair exercises at home for arthritis
+Q: Home exercises for arthritis
 A: Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.
 Q: Will exercise make my arthritis worse?
 A: The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly.
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -3250,27 +3250,27 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 
 ## Arthritis Exercise Programme: A Gentle 4-Week Plan
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-programme
-Last updated: 2026-12-20
+Last updated: 2026-10-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
-Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-12-20
+Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
+Last clinically reviewed: 2026-10-29
 Q: Arthritis Exercise Programme: A Gentle 4-Week Plan
-A: A gentle arthritis exercise programme combines comfortable mobility movements, low-impact aerobic activity such as walking, strengthening for the muscles supporting your body, and supported balance practice. Start with short sessions, increase gradually over four weeks, and adapt activities to your symptoms and ability. Exercise should feel manageable, not forced, especially during a flare-up.
+A: Exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness. NICE recommends therapeutic exercise tailored to you, such as muscle strengthening and general aerobic activity. Start with a short, comfortable session, build gradually, and ask a GP or physiotherapist if you are unsure or a joint is hot and swollen.
 > [!NOTE]
-> A gentle arthritis exercise programme can include mobility, walking, strengthening and balance activities.
+> The NHS describes exercise as one of the most important treatments for osteoarthritis, at any age or fitness level.
 > [!NOTE]
-> Start with short sessions and increase gradually when comfortable.
+> NICE recommends therapeutic exercise tailored to your needs, including strengthening and aerobic activity.
 > [!NOTE]
-> Exercise should be adapted to your condition, symptoms and ability.
+> Start with a short, comfortable session and build up rather than pushing through severe pain.
 > [!NOTE]
-> Reduce or adapt activity during a flare-up rather than forcing exercise.
-Reference: NICE: Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226
-Reference: NICE: Rheumatoid arthritis in adults: management (NG100) — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
-Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-exercises/
-Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
-Reference: NHS: Physical activity guidelines for adults — https://www.nhs.uk/live-well/exercise/
+> Stop and get advice if a joint becomes hot, red or very swollen, or if you feel unwell with a fever.
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG226 recommendations on exercise — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+Reference: Arthritis UK: exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
+Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
+Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
+Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 
 ## Best Exercises for Arthritis: Safe Movements for Painful Joints
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercises-uk-clinical
@@ -4645,28 +4645,28 @@ Reference: GOV.UK: PIP, how to claim — https://www.gov.uk/pip/how-to-claim
 Reference: GOV.UK: what PIP is for — https://www.gov.uk/pip/how-much-you-get
 Reference: GOV.UK: ask for a mandatory reconsideration — https://www.gov.uk/mandatory-reconsideration/how-to-ask-for-mandatory-reconsideration
 
-## Life in a care home with arthritis, pain and frailty
+## Life in a care home with arthritis, pain and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/care-home-life-arthritis-pain-frailty-uk
-Last updated: 2026-12-20
+Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
-Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Q: Life in a care home with arthritis, pain and frailty
-A: People living in care homes with arthritis and frailty may need support with pain management, mobility, personal care and everyday activities. Individual care plans, regular pain assessments, suitable movement, falls prevention and medication reviews can help support comfort, safety and independence. Residents and families should be involved in decisions about care.
+Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
+Q: Life in a care home with arthritis, pain and frailty (UK)
+A: People living in care homes with arthritis should have their pain assessed and reviewed, including if they cannot easily say they are in pain. Staying active, comfortable seating, help at meal times and regular medicine review support comfort and dignity.
 > [!NOTE]
-> Arthritis pain should not be dismissed as a normal part of ageing, and pain assessments can help identify discomfort, including when someone cannot communicate clearly.
+> Pain should be assessed and reviewed in a care home, including when someone cannot easily say they are in pain.
 > [!NOTE]
-> Movement should be appropriate for each resident's abilities, and falls prevention should support safe independence rather than unnecessary restriction.
+> Help with movement, comfortable seating, meal times and regular medicine review supports comfort and dignity.
 > [!NOTE]
-> Medication reviews and communication with healthcare professionals are important, and personalised care plans should reflect individual preferences and priorities.
+> A sudden change in confusion needs prompt assessment.
 > [!NOTE]
-> Families can provide valuable information and emotional support.
-Reference: NICE: Older people with social care needs and multiple long-term conditions (NG22) — https://www.nice.org.uk/guidance/ng22/chapter/recommendations
-Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/recommendations
-Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
-Reference: NHS England: Providing proactive care for people living in care homes — https://www.england.nhs.uk/long-read/providing-proactive-care-for-people-living-in-care-homes-enhanced-health-in-care-homes-framework/
-Reference: NHS: Social care and support — https://www.nhs.uk/social-care-and-support/
-Reference: NICE NG5: Medicines optimisation — https://www.nice.org.uk/guidance/ng5
+> The Care Quality Commission publishes information to help people find care homes in England.
+Reference: Social care and support — https://www.nhs.uk/social-care-and-support/
+Reference: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NICE NG5: medicines optimisation — https://www.nice.org.uk/guidance/ng5
+Reference: Arthritis UK — https://www.arthritis-uk.org/
+Reference: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
+Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 
 ## Caregiver Burnout in Arthritis Families: Spot It Early
 URL: https://livingwitharthritis.org.uk/blog/caregiver-burnout-in-arthritis-families-spot-it-early
@@ -5367,28 +5367,20 @@ Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
-## Diabetes, arthritis and frailty: feet at the centre
+## Diabetes, arthritis and frailty: feet at the centre (UK)
 URL: https://livingwitharthritis.org.uk/blog/diabetes-arthritis-frailty-feet-uk
-Last updated: 2026-12-20
+Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
-Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-12-20
-Q: Diabetes, arthritis and frailty: feet at the centre
-A: People living with diabetes, arthritis and frailty should pay particular attention to foot health. Diabetes can damage nerves and affect circulation, arthritis can cause joint pain and deformity, and frailty can make daily foot care harder. Daily visual checks, appropriate footwear, regular NHS diabetes foot assessments and prompt attention to wounds or swelling help protect foot health.
-> [!NOTE]
-> Diabetes can damage nerves and affect circulation, so injuries may go unnoticed.
-> [!NOTE]
-> Arthritis can cause foot pain, stiffness and deformity; frailty can make foot care and walking more difficult.
-> [!NOTE]
-> Daily visual checks and regular diabetes foot assessments help identify changes early.
-> [!NOTE]
-> Appropriate footwear can help reduce pressure and rubbing.
-Reference: NICE NG19: Diabetic foot problems — https://www.nice.org.uk/guidance/ng19/chapter/recommendations
-Reference: NICE NG226: Osteoarthritis — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: NICE NG249: Falls assessment and prevention — https://www.nice.org.uk/guidance/NG249/chapter/recommendations
-Reference: Diabetes UK: Looking after your feet — https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/complications/feet
-Reference: NHS England: Enhanced health in care homes framework — https://www.england.nhs.uk/long-read/providing-proactive-care-for-people-living-in-care-homes-enhanced-health-in-care-homes-framework/
+Review note: The immediate acute-care route for limb-threatening diabetic foot problems was clarified on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
+Q: Diabetes, arthritis and frailty: feet at the centre (UK)
+A: Diabetes can reduce feeling and blood flow in the feet, while arthritis and frailty can make it hard to reach and check them. Daily foot checks, well-fitting shoes, professional nail care and an annual diabetic foot check help prevent problems. New wounds or colour changes need prompt attention.
+Reference: NICE NG19: Diabetic foot problems — https://www.nice.org.uk/guidance/ng19
+Reference: NHS: Diabetes — https://www.nhs.uk/conditions/diabetes/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
+Reference: NICE NG19: Recommendations 1.4.1 and 1.4.2 — https://www.nice.org.uk/guidance/ng19/chapter/Recommendations
+Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 
 ## Direct Payments for Care: Arthritis and Frailty in the UK
 URL: https://livingwitharthritis.org.uk/blog/direct-payments-arthritis-frailty-uk
@@ -6113,24 +6105,19 @@ Reference: Community Transport Association — https://ctauk.org/
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
-## Falls clinic with arthritis: what to expect
+## Falls clinic with arthritis: what to expect (UK)
 URL: https://livingwitharthritis.org.uk/blog/falls-clinic-arthritis-what-to-expect-uk
-Last updated: 2026-12-20
+Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
-Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Q: Falls clinic with arthritis: what to expect
-A: A falls clinic assesses people who have fallen, feel unsteady or may be at increased risk of falling. It looks for several possible contributors, not just arthritis, and may check blood pressure, medicines, walking, balance, strength, vision, hearing, feet and bone health. Tests and exercise should be adapted to your pain, stiffness, fatigue and ability.
-> [!NOTE]
-> A falls clinic looks for several possible contributors to falls, not just arthritis.
-> [!NOTE]
-> Assessment may include blood pressure, medicines, walking, balance, strength, vision, hearing, feet and bone health.
-> [!NOTE]
-> Tell the team about pain, stiffness, fatigue, dizziness and near-falls.
-> [!NOTE]
-> Tests and exercise should be adapted to your ability and symptoms.
-Reference: National Institute for Health and Care Excellence (NICE). Falls: assessment and prevention in older people and in people 50 and over at higher risk (NG249) — https://www.nice.org.uk/guidance/ng249
-Reference: NHS. Falls — https://www.nhs.uk/conditions/falls/
+Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
+Q: Falls clinic with arthritis: what to expect (UK)
+A: A falls clinic or falls service looks at why you might fall and what will reduce your risk. With arthritis, it often includes joint pain, strength, balance, medicines, eyesight, feet and home hazards. You may be offered strength and balance exercise, a medicines review or equipment.
+Reference: NICE NG249: Falls — assessment and prevention in older people — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Medicines reviews and polypharmacy (NICE NG5: Medicines optimisation) — https://www.nice.org.uk/guidance/ng5
+Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Community Falls Response If You Live With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/falls-response-service-arthritis-uk
@@ -6508,7 +6495,7 @@ Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiothera
 Reference: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
-## Giant cell arteritis: symptoms and urgent assessment
+## Giant cell arteritis: urgent symptoms and assessment
 URL: https://livingwitharthritis.org.uk/blog/giant-cell-arteritis-headache-warning-signs
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
@@ -6997,27 +6984,30 @@ Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: GOV.UK: Apply for a needs assessment by social services — https://www.gov.uk/apply-needs-assessment-social-services
 
-## Hip osteoarthritis and frailty: getting into a car without a jolt
+## Hip osteoarthritis and frailty: getting into a car without a jolt (UK)
 URL: https://livingwitharthritis.org.uk/blog/hip-oa-frailty-getting-into-car-uk
-Last updated: 2026-12-20
+Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, on 20 December 2026.
-Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Q: Hip osteoarthritis and frailty: getting into a car without a jolt
-A: People with hip osteoarthritis may find getting into a car easier by sitting down first and then gently turning their legs into the vehicle, rather than stepping in with a large twisting movement. Moving the passenger seat backwards, choosing a comfortable seat height and allowing enough time can also help.
+Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
+Q: Hip osteoarthritis and frailty: getting into a car without a jolt (UK)
+A: Getting into a car can be painful with hip osteoarthritis. Sitting down first and then swinging your legs in together, a higher seat, a swivel cushion or a plastic bag on the seat, and a portable handle can help. An OT can advise on aids.
 > [!NOTE]
-> Sit down before attempting to move your legs into the car, where suitable, and consider the sit-and-swivel method.
+> Backing up to the seat, sitting down first and swinging both legs in together can reduce twisting through a painful hip.
 > [!NOTE]
-> Make sure the car is parked safely, create enough legroom before starting, and avoid sudden twisting or forced movements.
+> An occupational therapist can advise on aids such as a higher seat, a swivel cushion or a portable handle.
 > [!NOTE]
-> Ask family members to provide appropriate, unhurried assistance, and consider occupational therapy if car transfers remain difficult.
+> After a hip replacement, follow the advice from your surgical team about car travel, as it may differ.
 > [!NOTE]
-> Seek professional advice if pain, weakness or balance difficulties are worsening.
-Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/recommendations
-Reference: NHS Inform: Osteoarthritis of the hip — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/osteoarthritis-of-the-hip/
-Reference: NHS England: Supporting people living with frailty — https://www.england.nhs.uk/ourwork/clinical-policy/older-people/frailty/
-Reference: Frimley Health NHS Foundation Trust: Getting in and out of a car — https://www.fhft.nhs.uk/media/6630/uu_028-getting-in-and-out-of-a-car.pdf
+> You must be able to control the car safely. Ask your GP if you are unsure about driving.
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
+Reference: NHS: Hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
+Reference: NHS: Care services and equipment — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
+Reference: NICE NG226: osteoarthritis management — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Hip osteoarthritis and frailty: getting out of a chair more safely (UK)
 URL: https://livingwitharthritis.org.uk/blog/hip-osteoarthritis-frailty-chair-rise-uk
