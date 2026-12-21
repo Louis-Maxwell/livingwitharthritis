@@ -13,12 +13,12 @@
   },
   "authoredPagesAudited": 702,
   "statusCounts": {
-    "phrase_present": 569,
-    "intent_review": 28503,
-    "content_gap": 75531
+    "phrase_present": 566,
+    "intent_review": 28491,
+    "content_gap": 75546
   },
   "invalidDeclaredTargetKeywords": 9718,
-  "searchAliases": 507,
+  "searchAliases": 504,
   "linkedBlogPages": 536,
   "notes": [
     "Stored/generated candidates are not measured organic rankings.",
