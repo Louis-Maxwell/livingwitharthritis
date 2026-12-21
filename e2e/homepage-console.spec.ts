@@ -56,7 +56,7 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
       await expect.poll(() => ingestionRequests).toBe(1);
       await page.waitForFunction(() => (window as Window & { __testIngestionDone?: boolean }).__testIngestionDone === true);
       expect(analyticsScripts).toHaveLength(3);
-      expect(analyticsScripts.filter(src => src.includes("googletagmanager.com"))).toHaveLength(1);
+      expect(analyticsScripts.filter(src => new URL(src).hostname === "www.googletagmanager.com")).toHaveLength(1);
     } else {
       // Denied and undecided mean no tag load, not just cookies off.
       await page.waitForLoadState("load");
