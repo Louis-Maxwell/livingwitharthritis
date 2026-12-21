@@ -50,15 +50,7 @@ describe("Review labelling gate (27 Oct 2026)", () => {
   it("unrevised guides retain their stored reviewer metadata; revised guides carry explicit review notes", () => {
     expect(allPublished.length).toBeGreaterThan(500);
     expect(published.length).toBeGreaterThan(0);
-    const reviewed21Dec = new Set(['best-supplements-joint-pain', 'talking-therapies-pain-older-arthritis-uk', 'tens-machines-arthritis-uk']);
     for (const p of allPublished.filter((p) => p.editorial_review_note)) {
-      if (reviewed21Dec.has(p.slug)) {
-        expect(p.reviewed_by, p.slug).toBe('Louis Maxwell');
-        expect(p.reviewer_credentials, p.slug).toContain('PH128483');
-        expect(p.editorial_review_note, p.slug).toContain('Clinically reviewed by Louis Maxwell');
-        expect(p.editorial_review_note, p.slug).toContain('21 December 2026');
-        continue;
-      }
       expect(p.reviewed_by, p.slug).toBeNull();
       expect(p.reviewer_credentials, p.slug).toBeNull();
       if (p.slug === 'arthritis-hows-life-living-with-arthritis') expect(p.editorial_review_note).toBe('Publication wording approved by Louis Maxwell on 26 November 2026. This records approval of the draft, not independent clinical review.'); else if (new Set(['arthritis-fatigue-explained', 'menopause-hrt-and-joint-pain', 'swimming-for-arthritis', 'arthritis-and-work-uk', 'cold-weather-arthritis-uk-winter', 'arthritis-flare-early-warning-signs', 'arthritis-pain-relief-natural', 'mediterranean-diet-arthritis-14-day-plan']).has(p.slug)) expect(p.editorial_review_note).toBe("Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed."); else if (approved26Nov.has(p.slug)) expect(p.editorial_review_note).toBe(note26Nov(p.slug)); else if (p.slug === 'lwa-archive-gout-causes-symptoms-and-treatment') expect(p.editorial_review_note).toBe('Editorial source check completed on 10 December 2026. Independent clinical review has not been done.'); else expect(p.editorial_review_note, p.slug).toMatch(/not (yet )?had a fresh/);

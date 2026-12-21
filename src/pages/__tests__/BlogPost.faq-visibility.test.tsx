@@ -93,11 +93,11 @@ describe("Article evidence and FAQ visibility", () => {
     } as unknown as ReturnType<typeof useBlogArticle>);
     renderBlogPost(tens.slug);
     await waitFor(() => {
-      expect(screen.getByRole("heading", { name: "Is TENS safe for people with arthritis?" })).toBeInTheDocument();
-      expect(screen.getAllByText(/Do not use TENS if you have a pacemaker or epilepsy/).length).toBeGreaterThan(0);
+      expect(screen.getByRole("heading", { name: "TENS safety and reasons to avoid it" })).toBeInTheDocument();
+      expect(screen.getByText(/says not to use it if you have epilepsy or a pacemaker/)).toBeInTheDocument();
       expect(screen.getByRole("region", { name: "Frequently asked questions" })).toBeInTheDocument();
-      expect(screen.getByText("Does TENS really work for arthritis pain?")).toBeInTheDocument();
-      expect(screen.getAllByText(/temporary pain relief/i).length).toBeGreaterThan(0);
+      expect(screen.getByText("Will a TENS machine cure arthritis?")).toBeInTheDocument();
+      expect(screen.getByText("No. Temporary symptom relief does not establish that a treatment alters the disease.")).toBeVisible();
     });
   });
 
