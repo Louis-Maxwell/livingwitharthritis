@@ -44,6 +44,7 @@ const REQUIRED = {
   Organization: ['name', 'url'],
   MedicalOrganization: ['name', 'url'],
   NGO: ['name', 'url'],
+  NonprofitOrganization: ['name', 'url'],
   WebSite: ['name', 'url'],
   BreadcrumbList: ['itemListElement'],
   FAQPage: ['mainEntity'],
@@ -195,9 +196,14 @@ function validateBlocks(rawBlocks, entry) {
   for (const type of ['FAQPage', 'BreadcrumbList', 'WebSite', '(page)']) {
     if ((topLevelCounts[type] || 0) > 1) fail(`duplicate top-level ${type} x${topLevelCounts[type]}`);
   }
-  // NGO+Organization is one node carrying both types; a second Organization
-  // definition (not an @id reference) splits the charity entity.
-  if ((topLevelCounts.Organization || 0) > 1) fail(`duplicate top-level Organization x${topLevelCounts.Organization}`);
+  // The charity is a single NonprofitOrganization entity (#organization);
+  // a second top-level Organization/NGO/NonprofitOrganization definition
+  // (not an @id reference) splits it, and the legacy NGO/Organization
+  // typing must not return.
+  const orgDefinitions = (topLevelCounts.Organization || 0) + (topLevelCounts.NGO || 0) + (topLevelCounts.NonprofitOrganization || 0);
+  if (orgDefinitions > 1) fail(`duplicate top-level organization definition x${orgDefinitions}`);
+  if ((topLevelCounts.NGO || 0) > 0) fail('top-level NGO must be the single NonprofitOrganization entity');
+  if ((topLevelCounts.Organization || 0) > 0) fail('top-level Organization must be the single NonprofitOrganization entity');
 }
 
 async function loadPuppeteer() {

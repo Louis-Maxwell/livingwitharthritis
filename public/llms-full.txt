@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources

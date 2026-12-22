@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 // Schema validation sweep guards (21 Dec 2026). The charity is a single
-// NGO/Organization entity (#organization); page schema references it by @id.
+// NonprofitOrganization entity (#organization); page schema references it by @id.
 // A nested MedicalOrganization publisher mints a second, conflicting entity,
 // dateModified set to "today" claims a fresh edit on every render, and a
 // Person named only "Maxwell" splits Louis Maxwell's identity from his
@@ -20,9 +20,9 @@ const files = sourceFiles("src");
 const read = (file: string) => readFileSync(file, "utf8");
 
 describe("schema entity sweep", () => {
-  it("emits no MedicalOrganization or LocalBusiness schema", () => {
+  it("emits no MedicalOrganization, MedicalBusiness or LocalBusiness schema", () => {
     const offenders = files.filter((file) =>
-      /"@type":\s*"(MedicalOrganization|LocalBusiness)"|'@type':\s*'(MedicalOrganization|LocalBusiness)'/.test(read(file)),
+      /"@type":\s*"(MedicalOrganization|MedicalBusiness|LocalBusiness)"|'@type':\s*'(MedicalOrganization|MedicalBusiness|LocalBusiness)'/.test(read(file)),
     );
     expect(offenders).toEqual([]);
   });

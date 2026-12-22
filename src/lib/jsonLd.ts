@@ -8,13 +8,13 @@ import { CHARITY } from '@/config/charity';
 const SITE_URL = CHARITY.siteUrl;
 
 /**
- * NGO / Charity schema with UK Charity Commission registration number.
+ * NonprofitOrganization / Charity schema with UK Charity Commission registration number.
  * Use on About, Donate, Trust, Governance pages so AI/search engines
  * can verify the organisation's regulator and registration.
  */
 export const buildCharitySchema = () => ({
   '@context': 'https://schema.org',
-  '@type': ['NGO', 'Organization'],
+  '@type': 'NonprofitOrganization',
   // Same node as the sitewide Organization graph — do not mint a
   // second @id (#charity) that splits the entity for answer engines.
   '@id': `${SITE_URL}/#organization`,

@@ -20,7 +20,7 @@ export const LOUIS_MAXWELL_PERSON = {
   name: "Louis Maxwell",
   url: LOUIS_MAXWELL_PROFILE_URL,
   mainEntityOfPage: LOUIS_MAXWELL_PROFILE_URL,
-  jobTitle: ["Band 8 Advanced Practice Physiotherapist", "Operations Director, Living With Arthritis"],
+  jobTitle: ["Band 8 Advanced Physiotherapy Practitioner", "Operations Director, Living With Arthritis"],
   identifier: HCPC,
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
@@ -34,7 +34,7 @@ export const LOUIS_MAXWELL_PERSON = {
   },
   hasOccupation: {
     "@type": "Occupation",
-    name: "Band 8 Advanced Practice Physiotherapist",
+    name: "Band 8 Advanced Physiotherapy Practitioner",
   },
   worksFor: { "@id": `${BASE}/#organization` },
   knowsAbout: [
@@ -50,7 +50,7 @@ export const LOUIS_MAXWELL_PERSON = {
 /** Charity node attached on the profile page. Founder is David Williams (no invented credentials). */
 export const LIVING_WITH_ARTHRITIS_ORG = {
   "@context": "https://schema.org",
-  "@type": "NGO",
+  "@type": "NonprofitOrganization",
   "@id": `${BASE}/#organization`,
   name: "Living With Arthritis",
   url: BASE,
@@ -72,7 +72,7 @@ export const LOUIS_MAXWELL_REF = {
   "@id": LOUIS_MAXWELL_ID,
   name: "Louis Maxwell",
   url: LOUIS_MAXWELL_PROFILE_URL,
-  jobTitle: "Band 8 Advanced Practice Physiotherapist",
+  jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
   identifier: "HCPC PH128483",
 } as const;
 

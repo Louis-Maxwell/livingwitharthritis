@@ -12,9 +12,9 @@ const REGISTER_URL =
 
 export const ORGANIZATION_PAYLOAD = {
   "@context": "https://schema.org",
-  // NGO is a schema.org subtype of Organization. No LocalBusiness: the charity
-  // has no public street address, opening hours or geo point.
-  "@type": ["NGO", "Organization"],
+  // Single NonprofitOrganization entity. No LocalBusiness/MedicalBusiness:
+  // the charity has no public street address, opening hours or geo point.
+  "@type": "NonprofitOrganization",
   "@id": `${BASE}/#organization`,
   name: "Living With Arthritis",
   legalName: "Living With Arthritis",

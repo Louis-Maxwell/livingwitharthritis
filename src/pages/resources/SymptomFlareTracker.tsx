@@ -22,7 +22,7 @@ const pageLd = {
   inLanguage: "en-GB",
   datePublished: "2026-10-26",
   dateModified: "2026-11-17",
-  publisher: { "@type": "NGO", name: "Living With Arthritis", url: "https://livingwitharthritis.org.uk" },
+  publisher: { "@type": "NonprofitOrganization", "@id": "https://livingwitharthritis.org.uk/#organization", name: "Living With Arthritis", url: "https://livingwitharthritis.org.uk" },
 };
 
 export default function SymptomFlareTracker() {

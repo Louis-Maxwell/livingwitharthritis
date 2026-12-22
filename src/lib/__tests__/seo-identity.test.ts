@@ -83,10 +83,11 @@ describe("public SEO / AEO identity", () => {
     expect(hasCharityAddress()).toBe(false);
   });
 
-  it("ships one NGO + Organization node with charity 1218461", () => {
+  it("ships one NonprofitOrganization node with charity 1218461", () => {
     const org = jsonLdFromIndex("root-organization-jsonld");
     expect(org["@id"]).toBe("https://livingwitharthritis.org.uk/#organization");
-    expect(org["@type"]).toEqual(["NGO", "Organization"]);
+    expect(org["@type"]).toBe("NonprofitOrganization");
+    expect(ORGANIZATION_PAYLOAD["@type"]).toBe("NonprofitOrganization");
     expect(JSON.stringify(org)).not.toContain("LocalBusiness");
     expect(JSON.stringify(ORGANIZATION_PAYLOAD)).not.toContain("LocalBusiness");
     expect(org.telephone).toBe("+44 7760 512084");

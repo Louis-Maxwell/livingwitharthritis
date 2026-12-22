@@ -19,9 +19,9 @@ export function formatReviewDate(iso: string): string {
   });
 }
 
-/** Organization publisher for MedicalWebPage schema, carrying the charity number. */
+/** NonprofitOrganization publisher for MedicalWebPage schema, carrying the charity number. */
 export const GUIDE_PUBLISHER_SCHEMA = {
-  "@type": "Organization",
+  "@type": "NonprofitOrganization",
   "@id": "https://livingwitharthritis.org.uk/#organization",
   name: "Living With Arthritis",
   url: "https://livingwitharthritis.org.uk",
