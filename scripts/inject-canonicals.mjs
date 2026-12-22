@@ -1264,7 +1264,7 @@ function enrichHead(html, route, url, override) {
     const coverSlug = route.split("/").filter(Boolean).pop();
     const coverFile = coverSlug ? BLOG_COVER_MAP[coverSlug] : undefined;
     if (coverFile && !out.includes('rel="preload" as="image"')) {
-      out = out.replace(/<\/head>/i, `    <link rel="preload" as="image" href="/openverse/${coverFile}" fetchpriority="high">\n</head>`);
+      out = out.replace(/<\/head>/i, `    <link rel="preload" as="image" href="/openverse/w800/${coverFile}" imagesrcset="/openverse/w800/${coverFile} 800w, /openverse/${coverFile} 1280w" imagesizes="(min-width: 800px) 760px, 100vw" fetchpriority="high">\n</head>`);
     }
   }
   const routeEntry = d.article ? BLOG_POST_ENTRY : CRITICAL_ROUTE_ENTRIES[route];
