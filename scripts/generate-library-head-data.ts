@@ -36,7 +36,10 @@ function sectionHtml(section: HealthTopicSection | ExtraSection): string {
     section.bullets && section.bullets.length > 0
       ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
       : "";
-  return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
+  const afterBullets = "afterBullets" in section && section.afterBullets
+    ? `<p>${esc(section.afterBullets)}</p>`
+    : "";
+  return `<h2>${esc(section.heading)}</h2>${paras}${bullets}${afterBullets}`;
 }
 
 export function buildLibraryHeadData() {
@@ -83,8 +86,12 @@ export function buildLibraryHeadData() {
             .map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
             .join("")}`
         : "";
+    const sourcesHtml = seo?.sources?.length
+      ? `<h2>Official sources</h2><ul>${seo.sources.map(({ name, url }) =>
+          `<li><a href="${esc(url).replace(/"/g, "&quot;")}">${esc(name)}</a></li>`).join("")}</ul>`
+      : "";
     const bodyHtml =
-      [...topic.sections, ...extra].map(sectionHtml).join("") + faqHtml;
+      [...topic.sections, ...extra].map(sectionHtml).join("") + faqHtml + sourcesHtml;
 
     data[route] = {
       title,
