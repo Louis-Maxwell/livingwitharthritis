@@ -477,7 +477,7 @@ const ConditionSubpagePage = () => {
           </Link>
         </section>
 
-        <SocialShareButtons title={title} slug={`conditions/${cond.slug}/${subpage}`} />
+        <SocialShareButtons title={title} path={path} />
 
         <div className="mt-8 space-y-6">
           {GEO_SCHEMA[path]?.citations?.length ? (
