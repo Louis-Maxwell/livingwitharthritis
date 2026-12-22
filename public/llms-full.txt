@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -1178,7 +1178,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## How to Claim PIP for Arthritis: Points and Evidence
+## How to Claim PIP for Arthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -1705,7 +1705,7 @@ Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
-Q: Home exercises for arthritis
+Q: Chair exercises at home for arthritis
 A: Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.
 Q: Will exercise make my arthritis worse?
 A: The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly.
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -3790,7 +3790,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Glasgow
-A: Arthritis support groups Glasgow: search arthritis-uk.org by postcode or call 0800 5200 520, ask GP for NHS GGC community link worker referral, contact Glasgow Disability Alliance (gdalliance.org.uk) for broader disability support services.
+A: Arthritis support groups Glasgow: ask GP for NHS GGC community link worker referral, or contact Glasgow Disability Alliance (gdalliance.org.uk) for broader disability support services.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Free Arthritis Support Groups Near Me Manchester
@@ -3800,7 +3800,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Free Arthritis Support Groups Near Me Manchester
-A: Free arthritis support groups Manchester: search arthritis-uk.org by postcode or call 0800 5200 520, ask GP for community link worker referral, check Manchester Leisure for health referral gym access. Most Arthritis UK (formerly Versus Arthritis) groups are free.
+A: Free arthritis support groups Manchester: ask GP for community link worker referral, or check Manchester Leisure for health referral gym access. Most NHS and charity groups are free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Arthritis Support Groups Near Me Scotland
@@ -3810,7 +3810,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Scotland
-A: Arthritis support groups in Scotland: search arthritis-uk.org/get-help/local-support by postcode, call Arthritis UK (formerly Versus Arthritis; 0800 5200 520), ask your GP about NHS community link workers, or contact NRAS Scotland (0800 298 7650). Most groups are free and no referral is needed.
+A: Arthritis support groups in Scotland: ask your GP about NHS community link workers, or contact NRAS Scotland (0800 298 7650). Most groups are free and no referral is needed.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Arthritis Support Groups Near Me Wales
@@ -3820,7 +3820,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Wales
-A: Arthritis support groups Wales: search arthritis-uk.org by postcode, call 0800 5200 520, ask GP for NHS community connector referral. Welsh-language materials available from Arthritis UK (formerly Versus Arthritis) on request. NRAS Wales: 0800 298 7650.
+A: Arthritis support groups Wales: ask GP for NHS community connector referral. Welsh-language support signposted by NHS 111 Wales (call 111). NRAS Wales: 0800 298 7650.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Living With Arthritis in the UK: A Guide for Refugees, Asylum Seekers and Diverse Communities
@@ -5367,13 +5367,13 @@ Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
-## Diabetes, arthritis and frailty: feet at the centre (UK)
+## Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/diabetes-arthritis-frailty-feet-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: The immediate acute-care route for limb-threatening diabetic foot problems was clarified on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
-Q: Diabetes, arthritis and frailty: feet at the centre (UK)
+Q: Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis
 A: Diabetes can reduce feeling and blood flow in the feet, while arthritis and frailty can make it hard to reach and check them. Daily foot checks, well-fitting shoes, professional nail care and an annual diabetic foot check help prevent problems. New wounds or colour changes need prompt attention.
 Reference: NICE NG19: Diabetic foot problems — https://www.nice.org.uk/guidance/ng19
 Reference: NHS: Diabetes — https://www.nhs.uk/conditions/diabetes/
@@ -6349,7 +6349,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Free Arthritis Exercise Classes Near Me England
-A: Free arthritis exercise classes in England: ask your GP about social prescribing, contact Arthritis UK (formerly Versus Arthritis; 0800 5200 520) for local groups, try Arthritis Action self-management groups, check your local leisure centre for concessionary memberships, or use NHS Fitness Studio online for free.
+A: Free arthritis exercise classes in England: ask your GP about social prescribing, try Arthritis Action self-management groups, check your local leisure centre for concessionary memberships, or use NHS Fitness Studio online for free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Free arthritis and frailty support in Northern Ireland
@@ -9529,15 +9529,15 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Can You Get PIP for Arthritis? UK Points & Evidence
-A: Arthritis can affect a PIP claim, but the diagnosis alone does not qualify you. Awards depend on assessed daily living and mobility activities, reliability and how often difficulties occur, alongside other eligibility rules. Check the correct national service: Scotland uses Adult Disability Payment for new working-age claims. You can receive PIP while working or with savings.
+A: You may qualify for Personal Independence Payment (PIP) if arthritis makes daily living or mobility tasks difficult on more than half of days, not because of diagnosis alone. Each component scores descriptors separately: 8 points may mean standard rate and 12 enhanced, subject to assessment. Scotland uses Adult Disability Payment.
 > [!NOTE]
-> Arthritis does not automatically qualify: PIP assesses particular daily living and mobility activities, separately.
+> An arthritis diagnosis alone does not guarantee PIP; the decision is based on how your condition affects daily living and mobility tasks.
 > [!NOTE]
-> Describe safety, acceptable standard, repeatability, time and frequency, not just one difficult or better day.
+> Daily living and mobility are assessed separately against descriptors, with points added within each component.
 > [!NOTE]
-> Use the correct national benefit and service; Scotland uses Adult Disability Payment for new working-age claims.
+> In each component, 8 points is the standard-rate threshold and 12 points is the enhanced-rate threshold.
 > [!NOTE]
-> Keep deadlines in view and seek welfare advice; a challenge can put an existing award at risk.
+> Under the 50% rule, a descriptor generally needs to apply on more than half of the days; Citizens Advice can help with fluctuating symptoms.
 Reference: PIP eligibility — https://www.gov.uk/pip/eligibility
 Reference: What PIP is for — https://www.gov.uk/pip
 Reference: PIP assessment guide part 1: assessment process — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process
