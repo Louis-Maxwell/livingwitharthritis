@@ -30,9 +30,9 @@ describe("static discovery parity", () => {
   it("renders the correct professional title in static profile and directory output", () => {
     for (const route of ["/authors/maxwell", "/reviewers/maxwell", "/authors", "/reviewers", "/editorial-standards"]) {
       const html = rewriteHead(home, route);
-      expect(html).toContain("Band 8 Advanced Practice Physiotherapist");
+      expect(html).toContain("Band 8 Advanced Physiotherapy Practitioner");
       expect(html).toContain("HCPC PH128483");
-      expect(html).not.toMatch(/Band 8 Advanced Physiotherapy Practitioner/);
+      expect(html).not.toMatch(/Band 8 Advanced Practice Physiotherapist/);
     }
   });
   it("gives the standalone knee resource one real two-level trail", () => {
