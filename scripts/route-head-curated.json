@@ -197,7 +197,7 @@
     "title": "Editorial & Medical Review Standards",
     "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
     "question": "Editorial & Medical Review Standards",
-    "answer": "Clinical review is carried out by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
+    "answer": "Clinical review is carried out by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
     "breadcrumb": "Editorial & Medical Review Standards"
   },
   "/evidence-register": {
@@ -880,8 +880,8 @@
     "breadcrumb": "Referral and Waiting Time Information"
   },
   "/tools/flare-plan-builder": {
-    "title": "My Flare Plan Builder",
-    "description": "Make your free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, agreed medicines, contacts and…",
+    "title": "Arthritis Flare Plan Builder | Living With Arthritis",
+    "description": "Make a free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, contacts and red flags.",
     "question": "How do I make an arthritis flare plan?",
     "answer": "Answer eight plain-English questions about your arthritis, what helps, medicines your own clinician has agreed, and who to contact. You will get a one-page flare plan to print, save as a PDF, or keep on your phone. It is general information, not a diagnosis or a personal treatment plan.",
     "breadcrumb": "My Flare Plan"
@@ -908,7 +908,7 @@
     "breadcrumb": "Donate, volunteer or fundraise to support people with arthritis a fuller life"
   },
   "/guides/benefits-pip": {
-    "title": "How to Claim PIP for Arthritis: Points and Evidence",
+    "title": "How to Claim PIP for Arthritis | Living With Arthritis",
     "description": "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",

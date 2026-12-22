@@ -54,6 +54,14 @@
     "breadcrumb": "Sources",
     "updatedAt": "2026-12-02"
   },
+  "/conditions/arthritis": {
+    "title": "What Is Arthritis? Types, Symptoms, Causes & Treatment",
+    "description": "What is arthritis? Compare the main types, symptoms and causes, spot urgent warning signs, and learn how diagnosis and treatment work in the UK.",
+    "about": "Arthritis",
+    "question": "What is arthritis? Types, symptoms and next steps",
+    "answer": "Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.",
+    "updatedAt": "2026-11-26"
+  },
   "/conditions/osteoarthritis": {
     "title": "Osteoarthritis Guide: Symptoms, Treatment & Exercises",
     "description": "Osteoarthritis symptoms, diagnosis and treatment: tailored exercise, weight management, pain relief, aids and when surgery may be considered.",
@@ -809,6 +817,14 @@
         "a": "There is no proven natural alternative to steroids for PMR — untreated inflammation can damage tissue and increase the risk of GCA. A Mediterranean diet, exercise and bone-protection medicines support steroid treatment rather than replace it."
       }
     ]
+  },
+  "/guides/painkillers-and-nsaids": {
+    "title": "Painkillers & NSAIDs for Arthritis | UK Guide",
+    "description": "UK guide to painkillers and NSAIDs for arthritis: topical gels, ibuprofen, naproxen, paracetamol, codeine — what to use, avoid, and review.",
+    "about": "Arthritis painkillers and NSAIDs",
+    "question": "What is the best painkiller for arthritis?",
+    "answer": "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
+    "updatedAt": "2026-12-20"
   },
   "/guides/newly-diagnosed": {
     "title": "Newly Diagnosed With Arthritis: UK First Steps Checklist",
@@ -6930,17 +6946,17 @@
   },
   "/authors": {
     "title": "Authors and editorial team | Living With Arthritis",
-    "description": "Who writes Living With Arthritis guides, led by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483). Registered charity 1218461.",
+    "description": "Who writes Living With Arthritis guides, led by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). Registered charity 1218461.",
     "question": "Who writes Living With Arthritis content?",
-    "answer": "Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.",
+    "answer": "Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.",
     "breadcrumb": "Authors",
     "updatedAt": "2026-08-29"
   },
   "/reviewers": {
     "title": "Medical reviewers | Living With Arthritis",
-    "description": "The registered clinicians who review our arthritis guides, including Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483)…",
+    "description": "The registered clinicians who review our arthritis guides, including Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483)…",
     "question": "Who medically reviews Living With Arthritis content?",
-    "answer": "Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.",
+    "answer": "Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.",
     "breadcrumb": "Medical reviewers",
     "updatedAt": "2026-08-29"
   },
@@ -6953,7 +6969,7 @@
     "faqs": [
       {
         "q": "What does Living With Arthritis offer for free?",
-        "a": "Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed."
+        "a": "Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status."
       },
       {
         "q": "Who is Living With Arthritis for?",
@@ -7102,7 +7118,7 @@
     "updatedAt": "2026-11-10"
   },
   "/guides/benefits-pip": {
-    "title": "How to Claim PIP for Arthritis: Points and Evidence",
+    "title": "How to Claim PIP for Arthritis | Living With Arthritis",
     "description": "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
@@ -7412,9 +7428,9 @@
     "title": "Best Exercises for Arthritis | UK FAQ",
     "description": "Low-impact walking, swimming and gentle strength training for arthritis, with UK-safe tips for flares and progression.",
     "question": "What are the best exercises for people with arthritis?",
-    "answer": "Low-impact walking, swimming and gentle strength training are ideal for most people with arthritis when progressed gradually.",
+    "answer": "Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.",
     "updatedAt": "2026-09-19",
-    "bodyHtml": "<h2>What are the best exercises for people with arthritis?</h2>\n<p><strong>Quick answer:</strong> Low-impact cardio (walking, swimming, cycling), light strength training two to three times a week, and daily flexibility work are the safest starting mix for most people with osteoarthritis or inflammatory arthritis. They reduce pain, protect joints and improve day-to-day function when progressed gradually.</p>\n<h2>Low-impact cardio</h2>\n<p>Aim for about 30 minutes of walking most days if tolerated, or swimming, water aerobics, cycling or an elliptical trainer. These raise heart rate without the jarring load of running. Build time before intensity. On flare days, shorten the session rather than stopping for weeks.</p>\n<h2>Strength training</h2>\n<p>Strong muscles support arthritic joints. Use light weights, resistance bands or bodyweight (wall push-ups, sit-to-stands) two to three times a week. Start light and progress slowly. Stop for sharp joint pain; mild muscle fatigue is expected. NICE-aligned care treats exercise as a core treatment for osteoarthritis, not an optional extra.</p>\n<h2>Flexibility and stretching</h2>\n<p>Gentle yoga, tai chi and daily stretches held 15–30 seconds reduce morning stiffness and keep range of motion. Avoid forcing a hot, swollen joint to end range.</p>\n<h2>Tips for safe exercise in the UK</h2>\n<p>Warm up for five minutes, ice after if a joint swells, plan rest days between harder sessions, and consider NHS physiotherapy self-referral where available. This is general UK information, not personal medical advice. Seek urgent help for a hot swollen joint with fever or sudden inability to move a joint.</p>",
+    "bodyHtml": "<h2>What are the best exercises for people with arthritis?</h2>\n<p>Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.</p>\n<h2>Low-impact cardio</h2>\n<p>Aim for about 30 minutes of walking most days if tolerated, or swimming, water aerobics, cycling or an elliptical trainer. These raise heart rate without the jarring load of running. Build time before intensity. On flare days, shorten the session rather than stopping for weeks.</p>\n<h2>Strength training</h2>\n<p>Strong muscles support arthritic joints. Use light weights, resistance bands or bodyweight (wall push-ups, sit-to-stands) two to three times a week. Start light and progress slowly. Stop for sharp joint pain; mild muscle fatigue is expected. NICE-aligned care treats exercise as a core treatment for osteoarthritis, not an optional extra.</p>\n<h2>Flexibility and stretching</h2>\n<p>Gentle yoga, tai chi and daily stretches held 15–30 seconds reduce morning stiffness and keep range of motion. Avoid forcing a hot, swollen joint to end range.</p>\n<h2>Tips for safe exercise in the UK</h2>\n<p>Warm up for five minutes, ice after if a joint swells, plan rest days between harder sessions, and consider NHS physiotherapy self-referral where available. This is general UK information, not personal medical advice. Seek urgent help for a hot swollen joint with fever or sudden inability to move a joint.</p>",
     "breadcrumb": "Best exercises for arthritis",
     "about": "Arthritis exercise"
   },
@@ -8273,7 +8289,7 @@
   },
   "/helpline": {
     "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm",
-    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 10am to 4pm, for free, confidential advice on your diagnosis and…",
+    "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 10am to 4pm, for free, confidential advice on your diagnosis",
     "question": "Arthritis helpline",
     "answer": "Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
     "updatedAt": "2026-11-29",
@@ -8401,7 +8417,7 @@
   },
   "/guides/caring-for-someone-with-arthritis": {
     "title": "Caring for Someone With Arthritis: Who to Contact in the UK",
-    "description": "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS…",
+    "description": "Caring for a parent or partner with arthritis in the UK? Who to call for benefits, medical questions, carer support and peer support, with GOV.UK and NHS",
     "question": "Caring for someone with arthritis: who to contact",
     "answer": "If you care for someone with arthritis, start with five contacts: Citizens Advice for money and benefits, the person's GP or pharmacist for medical and pain relief questions, your local council for a free carer's assessment, Carers UK's free helpline on 0808 808 7777 for carer support, and a peer support group. NHS 111 is there for urgent advice.",
     "updatedAt": "2026-11-28",
@@ -8453,7 +8469,7 @@
   },
   "/guides/what-causes-joint-pain": {
     "title": "What Causes Joint Pain? Causes and When to Get Help",
-    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP, based…",
+    "description": "What causes joint pain? Common causes, from strains to osteoarthritis, rheumatoid arthritis and gout, how to ease it at home and when to see a GP",
     "question": "What causes joint pain?",
     "answer": "Joint pain is common, especially as you get older. The NHS lists injuries such as sprains and strains, and longer-lasting problems such as osteoarthritis, rheumatoid arthritis, gout and bursitis, as common causes. Perimenopause and menopause can also cause aching joints. A hot, swollen joint with a high temperature can mean an infection and needs urgent advice.",
     "updatedAt": "2026-11-29",
@@ -8500,7 +8516,7 @@
   },
   "/guides/can-arthritis-be-prevented": {
     "title": "Can Arthritis Be Prevented? What Lowers Your Risk",
-    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change…",
+    "description": "Can you prevent arthritis? What the NHS says about lowering your risk of osteoarthritis, rheumatoid arthritis and gout, which risks you cannot change",
     "question": "Can arthritis be prevented?",
     "answer": "Not completely. The NHS says osteoarthritis cannot be prevented altogether, but you may lower your risk by avoiding joint injury, staying active and keeping to a healthy weight. Smoking increases the risk of rheumatoid arthritis. Some risks, such as age, family history and being a woman, cannot be changed. Healthy lifestyle choices can reduce further gout attacks.",
     "updatedAt": "2026-11-29",
@@ -8559,7 +8575,7 @@
   },
   "/guides/newly-diagnosed-rheumatoid-arthritis": {
     "title": "Newly Diagnosed With Rheumatoid Arthritis: What to Do",
-    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team…",
+    "description": "Just diagnosed with rheumatoid arthritis in the UK? First steps, the treatment NICE recommends, who can help and questions to ask your rheumatology team",
     "question": "Newly diagnosed with rheumatoid arthritis: what to do",
     "answer": "If you have just been diagnosed with rheumatoid arthritis, start the treatment your rheumatology team offers as soon as you can. NICE recommends a first disease-modifying medicine (DMARD), such as methotrexate, ideally within 3 months of persistent symptoms starting. Ask who your named contact is, how to get help in a flare and how your medicines will be monitored.",
     "updatedAt": "2026-11-29",
@@ -8610,7 +8626,7 @@
   },
   "/guides/pip-assessment-arthritis": {
     "title": "How Does the PIP Assessment Work for Arthritis? (UK)",
-    "description": "How the PIP assessment works if you have arthritis: the 12 activities, how points add up, the 'reliably' test, what happens on the day and explaining…",
+    "description": "How the PIP assessment works with arthritis: the 12 activities, points, the 'reliably' test, what happens on the day and explaining flares.",
     "question": "How does the PIP assessment work for arthritis?",
     "answer": "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.",
     "updatedAt": "2026-11-29",
@@ -8728,7 +8744,7 @@
   },
   "/guides/frailty-and-arthritis": {
     "title": "Frailty and Arthritis: Staying Strong and Steady (UK)",
-    "description": "What frailty is, how arthritis pain and stiffness can add to it, and NHS advice on strength, balance, preventing falls and getting help, plus free UK…",
+    "description": "What frailty is, how arthritis pain and stiffness can add to it, and NHS advice on strength, balance, preventing falls and getting help, plus free UK",
     "question": "Frailty and arthritis: how to stay strong and steady",
     "answer": "NHS England describes frailty as losing your in-built reserves, so a minor illness or a fall can have a big effect. It is more common with age, and arthritis can make staying active harder. The NHS advises being active every day, doing strength and balance activities on at least 2 days a week, and seeing a GP after a fall.",
     "updatedAt": "2026-11-29",
@@ -8906,10 +8922,10 @@
   "/guides/home-exercises-for-arthritis": {
     "title": "Chair exercises at home for arthritis: NHS routines",
     "description": "Chair-based NHS sitting and strength exercises to do at home with arthritis, with plain steps, repetitions and when to speak to your GP.",
-    "question": "Home exercises for arthritis",
+    "question": "Chair exercises at home for arthritis",
     "answer": "Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.",
     "updatedAt": "2026-11-30",
-    "breadcrumb": "Home exercises",
+    "breadcrumb": "Chair exercises",
     "sources": [
       {
         "name": "NHS: Sitting exercises",
@@ -9015,7 +9031,7 @@
   },
   "/guides/pip-resources-compared": {
     "title": "PIP Help Compared: Where to Get PIP Guidance in the UK",
-    "description": "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how…",
+    "description": "Compare free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, and what each covers.",
     "question": "PIP help compared: where to get guidance",
     "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
     "updatedAt": "2026-12-01",
@@ -9071,7 +9087,7 @@
   },
   "/guides/self-management-arthritis": {
     "title": "Self-Management for Arthritis in Day-to-Day Life",
-    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares…",
+    "description": "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares",
     "question": "Self-management for arthritis: what helps day to day",
     "answer": "Self-management means the things you do yourself, alongside your treatment, to live well with arthritis. The NHS advises keeping active, keeping to a healthy weight, pacing activities and using pain relief sensibly. The mix differs by type: exercise and weight matter most in osteoarthritis, while prescribed medicines control inflammation in rheumatoid arthritis.",
     "updatedAt": "2026-12-01",
@@ -9179,7 +9195,7 @@
   },
   "/guides/first-rheumatology-appointment": {
     "title": "Your First Rheumatology Appointment: How to Prepare",
-    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask, and what…",
+    "description": "How to prepare for your first rheumatology appointment: what to track and photograph beforehand, what to take with you, the questions to ask",
     "question": "How to prepare for your first rheumatology appointment",
     "answer": "Prepare for your first rheumatology appointment by tracking your symptoms for a few weeks: where it hurts, morning stiffness and how long it lasts, swelling and what helps. Take a list of your medicines, your questions and any recent test results. The specialist will examine your joints and may arrange blood tests or scans.",
     "updatedAt": "2026-12-01",
@@ -9323,7 +9339,7 @@
   },
   "/guides/arthritis-peer-support": {
     "title": "Arthritis Peer Support: Finding a Support Group in the UK",
-    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our…",
+    "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect",
     "question": "Arthritis peer support groups: how to find and join one",
     "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and Arthritis UK, NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
     "updatedAt": "2026-12-02",
@@ -9375,7 +9391,7 @@
   },
   "/guides/supporting-someone-with-arthritis": {
     "title": "Supporting Someone With Arthritis: Practical Help for Carers",
-    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to…",
+    "description": "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans",
     "question": "Supporting someone with arthritis: practical help at home",
     "answer": "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday, 10am to 4pm) and Carers UK can advise you too.",
     "updatedAt": "2026-12-02",

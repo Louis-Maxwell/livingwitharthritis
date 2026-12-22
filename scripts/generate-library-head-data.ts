@@ -74,7 +74,17 @@ export function buildLibraryHeadData() {
         `${topic.title} — plain-English information from Living With Arthritis.`,
     );
     const extra = seo?.extraSections ?? [];
-    const bodyHtml = [...topic.sections, ...extra].map(sectionHtml).join("");
+    // Mirror the visible FAQ section LibraryTopic.tsx renders from the same
+    // seo.faqs, so FAQPage schema answers are verbatim in the static body
+    // even when a section heading repeats a FAQ question.
+    const faqHtml =
+      seo?.faqs && seo.faqs.length > 0
+        ? `<h2>Frequently asked questions</h2>${seo.faqs
+            .map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
+            .join("")}`
+        : "";
+    const bodyHtml =
+      [...topic.sections, ...extra].map(sectionHtml).join("") + faqHtml;
 
     data[route] = {
       title,

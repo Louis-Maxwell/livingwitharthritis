@@ -24,7 +24,7 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
+NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
 
 Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
@@ -109,7 +109,7 @@ Clinical review: check the status displayed on the source page.
 Q: Who is Living With Arthritis?
 A: Living With Arthritis is a UK charity registered in England and Wales (no. 1218461), founded by David Williams and not part of any other arthritis organisation. Everything we offer is free: arthritis guides, a PIP claim guide and evidence diary, a flare action plan, home exercise routines, a symptom and flare tracker and a community hub, for adults with arthritis and their carers.
 Q: What does Living With Arthritis offer for free?
-A: Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed.
+A: Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status.
 Q: Who is Living With Arthritis for?
 A: Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team.
 Q: Who runs Living With Arthritis?
@@ -270,6 +270,13 @@ Last updated: 2026-09-19
 Clinical review: check the status displayed on the source page.
 Q: What are the best exercises for ankylosing spondylitis?
 A: Daily spinal mobility plus low-impact cardio such as swimming are foundational for AS; treat movement as medicine and stop for sharp inflammatory pain.
+
+## What Is Arthritis? Types, Symptoms, Causes & Treatment
+URL: https://livingwitharthritis.org.uk/conditions/arthritis
+Last updated: 2026-11-26
+Clinical review: check the status displayed on the source page.
+Q: What is arthritis? Types, symptoms and next steps
+A: Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.
 
 ## Is My Back Pain Arthritis? Signs & When to See a GP
 URL: https://livingwitharthritis.org.uk/conditions/back-pain
@@ -636,8 +643,8 @@ URL: https://livingwitharthritis.org.uk/exercises
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis exercises by joint
-A: Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.
+Q: What are good free physiotherapy exercises for arthritis at home?
+A: NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -670,7 +677,7 @@ URL: https://livingwitharthritis.org.uk/faq/best-exercises-arthritis
 Last updated: 2026-09-19
 Clinical review: check the status displayed on the source page.
 Q: What are the best exercises for people with arthritis?
-A: Low-impact walking, swimming and gentle strength training are ideal for most people with arthritis when progressed gradually.
+A: Low-impact exercises like walking, swimming, and gentle strength training are ideal. They reduce pain, improve mobility, and strengthen muscles around joints.
 
 ## Arthritis Glossary: 110+ UK Terms Explained
 URL: https://livingwitharthritis.org.uk/glossary
@@ -1108,8 +1115,8 @@ URL: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
-Q: Arthritis pain relief
-A: Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.
+Q: How do I relieve arthritis pain?
+A: Use heat for stiff joints or a wrapped cold pack for hot, swollen ones, and keep moving gently. For knee osteoarthritis NICE advises an NSAID gel first, with tablets at the lowest dose for the shortest time; paracetamol and weak opioids should not be offered routinely. Inflammatory arthritis needs specialist treatment.
 Q: What should I do when pain flares?
 A: First check whether you need urgent help. If this is your usual flare and you have an agreed plan, follow it: reduce demanding tasks, balance rest with gentle movement and use medicines only as prescribed or advised. Contact your healthcare team if symptoms are different, do not settle or keep returning. Pain relief does not replace treatment to control rheumatoid arthritis.
 Q: Can heat or cold help?
@@ -1908,6 +1915,13 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
+## Painkillers & NSAIDs for Arthritis | UK Guide
+URL: https://livingwitharthritis.org.uk/guides/painkillers-and-nsaids
+Last updated: 2026-12-20
+Clinical review: check the status displayed on the source page.
+Q: What is the best painkiller for arthritis?
+A: There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.
+
 ## Paracetamol vs Ibuprofen for Arthritis Pain
 URL: https://livingwitharthritis.org.uk/guides/paracetamol-vs-ibuprofen-for-arthritis
 Last updated: 2026-07-04
@@ -2563,8 +2577,8 @@ URL: https://livingwitharthritis.org.uk/symptoms
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
-Q: Arthritis symptoms: signs and help
-A: Arthritis symptoms explained: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help.
+Q: What are the symptoms of arthritis?
+A: Arthritis symptoms are pain, swelling and stiffness in one or more joints, and difficulty moving the affected joint. Patterns differ by type: osteoarthritis stiffness is usually short, while prolonged morning stiffness can signal inflammatory arthritis. Fatigue, poor sleep and low mood are common too. See a GP if joint pain lasts more than a few days without a clear reason.
 Q: What are the early signs of arthritis?
 A: The main signs are pain, swelling and stiffness in one or more joints, and difficulty moving them. See a GP if you have unexplained joint pain, swelling or stiffness that does not go away in a few days. For rheumatoid arthritis, seeking help early matters because early treatment can reduce the risk of joint damage.
 Q: When should I see a GP about joint pain?
@@ -12109,6 +12123,23 @@ Last clinically reviewed: 2026-10-23
 Q: Why Exercise Makes Your Arthritis Medication Work Better
 A: Regular physical activity, including strength training, can make arthritis medication more effective by reducing pain, improving physical function, and enhancing quality of life. This integrated approach, which combines medication with movement, is recommended in clinical guidelines. Exercise is thought to lower widespread inflammation, maintain healthy weight, strengthen muscles, and improve mood, all of which support treatment response.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+
+## Why is sugar unhealthy - Living With Arthritis
+URL: https://livingwitharthritis.org.uk/blog/why-is-sugar-unhealthy
+Last updated: 2026-12-20
+Author: Living With Arthritis Editorial Team
+Review note: Reviewed for publication on 20 December 2026. This article has not had a fresh clinical review recorded.
+Clinical review: no named reviewer recorded.
+Q: Why is sugar unhealthy - Living With Arthritis
+A: Sugar in a pear is different from sugar in a soft drink. The main concern is having too much free sugar too often. It increases the risk of tooth decay and can contribute to weight gain. If you live with arthritis, cutting back can support your overall health, but it is not a treatment for joint pain or a substitute for prescribed medicines.
+Reference: Harvard Health Publishing: Is sugar unhealthy? — https://www.harvardhealth.org/healthy-aging-and-longevity/is-sugar-unhealthy
+Reference: NHS: Sugar: the facts — https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/
+Reference: GOV.UK: Delivering better oral health, chapter 10 — https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-10-healthier-eating
+Reference: GOV.UK: SACN Carbohydrates and Health Report — https://www.gov.uk/government/publications/sacn-carbohydrates-and-health-report
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS: How to cut down on sugar in your diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/how-to-cut-down-on-sugar-in-your-diet/
 
 ## Cold home and arthritis: keeping warm and keeping moving (UK)
 URL: https://livingwitharthritis.org.uk/blog/winter-arthritis-frailty-cold-houses-uk

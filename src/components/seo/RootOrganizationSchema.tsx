@@ -2,7 +2,9 @@ import { useEffect } from "react";
 import { ORGANIZATION_PAYLOAD, WEBSITE_PAYLOAD } from "@/lib/rootOrganizationSchema";
 
 /**
- * Sitewide NGO + MedicalOrganization + WebSite JSON-LD.
+ * Sitewide NGO/Organization + WebSite JSON-LD. No MedicalOrganization or
+ * LocalBusiness node: the charity is one Organization entity (#organization),
+ * and page schema references it by @id instead of minting a second type.
  * Strengthens entity disambiguation for LLMs and search engines.
  * Mounted once at root via App.tsx. Injected via useEffect (per project
  * memory — never via Helmet). Static copies with the same script ids live

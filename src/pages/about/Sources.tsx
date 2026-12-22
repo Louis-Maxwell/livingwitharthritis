@@ -62,7 +62,8 @@ const Sources = () => {
         "Clinical guidelines, peer-reviewed research and authoritative bodies used to inform content across Living With Arthritis.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
         jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         affiliation: { "@type": "Organization", name: "Chartered Society of Physiotherapy" },

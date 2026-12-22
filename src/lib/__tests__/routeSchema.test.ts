@@ -62,6 +62,25 @@ describe("live schema parity", () => {
     const about = { "@type": "WebPage", name: "About", lastReviewed: "unchanged" };
     expect(normaliseRouteSchemaEntries([about], "/about")).toEqual([about]);
   });
+  it("keeps one page, FAQ and Article node on non-medical routes too", () => {
+    // Static blocks survive into hydration on blog/guide routes, where the
+    // app emits its own MedicalWebPage + Article + FAQPage copies.
+    const input = [
+      { "@type": "MedicalWebPage", name: "Static" },
+      { "@type": "Article", "@id": "https://livingwitharthritis.org.uk/blog/x#article", headline: "Static" },
+      { "@type": "FAQPage", mainEntity: [] },
+      { "@type": "MedicalWebPage", name: "App" },
+      { "@type": "Article", "@id": "https://livingwitharthritis.org.uk/blog/x#article", headline: "App" },
+      { "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: "Q" }] },
+    ];
+    const output = normaliseRouteSchemaEntries(input, "/blog/x", [false, false, false, true, true, true]);
+    expect(output.filter(Boolean)).toHaveLength(3);
+    expect(output[3]).toMatchObject({ name: "App" });
+    expect(output[4]).toMatchObject({ headline: "App" });
+    // Non-medical routes are deduped, never rewritten with review fields.
+    expect(output[3]).not.toHaveProperty("reviewedBy");
+    expect(normaliseRouteSchemaEntries(output, "/blog/x", [false, false, false, true, true, true])).toEqual(output);
+  });
   it("reuses condition identities across library and condition subpages", () => {
     expect(medicalEntityForRoute("/library/polymyalgia")?.["@id"]).toBe(medicalEntityForRoute("/conditions/polymyalgia-rheumatica/symptoms")?.["@id"]);
     expect(recordedRouteReview("/library/naproxen")).toBeUndefined();

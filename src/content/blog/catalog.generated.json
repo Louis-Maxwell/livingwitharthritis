@@ -2287,8 +2287,8 @@
  },
  {
   "slug": "diabetes-arthritis-frailty-feet-uk",
-  "title": "Diabetes, arthritis and frailty: feet at the centre (UK)",
-  "meta_title": "Diabetes, arthritis and frailty: feet at the centre (UK)",
+  "title": "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis",
+  "meta_title": "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis",
   "excerpt": "Why feet need extra care when you have diabetes, arthritis and frailty, daily foot checks, nail care, footwear and when to seek urgent help.",
   "date": "2026-09-03",
   "updated_at": "2026-11-20T12:38:00.000Z",
@@ -4497,7 +4497,7 @@
  {
   "slug": "pip-for-arthritis-uk",
   "title": "Can You Get PIP for Arthritis? UK Points & Evidence",
-  "meta_title": "Can You Get PIP for Arthritis? Points and Evidence",
+  "meta_title": "Can You Get PIP for Arthritis? | Living With Arthritis",
   "excerpt": "Can you claim PIP for arthritis while working? Learn how daily living, mobility and fluctuating symptoms are assessed, and what evidence to prepare.",
   "date": "2026-03-01",
   "updated_at": "2026-11-29T15:00:00.000Z",
@@ -5808,7 +5808,7 @@
  {
   "slug": "straight-leg-raises-knee-osteoarthritis",
   "title": "Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis",
-  "meta_title": "Straight Leg Raises: The Foundation Exercise for Knee Ost...",
+  "meta_title": "Straight Leg Raises for Knee Osteoarthritis",
   "excerpt": "Straight leg raises strengthen the quadriceps without bending the knee — the safest entry-point exercise for knee OA. Step-by-step guide with progression.",
   "date": "2026-05-30",
   "updated_at": "2026-09-05T11:02:30.690Z",
@@ -5955,6 +5955,22 @@
   "image_url": "/openverse/cover-best-plantar-fasciitis-shoes-women-uk.webp",
   "word_count": 599,
   "reading_minutes": 3
+ },
+ {
+  "slug": "why-is-sugar-unhealthy",
+  "title": "Why is sugar unhealthy - Living With Arthritis",
+  "meta_title": "Why is sugar unhealthy - Living With Arthritis",
+  "excerpt": "Sugar in a pear is different from sugar in a soft drink. The main concern is having too much free sugar too often. It increases the risk of tooth decay and can contribute to weight gain. If you live with arthritis, cutting back can support your overall health, but it is not a treatment for joint pain or a substitute for prescribed medicines.",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T00:00:00.000Z",
+  "category": "Diet & lifestyle",
+  "cover": "lwa-sugar-cover.webp",
+  "author": "Living With Arthritis Editorial Team",
+  "keywords": "why is sugar unhealthy, free sugars, sugar and arthritis, sugar in drinks",
+  "display_order": 0,
+  "image_url": "/openverse/lwa-sugar-cover.webp",
+  "word_count": 1552,
+  "reading_minutes": 8
  },
  {
   "slug": "what-is-dish",

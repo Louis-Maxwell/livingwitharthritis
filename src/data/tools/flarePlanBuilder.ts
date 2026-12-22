@@ -23,8 +23,8 @@ import { UK_URGENT_CARE } from "@/data/reviewedPublicCopy";
 export const FLARE_BUILDER_PATH = "/tools/flare-plan-builder";
 export const FLARE_BUILDER_URL = `https://livingwitharthritis.org.uk${FLARE_BUILDER_PATH}`;
 
-export const FLARE_BUILDER_TITLE = "My Flare Plan Builder";export const FLARE_BUILDER_DESCRIPTION =
-  "Make your free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, agreed medicines, contacts and red flags.";
+export const FLARE_BUILDER_TITLE = "Arthritis Flare Plan Builder";export const FLARE_BUILDER_DESCRIPTION =
+  "Make a free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, contacts and red flags.";
 
 /** No medicine, dose or product name is ever suggested by this tool. */
 export const FORBIDDEN_MEDICINE_WORDS = [

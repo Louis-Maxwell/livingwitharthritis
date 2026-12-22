@@ -166,12 +166,29 @@ export function labelArticleSections(html) {
   return root.innerHTML;
 }
 
+/**
+ * Mirror the runtime withImageDefaults (src/lib/imageFallback.ts) in the
+ * static layer: body images get alt, lazy loading, async decoding and
+ * intrinsic size. The 20 Dec 2026 built sweep found 178 static <img> with
+ * no decoding and 169 with no dimensions, while the hydrated page had both.
+ */
+export function withStaticImageDefaults(html) {
+  return String(html ?? '').replace(/<img\b([^>]*?)\s*\/?>/gi, (_m, attrs) => {
+    let a = attrs;
+    if (!/\salt=/i.test(a)) a += ' alt=""';
+    if (!/\sloading=/i.test(a)) a += ' loading="lazy"';
+    if (!/\sdecoding=/i.test(a)) a += ' decoding="async"';
+    if (!/\swidth=/i.test(a) && !/\sheight=/i.test(a)) a += ' width="1200" height="800"';
+    return `<img${a} />`;
+  });
+}
+
 export function buildStaticArticleInner(data) {
   data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: neutralIdentityText(data?.bodyHtml) };
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
   // Capture precedence must not reintroduce the retired warning.
-  let bodyHtml = labelArticleSections(correctApprovedUrgentJointSymptoms(data?.article?.slug, composeArticleBody(data)));
+  let bodyHtml = withStaticImageDefaults(labelArticleSections(correctApprovedUrgentJointSymptoms(data?.article?.slug, composeArticleBody(data))));
   // The direct answer belongs right after the H1. When the captured body
   // already holds it as its own paragraph, move it up instead of repeating it.
   if (data?.answer) {
