@@ -148,13 +148,13 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   },
   reddit: {
     platform: 'reddit',
-    url: 'https://www.reddit.com/r/arthritis',
+    url: 'https://www.reddit.com/user/LivingWithArthritis/',
     label: 'Reddit',
     displayName: 'Reddit',
     icon: 'MessageCircle',
     color: 'hover:text-orange-600',
-    description: 'Join our Reddit community discussions',
-    enabled: false, // Set to true when we have official subreddit
+    description: 'Follow the Living With Arthritis charity profile on Reddit',
+    enabled: true, // verified charity profile, not a subreddit
   },
   email: {
     platform: 'email',
