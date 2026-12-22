@@ -199,13 +199,12 @@ describe("central analytics consent and privacy boundary", () => {
     expect(sent()[1][2]).not.toHaveProperty("word_count_tier");
     document.body.innerHTML = "";
   });
-  it("keeps article params on the cookieless page_view but still drops other events without consent", () => {
+  it("sends neither page views nor article engagement without consent", () => {
     window.history.replaceState({}, "", "/blog/example-post");
     document.body.innerHTML = `<main><article>${"word ".repeat(600)}</article></main>`;
-    expect(trackEvent("page_view", { page_path: "/blog/example-post" })).toBe(true);
-    expect(sent()[0][2]).toMatchObject({ article_category: "blog", word_count_tier: "500_999" });
+    expect(trackEvent("page_view", { page_path: "/blog/example-post" })).toBe(false);
     expect(trackEvent("article_read_progress", { scroll_threshold: 25 })).toBe(false);
-    expect(sent()).toHaveLength(1);
+    expect(sent()).toHaveLength(0);
     document.body.innerHTML = "";
   });
 });
