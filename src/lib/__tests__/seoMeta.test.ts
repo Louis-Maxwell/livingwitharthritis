@@ -40,6 +40,23 @@ describe("seoMeta", () => {
       expect(result.length).toBeLessThanOrEqual(60);
     });
 
+    it("keeps the owner-approved exact diabetes title verbatim", () => {
+      const exact =
+        "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis";
+      expect(
+        enforceTitle(exact, {
+          includeSiteName: false,
+          route: "/blog/diabetes-arthritis-frailty-feet-uk",
+        }),
+      ).toBe(exact);
+      // SeoDefaults path: includeSiteName:false and no route. The suffix
+      // the static head shipped must survive runtime re-enforcement.
+      expect(enforceTitle(exact, { includeSiteName: false })).toBe(exact);
+      // No double suffix when the site name would normally be appended.
+      expect(enforceTitle(exact, { includeSiteName: true })).toBe(exact);
+      expect(enforceTitle(exact)).toBe(exact);
+    });
+
     it("keeps the page title without an abbreviated brand when the full suffix does not fit", () => {
       const result = enforceTitle("Comprehensive Osteoarthritis Support in Bristol", {
         includeSiteName: true,

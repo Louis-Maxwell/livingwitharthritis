@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -13,7 +12,6 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 
 const evidenceSources = [
@@ -41,7 +39,8 @@ const impactMetrics = [
 ];
 
 const TrustCredibility = () => {
-  useEffect(() => injectJsonLd("ld-charity-trust", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",

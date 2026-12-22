@@ -10,6 +10,16 @@ export const SEO_TITLE_MAX = 60;
 export const SEO_DESCRIPTION_MAX = 155;
 export const BRAND_SUFFIX = ' | Living With Arthritis';
 
+/**
+ * Owner-approved exact title (Louis, 21 Dec 2026) for
+ * /blog/diabetes-arthritis-frailty-feet-uk. At 74 characters it exceeds the
+ * 60-character limit, but it is kept verbatim — suffix included — by both
+ * the static generator (fitSeoTitle) and the runtime (enforceTitle in
+ * seoMeta.ts) so the two never drift. This is the only exemption.
+ */
+export const OWNER_APPROVED_EXACT_TITLE =
+  'Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis';
+
 /** Last-resort cut at a word boundary, with an ellipsis. */
 export function truncateOnWord(text, max) {
   const value = String(text ?? '').replace(/\s+/g, ' ').trim();
@@ -68,6 +78,7 @@ export function shortenTitle(value, max = SEO_TITLE_MAX) {
  */
 export function fitSeoTitle(value, { brand = true } = {}) {
   const raw = cleanBrand(value).replace(/\s+/g, ' ').trim();
+  if (raw === OWNER_APPROVED_EXACT_TITLE) return raw;
   const headline = raw.endsWith(BRAND_SUFFIX) ? raw.slice(0, -BRAND_SUFFIX.length).trim() : raw;
   if (!headline) return brand ? BRAND_SUFFIX.slice(3) : '';
   if (brand || raw.endsWith(BRAND_SUFFIX)) {
@@ -103,7 +114,7 @@ export function fitSeoDescription(value) {
   if (desc.length > SEO_DESCRIPTION_MAX && desc[SEO_DESCRIPTION_MAX] !== ' ') words.pop();
   while (words.length) {
     const last = words[words.length - 1].replace(/[\s,;:—–\-.!?…]+$/, '');
-    if (!last || /^(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&)$/i.test(last)) { words.pop(); continue; }
+    if (!last || /^(?:a|an|and|as|at|based|by|explaining|for|from|how|in|into|of|on|or|plus|the|to|vs|what|when|where|which|who|why|with|without|your|&)$/i.test(last)) { words.pop(); continue; }
     words[words.length - 1] = last;
     break;
   }

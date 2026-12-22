@@ -1,5 +1,5 @@
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { Suspense, useEffect } from "react";
+import { Suspense } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
@@ -15,7 +15,6 @@ import InternalLinks from "@/components/InternalLinks";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 import { CONTACT_PHONE, CONTACT_PHONE_E164 } from "@/config/contact";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
@@ -145,7 +144,8 @@ const teamMembers = [
 ];
 
 const AboutUs = () => {
-  useEffect(() => injectJsonLd("ld-charity-about", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const { data: sections = [], isLoading } = useQuery<AboutSection[]>({
     queryKey: ["about_us_sections"],
     queryFn: async () => [] as AboutSection[],
