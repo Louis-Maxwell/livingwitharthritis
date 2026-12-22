@@ -95,7 +95,6 @@ const ExerciseConditionPage = () => {
         audienceType: "Patient",
         geographicArea: { "@type": "Country", name: "United Kingdom" },
       },
-      dateModified: new Date().toISOString().slice(0, 10),
     };
     // BreadcrumbList intentionally not emitted here — <PageBreadcrumb> below covers it.
     // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.

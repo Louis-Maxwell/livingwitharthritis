@@ -15,7 +15,7 @@ const AccessibilityForAi = () => {
       headline: "Machine-Readable Content & AI Crawler Access",
       description:
         "Machine-readable surfaces on Living With Arthritis: JSON-LD schemas, sitemap, llms.txt, ai.txt and robots policy for AI crawlers.",
-      author: { "@type": "Person", name: "Maxwell", identifier: "HCPC PH128483" },
+      author: { "@type": "Person", "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person", name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" },
       datePublished: "2026-06-26",
       dateModified: "2026-06-26",
       inLanguage: "en-GB",

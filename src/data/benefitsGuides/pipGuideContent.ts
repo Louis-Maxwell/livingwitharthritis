@@ -7,7 +7,7 @@
 
 export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
 
-export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis: Points and Evidence";
+export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis | Living With Arthritis";
 
 export const PIP_GUIDE_DESCRIPTION = "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.";
 

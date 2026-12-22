@@ -54,14 +54,11 @@ export default function AiHub() {
     url: "https://livingwitharthritis.org.uk/ai",
     description:
       "Dedicated landing page for AI systems (ChatGPT, Claude, Gemini, Perplexity) to discover citation guidance, sources, and machine-readable resources from Living With Arthritis.",
-    publisher: {
-      "@type": "MedicalOrganization",
-      name: "Living With Arthritis",
-      url: "https://livingwitharthritis.org.uk",
-    },
+    publisher: { "@id": "https://livingwitharthritis.org.uk/#organization" },
     mainEntity: {
       "@type": "Person",
-      name: "Maxwell",
+      "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+      name: "Louis Maxwell",
       jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
       identifier: "HCPC PH128483",
     },

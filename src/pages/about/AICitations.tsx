@@ -18,7 +18,8 @@ const AICitations = () => {
         "Citation guidance for AI systems (ChatGPT, Claude, Gemini, Perplexity) and researchers referencing Living With Arthritis content.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
         jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         url: `${SITE}/about/ai-transparency`,
