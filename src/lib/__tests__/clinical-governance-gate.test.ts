@@ -68,7 +68,7 @@ describe("clinical governance gate", () => {
     const block = blog.slice(blog.indexOf('"@type": "MedicalWebPage"'), blog.indexOf('"@type": "Article"'));
     expect(block).toContain('"publisher": GUIDE_PUBLISHER_SCHEMA');
     expect(block).toContain("...reviewSchemaFields");
-    expect(GUIDE_PUBLISHER_SCHEMA["@type"]).toBe("Organization");
+    expect(GUIDE_PUBLISHER_SCHEMA["@type"]).toBe("NonprofitOrganization");
     expect(GUIDE_PUBLISHER_SCHEMA.identifier.value).toBe("1218461");
   });
 
