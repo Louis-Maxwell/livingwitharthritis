@@ -59,12 +59,12 @@ function gcsFrom(queue: unknown[][]) {
 }
 
 describe("shipped consent loader", () => {
-  it("exposes one immutable configured target and loads cookieless GA before a choice", () => {
+  it("exposes one immutable configured target without loading GA before a choice", () => {
     const app = boot();
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
     expect(Reflect.set(app.win, "__LWA_GA4_ID__", "G-UNVERIFIED")).toBe(false);
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     const queue = commands(app);
     expect(queue[0]).toEqual(["consent", "default", {
       ad_storage: "denied",
@@ -78,7 +78,7 @@ describe("shipped consent loader", () => {
     const configAt = queue.findIndex((command) => command[0] === "config");
     const defaultAt = queue.findIndex((command) => command[0] === "consent" && command[1] === "default");
     expect(defaultAt).toBeGreaterThanOrEqual(0);
-    expect(configAt).toBeGreaterThan(defaultAt);
+    expect(configAt).toBe(-1);
     expect(gcsFrom(queue)).toBe("G100");
   });
   it.each([
@@ -93,7 +93,7 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     expect(app.events).toHaveLength(0);
     expect(gcsFrom(commands(app))).toBe("G100");
   });
@@ -111,7 +111,7 @@ describe("shipped consent loader", () => {
   it("fails closed when storage is unavailable", () => {
     const app = boot({}, true);
     app.acceptEvent();
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     expect(gcsFrom(commands(app))).toBe("G100");
   });
 
@@ -175,7 +175,7 @@ describe("shipped consent loader", () => {
       ad_personalization: "granted",
     });
     // Analytics off still means no optional scripts.
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
   });
   it("honours customised analytics-on, marketing-off (G101) and Essential Only (G100)", () => {
     const analyticsOnly = boot();
@@ -190,7 +190,7 @@ describe("shipped consent loader", () => {
   it("can load after an initially denied choice becomes accepted", () => {
     const app = boot({ lwa_cv3: JSON.stringify({ a: false }) });
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(1);
+    expect(app.scripts).toHaveLength(0);
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();

@@ -27,11 +27,9 @@
           return !!(choice && choice.a);
         }
 
-        // Google Consent Mode v2 (advanced). Defaults are denied and are queued
-        // before js/config and before gtag.js is requested, so the first
-        // cookieless ping can carry gcs=G100. Accept All stores analytics and
-        // marketing, which updates both signals (gcs=G111). Essential Only
-        // leaves them denied. Analytics without marketing is gcs=G101.
+        // Queue Consent Mode v2 defaults locally. Do not request any Google
+        // tag until Analytics is explicitly allowed. Marketing permission
+        // controls advertising signals only when the analytics tag is loaded.
         function applyConsentUpdate() {
           var choice = readChoice();
           if (!choice) return;
@@ -126,22 +124,21 @@
           return { location: safeLocation.href, referrer: safeReferrer };
         }
 
-        // GA4 loads on every page. Consent default is already queued.
-        var page = safePage();
-        window.gtag('js', new Date());
-        window.gtag('config', GA_ID, {
-          send_page_view: false,
-          page_location: page.location,
-          page_referrer: page.referrer
-        });
-        var ga = document.createElement('script');
-        ga.async = true;
-        ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-        (document.head || document.documentElement).appendChild(ga);
-
         function loadOptional() {
           if (optionalLoaded || !hasAnalyticsConsent()) return;
           optionalLoaded = true;
+
+          var page = safePage();
+          window.gtag('js', new Date());
+          window.gtag('config', GA_ID, {
+            send_page_view: false,
+            page_location: page.location,
+            page_referrer: page.referrer
+          });
+          var ga = document.createElement('script');
+          ga.async = true;
+          ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+          (document.head || document.documentElement).appendChild(ga);
 
           window.evarist = window.evarist || function () {
             (window.evarist.q = window.evarist.q || []).push(arguments);

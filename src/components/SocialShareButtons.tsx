@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 import {
   Twitter,
   Facebook,
@@ -44,6 +44,8 @@ const SocialShareButtons = ({
   instance = "footer",
   variant = "full",
 }: SocialShareButtonsProps) => {
+  const pathId = useId();
+  const shareUrlId = path ? `share-url-${instance}-${pathId}` : `share-url-${instance}-${slug}`;
   const pagePath = path || `/blog/${slug || ''}`;
   const canonicalUrl = path ? `${SITE_ORIGIN}${canonicalPath(path)}` : buildCanonicalBlogUrl(slug || '');
   const shareText = buildGroupShareText(title, canonicalUrl, excerpt);
@@ -151,12 +153,12 @@ const SocialShareButtons = ({
 
       <div className="flex flex-col gap-2.5">
         <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-2.5">
-          <label htmlFor={`share-url-${instance}-${slug}`} className="sr-only">
+          <label htmlFor={shareUrlId} className="sr-only">
             Copy link
           </label>
           <input
             ref={inputRef}
-            id={`share-url-${instance}-${slug}`}
+            id={shareUrlId}
             type="text"
             readOnly
             aria-label="Article URL"

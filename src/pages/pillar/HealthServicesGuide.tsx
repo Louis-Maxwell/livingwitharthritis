@@ -137,7 +137,6 @@ const CONTENT = `
 <li><strong>Request a care plan</strong> — if you have a long-term condition, you're entitled to an annual review and personalised care plan</li>
 <li><strong>Know your rights</strong> — the public health service Constitution gives you the right to treatment within 18 weeks of referral</li>
 <li><strong>Consider Patient Advice and Liaison Service (PALS)</strong> — if you're unhappy with your care</li>
-<li><strong>Join a support group</strong> — many local health trusts partner with Arthritis UK (formerly Versus Arthritis) to run hospital-based support groups</li>
 </ul>
 
 <h2 id="sources-public-health">Sources &amp; Disclaimer</h2>
