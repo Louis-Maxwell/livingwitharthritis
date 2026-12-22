@@ -5530,6 +5530,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Which arthritis medicine is right for which condition?",
+        "a": "There is no single medication ladder for every type of arthritis. Medicines used to ease osteoarthritis pain are different from medicines used to control rheumatoid arthritis (RA). Pain relief does not replace disease-modifying treatment when that is needed. This is a general guide for adults in the UK, not a prescription or a complete list of treatments and side effects. Use the leaflet supplied with your medicine and your own clinician's plan. Do not start, change or stop prescribed treatment on the basis of this page. Tell your pharmacist or prescriber about all medicines, supplements, allergies, health conditions and any pregnancy plans."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -16348,6 +16354,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is arthritis classed as a disability?",
+        "a": "It can be. Under the Equality Act 2010 you are disabled if you have a physical or mental impairment that has a substantial and long-term negative effect on your ability to do normal daily activities. Substantial means more than minor or trivial. Long-term means 12 months or more. GOV.UK notes there are special rules for recurring or fluctuating conditions, and gives arthritis as an example. So it depends on how arthritis affects you, not on the type. The Equality Act does not apply in Northern Ireland, which has its own law."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -18622,6 +18634,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Practical next steps for Expert Brief: How Much Activity Is Safe With Knee Arthritis?",
+        "a": "If you came here about Expert Brief: How Much Activity Is Safe With Knee Arthritis?, pick one change you can keep for a fortnight rather than overhauling everything at once. Note what hurts, what helps, and what you have already tried, then take that list to your GP, rheumatology nurse or physiotherapist so the conversation stays concrete. In many areas you can ask community musculoskeletal services about self-referral to physiotherapy or lifestyle support without waiting for a hospital letter. Check your GP surgery website or the NHS App for the route that applies where you live."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -23585,6 +23603,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Will they always visit?",
+        "a": "Not always; it depends on need."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -24221,6 +24245,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "What about osteoarthritis?",
+        "a": "NICE NG226 places therapeutic exercise, information and support at the centre of osteoarthritis care, with weight management where appropriate. This guide does not present probiotics as an alternative to those measures. If painful joints make shopping, cooking or activity difficult, ask for help adapting those tasks. A manageable routine is more useful than a costly diet you cannot sustain."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -24681,6 +24711,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Will exercises hurt?",
+        "a": "Mild discomfort can occur; tell your therapist."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -24835,6 +24871,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Can I take ibuprofen?",
+        "a": "Ask your GP or pharmacist first."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -26595,6 +26637,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "What if it is an emergency?",
+        "a": "Ask a family member to bring items later."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -28119,6 +28167,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "How is it different from osteoarthritis?",
+        "a": "Osteoarthritis involves changes in joint tissues, including cartilage, and can also cause swelling. It is not simply inevitable wear from using a joint. Activity-related pain and no morning stiffness, or stiffness lasting no more than 30 minutes, can support an osteoarthritis diagnosis in the right setting. NICE NG226, recommendation 1.1.1, applies that clinical pattern to people aged 45 or over. Longer morning stiffness, persistent swelling, back pain that improves with movement, swollen fingers or toes, psoriasis, or eye inflammation may suggest an inflammatory condition. None proves a diagnosis alone, and not everyone has the same pattern. Symptoms can overlap. Exercise remains an important part of care for many conditions; pain with activity is not a reason to assume that all movement is damaging."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -28833,6 +28887,12 @@
       "direct_answer": "Joint replacement surgery is considered when severe, persistent pain affects daily activities and sleep, other treatments have failed, X-rays show significant joint damage, and quality of life is impacted. Hip and knee replacement are common operations in the UK. Many people report less pain and easier movement afterwards, but results vary.",
       "citations": null
     },
+    "faqs": [
+      {
+        "q": "When Is Joint Replacement the Right Choice?",
+        "a": "Joint replacement is not the first option. You and your doctor will usually consider it when you have severe persistent pain affecting your sleep and daily activities, other treatments have not provided enough relief, X-rays show significant joint damage, and your quality of life is being seriously affected. It is a decision you make with your orthopaedic surgeon, not one they make for you."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -28956,6 +29016,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "What Is Juvenile Idiopathic Arthritis?",
+        "a": "Juvenile idiopathic arthritis (JIA) is a group of autoimmune conditions that cause joint inflammation in children under 16. \"Idiopathic\" means the cause is unknown — though genetics and environmental triggers are thought to play a role. JIA is not the same as adult rheumatoid arthritis, though some forms share similarities. It's also not caused by injury, diet or anything the child or parent did."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -30498,6 +30564,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Can habits slow arthritis?",
+        "a": "They help symptoms and function."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -30686,6 +30758,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is it safe?",
+        "a": "In trained hands acupuncture is generally low risk. Common minor effects are small bruises, soreness or feeling light-headed. Talk to your GP or rheumatology team first if you: take blood thinners such as warfarin or a DOAC, or have a bleeding disorder take biologics, methotrexate or steroids, which can raise your infection risk have a pacemaker (some practitioners use electro-acupuncture) are pregnant have lymphoedema or a joint replacement near the treatment area Practitioners should use single-use needles. Choose someone registered with a professional body, or a physiotherapist registered with the HCPC."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -31118,6 +31196,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Should I stop cracking my knuckles?",
+        "a": "There is no good evidence that cracking your knuckles causes arthritis. If it is painless, it is harmless, though you may want to stop if it bothers others. If cracking any joint becomes painful, get it checked."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -31842,6 +31926,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "What about osteoarthritis?",
+        "a": "Osteoarthritis was once seen as simple \"wear and tear\". We now know it involves the joint working to repair itself, with some low-grade inflammation. Joints may swell at times, particularly during a flare. However, the inflammation is much milder and is not driven by the immune system in the same way, so osteoarthritis is not treated with immune-suppressing medicines."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -31933,6 +32023,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Should I have a genetic test?",
+        "a": "Genetic tests are not routinely used to predict arthritis risk. Some tests, such as HLA-B27, may help doctors with diagnosis when someone already has symptoms. Home genetic testing kits cannot tell you whether you will develop arthritis, and results can be confusing. Speak to your GP if you are worried."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -32636,6 +32732,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Who should have their bone health checked?",
+        "a": "NICE (CG146) recommends fracture risk assessment for: all women aged 65 and over and men aged 75 and over younger people with risk factors such as a previous fragility fracture, long-term steroid use, rheumatoid arthritis, low body weight, smoking or heavy drinking, a family history of hip fracture, or early menopause If you have arthritis and any of these, ask your GP about an assessment."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -32722,6 +32824,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is it safe?",
+        "a": "Pilates is generally safe for arthritis when the level is right. Things to watch: Knees: kneeling can be painful. Use a folded mat or cushion, or swap for standing or lying alternatives. Hips: after a hip replacement, avoid bending the hip past 90 degrees or crossing your legs unless your surgeon allows it. Hands and wrists: weight-bearing on the hands, as in plank, can strain sore wrists. Try forearms or a wall instead. Spine and osteoporosis: avoid deep forward bending and twisting moves such as \"roll-ups\" if you have osteoporosis or a spinal fracture. A clinical Pilates instructor can advise. Neck: if your neck is affected, for example in RA or ankylosing spondylitis, keep your head supported during exercises that lift the head. Some muscle tiredness the next day is normal. Sharp pain during an exercise, or pain that lasts more than a day, means you should ease off."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -33726,6 +33834,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "How common is it?",
+        "a": "Arthritis and related musculoskeletal conditions affect millions of people in the UK. It is one of the most common reasons for visiting a GP and for time off work. Osteoarthritis is the most common type, followed by rheumatoid arthritis."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -36725,6 +36839,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Can neck arthritis cause dizziness?",
+        "a": "Dizziness has many causes; get it checked."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -38238,6 +38358,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Can I buy off the shelf?",
+        "a": "Some people do; get advice first."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk",
@@ -40102,6 +40228,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Should you challenge or make a new claim?",
+        "a": "A challenge asks whether the decision you received was wrong. A new claim is a different process. If your needs have changed, or you are considering both routes, get individual welfare-rights advice promptly. Do not assume a fresh application replaces a challenge, protects its deadline or preserves the same potential payment period."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -40159,6 +40291,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Can You Get PIP for Fibromyalgia?",
+        "a": "Yes. Fibromyalgia qualifies for PIP if it substantially affects your ability to carry out daily living and/or mobility activities. The DWP does not award PIP based on diagnosis — it is based entirely on functional impact. This means describing how fibromyalgia affects you on your worst days (which are representative days, not exceptional ones) is essential."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -40839,6 +40977,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is weakness permanent?",
+        "a": "It may improve with exercise and lower doses."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -41075,6 +41219,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is pain normal?",
+        "a": "Some pain is expected; report severe or worsening pain."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -41305,6 +41455,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Will exercise make my joint worse?",
+        "a": "Gentle exercise is usually safe; ask your team."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -45950,6 +46106,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is there accessible travel help?",
+        "a": "Rail and airports offer assistance."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -48191,6 +48353,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "What Is Spinal Arthritis?",
+        "a": "The spine is made up of 33 vertebrae connected by facet joints at the back and intervertebral discs at the front. Spinal arthritis most commonly involves osteoarthritis of the facet joints (facet joint arthropathy) and degeneration of the intervertebral discs (degenerative disc disease). These changes occur naturally with age but can be accelerated by injury, genetics, obesity and occupational factors."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -51387,6 +51555,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Is surgery an option?",
+        "a": "Sometimes, for severe symptoms."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
@@ -53178,6 +53352,12 @@
         }
       ]
     },
+    "faqs": [
+      {
+        "q": "Which vaccines should I ask about?",
+        "a": "Clinical suitability and eligibility for an NHS-funded programme are different questions. The summary below uses NHS England information checked on 25 November 2026. Offers, booking routes and timing can differ across the UK and can change. Check NHS vaccination information for England, NHS inform for Scotland, Public Health Wales or nidirect for Northern Ireland, or ask your GP or vaccination service."
+      }
+    ],
     "relatedLinks": [
       {
         "path": "/blog/archive",
