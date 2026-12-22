@@ -3779,7 +3779,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Glasgow
-A: Arthritis support groups Glasgow: search arthritis-uk.org by postcode or call 0800 5200 520, ask GP for NHS GGC community link worker referral, contact Glasgow Disability Alliance (gdalliance.org.uk) for broader disability support services.
+A: Arthritis support groups Glasgow: ask GP for NHS GGC community link worker referral, or contact Glasgow Disability Alliance (gdalliance.org.uk) for broader disability support services.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Free Arthritis Support Groups Near Me Manchester
@@ -3789,7 +3789,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Free Arthritis Support Groups Near Me Manchester
-A: Free arthritis support groups Manchester: search arthritis-uk.org by postcode or call 0800 5200 520, ask GP for community link worker referral, check Manchester Leisure for health referral gym access. Most Arthritis UK (formerly Versus Arthritis) groups are free.
+A: Free arthritis support groups Manchester: ask GP for community link worker referral, or check Manchester Leisure for health referral gym access. Most NHS and charity groups are free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Arthritis Support Groups Near Me Scotland
@@ -3799,7 +3799,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Scotland
-A: Arthritis support groups in Scotland: search arthritis-uk.org/get-help/local-support by postcode, call Arthritis UK (formerly Versus Arthritis; 0800 5200 520), ask your GP about NHS community link workers, or contact NRAS Scotland (0800 298 7650). Most groups are free and no referral is needed.
+A: Arthritis support groups in Scotland: ask your GP about NHS community link workers, or contact NRAS Scotland (0800 298 7650). Most groups are free and no referral is needed.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Arthritis Support Groups Near Me Wales
@@ -3809,7 +3809,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Arthritis Support Groups Near Me Wales
-A: Arthritis support groups Wales: search arthritis-uk.org by postcode, call 0800 5200 520, ask GP for NHS community connector referral. Welsh-language materials available from Arthritis UK (formerly Versus Arthritis) on request. NRAS Wales: 0800 298 7650.
+A: Arthritis support groups Wales: ask GP for NHS community connector referral. Welsh-language support signposted by NHS 111 Wales (call 111). NRAS Wales: 0800 298 7650.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Living With Arthritis in the UK: A Guide for Refugees, Asylum Seekers and Diverse Communities
@@ -6323,7 +6323,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Free Arthritis Exercise Classes Near Me England
-A: Free arthritis exercise classes in England: ask your GP about social prescribing, contact Arthritis UK (formerly Versus Arthritis; 0800 5200 520) for local groups, try Arthritis Action self-management groups, check your local leisure centre for concessionary memberships, or use NHS Fitness Studio online for free.
+A: Free arthritis exercise classes in England: ask your GP about social prescribing, try Arthritis Action self-management groups, check your local leisure centre for concessionary memberships, or use NHS Fitness Studio online for free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
 ## Free arthritis and frailty support in Northern Ireland

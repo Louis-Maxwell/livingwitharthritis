@@ -354,7 +354,7 @@ const CityArthritisPage = () => {
             ]}
           />
 
-          <SocialShareButtons title={`Arthritis Support in ${cityData.name}`} slug={`arthritis-support/${cityData.slug}`} />
+          <SocialShareButtons title={`Arthritis Support in ${cityData.name}`} path={`/arthritis-support/${cityData.slug}`} />
         </div>
       </main>
 
