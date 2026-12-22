@@ -194,7 +194,7 @@ export default function SiteSearch() {
     return (
       <button
         onClick={() => setOpen(true)}
-        className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-border/50 bg-muted/30 text-muted-foreground hover:bg-muted/60 transition-colors text-xs"
+        className="flex min-h-11 min-w-11 items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-border/50 bg-muted/30 text-muted-foreground hover:bg-muted/60 transition-colors text-xs"
         title="Search the site (Ctrl+K)"
       >
         <Search className="w-3.5 h-3.5" aria-hidden="true" />
@@ -217,10 +217,18 @@ export default function SiteSearch() {
           placeholder="Search exercises, joints, articles..."
           className="border-0 bg-transparent p-0 h-auto text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
         />
-        <button onClick={() => { setOpen(false); setQuery(""); }} className="shrink-0" aria-label="Close search">
+        <button onClick={() => { setOpen(false); setQuery(""); }} className="grid min-h-11 min-w-11 shrink-0 place-items-center" aria-label="Close search">
           <X aria-hidden="true" className="w-4 h-4 text-muted-foreground hover:text-foreground" />
         </button>
       </div>
+
+      <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+        {debounced.length >= MIN_QUERY
+          ? results.length > 0
+            ? `${results.length} search ${results.length === 1 ? "result" : "results"} for ${debounced}`
+            : `No search results for ${debounced}`
+          : ""}
+      </p>
 
       {results.length > 0 && (
         <div className="absolute top-full left-0 right-0 mt-1.5 bg-background border border-border/60 rounded-xl shadow-xl z-50 overflow-hidden max-h-[360px] overflow-y-auto">
@@ -243,10 +251,10 @@ export default function SiteSearch() {
           })}
           <Link
             to={`/search?q=${encodeURIComponent(debounced || query)}`}
-            className="block px-4 py-2.5 text-center text-xs font-medium text-primary hover:bg-muted/40"
+            className="flex min-h-11 items-center justify-center px-4 py-2.5 text-center text-xs font-medium text-primary hover:bg-muted/40"
             onClick={() => setOpen(false)}
           >
-            View all results on Search
+            View all results for &ldquo;{debounced || query}&rdquo; on Search
           </Link>
         </div>
       )}
@@ -257,7 +265,7 @@ export default function SiteSearch() {
           <p className="text-xs text-muted-foreground mt-1">Try a joint (knee, hip) or a gentler word like exercise, diet or PIP. We are still growing this library with you.</p>
           <Link
             to={`/search?q=${encodeURIComponent(debounced)}`}
-            className="inline-block mt-2 text-xs font-medium text-primary underline underline-offset-2"
+            className="mt-2 inline-flex min-h-11 items-center px-2 text-xs font-medium text-primary underline underline-offset-2"
             onClick={() => setOpen(false)}
           >
             Open full search

@@ -49,6 +49,7 @@ export default function PetArticle() {
               alt={article.images[0].alt}
               width={article.images[0].width}
               height={article.images[0].height}
+              loading="eager"
               fetchPriority="high"
               decoding="async"
               className="w-full h-auto rounded-xl object-contain max-h-96 bg-gray-50"

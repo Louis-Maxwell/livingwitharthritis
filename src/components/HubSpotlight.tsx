@@ -34,7 +34,7 @@ const HubSpotlight = () => {
                   className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-5 text-card-foreground shadow-sm transition-shadow hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-6"
                 >
                   {link.image ? (
-                    <img src={link.image} alt="" loading="lazy" decoding="async" className="mb-5 aspect-video w-full rounded-xl object-cover" />
+                    <img src={link.image} alt="" width={1200} height={675} loading="lazy" decoding="async" fetchPriority="low" className="mb-5 aspect-video w-full rounded-xl object-cover" />
                   ) : (
                   <div aria-hidden="true" className="relative mb-5 flex h-24 items-center overflow-hidden rounded-xl bg-primary/5 px-5 dark:bg-primary/10">
                     <span className="absolute -right-3 -top-8 h-36 w-36 rounded-full border border-primary/10" />
@@ -46,7 +46,7 @@ const HubSpotlight = () => {
                   )}
                   <span className="mb-5 block text-base font-semibold leading-relaxed text-foreground sm:text-lg">{link.title}</span>
                   <span className="mt-auto flex items-center gap-2 text-sm font-medium text-muted-foreground">
-                    Read guide <ArrowRight aria-hidden="true" className="h-4 w-4 text-primary" />
+                    Read guide<span className="sr-only">: {link.title}</span> <ArrowRight aria-hidden="true" className="h-4 w-4 text-primary" />
                   </span>
                 </Link>
               </li>
@@ -63,7 +63,7 @@ const HubSpotlight = () => {
       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 text-sm">
         {spot.links.map((link) => (
           <li key={link.href}>
-            <Link to={link.href} className="text-primary hover:underline">{link.title}</Link>
+            <Link to={link.href} className="flex min-h-11 items-center text-primary hover:underline">{link.title}</Link>
           </li>
         ))}
       </ul>
