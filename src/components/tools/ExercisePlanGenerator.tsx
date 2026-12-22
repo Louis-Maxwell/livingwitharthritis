@@ -145,6 +145,7 @@ export default function ExercisePlanGenerator() {
             <button
               key={joint}
               onClick={() => toggleJoint(joint)}
+              aria-pressed={selectedJoints.includes(joint)}
               className={`px-4 py-4 rounded-xl border-2 transition-all cursor-pointer text-center ${
                 selectedJoints.includes(joint)
                   ? "border-primary bg-primary/5 text-foreground"
@@ -174,6 +175,7 @@ export default function ExercisePlanGenerator() {
             <button
               key={level.id}
               onClick={() => setFitness(level.id)}
+              aria-pressed={fitness === level.id}
               className={`w-full text-left px-5 py-4 rounded-xl border-2 transition-all cursor-pointer ${
                 fitness === level.id
                   ? "border-primary bg-primary/5"
@@ -202,6 +204,7 @@ export default function ExercisePlanGenerator() {
             <button
               key={g.id}
               onClick={() => setGoal(g.id)}
+              aria-pressed={goal === g.id}
               className={`w-full text-left px-5 py-4 rounded-xl border-2 transition-all cursor-pointer ${
                 goal === g.id
                   ? "border-primary bg-primary/5"
@@ -224,6 +227,7 @@ export default function ExercisePlanGenerator() {
   // Plan view
   return (
     <div className="space-y-6">
+      <p className="sr-only" role="status" aria-live="polite">Your 7-day exercise plan is ready.</p>
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
           <h3 className="text-lg font-bold text-foreground">Your 7-Day Exercise Plan</h3>

@@ -347,14 +347,14 @@ const Sitemap = () => {
                     {isPresent ? (
                       <a
                         href={`#letter-${letter}`}
-                        className="inline-flex items-center justify-center w-9 h-9 text-sm font-semibold rounded border border-border text-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
+                        className="inline-flex items-center justify-center w-11 h-11 text-sm font-semibold rounded border border-border text-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
                       >
                         {letter}
                       </a>
                     ) : (
                       <span
                         aria-disabled="true"
-                        className="inline-flex items-center justify-center w-9 h-9 text-sm font-semibold rounded border border-border/40 text-muted-foreground/40 cursor-not-allowed"
+                        className="inline-flex items-center justify-center w-11 h-11 text-sm font-semibold rounded border border-border/40 text-muted-foreground/40 cursor-not-allowed"
                       >
                         {letter}
                       </span>

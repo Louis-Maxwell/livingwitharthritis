@@ -28,6 +28,18 @@ describe("SiteSearch", () => {
     expect(result).toBeInTheDocument();
   });
 
+  it("announces result counts via a polite live region and keeps 44px targets", async () => {
+    const input = openSearch();
+    expect(screen.getByRole("button", { name: /close search/i }).className).toContain("min-h-11");
+    fireEvent.change(input, { target: { value: "swimming" } });
+    const status = await waitFor(() => {
+      const el = document.querySelector('[role="status"][aria-live="polite"]');
+      expect(el?.textContent).toMatch(/search results? for swimming/);
+      return el;
+    });
+    expect(status).toHaveAttribute("aria-atomic", "true");
+  });
+
   it("builds every joint exercise href from generated page data", () => {
     for (const page of exerciseJointPages) {
       expect(page.slug).toMatch(/^[a-z-]+-for-[a-z-]+-arthritis$/);

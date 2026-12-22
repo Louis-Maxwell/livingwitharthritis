@@ -489,6 +489,7 @@ const BlogPost = () => {
                 width={1440}
                 height={520}
                 alt=""
+                loading="lazy"
                 decoding="async"
                 {...({ fetchpriority: "low" } as Record<string, string>)}
                 className="mb-3 block h-auto w-40 max-w-full sm:w-52"

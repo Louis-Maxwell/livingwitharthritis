@@ -177,8 +177,12 @@ export default function AuthorProfile({ variant }: AuthorProfileProps) {
               <img
                 src={record.image}
                 alt={`Portrait of ${record.name}`}
+                width={800}
+                height={1000}
                 className="w-full h-full object-cover"
                 loading="lazy"
+                decoding="async"
+                fetchPriority="low"
               />
             </div>
           )}

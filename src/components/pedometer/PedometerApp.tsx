@@ -661,7 +661,7 @@ function SettingsPanel({ goal, setGoal, unit, setUnit, onClose, returnFocusRef }
             ref={closeBtnRef}
             onClick={onClose}
             aria-label="Close settings"
-            className={cn('bg-muted hover:bg-muted/80 text-foreground w-9 h-9 rounded-full text-base font-medium flex items-center justify-center', focusRing)}
+            className={cn('bg-muted hover:bg-muted/80 text-foreground w-11 h-11 rounded-full text-base font-medium flex items-center justify-center', focusRing)}
           >
             ✕
           </button>
@@ -1270,7 +1270,7 @@ export default function PedometerApp() {
           aria-haspopup="dialog"
           aria-expanded={showSettings}
           className={cn(
-            'bg-muted hover:bg-muted/70 border border-border text-foreground w-10 h-10 rounded-xl text-lg flex items-center justify-center transition-colors',
+            'bg-muted hover:bg-muted/70 border border-border text-foreground w-11 h-11 rounded-xl text-lg flex items-center justify-center transition-colors',
             focusRing,
           )}
         >

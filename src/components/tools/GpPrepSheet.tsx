@@ -181,6 +181,7 @@ export default function GpPrepSheet() {
 
       {built && (
         <div className="mt-6 rounded-lg border border-border bg-white p-5">
+          <p className="sr-only" role="status" aria-live="polite">Your GP appointment sheet is ready to print.</p>
           <div className="mb-3 flex items-center justify-between gap-3 no-print">
             <h3 className="text-lg font-bold text-foreground">Your GP appointment sheet</h3>
             <Button type="button" variant="outline" className="min-h-12" onClick={handlePrint}>

@@ -94,6 +94,8 @@ function MagazineCover({ issue, featured = false }: { issue: MagazineIssue; feat
         width={featured ? 480 : 320}
         height={featured ? 640 : 427}
         loading={featured ? "eager" : "lazy"}
+        decoding="async"
+        fetchPriority={featured ? "high" : "low"}
       />
     );
   }
