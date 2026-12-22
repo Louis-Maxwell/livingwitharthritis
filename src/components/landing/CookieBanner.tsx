@@ -52,7 +52,7 @@ const CookieBanner = memo(({ onAnalyticsChange }: CookieBannerProps) => {
             <div>
               <h2 className="font-bold text-foreground text-base">We value your privacy</h2>
               <p className="text-sm text-muted-foreground mt-1">
-                Essential cookies keep this site working. Before you choose, Google Analytics sends a cookieless measurement of the page. Analytics cookies are optional and help us improve.{" "}
+                Essential cookies keep this site working. Google Analytics and our optional analytics tools start only if you allow Analytics.{" "}
                 <Link to="/privacy" className="text-primary underline underline-offset-2">
                   Privacy Policy
                 </Link>

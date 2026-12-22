@@ -209,7 +209,7 @@ const ExerciseJointPage = () => {
             </div>
           </section>
 
-          <SocialShareButtons title={page.title} slug={`exercises/${page.slug}`} />
+          <SocialShareButtons title={page.title} path={`/exercises/${page.slug}`} />
 
           {/* Disclaimer */}
           <div className="mt-8 text-xs text-muted-foreground bg-muted/40 rounded-xl p-4">
