@@ -341,6 +341,19 @@ const AboutUs = () => {
                 </dd>
               </div>
             </dl>
+            <div className="mt-5 border-t border-border/40 pt-4">
+              <h3 className="text-base font-bold text-foreground mb-2">Areas we cover</h3>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 list-disc pl-5 text-sm text-foreground/90">
+                <li>Health &amp; Wellness</li>
+                <li>Arthritis Support &amp; Education</li>
+                <li>Patient Support Organisation</li>
+                <li>Health Education</li>
+                <li>Disability Support</li>
+                <li>Musculoskeletal Health</li>
+                <li>Frailty health</li>
+                <li>Osteoporosis health</li>
+              </ul>
+            </div>
           </div>
         </section>
 
