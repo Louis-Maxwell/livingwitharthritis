@@ -126,6 +126,12 @@ question: "What is gout?",
     ],
   }),
   "/conditions/fibromyalgia": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'.",
+      "It's a disorder of pain processing rather than joint damage.",
+      "NICE recommends graded exercise, CBT and paced activity as first-line management.",
+    ],
     question: "What is fibromyalgia?",
     answer:
       "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. Diagnosis is clinical, based on widespread pain lasting over three months. NICE recommends graded exercise, CBT and paced activity as first-line management.",
@@ -139,6 +145,12 @@ question: "What is gout?",
     ],
   }),
   "/conditions/lupus": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs.",
+      "Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity.",
+      "UV light can trigger lupus flares — both skin rashes and internal symptoms.",
+    ],
     question: "What is lupus?",
     answer:
       "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment, and there is no cure, but modern treatments control symptoms and reduce flares.",
@@ -186,6 +198,12 @@ question: "What is knee arthritis?",
     ],
   }),
   "/conditions/hand-arthritis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered.",
+      "A thumb-base splint is not routine.",
+      "Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.",
+    ],
     question: "What is hand arthritis?",
     answer:
       "Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered. A thumb-base splint is not routine; NICE limits splints to joints that are unstable or abnormally loaded, where exercise is ineffective or unsuitable without one and a splint is likely to improve movement and function. Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.",
@@ -199,6 +217,12 @@ question: "What is knee arthritis?",
     ],
   }),
   "/conditions/shoulder-arthritis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Shoulder arthritis is cartilage loss in the glenohumeral or acromioclavicular joints, causing deep aching pain, reduced reach and night pain when lying on the affected side.",
+      "It is not the same as a frozen shoulder, which usually resolves within 1-3 years.",
+      "Physio, corticosteroid injections and, if severe, shoulder replacement are options.",
+    ],
     question: "What is shoulder arthritis?",
     answer:
       "Shoulder arthritis is cartilage loss in the glenohumeral or acromioclavicular joints, causing deep aching pain, reduced reach and night pain when lying on the affected side. It is not the same as a frozen shoulder, which usually resolves within 1-3 years. Physio, corticosteroid injections and, if severe, shoulder replacement are options.",
@@ -212,6 +236,12 @@ question: "What is knee arthritis?",
     ],
   }),
   "/conditions/elbow-arthritis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement.",
+      "Osteoarthritis and rheumatoid arthritis are the main causes, though tennis elbow and golfer's elbow are more common causes of elbow pain.",
+      "See your GP if elbow pain lasts more than six weeks, wakes you at night, locks or catches.",
+    ],
     question: "What is elbow arthritis?",
     answer:
       "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes, though tennis elbow and golfer's elbow are more common causes of elbow pain. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
@@ -225,6 +255,12 @@ question: "What is knee arthritis?",
     ],
   }),
   "/conditions/foot-and-ankle-arthritis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Foot and ankle arthritis can cause pain, stiffness and difficulty walking or finding comfortable shoes.",
+      "Supportive footwear and suitable exercise may help symptoms.",
+      "Seek urgent care for a hot, red, swollen joint with fever.",
+    ],
     question: "What is foot and ankle arthritis?",
     answer:
       "Foot and ankle arthritis can cause pain, stiffness and difficulty walking or finding comfortable shoes. Osteoarthritis and inflammatory arthritis can affect these joints in different ways. Supportive footwear and suitable exercise may help symptoms; ask your GP, physiotherapist or podiatrist which options fit your condition.",
@@ -246,6 +282,12 @@ question: "What is knee arthritis?",
     ],
   }),
   "/conditions/reactive-arthritis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary.",
+      "Symptoms include joint pain, eye inflammation and urinary symptoms.",
+      "Reactive arthritis itself cannot be passed from person to person.",
+    ],
     question: "What is reactive arthritis?",
     answer:
       "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months once the triggering infection clears and inflammation is treated, though around 1 in 5 develop longer-lasting joint problems.",
@@ -353,21 +395,45 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
       "Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.",
   }),
   "/guides/fall-prevention-older-adults": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Strength and balance training (tai chi, Otago programme) cuts falls by around 30%.",
+      "Also: home hazard checks, medication review, regular eye tests every 2 years.",
+      "Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
+    ],
     question: "How can older adults prevent falls?",
     answer:
-      "Strength and balance training (tai chi, Otago programme) cuts falls by around 30%. Also: home hazard checks, medication review, eye tests every 2 years and vitamin D 10 mcg/day. Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
+      "Strength and balance training (tai chi, Otago programme) cuts falls by around 30%. Also: home hazard checks, medication review, regular eye tests every 2 years and vitamin D 10 mcg/day. Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
   }),
   "/guides/sarcopenia-muscle-loss": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms.",
+      "Struggling to open jars or carry shopping is often an early sign.",
+      "Resistance training (2-3 sessions per week) reverses much of it, even in your 80s.",
+    ],
     question: "What is sarcopenia?",
     answer:
-      "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms. Struggling to open jars or carry shopping is an early sign. Resistance training (2-3 sessions per week) plus 1.0-1.2 g protein/kg body weight/day reverses much of it, even in your 80s.",
+      "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms. Struggling to open jars or carry shopping is often an early sign. Resistance training (2-3 sessions per week) plus 1.0-1.2 g protein/kg body weight/day reverses much of it, even in your 80s.",
   }),
   "/guides/bone-density-osteoporosis": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints.",
+      "Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women.",
+      "If your FRAX score is high, your GP may prescribe bisphosphonates.",
+    ],
     question: "How do I improve bone density?",
     answer:
       "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women. If your FRAX score is high, your GP may prescribe bisphosphonates.",
   }),
   "/guides/disability-support": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Under the Equality Act 2010 (England, Scotland and Wales), arthritis counts as a disability if it has a substantial, long-term negative effect on daily activities.",
+      "Employers, shops, services, schools and landlords must not discriminate against you, and many must make reasonable adjustments.",
+      "Northern Ireland has protection under the Disability Discrimination Act 1995.",
+    ],
     question: "What are my disability rights in the UK if I have arthritis?",
     answer:
       "Under the Equality Act 2010 (England, Scotland and Wales), arthritis counts as a disability if it has a substantial, long-term negative effect on daily activities. Employers, shops, services, schools and landlords must not discriminate against you, and many must make reasonable adjustments. Northern Ireland has protection under the Disability Discrimination Act 1995.",
@@ -378,11 +444,23 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
       "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Improvement varies and reversal cannot be promised. Care should be tailored to the person. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
   }),
   "/guides/preventative-msk-health": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep.",
+      "Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.",
+      "Early intervention, within weeks rather than years, significantly reduces joint damage.",
+    ],
     question: "How do I keep my muscles and joints healthy?",
     answer:
       "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk. Early intervention, within weeks rather than years, significantly reduces joint damage.",
   }),
   "/guides/musculoskeletal-health": withDefaults({
+    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    takeaways: [
+      "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments.",
+      "MSK conditions affect 20 million people in the UK.",
+      "Movement, strength, sleep and weight management are the four proven levers to protect it.",
+    ],
     question: "What is musculoskeletal health?",
     answer:
       "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. They are the single biggest cause of years lived with disability in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",

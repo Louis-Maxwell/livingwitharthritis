@@ -442,7 +442,7 @@ const BlogPost = () => {
             { "@type": "ListItem", "position": topicKey ? 4 : 3, "name": article.title, "item": pageUrl }
           ]
         })}</script>
-        {faqs.length >= 2 && (
+        {faqs.length >= 1 && (
           <script type="application/ld+json">{JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",

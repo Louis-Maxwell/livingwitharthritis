@@ -39,7 +39,7 @@ describe("answer-first guides for unbranded questions (29 Nov 2026)", () => {
   it("states the recorded clinical review consistently (29 Nov 2026)", () => {
     const records = JSON.parse(read("src/data/reviewRecords.json")) as { pages: Record<string, string> };
     const shell = read("src/pages/guides/AnswerGuideShell.tsx");
-    expect(shell).toContain("Clinically reviewed by Louis Maxwell, Operations Director (HCPC PH128483), on");
+    expect(shell).toContain("Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), on");
     expect(shell).toContain("<PublisherLine />");
     for (const page of ANSWER_GUIDES) {
       expect(records.pages[page.path], page.path).toBe("2026-11-29");
