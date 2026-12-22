@@ -79,8 +79,11 @@ const Gallery = () => {
                   <img
                     src={img.localPath}
                     alt={img.title}
+                    width={1200}
+                    height={900}
                     loading="lazy"
                     decoding="async"
+                    fetchPriority="low"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

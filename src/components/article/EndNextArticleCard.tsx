@@ -39,8 +39,11 @@ const EndNextArticleCard = memo(({ currentSlug }: EndNextArticleCardProps) => {
             src={cover.src}
             alt=""
             aria-hidden="true"
+            width={1200}
+            height={675}
             loading="lazy"
             decoding="async"
+            fetchPriority="low"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           />
         </div>

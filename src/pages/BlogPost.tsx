@@ -442,7 +442,7 @@ const BlogPost = () => {
             { "@type": "ListItem", "position": topicKey ? 4 : 3, "name": article.title, "item": pageUrl }
           ]
         })}</script>
-        {faqs.length >= 2 && (
+        {faqs.length >= 1 && (
           <script type="application/ld+json">{JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -489,6 +489,7 @@ const BlogPost = () => {
                 width={1440}
                 height={520}
                 alt=""
+                loading="lazy"
                 decoding="async"
                 {...({ fetchpriority: "low" } as Record<string, string>)}
                 className="mb-3 block h-auto w-40 max-w-full sm:w-52"

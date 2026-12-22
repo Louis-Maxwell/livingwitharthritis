@@ -94,6 +94,8 @@ export default function CardiacFriendlyExerciseBooklet() {
             width={297}
             height={420}
             loading="eager"
+            decoding="async"
+            fetchPriority="high"
             className="w-full max-w-[220px] rounded-lg border border-border"
           />
           <div>

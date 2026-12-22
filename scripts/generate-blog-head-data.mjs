@@ -254,7 +254,9 @@ export function buildEntry(row, extractFaqs, coverMap) {
         ? { ...f, a: f.a.slice(direct.length).trim() }
         : f))
       .filter((f) => f.a.length > 30);
-    if (faqs.length >= 2) entry.faqs = faqs;
+    // One pair is enough: the runtime renders a lone FAQ visibly too, so
+    // the static FAQPage must carry it for visible/schema parity.
+    if (faqs.length >= 1) entry.faqs = faqs;
   }
   return entry;
 }

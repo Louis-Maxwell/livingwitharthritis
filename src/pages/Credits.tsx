@@ -92,8 +92,11 @@ const Credits = () => {
                       src={img.localPath}
                       alt=""
                       aria-hidden="true"
+                      width={64}
+                      height={64}
                       loading="lazy"
                       decoding="async"
+                      fetchPriority="low"
                       className="w-16 h-16 object-cover rounded-md flex-shrink-0 bg-muted"
                     />
                     <div className="flex-1 min-w-0 text-sm">

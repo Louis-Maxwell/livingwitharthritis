@@ -14,11 +14,13 @@ interface Props {
 /**
  * Visible FAQ block at the bottom of blog posts.
  * Uses native <details> for accessible expand/collapse without JS weight.
- * Same Q&A pairs feed FAQPage JSON-LD in BlogPost.
+ * Same Q&A pairs feed FAQPage JSON-LD in BlogPost. A single pair still
+ * renders: BlogPost strips question headings from the body, so hiding a
+ * lone FAQ here would remove that content from the page entirely.
  */
 const ArticleFaqSection = ({ faqs }: Props) => {
   const userToggles = useRef(new WeakSet<HTMLDetailsElement>());
-  if (faqs.length < 2) return null;
+  if (faqs.length < 1) return null;
 
   return (
     <section
