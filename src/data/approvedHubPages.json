@@ -2,6 +2,10 @@
   "/exercises": {
     "title": "Arthritis exercises by joint",
     "description": "Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.",
+    "quickAnswer": {
+      "question": "What are good free physiotherapy exercises for arthritis at home?",
+      "answer": "NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop."
+    },
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -339,8 +343,12 @@
   },
   "/guides/arthritis-pain-relief": {
     "title": "Arthritis pain relief",
-    "seoTitle": "Arthritis Pain Relief: What Helps & When to Get Help",
-    "description": "Arthritis pain relief that helps today: movement, heat and cold, medicines, a flare plan, better sleep and clear signs you need medical help.",
+    "seoTitle": "Arthritis Pain Relief: Safe Steps That Help at Home",
+    "description": "Arthritis pain relief at home: gentle movement, heat and cold, medicines used as directed, a flare plan and clear signs to seek medical help.",
+    "quickAnswer": {
+      "question": "How do I relieve arthritis pain?",
+      "answer": "Use heat for stiff joints or a wrapped cold pack for hot, swollen ones, and keep moving gently. For knee osteoarthritis NICE advises an NSAID gel first, with tablets at the lowest dose for the shortest time; paracetamol and weak opioids should not be offered routinely. Inflammatory arthritis needs specialist treatment."
+    },
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.",
     "sections": [
       {
@@ -391,6 +399,16 @@
           {
             "name": "Kingston and Richmond NHS: managing an RA flare",
             "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management"
+          }
+        ],
+        "links": [
+          {
+            "label": "Shoulder pain relief: safe self-care and GP advice",
+            "href": "/guides/shoulder-pain-relief"
+          },
+          {
+            "label": "Hip pain treatment: exercises, relief and GP advice",
+            "href": "/conditions/hip-arthritis"
           }
         ]
       },
@@ -1665,6 +1683,10 @@
   "/symptoms": {
     "title": "Arthritis symptoms: signs and help",
     "description": "Arthritis symptoms explained: common signs, how they differ by type, morning stiffness, fatigue, flares and when to get medical help.",
+    "quickAnswer": {
+      "question": "What are the symptoms of arthritis?",
+      "answer": "Arthritis symptoms are pain, swelling and stiffness in one or more joints, and difficulty moving the affected joint. Patterns differ by type: osteoarthritis stiffness is usually short, while prolonged morning stiffness can signal inflammatory arthritis. Fatigue, poor sleep and low mood are common too. See a GP if joint pain lasts more than a few days without a clear reason."
+    },
     "note": "General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.",
     "sections": [
       {

@@ -10,7 +10,7 @@
  * violates the limits so authors see the issue in the console.
  */
 
-import { cleanBrand, shortenTitle, truncateOnWord, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX } from './technicalSeo.mjs';
+import { cleanBrand, shortenTitle, fitSeoDescription, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX, OWNER_APPROVED_EXACT_TITLE } from './technicalSeo.mjs';
 const SITE_SUFFIX = " | Living With Arthritis";
 const SHORT_SITE_SUFFIX = " | LWA"; // legacy; no longer appended
 const MAX_TITLE = SEO_TITLE_MAX;
@@ -33,7 +33,16 @@ export function enforceTitle(
   opts: EnforceTitleOptions = {},
 ): string {
   const { includeSiteName = true, route } = opts;
-  const title = cleanBrand(rawTitle).trim();
+  const title = cleanBrand(rawTitle).trim().replace(/\s+/g, " ");
+
+  // Owner-approved exact title (Louis, 21 Dec 2026): 74 chars, kept verbatim
+  // rather than shortened, so rendered and static titles match exactly.
+  // Matched on the title alone, not the route: SeoDefaults re-enforces
+  // document.title with includeSiteName:false and no route, and must not
+  // strip the suffix the static head shipped. Mirrors fitSeoTitle.
+  if (title === OWNER_APPROVED_EXACT_TITLE) {
+    return title;
+  }
 
   if (!includeSiteName) {
     if (title.length <= MAX_TITLE) return title;
@@ -61,7 +70,7 @@ export function enforceDescription(
   const desc = cleanBrand(rawDesc).trim().replace(/\s+/g, " ");
   if (desc.length > MAX_DESC) {
     if (isDev) warnLength("description", desc.length, MAX_DESC, route, desc);
-    return truncateOnWord(desc, MAX_DESC);
+    return fitSeoDescription(desc);
   }
   if (isDev && desc.length > 0 && desc.length < MIN_DESC) {
     warnLength("description", desc.length, MIN_DESC, route, desc);
@@ -76,7 +85,7 @@ export function assertMetaLengths(
   description: string,
 ): void {
   if (!isDev) return;
-  if (title.length > MAX_TITLE) {
+  if (title.length > MAX_TITLE && title.trim() !== OWNER_APPROVED_EXACT_TITLE) {
     warnLength("title", title.length, MAX_TITLE, route, title);
   }
   if (description.length > MAX_DESC) {

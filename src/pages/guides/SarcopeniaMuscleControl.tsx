@@ -24,9 +24,9 @@ export default function SarcopeniaMuscleControl() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Sarcopenia & Arthritis: How to Prevent Muscle Loss',
       description: 'Evidence-based guide to sarcopenia for adults with arthritis. Protein, strength training, supplements and home tests.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
+      datePublished: '2026-06-21',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/sarcopenia-muscle-loss',
     };
     const faq = {

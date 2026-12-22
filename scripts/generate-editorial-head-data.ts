@@ -42,8 +42,10 @@ for (const article of faqArticles) {
 }
 for (const [slug, term] of Object.entries(GLOSSARY_CONTENT)) {
   entries[`/glossary/${slug}`] = {
-    title: fitSeoTitle(`${term.label}: meaning and arthritis care | Living With Arthritis`, { brand: false }),
-    description: fitSeoDescription(term.short), question: term.label, answer: term.short,
+    title: (() => { const t = fitSeoTitle(`${term.label}: meaning and arthritis care | Living With Arthritis`, { brand: false }); return t.length < 30 ? fitSeoTitle(`${term.label} | Living With Arthritis`, { brand: false }) : t; })(),
+    // Short definitions alone shipped 64-78 char metas (8 glossary pages
+    // under 80 on 20 Dec 2026); add a plain-English framing sentence.
+    description: fitSeoDescription(term.short.length >= 120 ? term.short : `${term.short} Plain-English glossary from Living With Arthritis.`), question: term.label, answer: term.short,
     breadcrumb: term.label, bodyHtml: `<p>${esc(term.body)}</p>` + (term.context ? `<h2>Where you may see this term</h2><p>${esc(term.context)}</p>` : ''),
     definedTerm: { name: term.label, description: term.body },
     ...(term.editorialUpdatedAt ? { updatedAt: term.editorialUpdatedAt } : {}),

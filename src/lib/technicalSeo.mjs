@@ -10,6 +10,16 @@ export const SEO_TITLE_MAX = 60;
 export const SEO_DESCRIPTION_MAX = 155;
 export const BRAND_SUFFIX = ' | Living With Arthritis';
 
+/**
+ * Owner-approved exact title (Louis, 21 Dec 2026) for
+ * /blog/diabetes-arthritis-frailty-feet-uk. At 74 characters it exceeds the
+ * 60-character limit, but it is kept verbatim — suffix included — by both
+ * the static generator (fitSeoTitle) and the runtime (enforceTitle in
+ * seoMeta.ts) so the two never drift. This is the only exemption.
+ */
+export const OWNER_APPROVED_EXACT_TITLE =
+  'Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis';
+
 /** Last-resort cut at a word boundary, with an ellipsis. */
 export function truncateOnWord(text, max) {
   const value = String(text ?? '').replace(/\s+/g, ' ').trim();
@@ -31,10 +41,15 @@ const DANGLING_END = /\s(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs
  * Falls back to a word-boundary cut with an ellipsis.
  */
 export function shortenTitle(value, max = SEO_TITLE_MAX) {
-  let title = cleanBrand(value).replace(/\s+/g, ' ').trim();
+  let title = cleanBrand(value).replace(/\s+/g, ' ').trim().replace(/(?:…|\.\.\.)$/, '').trim();
   if (title.length <= max) return title;
-  for (const pattern of [/\s*\(UK\)$/i, /\s+in the UK$/i, /,?\s+UK$/i, /\s+(?:19|20)\d{2}$/]) {
-    title = title.replace(pattern, '').trim();
+  // A trailing parenthetical (region, "(UK Guide)", year) is the first thing
+  // to drop: city-service titles such as "Arthritis Support Groups for
+  // Arthritis in London (Greater London) — Local UK Guide" otherwise cut
+  // mid-parenthesis with an ellipsis (61 pages, 20 Dec 2026 sweep).
+  for (const pattern of [/\s*\([^)]*\)\s*(?:—|–|-|:)\s*[^—–:-]*$/, /\s*\([^)]*\)$/, /\s+in the UK$/i, /,?\s+UK$/i, /\s+(?:19|20)\d{2}$/]) {
+    const stripped = title.replace(pattern, '').trim();
+    if (stripped.length >= 24) title = stripped;
     if (title.length <= max) return title;
   }
   let best = '';
@@ -42,7 +57,18 @@ export function shortenTitle(value, max = SEO_TITLE_MAX) {
     const cut = title.slice(0, match.index + (match[0].trim() === '?' ? 1 : 0)).replace(/[\s,:;—–|]+$/, '');
     if (cut.length >= 24 && cut.length <= max && !DANGLING_END.test(cut)) best = cut;
   }
-  return best || truncateOnWord(title, max);
+  if (best) return best;
+  // Last resort: word-boundary cut with no ellipsis and no dangling joiner
+  // (e.g. "…in Newcastle upon Tyne" titles that fit no clause break).
+  const words = title.slice(0, max + 1).split(' ');
+  if (title[max] !== ' ') words.pop();
+  while (words.length) {
+    const last = words[words.length - 1].replace(/[\s,;:—–\-.!?…]+$/, '');
+    if (!last || /^(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|vs|with|without|your|&|upon)$/i.test(last)) { words.pop(); continue; }
+    words[words.length - 1] = last;
+    break;
+  }
+  return words.join(' ');
 }
 
 /**
@@ -52,6 +78,7 @@ export function shortenTitle(value, max = SEO_TITLE_MAX) {
  */
 export function fitSeoTitle(value, { brand = true } = {}) {
   const raw = cleanBrand(value).replace(/\s+/g, ' ').trim();
+  if (raw === OWNER_APPROVED_EXACT_TITLE) return raw;
   const headline = raw.endsWith(BRAND_SUFFIX) ? raw.slice(0, -BRAND_SUFFIX.length).trim() : raw;
   if (!headline) return brand ? BRAND_SUFFIX.slice(3) : '';
   if (brand || raw.endsWith(BRAND_SUFFIX)) {
@@ -61,9 +88,37 @@ export function fitSeoTitle(value, { brand = true } = {}) {
   return shortenTitle(headline, SEO_TITLE_MAX);
 }
 
-/** Meta description held to 155 characters at a word boundary. */
+/**
+ * Meta description held to 155 characters. Prefers the last complete
+ * sentence that fits (at least 90 characters, so the result is never a
+ * stub); otherwise cuts at a word boundary and drops dangling joiners.
+ * No ellipsis: 161 indexable pages shipped a mid-sentence "…" on
+ * 20 Dec 2026 because the old cut ignored sentence boundaries. Mirrors
+ * trimDescription in scripts/route-head-fallback.mjs.
+ */
 export function fitSeoDescription(value) {
-  return truncateOnWord(cleanBrand(value).trim().replace(/\s+/g, ' '), SEO_DESCRIPTION_MAX);
+  let desc = cleanBrand(value).trim().replace(/\s+/g, ' ');
+  // Curated head data baked in a trailing ellipsis at an earlier truncation
+  // (71 pages); treat it as truncated text, not a finished description.
+  const bakedEllipsis = /(?:…|\.\.\.)$/.test(desc);
+  if (bakedEllipsis) desc = desc.replace(/(?:…|\.\.\.)$/, '').trim();
+  if (desc.length <= SEO_DESCRIPTION_MAX && !bakedEllipsis) return desc;
+  const head = desc.slice(0, SEO_DESCRIPTION_MAX + 1);
+  let sentenceEnd = -1;
+  for (const m of head.matchAll(/[.!?](?= )/g)) {
+    // Skip abbreviations such as "no." so we never stop at "(no."
+    if (!/\bno$/i.test(head.slice(0, m.index))) sentenceEnd = m.index;
+  }
+  if (sentenceEnd >= 90) return desc.slice(0, sentenceEnd + 1);
+  const words = desc.slice(0, SEO_DESCRIPTION_MAX + 1).split(' ');
+  if (desc.length > SEO_DESCRIPTION_MAX && desc[SEO_DESCRIPTION_MAX] !== ' ') words.pop();
+  while (words.length) {
+    const last = words[words.length - 1].replace(/[\s,;:—–\-.!?…]+$/, '');
+    if (!last || /^(?:a|an|and|as|at|based|by|explaining|for|from|how|in|into|of|on|or|plus|the|to|vs|what|when|where|which|who|why|with|without|your|&)$/i.test(last)) { words.pop(); continue; }
+    words[words.length - 1] = last;
+    break;
+  }
+  return words.join(' ');
 }
 
 export function canonicalPath(value) {

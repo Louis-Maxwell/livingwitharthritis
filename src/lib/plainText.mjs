@@ -17,6 +17,15 @@ const NAMED_ENTITIES = {
   gt: ">",
   quot: '"',
   apos: "'",
+  // Typographic entities authors use in article HTML; the visible page
+  // renders the character, so schema plain text must carry it too.
+  rsquo: "’",
+  lsquo: "‘",
+  rdquo: "”",
+  ldquo: "“",
+  hellip: "…",
+  mdash: "—",
+  ndash: "–",
 };
 
 /**

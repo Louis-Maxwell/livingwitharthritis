@@ -3,10 +3,12 @@ import { expect, test } from "@playwright/test";
 // Exercise the real built page and its CSP, not a string-only approximation.
 // Vendor responses are stubbed so CI sends no visitor events to analytics.
 for (const choice of ["fresh", "declined", "accepted"] as const) {
-  test(`homepage has no browser errors with analytics ${choice}`, async ({ page }) => {
+  test(`homepage stays error-free and respects analytics choice: ${choice}`, async ({ page }) => {
     const errors: string[] = [];
     const analyticsScripts: string[] = [];
     let ingestionRequests = 0;
+    let googleCollectRequests = 0;
+    let clarityScriptRequests = 0;
     page.on("pageerror", error => errors.push(error.message));
     page.on("console", message => {
       if (["error", "warning"].includes(message.type())) errors.push(message.text());
@@ -39,19 +41,28 @@ for (const choice of ["fresh", "declined", "accepted"] as const) {
       ingestionRequests++;
       await route.fulfill({ status: 204, headers: { "Access-Control-Allow-Origin": "*" } });
     });
-    // Keep any router telemetry in the test process as well.
-    await page.route(/^https:\/\/(?:[a-z0-9-]+\.)?google-analytics\.com\//, route => route.fulfill({ status: 204 }));
+    await page.route(/^https:\/\/[^/]+\.clarity\.ms\//, async route => {
+      if (route.request().resourceType() === "script") clarityScriptRequests++;
+      await route.fulfill({ contentType: "application/javascript", body: "/* Clarity stub, no telemetry */" });
+    });
+    // Keep all Google Analytics test requests inside the browser harness.
+    await page.route(/^https:\/\/(?:[a-z0-9-]+\.)?(?:google-analytics\.com|analytics\.google\.com|g\.doubleclick\.net)\//, async route => {
+      googleCollectRequests++;
+      await route.fulfill({ status: 204 });
+    });
     await page.goto("/");
     await expect(page.locator("#main-content")).toBeVisible();
     if (choice === "accepted") {
       await expect.poll(() => ingestionRequests).toBe(1);
       await page.waitForFunction(() => (window as Window & { __testIngestionDone?: boolean }).__testIngestionDone === true);
       expect(analyticsScripts).toHaveLength(3);
+      expect(analyticsScripts.filter(src => new URL(src).hostname === "www.googletagmanager.com")).toHaveLength(1);
     } else {
-      // Consent Mode loads gtag on every page so the cookieless ping can be sent.
-      // Optional vendors stay unloaded until analytics storage is granted.
+      // Denied and undecided mean no tag load, not just cookies off.
       await page.waitForLoadState("load");
-      expect(analyticsScripts).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+      expect(analyticsScripts).toEqual([]);
+      expect(googleCollectRequests).toBe(0);
+      expect(clarityScriptRequests).toBe(0);
       expect(ingestionRequests).toBe(0);
     }
     expect(errors).toEqual([]);

@@ -197,7 +197,7 @@
     "title": "Editorial & Medical Review Standards",
     "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
     "question": "Editorial & Medical Review Standards",
-    "answer": "Clinical review is carried out by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
+    "answer": "Clinical review is carried out by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
     "breadcrumb": "Editorial & Medical Review Standards"
   },
   "/evidence-register": {
@@ -644,13 +644,13 @@
   "/guides/painkillers-and-nsaids": {
     "title": "Painkillers & NSAIDs for Arthritis | UK Guide",
     "description": "UK guide to painkillers and NSAIDs for arthritis: topical gels, ibuprofen, naproxen, paracetamol, codeine — what to use, avoid, and review.",
-    "question": "Painkillers & NSAIDs for Arthritis",
-    "answer": "Topical gels, oral NSAIDs, paracetamol and opioids — what works, what to avoid, and how to use them safely.",
+    "question": "What is the best painkiller for arthritis?",
+    "answer": "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
     "breadcrumb": "Painkillers & NSAIDs for Arthritis"
   },
   "/guides/shoulder-pain-relief": {
-    "title": "Shoulder Pain Relief: UK Physio-Aligned Exercises",
-    "description": "Why your shoulder is in pain and how to relieve it — a staged mobility and strengthening routine, fast-relief measures, red flags and when to see a GP.",
+    "title": "Shoulder Pain Relief: Safe Self-Care and GP Advice",
+    "description": "Ease shoulder pain with gentle movement, heat or cold and pharmacist advice on pain relief. Arrange GP review if it worsens or does not improve.",
     "question": "Shoulder pain relief",
     "answer": "What is causing it, what settles it fastest, and a staged mobility-then-strength routine you can start at home today.",
     "breadcrumb": "Shoulder pain relief"
@@ -880,10 +880,10 @@
     "breadcrumb": "Referral and Waiting Time Information"
   },
   "/tools/flare-plan-builder": {
-    "title": "My Flare Plan Builder",
-    "description": "Make your free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, agreed medicines, contacts and…",
+    "title": "Arthritis Flare Plan Builder | Living With Arthritis",
+    "description": "Make a free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, contacts and red flags.",
     "question": "How do I make an arthritis flare plan?",
-    "answer": "Answer 8 plain-English questions about your arthritis, what helps, medicines your own clinician has agreed, and who to contact, and get a one-page plan to print or save as a PDF. It is general information, not a diagnosis or a personal treatment plan.",
+    "answer": "Answer eight plain-English questions about your arthritis, what helps, medicines your own clinician has agreed, and who to contact. You will get a one-page flare plan to print, save as a PDF, or keep on your phone. It is general information, not a diagnosis or a personal treatment plan.",
     "breadcrumb": "My Flare Plan"
   },
   "/trust": {
@@ -908,8 +908,8 @@
     "breadcrumb": "Donate, volunteer or fundraise to support people with arthritis a fuller life"
   },
   "/guides/benefits-pip": {
-    "title": "PIP for Arthritis: Points & Claims | Living With Arthritis",
-    "description": "How to claim PIP for arthritis: daily living and mobility points, the evidence that strengthens your claim, assessments, decisions and appeals.",
+    "title": "How to Claim PIP for Arthritis | Living With Arthritis",
+    "description": "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     "breadcrumb": "Benefits and PIP guide"

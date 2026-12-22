@@ -61,7 +61,7 @@ describe("GEO priority pages", () => {
     for (const m of json.matchAll(/"sameAs":\s*"([^"]+)"/g)) {
       expect(m[1]).toMatch(/^https:\/\/id\.nlm\.nih\.gov\/mesh\/D\d{6}$/);
     }
-    expect(json).toContain('"code":"M35.3"');
+    expect(json).toContain('"codeValue":"M35.3"');
   });
 
   it("static JSON-LD for PMR symptoms has a coded entity and citations, but no reviewer for the 10 Nov revision", () => {
@@ -75,7 +75,7 @@ describe("GEO priority pages", () => {
     // the static head must not claim that review covers this edition.
     expect(page.reviewedBy).toBeUndefined();
     expect(page.lastReviewed).toBeUndefined();
-    expect(page.about.code.code).toBe("M35.3");
+    expect(page.about.code.codeValue).toBe("M35.3");
     expect(page.citation.length).toBeGreaterThanOrEqual(3);
   });
 

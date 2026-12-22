@@ -201,6 +201,14 @@
     {
       "path": "/helpline",
       "title": "Living With Arthritis helpline: Monday to Friday, 10am to 4pm"
+    },
+    {
+      "path": "/tools/flare-plan-builder",
+      "title": "Build your arthritis flare plan"
+    },
+    {
+      "path": "/donate",
+      "title": "Donate to Living With Arthritis"
     }
   ]
 }
