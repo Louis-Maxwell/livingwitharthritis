@@ -209,6 +209,10 @@ const PAGE_AEO_LAYER = Object.fromEntries(
       ...(page.question ? { question: page.question } : {}),
       ...(page.answer ? { answer: page.answer } : {}),
       ...(Array.isArray(page.faqs) && page.faqs.length ? { faqs: page.faqs } : {}),
+      // Key takeaways render visibly via <AeoEnhancement>; layer them too
+      // so the static body carries the same box (static-article-html.mjs).
+      ...(Array.isArray(page.takeaways) && page.takeaways.length >= 3 ? { keyTakeaways: page.takeaways } : {}),
+      ...(page.takeawaysHeading ? { takeawaysHeading: page.takeawaysHeading } : {}),
     },
   ]),
 );

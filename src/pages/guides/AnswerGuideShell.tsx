@@ -22,7 +22,7 @@ export default function AnswerGuideShell({ page, badge, children }: { page: Answ
           <PublisherLine />
           {lastReviewed ? (
             <p data-review-status>
-              Clinically reviewed by Louis Maxwell, Operations Director (HCPC PH128483), on <time dateTime={lastReviewed}>{fmt(lastReviewed)}</time>. Sources checked against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
+              Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), on <time dateTime={lastReviewed}>{fmt(lastReviewed)}</time>. Sources checked against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
             </p>
           ) : (
             <p data-review-status>
