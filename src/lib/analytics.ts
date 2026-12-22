@@ -1,4 +1,5 @@
 import { analyticsUrl } from "./analytics-url";
+import posthog from "posthog-js";
 import { onCLS, onFCP, onLCP, onINP, onTTFB } from 'web-vitals';
 
 type GtagFn = (command: "event" | "config" | "set" | "js", ...args: unknown[]) => void;
@@ -179,6 +180,38 @@ export function articleAnalyticsParams(pathname = window.location.pathname): Rec
 }
 
 // One dispatch boundary for client events. No pre-consent replay queue, new vendor or library.
+
+// Conversion and key-intent events that are also sent to PostHog (by final, aliased name).
+// Visitors are anonymous (no accounts), so these are attributed to posthog-js's anonymous id.
+const POSTHOG_EVENTS = new Set([
+  "generate_lead",
+  "email_signup",
+  "lead_magnet_conversion",
+  "buddy_scheme_signup",
+  "support_group_join",
+  "begin_checkout",
+  "purchase",
+  "donation_click",
+  "resource_download",
+  "guide_download_success",
+  "site_search",
+  "helpline_engagement",
+  "social_media_click",
+  "testimonial_submit",
+  "chat_start",
+  "reading_complete",
+]);
+
+// Mirror an already-sanitised event to PostHog. Never throws, never blocks the page.
+const captureInPostHog = (eventName: string, props: Record<string, unknown>): void => {
+  try {
+    if (!POSTHOG_EVENTS.has(eventName) || !posthog.__loaded) return;
+    posthog.capture(eventName, props);
+  } catch {
+    /* analytics must never break the page */
+  }
+};
+
 export const trackEvent = (
   name: string,
   params: Record<string, unknown> = {},
@@ -186,7 +219,7 @@ export const trackEvent = (
   try {
     // page_view is sent even before a choice. Consent Mode keeps that hit
     // cookieless (gcs=G100) until analytics storage is granted.
-    if ((name !== "page_view" && !hasAnalyticsConsent()) || typeof window.gtag !== "function") return false;
+    if (name !== "page_view" && !hasAnalyticsConsent()) return false;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(name)) return false;
     const eventName = EVENT_ALIASES[name] ?? name;
     // Article/page events carry category, length tier and estimated
@@ -213,6 +246,8 @@ export const trackEvent = (
       gestureEvents.set(currentGesture, seen);
     }
     const pageTitle = window.location.pathname.toLowerCase().replace(/\/+$/, "") === "/search" ? "Search | Living With Arthritis" : document.title;
+    captureInPostHog(eventName, safeParams);
+    if (typeof window.gtag !== "function") return false;
     window.gtag("event", eventName, {
       ...safeParams,
       // Callers cannot override these with an unsanitised URL or title.

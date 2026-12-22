@@ -1,5 +1,6 @@
 import { OFFLINE_WORKER } from './offlinePrintables';
 import { lazy, type ComponentType, type LazyExoticComponent } from "react";
+import posthog from "posthog-js";
 
 /**
  * Stale-deploy recovery.
@@ -87,6 +88,11 @@ export function stripReloadParam(): void {
   if (typeof window === "undefined") return;
   const url = new URL(window.location.href);
   if (!url.searchParams.has(RELOAD_PARAM)) return;
+  try {
+    posthog.logger.warn("stale deploy recovery reload completed", { route_path: url.pathname });
+  } catch {
+    // Logging must never break recovery.
+  }
   url.searchParams.delete(RELOAD_PARAM);
   window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
 }
