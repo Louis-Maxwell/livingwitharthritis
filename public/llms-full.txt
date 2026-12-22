@@ -175,7 +175,7 @@ URL: https://livingwitharthritis.org.uk/authors
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who writes Living With Arthritis content?
-A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
+A: Living With Arthritis content is written by our editorial team and led clinically by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a CSP member. Every clinical page is reviewed against NHS and NICE guidance before publication.
 
 ## Arthritis Blog: Exercise, Diet and Pain Guides
 URL: https://livingwitharthritis.org.uk/blog
@@ -1178,7 +1178,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## How to Claim PIP for Arthritis: Points and Evidence
+## How to Claim PIP for Arthritis | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
@@ -1705,7 +1705,7 @@ Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 URL: https://livingwitharthritis.org.uk/guides/home-exercises-for-arthritis
 Last updated: 2026-11-30
 Clinical review: Louis Maxwell; last reviewed 2026-11-30.
-Q: Home exercises for arthritis
+Q: Chair exercises at home for arthritis
 A: Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.
 Q: Will exercise make my arthritis worse?
 A: The NHS says regular exercise that keeps you active and builds muscle usually helps improve osteoarthritis symptoms. NICE says joint pain may increase when you start, and that regular, consistent exercise is still good for your joints. The NHS warns that doing too much too quickly, or the wrong sort of exercise, may damage joints, so build up slowly.
@@ -2426,7 +2426,7 @@ URL: https://livingwitharthritis.org.uk/reviewers
 Last updated: 2026-08-29
 Clinical review: check the status displayed on the source page.
 Q: Who medically reviews Living With Arthritis content?
-A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Physiotherapy Practitioner registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
+A: Our clinical content is reviewed by Louis Maxwell (Maxwell), a Band 8 Advanced Practice Physiotherapist registered with the Health and Care Professions Council (HCPC PH128483) and a member of the Chartered Society of Physiotherapy. Reviews check each page against current NHS and NICE guidance.
 
 ## Clinical Sources & Evidence | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/sources
@@ -4789,6 +4789,7 @@ Last clinically reviewed: 2026-10-23
 Q: How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain
 A: CBT changes the brain's response to pain signals. Evidence from NICE and the Royal College of Physicians…
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
 
 ## Seated exercise with rheumatoid arthritis: flare days and good days (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/chair-based-exercise-ra-frailty-uk
@@ -5367,13 +5368,13 @@ Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
-## Diabetes, arthritis and frailty: feet at the centre (UK)
+## Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/diabetes-arthritis-frailty-feet-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: The immediate acute-care route for limb-threatening diabetic foot problems was clarified on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
 Clinical review: no named reviewer recorded.
-Q: Diabetes, arthritis and frailty: feet at the centre (UK)
+Q: Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis
 A: Diabetes can reduce feeling and blood flow in the feet, while arthritis and frailty can make it hard to reach and check them. Daily foot checks, well-fitting shoes, professional nail care and an annual diabetic foot check help prevent problems. New wounds or colour changes need prompt attention.
 Reference: NICE NG19: Diabetic foot problems — https://www.nice.org.uk/guidance/ng19
 Reference: NHS: Diabetes — https://www.nhs.uk/conditions/diabetes/
@@ -6307,6 +6308,7 @@ Last clinically reviewed: 2026-10-23
 Q: Foot and Ankle Arthritis: Symptoms, Exercises and Footwear (UK)
 A: Foot and ankle arthritis symptoms vary by type but commonly include pain, stiffness, and swelling. For big toe arthritis, you might notice difficulty walking and a bony bump. Ankle arthritis often causes deep pain, stiffness in the morning, and swelling. Rheumatoid arthritis in the feet can lead to pain under the ball of the foot and toe deformities, Foot problems are common in rheumatoid arthritis.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: Prevalence, impact and care of foot problems in people with rheumatoid arthritis: UK cross-sectional survey, 2017 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5658923/
 
 ## Foot and ankle osteoarthritis and frailty: safer indoor walking (UK)
 URL: https://livingwitharthritis.org.uk/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk
@@ -7506,6 +7508,7 @@ Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, H
 Last clinically reviewed: 2026-10-23
 Q: Joint Replacement Surgery for Arthritis — A Complete UK Guide
 A: Joint replacement surgery is considered when severe, persistent pain affects daily activities and sleep, other treatments have failed, X-rays show significant joint damage, and quality of life is impacted. Hip and knee replacement are common operations in the UK. Many people report less pain and easier movement afterwards, but results vary.
+Reference: National Joint Registry 22nd Annual Report: activity and outcomes — https://www.ncbi.nlm.nih.gov/books/NBK618758/
 
 ## Juvenile Arthritis School Support Guide for Parents UK
 URL: https://livingwitharthritis.org.uk/blog/juvenile-arthritis-school-support-parents
@@ -8753,8 +8756,10 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Mindfulness for Arthritis: A 10-Minute Daily Practice
-A: Mindfulness-based stress reduction (MBSR) is a structured way to practise paying attention to the present moment. A simple starter…
+A: Mindfulness-based stress reduction (MBSR) can reduce pain interference, depression and fear of progression in rheumatoid arthritis, though trials find no clear effect on pain intensity. A simple starter practice is a five-minute body scan, done at the same time each day.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: DiRenzo et al., mindfulness-based interventions for rheumatoid arthritis: systematic review and meta-analysis, 2018 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6233984/
+Reference: Sharpe et al., mindfulness or CBT for rheumatoid arthritis, randomised trial, 2025 — https://pubmed.ncbi.nlm.nih.gov/39827846/
 
 ## Mindfulness and Chronic Pain: A Practical Guide for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/mindfulness-chronic-pain-arthritis-guide
@@ -8763,8 +8768,11 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member)
 Last clinically reviewed: 2026-10-23
 Q: Mindfulness and Chronic Pain: A Practical Guide for Arthritis
-A: Mindfulness for arthritis pain involves changing your relationship with pain rather than ignoring it. Evidence, including a 2024 trial, suggests mindfulness-based stress reduction (MBSR) can reduce pain, improve function, and decrease fatigue. Daily practices like the 'Body Scan' and 'Breathing Space' help cultivate awareness. It's a complementary therapy, not a substitute for medical treatment.
+A: Mindfulness for arthritis pain means changing your relationship with pain rather than ignoring it. In rheumatoid arthritis, trials show it can reduce pain interference, depression and fear of progression, while pooled data find no clear effect on pain intensity. It is a complementary skill, not a substitute for treatment.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: Sharpe et al., randomised controlled trial of mindfulness or CBT for rheumatoid arthritis, 2025 — https://pubmed.ncbi.nlm.nih.gov/39827846/
+Reference: DiRenzo et al., systematic review and meta-analysis of mindfulness-based interventions for rheumatoid arthritis, 2018 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6233984/
+Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
 
 ## Mobility scooters, arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/mobility-scooter-arthritis-frailty-uk
@@ -9497,6 +9505,8 @@ Last clinically reviewed: 2026-10-23
 Q: How to Apply for PIP With Fibromyalgia UK
 A: Fibromyalgia qualifies for PIP based on functional impact, not diagnosis. Call 0800 917 2222 to start a claim. Describe your worst typical days in detail. Get help from Citizens Advice — supported applications have higher success rates. If you are refused, you can ask for a mandatory reconsideration and then appeal. The result depends on the evidence, not on the diagnosis alone.
 Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: DWP: Personal Independence Payment statistics to July 2026 — https://www.gov.uk/government/statistics/personal-independence-payment-statistics-to-july-2026/personal-independence-payment-statistics-to-july-2026
+Reference: GOV.UK: Benefit and pension rates 2026 to 2027 — https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027
 
 ## PIP for Arthritis: How to Build a Strong Application
 URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-how-to-build-a-strong-application
@@ -9529,15 +9539,15 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Can You Get PIP for Arthritis? UK Points & Evidence
-A: Arthritis can affect a PIP claim, but the diagnosis alone does not qualify you. Awards depend on assessed daily living and mobility activities, reliability and how often difficulties occur, alongside other eligibility rules. Check the correct national service: Scotland uses Adult Disability Payment for new working-age claims. You can receive PIP while working or with savings.
+A: You may qualify for Personal Independence Payment (PIP) if arthritis makes daily living or mobility tasks difficult on more than half of days, not because of diagnosis alone. Each component scores descriptors separately: 8 points may mean standard rate and 12 enhanced, subject to assessment. Scotland uses Adult Disability Payment.
 > [!NOTE]
-> Arthritis does not automatically qualify: PIP assesses particular daily living and mobility activities, separately.
+> An arthritis diagnosis alone does not guarantee PIP; the decision is based on how your condition affects daily living and mobility tasks.
 > [!NOTE]
-> Describe safety, acceptable standard, repeatability, time and frequency, not just one difficult or better day.
+> Daily living and mobility are assessed separately against descriptors, with points added within each component.
 > [!NOTE]
-> Use the correct national benefit and service; Scotland uses Adult Disability Payment for new working-age claims.
+> In each component, 8 points is the standard-rate threshold and 12 points is the enhanced-rate threshold.
 > [!NOTE]
-> Keep deadlines in view and seek welfare advice; a challenge can put an existing award at risk.
+> Under the 50% rule, a descriptor generally needs to apply on more than half of the days; Citizens Advice can help with fluctuating symptoms.
 Reference: PIP eligibility — https://www.gov.uk/pip/eligibility
 Reference: What PIP is for — https://www.gov.uk/pip
 Reference: PIP assessment guide part 1: assessment process — https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process
@@ -10339,6 +10349,7 @@ Reference: Malnutrition — https://www.nhs.uk/conditions/malnutrition/
 Reference: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 Reference: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NICE NG249: falls — https://www.nice.org.uk/guidance/ng249
+Reference: Sarcopenia and muscle tissue changes with ageing: 3-8% loss per decade after 30 — https://pmc.ncbi.nlm.nih.gov/articles/PMC2804956/
 
 ## School-Run Survival for Parents With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/school-run-survival-for-parents-with-arthritis
@@ -11611,6 +11622,7 @@ Author self-review: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, H
 Last clinically reviewed: 2026-11-17
 Q: Understanding Frailty in Older Adults
 A: Frailty is a medical syndrome characterised by reduced strength, endurance, and physiological reserve, making individuals vulnerable to illness or injury. It is different from normal ageing, as many older people remain robust. Clinically, frailty is identified by unintentional weight loss, exhaustion, weakness, slow walking speed, and low physical activity. Early identification is crucial for effective intervention and improved outcomes.
+Reference: Sarcopenia and muscle tissue changes with ageing: 3-8% loss per decade after 30 — https://pmc.ncbi.nlm.nih.gov/articles/PMC2804956/
 
 ## ESA and Universal Credit for Arthritis: Limited Capability for Work, the WCA and What You Could Get
 URL: https://livingwitharthritis.org.uk/blog/universal-credit-and-arthritis-limited-capability-for-work
