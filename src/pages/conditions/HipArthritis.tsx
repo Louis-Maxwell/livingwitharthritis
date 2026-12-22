@@ -27,8 +27,8 @@ const URL = `${BASE}/conditions/hip-arthritis`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Hip Arthritis – Symptoms, Exercises & Pain Relief | Living With Arthritis",
-  "description": "UK guide to hip arthritis (osteoarthritis of the hip): symptoms, causes, best exercises, how to relieve hip pain while sleeping, treatment options and when to consider hip replacement.",
+  "name": "Hip Pain Treatment: Exercises, Relief and GP Advice",
+  "description": "Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks.",
   "url": URL,
   "inLanguage": "en-GB",
   "datePublished": "2026-06-01",
@@ -91,11 +91,11 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const HipArthritis = () => (
   <>
     <Helmet>
-      <title>Hip Arthritis: Symptoms, Exercises & Treatment (UK)</title>
-      <meta name="description" content="Groin or hip pain and stiffness? Learn the signs of hip arthritis, exercises that help, treatment options and when to see a GP." />
+      <title>Hip Pain Treatment: Exercises, Relief and GP Advice</title>
+      <meta name="description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
       <meta name="keywords" content="hip arthritis, hip osteoarthritis, hip OA, hip pain, how to relieve hip pain while sleeping, hip arthritis exercises, hip arthritis treatment, hip replacement, glute exercises hip" />
-      <meta property="og:title" content="Hip Arthritis – Symptoms, Exercises & Pain Relief" />
-      <meta property="og:description" content="Groin or hip pain and stiffness? Learn the signs of hip arthritis, exercises that help, treatment options and when to see a GP." />
+      <meta property="og:title" content="Hip Pain Treatment: Exercises, Relief and GP Advice" />
+      <meta property="og:description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
       <meta property="og:url" content={URL} />
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
@@ -105,8 +105,8 @@ const HipArthritis = () => (
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Hip arthritis – symptoms, exercises and treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Hip Arthritis – Symptoms, Exercises & Pain Relief" />
-      <meta name="twitter:description" content="Groin or hip pain and stiffness? Learn the signs of hip arthritis, exercises that help, treatment options and when to see a GP." />
+      <meta name="twitter:title" content="Hip Pain Treatment: Exercises, Relief and GP Advice" />
+      <meta name="twitter:description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
       <meta name="twitter:image" content={`${BASE}/og/conditions-hip-arthritis.png`} />
       <meta name="geo.region" content="GB" />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>

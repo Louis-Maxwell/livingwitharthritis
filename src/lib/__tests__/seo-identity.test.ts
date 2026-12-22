@@ -124,6 +124,14 @@ describe("public SEO / AEO identity", () => {
     expect(org.founder).toEqual(ORGANIZATION_PAYLOAD.founder);
     expect(org.identifier).toEqual(ORGANIZATION_PAYLOAD.identifier);
     expect(org.email).toBe(ORGANIZATION_PAYLOAD.email);
+    // Non-JS crawlers only see the static copy: helpline contactPoint and
+    // hours (Mon–Fri 10:00–16:00) must not exist solely in the runtime payload.
+    expect(org.contactPoint).toEqual(ORGANIZATION_PAYLOAD.contactPoint);
+    expect(org.areaServed).toEqual(ORGANIZATION_PAYLOAD.areaServed);
+    expect(org.description).toBe(ORGANIZATION_PAYLOAD.description);
+    expect(org.disambiguatingDescription).toBe(
+      ORGANIZATION_PAYLOAD.disambiguatingDescription,
+    );
   });
 
   it("ships a WebSite node without SearchAction (SPA search is not crawlable)", () => {

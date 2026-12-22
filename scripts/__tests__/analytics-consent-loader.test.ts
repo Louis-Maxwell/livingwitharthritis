@@ -38,7 +38,7 @@ function boot(initial: Record<string, string> = {}, storageThrows = false, href 
   runInNewContext(source, context);
   const go = (url: string, method = "pushState") => { (win.location as { href: string }).href = url; history[method](); };
   const back = (url: string) => { (win.location as { href: string }).href = url; listeners["popstate"](); };
-  return { stored, scripts, events, win, go, back, acceptEvent: () => listeners["cookie-consent-accepted"](), load: () => (win.__loadAnalytics as () => void)() };
+  return { stored, scripts, events, win, go, back, acceptEvent: () => listeners["cookie-consent-accepted"](), declineEvent: () => listeners["cookie-consent-declined"](), load: () => (win.__loadAnalytics as () => void)() };
 }
 
 function commands(app: ReturnType<typeof boot>) {
@@ -59,12 +59,12 @@ function gcsFrom(queue: unknown[][]) {
 }
 
 describe("shipped consent loader", () => {
-  it("exposes one immutable configured target and loads cookieless GA before a choice", () => {
+  it("exposes one immutable configured target without loading GA before a choice", () => {
     const app = boot();
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
     expect(Reflect.set(app.win, "__LWA_GA4_ID__", "G-UNVERIFIED")).toBe(false);
     expect(app.win.__LWA_GA4_ID__).toBe("G-ZLLSD3PXZ9");
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     const queue = commands(app);
     expect(queue[0]).toEqual(["consent", "default", {
       ad_storage: "denied",
@@ -78,7 +78,7 @@ describe("shipped consent loader", () => {
     const configAt = queue.findIndex((command) => command[0] === "config");
     const defaultAt = queue.findIndex((command) => command[0] === "consent" && command[1] === "default");
     expect(defaultAt).toBeGreaterThanOrEqual(0);
-    expect(configAt).toBeGreaterThan(defaultAt);
+    expect(configAt).toBe(-1);
     expect(gcsFrom(queue)).toBe("G100");
   });
   it.each([
@@ -93,7 +93,7 @@ describe("shipped consent loader", () => {
     const app = boot(stored);
     app.acceptEvent();
     app.load();
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     expect(app.events).toHaveLength(0);
     expect(gcsFrom(commands(app))).toBe("G100");
   });
@@ -111,7 +111,7 @@ describe("shipped consent loader", () => {
   it("fails closed when storage is unavailable", () => {
     const app = boot({}, true);
     app.acceptEvent();
-    expect(app.scripts.map((script) => script.src)).toEqual(["https://www.googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9"]);
+    expect(app.scripts).toHaveLength(0);
     expect(gcsFrom(commands(app))).toBe("G100");
   });
 
@@ -159,10 +159,38 @@ describe("shipped consent loader", () => {
     expect(config[2]).toEqual({ send_page_view: false, page_location: `https://livingwitharthritis.org.uk${safePath}`, page_referrer: "https://example.org/" });
   });
 
+  it("honours a customised analytics-off, marketing-on choice instead of overriding it to all-denied", () => {
+    const app = boot();
+    // Banner stores the customised choice, then dispatches "declined"
+    // because analytics is off.
+    app.stored.lwa_cv3 = JSON.stringify({ a: false, p: false, m: true });
+    app.stored["cookie-consent"] = "declined";
+    app.declineEvent();
+    expect(gcsFrom(commands(app))).toBe("G110");
+    const update = commands(app).filter((command) => command[1] === "update").at(-1);
+    expect(update?.[2]).toEqual({
+      analytics_storage: "denied",
+      ad_storage: "granted",
+      ad_user_data: "granted",
+      ad_personalization: "granted",
+    });
+    // Analytics off still means no optional scripts.
+    expect(app.scripts).toHaveLength(0);
+  });
+  it("honours customised analytics-on, marketing-off (G101) and Essential Only (G100)", () => {
+    const analyticsOnly = boot();
+    analyticsOnly.stored.lwa_cv3 = JSON.stringify({ a: true, p: false, m: false });
+    analyticsOnly.acceptEvent();
+    expect(gcsFrom(commands(analyticsOnly))).toBe("G101");
+    const essential = boot();
+    essential.stored.lwa_cv3 = JSON.stringify({ a: false, p: false, m: false });
+    essential.declineEvent();
+    expect(gcsFrom(commands(essential))).toBe("G100");
+  });
   it("can load after an initially denied choice becomes accepted", () => {
     const app = boot({ lwa_cv3: JSON.stringify({ a: false }) });
     app.acceptEvent();
-    expect(app.scripts).toHaveLength(1);
+    expect(app.scripts).toHaveLength(0);
     app.stored.lwa_cv3 = JSON.stringify({ a: true });
     app.acceptEvent();
     app.acceptEvent();

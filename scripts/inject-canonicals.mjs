@@ -31,7 +31,7 @@ import { trimDescription } from "./route-head-fallback.mjs";
 import { withReviewRecord } from "./lib/review-records.mjs";
 import { patchEnglishAlternates } from "./lib/english-alternates.mjs";
 import { aboutShareMeta, finalizeTechnicalHead } from './lib/technical-head.mjs';
-import { canonicalPath, cleanJsonLd, isHealthAdviceGuide } from '../src/lib/technicalSeo.mjs';
+import { canonicalPath, cleanJsonLd, fitSeoTitle, isHealthAdviceGuide } from '../src/lib/technicalSeo.mjs';
 import { writeFileAtomicSync } from "./lib/atomic-write.mjs";
 import { normalizeStaticMeta } from "./lib/meta-lengths.mjs";
 import { articleJsonLd, ensureArticleJsonLd } from "./article-jsonld.mjs";
@@ -126,7 +126,7 @@ function authorHeadData() {
           ? `Medical reviewer profile`
           : `Author profile`;
       out[`/${prefix}/${record.slug}`] = {
-        title: `${record.name} — ${label}: ${record.title} | Living With Arthritis`.slice(0, 115),
+        title: `${record.name} — ${label} | Living With Arthritis`,
         description: trimDescription(
           `${role}: ${record.name}, ${record.title}${credential ? ` (${credential})` : ""}. ${bio}`
             .replace(/\s+/g, " "),
@@ -381,7 +381,7 @@ function baseHeadDataFor(route, override) {
       return NOT_FOUND_HEAD;
     }
     return {
-      title: `${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`,
+      title: fitSeoTitle(`${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`, { brand: false }),
       description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
       question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
       answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
@@ -399,7 +399,9 @@ function baseHeadDataFor(route, override) {
     const exCond = EX_COND_CONDITIONS[exCondMatch[2]];
     if (!exJoint || !exCond) return NOT_FOUND_HEAD;
     return {
-      title: `${exJoint} Exercises for ${exCond}`,
+      // Brand only the egregiously short gout/lupus titles (<30 chars);
+      // branding every matrix title would duplicate the knee OA guide.
+      title: (() => { const t = `${exJoint} Exercises for ${exCond}`; return t.length < 30 ? fitSeoTitle(t) : t; })(),
       description: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}. Step-by-step instructions, benefits and modifications.`,
       question: `What ${exJoint.toLowerCase()} exercises help ${exCond.toLowerCase()}?`,
       answer: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}, with benefits and modifications.`,
@@ -452,8 +454,10 @@ const RENDERED_BODIES = {
 // (18 posts missing at 14 Dec 2026), so never let one override it.
 delete RENDERED_BODIES["/blog/archive"];
 // These independently rewritten articles must use their current authored bodies,
-// never the longer historical rendered snapshot.
-for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk"]) {
+// never the longer historical rendered snapshot. (driving-with-arthritis-uk:
+// the snapshot truncates the DVLA section mid-word, so its FAQ schema answer
+// was not verbatim in the static body.)
+for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk", "driving-with-arthritis-uk"]) {
   delete RENDERED_BODIES[`/blog/${slug}`];
 }
 // Same counting rule as scripts/lib/route-words.mjs (the word gate).
@@ -594,7 +598,7 @@ function headDataForRaw(route, override) {
     };
   }
 
-  if (APPROVED_HUB_HEADS[route]) return APPROVED_HUB_HEADS[route];
+  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, APPROVED_HUB_HEADS[route]);
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (route === "/blog" && data) {
@@ -680,16 +684,87 @@ function headDataFor(route, override) {
     : data;
   return withRouteOgImage(route, withFaqs);
 }
+// Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
+// site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
+// arthritis-treatment 19, donate 18). Descriptive anchors only; no new
+// clinical claims.
+const KEY_PAGE_LINKS = [
+  { path: '/conditions/arthritis-treatment', title: 'Arthritis treatment: exercise, medicines and surgery' },
+  { path: '/guides/uk-arthritis', title: 'Arthritis care in the UK: your next steps' },
+  { path: '/tools/flare-plan-builder', title: 'Build your arthritis flare plan' },
+  { path: '/donate', title: 'Donate to Living With Arthritis' },
+];
+const KEY_LINK_HUBS = new Set([
+  '/', '/guides', '/exercises', '/living-with-arthritis', '/arthritis-flare-ups',
+  '/conditions/osteoarthritis', '/conditions/rheumatoid-arthritis',
+]);
+// Standalone pages with no parent route; orphaned in raw HTML at the
+// 20 Dec 2026 scan, so the site index (and About) link them explicitly.
+// Striking-distance pages with very few inbound links in raw HTML at the
+// 20 Dec 2026 sweep (hip treatment 1, shoulder pain relief 3, cold-weather
+// FAQ 1; arthritis pain relief 474, PIP 280 and lupus 57 need no help).
+// Linked only from hubs where the topic is genuinely relevant.
+const STRIKING_LINKS = {
+  '/guides/arthritis-pain-relief': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+  '/library/hip-pain': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+  ],
+  '/library/shoulder-pain': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/conditions/shoulder-arthritis': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/guides/travel-with-arthritis': [
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+};
+const SINGLETON_LINKS = [
+  { path: '/ai', title: 'AI Systems Hub' },
+  { path: '/trusted-local-services', title: 'Trusted local services' },
+  { path: '/evidence-register', title: 'Evidence Register: NHS, NICE and research sources' },
+  { path: '/corrections-policy', title: 'Corrections policy' },
+  { path: '/magazine', title: 'Monthly Magazine' },
+];
+
 function headDataForInner(route, override) {
 
   const data = withRenderedBody(route, baseHeadDataFor(route, override));
   if (override || !data || data.noindex || route.startsWith('/blog/')) return data;
+  return augmentRelatedLinks(route, data);
+}
+
+function augmentRelatedLinks(route, data) {
+  if (!data || data.noindex) return data;
+  const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
   const children = SITEMAP_PATHS.filter((path) =>
-    (path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
+    (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
-    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)));
-  if (!children.length) return data;
-  const links = [...(data.relatedLinks || []), ...children.map((path) => {
+    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
+    // Exercise condition variants have no /exercises/<joint> hub route, so
+    // the exercises hub is their parent in the static link graph.
+    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)) ||
+    // City service pages live under /uk/<city>/<topic> while their hub is
+    // /arthritis-support/<city> (write-city-hub-html.mjs adds the same
+    // links, as it overwrites city hub documents after this step).
+    (cityHub && path.startsWith(`/uk/${cityHub[1]}/`)));
+  const extra = [
+    ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
+    ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
+    ...(STRIKING_LINKS[route] || []),
+  ].filter((link) => link.path !== route && SITEMAP_PATHS.includes(link.path));
+  // Approved-hub heads use {href,label}; the static renderer expects
+  // {path,title}, so normalise before merging or those links never render.
+  const existing = (data.relatedLinks || []).map((link) => ({
+    path: link.path || link.href,
+    title: link.title || link.label,
+  })).filter((link) => link.path && link.title);
+  if (!children.length && !extra.length) return { ...data, relatedLinks: existing };
+  const links = [...existing, ...extra, ...children.map((path) => {
     const child = baseHeadDataFor(path);
     return { path, title: child.breadcrumb || child.question || child.title };
   })];
@@ -938,7 +1013,7 @@ export function buildJsonLd(route, url, d) {
   const person = (name) => name && !/placeholder/i.test(name)
     ? /louis.*maxwell|^maxwell$/i.test(name)
       ? { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell",
-          jobTitle: "Band 8 Advanced Physiotherapy Practitioner", url: `${BASE}/authors/maxwell`,
+          jobTitle: "Band 8 Advanced Practice Physiotherapist", url: `${BASE}/authors/maxwell`,
           identifier: { "@type": "PropertyValue", propertyID: "HCPC", value: "PH128483" },
           hasCredential: {
             "@type": "EducationalOccupationalCredential",
@@ -985,6 +1060,10 @@ export function buildJsonLd(route, url, d) {
     about: geo.about ? geo.about
       : medicalEntityForRoute(route, d.condition?.name || d.about || d.question || d.title) || (article ? { "@type": "MedicalCondition", name: "Arthritis" }
       : conditionNode ? conditionNode
+      // Medical guides/FAQ/supplement/diet pages without a mapped condition
+      // still name their topic (from the page's own title/question) rather
+      // than shipping a MedicalWebPage with no about entity at all.
+      : medical ? { "@type": "Thing", name: String(d.about || d.question || d.title || "Arthritis").replace(/\s*\|\s*Living With Arthritis$/i, "") }
       : d.about ? { "@type": "Thing", name: d.about } : undefined),
     dateModified: geo.dateModified || d.updatedAt,
     publisher: { "@id": `${BASE}/#organization` },

@@ -29,8 +29,8 @@ export default function BoneDensityOsteoporosis() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Bone Density & Osteoarthritis: Managing Both Conditions',
       description: 'Dual management for osteoarthritis and osteoporosis. Calcium, vitamin D, magnesium, exercise and screening — UK guide.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis',
     };

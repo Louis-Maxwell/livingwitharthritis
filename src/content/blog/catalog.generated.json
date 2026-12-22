@@ -1442,7 +1442,7 @@
   "display_order": 4920,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-painkillers-older-adults-arthritis-caution-uk.webp",
-  "word_count": 1471,
+  "word_count": 1516,
   "reading_minutes": 8
  },
  {
@@ -2287,8 +2287,8 @@
  },
  {
   "slug": "diabetes-arthritis-frailty-feet-uk",
-  "title": "Diabetes, arthritis and frailty: feet at the centre (UK)",
-  "meta_title": "Diabetes, arthritis and frailty: feet at the centre (UK)",
+  "title": "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis",
+  "meta_title": "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis",
   "excerpt": "Why feet need extra care when you have diabetes, arthritis and frailty, daily foot checks, nail care, footwear and when to seek urgent help.",
   "date": "2026-09-03",
   "updated_at": "2026-11-20T12:38:00.000Z",
@@ -4054,7 +4054,7 @@
   "display_order": 981,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-arthritis-flare-up-what-to-do.webp",
-  "word_count": 1002,
+  "word_count": 1017,
   "reading_minutes": 6
  },
  {
@@ -4497,7 +4497,7 @@
  {
   "slug": "pip-for-arthritis-uk",
   "title": "Can You Get PIP for Arthritis? UK Points & Evidence",
-  "meta_title": "Can You Get PIP for Arthritis? UK Eligibility",
+  "meta_title": "Can You Get PIP for Arthritis? | Living With Arthritis",
   "excerpt": "Can you claim PIP for arthritis while working? Learn how daily living, mobility and fluctuating symptoms are assessed, and what evidence to prepare.",
   "date": "2026-03-01",
   "updated_at": "2026-11-29T15:00:00.000Z",
@@ -4507,7 +4507,7 @@
   "keywords": "PIP for arthritis UK, PIP arthritis claim, personal independence payment arthritis, arthritis benefits UK, PIP assessment tips",
   "display_order": 959,
   "image_url": "/openverse/cover-pip-for-arthritis-uk.webp",
-  "word_count": 1300,
+  "word_count": 1324,
   "reading_minutes": 7
  },
  {
@@ -4806,7 +4806,7 @@
   "display_order": 937,
   "last_reviewed": "2026-12-12",
   "image_url": "/openverse/cover-hip-arthritis-symptoms-uk.webp",
-  "word_count": 3351,
+  "word_count": 3359,
   "reading_minutes": 17
  },
  {
@@ -4924,7 +4924,7 @@
   "display_order": 928,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-foot-and-ankle-arthritis-uk.webp",
-  "word_count": 1453,
+  "word_count": 1470,
   "reading_minutes": 8
  },
  {
@@ -5249,7 +5249,7 @@
  {
   "slug": "lwa-archive-lupus-and-arthritis-understanding-joint-symptoms",
   "title": "Lupus and Arthritis: Understanding Joint Symptoms",
-  "meta_title": "Lupus and Arthritis: Understanding Joint Symptoms",
+  "meta_title": "Lupus Arthritis Symptoms: Joint Pain and Warning Signs",
   "excerpt": "How lupus affects the joints, how lupus joint pain differs from rheumatoid arthritis, other symptoms to watch for, NHS diagnosis and treatment, and self-care.",
   "date": "2026-10-14",
   "updated_at": "2026-10-23T12:00:00.000Z",
@@ -5808,7 +5808,7 @@
  {
   "slug": "straight-leg-raises-knee-osteoarthritis",
   "title": "Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis",
-  "meta_title": "Straight Leg Raises: The Foundation Exercise for Knee Ost...",
+  "meta_title": "Straight Leg Raises for Knee Osteoarthritis",
   "excerpt": "Straight leg raises strengthen the quadriceps without bending the knee — the safest entry-point exercise for knee OA. Step-by-step guide with progression.",
   "date": "2026-05-30",
   "updated_at": "2026-09-05T11:02:30.690Z",
@@ -5943,7 +5943,7 @@
  {
   "slug": "best-plantar-fasciitis-shoes-women-uk",
   "title": "Shoes for plantar fasciitis: a practical fit guide",
-  "meta_title": "Plantar Fasciitis Shoes for Women: UK Fit Guide",
+  "meta_title": "Plantar Fasciitis Shoes for Women: Fit and Comfort",
   "excerpt": "For plantar-fasciitis heel or arch pain, NHS advice favours cushioned heels and good arch support. A shoe should fit comfortably rather than squeeze the toes or rub the heel. There is no verified best brand in this guide. A pharmacist or podiatrist can help if you need advice about insoles, pads or suitable footwear.",
   "date": "2026-05-16",
   "updated_at": "2026-11-29T15:00:00.000Z",
@@ -5955,6 +5955,38 @@
   "image_url": "/openverse/cover-best-plantar-fasciitis-shoes-women-uk.webp",
   "word_count": 599,
   "reading_minutes": 3
+ },
+ {
+  "slug": "why-is-sugar-unhealthy",
+  "title": "Why is sugar unhealthy - Living With Arthritis",
+  "meta_title": "Why is sugar unhealthy - Living With Arthritis",
+  "excerpt": "Sugar in a pear is different from sugar in a soft drink. The main concern is having too much free sugar too often. It increases the risk of tooth decay and can contribute to weight gain. If you live with arthritis, cutting back can support your overall health, but it is not a treatment for joint pain or a substitute for prescribed medicines.",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T00:00:00.000Z",
+  "category": "Diet & lifestyle",
+  "cover": "lwa-sugar-cover.webp",
+  "author": "Living With Arthritis Editorial Team",
+  "keywords": "why is sugar unhealthy, free sugars, sugar and arthritis, sugar in drinks",
+  "display_order": 0,
+  "image_url": "/openverse/lwa-sugar-cover.webp",
+  "word_count": 1552,
+  "reading_minutes": 8
+ },
+ {
+  "slug": "what-is-dish",
+  "title": "What is DISH? | Living With Arthritis",
+  "meta_title": "What Is DISH? Symptoms, Diagnosis and Support",
+  "excerpt": "Diffuse idiopathic skeletal hyperostosis, or DISH, is a condition in which extra bone forms where tissues such as ligaments and tendons attach to bone. It most often affects the middle and upper back. Some people have stiffness or pain; others find out they have it only when a scan is done for another reason.",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T21:49:16Z",
+  "category": "Conditions",
+  "cover": "lwa-title-what-is-dish.webp",
+  "author": "Living With Arthritis Editorial Team",
+  "keywords": "what is DISH, diffuse idiopathic skeletal hyperostosis, DISH symptoms, DISH spinal stiffness",
+  "display_order": 0,
+  "image_url": "/openverse/lwa-title-what-is-dish.webp",
+  "word_count": 1081,
+  "reading_minutes": 6
  },
  {
   "slug": "what-is-attendance-allowance",
@@ -7425,7 +7457,7 @@
  {
   "slug": "weather-and-arthritis-pain-explained",
   "title": "Weather and Arthritis Pain Explained: What Helps (UK)",
-  "meta_title": "Weather and Arthritis Pain Explained (UK Guide)",
+  "meta_title": "Does Weather Affect Arthritis Pain? What Research Says",
   "excerpt": "Many people with arthritis say they can feel the weather in their joints. This guide explains what research, including a large UK smartphone study, has found, why weather might affect pain, and practical steps to stay comfortable whatever the forecast.",
   "date": "2026-10-10",
   "updated_at": "2026-11-25",
@@ -8321,7 +8353,7 @@
   "display_order": 0,
   "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-support-friend-diagnosed-lupus.webp",
-  "word_count": 1173,
+  "word_count": 1194,
   "reading_minutes": 6
  },
  {
@@ -9352,8 +9384,8 @@
  },
  {
   "slug": "longevity-habits-arthritis-patients",
-  "title": "Healthy habits for living well with arthritis as you age (UK)",
-  "meta_title": "Healthy habits for living well with arthritis as you age",
+  "title": "Longevity habits with arthritis: living well as you age",
+  "meta_title": "Longevity habits with arthritis: living well as you age",
   "excerpt": "Everyday habits that support living well with arthritis as you age: regular movement, strength, eating well, sleep, staying connected and medicine reviews.",
   "date": "2026-06-12",
   "updated_at": "2026-11-20T11:30:00.000Z",

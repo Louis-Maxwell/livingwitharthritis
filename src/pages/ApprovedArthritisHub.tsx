@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import Header from '@/components/Header';
@@ -6,6 +7,7 @@ import SeoHead from '@/components/SeoHead';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import PageHero from '@/components/ui/PageHero';
 import FaqAccordion from '@/components/faq/FaqAccordion';
+import AnswerBox from '@/components/seo/AnswerBox';
 import pages from '@/data/approvedHubPages.json';
 
 type PagePath = keyof typeof pages;
@@ -32,12 +34,15 @@ interface HubPage {
   title: string;
   seoTitle?: string;
   description: string;
+  /** Optional 45-65 word Quick Answer summarising the page's own sections.
+      No reviewer is claimed: the editorial-status note still applies. */
+  quickAnswer?: { question: string; answer: string };
   note: string;
   sections: HubSection[];
   faqs: { q: string; a: string }[];
 }
 
-export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
+export default function ApprovedArthritisHub({ path, children }: { path: PagePath; children?: ReactNode }) {
   const page = (pages as unknown as Record<string, HubPage>)[path];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
@@ -50,6 +55,11 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
       <PageHero title={page.title} subtitle={page.description} />
       <div className="container mx-auto max-w-4xl px-6 py-10 space-y-10 text-foreground">
         <aside className="border-l-4 border-primary bg-muted/40 p-5 leading-relaxed" aria-label="Editorial status">{page.note}</aside>
+        {page.quickAnswer && (
+          <AnswerBox question={page.quickAnswer.question}>
+            <p>{page.quickAnswer.answer}</p>
+          </AnswerBox>
+        )}
         <nav aria-label="On this page" className="border rounded-lg p-5 bg-muted/20">
           <h2 className="font-display text-xl font-bold mb-3">On this page</h2>
           <ul className="space-y-2 list-disc pl-5">
@@ -68,6 +78,7 @@ export default function ApprovedArthritisHub({ path }: { path: PagePath }) {
           {/* FAQPage JSON-LD is emitted above via Helmet; the accordion only renders the visible questions and answers so the schema matches the page content. */}
           <FaqAccordion idPrefix={faqIdPrefix} items={page.faqs.map(item => ({ question: item.q, answer: item.a }))} injectSchema={false} />
         </section>}
+        {children}
         <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3"><li><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></li>{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
       </div>
     </main>

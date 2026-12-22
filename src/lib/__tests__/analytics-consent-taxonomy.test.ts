@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { analyticsUrl } from "../analytics-url";
-import { hasAnalyticsConsent, setUserProperties, trackAppError, trackButtonClick, trackEvent, trackSocialOutbound } from "../analytics";
+import { beginAnalyticsGesture, hasAnalyticsConsent, setUserProperties, trackAppError, trackButtonClick, trackEvent, trackSocialOutbound } from "../analytics";
 
 beforeEach(() => {
   localStorage.clear();
@@ -117,6 +117,8 @@ describe("central analytics consent and privacy boundary", () => {
   });
   it.each([
     ["donation_click", "donation_click", { method: "gofundme", amount: 5, frequency: "one-time" }, { destination: "gofundme", tier: 5, frequency: "single", interaction_type: "intent" }],
+    // Legacy name is aliased to the canonical key event, never emitted as-is.
+    ["donate_click", "donation_click", { method: "gofundme", amount: 5, frequency: "one-time" }, { destination: "gofundme", tier: 5, frequency: "single", interaction_type: "intent" }],
     ["file_download", "resource_download", { file_name: "example.pdf", file_extension: "pdf" }, { file_name: "example.pdf", format: "pdf", guide_title: "example.pdf" }],
     ["phone_click", "helpline_engagement", { phone: "07700900123" }, { channel: "phone", interaction_type: "intent" }],
     ["email_click", "helpline_engagement", { email: "private@example.test" }, { channel: "email", interaction_type: "intent" }],
@@ -138,5 +140,71 @@ describe("central analytics consent and privacy boundary", () => {
   });
   it("ignores invalid event names without throwing", () => {
     allow(); expect(trackEvent("unsafe event name")).toBe(false); expect(sent()).toEqual([]);
+  });
+  it("counts one donate click once even if both legacy and canonical names fire in one gesture", () => {
+    allow();
+    const click = new MouseEvent("click", { bubbles: true });
+    document.body.addEventListener("click", () => {
+      beginAnalyticsGesture(click);
+      trackEvent("donate_click", { method: "gofundme" });
+      trackEvent("donation_click", { method: "gofundme" });
+    }, { once: true });
+    document.body.dispatchEvent(click);
+    expect(sent().map(call => call[1])).toEqual(["donation_click"]);
+  });
+  it("derives file_extension for generated downloads that only supply file_name", () => {
+    allow();
+    trackEvent("file_download", { file_name: "Joint_Pain_Tracker_LWA.PDF", source: "generated_pdf" });
+    expect(sent()[0]).toEqual(["event", "resource_download", expect.objectContaining({
+      file_name: "Joint_Pain_Tracker_LWA.PDF", file_extension: "pdf", format: "pdf", source: "generated_pdf",
+    })]);
+  });
+  it("counts a social email click once across delegated and component handlers", () => {
+    allow();
+    const click = new MouseEvent("click", { bubbles: true });
+    document.body.addEventListener("click", () => {
+      beginAnalyticsGesture(click);
+      trackEvent("email_click", { method: "email" });
+      trackEvent("social_media_click", { platform: "email", link_location: "footer_connect" });
+    }, { once: true });
+    document.body.dispatchEvent(click);
+    expect(sent().map(call => call[1])).toEqual(["helpline_engagement"]);
+    expect(sent()[0][2]).toMatchObject({ channel: "email", interaction_type: "intent" });
+  });
+  it("adds article_category, word_count_tier and reading_time_seconds to article page events", () => {
+    allow();
+    window.history.replaceState({}, "", "/blog/example-post");
+    document.head.innerHTML = '<meta property="article:section" content="Exercise">';
+    document.body.innerHTML = `<main><article>${"word ".repeat(1200)}</article></main>`;
+    trackEvent("page_view", { page_path: "/blog/example-post" });
+    trackEvent("article_read_progress", { scroll_threshold: 50 });
+    for (const call of sent()) {
+      expect(call[2]).toMatchObject({
+        article_category: "Exercise", word_count_tier: "1000_1499", reading_time_seconds: 360,
+      });
+    }
+    document.head.innerHTML = ""; document.body.innerHTML = "";
+  });
+  it("falls back to the URL section and omits article params off article pages", () => {
+    allow();
+    window.history.replaceState({}, "", "/conditions/gout");
+    document.body.innerHTML = `<main>${"word ".repeat(300)}</main>`;
+    trackEvent("page_view", { page_path: "/conditions/gout" });
+    expect(sent()[0][2]).toMatchObject({
+      article_category: "conditions", word_count_tier: "under_500", reading_time_seconds: 120,
+    });
+    window.history.replaceState({}, "", "/contact");
+    trackEvent("page_view", { page_path: "/contact" });
+    expect(sent()[1][2]).not.toHaveProperty("article_category");
+    expect(sent()[1][2]).not.toHaveProperty("word_count_tier");
+    document.body.innerHTML = "";
+  });
+  it("sends neither page views nor article engagement without consent", () => {
+    window.history.replaceState({}, "", "/blog/example-post");
+    document.body.innerHTML = `<main><article>${"word ".repeat(600)}</article></main>`;
+    expect(trackEvent("page_view", { page_path: "/blog/example-post" })).toBe(false);
+    expect(trackEvent("article_read_progress", { scroll_threshold: 25 })).toBe(false);
+    expect(sent()).toHaveLength(0);
+    document.body.innerHTML = "";
   });
 });

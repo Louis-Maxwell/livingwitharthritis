@@ -65,6 +65,7 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
   let pageSeen = false;
   let faqSeen = false;
   let breadcrumbSeen = false;
+  const articleIds = new Set<string>();
   const visit = (value: unknown): unknown => {
     if (Array.isArray(value)) return value.map(visit).filter(x => x !== null);
     if (!value || typeof value !== "object") return value;
@@ -74,13 +75,27 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
       if (breadcrumbSeen) return null;
       breadcrumbSeen = true;
     }
-    if (normaliseMedical && types.includes("FAQPage")) {
+    // One FAQPage and one page entity per route on every route, not only
+    // medical-normalised ones: static FAQ/page blocks also survive into
+    // hydration on blog, guide, diet and supplement routes, where the app
+    // emits its own copy. Review/date rewriting below stays medical-only.
+    // Static and app Article blocks for one post share the #article @id;
+    // keep the app-owned copy. Distinct @ids (article lists) are untouched.
+    if (types.some(t => ["Article", "BlogPosting", "NewsArticle"].includes(String(t))) && typeof node["@id"] === "string") {
+      if (articleIds.has(node["@id"])) return null;
+      articleIds.add(node["@id"]);
+    }
+    if (types.includes("FAQPage")) {
       if (faqSeen) return null;
       faqSeen = true;
     }
-    if (normaliseMedical && types.some(t => ["WebPage", "MedicalWebPage"].includes(String(t)))) {
+    if (types.some(t => ["WebPage", "MedicalWebPage", "AboutPage"].includes(String(t)))) {
       if (pageSeen) return null;
       pageSeen = true;
+      if (!normaliseMedical) {
+        if (Array.isArray(node["@graph"])) node["@graph"] = visit(node["@graph"]);
+        return node;
+      }
       node["@id"] = `${BASE}${route}#webpage`;
       node.url = `${BASE}${route}`;
       node["@type"] = ["/guides/benefits-pip", "/resources/pip-evidence-diary"].includes(route) ? "WebPage" : "MedicalWebPage";
@@ -90,7 +105,7 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
       delete node.reviewedBy;
       delete node.lastReviewed;
       if (review) {
-        node.reviewedBy = { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell", identifier: "HCPC PH128483" };
+        node.reviewedBy = { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" };
         node.lastReviewed = review;
       }
     }

@@ -226,7 +226,7 @@ export default function ExpertArticles() {
               "@type": "Article",
               "headline": a.title,
               "author": { "@type": "Organization", "name": a.author },
-              "datePublished": a.date,
+              "datePublished": { "March 2026": "2026-03", "February 2026": "2026-02", "January 2026": "2026-01", "December 2025": "2025-12" }[a.date] ?? a.date,
               "description": a.summary,
               "publisher": { "@type": "Organization", "name": "Living With Arthritis" }
             }

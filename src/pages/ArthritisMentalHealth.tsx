@@ -132,13 +132,13 @@ export default function ArthritisMentalHealth() {
       description: pillar.metaDescription,
       author: {
         '@type': 'Person',
-        name: 'Maxwell',
+        '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person',
+        name: 'Louis Maxwell',
         jobTitle: 'Band 8 Advanced Physiotherapy Practitioner',
         identifier: 'HCPC PH128483',
       },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-19',
-      dateModified: new Date().toISOString().slice(0, 10),
       mainEntityOfPage: `https://livingwitharthritis.org.uk${pillar.route}`,
     };
     const breadcrumb = buildBreadcrumb([
