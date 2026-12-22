@@ -65,7 +65,6 @@ export default function EditorialStandards() {
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
       </Helmet>
 
       <div className="min-h-dvh bg-background">
@@ -75,14 +74,13 @@ export default function EditorialStandards() {
         <main id="main-content" className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl">
           <header className="mb-10">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <ShieldCheck className="w-3 h-3" /> Trust &amp; Transparency
+              <ShieldCheck aria-hidden="true" className="w-3 h-3" /> Trust &amp; Transparency
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-4 leading-tight">
               Our editorial standards
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Each guide shows its own review status. Where Louis Maxwell, First
-              Contact Practitioner (HCPC PH128483), has completed and recorded a
+              Each guide shows its own review status. Where Louis Maxwell, {maxwell.title} ({maxwell.credential}), has completed and recorded a
               clinical review, his name and the review date appear on that page;
               updated text awaiting a fresh review is labelled as such. We identify sources
               for clinical recommendations and material factual claims, and link to
@@ -98,8 +96,7 @@ export default function EditorialStandards() {
 
           <Section icon={UserCheck} title="Medical review process">
             <p>
-              Guides are clinically reviewed by Louis Maxwell, First Contact
-              Practitioner (HCPC PH128483), page by page. A page only shows a reviewer and
+              Clinical review is carried out by Louis Maxwell, {maxwell.title} (HCPC PH128483), page by page. A page only shows a reviewer and
               review date when that review has been completed and recorded, and
               we revisit pages when NHS or NICE guidance changes.
             </p>
@@ -190,7 +187,7 @@ function Section({
     <section className="mb-10">
       <div className="flex items-center gap-3 mb-4">
         <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-          <Icon className="w-5 h-5 text-primary" />
+          <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
         </div>
         <h2 className="font-display text-xl md:text-2xl font-bold text-foreground">
           {title}

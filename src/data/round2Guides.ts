@@ -30,7 +30,7 @@ export const PIP_RESOURCES_PAGE: AnswerGuideCopy = {
   title: "PIP Help Compared: Where to Get PIP Guidance in the UK",
   h1: "PIP help compared: where to get guidance",
   breadcrumb: "PIP help compared",
-  description: "Compare the main sources of free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, plus how the PIP assessment process works for arthritis.",
+  description: "Compare free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, and what each covers.",
   answer: "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
   updatedAt: CHECKED,
   sourceLabel: "GOV.UK and charity pages",
@@ -70,7 +70,7 @@ export const NHS_GOUT_PAGE = { name: "NHS: Gout", url: "https://www.nhs.uk/condi
 
 export const SELF_MANAGEMENT_PAGE: AnswerGuideCopy = {
   path: "/guides/self-management-arthritis",
-  title: "Self-Management for Arthritis: Techniques That Help Day to Day",
+  title: "Self-Management for Arthritis in Day-to-Day Life",
   h1: "Self-management for arthritis: what helps day to day",
   breadcrumb: "Self-management for arthritis",
   description: "Self-management techniques for living with different types of arthritis: keeping active, pacing, managing pain, weight, sleep and planning for flares, based on NHS advice.",

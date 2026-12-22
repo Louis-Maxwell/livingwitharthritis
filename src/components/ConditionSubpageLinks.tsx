@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { resolveSeoRedirect } from "@/lib/seoRedirects";
-import { subpageSlugs, subpageLabel, conditionSubpages } from "@/data/conditionSubpages";
+import { subpageLabel, conditionSubpages, liveSubpageSlugsFor } from "@/data/conditionSubpages";
 
 interface Props {
   conditionSlug: string;
@@ -8,9 +8,11 @@ interface Props {
 }
 
 /**
- * Renders internal links to the 4 sub-pages (symptoms / treatment / exercises / diet)
- * of a given arthritis condition. Used on each top-level condition page to
- * surface the programmatic sub-pages and remove orphan-page warnings.
+ * Renders internal links to the live sub-pages (symptoms / treatment /
+ * exercises / diet) of a given arthritis condition. Subpages consolidated
+ * into the parent (RETIRED_CONDITION_SUBPAGES) are omitted. Used on each
+ * top-level condition page to surface the sub-pages and remove
+ * orphan-page warnings.
  */
 export default function ConditionSubpageLinks({ conditionSlug, conditionName }: Props) {
   if (!conditionSubpages[conditionSlug]) return null;
@@ -24,7 +26,7 @@ export default function ConditionSubpageLinks({ conditionSlug, conditionName }: 
         Deep-dive into each part of managing {conditionName.toLowerCase()}.
       </p>
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-        {subpageSlugs.map((s) => (
+        {liveSubpageSlugsFor(conditionSlug).map((s) => (
           <Link
             key={s}
             to={resolveSeoRedirect(`/conditions/${conditionSlug}/${s}`) ?? `/conditions/${conditionSlug}/${s}`}

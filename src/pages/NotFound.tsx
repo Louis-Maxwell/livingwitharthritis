@@ -16,7 +16,7 @@ const TOP_ARTICLES = [
   {
     to: "/guides/exercise",
     title: "Best exercises for arthritis",
-    blurb: "Low-impact routines for knees, hips and hands, clinically reviewed.",
+    blurb: "Low-impact routines for knees, hips and hands; each guide shows its review status.",
   },
   {
     to: "/guides/diet",
@@ -71,7 +71,7 @@ const NotFound = () => {
   return (
     <div className="min-h-dvh bg-background flex flex-col">
       <SeoHead
-        title="Page not found | Living With Arthritis"
+        title="Page Not Found (404) | Living With Arthritis"
         includeSiteName={false}
         description="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead."
         path={location.pathname}
@@ -132,7 +132,7 @@ const NotFound = () => {
                   <p className="font-semibold text-foreground">{a.title}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{a.blurb}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                    Read now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    Read now <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </Link>
               </li>

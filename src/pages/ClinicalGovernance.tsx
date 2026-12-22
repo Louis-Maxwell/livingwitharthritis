@@ -14,10 +14,12 @@ const ClinicalGovernance = () => (
     <section>
       <h2>Who reviews our guides</h2>
       <p>
-        Every health guide on this site is clinically reviewed by Louis Maxwell, an HCPC-registered
-        physiotherapist (registration number PH128483). You can read more on his{" "}
-        <Link to="/authors/maxwell">reviewer profile</Link>. Each guide shows who reviewed it, the date it
-        was last reviewed and the date its next review is due.
+        Louis Maxwell, an HCPC-registered physiotherapist (registration number PH128483), is
+        currently the only clinical reviewer for this site. You can read more on his{" "}
+        <Link to="/authors/maxwell">reviewer profile</Link>. A guide is clinically reviewed only
+        where its page names the reviewer and records a review date; pages without that record
+        have not had a recorded clinical review, and updated text awaiting a fresh review is
+        labelled as such.
       </p>
     </section>
     <section>
@@ -41,9 +43,9 @@ const ClinicalGovernance = () => (
     <section>
       <h2>Review cycle</h2>
       <p>
-        Each guide is reviewed at least every {REVIEW_CYCLE_MONTHS} months. The &ldquo;Next review&rdquo; date shown
-        on a guide is its last review date plus {REVIEW_CYCLE_MONTHS} months. We review a guide sooner if NHS or NICE
-        guidance changes or if someone reports a problem.
+        Where a guide has a recorded clinical review, its &ldquo;Next review&rdquo; date is its last
+        review date plus {REVIEW_CYCLE_MONTHS} months. We aim to revisit reviewed guides within that
+        cycle, and sooner if NHS or NICE guidance changes or if someone reports a problem.
       </p>
     </section>
     <section>

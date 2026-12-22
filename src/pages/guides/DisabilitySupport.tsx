@@ -33,7 +33,7 @@ export default function DisabilitySupport() {
       description: DIS_RIGHTS_DESCRIPTION,
       inLanguage: 'en-GB',
       author: { '@type': 'Organization', name: 'Living With Arthritis Editorial Team' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-22', dateModified: '2026-10-10',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/disability-support',
     };

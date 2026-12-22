@@ -1,0 +1,16 @@
+# Edge worker for real 404s, case redirects and (in a later change) security headers.
+# Generate the script first: node scripts/build-cf-worker.mjs
+# Deploy (needs a Cloudflare login; not run from CI):
+#   npx wrangler deploy
+name = "lwa-edge"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-12-12"
+workers_dev = false
+
+[[routes]]
+pattern = "livingwitharthritis.org.uk/*"
+zone_name = "livingwitharthritis.org.uk"
+
+[[routes]]
+pattern = "www.livingwitharthritis.org.uk/*"
+zone_name = "livingwitharthritis.org.uk"

@@ -35,7 +35,7 @@ export default function HomeToolsBand() {
           </p>
           <h2
             id="home-tools-heading"
-            className="font-display font-bold text-2xl md:text-3xl text-foreground"
+            className="font-display font-bold text-3xl md:text-4xl tracking-tight text-foreground"
           >
             Practical tools to get unstuck
           </h2>
@@ -54,7 +54,7 @@ export default function HomeToolsBand() {
                   className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary"
                   aria-hidden="true"
                 >
-                  <Icon className="h-5 w-5" />
+                  <Icon aria-hidden="true" className="h-5 w-5" />
                 </span>
                 <span className="font-bold text-foreground group-hover:text-primary transition-colors">
                   {title}

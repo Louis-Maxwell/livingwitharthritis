@@ -11,7 +11,7 @@ describe('Biologic safety editorial boundaries', () => {
     expect(post.reviewer_credentials).toBeNull();
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
-    expect(post.cover).toBe('lwa-title-biologic-safety.webp');
+    expect(post.cover).toBe('cover-biologic-side-effects-infections-injections-and-monitoring.webp');
   });
   it('puts emergency and urgent routes before general advice', () => {
     expect(post.content.indexOf('Call 999')).toBeLessThan(post.content.indexOf('Who this article is for'));

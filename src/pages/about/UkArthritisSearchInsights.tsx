@@ -90,7 +90,6 @@ export default function UkArthritisSearchInsights() {
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
         <link rel="canonical" href={URL} />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
       </Helmet>
 
       <div className="min-h-dvh bg-background">
@@ -203,7 +202,7 @@ export default function UkArthritisSearchInsights() {
                 average. Deprived areas also concentrate MSK burden (OHID; Arthritis UK
                 State of MSK Health 2025).
               </p>
-              <div className="overflow-x-auto not-prose my-6">
+              <div className="overflow-x-auto not-prose my-6" tabIndex={0} role="region" aria-label="Search insights table">
                 <table className="w-full text-sm border border-border/40 rounded-lg overflow-hidden">
                   <thead className="bg-muted/40 text-left">
                     <tr>

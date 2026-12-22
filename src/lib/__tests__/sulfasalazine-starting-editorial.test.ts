@@ -33,6 +33,6 @@ describe('sulfasalazine starting-treatment editorial boundaries', () => {
     expect(post.content).toContain('men do not routinely have to stop');
     expect(post.citations).toHaveLength(10);
     expect(post.key_takeaways).toHaveLength(3);
-    expect(post.cover).toBe('lwa-title-starting-sulfasalazine.webp');
+    expect(post.cover).toBe('cover-sulfasalazine-for-arthritis-what-to-expect.webp');
   });
 });

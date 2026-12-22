@@ -1,0 +1,30 @@
+/* Print styles for the My Flare Plan builder (/tools/flare-plan-builder).
+ * On screen the wizard is shown and the plan sits below it. When printing,
+ * only the filled-in plan prints: the header, hero, wizard, embed section,
+ * related links and footer are hidden (they carry the global .no-print
+ * class, enforced by src/index.css), and the plan prints cleanly in
+ * black and white.
+ */
+
+@media print {
+  #flare-plan-print {
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  #flare-plan-print table {
+    page-break-inside: auto;
+  }
+
+  #flare-plan-print tr {
+    page-break-inside: avoid;
+  }
+
+  #flare-plan-print h3 {
+    break-after: avoid;
+  }
+
+  #flare-plan-print section {
+    break-inside: avoid-page;
+  }
+}

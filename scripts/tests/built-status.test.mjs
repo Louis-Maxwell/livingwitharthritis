@@ -47,10 +47,18 @@ test("vercel.json is the redirect map, with no SPA rewrite and no locale splat",
       asVercel,
     );
   }
-  assert.equal(
-    committed.redirects.some((rule) => rule.source === "/es/conditions/osteoarthritis"),
-    false,
-  );
+  // Retired translated stubs: exact locale routes 301 to the English
+  // equivalents, while the locale splats above stay out of vercel.json.
+  for (const locale of ["/es", "/fr", "/de", "/pt"]) {
+    assert.deepEqual(
+      committed.redirects.find((rule) => rule.source === locale),
+      { source: locale, destination: "/", statusCode: 301 },
+    );
+    assert.deepEqual(
+      committed.redirects.find((rule) => rule.source === `${locale}/conditions/osteoarthritis`),
+      { source: `${locale}/conditions/osteoarthritis`, destination: "/conditions/osteoarthritis", statusCode: 301 },
+    );
+  }
   assert.ok(committed.redirects.some((rule) => rule.source === "/product/:path*" && rule.destination === "/supplements"));
 });
 
@@ -66,7 +74,7 @@ test("redirects win over a stub file and unknown paths are a real 404", async ()
     );
     writeFileSync(
       join(dist, "404.html"),
-      '<!doctype html><title>Page not found | Living With Arthritis</title><meta name="robots" content="noindex, nofollow" /><h1>We could not find that page</h1>',
+      '<!doctype html><title>Page Not Found (404) | Living With Arthritis</title><meta name="robots" content="noindex, nofollow" /><h1>We could not find that page</h1>',
     );
     writeFileSync(
       join(dist, "shop/index.html"),

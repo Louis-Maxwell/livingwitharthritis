@@ -124,6 +124,14 @@ describe("public SEO / AEO identity", () => {
     expect(org.founder).toEqual(ORGANIZATION_PAYLOAD.founder);
     expect(org.identifier).toEqual(ORGANIZATION_PAYLOAD.identifier);
     expect(org.email).toBe(ORGANIZATION_PAYLOAD.email);
+    // Non-JS crawlers only see the static copy: helpline contactPoint and
+    // hours (Mon–Fri 10:00–16:00) must not exist solely in the runtime payload.
+    expect(org.contactPoint).toEqual(ORGANIZATION_PAYLOAD.contactPoint);
+    expect(org.areaServed).toEqual(ORGANIZATION_PAYLOAD.areaServed);
+    expect(org.description).toBe(ORGANIZATION_PAYLOAD.description);
+    expect(org.disambiguatingDescription).toBe(
+      ORGANIZATION_PAYLOAD.disambiguatingDescription,
+    );
   });
 
   it("ships a WebSite node without SearchAction (SPA search is not crawlable)", () => {
@@ -135,6 +143,39 @@ describe("public SEO / AEO identity", () => {
     expect(WEBSITE_PAYLOAD.name).toBe("Living With Arthritis");
     expect(WEBSITE_PAYLOAD.about).toEqual(
       expect.arrayContaining(["Osteoarthritis", "Frailty and musculoskeletal health"]),
+    );
+  });
+
+  it("ships exactly one Organization/WebSite graph — no stale un-identified ld+json", () => {
+    // A stale @graph (favicon logo, self-only sameAs, SearchAction to
+    // SPA-only /search) used to duplicate/conflict with the lockstep copies
+    // on every page and was removed; guard against it coming back.
+    const scripts = [
+      ...indexHtml.matchAll(
+        /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi,
+      ),
+    ];
+    expect(scripts.length).toBeGreaterThan(0);
+    for (const [tag, body] of scripts) {
+      expect(tag).toMatch(/id="/);
+      const parsed = JSON.parse(body);
+      expect(parsed).not.toHaveProperty("@graph");
+      expect(JSON.stringify(parsed)).not.toContain("SearchAction");
+      expect(JSON.stringify(parsed)).not.toContain("favicon.svg");
+    }
+  });
+
+  it("ships no duplicate Organization/WebSite graph outside the id'd static copies", () => {
+    // Regression guard for the stale @graph block removed 10 Dec 2026: it
+    // duplicated the Organization node with a favicon logo and a self-only
+    // sameAs, and carried an invalid SearchAction to the SPA-only /search.
+    // The only Organization/WebSite JSON-LD in index.html must be the id'd
+    // static copies kept in lockstep with the TS payload (checked above).
+    expect(indexHtml).not.toContain('<script type="application/ld+json">');
+    expect(indexHtml).not.toContain('"potentialAction"');
+    expect(indexHtml).not.toContain('"/search?q={search_term_string}"');
+    expect(indexHtml).not.toContain(
+      '"logo": "https://livingwitharthritis.org.uk/favicon.svg"',
     );
   });
 

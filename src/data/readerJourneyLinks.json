@@ -1,4 +1,8 @@
 {
+  "/guides/newly-diagnosed": [
+    { "href": "/guides/arthritis-diagnosis-guide", "title": "How arthritis is diagnosed" },
+    { "href": "/guides/first-rheumatology-appointment", "title": "How to prepare for your first rheumatology appointment" }
+  ],
   "/blog/pip-for-arthritis-uk": [
     { "href": "/guides/benefits-pip", "title": "How to claim PIP for arthritis: step-by-step guide" },
     { "href": "/resources/pip-evidence-diary", "title": "Printable PIP evidence diary" },

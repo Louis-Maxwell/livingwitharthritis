@@ -1,5 +1,5 @@
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { Suspense, useEffect } from "react";
+import { Suspense } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
@@ -15,7 +15,6 @@ import InternalLinks from "@/components/InternalLinks";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 import { CONTACT_PHONE, CONTACT_PHONE_E164 } from "@/config/contact";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
@@ -91,7 +90,7 @@ const ABOUT_FAQS = [
   {
     question: "Who reviews your medical content?",
     answer:
-      "Clinical review is led by Maxwell, a Band 8 Advanced Practice Physiotherapist registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
+      "Clinical review is led by Louis Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
   },
   {
     question: "What is free, and what might cost money?",
@@ -138,14 +137,15 @@ const teamMembers = [
   },
   {
     name: "Louis Maxwell",
-    role: "Operations Director · Band 8 Advanced Practice Physiotherapist",
+    role: "Operations Director · Band 8 Advanced Physiotherapy Practitioner",
     credentials: "HCPC PH128483 · Chartered Society of Physiotherapy",
     bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are building this with you.",
   },
 ];
 
 const AboutUs = () => {
-  useEffect(() => injectJsonLd("ld-charity-about", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const { data: sections = [], isLoading } = useQuery<AboutSection[]>({
     queryKey: ["about_us_sections"],
     queryFn: async () => [] as AboutSection[],
@@ -181,7 +181,6 @@ const AboutUs = () => {
         <meta name="twitter:description" content="Meet Living With Arthritis, registered charity 1218461. Learn about our team, clinical review process and free guides on pain, exercise, diet and benefits." />
         <meta name="twitter:image:alt" content="Living With Arthritis logo" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href={`${CHARITY.siteUrl}/about`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "AboutPage",
@@ -192,24 +191,7 @@ const AboutUs = () => {
           "primaryImageOfPage": ABOUT_LOGO_OBJECT,
           "mainEntity": {
             "@id": `${CHARITY.siteUrl}/#organization`,
-            "@type": "NGO",
-            "name": CHARITY.legalName,
-            "foundingDate": String(CHARITY.foundedYear),
-            "url": CHARITY.siteUrl,
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "GB-CHC",
-              "value": CHARITY.number,
-              "url": CHARITY.registerUrl,
-            },
-            "areaServed": { "@type": "Country", "name": "United Kingdom" },
-            "founder": { "@type": "Person", "name": "David Williams" },
-            "employee": {
-              "@type": "Person",
-              "@id": `${CHARITY.siteUrl}/authors/maxwell#person`,
-              "name": "Louis Maxwell",
-              "jobTitle": "Operations Director",
-            },
+            "@type": "Organization",
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
               "name": "Free arthritis resources",
@@ -220,7 +202,7 @@ const AboutUs = () => {
                 "itemOffered": { "@type": "CreativeWork", "name": item.label, "url": `${CHARITY.siteUrl}${item.href}` },
               })),
             },
-          }
+          },
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -234,6 +216,7 @@ const AboutUs = () => {
 
       <div className="min-h-dvh bg-background">
         <Header />
+        <main id="main-content" tabIndex={-1}>
         <PageHero
           gradient="from-primary/8 via-background to-primary/5"
           pattern="dots"
@@ -241,18 +224,18 @@ const AboutUs = () => {
             <div className="flex items-center gap-3 flex-wrap">
               <Link to="/">
                 <Button variant="ghost" size="sm" className="rounded-full text-muted-foreground hover:text-foreground -ml-2">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Home
+                  <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-2" />
+                  Back to Living With Arthritis home
                 </Button>
               </Link>
               <Badge className="bg-secondary/10 text-secondary border-0 text-xs font-bold px-3 py-1.5">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Est. 2026
               </Badge>
             </div>
           }
           title={<>About Living With Arthritis</>}
-          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered Band 8 Advanced Practice Physiotherapist, reviews our clinical content. We are an independent charity, building this with you."
+          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered Band 8 Advanced Physiotherapy Practitioner, reviews our clinical content. We are an independent charity, building this with you."
         >
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {impactStats.map((stat) => (
@@ -443,7 +426,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-4">
-                <Users className="w-3 h-3 mr-1.5" />
+                <Users aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Team
               </Badge>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-3">
@@ -493,7 +476,7 @@ const AboutUs = () => {
                   <div className="p-6 rounded-2xl border border-border/20 bg-card hover:shadow-md transition-shadow">
                     <div className="flex items-center gap-4 mb-4">
                       <div className="w-12 h-12 rounded-xl bg-primary/8 flex items-center justify-center">
-                        <Award className="w-5 h-5 text-primary" />
+                        <Award aria-hidden="true" className="w-5 h-5 text-primary" />
                       </div>
                       <div>
                         <p className="text-sm font-bold text-foreground">{member.name}</p>
@@ -535,7 +518,7 @@ const AboutUs = () => {
                       <div className={`bg-gradient-to-br ${gradient} border rounded-2xl p-6 md:p-8 hover:shadow-md transition-shadow duration-300`}>
                         <div className="flex items-start gap-4">
                           <div className={`w-11 h-11 rounded-xl ${iconColor} flex items-center justify-center shrink-0`}>
-                            <Icon className="w-5 h-5" />
+                            <Icon aria-hidden="true" className="w-5 h-5" />
                           </div>
                           <div className="flex-1 min-w-0">
                             <h2 className="text-lg font-bold text-foreground mb-2 tracking-tight">{section.title}</h2>
@@ -560,7 +543,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl relative z-10">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-16">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-5 tracking-widest uppercase">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Journey
               </Badge>
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-foreground tracking-tight leading-[1.05]">
@@ -606,7 +589,7 @@ const AboutUs = () => {
                       <div className="group relative bg-card border border-border/30 rounded-2xl p-6 md:p-8 shadow-md hover:shadow-large hover:-translate-y-1 transition-all duration-500">
                         {isLatest && (
                           <span className="absolute -top-3 right-6 md:right-auto md:left-6 inline-flex items-center gap-1 bg-primary text-primary-foreground text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full shadow-sm">
-                            <Sparkles className="w-2.5 h-2.5" /> The Year Ahead
+                            <Sparkles aria-hidden="true" className="w-2.5 h-2.5" /> The Year Ahead
                           </span>
                         )}
                         <span className="block text-[10px] font-extrabold text-primary tracking-[0.25em] uppercase mb-2">
@@ -645,7 +628,7 @@ const AboutUs = () => {
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
               <div className="rounded-2xl bg-gradient-to-br from-primary/8 via-background to-secondary/8 border border-border/20 p-8 md:p-12 relative overflow-hidden text-center">
                 <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary" />
-                <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+                <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
                 <h2 className="text-2xl font-extrabold text-foreground mb-3">Join Our Mission</h2>
                 <p className="text-sm text-muted-foreground mb-6 leading-relaxed max-w-md mx-auto">
                   Every donation, share, and volunteer hour brings us closer to a world where arthritis no longer limits anyone's potential.
@@ -653,7 +636,7 @@ const AboutUs = () => {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Button asChild className="btn-primary-cta rounded-full px-8 h-11 text-sm font-bold">
                     <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">
-                      <Heart className="w-4 h-4 mr-2" />
+                      <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
                       Donate Now
                       <span className="sr-only"> (opens in a new tab)</span>
                     </a>
@@ -678,7 +661,7 @@ const AboutUs = () => {
               <div className="border border-border rounded-lg p-6 bg-background">
                 <h3 className="text-xl font-bold mb-1">Louis Maxwell</h3>
                 <p className="text-primary font-semibold mb-3 text-sm">
-                  Operations Director · Band 8 Advanced Practice Physiotherapist · HCPC PH128483 · CSP Member
+                  Operations Director · Band 8 Advanced Physiotherapy Practitioner · HCPC PH128483 · CSP Member
                 </p>
                 <p className="text-sm text-muted-foreground mb-4">
                   Clinical review &amp; a human reply when you write in
@@ -693,7 +676,7 @@ const AboutUs = () => {
                 <ul className="text-xs text-muted-foreground list-disc list-inside space-y-1">
                   <li>HCPC Registration: PH128483</li>
                   <li>CSP Member (Chartered Society of Physiotherapy)</li>
-                  <li>Band 8 Advanced Practice Physiotherapist</li>
+                  <li>Band 8 Advanced Physiotherapy Practitioner</li>
                 </ul>
               </div>
               <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 flex items-center justify-center">
@@ -716,7 +699,7 @@ const AboutUs = () => {
             <p className="text-muted-foreground leading-relaxed mb-4">
               Clinical review is led by one named, registered clinician rather than
               an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
-              Operations Director, Band 8 Advanced Practice Physiotherapist and an
+              Operations Director, Band 8 Advanced Physiotherapy Practitioner and an
               HCPC-registered physiotherapist (PH128483), and a member of the
               Chartered Society of Physiotherapy — reviews our clinical guides
               page by page.
@@ -738,11 +721,35 @@ const AboutUs = () => {
               <Link to="/editorial-standards" className="text-primary underline underline-offset-2">
                 editorial standards
               </Link>
-              , or see{" "}
+              , the{" "}
+              <Link to="/evidence-register" className="text-primary underline underline-offset-2">
+                evidence register
+              </Link>
+              , the{" "}
+              <Link to="/corrections-policy" className="text-primary underline underline-offset-2">
+                corrections policy
+              </Link>
+              , or{" "}
               <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
                 Louis Maxwell&rsquo;s reviewer profile
               </Link>
-              .
+              . For local services see{" "}
+              <Link to="/trusted-local-services" className="text-primary underline underline-offset-2">
+                trusted local services
+              </Link>
+              . Answer engines can start at{" "}
+              <Link to="/ai" className="text-primary underline underline-offset-2">
+                our AI guidance
+              </Link>
+              . Symptom questions start at the{" "}
+              <Link to="/symptoms" className="text-primary underline underline-offset-2">
+                symptoms guide
+              </Link>
+              , and the{" "}
+              <Link to="/magazine" className="text-primary underline underline-offset-2">
+                monthly magazine
+              </Link>
+              {" "}is free to read.
             </p>
           </div>
         </section>
@@ -780,6 +787,7 @@ const AboutUs = () => {
         <InternalLinks />
 
         <NextReadStrip currentPath="/about" />
+        </main>
         <Footer />
       </div>
     </>

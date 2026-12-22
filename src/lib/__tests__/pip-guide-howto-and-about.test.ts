@@ -55,6 +55,8 @@ describe("/about free-offer answer", () => {
     expect(data["/about"].faqs).toEqual((aeo.faqs ?? []).map((f) => ({ q: f.q, a: f.a })));
     const org = data["/about"].organization as Record<string, unknown>;
     expect((org.founder as { name: string }).name).toBe("David Williams");
-    expect((org.employee as { jobTitle: string }).jobTitle).toBe("Operations Director");
+    expect(org.employee).toMatchObject({
+      jobTitle: ["Operations Director", "Band 8 Advanced Physiotherapy Practitioner"],
+    });
   });
 });

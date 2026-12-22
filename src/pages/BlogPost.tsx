@@ -2,7 +2,7 @@ import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
-import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
+import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useEffect, useState } from "react";
@@ -31,6 +31,7 @@ import { htmlToPlainText } from "@/lib/sanitize";
 import { useBlogArticle } from "@/hooks/useBlogArticle";
 import { useBlogViews } from "@/hooks/useBlogViews";
 import SocialShareButtons from "@/components/SocialShareButtons";
+import { FACEBOOK_PAGE_URL, SOCIAL_LINKS } from "@/config/social-media";
 import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import ArticleBookmarkButton from "@/components/blog/ArticleBookmarkButton";
@@ -298,18 +299,17 @@ const BlogPost = () => {
   const authorCreds = /PH123456/i.test(rawAuthorCreds)
     ? "Editorial content"
     : rawAuthorCreds;
-  const MAXWELL_NAME = "Louis Maxwell";
-  const MAXWELL_CREDS = "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member";
-  const rawReviewerName = article.reviewed_by || "";
-  const rawReviewerCreds = article.reviewer_credentials || "";
-  // Normalise any legacy placeholder credentials to the verified clinician
-  const isPlaceholderReviewer =
-    /sarah\s+jennings/i.test(rawReviewerName) || /PH123456/i.test(rawReviewerCreds);
-  const reviewerName = isPlaceholderReviewer ? MAXWELL_NAME : rawReviewerName;
-  const reviewerCreds = isPlaceholderReviewer ? MAXWELL_CREDS : rawReviewerCreds;
-  // Every published guide has been clinically reviewed by Louis Maxwell (Oct 2026).
+  // Reviewer identity is taken exactly as recorded on the post. A legacy
+  // placeholder reviewer must never be normalised into the verified
+  // clinician: without a verified name, credentials and review date the
+  // post simply does not claim clinical review.
+  const reviewerName = article.reviewed_by || "";
+  const reviewerCreds = article.reviewer_credentials || "";
+  // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
-  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote;
+  const blogLastReviewedEarly = editorialReviewNote ? undefined :
+    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote && Boolean(blogLastReviewedEarly);
   const selfReview = isDisclosedSelfReview(authorName, reviewerName);
   const citations = Array.isArray(article.citations)
     ? article.citations.filter(
@@ -319,8 +319,16 @@ const BlogPost = () => {
     : [];
   const dateModifiedIso = updatedAtRaw || article.date;
   // Only an explicitly recorded date establishes when clinical review occurred.
-  const blogLastReviewed = editorialReviewNote ? undefined :
-    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const blogLastReviewed = blogLastReviewedEarly;
+  // PDF/print stamp: "Last reviewed" only for a verified, recorded review.
+  // Unrecorded posts get an honest status plus their update date, never a
+  // modified date relabelled as a review date.
+  const pdfDateLine = `${
+    editorialReviewNote ||
+    (hasVerifiedReviewer && blogLastReviewed
+      ? `Last reviewed: ${String(blogLastReviewed).slice(0, 10)}`
+      : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
+  } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
 
   const isMaxwellAuthor =
@@ -459,26 +467,37 @@ const BlogPost = () => {
         <header className="border-b border-border/30">
           <div className="container mx-auto px-5 sm:px-6 md:px-10 max-w-[1100px]">
           <div className="max-w-[760px]">
-            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden">
-              <Link to="/" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link to="/blog" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Guides</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
+            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden whitespace-nowrap overflow-hidden">
+              <Link to="/" className="hidden sm:inline hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
+              <ChevronRight className="hidden sm:inline w-3 h-3" aria-hidden="true" />
+              <Link to="/blog" className={`${topicKey ? "hidden sm:inline" : ""} hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm`}>Guides</Link>
+              <ChevronRight className={`${topicKey ? "hidden sm:inline" : ""} w-3 h-3`} aria-hidden="true" />
               {topicKey && (
                 <>
-                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
-                  <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm shrink-0">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
+                  <ChevronRight className="w-3 h-3 shrink-0" aria-hidden="true" />
                 </>
               )}
-              <span className="text-foreground/70 truncate max-w-[200px]" aria-current="page">{article.title}</span>
+              <span className="text-foreground/70 truncate" aria-current="page">{article.title}</span>
             </nav>
 
             <div className="pb-6 md:pb-8">
+              {/* The site header already announces the charity; this mark brands the article only. */}
+              <img
+                data-blog-brand-badge
+                src="/brand/lwa-blog-rectangular-logo.svg"
+                width={1440}
+                height={520}
+                alt=""
+                decoding="async"
+                {...({ fetchpriority: "low" } as Record<string, string>)}
+                className="mb-3 block h-auto w-40 max-w-full sm:w-52"
+              />
               {article.category && (
                 topicKey ? (
                   <Link
                     to={`/blog/category/${topicKey}`}
-                    className="mb-3 inline-flex min-h-11 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary hover:bg-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:bg-primary/15 no-print print:hidden"
+                    className="mb-3 inline-flex min-h-11 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:bg-primary/15 no-print print:hidden"
                   >
                     {article.category}
                   </Link>
@@ -544,30 +563,30 @@ const BlogPost = () => {
                   <>
                     <div className="hidden sm:block w-px h-8 bg-border/40" />
                     <div className="flex flex-col items-start gap-2 px-4 py-3 rounded-2xl bg-primary/5 border border-primary/10 w-fit max-w-full">
-                      <BookOpen className="w-3.5 h-3.5 text-primary" />
+                      <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-primary" />
                       <Link to="/authors/maxwell" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
                         {selfReview
-                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Practice Physiotherapist). ${SELF_REVIEW_DISCLOSURE}`
-                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Practice Physiotherapist)`}
+                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner). ${SELF_REVIEW_DISCLOSURE}`
+                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner)`}
                       </Link>
-                      {(blogLastReviewed || dateModifiedIso) && (
-                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed || dateModifiedIso).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed || dateModifiedIso))}</span>
+                      {blogLastReviewed && (
+                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed))}</span>
                       )}
                     </div>
                   </>
                 )}
 
                 {slug && (
-                  <div className="sm:ml-auto no-print print:hidden">
+                  <div className="hidden md:block sm:ml-auto no-print print:hidden">
                     <ArticleBookmarkButton slug={slug} title={article.title} prominent />
                   </div>
                 )}
               </div>
 
-              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px]" />
+              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px] hidden md:block" />
 
               {slug && (
-                <div className="no-print print:hidden mt-4">
+                <div className="no-print print:hidden mt-4 hidden md:block">
                   <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header" variant="compact" />
                 </div>
               )}
@@ -605,6 +624,18 @@ const BlogPost = () => {
               {readableParagraphs(directAnswer).map((paragraph, index) => <p key={index} className="mb-4 last:mb-0">{paragraph}</p>)}
             </AnswerBox>
           )}
+          <aside className="my-6 rounded-xl border border-border bg-muted/40 p-4 text-sm" aria-label="Follow Living With Arthritis">
+            <p className="font-medium text-foreground">Follow Living With Arthritis for free, NHS-based tips on joints, strength and healthy ageing.</p>
+            <p className="mt-2 flex flex-wrap gap-3">
+              <a className="underline" href={FACEBOOK_PAGE_URL}>Facebook</a>
+              <a className="underline" href={SOCIAL_LINKS.youtube.url}>YouTube</a>
+            </p>
+          </aside>
+          <div className="md:hidden no-print print:hidden space-y-3 mb-6">
+            {slug && <ArticleBookmarkButton slug={slug} title={article.title} prominent />}
+            <ArticleVoiceover id="listen-mobile" slug={article.slug} text={htmlContent} className="max-w-[640px]" />
+            {slug && <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header-mobile" variant="compact" />}
+          </div>
           {keyTakeaways.length >= 3 && (
             <KeyTakeaways html="" title={article.title} items={keyTakeaways} heading={editorialReviewNote ? "Key takeaways" : "Key clinical takeaways"} />
           )}
@@ -625,7 +656,7 @@ const BlogPost = () => {
           </div>
 
           <div className="no-print mb-6 flex flex-wrap justify-end gap-2">
-            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} dateLine={`${editorialReviewNote || `Last reviewed: ${blogLastReviewed || dateModifiedIso || article.date}`} · Downloaded: ${new Date().toLocaleDateString("en-GB")}`} />
+            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} dateLine={pdfDateLine} />
             <Button
               variant="outline"
               size="sm"
@@ -641,7 +672,7 @@ const BlogPost = () => {
           {hasVerifiedReviewer && (
             <MedicalReviewBadge
               reviewer={reviewerName}
-              title="Band 8 Advanced Practice Physiotherapist"
+              title="Band 8 Advanced Physiotherapy Practitioner"
               credential="HCPC PH128483"
               authorSlug="maxwell"
               date={updatedDate ?? publishDate}
@@ -801,7 +832,7 @@ const BlogPost = () => {
               html={htmlContent}
               slug={slug ?? "article"}
               label="Download this guide (PDF)"
-              dateLine={`${editorialReviewNote || `Last reviewed: ${blogLastReviewed || dateModifiedIso || article.date}`} · Downloaded: ${new Date().toLocaleDateString("en-GB")}`}
+              dateLine={pdfDateLine}
             />
           </section>
 

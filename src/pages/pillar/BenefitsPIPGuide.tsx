@@ -90,7 +90,6 @@ export default function BenefitsPIPGuide() {
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/guides/benefits-pip" />
       <meta property="og:title" content={PIP_GUIDE_META_TITLE} />
       <meta property="og:description" content={PIP_GUIDE_DESCRIPTION} />
 
@@ -231,7 +230,8 @@ export default function BenefitsPIPGuide() {
         <ArticleCitations citations={CITATIONS_PIP_CLAIM} />
         <EducationalDisclaimerBox reviewStatus="pending" pendingText="Clinical review date not recorded." />
       </div>
-<GuideOnwardJourney currentPath="/guides/benefits-pip" />
+<nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
+      <GuideOnwardJourney currentPath="/guides/benefits-pip" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>
   );

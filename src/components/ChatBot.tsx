@@ -106,7 +106,7 @@ const ChatMessage = ({ message, isLatest, isStreaming, sessionKey, previousUserM
           isUser ? "bg-primary text-primary-foreground" : "bg-primary/8 text-primary",
         )}
       >
-        {isUser ? <User className="h-3.5 w-3.5" /> : <Heart className="h-3.5 w-3.5" />}
+        {isUser ? <User aria-hidden="true" className="h-3.5 w-3.5" /> : <Heart aria-hidden="true" className="h-3.5 w-3.5" />}
       </div>
 
       <div className="min-w-0 max-w-[85%] flex flex-col break-words">
@@ -253,11 +253,11 @@ export function ChatBot() {
               aria-label="Open past conversations"
               className="text-primary-foreground hover:text-primary-foreground p-2.5 -ml-1 rounded-lg hover:bg-background/10 transition-colors min-h-11 min-w-11 inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground/40"
             >
-              <History className="h-4 w-4" />
+              <History aria-hidden="true" className="h-4 w-4" />
             </button>
           )}
           <div className="h-9 w-9 rounded-full bg-background/15 flex items-center justify-center">
-            <Heart className="h-4.5 w-4.5 text-primary-foreground" />
+            <Heart aria-hidden="true" className="h-4.5 w-4.5 text-primary-foreground" />
           </div>
           <div>
             <h2 className="font-semibold text-sm text-primary-foreground leading-tight">Help & Support</h2>
@@ -276,7 +276,7 @@ export function ChatBot() {
             aria-label="Start a new chat"
             className="text-primary-foreground hover:text-primary-foreground p-2.5 rounded-lg hover:bg-background/10 transition-colors min-h-11 min-w-11 inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground/40"
           >
-            <Plus className="h-3.5 w-3.5" />
+            <Plus aria-hidden="true" className="h-3.5 w-3.5" />
           </button>
           {messages.length > 0 && (
             <button
@@ -285,7 +285,7 @@ export function ChatBot() {
               aria-label="Clear messages"
               className="text-primary-foreground hover:text-primary-foreground p-2.5 rounded-lg hover:bg-background/10 transition-colors min-h-11 min-w-11 inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground/40"
             >
-              <Trash2 className="h-3.5 w-3.5" />
+              <Trash2 aria-hidden="true" className="h-3.5 w-3.5" />
             </button>
           )}
         </div>
@@ -318,7 +318,7 @@ export function ChatBot() {
                   aria-label="Close history"
                   className="text-muted-foreground hover:text-foreground p-1 rounded-md hover:bg-muted transition-colors"
                 >
-                  <X className="h-4 w-4" />
+                  <X aria-hidden="true" className="h-4 w-4" />
                 </button>
               </div>
               <button
@@ -328,7 +328,7 @@ export function ChatBot() {
                 }}
                 className="flex items-center gap-2 mx-3 mt-3 px-3 py-2 text-sm text-foreground border border-border/50 rounded-lg hover:bg-muted/40 transition-colors"
               >
-                <Plus className="h-3.5 w-3.5" />
+                <Plus aria-hidden="true" className="h-3.5 w-3.5" />
                 New chat
               </button>
               <ScrollArea className="flex-1 mt-2">
@@ -355,7 +355,7 @@ export function ChatBot() {
                           aria-label="Delete conversation"
                           className="opacity-0 group-hover:opacity-100 text-muted-foreground hover:text-destructive p-1.5 mr-1 rounded-md transition-all"
                         >
-                          <Trash2 className="h-3.5 w-3.5" />
+                          <Trash2 aria-hidden="true" className="h-3.5 w-3.5" />
                         </button>
                       </div>
                     ))
@@ -412,7 +412,7 @@ export function ChatBot() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" />
                         <div className="absolute bottom-1.5 left-2 h-6 w-6 rounded-md bg-primary/90 flex items-center justify-center">
-                          <Icon className="h-3 w-3 text-primary-foreground" />
+                          <Icon aria-hidden="true" className="h-3 w-3 text-primary-foreground" />
                         </div>
                       </div>
                       <span className="text-[11px] text-muted-foreground group-hover:text-foreground transition-colors font-medium px-2.5 py-2 leading-snug">
@@ -442,7 +442,7 @@ export function ChatBot() {
                   className="flex gap-2.5"
                 >
                   <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/8 text-primary mt-0.5">
-                    <Heart className="h-3.5 w-3.5" />
+                    <Heart aria-hidden="true" className="h-3.5 w-3.5" />
                   </div>
                   <div className="rounded-2xl rounded-tl-sm bg-muted/60">
                     <TypingIndicator />
@@ -485,7 +485,7 @@ export function ChatBot() {
           </Button>
         </div>
         <div className="flex items-center justify-center gap-1 mt-1.5">
-          <ShieldCheck className="h-2.5 w-2.5 text-muted-foreground" />
+          <ShieldCheck aria-hidden="true" className="h-2.5 w-2.5 text-muted-foreground" />
           <p className="text-[10px] text-muted-foreground">
             Educational only — not a diagnosis. GP / rheumatology for personal advice. 999 emergency · NHS 111 urgent
           </p>

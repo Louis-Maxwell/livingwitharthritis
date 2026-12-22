@@ -3,7 +3,7 @@ import {createHash} from "node:crypto";
 import {describe,it,expect} from "vitest";
 import {headDataFor,rewriteHead} from "../../../scripts/inject-canonicals.mjs";
 const slugs=["rheumatology-waiting-times-uk", "questions-to-ask-your-consultant-arthritis", "hospital-appointments-frailty-arthritis-uk", "expert-qa-how-to-talk-to-your-gp-about-medication-worries", "activity-diary-arthritis-frailty-uk", "arthritis-symptoms-what-to-do-next"];
-const baselines: Record<string,{body:string;meta:string}>={"rheumatology-waiting-times-uk": {"body": "36962a07f4855aa4649318730b94682bda40e93ab90ac63985f55aa142a4bf5a", "meta": "d07660ed885eacef19230d20b961b59a97e6294bdce28f40a99c025d7219690c"}, "questions-to-ask-your-consultant-arthritis": {"body": "870ff31559e60df03356befdb82ff60d43cb40fc21b393200328983f3ac3e1aa", "meta": "5022123f4b4fef7791704cef17d39b421c3de6ca794303136425abe3f1741da7"}, "hospital-appointments-frailty-arthritis-uk": {"body": "c0435f5b5c09acc8b9c9035bd48567b36ce48d6da98e8aed98dbd4f1c19b6ddb", "meta": "70701be9ae2021e579ac065e84ebd886bd0b17f664ec3084ad16076959a3b954"}, "expert-qa-how-to-talk-to-your-gp-about-medication-worries": {"body": "6b37e157f7d8e81dfb92b1aa267d985506616d052aec087cc5014ac43a90279a", "meta": "ffb82e08cc2836eb081af72b802a0519a993d5534646e21bdd050c9cc6c5bae0"}, "activity-diary-arthritis-frailty-uk": {"body": "fcbf03993d3d3a1d30e9f2c69a793fe4ed1f770274d5c9b2d0b16af207f7333b", "meta": "a6bf504dfd372b8282553bf3b93e7925ac40920a62f6de99b7bbb50ccf44a87e"}, "arthritis-symptoms-what-to-do-next": {"body": "41befea26ca81c90481bafd26c0f83035a7c4d05d86dedbdf2ffec2cc0522da1", "meta": "86821f74bbcb78545266d3caa83abc9fc5138cf61c4abba25de307e8cfbaae3b"}};
+const baselines: Record<string,{body:string;meta:string}>={"rheumatology-waiting-times-uk": {"body": "36962a07f4855aa4649318730b94682bda40e93ab90ac63985f55aa142a4bf5a", "meta": "d07660ed885eacef19230d20b961b59a97e6294bdce28f40a99c025d7219690c"}, "questions-to-ask-your-consultant-arthritis": {"body": "870ff31559e60df03356befdb82ff60d43cb40fc21b393200328983f3ac3e1aa", "meta": "5022123f4b4fef7791704cef17d39b421c3de6ca794303136425abe3f1741da7"}, "hospital-appointments-frailty-arthritis-uk": {"body": "c0435f5b5c09acc8b9c9035bd48567b36ce48d6da98e8aed98dbd4f1c19b6ddb", "meta": "70701be9ae2021e579ac065e84ebd886bd0b17f664ec3084ad16076959a3b954"}, "expert-qa-how-to-talk-to-your-gp-about-medication-worries": {"body": "6b37e157f7d8e81dfb92b1aa267d985506616d052aec087cc5014ac43a90279a", "meta": "0521b04479275b4baa7884154c0f0ea5f54087a069c54a12be732300efbdc536"}, "activity-diary-arthritis-frailty-uk": {"body": "fcbf03993d3d3a1d30e9f2c69a793fe4ed1f770274d5c9b2d0b16af207f7333b", "meta": "a6bf504dfd372b8282553bf3b93e7925ac40920a62f6de99b7bbb50ccf44a87e"}, "arthritis-symptoms-what-to-do-next": {"body": "41befea26ca81c90481bafd26c0f83035a7c4d05d86dedbdf2ffec2cc0522da1", "meta": "cf5fbda3ff36493623f768dd2dcce5b9cd516480da18dc0bae188c227958ee51"}};
 const hash=(s:string)=>createHash("sha256").update(s).digest("hex");
 describe("contextual blank-record link expansion",()=>{
  it.each(slugs)("preserves unchanged guide content or records the later full editorial revision in %s",slug=>{
@@ -42,7 +42,12 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.healthwatch.co.uk/advice-and-information/2025-09-29/getting-second-opinion-about-your-care")).toBe(false);
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
-  const newMeta={...post}; delete newMeta.content;
+  // All-589 real-photo programme: verified 2026-12-18 that `cover` is the
+  // sole field differing from main for both hashed guides (title card ->
+  // cover-<slug>.webp). Normalise it back to the baseline title-card name
+  // so the preserved meta hash still locks every other metadata field.
+  expect(post.cover).toBe(`cover-${slug}.webp`);
+  const newMeta={...post,cover:`lwa-title-${slug}.webp`}; delete newMeta.content;
   expect(hash(JSON.stringify(newMeta))).toBe(baselines[slug].meta);
   expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
   }

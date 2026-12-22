@@ -30,8 +30,8 @@ export default function MusculoskeletalHealth() {
       '@context': 'https://schema.org', '@type': 'MedicalWebPage',
       headline: 'Musculoskeletal Health: Back, Neck and Repetitive Strain',
       description: 'UK guide to musculoskeletal health — acute vs chronic conditions, physiotherapy, workplace ergonomics and home strategies. Reviewed by HCPC physio.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Practice Physiotherapist', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-22', dateModified: '2026-12-02',
       reviewedBy: { ...LOUIS_MAXWELL_REF },
       lastReviewed: '2026-06-22',
@@ -73,7 +73,7 @@ export default function MusculoskeletalHealth() {
         Musculoskeletal (MSK) health covers the bones, joints, muscles, tendons and ligaments that allow you to move. MSK conditions — back pain, neck pain, repetitive strain and joint disorders — are the single biggest cause of years lived with disability in the UK. Most MSK problems split into acute (under 12 weeks, often injury-related) and chronic (longer-term, needing graded rehabilitation). Physiotherapy, workplace ergonomics, targeted exercise and supportive home tools are the highest-value interventions. Early assessment, graded movement and posture variety prevent most acute problems from becoming chronic.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="what-is" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. What MSK dysfunction is and why it matters</h2>
@@ -92,7 +92,7 @@ export default function MusculoskeletalHealth() {
           <li><strong>Weakness</strong> in the surrounding muscles, often from disuse during a painful episode</li>
           <li><strong>Clicking, catching or grinding</strong> sensations within a joint</li>
         </ul>
-        <p className="leading-relaxed mb-4">Causes range from a one-off injury or overuse (repetitive strain from typing, lifting or sport), through mechanical wear (osteoarthritis), to inflammatory disease (rheumatoid or psoriatic arthritis), poor load management, deconditioning, or simply the accumulated effect of prolonged static posture at a desk.</p>
+        <p className="leading-relaxed mb-4">Causes range from a one-off injury or overuse (repetitive strain from typing, lifting or sport), through osteoarthritis, a condition of the whole joint, to inflammatory disease (rheumatoid or psoriatic arthritis), poor load management, deconditioning, or simply the accumulated effect of prolonged static posture at a desk.</p>
         <p className="leading-relaxed">Certain symptoms need same-day medical attention rather than self-management: sudden severe swelling, redness and heat over a joint, fever alongside joint pain, numbness or weakness spreading down a limb, or loss of bladder/bowel control alongside back pain. If any of these apply to you, contact 999 or 112 or your GP promptly rather than waiting.</p>
       </section>
 

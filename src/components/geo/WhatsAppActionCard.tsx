@@ -48,7 +48,7 @@ export default function WhatsAppActionCard({ title, path, summary, position = "a
     >
       <div className="flex items-start gap-3">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground" aria-hidden="true">
-          <MessageCircle className="h-5 w-5" />
+          <MessageCircle aria-hidden="true" className="h-5 w-5" />
         </span>
         <div>
           <p id="share-whatsapp-heading" className="m-0 text-base font-semibold text-foreground">

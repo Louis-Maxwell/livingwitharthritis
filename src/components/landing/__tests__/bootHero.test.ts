@@ -26,7 +26,7 @@ describe("homepage boot hero", () => {
 
   it("keeps the current headline and accessible help actions in both shells", () => {
     for (const source of [compact(hero), compact(html)]) {
-      expect(source).toContain("Arthritis and frailty information and support across the UK");
+      expect(source).toContain("Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.");
       expect(source).toContain("home-practical-hero");
       expect(source).toContain("/guides/arthritis-pain-relief");
       expect(source).toContain("Find help for my situation");
@@ -40,7 +40,7 @@ describe("homepage boot hero", () => {
     expect(MEDICAL_DISCLAIMER_SHORT).toContain("Call 999 for a life-threatening emergency");
   });
 
-  it("restores red and white without reverting the current content or help routes", () => {
+  it("uses accessible red and white ink without reverting the current content or help routes", () => {
     for (const source of [hero, html]) {
       expect(source).toContain("home-practical-hero band-red");
       expect(source).toContain("hero-help-primary");
@@ -48,9 +48,10 @@ describe("homepage boot hero", () => {
       expect(source).not.toContain("home-practical-hero bg-white");
     }
     const css = readFileSync(resolve(here, "../../../index.css"), "utf8");
-    expect(css).toContain(".home-practical-hero.band-red { background: #d60000; color: #fff; }");
+    expect(css).toContain("--primary: 356.03524 97.42489% 45.68627%;");
+    expect(css).toContain("--primary-foreground: 0 0% 100%;");
     expect(css).toContain(".home-practical-hero .hero-help-primary { background: #fff; color: #000; }");
-    expect(css).toContain(".home-practical-hero.band-red a:focus-visible { outline-color: #fff; }");
+    expect(css).toContain(".home-practical-hero.band-red a:focus-visible { outline-color: hsl(var(--primary-foreground)); }");
   });
 
   it("does not preload the hero photo ahead of the entry scripts", () => {

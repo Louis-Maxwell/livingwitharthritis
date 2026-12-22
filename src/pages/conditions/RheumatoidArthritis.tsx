@@ -31,7 +31,7 @@ const BASE = "https://livingwitharthritis.org.uk";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Rheumatoid Arthritis – Symptoms, Causes & Treatment | Living With Arthritis",
+  "name": "Rheumatoid Arthritis: Symptoms, Treatment and Flares | Living With Arthritis",
   "description": "Complete guide to rheumatoid arthritis (RA): an autoimmune condition causing joint inflammation. Learn about symptoms, diagnosis, treatment, exercises and diet for UK patients.",
   "url": `${BASE}/conditions/rheumatoid-arthritis`,
   "inLanguage": "en-GB",
@@ -81,7 +81,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -94,11 +94,11 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const RheumatoidArthritis = () => (
   <>
     <Helmet>
-      <title>Rheumatoid Arthritis: Symptoms, Treatment & Flares (UK)</title>
-      <meta name="description" content="Rheumatoid arthritis (RA) in the UK: early symptoms, GP referral, DMARDs, flares and self-care — a plain-English guide for patients." />
+      <title>Rheumatoid Arthritis: Symptoms, Treatment and Flares</title>
+      <meta name="description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta name="keywords" content="rheumatoid arthritis, what is rheumatoid arthritis, rheumatoid arthritis symptoms, rheumatoid arthritis treatment, RA, autoimmune arthritis, DMARDs, methotrexate, biologic therapy, rheumatoid arthritis UK, rheumatoid arthritis diet, anti-inflammatory diet, difference between osteoarthritis and rheumatoid arthritis, is rheumatoid arthritis curable, early signs of RA, rheumatoid arthritis hands, joint inflammation" />
-      <meta property="og:title" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment" />
-      <meta property="og:description" content="Rheumatoid arthritis treatment: Inflammatory arthritis guide covering medications, flare management & achieving remission. Expert care plan." />
+      <meta property="og:title" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares" />
+      <meta property="og:description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta property="og:url" content={`${BASE}/conditions/rheumatoid-arthritis`} />
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
@@ -106,13 +106,12 @@ const RheumatoidArthritis = () => (
       <meta property="og:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment guide" />
+      <meta property="og:image:alt" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares guide" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Rheumatoid Arthritis – Symptoms, Causes & Treatment" />
-      <meta name="twitter:description" content="Rheumatoid arthritis treatment: Inflammatory arthritis guide covering medications, flare management & achieving remission. Expert care plan." />
+      <meta name="twitter:title" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares" />
+      <meta name="twitter:description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta name="twitter:image" content={`${BASE}/og/conditions-rheumatoid-arthritis.png`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={`${BASE}/conditions/rheumatoid-arthritis`} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
@@ -122,7 +121,7 @@ const RheumatoidArthritis = () => (
       <PageHero
         badge={
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase border border-primary/20">
-            <Shield className="w-3.5 h-3.5" /> Autoimmune Condition
+            <Shield aria-hidden="true" className="w-3.5 h-3.5" /> Autoimmune Condition
           </span>
         }
         title={<>Rheumatoid <span className="text-gradient">Arthritis</span></>}
@@ -131,7 +130,7 @@ const RheumatoidArthritis = () => (
         pattern="grid"
       >
         <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 hover:gap-2.5 transition-all">
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+          <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
         </Link>
       </PageHero>
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
@@ -174,10 +173,10 @@ const RheumatoidArthritis = () => (
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Rheumatoid Arthritis at a Glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="400K" label="People with RA in the UK" icon={<Users className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3×" label="More common in women" icon={<Heart className="w-6 h-6" />} color="rose" />
-            <StatCounter value="12" suffix=" wks" label="Window of opportunity for treatment" icon={<Clock className="w-6 h-6" />} color="amber" />
-            <StatCounter value="30" suffix="+" label="Minutes morning stiffness" icon={<AlertCircle className="w-6 h-6" />} color="violet" />
+            <StatCounter value="400K" label="People with RA in the UK" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="3×" label="More common in women" icon={<Heart aria-hidden="true" className="w-6 h-6" />} color="rose" />
+            <StatCounter value="12" suffix=" wks" label="Window of opportunity for treatment" icon={<Clock aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="30" suffix="+" label="Minutes morning stiffness" icon={<AlertCircle aria-hidden="true" className="w-6 h-6" />} color="violet" />
           </div>
         </div>
       </section>
@@ -190,7 +189,7 @@ const RheumatoidArthritis = () => (
           <p>RA typically affects joints <strong>symmetrically</strong> — if one wrist is affected, the other usually is too. It most commonly begins in the small joints of the hands, wrists, and feet, but can affect larger joints and even other body systems including the skin, eyes, lungs, heart, and blood vessels.</p>
           <h3>RA vs Osteoarthritis: Key Differences</h3>
           <ul>
-            <li><strong>Cause:</strong> RA is autoimmune; OA is degenerative wear-and-tear</li>
+            <li><strong>Cause:</strong> Osteoarthritis affects the whole joint, including cartilage and bone; rheumatoid arthritis is an autoimmune condition that attacks the lining of the joints</li>
             <li><strong>Pattern:</strong> RA is symmetrical; OA often affects one side more</li>
             <li><strong>Morning stiffness:</strong> RA lasts over 30 minutes; OA usually under 30 minutes</li>
             <li><strong>Age of onset:</strong> RA can start at any age (commonly 30-60); OA typically after 50</li>
@@ -371,7 +370,7 @@ const RheumatoidArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>
@@ -419,6 +418,9 @@ const RheumatoidArthritis = () => (
           <CrossLinkBanner preset="condition" exclude="/conditions/rheumatoid-arthritis" title="Explore related resources" />
         </div>
         <div className="max-w-6xl mx-auto px-6">
+          <nav aria-label="Arthritis treatment overview" className="pb-8">
+            <Link className="underline" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link>{" · "}<Link className="underline" to="/conditions/arthritis-treatment">Arthritis treatment: exercise, medicines and surgery</Link>
+          </nav>
           <RelatedArticles
             currentSlug=""
             currentCategory="Rheumatoid Arthritis"

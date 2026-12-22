@@ -104,12 +104,12 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
       {updatedAt && <div className="flex flex-wrap items-center gap-2 text-xs">
         {!hasPriorityAnswer && !props.hideReviewBadge && reviewer && !/clinical team/i.test(reviewer) && (
           <Badge variant="outline" className="gap-1.5 border-primary/30 text-foreground">
-            <ShieldCheck className="h-3 w-3 text-primary" />
+            <ShieldCheck aria-hidden="true" className="h-3 w-3 text-primary" />
             Medically reviewed · {reviewer}
           </Badge>
         )}
         <Badge variant="outline" className="gap-1.5 border-primary/30 text-foreground">
-          <CalendarClock className="h-3 w-3 text-primary" />
+          <CalendarClock aria-hidden="true" className="h-3 w-3 text-primary" />
           Updated {new Date(updatedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
         </Badge>
       </div>}

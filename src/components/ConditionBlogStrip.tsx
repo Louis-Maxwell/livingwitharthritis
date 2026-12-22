@@ -73,7 +73,7 @@ const RecentRow = ({ a }: { a: CardArticle }) => (
         {a.excerpt}
       </span>
     </div>
-    <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-primary shrink-0 transition-colors" />
+    <ArrowRight aria-hidden="true" className="w-4 h-4 text-muted-foreground group-hover:text-primary shrink-0 transition-colors" />
   </Link>
 );
 
@@ -109,7 +109,7 @@ export default function ConditionBlogStrip({
       <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8 pb-6 border-b border-border/40">
         <div>
           <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-primary mb-3">
-            <BookOpen className="w-3.5 h-3.5" />
+            <BookOpen aria-hidden="true" className="w-3.5 h-3.5" />
             Blog &amp; Stories
           </span>
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground leading-tight">
@@ -125,14 +125,14 @@ export default function ConditionBlogStrip({
           className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline underline-offset-4 shrink-0"
         >
           View all advice &amp; guidance
-          <ArrowRight className="w-4 h-4" />
+          <ArrowRight aria-hidden="true" className="w-4 h-4" />
         </Link>
       </div>
 
       {/* Editor's Picks — 3 featured */}
       <div className="mb-10">
         <div className="flex items-center gap-2 mb-4">
-          <Sparkles className="w-4 h-4 text-primary" />
+          <Sparkles aria-hidden="true" className="w-4 h-4 text-primary" />
           <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-foreground">
             Editor&apos;s Picks
           </h3>

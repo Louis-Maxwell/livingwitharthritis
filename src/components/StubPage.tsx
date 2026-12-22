@@ -25,6 +25,11 @@ export interface StubPageProps {
   relatedLinks?: { label: string; href: string }[];
   /** Optional intro paragraph rendered above the FAQs. */
   intro?: React.ReactNode;
+  /**
+   * Promoted pages only: index,follow plus FAQPage schema, and the URL is
+   * advertised in the sitemap. Default false — draft stubs stay noindex.
+   */
+  indexable?: boolean;
 }
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -33,7 +38,8 @@ const BASE = "https://livingwitharthritis.org.uk";
  * Lightweight content stub for navigation destinations that don’t yet have
  * a full editorial page. Renders an AnswerBox, FAQ
  * accordion and breadcrumb context while editorial work is in progress.
- * Draft stubs are explicitly noindex and emit no FAQ schema until promoted.
+ * Draft stubs are explicitly noindex and emit no FAQ schema until promoted
+ * with the `indexable` prop (see scripts/generate-sitemap.ts STATIC_EXCLUDE).
  */
 export default function StubPage({
   slug,
@@ -44,6 +50,7 @@ export default function StubPage({
   faqs,
   relatedLinks = [],
   intro,
+  indexable = false,
 }: StubPageProps) {
   const canonical = `${BASE}/${slug.replace(/^\//, "")}`;
 
@@ -59,7 +66,19 @@ export default function StubPage({
       })),
     };
 
-    const nodes = [breadcrumbJsonLd].map((data) => {
+    const faqJsonLd = indexable
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }
+      : null;
+
+    const nodes = [breadcrumbJsonLd, ...(faqJsonLd ? [faqJsonLd] : [])].map((data) => {
       const el = document.createElement("script");
       el.type = "application/ld+json";
       el.text = JSON.stringify(data);
@@ -68,7 +87,7 @@ export default function StubPage({
     });
 
     return () => nodes.forEach((n) => n.remove());
-  }, [slug, breadcrumbs, faqs, canonical]);
+  }, [slug, breadcrumbs, faqs, canonical, indexable]);
 
 
   return (
@@ -76,7 +95,7 @@ export default function StubPage({
       <Helmet>
         <title>{title} | Living With Arthritis</title>
         <meta name="description" content={description} />
-        <meta name="robots" content="noindex, follow" />
+        <meta name="robots" content={indexable ? "index, follow" : "noindex, follow"} />
         
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
@@ -164,7 +183,7 @@ export default function StubPage({
                           className="flex flex-1 items-center justify-between gap-2 p-4 border border-border rounded-lg bg-card hover:border-primary hover:bg-accent/20 transition-colors group"
                         >
                           <span className="font-medium text-foreground">{l.label}</span>
-                          <ArrowRight className="w-4 h-4 shrink-0 text-primary group-hover:translate-x-1 transition-transform" />
+                          <ArrowRight aria-hidden="true" className="w-4 h-4 shrink-0 text-primary group-hover:translate-x-1 transition-transform" />
                           <span className="sr-only"> (opens in a new tab)</span>
                         </a>
                       ) : (
@@ -173,7 +192,7 @@ export default function StubPage({
                         className="flex flex-1 items-center justify-between gap-2 p-4 border border-border rounded-lg bg-card hover:border-primary hover:bg-accent/20 transition-colors group"
                       >
                         <span className="font-medium text-foreground">{l.label}</span>
-                        <ArrowRight className="w-4 h-4 shrink-0 text-primary group-hover:translate-x-1 transition-transform" />
+                        <ArrowRight aria-hidden="true" className="w-4 h-4 shrink-0 text-primary group-hover:translate-x-1 transition-transform" />
                       </Link>
                       )}
                     </li>

@@ -34,7 +34,7 @@ const FIRST_WEEKS_SUPPORT: { need: string; who: React.ReactNode }[] = [
   { need: "Questions about medicines", who: <>Your pharmacist or GP. A pharmacist can check what is safe with your other medicines.</> },
   { need: "Physiotherapy", who: <>In many areas you can refer yourself to NHS musculoskeletal (MSK) services. See our guide to <Link to="/guides/physio-self-referral-vs-gp-referral" className={linkCls}>physio self-referral</Link>.</> },
   { need: "Urgent advice", who: <>NHS 111. Call 999 in an emergency.</> },
-  { need: "Talking it through, benefits and finding information", who: <>Our <Link to="/helpline" className={linkCls}>helpline</Link> on 07760 512 084, Monday to Friday, 9am to 5pm.</> },
+  { need: "Talking it through, benefits and finding information", who: <>Our <Link to="/helpline" className={linkCls}>helpline</Link> on 07760 512 084, Monday to Friday, 10am to 4pm.</> },
   { need: "Arthritis information from another charity", who: <><a href="https://www.arthritis-uk.org/get-help/" {...ext} className={linkCls}>Arthritis UK</a> on 0800 5200 520, Monday to Friday, 9am to 6pm.</> },
   { need: "Rheumatoid arthritis", who: <><a href="https://nras.org.uk/get-support/" {...ext} className={linkCls}>NRAS</a> on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm.</> },
   { need: "Meeting others with arthritis", who: <>Our <Link to="/community/connect-groups" className={linkCls}>Connect Groups</Link>, run by a physiotherapist.</> },
@@ -233,7 +233,7 @@ export default function NewlyDiagnosed() {
         author: {
           "@type": "Person",
           name: "Louis Maxwell",
-          jobTitle: "HCPC-registered Band 8 Advanced Practice Physiotherapist (PH128483)",
+          jobTitle: "HCPC-registered Band 8 Advanced Physiotherapy Practitioner (PH128483)",
         },
         lastReviewed: "2026-11-29",
         reviewedBy: { ...LOUIS_MAXWELL_REF },
@@ -298,7 +298,6 @@ export default function NewlyDiagnosed() {
         <meta property="og:url" content={`${BASE}/${SLUG}`} />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href={`${BASE}/${SLUG}`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
@@ -594,7 +593,7 @@ export default function NewlyDiagnosed() {
             <h2 id="first-weeks-support-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
               Support in the first weeks: who to contact
             </h2>
-            <div className="overflow-x-auto">
+            <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
               <table className="w-full text-sm md:text-base border-collapse">
                 <thead>
                   <tr className="border-b border-border text-left">
@@ -681,7 +680,7 @@ export default function NewlyDiagnosed() {
                     className="flex items-center justify-between gap-2 p-4 border border-border rounded-lg bg-card hover:border-primary hover:bg-accent/20 transition-colors group"
                   >
                     <span className="font-medium text-foreground">{l.label}</span>
-                    <ArrowRight className="w-4 h-4 text-primary group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </li>
               ))}

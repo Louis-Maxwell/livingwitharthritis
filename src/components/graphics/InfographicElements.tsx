@@ -72,7 +72,7 @@ export const ProgressRing = ({
       className="flex flex-col items-center gap-2"
     >
       <div className="relative" style={{ width: size, height: size }}>
-        <svg width={size} height={size} className="-rotate-90">
+        <svg width={size} height={size} className="-rotate-90" aria-hidden="true" focusable="false">
           <circle
             cx={size / 2} cy={size / 2} r={radius}
             fill="none"
@@ -152,6 +152,8 @@ export const WaveDivider = ({
       viewBox="0 0 1440 60"
       preserveAspectRatio="none"
       className="w-full h-8 md:h-12"
+      aria-hidden="true"
+      focusable="false"
     >
       <path
         d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,20 1440,30 L1440,60 L0,60 Z"
@@ -308,7 +310,7 @@ export const DonutChart = ({
 
   return (
     <div className="flex flex-col items-center gap-3">
-      <svg width={size} height={size} className="-rotate-90">
+      <svg width={size} height={size} className="-rotate-90" aria-hidden="true" focusable="false">
         <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="hsl(var(--muted))" strokeWidth={strokeWidth} />
         {segments.map((seg, i) => {
           const dashLen = (seg.percent / 100) * circumference;

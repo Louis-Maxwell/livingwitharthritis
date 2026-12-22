@@ -30,7 +30,6 @@ const Chat = () => {
         <meta name="twitter:description" content="Educational arthritis help chat — not a diagnosis. Seek NHS care when needed." />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/chat" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
@@ -50,7 +49,7 @@ const Chat = () => {
           ]
         })}</script>
       </Helmet>
-      <div className="min-h-dvh bg-background">
+      <main id="main-content" tabIndex={-1} className="min-h-dvh bg-background">
         <div className="relative bg-gradient-to-br from-primary/6 via-background to-primary/4 border-b border-border/20 overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
@@ -60,7 +59,7 @@ const Chat = () => {
             <div className="mb-6">
               <Link to="/">
                 <Button variant="ghost" size="sm" className="gap-2 rounded-full">
-                  <ArrowLeft className="h-4 w-4" />
+                  <ArrowLeft aria-hidden="true" className="h-4 w-4" />
                   Back to Home
                 </Button>
               </Link>
@@ -68,7 +67,7 @@ const Chat = () => {
 
             <div className="text-center mb-2">
               <div className="inline-flex items-center justify-center h-16 w-16 rounded-2xl bg-primary/10 mb-4">
-                <MessageCircle className="h-8 w-8 text-primary" />
+                <MessageCircle aria-hidden="true" className="h-8 w-8 text-primary" />
               </div>
               <h1 className="text-3xl md:text-4xl font-extrabold text-foreground mb-3 tracking-tight">
                 Help & <span className="text-primary">Support</span>
@@ -81,11 +80,11 @@ const Chat = () => {
               </div>
               <div className="flex items-center gap-3 justify-center mt-4">
                 <Badge className="bg-background text-primary border-0 text-xs">
-                  <Shield className="w-3 h-3 mr-1" />
+                  <Shield aria-hidden="true" className="w-3 h-3 mr-1" />
                   Evidence-Based
                 </Badge>
                 <Badge className="bg-background text-primary border-0 text-xs">
-                  <Sparkles className="w-3 h-3 mr-1" />
+                  <Sparkles aria-hidden="true" className="w-3 h-3 mr-1" />
                   Free & Instant
                 </Badge>
               </div>
@@ -131,7 +130,7 @@ const Chat = () => {
             </p>
           </section>
         </div>
-      </div>
+      </main>
     </>
   );
 };

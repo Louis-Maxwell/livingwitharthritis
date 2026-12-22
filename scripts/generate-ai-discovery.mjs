@@ -94,7 +94,7 @@ export function structureLines(routes) {
   }
   lines.push('', '## Best page for common UK questions', '', 'Each line names the page on this site that answers the question. Check the page for its sources, scope and review status.', '');
   for (const [question, paths] of BEST_PAGES) lines.push(`- ${question}: ${paths.map((p) => `${BASE}${p}`).join(' | ')}`);
-  lines.push('', '## Clinical governance', '', 'Clinical review is by Louis Maxwell, Physiotherapist (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.', '');
+  lines.push('', '## Clinical governance', '', 'Clinical review is by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483). A page shows a reviewer and review date only when that review has been completed and recorded; revised text awaiting a fresh review is labelled as such.', '');
   for (const [label, path] of GOVERNANCE) lines.push(`- [${label}](${BASE}${path})`);
   lines.push('');
   return lines;
@@ -107,7 +107,8 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
   const lines = [
     '# Living With Arthritis', '',
     'Living With Arthritis (charity 1218461) is a UK national charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.', '',
-    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Practice Physiotherapist, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
+    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.', '',
+    'Helpline: 07760 512 084, Monday to Friday, 10am to 4pm (UK time).', '',
     '## Source and review status', '',
     'This is a discovery index, not a clinical-review certificate or a promise of search inclusion, ranking or AI citation. Read the source page for its current scope, references and review status. An author reviewing their own work is not independent peer review. Updated editorial text may be awaiting a separate clinical review.', '',
     'Cite the specific canonical page and attribute it to Living With Arthritis. General UK information only, not personal medical advice or a substitute for NHS or NICE guidance. For urgent symptoms use the relevant NHS urgent or emergency service.', '',
@@ -175,7 +176,9 @@ export function buildCuratedLlms() {
     '',
     'Living With Arthritis (charity 1218461) is a UK charity providing free information about arthritis, movement, diet, daily life and disability benefits. Not part of any other arthritis organisation.',
     '',
-    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Practice Physiotherapist, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
+    'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
+    '',
+    'Helpline: 07760 512 084, Monday to Friday, 10am to 4pm (UK time).',
     '',
     'This is a discovery index, not a clinical-review certificate. Read the source page for its scope, references and review status. A page names a reviewer only when that review is recorded.',
     '',

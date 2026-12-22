@@ -184,7 +184,7 @@ export default function WaysToHelp() {
             <div className="relative container mx-auto px-4 sm:px-6 py-20 sm:py-28 lg:py-32 max-w-6xl">
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-background/10 backdrop-blur-sm border border-background/10 mb-6">
-                  <Heart className="w-3.5 h-3.5" />
+                  <Heart aria-hidden="true" className="w-3.5 h-3.5" />
                   <span className="text-xs font-semibold tracking-wide uppercase">Together We Can Make a Difference</span>
                 </div>
 
@@ -203,7 +203,7 @@ export default function WaysToHelp() {
                 <div className="flex flex-wrap gap-3">
                   <Button asChild size="lg" className="rounded-full bg-background text-primary hover:bg-background/90 font-bold shadow-lg shadow-primary/10 h-12 px-8">
                     <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer">
-                      <Heart className="w-4 h-4 mr-2" />
+                      <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
                       Donate Now
                       <span className="sr-only"> (opens in a new tab)</span>
                     </a>
@@ -218,7 +218,7 @@ export default function WaysToHelp() {
                     className="rounded-full border-background/30 text-primary-foreground hover:bg-background/10 font-bold h-12 px-8"
                   >
                     Volunteer With Us
-                    <ArrowRight className="w-4 h-4 ml-2" />
+                    <ArrowRight aria-hidden="true" className="w-4 h-4 ml-2" />
                   </Button>
                 </div>
               </div>
@@ -235,7 +235,7 @@ export default function WaysToHelp() {
                     return (
                       <div key={stat.label} className="text-center">
                         <div className="w-10 h-10 rounded-xl bg-primary/5 flex items-center justify-center mx-auto mb-2">
-                          <Icon className="w-5 h-5 text-primary" />
+                          <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
                         </div>
                         <div className="text-2xl sm:text-3xl font-bold text-foreground tracking-tight">{stat.number}</div>
                         <div className="text-xs sm:text-sm text-muted-foreground mt-0.5 leading-snug">{stat.label}</div>
@@ -273,7 +273,7 @@ export default function WaysToHelp() {
                       {/* Left: gradient accent */}
                       <div className={`lg:w-1/3 bg-gradient-to-br ${way.gradient} p-8 sm:p-10 lg:p-12 flex flex-col justify-center text-primary-foreground`}>
                         <div className="w-16 h-16 rounded-2xl bg-background/20 backdrop-blur-sm flex items-center justify-center mb-5">
-                          <Icon className="w-8 h-8" />
+                          <Icon aria-hidden="true" className="w-8 h-8" />
                         </div>
                         <h3 className="text-2xl sm:text-3xl font-bold mb-2">{way.title}</h3>
                         <p className="text-sm text-primary-foreground font-medium">{way.impact}</p>
@@ -291,7 +291,7 @@ export default function WaysToHelp() {
                             "Current giving options are shown on the donation page",
                           ].map((item) => (
                             <li key={item} className="flex items-start gap-2 text-sm text-foreground">
-                              <CheckCircle2 className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+                              <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                               {item}
                             </li>
                           ))}
@@ -320,7 +320,7 @@ export default function WaysToHelp() {
                       className={`group relative ${way.bgLight} border border-border/30 rounded-2xl p-6 sm:p-8 transition-all duration-300 hover:shadow-lg hover:-translate-y-1`}
                     >
                       <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${way.gradient} flex items-center justify-center mb-4 shadow-sm`}>
-                        <Icon className="w-6 h-6 text-primary-foreground" />
+                        <Icon aria-hidden="true" className="w-6 h-6 text-primary-foreground" />
                       </div>
 
                       <h3 className="text-lg font-bold text-foreground mb-2 tracking-tight">{way.title}</h3>
@@ -328,7 +328,7 @@ export default function WaysToHelp() {
 
                       {/* Impact badge */}
                       <p className={`text-xs font-semibold ${way.iconColor} mb-5 flex items-center gap-1.5`}>
-                        <Star className="w-3 h-3" />
+                        <Star aria-hidden="true" className="w-3 h-3" />
                         {way.impact}
                       </p>
 
@@ -344,7 +344,7 @@ export default function WaysToHelp() {
                         className="rounded-full text-xs font-bold bg-foreground/5 hover:bg-foreground/10 text-foreground border border-border/40"
                       >
                         {way.cta}
-                        <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-0.5 transition-transform" />
+                        <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-0.5 transition-transform" />
                       </Button>
                     </div>
                   );
@@ -357,7 +357,7 @@ export default function WaysToHelp() {
           <section className="py-14 sm:py-20 bg-muted/30 border-y border-border/10">
             <div className="container mx-auto px-4 sm:px-6 max-w-3xl text-center">
               <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-5">
-                <Quote className="w-5 h-5 text-primary" />
+                <Quote aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <p className="text-lg sm:text-xl font-medium text-foreground leading-relaxed mb-5">
                 We are a young charity. If you volunteer, we will not invent a testimonial for you. Email info@livingwitharthritis.org.uk and tell us how you can help.
@@ -406,7 +406,7 @@ export default function WaysToHelp() {
                   return (
                     <div key={item.title} className={`${item.bg} rounded-2xl p-6 sm:p-8 border border-border/20 text-center`}>
                       <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${item.color} flex items-center justify-center mx-auto mb-4 shadow-sm`}>
-                        <Icon className="w-7 h-7 text-primary-foreground" />
+                        <Icon aria-hidden="true" className="w-7 h-7 text-primary-foreground" />
                       </div>
                       <h3 className="text-base font-bold text-foreground mb-2">{item.title}</h3>
                       <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>
@@ -460,7 +460,7 @@ export default function WaysToHelp() {
                   {submitted ? (
                     <div className="bg-card border border-primary/20 rounded-2xl p-8 sm:p-10 text-center shadow-sm">
                       <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                        <CheckCircle2 className="w-8 h-8 text-primary" />
+                        <CheckCircle2 aria-hidden="true" className="w-8 h-8 text-primary" />
                       </div>
                       <h3 className="text-xl font-bold text-foreground mb-2">Email draft ready — please press Send</h3>
                       <p className="text-sm text-muted-foreground leading-relaxed">
@@ -553,7 +553,7 @@ export default function WaysToHelp() {
                           </div>
                         ) : (
                           <>
-                            <Send className="w-4 h-4 mr-2" />
+                            <Send aria-hidden="true" className="w-4 h-4 mr-2" />
                             Open email draft
                           </>
                         )}
@@ -583,7 +583,7 @@ export default function WaysToHelp() {
               <div className="flex flex-wrap justify-center gap-3">
                 <Button asChild size="lg" className="rounded-full bg-background text-primary hover:bg-background/90 font-bold h-12 px-8 shadow-lg">
                   <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer">
-                    <Heart className="w-4 h-4 mr-2" />
+                    <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
                     Donate Now
                     <span className="sr-only"> (opens in a new tab)</span>
                   </a>

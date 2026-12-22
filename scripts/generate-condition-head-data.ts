@@ -9,6 +9,7 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
   conditionSubpages,
+  isRetiredConditionSubpage,
   subpageSlugs,
   type SubpageSlug,
   type ConditionSubpages,
@@ -16,6 +17,7 @@ import {
 import { conditionBySlug } from "../src/data/exerciseConditionRecommendations";
 import { buildSubpageFaqs } from "../src/data/conditionSubpageFaqs";
 import { revisedSinceReview } from "../src/lib/routeSchema.ts";
+import { fitSeoDescription, fitSeoTitle } from "../src/lib/technicalSeo.mjs";
 import {
   conditionSubpageTitleFor,
   conditionSubpageDescriptionFor,
@@ -54,7 +56,12 @@ function extraSectionsHtml(
       const bullets = section.bullets?.length
         ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
         : "";
-      return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
+      const links = section.links?.length
+        ? `<ul>${section.links
+            .map((l) => `<li><a href="${esc(l.to)}">${esc(l.label)}</a></li>`)
+            .join("")}</ul>`
+        : "";
+      return `<h2>${esc(section.heading)}</h2>${paras}${links}${bullets}`;
     })
     .join("");
 }
@@ -141,15 +148,20 @@ for (const [slug, pages] of Object.entries(conditionSubpages)) {
   const cond = conditionBySlug.get(slug);
   if (!cond) continue;
   for (const subpage of subpageSlugs) {
+    // Consolidated into the parent page: no static head data, so the
+    // redirect stub is what crawlers see for the retired URL.
+    if (isRetiredConditionSubpage(slug, subpage)) continue;
     const sub = pages[subpage];
     const faqs = buildSubpageFaqs(cond.name, cond.shortName, subpage, slug);
     const route = `/conditions/${slug}/${subpage}`;
     data[route] = {
-      title: `${pageTitle(slug, cond.name, subpage)} | Living With Arthritis`.slice(
-        0,
-        115,
+      // Fit to the live limits (title 60 / description 155) at source, so
+      // normalizeStaticMeta downstream is a no-op for this layer.
+      title: fitSeoTitle(
+        `${pageTitle(slug, cond.name, subpage)} | Living With Arthritis`,
+        { brand: false },
       ),
-      description: pageDescription(slug, cond.name, subpage),
+      description: fitSeoDescription(pageDescription(slug, cond.name, subpage)),
       question: sub.headline,
       answer: "quickAnswer" in sub && sub.quickAnswer ? sub.quickAnswer : sub.intro,
       breadcrumb: sub.headline,

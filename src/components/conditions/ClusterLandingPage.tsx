@@ -11,6 +11,8 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import { injectJsonLd, buildBreadcrumb } from "@/lib/jsonLd";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import { recordedRouteReview } from "@/lib/routeSchema";
+import { formatReviewDate } from "@/lib/reviewDates";
 
 type L = { to: string; label: string; desc?: string };
 export interface ClusterLandingData {
@@ -26,17 +28,19 @@ export interface ClusterLandingData {
   faqs: { q: string; a: string }[];
 }
 
-const REVIEWED = "2026-11-03";
-
 export default function ClusterLandingPage({ data }: { data: ClusterLandingData }) {
   const url = `https://livingwitharthritis.org.uk${data.path}`;
+  // Clinical-review stamps only where src/data/reviewRecords.json records
+  // a review for this exact route. No record, no reviewedBy/lastReviewed,
+  // badge or "Last reviewed" line — never a hardcoded default date.
+  const reviewDate = recordedRouteReview(data.path);
   useEffect(() => {
     const page = {
       "@context": "https://schema.org", "@type": "MedicalWebPage",
       headline: data.h1, description: data.description, url, mainEntityOfPage: url,
-      author: LOUIS_MAXWELL_REF, reviewedBy: LOUIS_MAXWELL_REF, lastReviewed: REVIEWED,
-      datePublished: REVIEWED, dateModified: REVIEWED,
-      publisher: { "@type": "MedicalOrganization", name: "Living With Arthritis" },
+      author: LOUIS_MAXWELL_REF,
+      ...(reviewDate ? { reviewedBy: LOUIS_MAXWELL_REF, lastReviewed: reviewDate } : {}),
+      publisher: { "@id": "https://livingwitharthritis.org.uk/#organization" },
     };
     const faq = {
       "@context": "https://schema.org", "@type": "FAQPage",
@@ -48,15 +52,17 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
     const id = data.path.split("/").pop();
     const c = [injectJsonLd(`${id}-page`, page), injectJsonLd(`${id}-faq`, faq), injectJsonLd(`${id}-breadcrumb`, crumbs)];
     return () => c.forEach((f) => f());
-  }, [data, url]);
+  }, [data, url, reviewDate]);
 
   return (
     <article className="max-w-4xl mx-auto py-12 px-4">
       <SeoHead title={distinctSeoTitle(data.title, data.h1)} includeSiteName={false} description={data.description} path={data.path} type="article" />
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{data.h1}</h1>
-      <LastReviewed date={REVIEWED} className="mb-6" />
-      <AnswerBox question={data.question} reviewed={REVIEWED}>{data.answer}</AnswerBox>
-      <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="November 2026" />
+      {reviewDate && <LastReviewed date={reviewDate} className="mb-6" />}
+      <AnswerBox question={data.question} reviewed={reviewDate} reviewer={reviewDate ? "Louis Maxwell (HCPC PH128483)" : undefined}>{data.answer}</AnswerBox>
+      {reviewDate && (
+        <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date={formatReviewDate(reviewDate)} />
+      )}
 
       {data.sections.map((s) => (
         <section key={s.id} id={s.id} className="mb-10">
@@ -91,7 +97,7 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
 
       <ClusterGpAndLinks path={data.path} />
       <UrgentHelpAndSources path={data.path} />
-      <EducationalDisclaimerBox lastReviewed={REVIEWED} />
+      <EducationalDisclaimerBox lastReviewed={reviewDate} reviewStatus={reviewDate ? "reviewed" : "pending"} pendingText="Clinical review status: not yet recorded for this page." />
       <TopicClusterNav path={data.path} />
     </article>
   );

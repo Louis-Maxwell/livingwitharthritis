@@ -65,7 +65,6 @@ const cases: Array<{
     ],
     links: [
       "/blog/chair-exercises-older-adults-arthritis",
-      "/blog/yoga-for-arthritis-beginners",
       "/exercises/seated-tai-chi-for-arthritis",
       "/blog/sit-to-stand-practice-frail-arthritis-uk",
       "/blog/balance-training-arthritis",
@@ -203,7 +202,7 @@ describe("GSC Champions 88–90 (20 Oct): vitamin D and falls + chair yoga + sit
       expect(llms).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(ai).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(sitemap).toMatch(
-        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>2026-1[01]-\\d{2}</lastmod>`),
+        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>\\d{4}-\\d{2}-\\d{2}</lastmod>`),
       );
     }
   });

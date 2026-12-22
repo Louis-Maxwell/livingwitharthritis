@@ -1,7 +1,7 @@
 {
   "/about/ai-transparency": {
     "title": "AI Transparency & Clinical Review",
-    "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content.",
+    "description": "AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Check each page for its recorded review status.",
     "question": "AI Transparency & Clinical Review",
     "answer": "Louis Maxwell's HCPC credentials (PH128483), the clinical review process and the evidence sources behind Living With Arthritis guides.",
     "breadcrumb": "AI Transparency & Clinical Review"
@@ -80,7 +80,7 @@
     "title": "Clinical Governance | Living With Arthritis",
     "description": "How we clinically review our arthritis guides: reviewer Louis Maxwell (HCPC PH128483), NHS and NICE sources, a 12-month review cycle and error reporting.",
     "question": "Clinical governance",
-    "answer": "Every health guide on this site is clinically reviewed by Louis Maxwell, an HCPC-registered physiotherapist (registration number PH128483). You can read more on his reviewer profile. Each guide shows who reviewed it, the date it was last reviewed and the date its next review is due.",
+    "answer": "Louis Maxwell, an HCPC-registered physiotherapist (registration number PH128483), is currently the only clinical reviewer for this site. A guide is clinically reviewed only where its page names the reviewer and records a review date; pages without that record have not had a recorded clinical review.",
     "breadcrumb": "Clinical governance"
   },
   "/community": {
@@ -98,8 +98,8 @@
     "breadcrumb": "Complaints Procedure"
   },
   "/conditions/arthritis": {
-    "title": "Arthritis: Types & UK Treatments | Living With Arthritis",
-    "description": "Arthritis overview: 100+ types, symptoms, diagnosis & treatment options. UK evidence-based guide to living well with arthritis.",
+    "title": "What Is Arthritis? Types, Symptoms, Causes & Treatment",
+    "description": "What is arthritis? Compare the main types, symptoms and causes, spot urgent warning signs, and learn how diagnosis and treatment work in the UK.",
     "question": "Arthritis: Understanding Joint Pain and Treatment Options",
     "answer": "An overview of arthritis for UK readers: the main types, common symptoms, how it is diagnosed and the treatment options available.",
     "breadcrumb": "Arthritis: Understanding Joint Pain and Treatment Options"
@@ -644,13 +644,13 @@
   "/guides/painkillers-and-nsaids": {
     "title": "Painkillers & NSAIDs for Arthritis | UK Guide",
     "description": "UK guide to painkillers and NSAIDs for arthritis: topical gels, ibuprofen, naproxen, paracetamol, codeine — what to use, avoid, and review.",
-    "question": "Painkillers & NSAIDs for Arthritis",
-    "answer": "Topical gels, oral NSAIDs, paracetamol and opioids — what works, what to avoid, and how to use them safely.",
+    "question": "What is the best painkiller for arthritis?",
+    "answer": "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
     "breadcrumb": "Painkillers & NSAIDs for Arthritis"
   },
   "/guides/shoulder-pain-relief": {
-    "title": "Shoulder Pain Relief: UK Physio-Aligned Exercises",
-    "description": "Why your shoulder is in pain and how to relieve it — a staged mobility and strengthening routine, fast-relief measures, red flags and when to see a GP.",
+    "title": "Shoulder Pain Relief: Safe Self-Care and GP Advice",
+    "description": "Ease shoulder pain with gentle movement, heat or cold and pharmacist advice on pain relief. Arrange GP review if it worsens or does not improve.",
     "question": "Shoulder pain relief",
     "answer": "What is causing it, what settles it fastest, and a staged mobility-then-strength routine you can start at home today.",
     "breadcrumb": "Shoulder pain relief"
@@ -852,14 +852,14 @@
     "breadcrumb": "Glucosamine for arthritis"
   },
   "/supplements/msm": {
-    "title": "MSM Supplement for Joint Pain: UK Guide & Evidence",
+    "title": "MSM: Joint Pain, Evidence & Safety",
     "description": "What is MSM (methylsulfonylmethane)? An honest UK guide to the evidence for joint pain and arthritis, dosage, side effects and use with glucosamine.",
     "question": "MSM for joint pain",
     "answer": "MSM is an organic sulfur compound (methylsulfonylmethane). Small trials at 1,500–3,000 mg/day show modest reductions in knee osteoarthritis pain and stiffness over 12 weeks. It is well tolerated and often combined with glucosamine sulfate. Evidence is weaker than for curcumin or glucosamine alone.",
     "breadcrumb": "MSM for joint pain"
   },
   "/symptom-checker": {
-    "title": "Arthritis Symptom Checker (UK): Educational Guide Finder",
+    "title": "Arthritis Symptom Checker",
     "description": "Free UK arthritis symptom checker: red-flag screen, joint areas, duration and severity, with links to condition, exercise, diet and PIP guides.",
     "question": "Arthritis symptom checker",
     "answer": "Use this checker to organise symptoms and open relevant Living With Arthritis guides on conditions, exercise, diet and PIP. If you have emergency symptoms such as a suddenly hot red joint with fever, or loss of bladder or bowel control with back pain, call 999. For urgent non-emergency advice, contact NHS 111.",
@@ -878,6 +878,13 @@
     "question": "Who can I ask about my rheumatology referral?",
     "answer": "This page does not calculate or predict your appointment date. Ask your GP surgery or the hospital's booking team about your referral and expected wait.",
     "breadcrumb": "Referral and Waiting Time Information"
+  },
+  "/tools/flare-plan-builder": {
+    "title": "Arthritis Flare Plan Builder | Living With Arthritis",
+    "description": "Make a free, printable arthritis flare plan in about 5 minutes: 8 plain-English questions, green, amber and red zones, contacts and red flags.",
+    "question": "How do I make an arthritis flare plan?",
+    "answer": "Answer eight plain-English questions about your arthritis, what helps, medicines your own clinician has agreed, and who to contact. You will get a one-page flare plan to print, save as a PDF, or keep on your phone. It is general information, not a diagnosis or a personal treatment plan.",
+    "breadcrumb": "My Flare Plan"
   },
   "/trust": {
     "title": "Trust & Credibility | Living With Arthritis Charity",
@@ -901,8 +908,8 @@
     "breadcrumb": "Donate, volunteer or fundraise to support people with arthritis a fuller life"
   },
   "/guides/benefits-pip": {
-    "title": "PIP for Arthritis: Points & Claims | Living With Arthritis",
-    "description": "PIP for arthritis: how daily living and mobility points are scored, the evidence that helps your claim, and how to appeal a decision.",
+    "title": "How to Claim PIP for Arthritis | Living With Arthritis",
+    "description": "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.",
     "question": "Can you claim PIP for arthritis?",
     "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
     "breadcrumb": "Benefits and PIP guide"

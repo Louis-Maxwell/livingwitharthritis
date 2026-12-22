@@ -247,7 +247,7 @@ const Magazine = () => {
                         <div className="absolute -left-6 top-4 h-48 w-36 rotate-[-8deg] rounded-md bg-primary/15 shadow-sm" />
                         <div className="absolute -right-5 top-2 h-48 w-36 rotate-[7deg] rounded-md bg-accent/30 shadow-sm" />
                         <div className="relative flex h-56 w-40 flex-col items-center justify-center rounded-md bg-background shadow-lg ring-1 ring-border/60">
-                          <BookMarked className="h-10 w-10 text-primary" />
+                          <BookMarked aria-hidden="true" className="h-10 w-10 text-primary" />
                           <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.18em] text-primary">Coming soon</p>
                         </div>
                       </div>

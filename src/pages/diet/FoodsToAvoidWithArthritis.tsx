@@ -228,7 +228,7 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg">
             <a href="#triggers">
-              See food choices <ArrowRight className="ml-2 h-4 w-4" />
+              See food choices <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
@@ -238,7 +238,7 @@ export default function FoodsToAvoidWithArthritis() {
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img
@@ -265,7 +265,7 @@ export default function FoodsToAvoidWithArthritis() {
           </AnswerBox>
           <MedicalReviewBadge
             reviewer="Maxwell"
-            title="Band 8 Advanced Practice Physiotherapist"
+            title="Band 8 Advanced Physiotherapy Practitioner"
             credential="HCPC PH128483"
             date="June 2026"
           />
@@ -277,7 +277,7 @@ export default function FoodsToAvoidWithArthritis() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <AlertTriangle className="h-3 w-3 mr-1 inline" /> Food choices
+              <AlertTriangle aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Food choices
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Food choices to consider when you have arthritis
@@ -305,11 +305,11 @@ export default function FoodsToAvoidWithArthritis() {
       </section>
 
       {/* What to eat instead */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Leaf className="h-3 w-3 mr-1 inline" /> Balanced eating
+              <Leaf aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Balanced eating
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Ideas for your meals
@@ -322,7 +322,7 @@ export default function FoodsToAvoidWithArthritis() {
             <ul className="space-y-4">
               {eatInstead.map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 shrink-0" />
+                  <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                   <span className="text-base leading-relaxed">{item}</span>
                 </li>
               ))}
@@ -331,7 +331,7 @@ export default function FoodsToAvoidWithArthritis() {
               <Button asChild>
                 <Link to="/diet/mediterranean-diet-for-arthritis">
                   See the full 7-day Mediterranean plan{" "}
-                  <ArrowRight className="ml-2 h-4 w-4" />
+                  <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
             </div>
@@ -361,7 +361,7 @@ export default function FoodsToAvoidWithArthritis() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Frequently asked questions
@@ -390,7 +390,7 @@ export default function FoodsToAvoidWithArthritis() {
           <div className="grid md:grid-cols-3 gap-5">
             <Link
               to="/diet/mediterranean-diet-for-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Mediterranean diet plan
@@ -402,7 +402,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/supplements"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Arthritis supplements: evidence and safety
@@ -414,7 +414,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/guides/exercise"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Exercise for arthritis
@@ -425,7 +425,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/conditions/knee-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Knee arthritis
@@ -437,7 +437,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/conditions/osteoarthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Osteoarthritis overview
@@ -449,7 +449,7 @@ export default function FoodsToAvoidWithArthritis() {
             </Link>
             <Link
               to="/living-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-semibold mb-2">
                 Living with arthritis

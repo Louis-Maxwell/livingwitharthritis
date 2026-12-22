@@ -15,12 +15,15 @@ export interface GlossaryEntry {
   editorialUpdatedAt?: string;
   sources?: Array<{ name: string; url: string }>;
   reviewNote?: string;
+  /** Where the term appears in care and what it means for the reader. */
+  context?: string;
+  guideLinks?: Array<{ path: string; label: string }>;
 }
 
 export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   "etanercept": {
   "label": "Etanercept",
-  "short": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis.",
+  "short": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis. It is given by injection.",
   "body": "Etanercept is a biological disease-modifying anti-rheumatic drug (DMARD). For rheumatoid arthritis it may be offered when other treatment has not controlled the disease adequately. It acts on the immune system to reduce inflammation and is given by injection. Like other biological treatments, it can increase the risk of infection, so specialist screening and follow-up are important. Your rheumatology team will explain whether it is suitable and what to do if you become unwell. Follow your own prescription and team advice rather than changing treatment from this definition.",
   "related": [
     "dmard",
@@ -38,7 +41,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
 },
   "adalimumab": {
   "label": "Adalimumab",
-  "short": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis.",
+  "short": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis. It is given by injection under the skin.",
   "body": "Adalimumab is a biological disease-modifying anti-rheumatic drug (DMARD) prescribed by a specialist. It acts on the immune system to reduce inflammation in conditions including rheumatoid arthritis. It is given by injection under the skin. It can increase the risk of infection. Your specialist will arrange safety checks and explain monitoring and what to do if you become unwell. Different brands are available; follow the instructions for your prescribed product and do not change treatment from this definition.",
   "related": [
     "dmard",
@@ -61,7 +64,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
 
   "facet-joint-injection": {
     "label": "Facet joint injection",
-    "short": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily.",
+    "short": "An injection into the small joints linking the bones of the spine, sometimes used to reduce pain temporarily. It is usually done with imaging guidance.",
     "body": "Facet joints link the bones of the spine and help guide movement. A specialist may offer an injection of local anaesthetic and steroid into these joints for selected back or neck pain. The injection may reduce pain temporarily; it is not a cure and does not help everyone. It is usually performed with imaging guidance. Discuss the possible benefits, alternatives and risks, including infection, bleeding and a temporary increase in pain, with your treating team. Follow their preparation and aftercare instructions rather than assuming advice for another injection applies.",
     "related": [
       "corticosteroid"
@@ -94,7 +97,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "pain-scale": {
     "label": "Pain scale",
-    "short": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain.",
+    "short": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain. Also note where pain is and its effect on sleep.",
     "body": "A pain scale helps you communicate your experience to a healthcare professional. A common numerical scale runs from 0, meaning no pain, to 10, meaning the worst pain. The score records your own experience of pain. It is also useful to describe where the pain is, when it occurs and how it affects sleep, movement and daily activities. Use the same scale when tracking change. Ask your clinician how your score should guide your individual activity or treatment plan.",
     "related": [
       "flare"
@@ -130,7 +133,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "bone-density": {
     "label": "Bone density",
-    "short": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones.",
+    "short": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones. A DEXA scan measures it at the hip and lower spine.",
     "body": "Bone density describes how dense your bones are. A DEXA scan uses low-dose X-rays to measure it, often at the hip and lower spine. The result helps assess osteoporosis and fracture risk, but it is not the whole picture: your age, previous fractures and other risk factors also matter. Low bone density can be present without symptoms until a bone breaks. A clinician interprets the scan alongside your medical history and explains whether treatment or other steps are needed. Tell the scanning team if you may be pregnant.",
     "related": [
       "bisphosphonates"
@@ -150,7 +153,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "codeine": {
     "label": "Codeine",
-    "short": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed.",
+    "short": "An opioid painkiller that can cause sleepiness, constipation and dependence, and must be used as directed. Never increase the dose yourself.",
     "body": "Codeine is an opioid medicine used for pain. Some products combine it with another painkiller, so check the ingredients to avoid accidentally taking the same medicine twice. Common side effects include constipation, nausea and sleepiness. Do not drive or use machinery if it makes you sleepy. Dependence and addiction can occur; discuss the dose, duration and any plan to stop with your prescriber or pharmacist. Do not increase the dose yourself. Tell your healthcare team about other medicines and supplements, as combinations can increase the risk of serious side effects.",
     "related": [
       "nsaid"
@@ -170,7 +173,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "nice": {
     "label": "NICE",
-    "short": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care.",
+    "short": "The National Institute for Health and Care Excellence, which produces evidence-based guidance for health and care. Its guidance covers arthritis care.",
     "body": "NICE is the National Institute for Health and Care Excellence. Its guidelines contain evidence-based recommendations for health and care in England and Wales, including advice relevant to arthritis assessment and treatment. NICE develops recommendations using evidence reviews and input from professionals, people using services and carers. It also produces other types of guidance, such as technology appraisals, as well as quality standards. Reading a NICE recommendation can help you discuss choices with your healthcare team. It is not a personal diagnosis or an instruction to start, stop or change treatment yourself.",
     "related": [
       "dmard"
@@ -262,7 +265,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
   },
   "passive-vs-active-movement": {
     "label": "Passive and active movement",
-    "short": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint.",
+    "short": "Active movement uses your own muscles. Passive movement uses outside help, such as your other hand, to move a joint. Follow your physiotherapist’s plan.",
     "body": "In physiotherapy, active movement means moving a joint using your own muscle power. Passive movement means the joint is moved with outside help, for example using your other hand while the affected muscles relax. The type of movement advised depends on the joint, injury and stage of recovery; one is not always better than the other. Follow the plan from your physiotherapist or hand therapist, especially after surgery. Move slowly and within the limits they give you. Do not force a stretch through sharp or lasting pain.",
     "related": [
       "range-of-motion"
@@ -397,7 +400,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     short:
       "A blood-test antibody found in most, but not all, people with rheumatoid arthritis.",
     body:
-      "Rheumatoid factor (RF) is an antibody the immune system produces against parts of other antibodies. About two-thirds of people with rheumatoid arthritis test positive, and higher levels tend to mean more aggressive disease and more chance of joint erosion or nodules. However RF can also appear in SjÃ¶gren's syndrome, chronic infections and in some healthy older adults, so it is never used alone. UK rheumatologists interpret it alongside symptoms, examination, anti-CCP and imaging.",
+      "Rheumatoid factor (RF) is an antibody the immune system produces against parts of other antibodies. About two-thirds of people with rheumatoid arthritis test positive, and higher levels tend to mean more aggressive disease and more chance of joint erosion or nodules. However RF can also appear in Sjögren's syndrome, chronic infections and in some healthy older adults, so it is never used alone. UK rheumatologists interpret it alongside symptoms, examination, anti-CCP and imaging.",
     related: ["anti-ccp", "esr", "crp", "seronegative"],
   },
   "anti-ccp": {
@@ -560,6 +563,755 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryEntry> = {
     related: ["musculoskeletal"],
   },
 };
+
+// Enrichment added 14 December 2026: per-term context and guide links for all
+// 44 written terms, plus NHS/NICE sources for the 24 terms that had none.
+// This is new clinical copy checked against the linked sources; it has not
+// had an independent clinical review and no such review is claimed.
+const GLOSSARY_ENRICHMENT: Record<string, Pick<GlossaryEntry, "context" | "guideLinks" | "sources">> = {
+  "etanercept": {
+    "context": "You may see this name in a rheumatology clinic letter or prescription list for inflammatory arthritis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ]
+  },
+  "adalimumab": {
+    "context": "You may see this name, or a brand name for it, in rheumatology letters and injection training information.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      }
+    ]
+  },
+  "facet-joint-injection": {
+    "context": "This term appears in spinal clinic letters when a specialist is discussing the source of back or neck pain.",
+    "guideLinks": [
+      {
+        "path": "/conditions/back-pain",
+        "label": "Back pain guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ]
+  },
+  "methotrexate": {
+    "context": "This medicine is commonly named in rheumatology letters, shared-care plans and blood-test monitoring schedules.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      }
+    ]
+  },
+  "pain-scale": {
+    "context": "Clinicians may ask for a pain score at appointments or in a symptom diary, alongside what the pain stops you doing.",
+    "guideLinks": [
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      },
+      {
+        "path": "/tools/flare-plan-builder",
+        "label": "Flare-plan builder"
+      }
+    ]
+  },
+  "self-referral": {
+    "context": "You may see this on a GP surgery or community musculoskeletal service website when booking help for joint or back pain.",
+    "guideLinks": [
+      {
+        "path": "/arthritis-support",
+        "label": "Arthritis support by city"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ]
+  },
+  "bone-density": {
+    "context": "This term appears in DEXA scan reports and osteoporosis clinic letters, usually alongside fracture-risk advice.",
+    "guideLinks": [
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ]
+  },
+  "codeine": {
+    "context": "You may see codeine on a prescription label or in combined painkiller ingredients; check labels to avoid doubling up.",
+    "guideLinks": [
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ]
+  },
+  "nice": {
+    "context": "NICE guidance is often mentioned in clinic letters and treatment decisions about arthritis medicines and referrals.",
+    "guideLinks": [
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      },
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      }
+    ]
+  },
+  "bisphosphonates": {
+    "context": "These medicines are named in osteoporosis treatment plans and dental or pharmacy advice about bone health.",
+    "guideLinks": [
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      },
+      {
+        "path": "/guides/diet",
+        "label": "Diet hub"
+      }
+    ]
+  },
+  "hydroxychloroquine": {
+    "context": "This medicine appears in rheumatology letters for rheumatoid arthritis and lupus, often with eye-check arrangements.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/lupus",
+        "label": "Lupus guide"
+      }
+    ]
+  },
+  "dass-score": {
+    "context": "Check clinic letters carefully: DASS is about mood symptoms, while DAS28 is about rheumatoid arthritis activity.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ]
+  },
+  "cfs": {
+    "context": "ME/CFS may be discussed when fatigue persists, but arthritis itself can also cause fatigue, so assessment matters.",
+    "guideLinks": [
+      {
+        "path": "/conditions/fibromyalgia",
+        "label": "Fibromyalgia guide"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ]
+  },
+  "passive-vs-active-movement": {
+    "context": "Physiotherapists use these terms in exercise sheets, especially after injury, surgery or a stiff joint.",
+    "guideLinks": [
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ]
+  },
+  "meniscus": {
+    "context": "This term appears in knee examination findings, MRI reports and physiotherapy plans for knee pain or locking.",
+    "guideLinks": [
+      {
+        "path": "/conditions/knee-arthritis",
+        "label": "Knee arthritis guide"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ]
+  },
+  "sulfasalazine": {
+    "context": "This medicine is named in rheumatology shared-care plans with regular blood-test monitoring.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      }
+    ]
+  },
+  "raynauds": {
+    "context": "Raynaud's may be mentioned in GP or rheumatology assessments of finger colour changes, pain or numbness in the cold.",
+    "guideLinks": [
+      {
+        "path": "/conditions/lupus",
+        "label": "Lupus guide"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ]
+  },
+  "dmard": {
+    "context": "DMARD is an umbrella term in rheumatology letters for medicines that control inflammatory arthritis over time.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ]
+  },
+  "biologic": {
+    "context": "Biologic is used in rheumatology letters when specialist medicines are started, switched or monitored for infection risk.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ]
+  },
+  "nsaid": {
+    "context": "NSAID appears on medicine labels and GP advice about pain relief, stomach protection and kidney or blood-pressure checks.",
+    "guideLinks": [
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      },
+      {
+        "path": "/conditions/gout",
+        "label": "Gout guide"
+      }
+    ]
+  },
+  "corticosteroid": {
+    "context": "Corticosteroid may appear as prednisolone tablets, a joint injection or a short course to settle a flare.",
+    "guideLinks": [
+      {
+        "path": "/tools/flare-plan-builder",
+        "label": "Flare-plan builder"
+      },
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS inform: Corticosteroids (steroids)",
+        "url": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/corticosteroids-steroids"
+      }
+    ]
+  },
+  "synovium": {
+    "context": "The synovium is mentioned in ultrasound reports and explanations of joint swelling in inflammatory arthritis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS 111 Wales: Arthritis",
+        "url": "https://111.wales.nhs.uk/arthritis/"
+      }
+    ]
+  },
+  "cartilage": {
+    "context": "Cartilage is discussed in osteoarthritis explanations, X-ray reports and advice about exercise and weight management.",
+    "guideLinks": [
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      }
+    ]
+  },
+  "hla-b27": {
+    "context": "HLA-B27 appears in blood-test results when axial spondyloarthritis or ankylosing spondylitis is being assessed.",
+    "guideLinks": [
+      {
+        "path": "/conditions/ankylosing-spondylitis",
+        "label": "Ankylosing spondylitis guide"
+      },
+      {
+        "path": "/conditions/reactive-arthritis",
+        "label": "Reactive arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Ankylosing spondylitis diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ]
+  },
+  "rheumatoid-factor": {
+    "context": "Rheumatoid factor appears in blood-test results when rheumatoid arthritis is suspected; it is only one part of diagnosis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/early-arthritis-symptoms",
+        "label": "Early arthritis symptoms"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      },
+      {
+        "name": "NICE CKS: Investigations for suspected rheumatoid arthritis",
+        "url": "https://cks.nice.org.uk/topics/rheumatoid-arthritis/diagnosis/investigations-for-suspected-ra/"
+      }
+    ]
+  },
+  "anti-ccp": {
+    "context": "Anti-CCP appears in blood-test results alongside rheumatoid factor when rheumatoid arthritis is being assessed.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/early-arthritis-symptoms",
+        "label": "Early arthritis symptoms"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      }
+    ]
+  },
+  "esr": {
+    "context": "ESR appears in blood-test results as a general inflammation marker; ask how it fits with your symptoms and other tests.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/polymyalgia-rheumatica",
+        "label": "Polymyalgia rheumatica guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      }
+    ]
+  },
+  "crp": {
+    "context": "CRP appears in blood-test results and monitoring plans; infection as well as arthritis inflammation can raise it.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/tools/flare-plan-builder",
+        "label": "Flare-plan builder"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      }
+    ]
+  },
+  "joint-effusion": {
+    "context": "Effusion is a word clinicians use for extra fluid and swelling inside a joint, often in knee examination or scan reports.",
+    "guideLinks": [
+      {
+        "path": "/conditions/knee-arthritis",
+        "label": "Knee arthritis guide"
+      },
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      }
+    ]
+  },
+  "crepitus": {
+    "context": "Crepitus is recorded in joint examinations when a grating or crackling sensation is felt or heard on movement.",
+    "guideLinks": [
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      }
+    ]
+  },
+  "flare": {
+    "context": "Flare is used in care plans for a period of worse symptoms; a written flare plan can say what to do and who to contact.",
+    "guideLinks": [
+      {
+        "path": "/tools/flare-plan-builder",
+        "label": "Flare-plan builder"
+      },
+      {
+        "path": "/self-help",
+        "label": "Self-help tools"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS 111 Wales: Rheumatoid arthritis",
+        "url": "https://111.wales.nhs.uk/rheumatoidarthritis/"
+      }
+    ]
+  },
+  "remission": {
+    "context": "Remission is a treatment target discussed in rheumatology reviews, usually alongside disease-activity scores and blood tests.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis treatment",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+      }
+    ]
+  },
+  "seronegative": {
+    "context": "Seronegative appears in clinic letters when rheumatoid factor and anti-CCP tests are negative but arthritis is still being assessed.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/ankylosing-spondylitis",
+        "label": "Ankylosing spondylitis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Rheumatoid arthritis diagnosis",
+        "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+      }
+    ]
+  },
+  "enthesitis": {
+    "context": "Enthesitis may be recorded when heel, elbow or tendon-attachment pain is part of a spondyloarthritis assessment.",
+    "guideLinks": [
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      },
+      {
+        "path": "/conditions/ankylosing-spondylitis",
+        "label": "Ankylosing spondylitis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Coventry and Rugby GP Gateway NHS: Suspected ankylosing spondylitis and spondyloarthritis",
+        "url": "https://www.coventryrugbygpgateway.nhs.uk/pages/back-pain-suspected-ankylosing-spondylitis-spondyloarthritis/"
+      }
+    ]
+  },
+  "dactylitis": {
+    "context": "Dactylitis is recorded when a whole finger or toe is swollen, which can be a clue to psoriatic or reactive arthritis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/psoriatic-arthritis",
+        "label": "Psoriatic arthritis guide"
+      },
+      {
+        "path": "/conditions/reactive-arthritis",
+        "label": "Reactive arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Coventry and Rugby GP Gateway NHS: Suspected ankylosing spondylitis and spondyloarthritis",
+        "url": "https://www.coventryrugbygpgateway.nhs.uk/pages/back-pain-suspected-ankylosing-spondylitis-spondyloarthritis/"
+      }
+    ]
+  },
+  "morning-stiffness": {
+    "context": "Clinicians ask how long morning stiffness lasts because the pattern helps distinguish inflammatory arthritis from osteoarthritis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/early-arthritis-symptoms",
+        "label": "Early arthritis symptoms"
+      },
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      }
+    ]
+  },
+  "osteophyte": {
+    "context": "Osteophyte appears in X-ray reports as a bony spur or extra bone at the edge of a joint with osteoarthritis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      },
+      {
+        "path": "/conditions/hand-arthritis",
+        "label": "Hand arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "East Kent Hospitals NHS: Osteoarthritis in the hand and wrist",
+        "url": "https://leaflets.ekhuft.nhs.uk/osteoarthritis-in-the-hand-and-wrist-what-you-can-do-to-help-improve-your-symptoms/html/"
+      }
+    ]
+  },
+  "subchondral": {
+    "context": "Subchondral describes bone under cartilage in scan and X-ray reports about osteoarthritis changes.",
+    "guideLinks": [
+      {
+        "path": "/conditions/osteoarthritis",
+        "label": "Osteoarthritis guide"
+      },
+      {
+        "path": "/conditions/knee-arthritis",
+        "label": "Knee arthritis guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "East Lancashire Hospitals NHS: Osteoarthritis of the hip",
+        "url": "https://elht.nhs.uk/application/files/8517/3737/4769/OA_Hip_PDF.pdf"
+      }
+    ]
+  },
+  "pannus": {
+    "context": "Pannus is a specialist term for inflamed joint-lining tissue in rheumatoid arthritis; early treatment aims to prevent damage.",
+    "guideLinks": [
+      {
+        "path": "/conditions/rheumatoid-arthritis",
+        "label": "Rheumatoid arthritis guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS 111 Wales: Arthritis",
+        "url": "https://111.wales.nhs.uk/arthritis/"
+      }
+    ]
+  },
+  "ankylosis": {
+    "context": "Ankylosis is mentioned when a joint or part of the spine has stiffened or fused, including in advanced ankylosing spondylitis.",
+    "guideLinks": [
+      {
+        "path": "/conditions/ankylosing-spondylitis",
+        "label": "Ankylosing spondylitis guide"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Ankylosing spondylitis diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ]
+  },
+  "uric-acid": {
+    "context": "Uric acid, also called urate, appears in gout blood tests and long-term treatment targets.",
+    "guideLinks": [
+      {
+        "path": "/conditions/gout",
+        "label": "Gout guide"
+      },
+      {
+        "path": "/guides/diet",
+        "label": "Diet hub"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/Gout/"
+      },
+      {
+        "name": "NICE: Gout diagnosis and management (NG219)",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      }
+    ]
+  },
+  "tophi": {
+    "context": "Tophi are lumps of urate crystals that may be recorded in gout examinations, often on ears, fingers or elbows.",
+    "guideLinks": [
+      {
+        "path": "/conditions/gout",
+        "label": "Gout guide"
+      },
+      {
+        "path": "/conditions/arthritis-treatment",
+        "label": "Arthritis treatment guide"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/Gout/"
+      },
+      {
+        "name": "NICE: Gout diagnosis and management (NG219)",
+        "url": "https://www.nice.org.uk/guidance/ng219/chapter/Recommendations"
+      }
+    ]
+  },
+  "musculoskeletal": {
+    "context": "Musculoskeletal, or MSK, is used for services covering muscles, bones, joints, tendons and ligaments.",
+    "guideLinks": [
+      {
+        "path": "/arthritis-support",
+        "label": "Arthritis support by city"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Get help for back or joint problems",
+        "url": "https://www.nhs.uk/nhs-services/get-nhs-help-for-back-joint-problems/"
+      }
+    ]
+  },
+  "physiotherapy-triage": {
+    "context": "Physiotherapy triage or first-contact physiotherapy may be offered by a GP surgery for joint, muscle or back problems.",
+    "guideLinks": [
+      {
+        "path": "/arthritis-support",
+        "label": "Arthritis support by city"
+      },
+      {
+        "path": "/exercises",
+        "label": "Exercise guides"
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHS: Get help for back or joint problems",
+        "url": "https://www.nhs.uk/nhs-services/get-nhs-help-for-back-joint-problems/"
+      },
+      {
+        "name": "NHS inform: How to access MSK services",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/how-to-access-msk-services"
+      }
+    ]
+  }
+};
+for (const [slug, extra] of Object.entries(GLOSSARY_ENRICHMENT)) {
+  const entry = GLOSSARY_CONTENT[slug];
+  if (!entry) continue;
+  entry.context = extra.context;
+  entry.guideLinks = extra.guideLinks;
+  if (extra.sources && !entry.sources?.length) entry.sources = extra.sources;
+  entry.editorialUpdatedAt = "2026-12-14";
+  entry.reviewNote =
+    "This definition and context were checked against the linked sources on 14 December 2026. It has not yet had an independent clinical review.";
+}
 
 export function getGlossaryEntry(slug: string): GlossaryEntry | undefined {
   return GLOSSARY_CONTENT[slug];

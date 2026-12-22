@@ -7,7 +7,7 @@ import { isVerifiedMaxwellReviewer } from "@/lib/blog/review";
 /** Legacy review metadata must not attest to later editorial revisions. */
 const root = process.cwd();
 const PENDING = /pending clinical review/i;
-const CREDS = "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP member";
+const CREDS = "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member";
 
 const walk = (dir: string, out: string[] = []): string[] => {
   for (const name of readdirSync(dir)) {
@@ -77,7 +77,11 @@ describe("Review labelling gate (27 Oct 2026)", () => {
 
   it("the article page derives the badge from isVerifiedMaxwellReviewer with the full name, never an exact \"Maxwell\" compare", () => {
     const page = readFileSync(resolve(root, "src/pages/BlogPost.tsx"), "utf8");
-    expect(page).toMatch(/const MAXWELL_NAME = "Louis Maxwell"/);
+    // Reviewer identity is taken exactly as recorded; a placeholder
+    // reviewer is never normalised into the verified clinician
+    // (full check item 3, 14 Dec 2026).
+    expect(page).toMatch(/const reviewerName = article\.reviewed_by \|\| "";/);
+    expect(page).not.toMatch(/isPlaceholderReviewer/);
     expect(page).toMatch(/const hasVerifiedReviewer = isVerifiedMaxwellReviewer\(reviewerName, reviewerCreds\) && !editorialReviewNote/);
     expect(page).not.toMatch(/===\s*["']Maxwell["']/);
     expect(page).not.toMatch(/isPendingReview/);

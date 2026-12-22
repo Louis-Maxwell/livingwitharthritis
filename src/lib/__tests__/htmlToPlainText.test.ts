@@ -57,6 +57,12 @@ describe("htmlToPlainText entity decoding (CodeQL js/double-escaping guard)", ()
     expect(plain).toContain("Hi");
   });
 
+  it("decodes typographic entities to the visible characters", () => {
+    expect(
+      htmlToPlainText("<p>your council&rsquo;s team &mdash; ask&hellip;</p>"),
+    ).toBe("your council’s team — ask…");
+  });
+
   it("leaves unknown or invalid entities untouched", () => {
     expect(htmlToPlainText("<p>A &foo; B &#0; C</p>")).toBe("A &foo; B &#0; C");
   });

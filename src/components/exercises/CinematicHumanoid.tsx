@@ -81,7 +81,7 @@ export const Frame = ({
     aria-label={label}
     className={`relative w-full ${aspect} rounded-xl overflow-hidden border border-border/40 shadow-sm motion-reduce:[&_*]:!animate-none ${className}`}
   >
-    <svg viewBox="0 0 400 300" className="w-full h-full">
+    <svg viewBox="0 0 400 300" className="w-full h-full" aria-hidden="true" focusable="false">
       <CinematicDefs />
       {/* Studio backdrop */}
       <rect width="400" height="300" fill="url(#chStudio)" />

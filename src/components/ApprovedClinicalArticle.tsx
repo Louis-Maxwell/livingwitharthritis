@@ -29,10 +29,12 @@ export default function ApprovedClinicalArticle({
   path,
   children,
   leading,
+  schemaFaqs,
 }: {
   path: keyof typeof drafts;
   children?: ReactNode;
   leading?: ReactNode;
+  schemaFaqs?: readonly Faq[];
 }) {
   const draft = drafts[path];
   // Only show a reviewer byline where the site's own review records
@@ -47,6 +49,8 @@ export default function ApprovedClinicalArticle({
     .filter((section) => section.heading.trim().endsWith("?"))
     .map((section) => ({ q: section.heading, a: section.paragraphs.join(" ") }));
   const faqs = headingFaqs.length ? headingFaqs : explicitFaqs;
+  // Routes with a dedicated visible FAQ can supply its exact questions.
+  const faqSchema = schemaFaqs ?? faqs;
   const pageUrl = `https://livingwitharthritis.org.uk${path}`;
   return (
     <>
@@ -79,12 +83,12 @@ export default function ApprovedClinicalArticle({
             publisher: { "@type": "Organization", name: "Living With Arthritis" },
           })}
         </script>
-        {faqs.length > 0 && (
+        {faqSchema.length > 0 && (
           <script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              mainEntity: faqs.map((faq) => ({
+              mainEntity: faqSchema.map((faq) => ({
                 "@type": "Question",
                 name: faq.q,
                 acceptedAnswer: { "@type": "Answer", text: faq.a },
@@ -104,7 +108,7 @@ export default function ApprovedClinicalArticle({
           {reviewDate && (
             <MedicalReviewBadge
               reviewer="Louis Maxwell"
-              title="Band 8 Advanced Practice Physiotherapist"
+              title="Band 8 Advanced Physiotherapy Practitioner"
               credential="HCPC PH128483"
               date={formatReviewDate(reviewDate)}
             />
@@ -155,7 +159,7 @@ export default function ApprovedClinicalArticle({
             <ul className="list-disc pl-6">
               {draft.sources.map(([url, label]) => (
                 <li key={url}>
-                  <a href={url} className="underline">
+                  <a href={url} target="_blank" rel="noopener noreferrer" className="underline">
                     {label}
                   </a>
                 </li>

@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -13,7 +12,6 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 
 const evidenceSources = [
@@ -41,22 +39,15 @@ const impactMetrics = [
 ];
 
 const TrustCredibility = () => {
-  useEffect(() => injectJsonLd("ld-charity-trust", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NGO",
-    "@id": `${CHARITY.siteUrl}/#organization`,
-    name: CHARITY.legalName,
-    url: CHARITY.siteUrl,
-    identifier: {
-      "@type": "PropertyValue",
-      propertyID: "GB-CHC",
-      value: CHARITY.number,
-      url: CHARITY.registerUrl,
-    },
-    description: "UK registered charity publishing free educational arthritis guidance and practical self-management resources.",
-    areaServed: { "@type": "Country", name: "United Kingdom" },
-    knowsAbout: ["Arthritis", "Physiotherapy", "Anti-inflammatory diet", "Osteoarthritis", "Rheumatoid arthritis"],
+    "@type": "WebPage",
+    name: "Trust and credibility",
+    url: `${CHARITY.siteUrl}/trust`,
+    isPartOf: { "@id": `${CHARITY.siteUrl}/#website` },
+    about: { "@id": `${CHARITY.siteUrl}/#organization` },
   };
 
   return (
@@ -84,7 +75,7 @@ const TrustCredibility = () => {
       <Header />
 
       <PageHero
-        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Shield className="w-3.5 h-3.5 mr-1.5" /> Trust & Governance</Badge>}
+        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Shield aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Trust & Governance</Badge>}
         title={<>Why You Can <span className="text-primary">Trust Us</span></>}
         subtitle="We're a UK registered charity committed to transparency, medical accuracy and accessible public information. Here is how we describe our governance and evidence standards."
       />
@@ -95,7 +86,7 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="text-center mb-12">
               <div className="inline-flex items-center gap-2 bg-background border border-primary/20 text-primary px-5 py-2.5 rounded-full text-sm font-bold mb-6">
-                <Award className="w-4 h-4" /> UK Registered Charity
+                <Award aria-hidden="true" className="w-4 h-4" /> UK Registered Charity
               </div>
               <h2 className="text-3xl font-bold text-foreground mb-3">Verified charity facts</h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">Registered with the Charity Commission for England and Wales. Our public policies explain how the charity is governed and how claims are checked.</p>
@@ -132,7 +123,7 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Users className="w-5 h-5 text-primary" />
+                <Users aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Governance and clinical review</h2>
@@ -152,7 +143,7 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-primary" />
+                <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Evidence Sources</h2>
@@ -176,7 +167,7 @@ const TrustCredibility = () => {
                         </div>
                         <div className="flex-1 min-w-0">
                           <h3 className="font-semibold text-foreground text-sm group-hover:text-primary transition-colors flex items-center gap-1.5">
-                            {s.name} <ExternalLink className="w-3 h-3 text-muted-foreground" />
+                            {s.name} <ExternalLink aria-hidden="true" className="w-3 h-3 text-muted-foreground" />
                           </h3>
                           <p className="text-xs text-muted-foreground mt-0.5">{s.desc}</p>
                         </div>
@@ -195,7 +186,7 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Scale className="w-5 h-5 text-primary" />
+                <Scale aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Published policies and contact routes</h2>
@@ -207,7 +198,7 @@ const TrustCredibility = () => {
                 <Link key={p.label} to={p.href} className="block group">
                   <Card className="border border-border/40 hover:border-primary/30 transition-colors">
                     <CardContent className="p-5 flex items-center gap-3">
-                      <FileCheck className="w-5 h-5 text-primary shrink-0" />
+                      <FileCheck aria-hidden="true" className="w-5 h-5 text-primary shrink-0" />
                       <span className="font-medium text-foreground text-sm group-hover:text-primary transition-colors">{p.label}</span>
                     </CardContent>
                   </Card>
@@ -217,7 +208,7 @@ const TrustCredibility = () => {
 
             <div className="mt-10 p-6 bg-background rounded-xl border border-border/40">
               <h3 className="font-semibold text-foreground mb-2 flex items-center gap-2">
-                <Heart className="w-4 h-4 text-primary" /> Medical Disclaimer
+                <Heart aria-hidden="true" className="w-4 h-4 text-primary" /> Medical Disclaimer
               </h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 The information provided on this website is for general educational purposes only and should not replace professional medical advice. 

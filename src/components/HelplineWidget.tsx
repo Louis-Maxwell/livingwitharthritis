@@ -73,11 +73,11 @@ export default function HelplineWidget() {
         <div className="text-center mb-10">
           <h2
             id="helpline-heading"
-            className="font-display text-3xl md:text-4xl font-black tracking-tight"
+            className="font-display text-3xl md:text-4xl font-black tracking-tight text-primary-foreground"
           >
             We’re here to help
           </h2>
-          <p className="mt-3 text-sm md:text-base text-primary-foreground/90 max-w-2xl mx-auto">
+          <p className="mt-3 text-sm md:text-base text-primary-foreground max-w-2xl mx-auto">
             Choose a contact option below. Our contact form prepares an email
             draft for you to review and send from your own email app.
           </p>
@@ -93,7 +93,7 @@ export default function HelplineWidget() {
                   className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:scale-110 transition-all duration-300"
                   aria-hidden
                 >
-                  <Icon className="w-7 h-7 text-primary group-hover:text-white transition-colors" />
+                  <Icon aria-hidden="true" className="w-7 h-7 text-primary group-hover:text-white transition-colors" />
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-muted-foreground">
                   {eyebrow}

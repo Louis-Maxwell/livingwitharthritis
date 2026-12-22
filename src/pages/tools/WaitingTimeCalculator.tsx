@@ -27,7 +27,7 @@ const WaitingTimeCalculator = () => (
     <PageBreadcrumb segments={[{ label: "Tools" }, { label: "Referral and Waiting Time Information" }]} />
     <main id="main-content" className="container mx-auto px-6 md:px-10 py-12 max-w-3xl">
       <div className="flex items-center gap-2 text-foreground mb-3">
-        <Clock className="w-5 h-5 text-primary" />
+        <Clock aria-hidden="true" className="w-5 h-5 text-primary" />
         <span className="text-sm font-medium uppercase tracking-wide">Referral information</span>
       </div>
       <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-4">Arthritis Referral and Waiting Time Information</h1>
@@ -47,9 +47,9 @@ const WaitingTimeCalculator = () => (
       <section className="p-6 bg-card border border-border rounded-2xl">
         <h2 className="text-xl font-semibold mb-3">More information while you wait</h2>
         <p className="text-muted-foreground mb-4">Read about referral steps, symptom records and who to contact in our waiting list guide.</p>
-        <Link to="/arthritis-waiting-list-help" className="text-foreground underline inline-flex items-center gap-1.5">Read our rheumatology waiting list guide <ArrowRight className="w-4 h-4 text-primary" /></Link>
+        <Link to="/arthritis-waiting-list-help" className="text-foreground underline inline-flex items-center gap-1.5">Read our rheumatology waiting list guide <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" /></Link>
         <p className="text-muted-foreground mt-5">Our automated chat can help you find educational guides and prepare questions for your clinician. It does not provide a personal treatment plan.</p>
-        <Link to="/chat" className="text-foreground underline inline-flex items-center gap-1.5 mt-3">Open the educational chat <ArrowRight className="w-4 h-4 text-primary" /></Link>
+        <Link to="/chat" className="text-foreground underline inline-flex items-center gap-1.5 mt-3">Open the educational chat <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" /></Link>
       </section>
     </main>
     <Footer />

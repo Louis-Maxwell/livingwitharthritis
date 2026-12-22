@@ -10,7 +10,7 @@ export const complementaryTherapies: HubGuide = {
     "Recommendations depend on the condition. For osteoarthritis, NICE recommends tailored exercise and advises against offering acupuncture, dry needling, TENS or glucosamine. For rheumatoid arthritis, some complementary therapies may give short-term symptom relief, but evidence for long-term benefit is limited. None should replace prescribed treatment. Ask your pharmacist or healthcare team about safety and interactions before trying a therapy.",
   breadcrumbs: [
     { label: "Home", href: "/" },
-    { label: "Treatments", href: "/blog/arthritis-treatment-hub" },
+    { label: "Treatments", href: "/conditions/arthritis-treatment" },
     { label: "Complementary therapies", href: "/treatments/complementary-therapies" },
   ],
   updated: "2026-11-24",

@@ -20,7 +20,7 @@ export default function PatientStory() {
       headline: story.title,
       description: story.summary,
       datePublished: story.publishDate,
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
     };
     return injectJsonLd(`patient-${story.slug}`, payload);
   }, [story]);
@@ -28,6 +28,7 @@ export default function PatientStory() {
   if (!story) return <Navigate to="/" replace />;
 
   return (
+    <main id="main-content" tabIndex={-1}>
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={story.title}
@@ -60,5 +61,6 @@ export default function PatientStory() {
         </Link>
       </aside>
     </article>
+    </main>
   );
 }

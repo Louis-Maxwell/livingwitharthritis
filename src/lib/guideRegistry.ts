@@ -210,7 +210,7 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   },
   {
     path: "/guides/home-exercises-for-arthritis",
-    title: "Home exercises for arthritis",
+    title: "Chair exercises at home for arthritis",
     description: "Gentle NHS sitting and strength routines you can do at home, with repetitions and when to speak to a GP.",
     cluster: "msk",
   },

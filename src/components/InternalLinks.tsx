@@ -183,7 +183,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                 >
                   <div className="flex items-center gap-2.5 mb-3">
                     <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 text-primary">
-                      <Icon className="w-4 h-4" />
+                      <Icon aria-hidden="true" className="w-4 h-4" />
                     </span>
                     <h3 className="font-display text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight">
                       {page.title}
@@ -193,7 +193,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                     {page.description}
                   </p>
                   <span className="text-primary text-xs font-medium inline-flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto">
-                    Read {page.title} <ArrowRight className="w-3 h-3" />
+                    Read {page.title} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </span>
                 </a>
                 ) : (
@@ -203,7 +203,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                 >
                   <div className="flex items-center gap-2.5 mb-3">
                     <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 text-primary">
-                      <Icon className="w-4 h-4" />
+                      <Icon aria-hidden="true" className="w-4 h-4" />
                     </span>
                     <h3 className="font-display text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight">
                       {page.title}
@@ -213,7 +213,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                     {page.description}
                   </p>
                   <span className="text-primary text-xs font-medium inline-flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto">
-                    Read {page.title} <ArrowRight className="w-3 h-3" />
+                    Read {page.title} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </span>
                 </Link>
                 )}

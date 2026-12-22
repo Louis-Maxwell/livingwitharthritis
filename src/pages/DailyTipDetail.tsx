@@ -86,7 +86,7 @@ const DailyTipDetail = () => {
   const description = isTipsIndex
     ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home."
     : slug === 'health-tips'
-    ? 'Short, practical everyday tips for living with arthritis in the UK — movement, food, pacing and sleep.'
+    ? 'Short, practical everyday tips for living with arthritis in the UK — movement, food, hydration, pacing and sleep, from Living With Arthritis.'
     : isOverview ? dailyLivingIntro.subtitle : tip?.desc || '';
   const tipCanonical = `https://livingwitharthritis.org.uk/daily-tips/${slug || 'overview'}`;
   const content = isTipsIndex ? "Browse the daily-living tips from Living With Arthritis: practical ideas for managing arthritis day to day, from pacing and joint care to sleep and home." : isOverview
@@ -138,7 +138,7 @@ const DailyTipDetail = () => {
                 onClick={() => navigate("/")}
                 className="mb-5 text-foreground/80 hover:text-foreground backdrop-blur-sm bg-background/30 rounded-full px-4"
               >
-                <ArrowLeft className="w-4 h-4 mr-2" />
+                <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-2" />
                 Back to Home
               </Button>
               <div className="flex items-start gap-4">
@@ -154,10 +154,10 @@ const DailyTipDetail = () => {
                   </h1>
                   <div className="flex items-center gap-4 mt-3 text-muted-foreground">
                     <span className="flex items-center gap-1.5 text-xs">
-                      <Clock className="w-3.5 h-3.5" /> {readingTime} min read
+                      <Clock aria-hidden="true" className="w-3.5 h-3.5" /> {readingTime} min read
                     </span>
                     <span className="flex items-center gap-1.5 text-xs">
-                      <BookOpen className="w-3.5 h-3.5" /> Health & Wellness
+                      <BookOpen aria-hidden="true" className="w-3.5 h-3.5" /> Health & Wellness
                     </span>
                   </div>
                 </div>
@@ -183,7 +183,7 @@ const DailyTipDetail = () => {
               {!isTipsIndex && keyTakeaways.length > 0 && (
                 <div className="mb-12 p-6 md:p-8 rounded-2xl bg-primary/5 border border-primary/15">
                   <h2 className="text-sm font-bold uppercase tracking-wider text-primary mb-4 flex items-center gap-2">
-                    <Heart className="w-4 h-4" /> Key Takeaways
+                    <Heart aria-hidden="true" className="w-4 h-4" /> Key Takeaways
                   </h2>
                   <ul className="space-y-3">
                     {keyTakeaways.map((takeaway, i) => (
@@ -224,7 +224,7 @@ const DailyTipDetail = () => {
                 </p>
                 <Link to="/chat">
                   <Button className="rounded-full px-8">
-                    Talk to Our Assistant <ArrowRight className="w-4 h-4 ml-2" />
+                    Talk to Our Assistant <ArrowRight aria-hidden="true" className="w-4 h-4 ml-2" />
                   </Button>
                 </Link>
               </div>
@@ -264,14 +264,14 @@ const DailyTipDetail = () => {
                 <div className="mt-10 flex justify-between items-center gap-4">
                   {prevTip ? (
                     <Link to={`/daily-tips/${prevTip.slug}`} className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors group">
-                      <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                      <ArrowLeft aria-hidden="true" className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                       {prevTip.title}
                     </Link>
                   ) : <span />}
                   {nextTip ? (
                     <Link to={`/daily-tips/${nextTip.slug}`} className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors group">
                       {nextTip.title}
-                      <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                      <ArrowRight aria-hidden="true" className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </Link>
                   ) : <span />}
                 </div>

@@ -21,6 +21,6 @@ export const HUB_GUIDES_BY_SLUG: Record<string, HubGuide> = Object.fromEntries(
 
 export const HUB_GUIDE_REVIEWER = {
   name: "Louis Maxwell",
-  credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483",
+  credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   profileHref: "/authors/maxwell",
 };

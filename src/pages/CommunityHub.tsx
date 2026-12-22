@@ -88,7 +88,6 @@ const CommunityHub = () => {
         <title>Arthritis Community {'&'} Support UK | Living With Arthritis</title>
         <meta name="description" content="Free UK arthritis guides, printable resources and general information tools for everyday self-management of arthritis at home." />
         <meta name="keywords" content="arthritis information UK, newly diagnosed arthritis, arthritis self-management, arthritis exercise guides, arthritis printable resources" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/community" />
         <meta property="og:title" content="Arthritis Community & Support UK" />
         <meta property="og:description" content="Free UK arthritis guides, printable resources and general information tools for everyday self-management of arthritis at home." />
         <meta property="og:url" content="https://livingwitharthritis.org.uk/community" />
@@ -112,7 +111,7 @@ const CommunityHub = () => {
       <PageBreadcrumb segments={[{ label: "Community Hub" }]} />
 
       <PageHero
-        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Users className="w-3.5 h-3.5 mr-1.5" /> Community</Badge>}
+        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Users aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Community</Badge>}
         title={<>You're Not <span className="text-primary">Alone</span></>}
         subtitle="Find free, practical arthritis information and printable resources, whether you are newly diagnosed or managing symptoms over time."
       />
@@ -123,10 +122,10 @@ const CommunityHub = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <p className="section-label text-primary mb-6">Information at a glance</p>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.blogArticles)} label="Free articles to read" icon={<Users className="w-6 h-6" />} color="primary" />
-              <StatCounter value="Free" label="No sign-up needed to read" icon={<MessageCircle className="w-6 h-6" />} color="sky" />
-              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.pillarGuides)} label="Free written guides" icon={<BookOpen className="w-6 h-6" />} color="emerald" />
-              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.downloadablePdfs)} label="Starter PDF you can download" icon={<Download className="w-6 h-6" />} color="amber" />
+              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.blogArticles)} label="Free articles to read" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="primary" />
+              <StatCounter value="Free" label="No sign-up needed to read" icon={<MessageCircle aria-hidden="true" className="w-6 h-6" />} color="sky" />
+              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.pillarGuides)} label="Free written guides" icon={<BookOpen aria-hidden="true" className="w-6 h-6" />} color="emerald" />
+              <StatCounter value={formatInventoryCount(CONTENT_INVENTORY.downloadablePdfs)} label="Starter PDF you can download" icon={<Download aria-hidden="true" className="w-6 h-6" />} color="amber" />
             </div>
           </div>
         </section>
@@ -145,7 +144,7 @@ const CommunityHub = () => {
                 sources, consent and governance approval.
               </p>
               <Link to="/about/editorial-claims-policy" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
-                Read our public claims policy <ArrowRight className="h-4 w-4" />
+                Read our public claims policy <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </Link>
             </div>
           </div>
@@ -156,7 +155,7 @@ const CommunityHub = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Sparkles className="w-5 h-5 text-primary" />
+                <Sparkles aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Newly Diagnosed? Start Here</h2>
@@ -182,7 +181,7 @@ const CommunityHub = () => {
                           <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">{s.title}</h3>
                           <p className="text-sm text-muted-foreground mt-0.5">{s.desc}</p>
                         </div>
-                        <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors mt-1 shrink-0" />
+                        <ArrowRight aria-hidden="true" className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors mt-1 shrink-0" />
                       </CardContent>
                     </Card>
                   </Link>
@@ -215,7 +214,7 @@ const CommunityHub = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Heart className="w-5 h-5 text-primary" />
+                <Heart aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Situations we write for</h2>
@@ -251,7 +250,7 @@ const CommunityHub = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Globe className="w-5 h-5 text-primary" />
+                <Globe aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">More Community Features</h2>
@@ -307,7 +306,7 @@ const CommunityHub = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-primary" />
+                <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Free Downloadable Resources</h2>
@@ -342,11 +341,11 @@ const CommunityHub = () => {
                         <Button
                           size="sm"
                           variant="outline"
-                          className="text-xs h-8 gap-1.5 border-primary/30 text-primary hover:bg-primary hover:text-primary min-h-[44px]"
+                          className="text-xs h-8 gap-1.5 border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground min-h-[44px]"
                           onClick={async () => { const mod = await import("@/lib/generatePdf"); (mod as Record<string, () => void>)[r.fn](); }}
                           aria-label={`Download ${r.title} PDF`}
                         >
-                          <Download className="w-3.5 h-3.5" />
+                          <Download aria-hidden="true" className="w-3.5 h-3.5" />
                           Download PDF
                         </Button>
                       </div>
@@ -361,14 +360,14 @@ const CommunityHub = () => {
         {/* CTA */}
         <section className="py-16 lg:py-20 bg-tint-mint">
           <div className="container mx-auto px-6 md:px-10 max-w-3xl text-center">
-            <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+            <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
             <h2 className="text-3xl font-bold text-foreground mb-4">Help Us Build This Community</h2>
             <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
               Donations support the publication and accessibility of free arthritis information and resources.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="min-h-[44px]">
-                <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">Donate Now <ArrowRight className="w-4 h-4 ml-2" /><span className="sr-only"> (opens in a new tab)</span></a>
+                <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">Donate Now <ArrowRight aria-hidden="true" className="w-4 h-4 ml-2" /><span className="sr-only"> (opens in a new tab)</span></a>
               </Button>
               <Button asChild variant="outline" size="lg" className="min-h-[44px]">
                 <Link to="/chat">Start a Chat</Link>

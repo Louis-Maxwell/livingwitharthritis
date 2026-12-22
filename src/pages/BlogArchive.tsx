@@ -20,6 +20,7 @@ import {
 } from "@/lib/blog/topics";
 import { CONTENT_INVENTORY, formatInventoryCount } from "@/config/contentInventory";
 import { jsonLdScript } from "@/utils/sanitizeHtml";
+import { ARCHIVE_GUIDE_LINKS } from "@/data/hubArticleLinks";
 
 const SITE = "https://livingwitharthritis.org.uk";
 const ARCHIVE_PATH = "/blog/archive";
@@ -73,7 +74,10 @@ const BlogArchive = () => {
       url: SITE,
     },
     about: { "@type": "MedicalCondition", name: "Arthritis" },
-    numberOfItems: blogPosts.length,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: blogPosts.length,
+    },
   };
 
   const breadcrumbLd = {
@@ -172,7 +176,7 @@ const BlogArchive = () => {
               <div
                 role="group"
                 aria-label="Filter by category"
-                className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
+                tabIndex={0} className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
               >
                 {CATEGORY_FILTERS.map((cat) => (
                   <button
@@ -340,6 +344,27 @@ const BlogArchive = () => {
               </section>
             ))
           )}
+
+          <section aria-labelledby="archive-guides-heading" className="mt-12">
+            <h2 id="archive-guides-heading" className="text-xl font-semibold mb-2">
+              Archive guides by topic
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
+              Earlier Living With Arthritis guides on conditions, treatments, exercise and daily living.
+            </p>
+            <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+              {ARCHIVE_GUIDE_LINKS.map((guide) => (
+                <li key={guide.slug}>
+                  <Link to={`/blog/${guide.slug}`} className="text-primary underline underline-offset-2">
+                    {guide.title}
+                  </Link>
+                  {guide.category ? (
+                    <span className="text-sm text-muted-foreground"> — {guide.category}</span>
+                  ) : null}
+                </li>
+              ))}
+            </ul>
+          </section>
 
           <p className="text-sm text-muted-foreground mt-10">
             Prefer cards and search?{" "}

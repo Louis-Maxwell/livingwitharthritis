@@ -28,7 +28,7 @@ describe("newsletter outcome evidence", () => {
     vi.mocked(subscribeNewsletter).mockResolvedValue({ ok: true, via: "formsubmit", message: "Accepted" });
     render(<EmailSignupForm />); submit();
     await screen.findByRole("status");
-    expect(events()).toEqual(["newsletter_attempt", "newsletter_request_accepted"]);
+    expect(events()).toEqual(["newsletter_attempt", "email_signup"]);
     expect(JSON.stringify(vi.mocked(trackEvent).mock.calls)).not.toContain("reader@example.test");
     expect(screen.getByRole("status")).toHaveTextContent("membership is not yet confirmed");
   });

@@ -18,10 +18,10 @@ export const NICE_NG226 = { name: "NICE NG226: Osteoarthritis in over 16s (recom
 
 export const HOME_EXERCISES_PAGE: AnswerGuideCopy = {
   path: "/guides/home-exercises-for-arthritis",
-  title: "Home Exercises for Arthritis: Gentle Chair and Standing Routines",
-  h1: "Home exercises for arthritis",
-  breadcrumb: "Home exercises",
-  description: "Simple strength and flexibility exercises you can do at home with arthritis, based on NHS and NICE guidance. Plain steps, and when to speak to your GP.",
+  title: "Chair exercises at home for arthritis: NHS routines",
+  h1: "Chair exercises at home for arthritis",
+  breadcrumb: "Chair exercises",
+  description: "Chair-based NHS sitting and strength exercises to do at home with arthritis, with plain steps, repetitions and when to speak to your GP.",
   answer: "Regular exercise is one of the most useful things you can do for arthritis, and you can start at home. The NHS describes gentle sitting and strength routines that need only a stable chair. Build up slowly, and speak to a GP or physiotherapist first if you have not exercised for some time.",
   updatedAt: CHECKED,
   sourceLabel: "NHS and NICE pages",

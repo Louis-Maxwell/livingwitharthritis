@@ -36,7 +36,7 @@ const ArticleFaqSection = ({ faqs }: Props) => {
         {faqs.map((f, i) => (
           <details
             key={i}
-            className="group rounded-xl border border-border/50 bg-secondary/40 shadow-sm open:bg-secondary/60"
+            className="group rounded-xl border border-border/50 bg-secondary/20 shadow-sm open:bg-secondary/20"
             open={i === 0}
             onToggle={(event) => {
               const details = event.currentTarget;

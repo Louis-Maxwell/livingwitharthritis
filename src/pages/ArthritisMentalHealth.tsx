@@ -132,13 +132,13 @@ export default function ArthritisMentalHealth() {
       description: pillar.metaDescription,
       author: {
         '@type': 'Person',
-        name: 'Maxwell',
-        jobTitle: 'Band 8 Advanced Practice Physiotherapist',
+        '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person',
+        name: 'Louis Maxwell',
+        jobTitle: 'Band 8 Advanced Physiotherapy Practitioner',
         identifier: 'HCPC PH128483',
       },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-19',
-      dateModified: new Date().toISOString().slice(0, 10),
       mainEntityOfPage: `https://livingwitharthritis.org.uk${pillar.route}`,
     };
     const breadcrumb = buildBreadcrumb([
@@ -152,6 +152,7 @@ export default function ArthritisMentalHealth() {
   }, [pillar.metaDescription, pillar.route, pillar.title]);
 
   return (
+    <main id="main-content" tabIndex={-1}>
     <article className="max-w-4xl mx-auto py-12 px-4">
       <SeoHead
         title="Arthritis & Mental Health Guide"
@@ -233,5 +234,6 @@ export default function ArthritisMentalHealth() {
         </Link>
       </aside>
     </article>
+    </main>
   );
 }

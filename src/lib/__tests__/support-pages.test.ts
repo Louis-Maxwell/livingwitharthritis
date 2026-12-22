@@ -1,5 +1,6 @@
 // @ts-expect-error Build-only exact identity materialisation.
 import { neutralMirrorIdentity } from '../../../scripts/materialize-neutral-identity.mjs';
+import { fitSeoDescription } from "../technicalSeo.mjs";
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -16,7 +17,7 @@ describe("support pages (helpline, Connect Groups, carers)", () => {
     for (const page of SUPPORT_PAGES) {
       expect(head[page.path]?.faqs, page.path).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       expect(head[page.path]?.answer).toBe(page.answer);
-      expect(head[page.path]?.description).toBe(page.description);
+      expect(head[page.path]?.description).toBe(fitSeoDescription(page.description));
     }
     expect(head["/guides/free-arthritis-resources-uk"].faqs).toEqual(FREE_RESOURCES_FAQS.map((f) => ({ q: f.question, a: f.answer })));
     expect(PAGE_AEO["/guides/free-arthritis-resources-uk"].faqs).toBeUndefined();
@@ -28,8 +29,8 @@ describe("support pages (helpline, Connect Groups, carers)", () => {
     expect(all).not.toMatch(/drop-in|training pack|trained (volunteer|facilitator|people)|chatbot|\bAI\b|\bbot\b|\[CONFIRM/i);
     expect(all).not.toMatch(/Living With Arthritis UK/);
     expect(HELPLINE_PAGE.answer).toContain("07760 512 084");
-    // Owner-confirmed on 29 November 2026.
-    expect(HELPLINE_PAGE.answer).toContain("Monday to Friday, 9am to 5pm");
+    // Owner-corrected on 12 December 2026.
+    expect(HELPLINE_PAGE.answer).toContain("Monday to Friday, 10am to 4pm");
     expect(CONNECT_GROUPS_PAGE.answer).toContain("up to 30 people");
     expect(CONNECT_GROUPS_PAGE.answer).toContain("physiotherapist");
     expect(all).not.toMatch(/\[(HOURS|verify|Confirm)\]/i);

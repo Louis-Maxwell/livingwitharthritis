@@ -21,6 +21,9 @@ const SRC = join(ROOT, "src");
 const PAGES = join(SRC, "pages");
 
 const EXCLUDE_IMPORT_BASENAMES = new Set(["Header", "Footer", "SeoHead"]);
+// Pages whose two <h1>s live in mutually exclusive render branches
+// (found vs not-found / success vs pending) — only one ever renders.
+const BRANCHED_H1_PAGES = new Set(["src/pages/DailyTipDetail.tsx", "src/pages/DonationSuccess.tsx"]);
 // shadcn primitives whose <h*> renders inside a slot (users override) — skip.
 const EXCLUDE_UI_BASENAMES = new Set(["card", "alert", "dialog", "sheet", "alert-dialog"]);
 
@@ -168,8 +171,8 @@ function collectForPage(pageFile: string): Heading[] {
     seen.add(file);
     const src = readFileSync(file, "utf8");
     const rel = relative(ROOT, file);
-    for (const h of extractHeadings(src)) all.push({ ...h, file: rel });
-    if (depth < 2) {
+    if (!rel.startsWith("src/data/")) for (const h of extractHeadings(src)) all.push({ ...h, file: rel });
+    if (depth < 3) {
       for (const imp of extractLocalImports(src, file)) {
         queue.push({ file: imp, depth: depth + 1 });
       }
@@ -189,7 +192,7 @@ for (const pageFile of pageFiles) {
   const h1s = headings.filter((h) => h.level === 1);
   if (h1s.length === 0) {
     violations.push({ kind: "no-h1", route: rel, file: rel, line: 1, detail: "page has no <h1>" });
-  } else if (h1s.length > 1) {
+  } else if (h1s.length > 1 && !BRANCHED_H1_PAGES.has(rel)) {
     // Only flag when the extras live in the SAME page file — duplicate <h1>s
     // reachable via imported shared components are treated as source-of-truth
     // in that component and reported once at their definition. This avoids

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useRef, useState, type KeyboardEvent } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
@@ -9,7 +9,7 @@ import { useNavigate } from "react-router-dom";
 import { trackDonationClick } from "@/lib/ga-events";
 import { GOFUNDME_URL } from "@/components/landing/homeJobs";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd, type FAQItem } from "@/lib/jsonLd";
+import { type FAQItem } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 
@@ -101,7 +101,8 @@ const DONATE_FAQS: FAQItem[] = [
 ];
 
 export default function Donate() {
-  useEffect(() => injectJsonLd("ld-charity-donate", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const navigate = useNavigate();
   const [frequency, setFrequency] = useState<"one-time" | "monthly">("one-time");
   const [selectedAmount, setSelectedAmount] = useState<number>(50);
@@ -116,6 +117,24 @@ export default function Donate() {
   const activeAmount = customAmount !== "" ? (isCustomValid ? customNum : 0) : selectedAmount;
   const canDonate = activeAmount >= MIN_AMOUNT && activeAmount <= MAX_AMOUNT;
   const isMonthly = frequency === "monthly";
+  const frequencyRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const showCustomError = customAmount !== "" && !isCustomValid;
+
+  // Radiogroup keyboard pattern: arrow keys move selection and focus
+  // together (wrapping), Home/End jump to first/last. Only the checked
+  // radio is in the tab order (roving tabindex below).
+  const onFrequencyKeyDown = (e: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    const options = ["one-time", "monthly"] as const;
+    let next: number | null = null;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown") next = (index + 1) % options.length;
+    else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = (index - 1 + options.length) % options.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = options.length - 1;
+    if (next === null) return;
+    e.preventDefault();
+    setFrequency(options[next]);
+    frequencyRefs.current[next]?.focus();
+  };
 
 
   return (
@@ -147,7 +166,7 @@ export default function Donate() {
         <section className="bg-gradient-to-br from-primary/5 via-background to-primary/5 border-b border-border/20">
           <div className="container mx-auto px-6 md:px-10 py-16 md:py-24 max-w-4xl text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6">
-              <Heart className="w-4 h-4 text-primary fill-primary/20" />
+              <Heart aria-hidden="true" className="w-4 h-4 text-primary fill-primary/20" />
               <span className="text-xs font-bold text-primary tracking-wider uppercase">Help someone move again</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight leading-tight mb-5">
@@ -161,7 +180,7 @@ export default function Donate() {
             </p>
             <Button asChild size="lg" className="btn-primary-cta px-10 h-14 rounded-full text-sm font-bold tracking-wide group">
               <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackDonationClick({ source: "donate_page_hero", method: "gofundme" })}>
-                <Heart className="w-5 h-5 mr-2 fill-current/20 group-hover:scale-110 transition-transform" />
+                <Heart aria-hidden="true" className="w-5 h-5 mr-2 fill-current/20 group-hover:scale-110 transition-transform" />
                 Donate Now
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -183,14 +202,20 @@ export default function Donate() {
               aria-label="Donation frequency"
               className="grid grid-cols-2 gap-1 p-1 bg-muted/50 rounded-full mb-6"
             >
-              {(["one-time", "monthly"] as const).map((f) => {
+              {(["one-time", "monthly"] as const).map((f, index) => {
                 const active = frequency === f;
                 const Icon = f === "monthly" ? RefreshCw : Heart;
                 return (
                   <button
                     key={f}
+                    ref={(el) => {
+                      frequencyRefs.current[index] = el;
+                    }}
+                    type="button"
                     role="radio"
                     aria-checked={active}
+                    tabIndex={active ? 0 : -1}
+                    onKeyDown={(e) => onFrequencyKeyDown(e, index)}
                     onClick={() => setFrequency(f)}
                     className={`inline-flex items-center justify-center gap-2 min-h-11 h-12 rounded-full text-sm font-semibold transition-all ${
                       active
@@ -198,7 +223,7 @@ export default function Donate() {
                         : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    <Icon className="w-4 h-4" />
+                    <Icon aria-hidden="true" className="w-4 h-4" />
                     {f === "one-time" ? "One-time" : "Monthly"}
                   </button>
                 );
@@ -206,15 +231,23 @@ export default function Donate() {
             </div>
 
             {/* Amount picker */}
-            <label className="block text-xs font-bold text-muted-foreground tracking-wider uppercase mb-3">
+            <p
+              id="donation-amount-label"
+              className="block text-xs font-bold text-muted-foreground tracking-wider uppercase mb-3"
+            >
               Amount {isMonthly && <span className="text-primary">(per month)</span>}
-            </label>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3">
+            </p>
+            <div
+              role="group"
+              aria-labelledby="donation-amount-label"
+              className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3"
+            >
               {PRESET_AMOUNTS.map((amt) => {
                 const active = customAmount === "" && selectedAmount === amt;
                 return (
                   <button
                     key={amt}
+                    type="button"
                     aria-pressed={active}
                     onClick={() => {
                       setSelectedAmount(amt);
@@ -236,6 +269,7 @@ export default function Donate() {
             <div className="relative mb-4">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground font-semibold">£</span>
               <Input
+                id="custom-donation-amount"
                 type="number"
                 inputMode="decimal"
                 min={MIN_AMOUNT}
@@ -245,18 +279,20 @@ export default function Donate() {
                 onChange={(e) => setCustomAmount(e.target.value)}
                 className="pl-9 h-12 rounded-xl"
                 aria-label="Custom donation amount in pounds"
+                aria-invalid={showCustomError || undefined}
+                aria-describedby={showCustomError ? "custom-donation-amount-error" : undefined}
               />
             </div>
 
-            {customAmount !== "" && !isCustomValid && (
-              <p className="text-xs text-destructive mb-3" role="alert">
+            {showCustomError && (
+              <p id="custom-donation-amount-error" className="text-xs text-destructive mb-3" role="alert">
                 Please enter an amount between £{MIN_AMOUNT} and £{MAX_AMOUNT.toLocaleString()}.
               </p>
             )}
 
             {isMonthly && canDonate && (
               <div className="flex items-center gap-2 text-sm text-muted-foreground mb-4 px-1">
-                <Calendar className="w-4 h-4 text-primary" />
+                <Calendar aria-hidden="true" className="w-4 h-4 text-primary" />
                 <span>
                   £{activeAmount.toLocaleString()} / month ·{" "}
                   <strong className="text-foreground">£{(activeAmount * 12).toLocaleString()}</strong> over a year
@@ -266,7 +302,7 @@ export default function Donate() {
 
             <Button asChild size="lg" className="btn-primary-cta w-full min-h-14 h-16 rounded-full text-base font-bold tracking-wide group">
               <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackDonationClick({ source: "donate_page_form", amount: activeAmount, method: "gofundme", frequency })}>
-                <Heart className="w-5 h-5 mr-2 fill-current/20" />
+                <Heart aria-hidden="true" className="w-5 h-5 mr-2 fill-current/20" />
                 Donate on GoFundMe
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
@@ -290,7 +326,7 @@ export default function Donate() {
             {DONATION_OPTIONS.map((opt) => (
               <div key={opt.amount} className={`rounded-2xl border p-6 text-center ${opt.color}`}>
                 <span className="text-3xl font-extrabold">{opt.amount}</span>
-                <p className="text-sm mt-3 leading-relaxed opacity-90">{opt.impact}</p>
+                <p className="text-sm mt-3 leading-relaxed">{opt.impact}</p>
               </div>
             ))}
           </div>
@@ -308,7 +344,7 @@ export default function Donate() {
                 return (
                   <div key={way.title} className="bg-background rounded-2xl border border-border/30 p-6 hover:shadow-lg transition-shadow duration-300">
                     <div className={`w-11 h-11 rounded-xl ${way.color} flex items-center justify-center mb-4`}>
-                      <Icon className="w-5 h-5" />
+                      <Icon aria-hidden="true" className="w-5 h-5" />
                     </div>
                     <h3 className="font-semibold text-foreground mb-1">{way.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed mb-4">{way.desc}</p>
@@ -327,7 +363,7 @@ export default function Donate() {
                         className="h-auto min-h-11 whitespace-normal rounded-full text-xs font-semibold"
                       >
                         {way.action}
-                        <ArrowRight className="w-3 h-3 ml-1.5" />
+                        <ArrowRight aria-hidden="true" className="w-3 h-3 ml-1.5" />
                       </Button>
                     )}
                   </div>
@@ -353,7 +389,7 @@ export default function Donate() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Gift className="w-5 h-5" />
+                <Gift aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Gift Aid (+25%)</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -362,7 +398,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Receipt className="w-5 h-5" />
+                <Receipt aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Higher-Rate Relief</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -371,7 +407,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Briefcase className="w-5 h-5" />
+                <Briefcase aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Payroll Giving</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -380,7 +416,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Landmark className="w-5 h-5" />
+                <Landmark aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Legacy Gifts</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
@@ -389,7 +425,7 @@ export default function Donate() {
             </div>
             <div className="bg-card rounded-2xl border border-border/30 p-6">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                <Globe className="w-5 h-5" />
+                <Globe aria-hidden="true" className="w-5 h-5" />
               </div>
               <h3 className="font-semibold text-foreground mb-2">Shares & Securities</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">

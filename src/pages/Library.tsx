@@ -17,6 +17,14 @@ import {
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 
+/** Consolidated topics whose primary page is the condition guide (301s in
+    seoRedirects); library cards link straight to the primary. */
+const LIBRARY_PRIMARY_LINKS: Record<string, string> = {
+  arthritis: "/conditions/arthritis",
+  osteoarthritis: "/conditions/osteoarthritis",
+  "rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
+};
+
 const Library = () => {
   const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] =
@@ -145,7 +153,7 @@ const Library = () => {
               {filtered.map((topic) => (
                 <Link
                   key={topic.slug}
-                  to={`/library/${topic.slug}`}
+                  to={LIBRARY_PRIMARY_LINKS[topic.slug] ?? `/library/${topic.slug}`}
                   className="group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-2xl"
                 >
                   <Card className="h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-lg border-border/70 hover:border-primary/40">
@@ -166,7 +174,7 @@ const Library = () => {
                       )}
                       <span className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-primary">
                         Read topic
-                        <ArrowRight
+                        <ArrowRight aria-hidden="true"
                           size={14}
                           className="transition-transform group-hover:translate-x-1"
                         />

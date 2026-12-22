@@ -59,7 +59,7 @@ const SectionHeading = ({ id, icon: Icon, children }: { id: string; icon: React.
     viewport={{ once: true }}
   >
     <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-primary/10 text-primary shrink-0">
-      <Icon className="w-5 h-5" />
+      <Icon aria-hidden="true" className="w-5 h-5" />
     </span>
     {children}
   </motion.h2>
@@ -70,7 +70,7 @@ const TriggerCard = ({ icon: Icon, title, desc, color }: { icon: React.ElementTy
   <Card className="border-0 shadow-sm hover:shadow-md transition-shadow">
     <CardContent className="p-5 flex gap-4 items-start">
       <span className={`flex items-center justify-center w-10 h-10 rounded-lg shrink-0`} style={{ background: defined(color) }}>
-        <Icon className="w-5 h-5 text-foreground/70" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-foreground/70" />
       </span>
       <div>
         <h3 className="font-semibold text-foreground mb-1">{title}</h3>
@@ -83,7 +83,7 @@ const TriggerCard = ({ icon: Icon, title, desc, color }: { icon: React.ElementTy
 /* ---------- Quick-tip pill ---------- */
 const Tip = ({ children }: { children: React.ReactNode }) => (
   <li className="flex items-start gap-2 text-muted-foreground leading-relaxed">
-    <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+    <CheckCircle2 aria-hidden="true" className="w-5 h-5 text-primary shrink-0 mt-0.5" />
     <span>{children}</span>
   </li>
 );
@@ -104,7 +104,6 @@ export default function ArthritisFlareUps() {
         <title>Managing Arthritis Flare-Ups: What to Do (UK Guide)</title>
         <meta name="description" content="A kind UK guide to easing arthritis flare-ups: spotting triggers, fast relief, gentle exercises, anti-inflammatory food and prevention tips." />
         <meta name="keywords" content="arthritis flare up, arthritis flare up what to do, managing arthritis flare ups, arthritis pain relief, arthritis triggers, anti-inflammatory diet, arthritis flare up treatment, joint swelling causes, chronic pain management, arthritis in cold weather, best pain relief for arthritis, how to reduce joint inflammation, arthritis symptoms, arthritis medication, natural remedies for arthritis" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/arthritis-flare-ups" />
         <meta property="og:title" content="How to Manage Arthritis Flare-Ups — A Complete UK Guide" />
         <meta property="og:description" content="Expert UK guide on managing arthritis flare-ups: triggers, relief strategies, diet, exercise and prevention." />
         <meta property="og:url" content="https://livingwitharthritis.org.uk/arthritis-flare-ups" />
@@ -124,13 +123,14 @@ export default function ArthritisFlareUps() {
 </Helmet>
 
       <Header />
+      <main id="main-content" tabIndex={-1}>
       <PageBreadcrumb segments={[{ label: "Arthritis Flare-Ups" }]} />
 
       {/* ─── Hero ─── */}
       <PageHero
         badge={
           <Badge variant="outline" className="text-sm font-medium border-primary/30 text-primary bg-primary/5">
-            <BookOpen className="w-3.5 h-3.5 mr-1.5" /> Pillar Guide · 12 min read
+            <BookOpen aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Pillar Guide · 12 min read
           </Badge>
         }
         title={
@@ -248,7 +248,7 @@ export default function ArthritisFlareUps() {
 
         {/* ────── Section 8: Medications & Supplements ────── */}
         <SectionHeading id="medications" icon={Pill}>Which treatments should I discuss with my team?</SectionHeading>
-<p className="text-foreground leading-relaxed mb-6">For knee osteoarthritis, NICE recommends offering a topical NSAID; for other joints it says to consider one. If topical treatment is unsuitable or ineffective, a clinician may consider an oral NSAID after reviewing risks and other medicines. NICE recommends gastroprotective treatment while a person with osteoarthritis takes an NSAID. Use the lowest effective dose for the shortest possible time. Paracetamol is not routinely recommended for osteoarthritis and there is no strong evidence of benefit. Rheumatoid and psoriatic arthritis need their own treatment plan. Ask your team before changing prescribed treatment, including during illness or suspected infection.</p><div className="overflow-x-auto my-6"><table className="w-full text-sm text-foreground"><thead><tr><th className="p-3 text-left">Topic</th><th className="p-3 text-left">Condition-specific advice</th></tr></thead><tbody><tr><th className="p-3 text-left align-top">NSAIDs and pain relief</th><td className="p-3">For knee osteoarthritis, NICE recommends offering a topical NSAID; for other joints it says to consider one. If topical treatment is unsuitable or ineffective, a clinician may consider an oral NSAID after reviewing risks and other medicines. NICE recommends gastroprotective treatment while a person with osteoarthritis takes an NSAID. Use the lowest effective dose for the shortest possible time. Paracetamol is not routinely recommended for osteoarthritis and there is no strong evidence of benefit. Rheumatoid and psoriatic arthritis need their own treatment plan. Ask your team before changing prescribed treatment, including during illness or suspected infection.</td></tr><tr><th className="p-3 text-left align-top">Supplements</th><td className="p-3">Supplements are not a substitute for your prescribed arthritis treatment or an agreed flare plan. This guide does not recommend a dose of turmeric, curcumin, piperine or fish oil for treating a flare. Benefits and risks vary by product and condition, and herbal products can interact with medicines. Ask a pharmacist or your clinical team before taking one. NICE NG226 does not recommend these products as a flare treatment, and we should not describe them as equivalent to an NSAID.</td></tr><tr><th className="p-3 text-left align-top">Glucosamine</th><td className="p-3">NICE says not to offer glucosamine to manage osteoarthritis because there is no strong evidence of benefit. This page does not recommend a glucosamine or chondroitin trial as a way to treat a flare.</td></tr></tbody></table></div>
+<p className="text-foreground leading-relaxed mb-6">For knee osteoarthritis, NICE recommends offering a topical NSAID; for other joints it says to consider one. If topical treatment is unsuitable or ineffective, a clinician may consider an oral NSAID after reviewing risks and other medicines. NICE recommends gastroprotective treatment while a person with osteoarthritis takes an NSAID. Use the lowest effective dose for the shortest possible time. Paracetamol is not routinely recommended for osteoarthritis and there is no strong evidence of benefit. Rheumatoid and psoriatic arthritis need their own treatment plan. Ask your team before changing prescribed treatment, including during illness or suspected infection.</p><div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Condition-specific advice table"><table className="w-full text-sm text-foreground"><thead><tr><th className="p-3 text-left">Topic</th><th className="p-3 text-left">Condition-specific advice</th></tr></thead><tbody><tr><th className="p-3 text-left align-top">NSAIDs and pain relief</th><td className="p-3">For knee osteoarthritis, NICE recommends offering a topical NSAID; for other joints it says to consider one. If topical treatment is unsuitable or ineffective, a clinician may consider an oral NSAID after reviewing risks and other medicines. NICE recommends gastroprotective treatment while a person with osteoarthritis takes an NSAID. Use the lowest effective dose for the shortest possible time. Paracetamol is not routinely recommended for osteoarthritis and there is no strong evidence of benefit. Rheumatoid and psoriatic arthritis need their own treatment plan. Ask your team before changing prescribed treatment, including during illness or suspected infection.</td></tr><tr><th className="p-3 text-left align-top">Supplements</th><td className="p-3">Supplements are not a substitute for your prescribed arthritis treatment or an agreed flare plan. This guide does not recommend a dose of turmeric, curcumin, piperine or fish oil for treating a flare. Benefits and risks vary by product and condition, and herbal products can interact with medicines. Ask a pharmacist or your clinical team before taking one. NICE NG226 does not recommend these products as a flare treatment, and we should not describe them as equivalent to an NSAID.</td></tr><tr><th className="p-3 text-left align-top">Glucosamine</th><td className="p-3">NICE says not to offer glucosamine to manage osteoarthritis because there is no strong evidence of benefit. This page does not recommend a glucosamine or chondroitin trial as a way to treat a flare.</td></tr></tbody></table></div>
 
         {/* ────── Section 9: When to See Your GP ────── */}
         <SectionHeading id="when-gp" icon={ShieldCheck}>When do joint symptoms need urgent help?</SectionHeading>
@@ -281,17 +281,17 @@ export default function ArthritisFlareUps() {
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg">
                 <Link to="/self-help">
-                  Self Help Tool <ChevronRight className="w-4 h-4 ml-1" />
+                  Self Help Tool <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link to="/exercises">
-                  Exercise Hub <ChevronRight className="w-4 h-4 ml-1" />
+                  Exercise Hub <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link to="/chat">
-                  Help Chat <ChevronRight className="w-4 h-4 ml-1" />
+                  Help Chat <ChevronRight aria-hidden="true" className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
             </div>
@@ -375,6 +375,7 @@ export default function ArthritisFlareUps() {
 
       <InternalLinks />
       <NextReadStrip currentPath="/arthritis-flare-ups" />
+      </main>
       <Footer />
     </>
   );

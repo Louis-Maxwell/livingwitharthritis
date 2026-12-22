@@ -10,6 +10,7 @@ import SeoHead from "@/components/SeoHead";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { COMPARISON_ROUTES } from "@/data/comparison-routes.generated";
 import { getComparisonArticle, COMPARISON_META_DESCRIPTIONS } from "@/data/comparison-content";
+import { TOPICAL_NSAID_COMPARISON_COPY } from "@/data/topicalNsaidComparisonCopy";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import relatedComparisons from "@/data/relatedNavigationLinks.json";
 
@@ -63,7 +64,9 @@ function StandardComparisonPage() {
   const b = article?.optionB.name ?? prettify(parsed.b);
   const context = parsed.context ? prettify(parsed.context) : undefined;
   const title = article?.title ?? (context ? `${a} vs ${b} for ${context}` : `${a} vs ${b}`);
+  const approvedAnswer = path === "/guides/topical-nsaid-vs-oral-nsaid-arthritis" ? TOPICAL_NSAID_COMPARISON_COPY : undefined;
   const metaDescription =
+    approvedAnswer?.description ??
     article?.metaDescription ??
     COMPARISON_META_DESCRIPTIONS[path] ??
     `${title}: an evidence-informed side-by-side comparison for UK arthritis patients, covering effectiveness, safety and cost.`;
@@ -85,7 +88,7 @@ function StandardComparisonPage() {
       { "@type": "MedicalTherapy", name: b },
     ],
     audience: { "@type": "MedicalAudience", audienceType: "Patient", geographicArea: { "@type": "Country", name: "United Kingdom" } },
-    publisher: { "@type": "MedicalOrganization", name: "Living With Arthritis" },
+    publisher: { "@id": "https://livingwitharthritis.org.uk/#organization" },
     dateModified: revisionDate,
   };
 
@@ -94,11 +97,11 @@ function StandardComparisonPage() {
     { route: path },
   );
   const safeDesc = enforceDescription(metaDescription, path);
-  const aeoQuestion = article?.question ?? (path === "/guides/dmards-vs-biologics"
+  const aeoQuestion = approvedAnswer?.question ?? article?.question ?? (path === "/guides/dmards-vs-biologics"
     ? "How do DMARDs and biologics differ for rheumatoid arthritis?"
     : `How do ${a} and ${b} compare${context ? ` for ${context.toLowerCase()}` : ""}?`);
-  const aeoAnswer = article?.answer ?? article?.intro ?? metaDescription;
-  const aeoFaqs = article?.faqs ?? article?.takeaways?.slice(0, 4).map((t, i) => ({
+  const aeoAnswer = approvedAnswer?.answer ?? article?.answer ?? article?.intro ?? metaDescription;
+  const aeoFaqs = approvedAnswer?.faqs ?? article?.faqs ?? article?.takeaways?.slice(0, 4).map((t, i) => ({
     q: `Key point ${i + 1}: ${a} vs ${b}`,
     a: t,
   }));
@@ -197,9 +200,9 @@ function StandardComparisonPage() {
 
               <section className="mb-12">
                 <h2 className="text-2xl font-bold mb-4">At a glance</h2>
-                <div className="overflow-x-auto rounded-2xl border border-border">
+                <div className="overflow-x-auto rounded-2xl border border-border" tabIndex={0} role="region" aria-label="Comparison table">
                   <table className="w-full text-sm">
-                    <thead className="bg-secondary/60">
+                    <thead className="bg-secondary/20">
                       <tr>
                         <th scope="col" className="text-left p-3 font-bold"> </th>
                         <th scope="col" className="text-left p-3 font-bold">{article.optionA.name}</th>
@@ -233,7 +236,7 @@ function StandardComparisonPage() {
             </>
           )}
 
-          <section className="rounded-2xl border border-border p-6 bg-secondary/40 mb-12">
+          <section className="rounded-2xl border border-border p-6 bg-secondary/20 mb-12">
             <h2 className="text-lg font-bold mb-2">Talk to your clinician</h2>
             <p className="text-sm text-muted-foreground">
               {article?.disclaimer ?? <>This is general information, not medical advice. Discuss {a} and {b} with your GP, rheumatology team or pharmacist before starting, stopping or switching treatment.</>}

@@ -71,7 +71,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -102,7 +102,6 @@ const ElbowArthritis = () => (
       <meta name="twitter:description" content="UK guide to elbow pain and arthritis: gentle exercises, injections and treatment." />
       <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
@@ -115,11 +114,11 @@ const ElbowArthritis = () => (
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
           <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Move className="w-3 h-3" /> Joint-specific guide
+              <Move aria-hidden="true" className="w-3 h-3" /> Joint-specific guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Elbow Pain &amp; Arthritis
@@ -146,17 +145,17 @@ const ElbowArthritis = () => (
             severe pain or loss of function and gives good relief in around 85% of cases.
           </p>
         </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Maxwell" title="Band 8 Advanced Practice Physiotherapist" credential="HCPC PH128483" date="June 2026" />
+        <MedicalReviewBadge compact reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
       </section>
 
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Elbow pain at a glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="5" suffix="%" label="UK adults with elbow pain yearly" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="40" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3" label="Joint compartments involved" icon={<Move className="w-6 h-6" />} color="amber" />
-            <StatCounter value="85" suffix="%" label="Pain relief after elbow replacement" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+            <StatCounter value="5" suffix="%" label="UK adults with elbow pain yearly" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="emerald" />
+            <StatCounter value="40" suffix="+" label="Typical age of onset" icon={<Timer aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="3" label="Joint compartments involved" icon={<Move aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="85" suffix="%" label="Pain relief after elbow replacement" icon={<TrendingUp aria-hidden="true" className="w-6 h-6" />} color="violet" />
           </div>
         </div>
       </section>
@@ -223,11 +222,12 @@ const ElbowArthritis = () => (
             <li><strong>Banded biceps curls</strong> — light resistance band, full range, slow tempo. 2 sets of 12.</li>
           </ul>
           <p><strong>Avoid:</strong> heavy bench press, dips, kettlebell snatches, locked-out triceps extensions and any throwing — all spike compressive load through the elbow.</p>
+          <p>Gentle elbow movement and suitable strengthening can help maintain function when arthritis affects bending, straightening or forearm rotation. Moving within a comfortable range supports mobility without forcing a stiff joint. Daily gentle work can reduce morning stiffness, support recovery after a flare without total rest, and improve grip strength for jars and kettles. Ask a physiotherapist how to adapt exercises and seek assessment for sharp catching pain or worsening symptoms.</p>
           <p>For joint-by-joint routines that pair with elbow care, browse our <Link to="/exercises" className="text-primary underline">exercise hub</Link>.</p>
         </Section>
 
         <Section icon={Apple} title="What diet and lifestyle changes help elbow arthritis?">
-          <p>The same anti-inflammatory eating pattern that helps every form of arthritis applies — see our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>. For elbows specifically:</p>
+          <p>No specific diet rebuilds an arthritic elbow joint, but balanced eating supports general health during treatment. Adequate nutrition supports muscles and bones alongside movement, activity changes and suitable pain relief. Favour oily fish or omega-3 sources most weeks, lean protein to support forearm and upper-body strength work, fruit, vegetables, pulses and wholegrains, and water around exercise sessions. Limit ultra-processed snacks that crowd out useful meals, excess alcohol, and very high-dose supplement stacks marketed for 'cartilage repair' without evidence. Choose varied meals and discuss supplements or restrictive diets with your healthcare team, particularly if you take regular medicines — see our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>. For elbows specifically:</p>
           <ul>
             <li>Switch a heavy shoulder bag for a backpack to take load off the arm</li>
             <li>Use a thicker pen, kitchen-knife handle or gardening-tool grip — wider grips reduce flexor-tendon strain</li>
@@ -338,7 +338,7 @@ const ElbowArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>

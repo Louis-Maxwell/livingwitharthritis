@@ -10,7 +10,7 @@ export const drugGuide: HubGuide = {
     "Arthritis medicines fall into two broad groups: those that ease symptoms such as pain and stiffness, and those that calm the underlying disease in inflammatory arthritis. Painkillers work within hours; disease-modifying medicines usually take weeks to months. Your rheumatology team or GP will choose and adjust them with you, so never start, stop or change a dose on your own.",
   breadcrumbs: [
     { label: "Home", href: "/" },
-    { label: "Treatments", href: "/blog/arthritis-treatment-hub" },
+    { label: "Treatments", href: "/conditions/arthritis-treatment" },
     { label: "Medicines guide", href: "/treatments/drug-guide" },
   ],
   updated: "2026-11-24",
@@ -164,7 +164,7 @@ export const drugGuide: HubGuide = {
     },
   ],
   related: [
-    { label: "Arthritis treatment hub", href: "/blog/arthritis-treatment-hub" },
+    { label: "Arthritis treatment guide", href: "/conditions/arthritis-treatment" },
     { label: "Arthritis medication guide", href: "/blog/arthritis-medication-guide" },
     { label: "Surgery options", href: "/treatments/surgery-options" },
     { label: "Complementary therapies", href: "/treatments/complementary-therapies" },

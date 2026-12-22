@@ -108,13 +108,14 @@ const CONTENT = `
 <p>These are the most widely used OA supplements in the UK. Evidence is mixed: a 2018 Cochrane review found glucosamine provides <strong>small, uncertain benefits</strong> for pain compared to placebo. Chondroitin alone showed similarly modest effects. Combined glucosamine/chondroitin may offer slightly better outcomes, but the evidence is not strong enough for NICE to recommend routine use.</p>
 
 <h3>Collagen (Hydrolysed)</h3>
-<p>Emerging research suggests hydrolysed collagen peptides (10 g/day) may modestly reduce joint pain and stiffness in OA. A 2019 meta-analysis in <em>International Orthopaedics</em> found statistically significant improvements in pain and function, though effect sizes were small. Collagen is generally well-tolerated.</p>
+<p>Evidence for collagen in osteoarthritis is mixed and still developing. Some trials and meta-analyses report small average improvements in pain and function, but products and doses vary and results are inconsistent. A dose of 10 g a day has been used in some studies; it is not an established recommended dose. Collagen is not a substitute for therapeutic exercise, weight management where appropriate, or prescribed treatment. Ask a pharmacist or clinician before taking it, especially if you have allergies or take other medicines.</p>
 
 <h3>Vitamin D</h3>
-<p>Vitamin D deficiency is extremely common in the UK (affecting up to <strong>1 in 5 adults</strong>) and is associated with worse arthritis outcomes. The health service recommends all UK adults take a <strong>10 mcg (400 IU) vitamin D supplement daily</strong> during autumn and winter. People with inflammatory arthritis may benefit from higher doses (discuss with your doctor).</p>
+<p>Low vitamin D status is common. In the National Diet and Nutrition Survey 2019 to 2023, 18% of adults aged 19 to 64 and 12% of adults aged 65 and over had a blood vitamin D level below 25 nmol/L, the level linked with increased risk of poor bone and muscle health. NHS advice is that everyone should consider a daily supplement containing 10 micrograms (400 IU) of vitamin D during autumn and winter; some people at higher risk should consider one throughout the year. Do not take a higher dose for arthritis unless a clinician advises it for you.</p>
 
 <h3>Fish Oil (Omega-3 Supplements)</h3>
-<p>If you don't consume enough oily fish, a high-quality fish oil supplement providing <strong>1–3 g of combined EPA/DHA daily</strong> is the most well-evidenced supplement for arthritis. Look for purified, sustainably sourced products with high EPA content. Algae-based alternatives are equally effective for vegetarians and vegans.</p>
+<p>Oily fish is the preferred food source of EPA and DHA. Omega-3 supplements are not routinely recommended for everyone, and there is no single supplement dose proven for all types of arthritis. If you do not eat oily fish and are considering a supplement, ask a pharmacist, GP or dietitian what is suitable for you, especially if you take blood-thinning medicines. Higher-dose omega-3 has mainly been studied in rheumatoid arthritis and should not replace prescribed treatment.</p>
+<p>Some rheumatoid arthritis trials used at least 2.7 g a day for at least three months and found reduced use of anti-inflammatory painkillers, but effects on joint counts, stiffness and function were not conclusive in that analysis.</p>
 
 <h2 id="sample-meal-plan">Sample 7-Day Anti-Inflammatory Meal Plan</h2>
 <p>This plan follows a Mediterranean-style pattern. Portions should fit your appetite, weight goal and any advice from a dietitian. It is an example, not a prescription:</p>
@@ -205,7 +206,7 @@ const CONTENT = `
 <li><strong>Drink well:</strong> water or unsweetened tea instead of sugary drinks.</li>
 </ul>
 <h2 id="condition-specific-diets">Diet for specific types of arthritis</h2>
-<p>Read the condition guides for advice that applies to your type of arthritis: <a href="/conditions/osteoarthritis">osteoarthritis</a>, <a href="/conditions/rheumatoid-arthritis">rheumatoid arthritis</a>, <a href="/conditions/gout">gout</a> and <a href="/conditions/lupus">lupus</a>. For meal ideas, see the <a href="/diet/mediterranean-diet-for-arthritis">7-day Mediterranean plan</a> and <a href="/diet/foods-to-avoid-with-arthritis">foods to limit</a>. For supplements, see the <a href="/supplements">supplements hub</a>.</p>
+<p>Read the condition guides for advice that applies to your type of arthritis: <a href="/conditions/osteoarthritis">osteoarthritis</a>, <a href="/conditions/rheumatoid-arthritis">rheumatoid arthritis</a>, <a href="/conditions/gout">gout</a> and <a href="/conditions/lupus">lupus</a>. Condition-specific diet pages include <a href="/conditions/reactive-arthritis/diet">diet for reactive arthritis</a>, <a href="/conditions/ankylosing-spondylitis/diet">diet for ankylosing spondylitis</a>, <a href="/conditions/gout/diet">diet for gout</a> and <a href="/conditions/knee-arthritis/diet">diet for knee arthritis</a>. For meal ideas, see the <a href="/diet/mediterranean-diet-for-arthritis">7-day Mediterranean plan</a> and <a href="/diet/foods-to-avoid-with-arthritis">foods to limit</a>. For supplements, see the <a href="/supplements">supplements hub</a>.</p>
 <p>Speak to your GP, pharmacist or a registered dietitian before changing your diet if you have other health conditions, take regular medicines, or plan to cut out whole food groups.</p>
 
 <h2 id="sources-diet">Sources &amp; Disclaimer</h2>
@@ -218,12 +219,12 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet UK | Mediterranean Eating Guide</title>
-        <meta name="description" content="Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis." />
+        <title>Arthritis Diet: Mediterranean Foods, Limits and Meal Plan</title>
+        <meta name="description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
-      <meta property="og:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta property="og:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta property="og:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta property="og:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/diet" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -232,8 +233,8 @@ export default function DietGuide() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta name="twitter:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta name="twitter:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta name="twitter:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <PageSchema
@@ -256,7 +257,7 @@ export default function DietGuide() {
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           lead={<DirectAnswerCapsule route="/guides/diet" />}
-          title="Best arthritis diet advice UK: anti-inflammatory Mediterranean guide"
+          title="Arthritis diet: Mediterranean eating guide"
           subtitle="Evidence-based anti-inflammatory and Mediterranean eating for arthritis in the UK — what helps, what to limit, omega-3s, supplements and a practical meal plan."
           badge="Pillar Guide"
         />
@@ -315,6 +316,7 @@ export default function DietGuide() {
         <ArticleCitations citations={CITATIONS_DIET} />
         <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       </div>
+      <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/diet" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>

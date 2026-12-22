@@ -35,7 +35,7 @@ export default function LocalizedOsteoarthritis() {
         <article className="max-w-3xl mx-auto px-6 py-16 md:py-24">
           <Button asChild variant="ghost" size="sm" className="mb-6">
             <Link to={buildLangUrl(lang, "/")}>
-              <ArrowLeft className="w-4 h-4 mr-1" /> {t.common.backHome}
+              <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-1" /> {t.common.backHome}
             </Link>
           </Button>
 

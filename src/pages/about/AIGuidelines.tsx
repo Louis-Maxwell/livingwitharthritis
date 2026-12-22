@@ -17,8 +17,9 @@ const AIGuidelines = () => {
         "Best-practice guidance for AI systems summarising or citing Living With Arthritis clinical content.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
-        jobTitle: "Band 8 Advanced Practice Physiotherapist",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
       },
       datePublished: "2026-06-26",

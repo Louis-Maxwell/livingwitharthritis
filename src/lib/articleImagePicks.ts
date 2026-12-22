@@ -36,7 +36,10 @@ function humanizeAlt(filename: string): string {
   const withoutPrefix = base
     .replace(/^[a-z]+-\d+-/, "")
     .replace(/^cover-\d+-/, "")
-    .replace(/^lwa-/, "");
+    .replace(/^lwa-/, "")
+    // "18-lwa-pdf29-toe-arthritis-..." uploads: strip the numeric batch and
+    // lwa-pdfNN- prefix so the alt reads the subject, not a camera code.
+    .replace(/^\d+-lwa-(?:pdf\d+-)?/, "");
   const words = withoutPrefix.replace(/-/g, " ").trim();
   // Unknown picture content: mark decorative (alt="") rather than read out a camera code.
   const cleaned = words.replace(/\s+[0-9a-f]{8}$/i, "").trim();

@@ -39,7 +39,8 @@ const TOPIC_GROUPS = [
     description: "Explore symptoms, diagnosis and support, then choose the next step that fits your situation.",
     links: [
       { label: "What is arthritis?", href: "/conditions/arthritis" },
-      { label: "Rheumatoid arthritis", href: "/conditions/rheumatoid-arthritis" },
+      { label: "Osteoarthritis: symptoms, causes and treatment", href: "/conditions/osteoarthritis" },
+      { label: "Rheumatoid arthritis: symptoms, causes and treatment", href: "/conditions/rheumatoid-arthritis" },
       { label: "Axial spondyloarthritis and ankylosing spondylitis", href: "/conditions/ankylosing-spondylitis" },
       { label: "Gout", href: "/conditions/gout" },
     ],

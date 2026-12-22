@@ -107,11 +107,69 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // Paused placeholder pages removed 2026-09 (shop never launched, buddy
   // matching and podcast not running). 301 to the closest live page.
   "/shop": "/supplements",
+  // Legacy WordPress/WooCommerce URLs (GSC Page indexing, 14 Dec 2026 data:
+  // soft-404 + blocked-by-robots groups). No shop/account/checkout route
+  // exists on this site, so these 301 to the closest live equivalent and
+  // stay crawlable (not robots-blocked) so Google can recrawl and drop them.
+  "/cart": "/supplements",
+  "/checkout": "/donate",
+  "/my-account": "/community",
+  "/product-category": "/supplements",
+  "/author/admin": "/authors/maxwell",
+  // Duplicate without canonical (GSC: Google chose a different canonical):
+  // calcific tendinitis rendered the calcific periarthritis page verbatim.
+  "/conditions/calcific-tendinitis": "/conditions/calcific-periarthritis",
   "/buddy": "/community/connect-groups",
   "/buddy/match": "/community/connect-groups",
   "/podcasts": "/community",
+  // Bing Webmaster 13 Dec 2026: legacy URLs Bing still crawls with no
+  // route. 301 to the closest live canonical page; kept out of sitemaps.
+  "/connect": "/community/connect-groups",
+  "/nhs-waiting-list-help": "/arthritis-waiting-list-help",
+  "/about-arthritis": "/conditions/arthritis",
+  "/pain-journal": "/resources/symptom-flare-tracker",
+  "/ai-safety": "/ai-guidelines",
+  // Superseded by Louis's reviewed gout guide (12 Dec 2026).
+  "/blog/lwa-archive-gout-causes-symptoms-and-treatment": "/blog/gout-symptoms-treatment-self-management",
   "/exercise-hub": "/exercises",
   "/conditions": "/conditions/arthritis",
+  // Flagship consolidation (Dec 2026, confirmed by Louis): "arthritis" /
+  // "what is arthritis" has one flagship — /conditions/arthritis. The
+  // blog and library duplicates retire here. Their source files stay
+  // published in data, as with /blog/knee-arthritis-exercises-uk, so the
+  // redirect tables and catalog stay consistent; the gate, sitemap and
+  // listings all treat these as retired.
+  "/library/arthritis": "/conditions/arthritis",
+  // OA/RA cannibalisation consolidation (14 Dec 2026, approved by Louis):
+  // the condition pages are the primaries; the thin library notes retire
+  // here. Source topics stay in data, as with /library/arthritis above.
+  "/library/osteoarthritis": "/conditions/osteoarthritis",
+  "/library/rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
+  "/blog/what-is-arthritis": "/conditions/arthritis",
+  "/blog/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // The statistics archive post was merged into "what is arthritis" in
+  // Oct 2026; that guide is now the flagship, so the statistics slug
+  // hops directly there (single hop).
+  "/blog/lwa-archive-arthritis-statistics-in-the-uk": "/conditions/arthritis",
+  // Bare slugs, as with "/knee-arthritis-exercises-uk" above: the shared
+  // map lists /{slug} -> /blog/{slug} for every published slug, and the
+  // resolver collapses that hop to the flagship — so the bare slug must
+  // be an exact entry too, or the map/resolver lockstep test fails.
+  "/what-is-arthritis": "/conditions/arthritis",
+  "/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // /arthritis is already a client-side Navigate in App.tsx; listed here
+  // so the shared map (and public/_redirects) is the single registry.
+  "/arthritis": "/conditions/arthritis",
+  // Arthritis treatment consolidation (Dec 2026, clinically reviewed by
+  // Louis): the blog treatment hub retires into the dedicated
+  // /conditions/arthritis-treatment page. Source post stays published in
+  // data, as with the flagship consolidation above; gate, sitemap and
+  // listings treat it as retired. Bare/archive slugs are exact entries
+  // too, or the map/resolver lockstep test fails.
+  "/blog/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/blog/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
+  "/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
   "/about-us": "/about",
   "/trust-credibility": "/trust",
   "/medical-disclaimer": "/disclaimer",
@@ -156,6 +214,12 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   // Thin / low-value paths discovered-not-indexed — point to live hubs.
   // Alternate canonical — no dedicated hip exercises subpage; send to the guide.
   "/conditions/hip-arthritis/exercises": "/guides/hip-exercises-for-osteoarthritis",
+  // Diet-subpages consolidation (approved 14 Dec 2026, Option A): thin
+  // subpages folded into their parent condition pages, which already
+  // cover exercises/diet. Out of sitemap and internal subpage nav.
+  "/conditions/elbow-arthritis/exercises": "/conditions/elbow-arthritis",
+  "/conditions/elbow-arthritis/diet": "/conditions/elbow-arthritis",
+  "/conditions/polymyalgia-rheumatica/diet": "/conditions/polymyalgia-rheumatica",
   "/exercises/knee": "/guides/knee-exercises-for-osteoarthritis",
   // Guessed diet guide URL served the homepage shell (soft 404); send to the diet hub.
   "/guides/arthritis-diet": "/guides/diet",
@@ -245,6 +309,11 @@ function resolveOnce(path: string): string | null {
 
   // Shop never launched; old product links land on the supplements hub.
   if (/^\/product\/[^/]+$/.test(path)) return "/supplements";
+  if (/^\/product-category(\/|$)/.test(path)) return "/supplements";
+  if (/^\/my-account(\/|$)/.test(path)) return "/community";
+  if (/^\/author\/[^/]+$/.test(path)) return "/authors/maxwell";
+  if (/^\/(wp-content|wp-admin|wp-includes)(\/|$)/.test(path)) return "/";
+  if (path === "/wp-login.php" || path === "/xmlrpc.php") return "/";
 
   const lang = detectLangFromPath(path);
   if (lang !== "en") {
@@ -254,10 +323,17 @@ function resolveOnce(path: string): string | null {
     return base === path ? "/" : base;
   }
 
-  // Bare /{published-slug} (missing /blog/) — common soft-404 share typo.
+  // Bare /{slug} (missing /blog/) — common soft-404 share typo. Legacy
+  // renamed slugs resolve straight to the current article in one hop
+  // (mirrors the bare-legacy stubs in scripts/seo-redirect-map.mjs);
+  // published slugs resolve to themselves under /blog/.
   const bareBlog = path.match(/^\/([^/]+)$/);
-  if (bareBlog && PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
-    return `/blog/${bareBlog[1]}`;
+  if (bareBlog) {
+    const legacyDest = BLOG_SLUG_REDIRECTS[bareBlog[1]];
+    if (legacyDest) return `/blog/${legacyDest}`;
+    if (PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
+      return `/blog/${bareBlog[1]}`;
+    }
   }
 
   const blogMatch = path.match(/^\/blog\/([^/]+)$/);
@@ -278,17 +354,12 @@ function resolveOnce(path: string): string | null {
     return cityHubOrIndex(cityHub[1]);
   }
 
-  const ukService = path.match(/^\/uk\/([^/]+)\/([^/]+)$/);
-  if (ukService) return cityHubOrIndex(ukService[1]);
-
-  const exerciseCondition = path.match(/^\/exercises\/([^/]+)\/for\/([^/]+)$/);
-  if (exerciseCondition) {
-    return JOINT_EXERCISE_HUB[exerciseCondition[1]] ?? "/exercises";
-  }
-
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);
   if (exerciseSlug) {
     const slug = exerciseSlug[1];
+    if (JOINT_EXERCISE_HUB[slug] && !LIVE_PATHS.has(path)) {
+      return JOINT_EXERCISE_HUB[slug];
+    }
     const short = slug.match(/^([a-z0-9-]+)-for-([a-z]+)$/);
     if (
       short &&
@@ -323,6 +394,24 @@ export function resolveSeoRedirect(pathname: string): string | null {
     current = next;
   }
   return dest;
+}
+
+/** WordPress/WooCommerce query params that only ever produced duplicate
+ * variants of a clean URL (GSC alternate-canonical ?output=1 group). */
+export const LEGACY_QUERY_PARAMS = [
+  "s", "post_type", "output", "orderby", "add-to-cart", "product_cat",
+  "p", "page_id", "attachment_id", "replytocom",
+] as const;
+
+export function stripLegacyQueryParams(search: string): string {
+  const params = new URLSearchParams(search);
+  let changed = false;
+  for (const key of LEGACY_QUERY_PARAMS) {
+    if (params.has(key)) { params.delete(key); changed = true; }
+  }
+  if (!changed) return search;
+  const rest = params.toString();
+  return rest ? `?${rest}` : "";
 }
 
 export function isIndexableCityHubPath(path: string): boolean {

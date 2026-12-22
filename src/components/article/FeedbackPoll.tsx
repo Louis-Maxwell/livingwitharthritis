@@ -45,7 +45,7 @@ const FeedbackPoll = ({ slug, title }: FeedbackPollProps) => {
       >
         <Check className="w-5 h-5 text-primary flex-shrink-0" aria-hidden="true" />
         <p className="m-0 text-sm text-foreground/85">
-          Thanks for the feedback — it helps our clinical reviewers improve this guide.
+          Thanks for the feedback — it helps our editorial team improve this guide.
         </p>
       </aside>
     );

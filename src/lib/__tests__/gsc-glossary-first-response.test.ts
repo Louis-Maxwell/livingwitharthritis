@@ -14,7 +14,7 @@ describe("Google soft-404 glossary repairs", () => {
       expect(entry.body.split(/\s+/).length).toBeGreaterThanOrEqual(50);
       expect(entry.body.split(/\s+/).length).toBeLessThanOrEqual(110);
       expect(entry.sources?.length).toBeGreaterThan(0);
-      expect(entry.editorialUpdatedAt).toBe("2026-11-18");
+      expect(entry.editorialUpdatedAt).toBe("2026-12-14");
       expect(entry.reviewNote).toContain("not yet had an independent clinical review");
       expect(entry.body).not.toMatch(/fuller definition|being written|clinical team/);
     }
@@ -38,11 +38,11 @@ describe("Google soft-404 glossary repairs", () => {
       for (const source of GLOSSARY_CONTENT[slug].sources || []) expect(html).toContain(source.url);
     }
   });
-  it("keeps every redirect destination and immediate refresh without noindex", () => {
+  it("keeps every redirect destination and JS redirect with noindex and no meta-refresh", () => {
     for (const { from, to } of exactRedirects()) {
       const html = buildRedirectHtml(from, to);
-      expect(html).not.toContain("noindex");
-      expect(html).toContain(`http-equiv="refresh" content="0;url=${to}"`);
+      expect(html).toContain('name="robots" content="noindex, follow"');
+      expect(html).not.toContain('http-equiv="refresh"');
       expect(html).toContain(`rel="canonical" href="https://livingwitharthritis.org.uk${to}"`);
     }
     expect(fs.readFileSync("public/_redirects", "utf8")).toContain(" 301");

@@ -138,7 +138,7 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
         <SheetHeader className="px-6 pt-6 pb-4 border-b border-border/30">
           <SheetTitle className="text-xl font-bold text-foreground flex items-center gap-3">
             <div className="icon-circle icon-circle-primary w-10 h-10">
-              <BookOpen className="h-5 w-5" />
+              <BookOpen aria-hidden="true" className="h-5 w-5" />
             </div>
             Resource Library
           </SheetTitle>
@@ -147,7 +147,7 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
           </p>
           {/* Search */}
           <div className="relative mt-3">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+            <Search aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               placeholder="Search resources..."
               value={searchQuery}
@@ -169,13 +169,13 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
                   className="w-full flex items-center gap-3 px-4 py-3 hover:bg-accent/50 transition-colors cursor-pointer"
                 >
                   <div className={`${cat.color} w-9 h-9 rounded-lg flex items-center justify-center shrink-0`}>
-                    <Icon className="w-4 h-4" />
+                    <Icon aria-hidden="true" className="w-4 h-4" />
                   </div>
                   <div className="flex-1 text-left">
                     <span className="text-sm font-semibold text-foreground">{cat.category}</span>
                     <span className="text-[10px] text-muted-foreground ml-2">({cat.items.length})</span>
                   </div>
-                  <ChevronDown className={`w-4 h-4 text-muted-foreground transition-transform duration-200 ${isExpanded ? "rotate-180" : ""}`} />
+                  <ChevronDown aria-hidden="true" className={`w-4 h-4 text-muted-foreground transition-transform duration-200 ${isExpanded ? "rotate-180" : ""}`} />
                 </button>
 
                 {/* Expanded items */}
@@ -200,7 +200,7 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
                             rel="noopener noreferrer"
                             className="text-primary text-xs font-medium flex items-center gap-1 hover:underline shrink-0 ml-3"
                           >
-                            <ExternalLink className="w-3 h-3" />
+                            <ExternalLink aria-hidden="true" className="w-3 h-3" />
                             Visit
                           </a>
                         ) : (
@@ -214,7 +214,7 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
                             }}
                             className="text-primary text-xs font-medium flex items-center gap-1 hover:underline shrink-0 ml-3 cursor-pointer"
                           >
-                            <Activity className="w-3 h-3" />
+                            <Activity aria-hidden="true" className="w-3 h-3" />
                             View
                           </button>
                         )}
@@ -230,17 +230,17 @@ const ResourceLibraryDrawer = memo(({ open, onOpenChange }: ResourceLibraryDrawe
         {/* Bottom trust strip */}
         <div className="px-6 py-4 border-t border-border/30 flex flex-wrap items-center justify-center gap-4 text-[11px] text-muted-foreground">
           <span className="inline-flex items-center gap-1.5">
-            <Heart className="h-3 w-3 text-primary" />
+            <Heart aria-hidden="true" className="h-3 w-3 text-primary" />
             Healthcare-Complementary
           </span>
           <span className="text-border">|</span>
           <span className="inline-flex items-center gap-1.5">
-            <BookOpen className="h-3 w-3 text-primary" />
+            <BookOpen aria-hidden="true" className="h-3 w-3 text-primary" />
             NICE Aligned
           </span>
           <span className="text-border">|</span>
           <span className="inline-flex items-center gap-1.5">
-            <Shield className="h-3 w-3 text-primary" />
+            <Shield aria-hidden="true" className="h-3 w-3 text-primary" />
             UK Verified
           </span>
         </div>

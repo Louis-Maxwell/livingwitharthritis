@@ -62,8 +62,9 @@ const Sources = () => {
         "Clinical guidelines, peer-reviewed research and authoritative bodies used to inform content across Living With Arthritis.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
-        jobTitle: "Band 8 Advanced Practice Physiotherapist",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         affiliation: { "@type": "Organization", name: "Chartered Society of Physiotherapy" },
       },
@@ -111,7 +112,13 @@ const Sources = () => {
                   <a
                     href={item.url}
                     target="_blank"
-                    rel="noopener noreferrer nofollow"
+                    // Editorial source links (NHS, NICE, GOV.UK, journals)
+                    // are trusted citations, not paid or untrusted links:
+                    // they must not carry nofollow. (Dec 2026: the
+                    // nofollow here was the one genuine instance of the
+                    // "template nofollows all external links" finding;
+                    // share buttons and social links keep theirs.)
+                    rel="noopener noreferrer"
                     className="text-primary underline underline-offset-2 hover:opacity-80"
                   >
                     {item.label}

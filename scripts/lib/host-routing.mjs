@@ -75,8 +75,28 @@ export function buildVercelConfig(redirectsText) {
     redirects.push({ source, destination, statusCode: 301 });
   };
 
+  // Exact rules already covered by a pattern rule resolving to the same
+  // destination are redundant in vercel.json (the pattern still applies);
+  // skipping them keeps the array under Vercel's 2048 limit as finite
+  // stub lists (city×condition, exercise matrix) grow. The exact lines
+  // stay in public/_redirects and as static stub documents for Lovable.
+  const patternRules = rules.filter(
+    (rule) =>
+      rule.status === 301 &&
+      (rule.from.includes("*") || rule.from.includes(":")) &&
+      !SKIP_VERCEL_SOURCES.has(rule.from) &&
+      !rule.to.includes(":splat"),
+  );
+  const coveredByPattern = (from, to) =>
+    patternRules.some((rule) => {
+      const { re, names } = compileSource(rule.from);
+      const match = from.match(re);
+      return match && applyDestination(rule.to, names, match) === to;
+    });
+
   for (const rule of rules) {
     if (rule.status !== 301 || rule.from.includes("*") || rule.from.includes(":")) continue;
+    if (coveredByPattern(rule.from, rule.to)) continue;
     add(rule.from, rule.to);
   }
   for (const rule of rules) {

@@ -43,7 +43,7 @@ interface BlogCardProps {
 }
 
 const TOPIC_CHIP =
-  "inline-flex items-center rounded-full bg-primary/[0.07] px-2.5 py-0.5 text-xs font-semibold text-primary dark:bg-primary/15";
+  "inline-flex items-center rounded-full bg-primary/[0.07] px-2.5 py-0.5 text-xs font-semibold text-primary dark:bg-primary/10";
 
 /**
  * Blog card — one consistent shape everywhere: cover, topic, title, excerpt,
@@ -98,7 +98,7 @@ const BlogCard = ({
         }`}
       >
         <div
-          className={`shrink-0 overflow-hidden bg-muted/40 ${
+          className={`relative shrink-0 overflow-hidden bg-muted/40 ${
             isLead
               ? "aspect-[16/9] md:aspect-auto md:w-1/2"
               : isCompact
@@ -117,6 +117,23 @@ const BlogCard = ({
             {...(priority ? ({ fetchpriority: "high" } as Record<string, string>) : {})}
             onError={onCoverImgError}
             className="h-full w-full object-cover"
+          />
+          <img
+            src="/brand/lwa-blog-rectangular-logo.svg"
+            alt=""
+            aria-hidden="true"
+            width={80}
+            height={29}
+            loading="lazy"
+            decoding="async"
+            draggable={false}
+            data-testid="blogcard-logo-badge"
+            onError={(e) => {
+              e.currentTarget.style.display = "none";
+            }}
+            className={`pointer-events-none absolute bottom-2 left-2 z-10 block select-none rounded-[3px] object-contain shadow-sm ${
+              isCompact ? "h-[20px] w-[56px]" : "h-[29px] w-[80px] sm:h-[35px] sm:w-[96px]"
+            }`}
           />
         </div>
         <div

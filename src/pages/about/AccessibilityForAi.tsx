@@ -15,7 +15,7 @@ const AccessibilityForAi = () => {
       headline: "Machine-Readable Content & AI Crawler Access",
       description:
         "Machine-readable surfaces on Living With Arthritis: JSON-LD schemas, sitemap, llms.txt, ai.txt and robots policy for AI crawlers.",
-      author: { "@type": "Person", name: "Maxwell", identifier: "HCPC PH128483" },
+      author: { "@type": "Person", "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person", name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" },
       datePublished: "2026-06-26",
       dateModified: "2026-06-26",
       inLanguage: "en-GB",
@@ -63,12 +63,12 @@ const AccessibilityForAi = () => {
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">JSON-LD schemas in use</h2>
           <ul className="space-y-2 text-foreground/85 list-disc list-inside">
-            <li><code>Article</code> &amp; <code>MedicalWebPage</code> &mdash; every blog and guide page.</li>
-            <li><code>FAQPage</code> &mdash; condition pages, FAQ articles, pillar guides.</li>
-            <li><code>HowTo</code> &mdash; exercise and instruction pages.</li>
-            <li><code>BreadcrumbList</code> &mdash; every page.</li>
-            <li><code>Person</code> (Maxwell, HCPC PH128483) &mdash; embedded as <code>author</code>/<code>reviewedBy</code>.</li>
-            <li><code>Organization</code> / <code>MedicalOrganization</code> &mdash; root org schema.</li>
+            <li><code>Article</code> &amp; <code>MedicalWebPage</code> &mdash; blog articles and medical guide pages.</li>
+            <li><code>FAQPage</code> &mdash; pages that show matching questions and answers.</li>
+            <li><code>HowTo</code> &mdash; pages with matching visible steps.</li>
+            <li><code>BreadcrumbList</code> &mdash; indexable pages.</li>
+            <li><code>Person</code> (Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483) &mdash; embedded as <code>author</code>, and as <code>reviewedBy</code> only where that review is recorded.</li>
+            <li><code>NGO</code> / <code>Organization</code> and <code>WebSite</code> &mdash; root entity schema (charity 1218461).</li>
           </ul>
         </section>
 

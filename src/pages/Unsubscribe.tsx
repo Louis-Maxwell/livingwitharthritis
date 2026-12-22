@@ -30,7 +30,7 @@ const Unsubscribe = () => {
   };
 
   return (
-    <div className="min-h-dvh bg-background px-4 py-16">
+    <main id="main-content" tabIndex={-1} className="min-h-dvh bg-background px-4 py-16">
       <SeoHead
         title="Unsubscribe from Emails"
         description="Manage your email preferences for Living With Arthritis communications."
@@ -41,14 +41,14 @@ const Unsubscribe = () => {
         <div className="w-full min-w-0 text-center space-y-6 p-4 sm:p-8 rounded-2xl border bg-card shadow-sm">
           {status === "loading" && (
             <>
-              <Loader2 className="h-12 w-12 text-primary animate-spin mx-auto" />
+              <Loader2 aria-hidden="true" className="h-12 w-12 text-primary animate-spin mx-auto" />
               <p className="text-muted-foreground">Loading…</p>
             </>
           )}
 
           {status === "valid" && (
             <>
-              <MailX className="h-12 w-12 text-primary mx-auto" />
+              <MailX aria-hidden="true" className="h-12 w-12 text-primary mx-auto" />
               <h1 className="text-2xl font-bold text-foreground">Unsubscribe</h1>
               <p className="text-muted-foreground break-words">
                 Unsubscribing works through your own email app. The button
@@ -67,7 +67,7 @@ const Unsubscribe = () => {
 
           {status === "draft" && (
             <>
-              <MailX className="h-12 w-12 text-primary mx-auto" />
+              <MailX aria-hidden="true" className="h-12 w-12 text-primary mx-auto" />
               <h2 className="text-2xl font-bold text-foreground">Check your email app</h2>
               <p className="text-muted-foreground break-words">
                 We have tried to open a draft email to{" "}
@@ -90,7 +90,7 @@ const Unsubscribe = () => {
 
           {status === "invalid" && (
             <>
-              <AlertCircle className="h-12 w-12 text-destructive mx-auto" />
+              <AlertCircle aria-hidden="true" className="h-12 w-12 text-destructive mx-auto" />
               <h2 className="text-2xl font-bold text-foreground">No email token in this link</h2>
               <p className="text-muted-foreground break-words">
                 This link does not include an email token. You can still
@@ -167,7 +167,7 @@ const Unsubscribe = () => {
           </div>
         </aside>
       </div>
-    </div>
+    </main>
   );
 };
 

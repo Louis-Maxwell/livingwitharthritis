@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { ukCities } from "@/data/ukCities";
+import { CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { MapPin, Search } from "lucide-react";
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -64,9 +65,19 @@ const ArthritisSupportIndex = () => {
             <Link to="/blog" className="text-primary underline underline-offset-2">arthritis blog</Link>.
           </p>
 
+          <section aria-labelledby="pilot-cities" className="mb-10">
+            <h2 id="pilot-cities" className="text-xl font-semibold text-foreground mb-3">Detailed local guides</h2>
+            <p className="text-muted-foreground mb-4">These five city guides include rheumatology service details checked against the named NHS service pages.</p>
+            <ul className="flex flex-wrap gap-2">
+              {ukCities.filter((c) => CITY_PILOT_SLUGS.includes(c.slug)).map((city) => (
+                <li key={city.slug}><Link to={`/arthritis-support/${city.slug}`} className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/20">Arthritis support in {city.name}</Link></li>
+              ))}
+            </ul>
+          </section>
+
           {/* Search */}
           <div className="relative mb-8">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+            <Search aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
             <input
               type="text"
               placeholder="Search by city or region..."
@@ -86,7 +97,7 @@ const ArthritisSupportIndex = () => {
                   className="bg-card border border-border rounded-xl p-5 hover:border-primary/50 hover:shadow-md transition-all group"
                 >
                   <div className="flex items-center gap-2 mb-2">
-                    <MapPin className="w-4 h-4 text-primary" />
+                    <MapPin aria-hidden="true" className="w-4 h-4 text-primary" />
                     <h2 className="font-semibold text-foreground group-hover:text-primary transition-colors">{city.name}</h2>
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">{city.region}</p>
@@ -110,7 +121,7 @@ const ArthritisSupportIndex = () => {
                           to={`/arthritis-support/${city.slug}`}
                           className="flex items-center gap-2 group"
                         >
-                          <MapPin className="w-4 h-4 text-primary shrink-0" />
+                          <MapPin aria-hidden="true" className="w-4 h-4 text-primary shrink-0" />
                           <div>
                             <span className="font-medium text-foreground group-hover:text-primary transition-colors">{city.name}</span>
                             <p className="text-xs text-muted-foreground">{city.localTrust}</p>

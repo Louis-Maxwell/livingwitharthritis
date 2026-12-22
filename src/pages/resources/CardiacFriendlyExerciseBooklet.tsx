@@ -124,7 +124,7 @@ export default function CardiacFriendlyExerciseBooklet() {
         </div>
         <h2 className="font-display mt-8 mb-3 text-2xl font-bold text-foreground">Related help</h2>
         <ul className="list-disc space-y-1 pl-5">
-          <li><Link to="/guides/home-exercises-for-arthritis" className="text-primary underline">Home exercises for arthritis</Link></li>
+          <li><Link to="/guides/home-exercises-for-arthritis" className="text-primary underline">Chair exercises at home for arthritis</Link></li>
           <li><Link to="/exercises" className="text-primary underline">Exercise hub</Link></li>
           <li><Link to="/resources/flare-action-plan" className="text-primary underline">Flare-up action plan</Link></li>
           <li><Link to="/resource-centre" className="text-primary underline">Resource centre</Link></li>

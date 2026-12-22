@@ -33,6 +33,12 @@ export function classifyLink(a: Pick<HTMLAnchorElement, "getAttribute" | "textCo
       { name: "email_click", params: { method: "email" } },
     ];
   }
+  let parsed: URL | null = null;
+  try { parsed = new URL(raw, origin); } catch { parsed = null; }
+  const host = parsed ? parsed.hostname.replace(/^www\./, "").toLowerCase() : "";
+  if (host === "gofundme.com" || host.endsWith(".gofundme.com")) {
+    return [{ name: "donation_click", params: { method: "gofundme", source: "site_link" } }];
+  }
   if (SHARE_RE.test(raw)) {
     const target = new URL(raw, origin);
     const host = target.hostname.replace(/^www\./, "");
@@ -41,7 +47,8 @@ export function classifyLink(a: Pick<HTMLAnchorElement, "getAttribute" | "textCo
       return [{ name: "helpline_engagement", params: { channel: "whatsapp", interaction_type: "intent" } }];
     }
     const platform = whatsapp ? "whatsapp" : /^(twitter|x)\./.test(host) ? "x" : host.split(".")[0] === "bsky" ? "bluesky" : host.split(".")[0];
-    return [{ name: "social_media_click", params: { platform, link_location: a.getAttribute("data-analytics-location") || "article_share_bar", target_url: `${target.origin}${target.pathname}`, interaction_type: "share_intent" } }];
+    const share = { name: "social_media_click", params: { platform, link_location: a.getAttribute("data-analytics-location") || "article_share_bar", target_url: `${target.origin}${target.pathname}`, interaction_type: "share_intent" } };
+    return whatsapp ? [share, { name: "whatsapp_click", params: { interaction_type: "share_intent" } }] : [share];
   }
   let url: URL;
   try { url = new URL(raw, origin); } catch { return []; }
@@ -66,6 +73,7 @@ export const TOOL_PATHS: Record<string, string> = {
   "/symptom-checker": "symptom_checker",
   "/self-assessment": "self_assessment",
   "/tools/waiting-time": "waiting_time_calculator",
+  "/tools/flare-plan-builder": "flare_plan_builder",
   "/tools/find-specialist": "find_specialist",
   "/pedometer": "pedometer",
   "/resources/symptom-flare-tracker": "symptom_flare_tracker",

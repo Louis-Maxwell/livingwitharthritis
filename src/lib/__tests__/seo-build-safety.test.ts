@@ -139,15 +139,15 @@ describe("SEO build safety", () => {
     expect(source).not.toContain("navigate(buildLangUrl(browser, basePath)");
   });
 
-  it("does not emit thin city×condition, city×service or exercise×condition URLs", () => {
+  it("emits city×service and exercise×condition URLs but not thin city×condition URLs", () => {
     const sitemapSource = readFileSync(
       resolve(process.cwd(), "scripts/generate-sitemap.ts"),
       "utf8",
     );
 
     expect(sitemapSource).not.toContain("`/arthritis-support/${c}/${cond}`");
-    expect(sitemapSource).not.toContain("`/uk/${city}/${svc}`");
-    expect(sitemapSource).not.toContain("`/exercises/${j}/for/${c}`");
+    expect(sitemapSource).toContain("`/uk/${city}/${service}`");
+    expect(sitemapSource).toContain("`/exercises/${joint}/for/${cond}`");
     expect(sitemapSource).toContain("`/conditions/${c}/${s}`");
     expect(sitemapSource).toContain("src/data/conditionSubpages.ts");
     expect(sitemapSource).toContain("src/data/faqArticles.ts");
@@ -186,15 +186,25 @@ describe("SEO build safety", () => {
     expect(xml).toContain("/library/fibromyalgia");
     expect(xml).toContain("/conditions/gout/symptoms");
     expect(xml).toContain("/faq/arthritis-and-cold-weather");
-    expect(xml).not.toMatch(/\/uk\/[^/<]+\/[^/<]+</);
-    expect(xml).not.toMatch(/\/exercises\/[^/<]+\/for\//);
+    // City×service and exercise×condition pages are indexable and listed
+    // since 16 Dec 2026 (Maxwell: index all real pages).
+    expect(xml).toContain("/uk/london/physiotherapy</loc>");
+    expect(xml).toContain("/uk/bristol/waiting-list-help</loc>");
+    expect(xml).toContain("/exercises/knee/for/osteoarthritis</loc>");
+    expect(xml).toContain("/exercises/ankle/for/fibromyalgia</loc>");
     expect(xml).not.toMatch(/https:\/\/livingwitharthritis\.org\.uk\/(es|fr|de|pt)(\/|<)/);
     expect(xml).toContain("/donate");
     expect(xml).toContain("/community");
     expect(xml).toContain("/chat");
     expect(xml).toContain("/about");
     expect(xml).toContain("/conditions/fibromyalgia/exercises");
-    expect(xml).toContain("/conditions/polymyalgia-rheumatica/diet");
+    // Consolidated into the parent page 14 Dec 2026: retired subpages
+    // must stay out of the sitemap.
+    expect(xml).not.toContain("/conditions/polymyalgia-rheumatica/diet");
+    expect(xml).not.toContain("/conditions/elbow-arthritis/exercises");
+    expect(xml).not.toContain("/conditions/elbow-arthritis/diet");
+    expect(xml).toContain("/conditions/polymyalgia-rheumatica</loc>");
+    expect(xml).toContain("/conditions/elbow-arthritis</loc>");
     expect(xml).toContain("/conditions/shoulder-arthritis");
     expect(xml).toContain("/conditions/gout/diet");
     expect(xml).toContain("/conditions/knee-arthritis/treatment");

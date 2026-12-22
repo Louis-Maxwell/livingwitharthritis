@@ -75,7 +75,7 @@ function generateFaqSchema() {
         acceptedAnswer: {
           '@type': 'Answer',
           text:
-            'Living With Arthritis is an independent UK registered charity (1218461) founded by David Williams, with clinical review by Louis Maxwell, an HCPC-registered Band 8 Advanced Practice Physiotherapist. We provide free virtual physiotherapy, NICE-aligned exercises, and peer support. We are separate from and independent of Arthritis UK.',
+            'Living With Arthritis is an independent UK registered charity (1218461) founded by David Williams, with clinical review by Louis Maxwell, an HCPC-registered Band 8 Advanced Physiotherapy Practitioner. We provide free virtual physiotherapy, NICE-aligned exercises, and peer support. We are separate from and independent of Arthritis UK.',
         },
       },
       {
@@ -93,7 +93,7 @@ function generateFaqSchema() {
         acceptedAnswer: {
           '@type': 'Answer',
           text:
-            'Living With Arthritis was founded by David Williams. Clinical review is led by Louis Maxwell, Operations Director and an HCPC-registered Band 8 Advanced Practice Physiotherapist (registration PH128483). We combine clinical expertise with peer support.',
+            'Living With Arthritis was founded by David Williams. Clinical review is led by Louis Maxwell, Operations Director and an HCPC-registered Band 8 Advanced Physiotherapy Practitioner (registration PH128483). We combine clinical expertise with peer support.',
         },
       },
     ],
@@ -268,7 +268,7 @@ export default function NotArthritisUk() {
                   <strong>Founder</strong>
                 </td>
                 <td className="border border-gray-300 p-4">
-                  Louis Maxwell (HCPC Band 8 Advanced Practice Physiotherapist, PH128483)
+                  Louis Maxwell (HCPC Band 8 Advanced Physiotherapy Practitioner, PH128483)
                 </td>
                 <td className="border border-gray-300 p-4">Multiple trustees</td>
               </tr>

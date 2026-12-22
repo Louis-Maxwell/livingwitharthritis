@@ -37,11 +37,11 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
-    --primary: 0 100% 42%;              /* #D60000 brand primary red — 5.4:1 on white, passes WCAG AA */
-    --primary-text: 0 100% 36%;         /* #B80000 red for text — 6.8:1 on white, 5.3:1 on primary-tinted chips (bg-primary/10–15) */
+    --primary: 356.03524 97.42489% 45.68627%; /* #E60312: white text 4.79:1; 90% fill on white 4.52:1. */
+    --primary-text: 0 100% 29%; /* Reading and link contrast: #940000. Brand fill alone fails normal-text AA on white. */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 100% 35%;            /* #B30000 brand secondary red — 7.2:1 on white */
+    --secondary: var(--primary); /* Brand fill; use the separate text and destructive tokens for readability. */
     --secondary-foreground: 0 0% 100%;
 
     --accent: 0 90% 96%;                /* light red wash — tint of primary, not a foreign hue */
@@ -50,20 +50,20 @@
     --muted: 0 0% 92%;                  /* neutral light grey band (greyscale, not an off-palette hue) */
     --muted-foreground: 0 0% 20%;       /* de-emphasised UI text (captions/placeholders) kept dark grey, not pure black, to preserve hierarchy against main black body copy */
 
-    --destructive: 0 100% 35%;          /* secondary red — distinct from primary CTA red */
+    --destructive: 0 100% 29%;          /* secondary red — distinct from primary CTA red, WCAG AAA */
     --destructive-foreground: 0 0% 100%;
 
     --border: 0 0% 88%;                 /* neutral grey border */
-    --input: 0 0% 85%;
-    --ring: 0 100% 42%;
+    --input: 0 0% 54%;                 /* input border: 3.47:1 on card, 3.25:1 on background — WCAG 1.4.11 non-text 3:1 */
+    --ring: 0 100% 32%;
 
     /* Legacy aliases — all collapsed into the red/white/black palette */
-    --gold: 0 100% 42%;
+    --gold: var(--primary);
     --gold-foreground: 0 0% 100%;
     --gold-muted: 0 90% 96%;
-    --amber: 0 100% 35%;
+    --amber: 0 100% 29%;
 
-    --navy: 0 100% 35%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
+    --navy: 0 100% 29%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
     --navy-foreground: 0 0% 100%;
 
     --warm: 0 0% 92%;
@@ -79,22 +79,22 @@
     --tint-lavender: 0 90% 95%;
     --tint-coral: 0 90% 95%;
 
-    --emerald: 0 100% 42%;
-    --sky: 0 100% 42%;
-    --violet: 0 100% 42%;
-    --coral: 0 100% 42%;
-    --teal: 0 100% 42%;
-    --magenta: 0 100% 42%;
-    --indigo: 0 100% 42%;
-    --lime: 0 100% 42%;
+    --emerald: var(--primary);
+    --sky: var(--primary);
+    --violet: var(--primary);
+    --coral: var(--primary);
+    --teal: var(--primary);
+    --magenta: var(--primary);
+    --indigo: var(--primary);
+    --lime: var(--primary);
 
     /* Gradients — red on white only */
-    --gradient-mesh: radial-gradient(at 18% 22%, hsl(0 100% 42% / 0.05) 0px, transparent 50%),
-                     radial-gradient(at 82% 78%, hsl(0 100% 42% / 0.04) 0px, transparent 50%);
-    --gradient-aurora: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
-    --gradient-sunset: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
-    --gradient-ocean: linear-gradient(135deg, hsl(0 100% 48%), hsl(0 100% 38%));
-    --gradient-cosmic: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
+    --gradient-mesh: radial-gradient(at 18% 22%, hsl(var(--primary) / 0.05) 0px, transparent 50%),
+                     radial-gradient(at 82% 78%, hsl(var(--primary) / 0.04) 0px, transparent 50%);
+    --gradient-aurora: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-cosmic: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
 
     /* Shadows — soft warm grey, no garish red glow */
     --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.06), 0 1px 2px -1px hsl(0 0% 0% / 0.04);
@@ -102,9 +102,9 @@
     --shadow-large: 0 24px 60px -16px hsl(0 0% 0% / 0.12), 0 8px 24px -8px hsl(0 0% 0% / 0.06);
     --shadow-xl: 0 36px 72px -20px hsl(0 0% 0% / 0.14), 0 16px 40px -12px hsl(0 0% 0% / 0.08);
     --shadow-2xl: 0 56px 100px -30px hsl(0 0% 0% / 0.16), 0 24px 56px -16px hsl(0 0% 0% / 0.1);
-    --shadow-primary: 0 12px 36px -8px hsl(0 100% 42% / 0.28);
-    --shadow-glow: 0 0 56px -16px hsl(0 100% 42% / 0.2);
-    --shadow-gold: 0 12px 36px -8px hsl(0 100% 42% / 0.25);
+    --shadow-primary: 0 12px 36px -8px hsl(var(--primary) / 0.28);
+    --shadow-glow: 0 0 56px -16px hsl(var(--primary) / 0.2);
+    --shadow-gold: 0 12px 36px -8px hsl(var(--primary) / 0.25);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.06), inset 0 1px 0 rgb(255 255 255 / 0.9);
 
     --radius: 0.625rem;
@@ -115,12 +115,12 @@
 
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 42%;
+    --sidebar-primary: var(--primary);
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 90% 96%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 42%;
+    --sidebar-ring: var(--primary);
   }
 
   /* Dark mode aliased to light — site is always white bg / near-black ink / red accent */
@@ -131,30 +131,30 @@
     --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
-    --primary: 0 100% 42%;
-    --primary-text: 0 100% 36%;
+    --primary: 356.03524 97.42489% 45.68627%; /* #E60312: white text 4.79:1; 90% fill on white 4.52:1. */
+    --primary-text: 0 100% 29%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 100% 35%;
+    --secondary: var(--primary);
     --secondary-foreground: 0 0% 100%;
     --accent: 0 90% 96%;
     --accent-foreground: 0 0% 0%;
     --muted: 0 0% 92%;
     --muted-foreground: 0 0% 20%;
-    --destructive: 0 100% 35%;
+    --destructive: 0 100% 29%;
     --destructive-foreground: 0 0% 100%;
     --border: 0 0% 88%;
-    --input: 0 0% 85%;
-    --ring: 0 100% 42%;
-    --navy: 0 100% 35%;
+    --input: 0 0% 54%;                 /* input border: 3.47:1 on card, 3.25:1 on background — WCAG 1.4.11 non-text 3:1 */
+    --ring: 0 100% 32%;
+    --navy: 0 100% 29%;
     --navy-foreground: 0 0% 100%;
     --sidebar-background: 0 0% 97%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 42%;
+    --sidebar-primary: var(--primary);
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 92%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 42%;
+    --sidebar-ring: var(--primary);
   }
 }
 
@@ -276,17 +276,19 @@
     -webkit-text-fill-color: hsl(var(--foreground));
   }
 
-  /* Buttons / surfaces filled with primary/destructive keep white text */
-  [class*="bg-primary"]:not([class*="bg-primary-foreground"]):not([class*="bg-primary/"]),
-  [class*="bg-destructive"]:not([class*="bg-destructive-foreground"]):not([class*="bg-destructive/"]) {
+  /* Match whole class tokens: a hover-only red fill must not whiten idle text. */
+  .bg-primary {
     color: hsl(var(--primary-foreground));
+  }
+  .bg-destructive {
+    color: hsl(var(--destructive-foreground));
   }
 
   /* Placeholder readability */
   /* Full opacity keeps placeholders at ≥4.5:1 contrast (WCAG AA). */
   ::placeholder { color: hsl(var(--muted-foreground)); opacity: 1; }
 
-  a:hover { color: hsl(var(--primary)); }
+  a:hover { color: hsl(var(--primary-text)); }
 
   ::selection {
     background: hsl(var(--primary) / 0.15);
@@ -1124,18 +1126,18 @@
   --card-foreground: 0 0% 100%;
   --popover: 0 0% 5%;
   --popover-foreground: 0 0% 100%;
-  --primary: 350 90% 55%;
-  --primary-text: 350 90% 55%;
-  --primary-foreground: 0 0% 0%;
-  --secondary: 350 90% 55%;
-  --secondary-foreground: 0 0% 0%;
+  --primary: 0 100% 29%;
+  --primary-text: 350 90% 71%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 100% 29%;
+  --secondary-foreground: 0 0% 100%;
   --muted: 0 0% 15%;
   --muted-foreground: 0 0% 75%;
   --accent: 0 0% 15%;
   --accent-foreground: 0 0% 100%;
   --border: 0 0% 40%;
-  --input: 0 0% 20%;
-  --ring: 350 90% 55%;
+  --input: 0 0% 45%;                   /* input border: 4.41:1 on black, 4.09:1 on card — WCAG 1.4.11 non-text 3:1 */
+  --ring: 350 90% 71%;
 }
 
 .high-contrast img {
@@ -1502,7 +1504,7 @@ details[open] > :not(summary) {
 .duotone-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, hsl(0 100% 42% / 0.0), hsl(0 100% 42% / 0.0));
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.0), hsl(var(--primary) / 0.0));
   mix-blend-mode: multiply;
   pointer-events: none;
   transition: background 0.7s ease-out;
@@ -1514,7 +1516,7 @@ details[open] > :not(summary) {
   transform: scale(1.03);
 }
 .duotone.group:hover .duotone-overlay {
-  background: linear-gradient(135deg, hsl(0 100% 42% / 0.15), hsl(0 100% 42% / 0.0));
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.15), hsl(var(--primary) / 0.0));
 }
 
 /* SVG illustration stroke draw-in */
@@ -1688,7 +1690,12 @@ details[open] > :not(summary) {
     background: hsl(var(--primary));
     color: hsl(var(--primary-foreground));
   }
-  .band-red h1, .band-red h2, .band-red h3, .band-red p, .band-red li { color: hsl(var(--primary-foreground)); }
+  .band-red :where(h1, h2, h3, h4, h5, h6, p, li) { color: hsl(var(--primary-foreground)); }
+  :is(.bg-primary, .bg-secondary, .bg-destructive, .bg-gold, .bg-navy)
+    :where(h1, h2, h3, h4, h5, h6) { color: inherit; }
+  .band-red a:not([class*="bg-"]):not(.btn-map):hover {
+    color: hsl(var(--primary-foreground));
+  }
 
   /* Keep keyboard focus visible against the red hero, including .btn-map. */
   .band-red a:focus-visible,
@@ -1697,16 +1704,12 @@ details[open] > :not(summary) {
     outline-offset: 3px;
   }
 
-  /* Restore the requested red/white hero in both the boot and hydrated page.
-     Scope the palette here so other sections and theme colours stay unchanged. */
-  .home-practical-hero.band-red { background: #d60000; color: #fff; }
-  .home-practical-hero.band-red h1,
-  .home-practical-hero.band-red p { color: #fff; }
+  /* Same brand fill and readable ink in the boot and hydrated hero. */
   .home-practical-hero .hero-help-primary { background: #fff; color: #000; }
   .home-practical-hero .hero-help-primary:hover { background: #f2f2f2; color: #000; }
-  .home-practical-hero .hero-help-secondary { background: transparent; color: #fff; border: 2px solid #fff; }
-  .home-practical-hero .hero-help-secondary:hover { background: #b30000; color: #fff; }
-  .home-practical-hero.band-red a:focus-visible { outline-color: #fff; }
+  .home-practical-hero .hero-help-secondary { background: transparent; color: hsl(var(--primary-foreground)); border: 2px solid currentColor; }
+  .home-practical-hero .hero-help-secondary:hover { background: #fff; color: #000; }
+  .home-practical-hero.band-red a:focus-visible { outline-color: hsl(var(--primary-foreground)); }
 
   /* Softer octagon for inline cards / thumbnails */
   .clip-octagon-soft {
@@ -1719,7 +1722,7 @@ details[open] > :not(summary) {
     font-size: 0.8125rem;
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: hsl(var(--primary));
+    color: hsl(var(--primary-text));
     display: inline-block;
     line-height: 1;
   }
@@ -1775,43 +1778,61 @@ details[open] > :not(summary) {
   .article-callout--note .article-callout__label { color: hsl(var(--foreground)); }
 }
 
-/* Encouragement banner: one static, full-width sentence, large and high contrast. */
+/* Encouragement banner: readable by default; slow right-to-left motion is optional. */
 .motivation-marquee {
   position: relative;
   margin: 0 clamp(0.75rem, 2vw, 1.5rem) 1rem;
   border-radius: 0 0 1.5rem 1.5rem;
   background: #8a2c04;
-  color: #fff8f2;
+  color: #FFFFFF;
   border-top: 2px solid #ffab76;
-  padding: 1.5rem 1.25rem;
+  padding: 1.5rem 1.25rem 0.625rem;
   text-align: center;
 }
+.motivation-marquee__viewport { overflow: hidden; }
+.motivation-marquee__track {
+  display: flex;
+  animation: lwaMotivationScroll 18s ease-in-out infinite;
+}
 .motivation-marquee__text {
-  margin: 0 auto;
-  max-width: 60rem;
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+  padding-inline: 0.25rem;
   font-size: 1.375rem;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: 0.005em;
   text-wrap: balance;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  animation: lwaMotivationFade 900ms ease-out both;
 }
+.motivation-marquee__toggle {
+  margin-top: 0.375rem;
+  min-height: 44px;
+  min-width: 72px;
+  padding-inline: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.motivation-marquee__toggle:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.motivation-marquee__track[data-paused="true"] { animation: none; }
 @media (min-width: 768px) {
-  .motivation-marquee { padding: 1.75rem 2rem; }
+  .motivation-marquee { padding: 1.75rem 2rem 0.625rem; }
   .motivation-marquee__text { font-size: 2rem; }
 }
 @media (min-width: 1280px) {
   .motivation-marquee__text { font-size: 2.25rem; }
 }
-@keyframes lwaMotivationFade {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: none; }
+@keyframes lwaMotivationScroll {
+  0%, 82% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .motivation-marquee__text { animation: none; }
+  .motivation-marquee { padding-bottom: 1.5rem; }
+  .motivation-marquee__track { animation: none; }
+  .motivation-marquee__text[aria-hidden="true"],
+  .motivation-marquee__toggle { display: none; }
 }
 
 
@@ -1954,4 +1975,21 @@ details[open] > :not(summary) {
 /* Keep only newly revised clinical source links in the body text palette. */
 .blog-prose a.evidence-27nov-source-link {
   color: inherit;
+}
+
+/* Homepage sections ease in as they scroll into view. Only where the
+   browser can tie the animation to scrolling, so content is never left
+   hidden, and never for visitors who ask for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .home-reveal {
+      animation: home-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    @keyframes home-reveal {
+      from { opacity: 0.25; }
+      to { opacity: 1; }
+    }
+  }
 }

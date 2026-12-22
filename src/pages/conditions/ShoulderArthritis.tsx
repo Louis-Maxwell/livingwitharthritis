@@ -14,6 +14,8 @@ import ConditionSubpageLinks from "@/components/ConditionSubpageLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import ArticleCitations from "@/components/blog/ArticleCitations";
+import { CITATIONS_SHOULDER } from "@/data/clinical/ukCitations";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 
@@ -70,7 +72,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -101,7 +103,6 @@ const ShoulderArthritis = () => (
       <meta name="twitter:description" content="UK guide to shoulder arthritis: exercises, injections and surgery." />
       <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
@@ -114,11 +115,11 @@ const ShoulderArthritis = () => (
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
           <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Move className="w-3 h-3" /> Joint-specific guide
+              <Move aria-hidden="true" className="w-3 h-3" /> Joint-specific guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Shoulder Arthritis
@@ -136,10 +137,10 @@ const ShoulderArthritis = () => (
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Shoulder arthritis at a glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="700" suffix="K" label="UK adults affected" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="60" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3" label="Joint sites (GH, AC, cuff)" icon={<Move className="w-6 h-6" />} color="amber" />
-            <StatCounter value="90" suffix="%" label="Replacement satisfaction at 5 yrs" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+            <StatCounter value="700" suffix="K" label="UK adults affected" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="emerald" />
+            <StatCounter value="60" suffix="+" label="Typical age of onset" icon={<Timer aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="3" label="Joint sites (GH, AC, cuff)" icon={<Move aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="90" suffix="%" label="Replacement satisfaction at 5 yrs" icon={<TrendingUp aria-hidden="true" className="w-6 h-6" />} color="violet" />
           </div>
         </div>
       </section>
@@ -299,7 +300,7 @@ const ShoulderArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>
@@ -307,6 +308,7 @@ const ShoulderArthritis = () => (
         </div>
       </main>
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
+        <ArticleCitations citations={CITATIONS_SHOULDER} />
         <EducationalDisclaimerBox lastReviewed={REVIEW_RECORDS.pages["/conditions/shoulder-arthritis"]} />
         <TopicClusterNav path="/conditions/shoulder-arthritis" />
       </div>

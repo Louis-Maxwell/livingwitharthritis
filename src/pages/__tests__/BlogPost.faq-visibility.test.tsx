@@ -19,7 +19,7 @@ const mockArticle = {
   author: "Dr. Sarah Johnson",
   author_credentials: "MSc Physiotherapy",
   reviewed_by: "Maxwell",
-  reviewer_credentials: "Band 8 Advanced Practice Physiotherapist, HCPC PH128483, CSP Member",
+  reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP Member",
   is_published: true,
   display_order: 1,
 };
@@ -127,7 +127,7 @@ describe("Article evidence and FAQ visibility", () => {
         return { question: heading.textContent, answer: htmlToPlainText(answerHtml) };
       });
     expect(expected).toHaveLength(3);
-    expect(expected.map((faq) => faq.answer.length)).toEqual([845, 1063, 699]);
+    expect(expected.map((faq) => faq.answer.length)).toEqual([845, 1220, 699]);
     renderBlogPost(pipEligibility.slug);
     const region = await screen.findByRole("region", { name: "Frequently asked questions" });
     for (const faq of expected) {
