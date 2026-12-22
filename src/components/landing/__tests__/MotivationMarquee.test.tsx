@@ -9,7 +9,7 @@ describe("encouragement banner", () => {
   it("shows the exact sentence with one accessible copy and an operable pause", () => {
     const { container } = render(<MotivationMarquee />);
     expect(screen.getByRole("region", { name: "A little encouragement" })).toBeInTheDocument();
-    expect(container.querySelector(".motivation-marquee__text")?.textContent).toBe("Nothing is impossible until you make it happen !!");
+    expect(container.querySelector(".motivation-marquee__text")?.textContent).toBe("Free arthritis guides, exercises and support from Living With Arthritis");
     const track = container.querySelector(".motivation-marquee__track");
     expect(track?.querySelectorAll("p:not([aria-hidden])")).toHaveLength(1);
     expect(track?.querySelectorAll('p[aria-hidden="true"]')).toHaveLength(1);
@@ -19,10 +19,10 @@ describe("encouragement banner", () => {
     expect(track).toHaveAttribute("data-paused", "false");
   });
 
-  it("places the ribbon directly after the hero, before the job router", () => {
+  it("places the ribbon directly after the hero, before the trust strip", () => {
     const page = readFileSync("src/pages/Index.tsx", "utf8");
     expect(page).toMatch(/<OAHero \/>\s*<MotivationMarquee \/>/);
-    expect(page.indexOf("<MotivationMarquee />")).toBeLessThan(page.indexOf("<HomeJobRouter />"));
+    expect(page.indexOf("<MotivationMarquee />")).toBeLessThan(page.indexOf("<HomeTrustStrip />"));
   });
 
   it("uses large text, a dark solid background, and respects reduced motion", () => {

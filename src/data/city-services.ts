@@ -28,7 +28,7 @@ export const serviceShortLabel: Record<ServiceSlug, string> = {
   "waiting-list-help": "Waiting-list help",
 };
 
-// First 26 cities (population-ranked) get service pages.
+// First 26 listed cities get service pages.
 // Honours user spec: 26 × 4 = 104 pages.
 export const CITY_SERVICE_SLUGS: string[] = [
   "london", "birmingham", "manchester", "leeds", "glasgow",
@@ -69,7 +69,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
   return {
     headline: `Arthritis Physiotherapy in ${city.name}`,
     intro:
-      `Physiotherapy is the single most effective long-term treatment for arthritis pain — more reliable than any drug for most people with osteoarthritis, and a core part of managing inflammatory arthritis. In ${city.name} (population ${city.population}), you can access physiotherapy through Public Healthcare Services via a GP referral, or directly through a private practitioner. ` +
+      `Physiotherapy is the single most effective long-term treatment for arthritis pain — more reliable than any drug for most people with osteoarthritis, and a core part of managing inflammatory arthritis. In ${city.name}, you can access physiotherapy through Public Healthcare Services via a GP referral, or directly through a private practitioner. ` +
       `Local options range from hospital-based musculoskeletal teams at ${hospital} to community clinics across ${city.region}. Whichever route you take, a tailored exercise programme — usually 6 to 12 weeks — is what drives results, not the number of appointments.`,
     localResources: [
       {
@@ -100,7 +100,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
       `If Public Healthcare Services waits are long, a single private assessment (£50–£90) can give you a home programme to start straight away.`,
       `Check that any private physio is registered with the Health & Care Professions Council (HCPC) and a member of the Chartered Society of Physiotherapy (CSP).`,
     ],
-    localStats: `${city.name} has a population of around ${city.population}. Based on UK prevalence data, roughly 1 in 6 adults locally live with a form of arthritis.`,
+    localStats: `Physiotherapy and exercise support for arthritis in ${city.name} can be arranged through your GP or a local musculoskeletal service; check which route covers your address.`,
     ctaLabel: "Browse joint-by-joint exercise programmes",
     ctaPath: "/exercises",
     keywords: `${city.name.toLowerCase()} physiotherapy, arthritis physio ${city.name.toLowerCase()}, MSK ${city.name.toLowerCase()}, ${city.region.toLowerCase()} physiotherapy`,
@@ -142,7 +142,7 @@ function supportGroups(city: UKCity): CityServiceContent {
       `Bring a question or topic to your first meeting. It makes introductions easier and you'll leave with at least one new idea.`,
       `Look for groups linked to a specific condition (e.g. lupus, ankylosing spondylitis) if your situation feels niche — there's almost always one.`,
     ],
-    localStats: `Around 17% of adults in ${city.region} report a long-term musculoskeletal condition. ${city.name}'s population of ${city.population} means thousands of potential peers near you.`,
+    localStats: `Peer support in ${city.name} and online can sit alongside medical care; ask your GP surgery or rheumatology team what is currently running locally.`,
     ctaLabel: "Talk to our help & support team",
     ctaPath: "/chat",
     keywords: `arthritis support group ${city.name.toLowerCase()}, ${city.name.toLowerCase()} arthritis community, peer support ${city.region.toLowerCase()}`,
@@ -184,7 +184,7 @@ function dietSupport(city: UKCity): CityServiceContent {
       `Use a registered dietitian, not an unregulated "nutritionist" — only dietitians are HCPC-regulated in the UK.`,
       `Track changes over 8–12 weeks, not days — dietary effects on joint pain are real but slow.`,
     ],
-    localStats: `${city.name} has around ${city.population} residents. UK data suggests roughly 25% of adults are obese — and excess weight is the largest modifiable risk factor for knee and hip osteoarthritis.`,
+    localStats: `For people in ${city.name}, weight management can be part of osteoarthritis care; ask your GP what support is available locally.`,
     ctaLabel: "Open our anti-inflammatory diet guide",
     ctaPath: "/guides/diet",
     keywords: `arthritis dietitian ${city.name.toLowerCase()}, anti-inflammatory diet ${city.name.toLowerCase()}, nutrition support ${city.region.toLowerCase()}`,
@@ -226,7 +226,7 @@ function waitingListHelp(city: UKCity): CityServiceContent {
       `Red flags — new severe headache or vision changes (possible giant cell arteritis), hot swollen joint with fever, or sudden weakness — go to A&E or 111, not the waiting list.`,
       `If your wait is over the local target, contact PALS at ${city.localTrust} and ask about clinical-priority review or treatment at another centre.`,
     ],
-    localStats: `${city.name} (population ${city.population}) is served primarily by ${city.localTrust}. Waiting times vary by trust and specialty — check the latest figures on the NHS website (nhs.uk).`,
+    localStats: `Waiting times in ${city.name} vary by service and specialty — check the latest information from your GP surgery or the service you were referred to.`,
     ctaLabel: "Use our self-help plan",
     ctaPath: "/self-help",
     keywords: `${city.name.toLowerCase()} rheumatology waiting list, arthritis waiting list ${city.name.toLowerCase()}, ${city.region.toLowerCase()} MSK wait`,

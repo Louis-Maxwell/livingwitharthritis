@@ -12,7 +12,7 @@ import { motion } from "framer-motion";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const CONTRIBUTOR_BYLINE = "Living With Arthritis editorial team";
-const REVIEW_STATUS_LABEL = "Clinically reviewed";
+const REVIEW_STATUS_LABEL = "Review status shown on each article";
 
 const articles = [
   {
@@ -212,7 +212,7 @@ export default function ExpertArticles() {
           "name": "In-depth Arthritis Articles",
           "url": "https://livingwitharthritis.org.uk/expert-articles",
           "inLanguage": "en-GB",
-          "description": "In-depth, evidence-informed arthritis articles from the Living With Arthritis editorial team, drawing on NICE guidance, NHS information and peer-reviewed research. Clinically reviewed.",
+          "description": "In-depth, evidence-informed arthritis articles from the Living With Arthritis editorial team, drawing on NICE guidance, NHS information and peer-reviewed research. Each article shows its own review status; only articles naming a reviewer and review date have a recorded clinical review.",
           "isPartOf": { "@type": "WebSite", "name": "Living With Arthritis", "url": "https://livingwitharthritis.org.uk" },
           "hasPart": articles ? undefined : undefined
         })}</script>
@@ -226,7 +226,7 @@ export default function ExpertArticles() {
               "@type": "Article",
               "headline": a.title,
               "author": { "@type": "Organization", "name": a.author },
-              "datePublished": a.date,
+              "datePublished": { "March 2026": "2026-03", "February 2026": "2026-02", "January 2026": "2026-01", "December 2025": "2025-12" }[a.date] ?? a.date,
               "description": a.summary,
               "publisher": { "@type": "Organization", "name": "Living With Arthritis" }
             }

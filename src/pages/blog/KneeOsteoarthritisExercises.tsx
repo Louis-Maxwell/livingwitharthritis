@@ -122,7 +122,8 @@ const articleJsonLd = {
   dateModified: '2026-08-22',
   author: {
     '@type': 'Person',
-    name: 'Maxwell',
+    '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person',
+    name: 'Louis Maxwell',
     jobTitle: 'Band 8 Advanced Physiotherapy Practitioner',
     identifier: 'HCPC PH128483',
     affiliation: {

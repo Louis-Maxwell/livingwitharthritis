@@ -22,7 +22,7 @@ describe("host + client SEO redirects", () => {
     ]) {
       const head = headDataFor(path);
       expect(head?.noindex).toBe(true);
-      expect(head?.title).toContain("Page not found");
+      expect(head?.title).toContain("Page Not Found (404)");
     }
   });
 

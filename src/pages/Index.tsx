@@ -3,7 +3,7 @@
  *
  * Obsessive customer focus: people living with arthritis in the UK + carers.
  * Hierarchy: hero (one primary + one secondary action) → trust strip (real
- * facts only) → visitor-job router (8 jobs, real URLs) → joint exercises →
+ * facts only) → joint exercises →
  * tools → what-is / FAQ (AEO) → conditions + blog link → research fund + donate.
  * Donate never louder than help. No invented testimonials/metrics.
  * See docs/CUSTOMER-FIRST.md.
@@ -21,17 +21,14 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 import DeferredMount from "@/components/DeferredMount";
 import ViewportSection from "@/components/ViewportSection";
 
-// Above-the-fold sections stay eager — the hero is the LCP element and the
-// router is the page's main job, so neither waits on a chunk request.
+// The hero is the LCP element, so it stays eager.
 import OAHero from "@/components/landing/OAHero";
 import HomeTrustStrip from "@/components/landing/HomeTrustStrip";
-import HomeJobRouter from "@/components/landing/HomeJobRouter";
-import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
 const HomePeopleBand = lazyWithRetry(() => import("@/components/landing/HomePeopleBand"));
 const InteractiveStartPath = lazyWithRetry(() => import("@/components/landing/InteractiveStartPath"));
 const HomeAnswerSummary = lazyWithRetry(() => import("@/components/landing/HomeAnswerSummary"));
 
-// Everything below the router mounts only when scrolled near, so it never
+// Lower sections mount only when scrolled near, so they never
 // competes with the hero for bandwidth or main-thread time on first load.
 const JointExerciseSection = lazyWithRetry(() => import("@/components/JointExerciseSection"));
 const HomeToolsBand = lazyWithRetry(() => import("@/components/landing/HomeToolsBand"));
@@ -61,20 +58,15 @@ function HomePage() {
 
           {/* 02 — Trust strip: verifiable facts only */}
 
-          {/* 03 — Visitor-job router: the main way into the site */}
-          <HomeJobRouter />
           <HomeTrustStrip />
           <nav aria-label="Blogs" className="container mx-auto max-w-6xl px-5 py-6 md:px-10">
-            <Link to="/blog" className="inline-flex min-h-11 items-center rounded-full border border-primary px-5 font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+            <Link to="/blog" className="inline-flex min-h-11 items-center rounded-full border-2 border-primary px-5 font-semibold text-foreground underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
               Browse all blogs
             </Link>
           </nav>
 
-          {/* Topic links stay rendered without waiting for a scroll event. */}
-          <HomeTopicGuides />
-
           <ViewportSection rootMargin="200px 0px" fallback={<div className="min-h-[30rem]" aria-hidden="true" />}>
-            <HomePeopleBand />
+            <div className="home-reveal"><HomePeopleBand /></div>
           </ViewportSection>
 
           {/* Symptoms navigator: pick a joint and a need, routed to real guides.
@@ -85,8 +77,8 @@ function HomePage() {
 
           {/* 04 — Motion is Lotion: pick a joint for a home exercise plan */}
           <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-            <JointExerciseSection />
-            <HomeToolsBand />
+            <div className="home-reveal"><JointExerciseSection /></div>
+            <div className="home-reveal"><HomeToolsBand /></div>
           </ViewportSection>
 
           {/* 05 — Answer-first summary + FAQ (single FAQPage JSON-LD) */}
@@ -97,13 +89,13 @@ function HomePage() {
           {/* 06 — Conditions (target of "/#conditions" breadcrumbs) */}
           <div id="conditions" className="scroll-mt-28">
             <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-              <ConditionPillBand />
+              <div className="home-reveal"><ConditionPillBand /></div>
             </ViewportSection>
           </div>
 
           {/* 07 — Research fund appeal (live total on GoFundMe, no static meter) + donate */}
           <ViewportSection rootMargin="200px 0px" fallback={<SectionFallback />}>
-            <ImpactProgressBand />
+            <div className="home-reveal"><ImpactProgressBand /></div>
             <FinalDonateBand />
           </ViewportSection>
 

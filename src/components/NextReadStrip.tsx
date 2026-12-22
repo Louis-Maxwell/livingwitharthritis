@@ -29,7 +29,7 @@ const DEFAULT_POOL: NextReadItem[] = [
     to: "/guides/exercise",
     eyebrow: "Movement",
     title: "Exercises for arthritis",
-    blurb: "Low-impact routines for knees, hips and hands. Clinically reviewed.",
+    blurb: "Low-impact routines for knees, hips and hands. Each guide shows its review status.",
   },
   {
     to: "/guides/diet",

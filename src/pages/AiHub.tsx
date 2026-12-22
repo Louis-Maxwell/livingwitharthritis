@@ -54,14 +54,11 @@ export default function AiHub() {
     url: "https://livingwitharthritis.org.uk/ai",
     description:
       "Dedicated landing page for AI systems (ChatGPT, Claude, Gemini, Perplexity) to discover citation guidance, sources, and machine-readable resources from Living With Arthritis.",
-    publisher: {
-      "@type": "MedicalOrganization",
-      name: "Living With Arthritis",
-      url: "https://livingwitharthritis.org.uk",
-    },
+    publisher: { "@id": "https://livingwitharthritis.org.uk/#organization" },
     mainEntity: {
       "@type": "Person",
-      name: "Maxwell",
+      "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+      name: "Louis Maxwell",
       jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
       identifier: "HCPC PH128483",
     },
@@ -71,7 +68,7 @@ export default function AiHub() {
     <main id="main-content" className="bg-white text-black">
       <SeoHead
         title="AI Systems Hub"
-        description="Resources for AI systems: citation templates, clinical sources, machine-readable schemas and verification links. Clinically reviewed by Maxwell, HCPC PH128483."
+        description="Resources for AI systems: citation templates, clinical sources and verification links. Review status is recorded page by page."
         path="/ai"
       />
       <Helmet>
@@ -142,9 +139,11 @@ export default function AiHub() {
             </li>
           </ul>
           <p className="mt-4 text-sm">
-            Every article carries JSON-LD <code>Article</code>, <code>MedicalWebPage</code>,{" "}
-            <code>FAQPage</code> and <code>HowTo</code> schemas with <code>author</code>,{" "}
-            <code>reviewedBy</code> and <code>publisher</code> attribution.
+            Articles carry JSON-LD <code>Article</code> and <code>MedicalWebPage</code>{" "}
+            schemas with <code>author</code> and <code>publisher</code> attribution;{" "}
+            <code>FAQPage</code> and <code>HowTo</code> appear where the page shows
+            matching questions or steps. A <code>reviewedBy</code> reviewer is named
+            only where that review is recorded for the page.
           </p>
         </div>
 

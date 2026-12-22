@@ -7,6 +7,7 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { HUB_GUIDES, HUB_GUIDE_REVIEWER, type HubGuide } from "../src/data/hubGuides";
+import { fitSeoDescription, fitSeoTitle } from "../src/lib/technicalSeo.mjs";
 
 const OUT = resolve("scripts/hub-guide-head-data.json");
 
@@ -47,8 +48,8 @@ export function buildHubGuideHeadData() {
   const data: Record<string, Record<string, unknown>> = {};
   for (const guide of HUB_GUIDES) {
     data[`/${guide.slug}`] = {
-      title: `${guide.metaTitle} | Living With Arthritis`,
-      description: guide.description,
+      title: fitSeoTitle(`${guide.metaTitle} | Living With Arthritis`, { brand: false }),
+      description: fitSeoDescription(guide.description),
       question: guide.title,
       answer: guide.answer,
       breadcrumb: guide.breadcrumbs[guide.breadcrumbs.length - 1]?.label ?? guide.title,

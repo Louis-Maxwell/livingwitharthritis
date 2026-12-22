@@ -1,5 +1,6 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
+import { fitSeoDescription } from "../technicalSeo.mjs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ROUND4_GUIDES, HAND_EXERCISE_STEPS, HIP_EXERCISE_STEPS } from "@/data/round4Guides";
@@ -18,7 +19,7 @@ describe("Round-4 guides from the NIMT zero-visibility prompts (2 Dec 2026)", ()
     for (const page of ROUND4_GUIDES) {
       const h = head[page.path];
       expect(h?.answer, page.path).toBe(page.answer);
-      expect(h?.description).toBe(page.description);
+      expect(h?.description).toBe(fitSeoDescription(page.description));
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       // Louis reviews new guides himself before any badge is shown; until he
       // records a review these pages must stay unbadged in every surface.

@@ -15,7 +15,7 @@
         "name": "Osteoarthritis",
         "code": {
           "@type": "MedicalCode",
-          "code": "M15-M19",
+          "codeValue": "M15-M19",
           "codingSystem": "ICD-10"
         },
         "sameAs": "https://id.nlm.nih.gov/mesh/D010003"
@@ -45,7 +45,7 @@
       "name": "Polymyalgia rheumatica",
       "code": {
         "@type": "MedicalCode",
-        "code": "M35.3",
+        "codeValue": "M35.3",
         "codingSystem": "ICD-10"
       },
       "sameAs": "https://id.nlm.nih.gov/mesh/D011111"

@@ -11,25 +11,56 @@ function request(path, method = 'GET') {
   return new Request(`https://livingwitharthritis.org.uk${path}`, { method });
 }
 
-describe('edge worker routing (report mode)', () => {
-  it('would 404 an unknown path and would not copy that decision onto a real page', async () => {
-    const unknown = await worker.fetch(request('/this-should-404-xyz'));
-    expect(unknown.headers.get('x-lwa-edge')).toBe('would-404');
-    expect(unknown.status).toBe(200);
-    const blog = await worker.fetch(request('/blog/category/unknown'));
-    expect(blog.headers.get('x-lwa-edge')).toBe('would-404');
-    const locale = await worker.fetch(request('/es/this-page-is-not-real'));
-    expect(locale.headers.get('x-lwa-edge')).toBe('would-404');
-    const localeStub = await worker.fetch(request('/es'));
-    expect(localeStub.headers.get('x-lwa-edge')).toBeNull();
-    const home = await worker.fetch(request('/'));
-    expect(home.headers.get('x-lwa-edge')).toBeNull();
+describe('edge worker routing (enforce mode)', () => {
+  it('returns a true 404 with a helpful noindex page for unknown paths', async () => {
+    for (const path of ['/this-should-404-xyz', '/blog/category/unknown', '/es/this-page-is-not-real', '/blog/no-such-post-xyz']) {
+      const res = await worker.fetch(request(path));
+      expect(res.status, path).toBe(404);
+      const body = await res.text();
+      expect(body).toContain('Page Not Found (404) | Living With Arthritis');
+      expect(body).toContain('noindex, nofollow');
+      expect(body).toContain('href="/search"');
+      expect(body).not.toContain('<title>Home</title>');
+    }
   });
 
-  it('would redirect /index.html and a known mixed-case path', async () => {
+  it('passes real pages through untouched', async () => {
+    for (const path of ['/', '/events', '/volunteer', '/advocacy', '/research', '/guides/insurance-coverage', '/conditions/arthritis', '/about']) {
+      const res = await worker.fetch(request(path));
+      expect(res.status, path).toBe(200);
+      expect(res.headers.get('x-lwa-edge'), path).toBeNull();
+    }
+  });
+
+  it('301s /index.html, mixed-case and trailing-slash duplicates to the canonical URL', async () => {
     const index = await worker.fetch(request('/index.html'));
-    expect(index.headers.get('x-lwa-edge')).toBe('would-301 /');
+    expect(index.status).toBe(301);
+    expect(index.headers.get('location')).toBe('/');
     const about = await worker.fetch(request('/About'));
-    expect(about.headers.get('x-lwa-edge') || '').toMatch(/^would-301 /);
+    expect(about.status).toBe(301);
+    expect(about.headers.get('location')).toBe('/about');
+    const slash = await worker.fetch(request('/about/'));
+    expect(slash.status).toBe(301);
+    expect(slash.headers.get('location')).toBe('/about');
+    const both = await worker.fetch(request('/Conditions/Arthritis/?utm_source=test'));
+    expect(both.status).toBe(301);
+    expect(both.headers.get('location')).toBe('/conditions/arthritis?utm_source=test');
+  });
+
+  it('301s pattern redirect sources to their hub instead of 404ing them', async () => {
+    const city = await worker.fetch(request('/arthritis-support/london/osteoarthritis'));
+    expect(city.status).toBe(301);
+    expect(city.headers.get('location')).toBe('/arthritis-support/london');
+    const product = await worker.fetch(request('/product/comp-1'));
+    expect(product.status).toBe(301);
+    expect(product.headers.get('location')).toBe('/supplements');
+    const exercise = await worker.fetch(request('/exercises/elbow/for/osteoarthritis'));
+    // Invalid joint (not in the 6 real joints) with no redirect rule left:
+    // a true 404 now that valid exercise×condition pages serve directly.
+    expect(exercise.status).toBe(404);
+    // Locale roots are explicit 301s to the English homepage in _redirects.
+    const locale = await worker.fetch(request('/es'));
+    expect(locale.status).toBe(301);
+    expect(locale.headers.get('location')).toBe('/');
   });
 });

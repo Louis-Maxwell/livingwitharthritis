@@ -300,7 +300,7 @@ export default function DebugSchema() {
                   </span>
                 </button>
                 {isOpen && (
-                  <pre className="text-xs p-4 bg-muted/40 border-t border-border overflow-x-auto max-h-[400px]">
+                  <pre tabIndex={0} role="region" aria-label="Schema output" className="text-xs p-4 bg-muted/40 border-t border-border overflow-x-auto max-h-[400px]">
                     {block.parseError
                       ? `Parse error: ${block.parseError}\n\nRaw:\n${block.raw}`
                       : JSON.stringify(block.data, null, 2)}

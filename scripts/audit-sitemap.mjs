@@ -75,7 +75,7 @@ const GENERIC_H1 = h1Of(sourceIndex);
 const NOT_FOUND_MARKERS = [
   "404 — Page Not Found",
   "404 - Page Not Found",
-  "Page Not Found",
+  "<title>Page Not Found",
   ">404<",
   "<title>404",
   "Oops! Page not found",

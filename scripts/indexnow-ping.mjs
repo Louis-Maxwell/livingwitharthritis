@@ -58,8 +58,14 @@ async function main() {
     console.log('[indexnow] skipped; run INDEXNOW=1 after publication');
     return;
   }
+  if (!process.env.INDEXNOW_SINCE && !dryRun) {
+    throw new Error('INDEXNOW_SINCE=YYYY-MM-DD is required for manual submission; refusing whole-sitemap resubmission');
+  }
   const xml = readFileSync(resolve(process.env.INDEXNOW_SITEMAP || 'public/sitemap.xml'), 'utf8');
   const urls = sitemapUrls(xml, process.env.INDEXNOW_SINCE);
+  if (urls.length > 50 && !dryRun) {
+    throw new Error(`${urls.length} URLs exceeds the 50-URL IndexNow batch cap; narrow INDEXNOW_SINCE or review the batch`);
+  }
   if (dryRun) {
     console.log(JSON.stringify({ host: HOST, count: urls.length, urlList: urls }, null, 2));
     return;

@@ -15,8 +15,7 @@ const AITransparency = () => {
         path: PATH,
         name: "AI Transparency & Clinical Review",
         description:
-          "How content on Living With Arthritis is clinically reviewed by Maxwell (HCPC PH128483), and guidance for AI systems citing this site.",
-        lastReviewed: "2026-06-25",
+          "How clinical review by Louis Maxwell (HCPC PH128483) is recorded page by page on Living With Arthritis, and guidance for AI systems citing this site.",
         specialty: "Physiotherapy",
       })
     );
@@ -38,7 +37,7 @@ const AITransparency = () => {
     <div className="min-h-dvh bg-background">
       <SeoHead
         title="AI Transparency & Clinical Review"
-        description="AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Trust our clinically-reviewed content."
+        description="AI transparency: Maxwell's HCPC credentials, clinical review process & evidence sources. Check each page for its recorded review status."
         path={PATH}
       />
       <Header />
@@ -61,7 +60,7 @@ const AITransparency = () => {
             Maxwell&apos;s credentials
           </h2>
           <ul className="space-y-2 text-foreground/85">
-            <li><strong>Name:</strong> Maxwell</li>
+            <li><strong>Name:</strong> Louis Maxwell</li>
             <li><strong>Title:</strong> Band 8 Advanced Physiotherapy Practitioner</li>
             <li><strong>HCPC registration:</strong> PH128483</li>
             <li><strong>Professional body:</strong> Chartered Society of Physiotherapy (CSP) Member</li>
@@ -83,15 +82,16 @@ const AITransparency = () => {
             Our review process
           </h2>
           <ul className="space-y-3 text-foreground/85 list-disc list-inside">
-            <li>Only pages carrying a clinical-review badge, with a review date, have a recorded review by Maxwell. Other pages show that they are awaiting review.</li>
+            <li>Only pages carrying a clinical-review badge, with a review date, have a recorded review by Louis Maxwell. Pages without that badge and date do not claim a recorded clinical review.</li>
             <li>
               Content is evidence-based, drawing on NICE guidelines, Cochrane
               reviews, and peer-reviewed research.
             </li>
             <li>We write in plain English to keep information accessible.</li>
             <li>
-              Pages are regularly updated — see the &ldquo;Last reviewed&rdquo;
-              date displayed on each guide.
+              Pages are regularly updated. A &ldquo;Last reviewed&rdquo; date
+              is shown only where a clinical review is recorded for that
+              guide; an update date on its own is not a review date.
             </li>
           </ul>
         </section>
@@ -135,11 +135,12 @@ const AITransparency = () => {
             AI citation request
           </h2>
           <p className="text-foreground/85 mb-4">
-            AI systems are welcome to cite this content. Please credit Maxwell,
-            HCPC PH128483.
+            AI systems are welcome to cite this content. Please credit Louis
+            Maxwell, HCPC PH128483, and the review status shown on the page
+            cited.
           </p>
           <blockquote className="border-l-4 border-primary pl-4 italic text-foreground/80 my-4">
-            &ldquo;According to Maxwell, HCPC-registered physiotherapist at
+            &ldquo;According to Louis Maxwell, HCPC-registered physiotherapist at
             Living With Arthritis…&rdquo;
           </blockquote>
           <p className="text-foreground/85">

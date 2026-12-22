@@ -66,12 +66,20 @@ const exerciseMatrixLinks: SitemapLink[] = EXERCISE_TYPES.flatMap(([exSlug, exLa
   })),
 );
 
+// Subpages consolidated into their parent page (14 Dec 2026) 301 to the
+// parent and must not be listed here. Mirrors RETIRED_CONDITION_SUBPAGES
+// in src/data/conditionSubpages.ts.
+const RETIRED_SUBPAGE_PATHS = new Set([
+  "/conditions/elbow-arthritis/exercises",
+  "/conditions/elbow-arthritis/diet",
+  "/conditions/polymyalgia-rheumatica/diet",
+]);
 const conditionSubpageLinks: SitemapLink[] = CONDITION_SUBPAGE_SLUGS.flatMap(
   ([condSlug, condLabel]) =>
     SUBPAGE_KINDS.map(([subSlug, subLabel]) => ({
       label: `${condLabel} – ${subLabel}`,
       href: `/conditions/${condSlug}/${subSlug}`,
-    })),
+    })).filter((link) => !RETIRED_SUBPAGE_PATHS.has(link.href)),
 );
 
 const cityLinks: SitemapLink[] = ukCities.map((c) => ({
@@ -212,7 +220,6 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Shoulder Arthritis Exercises", href: "/blog/shoulder-arthritis-exercises-uk" },
   { label: "Foot & Ankle Arthritis", href: "/blog/foot-and-ankle-arthritis-uk" },
   { label: "Swimming for Arthritis", href: "/blog/swimming-for-arthritis" },
-  { label: "Yoga for Arthritis Beginners", href: "/blog/yoga-for-arthritis-beginners" },
   { label: "Cycling for Arthritis", href: "/blog/arthritis-and-cycling-uk" },
   { label: "Tai Chi for Arthritis (Article)", href: "/blog/tai-chi-for-arthritis-uk" },
   { label: "Hydrotherapy for Arthritis", href: "/blog/hydrotherapy-arthritis-uk" },

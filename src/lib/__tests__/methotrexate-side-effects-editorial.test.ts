@@ -31,6 +31,6 @@ describe('methotrexate side-effect editorial boundaries', () => {
     expect(post.citations.length).toBe(12);
     expect(post.key_takeaways).toHaveLength(3);
     expect(post.content).toContain('<h2>First check: mild symptoms and urgent warning signs</h2>');
-    expect(post.cover).toBe('lwa-title-methotrexate-side-effects.webp');
+    expect(post.cover).toBe('cover-managing-methotrexate-side-effects-practical-tips.webp');
   });
 });

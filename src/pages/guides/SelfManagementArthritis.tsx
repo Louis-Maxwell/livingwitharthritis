@@ -57,7 +57,7 @@ export default function SelfManagementArthritis() {
       <ul>
         <li><Link to="/living-with-arthritis">Daily living support</Link></li>
         <li><Link to="/guides/arthritis-pain-relief">Arthritis pain relief</Link></li>
-        <li><Link to="/guides/home-exercises-for-arthritis">Home exercises for arthritis</Link></li>
+        <li><Link to="/guides/home-exercises-for-arthritis">Chair exercises at home for arthritis</Link></li>
         <li><Link to="/guides/newly-diagnosed">Newly diagnosed with arthritis</Link></li>
       </ul>
     </AnswerGuideShell>

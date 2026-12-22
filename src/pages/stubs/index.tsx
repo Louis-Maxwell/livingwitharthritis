@@ -2,7 +2,9 @@
  * Route stubs for navigation destinations that don't yet have full
  * editorial pages. Each export is a thin wrapper around `StubPage` so the
  * URL remains useful to visitors while editorial work is in progress.
- * StubPage enforces noindex; do not add a stub URL to any sitemap.
+ * StubPage enforces noindex by default; do not add a stub URL to any
+ * sitemap unless it is promoted with the `indexable` prop (14 Dec 2026:
+ * insurance-coverage, events, volunteer, advocacy, research).
  */
 import StubPage, { type StubPageFAQ } from "@/components/StubPage";
 import HubGuidePage from "@/components/HubGuidePage";
@@ -49,6 +51,7 @@ const INSURANCE_FAQS: StubPageFAQ[] = [
 export const InsuranceStub = () => (
   <StubPage
     slug="guides/insurance-coverage"
+    indexable
     title="Treatment Access & Costs: Arthritis Care Guide for the UK"
     description="What arthritis care costs in the UK, typical healthcare waiting times, when private insurance helps (and when it doesn't), PIP claims and charity grants for equipment."
     answer="Most arthritis care in the UK is provided free at the point of use, including specialist appointments, medication, surgery and physiotherapy. Private insurance has limited value for established arthritis as pre-existing conditions are usually excluded. PIP and equipment grants can help with daily living costs."
@@ -110,7 +113,8 @@ const EVENTS_FAQS: StubPageFAQ[] = [
 export const EventsStub = () => (
   <StubPage
     slug="events"
-    title="Events & Webinars: Living With Arthritis"
+    indexable
+    title="Events & Webinars"
     description="Monthly online webinars, condition Q&As, exercise demos and UK community days — all free, captioned, and led by clinicians and people living with arthritis."
     answer="We run monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise classes and UK community days. Events are free, recorded, captioned, and open to everyone — including carers and family."
     breadcrumbs={[home, communityCrumb, { label: "Events", href: "/events" }]}
@@ -118,38 +122,10 @@ export const EventsStub = () => (
     relatedLinks={[
       { label: "Connect groups", href: "/community/connect-groups" },
       { label: "Patient stories", href: "/stories" },
-      { label: "Podcasts", href: "/podcasts" },
       { label: "Community hub", href: "/community" },
     ]}
   />
 );
-
-const PODCAST_FAQS: StubPageFAQ[] = [
-  { q: "When does the podcast launch?", a: "Our first season is in production now, with episodes scheduled to start releasing soon. Subscribe to our updates to be notified when episode one drops." },
-  { q: "What will the podcast cover?", a: "Episode topics include living with newly-diagnosed arthritis, pain management approaches that work, navigating medication choices, work and family with chronic illness, and conversations with leading UK rheumatologists and researchers." },
-  { q: "Who are the hosts?", a: "Episodes are hosted by Maxwell, a HCPC-registered physiotherapist (PH128483), alongside rotating guest experts and people sharing their own arthritis experiences." },
-  { q: "Where will it be available?", a: "Spotify, Apple Podcasts, Google Podcasts, and as a direct stream from this page. Full transcripts will be published alongside every episode for accessibility." },
-  { q: "Can I suggest a topic?", a: "Yes — we'd love to hear what you want covered. Email suggestions through our contact form and we'll add them to the editorial calendar." },
-  { q: "Will there be a video version?", a: "Yes, video episodes will be published on our YouTube channel with closed captions for those who prefer to watch rather than listen." },
-];
-
-export const PodcastsStub = () => (
-  <StubPage
-    slug="podcasts"
-    title="The Living With Arthritis Podcast"
-    description="A new UK podcast on living well with arthritis — practical advice, expert interviews and real-life stories, hosted by a HCPC-registered physiotherapist."
-    answer="Our podcast launches soon, with episodes on managing newly-diagnosed arthritis, medication choices, pain relief, work, family life, and interviews with leading UK rheumatologists. Subscribe to be notified when episode one releases."
-    breadcrumbs={[home, communityCrumb, { label: "Podcasts", href: "/podcasts" }]}
-    faqs={PODCAST_FAQS}
-    relatedLinks={[
-      { label: "Events & webinars", href: "/events" },
-      { label: "Patient stories", href: "/stories" },
-      { label: "Expert articles", href: "/expert-articles" },
-      { label: "Connect groups", href: "/community/connect-groups" },
-    ]}
-  />
-);
-
 
 // â”€â”€â”€â”€â”€ Get Involved â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
@@ -165,6 +141,7 @@ const VOLUNTEER_FAQS: StubPageFAQ[] = [
 export const VolunteerStub = () => (
   <StubPage
     slug="volunteer"
+    indexable
     title="Volunteer With Living With Arthritis"
     description="Flexible UK volunteer roles for people living with arthritis — facilitate groups, support our helpline, review content. Training provided, expenses paid, no fixed hours."
     answer="We offer flexible UK volunteer roles around lived experience: connect-group facilitators, helpline support, content reviewers, event hosts and social media volunteers. Most roles take 2–4 hours a month, can be done remotely, and don't affect most benefits."
@@ -191,6 +168,7 @@ const ADVOCACY_FAQS: StubPageFAQ[] = [
 export const AdvocacyStub = () => (
   <StubPage
     slug="advocacy"
+    indexable
     title="Patient Advocacy & Awareness for Arthritis"
     description="Shape UK arthritis research and services: share your story, join patient panels, respond to consultations and raise awareness — strictly non-partisan, consent-first."
     answer="Advocacy here means putting lived experience at the centre of arthritis research, NHS service design and public understanding. You can share a story, join a patient panel, answer a consultation or help a local awareness event — always non-partisan, and never without your consent."
@@ -248,6 +226,7 @@ const RESEARCH_FAQS: StubPageFAQ[] = [
 export const ResearchStub = () => (
   <StubPage
     slug="research"
+    indexable
     title="Arthritis Research at Living With Arthritis"
     description="Patient-priority arthritis research — seed grants, patient-and-public-involvement, UK clinical trials and transparent reporting, independent of commercial interests."
     answer="Our research work supports patient-priority studies in UK arthritis care: seed grants, patient-and-public-involvement, clinical-trials listings and dissemination. We're independent of pharmaceutical and device companies, with priorities set through structured patient–clinician–researcher partnerships."

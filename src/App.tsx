@@ -33,8 +33,6 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 import Index from "./pages/Index";
 import GuideLayout from "./components/layouts/GuideLayout";
 const ApprovedArthritisHub = lazyWithRetry(() => import("./pages/ApprovedArthritisHub"));
-const LocalizedHome = lazyWithRetry(() => import("./pages/LocalizedHome"));
-const LocalizedOsteoarthritis = lazyWithRetry(() => import("./pages/LocalizedOsteoarthritis"));
 
 const ChatBotWidget = lazyWithRetry(() => import("./components/ChatBotWidget"));
 const CookieBanner = lazyWithRetry(() => import("./components/landing/CookieBanner"));
@@ -176,6 +174,7 @@ const Contact = lazyWithRetry(() => import("./pages/Contact"));
 const RegionHub = lazyWithRetry(() => import("./pages/regions/RegionHub"));
 const WaitingListHelp = lazyWithRetry(() => import("./pages/WaitingListHelp"));
 const WaitingTimeCalculator = lazyWithRetry(() => import("./pages/tools/WaitingTimeCalculator"));
+const FlarePlanBuilderPage = lazyWithRetry(() => import("./pages/tools/FlarePlanBuilderPage"));
 const Gallery = lazyWithRetry(() => import("./pages/Gallery"));
 const Credits = lazyWithRetry(() => import("./pages/Credits"));
 const TaiChiForBalance = lazyWithRetry(() => import("./pages/exercises/TaiChiForBalance"));
@@ -214,6 +213,7 @@ const PreventativeMSKHealth = lazyWithRetry(() => import("./pages/guides/Prevent
 const BoneDensityOsteoporosis = lazyWithRetry(() => import("./pages/guides/BoneDensityOsteoporosis"));
 const FallPreventionOlderAdults = lazyWithRetry(() => import("./pages/guides/FallPreventionOlderAdults"));
 const Arthritis = lazyWithRetry(() => import("./pages/conditions/Arthritis"));
+const ArthritisTreatment = lazyWithRetry(() => import("./pages/conditions/ArthritisTreatment"));
 const MusculoskeletalHealth = lazyWithRetry(() => import("./pages/guides/MusculoskeletalHealth"));
 const DisabilitySupport = lazyWithRetry(() => import("./pages/guides/DisabilitySupport"));
 const PetsHub = lazyWithRetry(() => import("./pages/PetsHub"));
@@ -305,17 +305,10 @@ function AnimatedRoutes() {
     <PageTransition key={location.pathname}>
       <Routes location={location}>
         <Route path="/" element={<Index />} />
-        {/* Localized landing pages (ES/FR/DE/PT). Foundation set —
-            other localized routes fall through to English until
-            translated equivalents exist. */}
-        <Route path="/es" element={<LocalizedHome />} />
-        <Route path="/fr" element={<LocalizedHome />} />
-        <Route path="/de" element={<LocalizedHome />} />
-        <Route path="/pt" element={<LocalizedHome />} />
-        <Route path="/es/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/fr/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/de/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/pt/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
+        {/* Translated stubs retired 14 Dec 2026: /es, /fr, /de, /pt and
+            their osteoarthritis pages 301 to the English equivalents
+            (SeoRedirectGate + public/_redirects). Dictionary and page
+            components stay dormant in the codebase. */}
         <Route path="/chat" element={<Chat />} />
         <Route path="/blog" element={withRouteBoundary(<BlogIndex />)} />
         <Route path="/library" element={<Library />} />
@@ -373,7 +366,6 @@ function AnimatedRoutes() {
         <Route path="/conditions/polymyalgia-rheumatica" element={<PolymyalgiaRheumatica />} />
         <Route path="/conditions/reactive-arthritis" element={<ReactiveArthritis />} />
         <Route path="/conditions/calcific-periarthritis" element={<CalcificPeriarthritis />} />
-        <Route path="/conditions/calcific-tendinitis" element={<CalcificPeriarthritis />} />
         <Route path="/conditions/axial-spondyloarthritis" element={<AnkylosingSpondylitis />} />
         <Route path="/supplements" element={<SupplementsHub />} />
         <Route path="/supplements/glucosamine" element={<Glucosamine />} />
@@ -393,6 +385,7 @@ function AnimatedRoutes() {
         <Route path="/guides/bone-density-osteoporosis" element={<GuideLayout currentPath="/guides/bone-density-osteoporosis"><BoneDensityOsteoporosis /></GuideLayout>} />
         <Route path="/guides/fall-prevention-older-adults" element={<GuideLayout currentPath="/guides/fall-prevention-older-adults"><FallPreventionOlderAdults /></GuideLayout>} />
         <Route path="/conditions/arthritis" element={<Arthritis />} />
+        <Route path="/conditions/arthritis-treatment" element={<ArthritisTreatment />} />
         <Route path="/arthritis" element={<ApprovedArthritisHub path="/arthritis" />} />
         <Route path="/symptoms" element={<ApprovedArthritisHub path="/symptoms" />} />
         <Route path="/guides/musculoskeletal-health" element={<GuideLayout currentPath="/guides/musculoskeletal-health"><MusculoskeletalHealth /></GuideLayout>} />
@@ -496,6 +489,7 @@ function AnimatedRoutes() {
         <Route path="/regions/:region" element={<RegionHub />} />
         <Route path="/arthritis-waiting-list-help" element={<WaitingListHelp />} />
         <Route path="/tools/waiting-time" element={<WaitingTimeCalculator />} />
+        <Route path="/tools/flare-plan-builder" element={<FlarePlanBuilderPage />} />
         <Route path="/pedometer" element={<Pedometer />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/credits" element={<Credits />} />

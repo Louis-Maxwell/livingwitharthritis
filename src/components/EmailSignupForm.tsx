@@ -59,7 +59,7 @@ const EmailSignupForm = memo(({
     try {
       const result = await subscribeNewsletter({ email: addr, source: sequence, consent: true });
       if (result.ok && result.via === "formsubmit") {
-        trackEvent("newsletter_request_accepted", { sequence, via: "formsubmit" });
+        trackEvent("email_signup", { method: "newsletter", sequence_id: sequence });
         setSuccessCopy(
           "Request accepted by the email service. Newsletter membership is not yet confirmed.",
         );
@@ -160,7 +160,7 @@ const EmailSignupForm = memo(({
             <label htmlFor={inputId} className="block text-sm font-semibold text-foreground mb-2">
               {label}
             </label>
-            <p className="text-xs text-foreground/60 mb-3">
+            <p className="text-xs text-foreground mb-3">
               Practical guides and campaign updates when we have something useful to share. Unsubscribe anytime.
             </p>
           </div>

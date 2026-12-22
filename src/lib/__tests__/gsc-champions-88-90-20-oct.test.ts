@@ -65,7 +65,6 @@ const cases: Array<{
     ],
     links: [
       "/blog/chair-exercises-older-adults-arthritis",
-      "/blog/yoga-for-arthritis-beginners",
       "/exercises/seated-tai-chi-for-arthritis",
       "/blog/sit-to-stand-practice-frail-arthritis-uk",
       "/blog/balance-training-arthritis",

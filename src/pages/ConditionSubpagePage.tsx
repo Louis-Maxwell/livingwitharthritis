@@ -17,6 +17,8 @@ import {
   conditionSubpages,
   subpageSlugs,
   subpageLabel,
+  isRetiredConditionSubpage,
+  liveSubpageSlugsFor,
   type SubpageSlug,
 } from "@/data/conditionSubpages";
 import { conditionBySlug } from "@/data/exerciseConditionRecommendations";
@@ -175,6 +177,11 @@ const ConditionSubpagePage = () => {
   if (!cond || !content) {
     return <Navigate to={cond?.hasConditionPage ? `/conditions/${cond.slug}` : "/conditions/arthritis"} replace />;
   }
+  // Consolidated into the parent page (shared redirect map + static
+  // redirect stub); this is the client-side fallback.
+  if (isRetiredConditionSubpage(cond.slug, subpage)) {
+    return <Navigate to={`/conditions/${cond.slug}`} replace />;
+  }
 
   const sub = content[subpage];
   const path = `/conditions/${cond.slug}/${subpage}`;
@@ -188,7 +195,7 @@ const ConditionSubpagePage = () => {
   const Icon = subpageIcon[subpage];
 
   // Sibling sub-pages for this condition.
-  const siblingSubpages = subpageSlugs.filter((s) => s !== subpage);
+  const siblingSubpages = liveSubpageSlugsFor(cond.slug).filter((s) => s !== subpage);
 
   return (
     <>
@@ -253,7 +260,7 @@ const ConditionSubpagePage = () => {
             </section>
             {(sub as typeof content.symptoms).table && (
               <section className="mb-10">
-                <div className="overflow-x-auto rounded-xl border border-border">
+                <div className="overflow-x-auto rounded-xl border border-border" tabIndex={0} role="region" aria-label="Data table">
                   <table className="w-full text-sm text-left">
                     <caption className="caption-top px-4 py-3 text-left font-semibold text-foreground">
                       {(sub as typeof content.symptoms).table!.caption}
@@ -368,6 +375,20 @@ const ConditionSubpagePage = () => {
                   {para}
                 </p>
               ))}
+              {section.links && section.links.length > 0 && (
+                <ul className="space-y-2 mb-4">
+                  {section.links.map((link) => (
+                    <li key={link.to}>
+                      <Link
+                        to={link.to}
+                        className="inline-flex items-center gap-2 text-primary font-medium hover:underline"
+                      >
+                        {link.label} <ArrowRight aria-hidden="true" className="w-4 h-4" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {section.bullets && section.bullets.length > 0 && (
                 <ul className="space-y-2">
                   {section.bullets.map((item) => (
@@ -383,7 +404,9 @@ const ConditionSubpagePage = () => {
 
         <GeoPageActions path={path} title={sub.headline} />
 
-        {/* People also ask — long-tail question keywords + FAQPage schema */}
+        {/* People also ask — hand-written FAQs only; subpages without a
+            hand-written set render no FAQ block and no FAQPage schema. */}
+        {faqs.length > 0 && (
         <section className="mb-10">
           <h2 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
             <HelpCircle aria-hidden="true" className="w-5 h-5 text-primary" />
@@ -391,6 +414,7 @@ const ConditionSubpagePage = () => {
           </h2>
           <FaqAccordion idPrefix={`${cond.slug}-${subpage}-faq`} items={faqs} />
         </section>
+        )}
 
         {/* Sibling sub-pages — same condition */}
         <section className="mb-10">
@@ -453,7 +477,7 @@ const ConditionSubpagePage = () => {
           </Link>
         </section>
 
-        <SocialShareButtons title={title} slug={`conditions/${cond.slug}/${subpage}`} />
+        <SocialShareButtons title={title} path={path} />
 
         <div className="mt-8 space-y-6">
           {GEO_SCHEMA[path]?.citations?.length ? (

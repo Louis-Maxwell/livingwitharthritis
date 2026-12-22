@@ -46,7 +46,7 @@ const columns = [
       { label: "Blog & Research", href: "/blog" },
       { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
       { label: "Health Services Guide", href: "/guides/health-services" },
-      { label: "Exercise Guide", href: "/guides/exercise" },
+      { label: "Exercising Safely", href: "/guides/exercise" },
       { label: "Search", href: "/search" },
       { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "Azathioprine Guide", href: "/guides/azathioprine-for-arthritis" },
@@ -142,7 +142,7 @@ const Footer = () => {
       </div>
       <div className="container mx-auto px-6 md:px-12 py-16 lg:py-20">
         <div className="mb-14">
-          <SiteLogo variant="full" markClassName="h-10 md:h-12" textClassName="text-3xl md:text-4xl" />
+          <SiteLogo context="footer" />
           <p className="text-sm text-muted-foreground mt-3 max-w-sm leading-relaxed">
             Practical educational advice and support for people living with arthritis and frailty across the UK.
           </p>

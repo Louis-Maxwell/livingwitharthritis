@@ -42,7 +42,12 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.healthwatch.co.uk/advice-and-information/2025-09-29/getting-second-opinion-about-your-care")).toBe(false);
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
-  const newMeta={...post}; delete newMeta.content;
+  // All-589 real-photo programme: verified 2026-12-18 that `cover` is the
+  // sole field differing from main for both hashed guides (title card ->
+  // cover-<slug>.webp). Normalise it back to the baseline title-card name
+  // so the preserved meta hash still locks every other metadata field.
+  expect(post.cover).toBe(`cover-${slug}.webp`);
+  const newMeta={...post,cover:`lwa-title-${slug}.webp`}; delete newMeta.content;
   expect(hash(JSON.stringify(newMeta))).toBe(baselines[slug].meta);
   expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
   }

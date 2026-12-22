@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./MotivationMarquee.css";
 
-const MESSAGE = "Nothing is impossible until you make it happen !!";
+const MESSAGE = "Free arthritis guides, exercises and support from Living With Arthritis";
 
 export default function MotivationMarquee() {
   const [paused, setPaused] = useState(false);

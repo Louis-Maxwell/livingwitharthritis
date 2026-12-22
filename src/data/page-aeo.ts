@@ -60,13 +60,13 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     ],
 question: "What is osteoarthritis?",
     answer:
-      "Osteoarthritis (OA) is the UK's most common arthritis, involving changes in cartilage and other joint tissues, most often in knees, hips, hands and spine. Pain is usually worse with use; morning stiffness typically lasts under 30 minutes. NICE NG226 recommends therapeutic exercise and weight management where relevant as core care.",
+      "Osteoarthritis affects the tissues of a joint and can cause pain, stiffness and difficulty with movement. It commonly affects knees, hips and hands. Treatment is tailored to your needs; exercise and, where relevant, weight management are central parts of care. Medicines, aids or surgery may be considered when appropriate.",
     updatedAt: "2026-11-11",
     takeaways: [
       "There is no cure that reverses osteoarthritis, but exercise, pacing, weight advice where relevant and the right pain relief help many people.",
       "NICE recommends therapeutic exercise, including muscle strengthening and general fitness, as core care.",
       "Osteoarthritis can usually be diagnosed without an X-ray if you are 45 or over, have activity-related joint pain and morning stiffness of 30 minutes or less (NICE NG226).",
-      "A suddenly hot, red, swollen joint with fever needs same-day help from NHS 111 or your GP."
+      "Get urgent help if you develop sudden severe pain in one joint, especially if it is swollen, hot, has changed colour or is difficult to move. Do not wait for a fever. Ask for an urgent GP appointment or get help from NHS 111."
     ],
     faqs: OSTEOARTHRITIS_FAQS,
   }),
@@ -122,7 +122,7 @@ question: "What is gout?",
       { q: "Is gout curable?", a: "Gout itself is a long-term condition, but with allopurinol or febuxostat plus diet and lifestyle changes, most people stop having attacks completely." },
       { q: "What foods should I avoid with gout?", a: "Limit red meat, organ meats, shellfish, oily fish (anchovies, sardines), beer, spirits and sugary drinks. Cherries, water and low-fat dairy can help reduce attacks." },
       { q: "How long does a gout attack last?", a: "An untreated attack peaks at 24 hours and usually settles within 3 to 10 days. NSAIDs or colchicine started early can shorten and ease attacks." },
-      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)." },
+      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis, a condition of the whole joint, or rheumatoid arthritis (autoimmune)." },
     ],
   }),
   "/conditions/fibromyalgia": withDefaults({
@@ -230,11 +230,11 @@ question: "What is knee arthritis?",
       "Foot and ankle arthritis can cause pain, stiffness and difficulty walking or finding comfortable shoes. Osteoarthritis and inflammatory arthritis can affect these joints in different ways. Supportive footwear and suitable exercise may help symptoms; ask your GP, physiotherapist or podiatrist which options fit your condition.",
   
     faqs: [
-      { q: "What are the first signs of foot or ankle arthritis?", a: "Morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling after walking, and shoes that feel tight over a bony bump on the big toe joint." },
-      { q: "What is the best footwear for foot arthritis?", a: "Choose a wide, deep toe box, firm heel counter, cushioned or rocker sole, low heel and adjustable fastenings. Removable insoles leave room for orthotics." },
-      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing, towel scrunches, gentle calf raises and single-leg balance near a counter. Warm the foot first and stop short of sharp pain." },
-      { q: "Can NHS podiatry help?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where available. Podiatrists assess biomechanics and can prescribe custom orthotics." },
-      { q: "When should I see a GP about foot or ankle pain?", a: "If pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red joint with fever." },
+      { q: "What are the first signs of foot or ankle arthritis?", a: "Early signs include morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling around the joint after walking, and shoes that suddenly feel tight over a bony bump on top of the big toe joint." },
+      { q: "What is the best footwear for foot arthritis?", a: "Look for a wide, deep toe box, a firm heel counter, cushioned sole, low heel (under 2.5 cm) and adjustable fastenings. For big toe arthritis, a stiff or rocker sole reduces bending at the painful joint. Removable insoles leave room for orthotics." },
+      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing with the big toe, towel scrunches, gentle calf raises and single-leg balance near a counter maintain mobility and stability. Stop short of sharp pain and warm the foot first. See our ankle arthritis exercises guide for a full routine." },
+      { q: "Can NHS podiatry help with foot arthritis?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where your area allows it. Podiatrists assess biomechanics, advise on footwear and can prescribe custom orthotics that redistribute pressure away from painful joints." },
+      { q: "When should I see a GP about foot or ankle pain?", a: "Book an appointment if pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red, swollen joint with fever — that can be infection or acute crystal arthritis." },
     ],
   }),
   "/conditions/juvenile-arthritis": withDefaults({
@@ -394,6 +394,16 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer: "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.",
     faqs: [{"q": "How long do arthritis flares last?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}, {"q": "Should I stop all exercise in a flare?", "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."}, {"q": "Where is the printable flare plan?", "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."}, {"q": "When is a flare an emergency?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}],
   }),
+  // Quick Answer and FAQs summarise this guide's own NICE NG226 / NHS-cited
+  // sections below. No reviewer is claimed for this summary: the route has
+  // no recorded clinical review in src/data/reviewRecords.json.
+  "/guides/painkillers-and-nsaids": withDefaults({
+    question: "What is the best painkiller for arthritis?",
+    answer:
+      "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
+    reviewer: undefined,
+    updatedAt: "2026-12-20",
+  }),
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
     answer:
@@ -457,9 +467,9 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
       "Living With Arthritis is an independent UK charity (no. 1218461), founded by David Williams. Free resources support adults with arthritis and their carers through practical information, not personal medical advice. Explore arthritis and PIP guides, an evidence diary, flare plans, home exercises, a symptom tracker and community support.",
     faqs: [
-      { q: "What does Living With Arthritis offer for free?", a: "Free arthritis guides, a step-by-step PIP claim guide, a printable PIP evidence diary, a flare action plan, home exercise routines, a printable symptom and flare tracker and a community hub. Everything is free to read, with no sign-up needed." },
+      { q: "What does Living With Arthritis offer for free?", a: "Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status." },
       { q: "Who is Living With Arthritis for?", a: "Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team." },
-      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, a physiotherapist and Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
+      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
       { q: "What is the charity number?", a: "1218461 (England and Wales)." },
       { q: "Where is the charity based?", a: "We are a UK charity (England and Wales, no. 1218461) serving people across the United Kingdom online. Living With Arthritis operates UK-wide online and by phone, and does not publish a street address. Contact info@livingwitharthritis.org.uk or 07760 512 084." },
     ],
@@ -502,7 +512,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     answer:
       "Arthritis can be a disability under the Equality Act 2010 when it has a substantial, long-term effect on day-to-day activities. That can trigger reasonable adjustments. Access to Work may fund equipment, travel or support. Speak to your employer or Acas for practical next steps.",
     faqs: [
-      { q: "What is Access to Work?", a: "A UK government grant that can help pay for workplace support if a disability or health condition affects your job." },
+      { q: "What is Access to Work?", a: "Access to Work is a government scheme that can help fund support or equipment you need to do your job if you have a disability or health condition. You apply on GOV.UK." },
       { q: "Do I have to tell my employer?", a: "You are not forced to disclose, but sharing enough for reasonable adjustments is often needed for legal protection to apply in practice." },
     ],
   }),

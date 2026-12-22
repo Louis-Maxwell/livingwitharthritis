@@ -45,8 +45,8 @@ function ExerciseCircuit500() {
           <Suspense fallback={<div className="h-96 bg-muted" />}>
             <CampaignBand
               title="Fund 500 Personalised Exercise Plans"
-              subtitle="Help us grow free, clinician-reviewed exercise support"
-              description="Living With Arthritis aims to fund free educational exercise plans for people living with arthritis. Donations support content, tools and guidance reviewed by Louis Maxwell, Operations Director — not a promised private physio waiting-list bypass. Goal figures are fundraising targets; we only show a progress meter when totals are verified from donation records."
+              subtitle="Help us grow free exercise support, with review status shown on each guide"
+              description="Living With Arthritis aims to fund free educational exercise plans for people living with arthritis. Donations support content, tools and guidance; clinical review by Louis Maxwell, Operations Director, is recorded page by page where completed — not a promised private physio waiting-list bypass. Goal figures are fundraising targets; we only show a progress meter when totals are verified from donation records."
               goalGbp={50000}
               beneficiaries={500}
               urgency="none"

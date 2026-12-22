@@ -15,6 +15,7 @@ import { CITY_HUBS, SITE } from "./seo-redirect-map.mjs";
 
 // Near-duplicate city templates Google never crawled: noindex,follow and out of the sitemap.
 const ROUTE_NOINDEX = new Set(JSON.parse(readFileSync(resolve("src/data/route-noindex.json"), "utf8")));
+const CITY_PILOT = JSON.parse(readFileSync(resolve("src/data/city-pilot.json"), "utf8"));
 import { normalizeStaticMeta } from "./lib/meta-lengths.mjs";
 import { finalizeTechnicalHead } from './lib/technical-head.mjs';
 import { patchEnglishAlternates } from './lib/english-alternates.mjs';
@@ -26,6 +27,26 @@ const RENDERED_BODIES = existsSync(RENDERED_BODIES_FILE)
 // Keep city templates aligned with the referral-information destination.
 for (const route of Object.keys(RENDERED_BODIES)) {
   RENDERED_BODIES[route] = RENDERED_BODIES[route].replace(/<a href="\/tools\/waiting-time">[\s\S]*?<\/a>/g, '<a href="/tools/waiting-time"><p>Referral information</p><h3>Rheumatology referral information</h3><p>Check your referral and find out who to contact while you wait.</p></a>');
+}
+
+// /uk/:city/:service pages (src/data/city-services.ts) were orphaned in
+// raw HTML at the 20 Dec 2026 full site scan because this writer
+// overwrites city hub documents after inject-canonicals. Parse the
+// service matrix from its TS source (plain node cannot import it) and
+// link each city's service pages from its hub.
+const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
+const CITY_SERVICE_SLUGS = new Set(
+  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
+);
+const UK_SERVICE_LABELS = Object.fromEntries(
+  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+
+function cityServiceLinksHtml(city) {
+  if (!CITY_SERVICE_SLUGS.has(city.slug)) return "";
+  const items = Object.entries(UK_SERVICE_LABELS).map(([service, label]) =>
+    `<li><a href="/uk/${city.slug}/${service}">${escapeHtml(label)} for arthritis in ${escapeHtml(city.name)}</a></li>`).join("");
+  return `<section><h2>Arthritis services and support in ${escapeHtml(city.name)}</h2><ul>${items}</ul></section>`;
 }
 
 const DIST = resolve("dist");
@@ -51,7 +72,43 @@ function assetTagsFromIndex(indexHtml) {
     .join("\n");
 }
 
-export function buildCityHubHtml(city, assetTags = "") {
+// Snapshot bodies predate the pilot: drop unsourced population figures and the
+// uniform review date so static HTML cannot contradict the React page.
+function sanitizeCityBody(html, slug) {
+  let out = html.replace(/<(\/?)h1\b/gi, "<$1h2");
+  out = out.replace(/<p[^>]*>\s*Population:[^<]*<\/p>/gi, "");
+  out = out.replace(/<p[^>]*>\s*Last reviewed[\s\S]*?<\/p>/gi, "");
+  if (CITY_PILOT[slug]) {
+    // Pilot pages get verified content below; drop snapshot local-resource
+    // lists and generic trust links that may name unverified services.
+    out = out.replace(/<section[^>]*>[\s\S]*?Local Resources in[\s\S]*?<\/section>/i, "");
+  }
+  return out;
+}
+
+function pilotSectionHtml(slug) {
+  const pilot = CITY_PILOT[slug];
+  if (!pilot) return "";
+  const paras = pilot.paragraphs.map((t) => `<p>${escapeHtml(t)}</p>`).join("\n        ");
+  const sources = pilot.sources.map((src) =>
+    `<li><a href="${escapeHtml(src.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)}</a></li>`).join("");
+  return `<section><h2>${escapeHtml(pilot.heading)}</h2>${paras}` +
+    `<p><strong>Referral route:</strong> ${escapeHtml(pilot.referralNote)}</p>` +
+    `<p>Local service details checked against these sources on <time datetime="${pilot.checkedAt}">${pilot.checkedAt}</time>.</p>` +
+    `<ul>${sources}</ul></section>`;
+}
+
+/** Root Organization/WebSite scripts from index.html, so the city hub's
+ * publisher/isPartOf @id references resolve for non-JS crawlers instead of
+ * dangling. Same id'd static copies every other route ships. */
+export function rootSchemaScripts(indexHtml) {
+  const source = indexHtml ?? readFileSync(resolve("index.html"), "utf8");
+  return [...source.matchAll(/<script id="root-(?:organization|website)-jsonld"[^>]*>[\s\S]*?<\/script>/g)]
+    .map((m) => `    ${m[0]}`)
+    .join("\n");
+}
+
+export function buildCityHubHtml(city, assetTags = "", rootSchema = rootSchemaScripts()) {
   const { title, description } = normalizeStaticMeta({
     title: `Arthritis Support in ${city.name} | Living With Arthritis`,
     description: city.description ||
@@ -107,6 +164,7 @@ export function buildCityHubHtml(city, assetTags = "") {
     <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
     <meta name="twitter:title" content="${escapeHtml(`Arthritis Support in ${city.name}`)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
+${rootSchema}
     <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
     <script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -118,7 +176,9 @@ ${assetTags}
     <div id="root">
       <main id="main-content" role="main" tabindex="-1" style="max-width:42rem;margin:0 auto;padding:4rem 1.5rem;font-family:Inter,system-ui,sans-serif;">
         <h1>Arthritis Support in ${escapeHtml(city.name)}</h1>
-        ${(RENDERED_BODIES[`/arthritis-support/${city.slug}`] || `<p>${escapeHtml(description)}</p>`).replace(/<(\/?)h1\b/gi, '<$1h2')}
+        ${sanitizeCityBody(RENDERED_BODIES[`/arthritis-support/${city.slug}`] || `<p>${escapeHtml(description)}</p>`, city.slug)}
+        ${pilotSectionHtml(city.slug)}
+        ${cityServiceLinksHtml(city)}
         <p>Living With Arthritis is a <strong>UK national charity</strong> offering free educational guides for people in ${escapeHtml(city.name)}${regionBit} and across the country. We do not run a local clinic list on this page — use the hubs below for evidence-based information, then speak with your GP or rheumatology team about local care.</p>
         <ul>
           <li><a href="/exercises">Exercise hub</a> — joint-friendly movement guides</li>

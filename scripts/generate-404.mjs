@@ -37,7 +37,7 @@ const assetTags = [
   .map((m) => `    ${m[0]}`)
   .join('\n');
 
-const TITLE = 'Page not found | Living With Arthritis';
+const TITLE = 'Page Not Found (404) | Living With Arthritis';
 const DESCRIPTION =
   'The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.';
 

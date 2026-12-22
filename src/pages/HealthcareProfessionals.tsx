@@ -58,7 +58,7 @@ export default function HealthcareProfessionals() {
         <PageHero
           badge="For healthcare professionals"
           title="Shareable patient resources for clinic and waiting rooms"
-          subtitle={`Educational UK guides reviewed by Louis Maxwell (HCPC PH128483). Independent charity ${CHARITY.number} — not a diagnosis service, and not part of any other arthritis organisation.`}
+          subtitle={`Educational UK guides, with clinical review by Louis Maxwell (HCPC PH128483) recorded page by page where completed. Independent charity ${CHARITY.number} — not a diagnosis service, and not part of any other arthritis organisation.`}
         />
 
         <section

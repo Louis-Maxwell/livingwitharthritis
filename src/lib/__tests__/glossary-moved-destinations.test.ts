@@ -11,7 +11,7 @@ describe("existing moved-page glossary destination repairs", () => {
       expect(GLOSSARY_ROUTES).toContain(`/glossary/${slug}`);
       expect(entry.body.split(/\s+/).length).toBeGreaterThanOrEqual(50);
       expect(entry.body.split(/\s+/).length).toBeLessThanOrEqual(100);
-      expect(entry.editorialUpdatedAt).toBe("2026-11-18");
+      expect(entry.editorialUpdatedAt).toBe("2026-12-14");
       expect(entry.reviewNote).toContain("not yet had an independent clinical review");
       expect(entry.sources?.length).toBeGreaterThan(0);
       for (const source of entry.sources || []) expect(new URL(source.url).hostname).toMatch(/(^|\.)(nhs\.uk|nice\.org\.uk)$/);

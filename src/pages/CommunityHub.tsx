@@ -341,7 +341,7 @@ const CommunityHub = () => {
                         <Button
                           size="sm"
                           variant="outline"
-                          className="text-xs h-8 gap-1.5 border-primary/30 text-primary hover:bg-primary hover:text-primary min-h-[44px]"
+                          className="text-xs h-8 gap-1.5 border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground min-h-[44px]"
                           onClick={async () => { const mod = await import("@/lib/generatePdf"); (mod as Record<string, () => void>)[r.fn](); }}
                           aria-label={`Download ${r.title} PDF`}
                         >

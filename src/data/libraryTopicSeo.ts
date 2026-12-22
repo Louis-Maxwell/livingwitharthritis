@@ -169,7 +169,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
     ],
     extraSections: [
       {
-        heading: "Inflammatory versus wear-and-tear patterns",
+        heading: "Inflammatory arthritis versus osteoarthritis",
         body: "Two patterns help a GP decide what to do next. Osteoarthritis pain usually builds over months or years, worsens with use, and stiffness lasts under half an hour. Inflammatory arthritis (RA, PsA, lupus, AS) more often causes prolonged morning stiffness, warmth, swelling of several joints, and fatigue that feels systemic. Either pattern deserves a GP visit if it is limiting work, sleep or walking — but inflammatory features should be mentioned explicitly because NICE expects earlier rheumatology referral.",
       },
       {

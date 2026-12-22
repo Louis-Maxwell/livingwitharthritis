@@ -41,7 +41,7 @@ const GuidesHub = () => {
   return (
     <>
       <Helmet>
-        <title>Arthritis Guides Hub | Living With Arthritis</title>
+        <title>Arthritis Guides: Exercise, Diet and Pain Relief</title>
         <meta
           name="description"
           content="Browse clinician-written UK arthritis guides: PIP and benefits, exercise, diet, pain relief, newly diagnosed steps, and navigating NHS care."
@@ -124,7 +124,7 @@ const GuidesHub = () => {
               Popular guides
             </h2>
             <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
-              Free starting points most UK readers ask for — clinically reviewed, no sign-up.
+              Free starting points most UK readers ask for — each guide shows its review status, no sign-up.
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               <Link

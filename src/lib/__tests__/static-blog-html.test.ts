@@ -291,7 +291,7 @@ describe("static blog HTML for Soft 404s", () => {
 
   it("unknown blog slug ships Page not found + noindex (never homepage OG)", () => {
     const html = rewriteHead(TEMPLATE, "/blog/this-slug-is-not-published-xyz");
-    expect(html).toContain("Page not found | Living With Arthritis");
+    expect(html).toContain("Page Not Found (404) | Living With Arthritis");
     expect(html).toContain('content="noindex, follow"');
     expect(html).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     expect(html).toContain(
@@ -299,16 +299,35 @@ describe("static blog HTML for Soft 404s", () => {
     );
   });
 
-  it("unknown city /uk paths ship Page not found + noindex (never homepage OG)", () => {
+  it("unknown city or service /uk paths ship Page not found + noindex (never homepage OG)", () => {
     for (const route of [
       "/arthritis-support/not-a-real-city-xyz",
-      "/uk/london/waiting-list-help",
+      "/uk/not-a-real-city-xyz/physiotherapy",
+      "/uk/london/not-a-real-service-xyz",
     ]) {
       const html = rewriteHead(TEMPLATE, route);
-      expect(html, route).toContain("Page not found | Living With Arthritis");
+      expect(html, route).toContain("Page Not Found (404) | Living With Arthritis");
       expect(html, route).toContain('content="noindex, follow"');
       expect(html, route).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     }
+  });
+
+  it("valid /exercises/:joint/for/:condition pages ship unique indexable heads (16 Dec 2026)", () => {
+    const a = rewriteHead(TEMPLATE, "/exercises/knee/for/osteoarthritis");
+    expect(a).toContain("Knee Exercises for Osteoarthritis");
+    expect(a).not.toContain("noindex");
+    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/osteoarthritis");
+    expect(b).toContain("Hip Exercises for Osteoarthritis");
+    expect(b).not.toContain(a.match(/<meta name="description" content="[^"]*"/)?.[0] ?? "impossible");
+    const bad = rewriteHead(TEMPLATE, "/exercises/elbow/for/osteoarthritis");
+    expect(bad).toContain("Page Not Found (404) | Living With Arthritis");
+  });
+
+  it("valid /uk/:city/:service pages ship unique indexable heads (16 Dec 2026)", () => {
+    const html = rewriteHead(TEMPLATE, "/uk/london/waiting-list-help");
+    expect(html).toContain("Waiting-List Help for Arthritis in London");
+    expect(html).not.toContain("noindex");
+    expect(html).not.toContain("Page Not Found");
   });
 
   it("known city hubs ship unique indexable heads (never homepage OG)", async () => {
@@ -372,7 +391,8 @@ it.each(["arthritis-and-gardening-uk", "cooking-with-arthritis-uk"])("uses the s
   if (slug === "arthritis-and-gardening-uk") {
     expect(warning?.textContent).toContain("if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection.");
   } else {
-    expect(warning?.textContent).toContain("and call 999 for a severe burn or a fire.");
+    expect(warning?.textContent).toContain("For a very large or deep burn or scald, a burn on the face, genitals or bottom, or a chemical or electrical burn, call 999 or go to A&E immediately. Do not drive yourself. If the burn is not an emergency and you are unsure what to do, contact NHS 111 where available or your local urgent-care service.");
+    expect(fallback?.textContent).not.toContain("Get urgent advice from NHS 111 for a burn larger than your palm, or a deep burn, and call 999 for a severe burn or a fire.");
   }
 });
 

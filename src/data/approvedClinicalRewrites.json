@@ -1,7 +1,7 @@
 {
   "/guides/shoulder-pain-relief": {
     "path": "/guides/shoulder-pain-relief",
-    "title": "Shoulder pain: safe self-care and when to get help",
+    "title": "Shoulder Pain Relief: Safe Self-Care and GP Advice",
     "change": "Replace the guide and FAQ copy. Remove the universal 4/10 exercise rule, fixed medicine frequency, recovery promises and six-week wait for GP review.",
     "sections": [
       {
@@ -268,7 +268,7 @@
   },
   "/blog/best-plantar-fasciitis-shoes-women-uk": {
     "path": "/blog/best-plantar-fasciitis-shoes-women-uk",
-    "title": "Shoes for plantar fasciitis: a practical fit guide",
+    "title": "Plantar Fasciitis Shoes for Women: Fit and Comfort",
     "change": "Replace article body and metadata. Remove CKS-scope discussion and unsupported product-ranking implications; retain women-focused search route without gender-specific efficacy claims.",
     "sections": [
       {
@@ -317,7 +317,7 @@
   },
   "/conditions/osteoarthritis": {
     "path": "/conditions/osteoarthritis",
-    "title": "Osteoarthritis: symptoms, assessment and treatment",
+    "title": "Osteoarthritis Guide: Symptoms, Treatment & Exercises",
     "change": "Replace page clinical copy and FAQ. Remove the old secondary prevalence number; preserve navigation and existing useful tools.",
     "sections": [
       {
@@ -399,7 +399,7 @@
   },
   "/guides/uk-arthritis": {
     "path": "/guides/uk-arthritis",
-    "title": "Arthritis care in the UK: your next steps",
+    "title": "Arthritis in the UK: care and next steps",
     "change": "Replace the generic encyclopaedic guide with a care-navigation guide. Remove secondary CKS prevalence figures and duplicate type-by-type treatment summaries.",
     "sections": [
       {

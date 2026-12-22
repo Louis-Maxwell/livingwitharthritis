@@ -45,7 +45,7 @@ const CONTENT = `
 <ul>
 <li><strong><a href="/guides/knee-exercises-for-osteoarthritis">Free knee exercises for osteoarthritis UK</a></strong> — 8-move NICE-aligned routine</li>
 <li><strong><a href="/guides/hip-exercises-for-osteoarthritis">Hip exercises for osteoarthritis</a></strong> — 8-move physio-aligned routine</li>
-<li><strong><a href="/guides/home-exercises-for-arthritis">Home exercises for arthritis</a></strong> — whole-body routines from NHS and NICE sources</li>
+<li><strong><a href="/guides/home-exercises-for-arthritis">Chair exercises at home for arthritis</a></strong> — whole-body routines from NHS and NICE sources</li>
 <li><strong><a href="/guides/osteoarthritis-exercise-older-adults">Gentle exercise for older adults with osteoarthritis</a></strong> — based on NICE NG226</li>
 <li><strong><a href="/exercises">Exercise hub</a></strong> — interactive library by joint</li>
 <li><strong><a href="/guides/can-exercise-make-osteoarthritis-worse">Can exercise make osteoarthritis worse?</a></strong> — safety evidence</li>
@@ -117,11 +117,11 @@ export default function ExerciseGuide() {
     <>
       <Helmet>
         <title>{enforceTitle(meta.title, { includeSiteName: false, route: "/guides/exercise" })}</title>
-        <meta name="description" content="Free physio-written arthritis exercises at home: knee, hip, hand and chair routines with safe progression tips and clear advice on when to stop." />
+        <meta name="description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
       <meta property="og:title" content={meta.title} />
-      <meta property="og:description" content="Evidence-based exercise guide for arthritis: low-impact aerobic, strength training, flexibility, water-based and chair exercises. Progressive programmes for knee, hip, hand and shoulder joints." />
+      <meta property="og:description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/exercise" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -131,19 +131,19 @@ export default function ExerciseGuide() {
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={meta.title} />
-      <meta name="twitter:description" content="Evidence-based exercise guide for arthritis: low-impact aerobic, strength training, flexibility, water-based and chair exercises. Progressive programmes for knee, hip, hand and shoulder joints." />
+      <meta name="twitter:description" content="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <PageSchema
         url="/guides/exercise"
-        name="Free physiotherapy exercises for arthritis at home UK"
-        description="Free physiotherapy exercises for arthritis at home in the UK — NICE-aligned routines for knee, hip, hand and chair, with a joint index to full guides."
+        name="Exercising safely with arthritis: flares & progression"
+        description="How to exercise safely with arthritis: choose low-impact activity, pace during flares, build up gradually and know when to stop and get advice."
         medical={{ condition: "Arthritis" }}
         speakableSelector=".speakable-intro"
         breadcrumbs={[
           { name: "Home", item: "/" },
           { name: "Guides", item: "/guides" },
-          { name: "Exercise Guide" },
+          { name: "Exercising safely" },
         ]}
         faqs={combinedFaqs}
         lastReviewed="2026-11-10"
@@ -152,7 +152,7 @@ export default function ExerciseGuide() {
       <Header />
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
-          title="Free physiotherapy exercises for arthritis at home UK"
+          title="Exercising safely with arthritis"
           subtitle="General exercise information for arthritis. Choose a manageable starting point and ask about adaptations for your symptoms and ability."
           badge="Pillar Guide"
         />
@@ -196,6 +196,7 @@ export default function ExerciseGuide() {
         <EducationalDisclaimerBox lastReviewed="2026-11-10" />
         <TopicClusterNav path="/guides/exercise" />
       </div>
+      <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/exercise" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>

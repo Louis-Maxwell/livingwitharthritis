@@ -13,7 +13,12 @@ describe("17 editorial enhancements", () => {
         const post = read(`src/content/blog/posts/${entry.slug}.json`);
         expect(post.is_published).toBe(true);
         const attested = ["arthritis-symptoms-what-to-do-next", "morning-stiffness-with-arthritis"].includes(entry.slug);
-        if (attested) {
+        const reviewedDec2026 = post.last_reviewed === "2026-12-12";
+        if (reviewedDec2026) {
+          // Louis Maxwell clinically reviewed the replacement PDF versions on 12 Dec 2026.
+          expect(post.reviewed_by).toBe("Louis Maxwell");
+          expect(post.reviewer_credentials).toContain("PH128483");
+        } else if (attested) {
           expect(post.editorial_review_note).toBeUndefined();
           expect(post.last_reviewed).toBe("2026-11-17");
           expect(post.reviewed_by).toBe("Louis Maxwell");

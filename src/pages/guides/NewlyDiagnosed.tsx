@@ -593,7 +593,7 @@ export default function NewlyDiagnosed() {
             <h2 id="first-weeks-support-heading" className="font-display text-2xl md:text-3xl font-black text-foreground mb-4">
               Support in the first weeks: who to contact
             </h2>
-            <div className="overflow-x-auto">
+            <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
               <table className="w-full text-sm md:text-base border-collapse">
                 <thead>
                   <tr className="border-b border-border text-left">

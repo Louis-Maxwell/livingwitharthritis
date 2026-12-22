@@ -57,17 +57,17 @@ const CONDITION_BY_JOINT: Record<JointId, ResultLink> = {
     sub: "Fingers, thumbs and everyday grip — in plain English.",
   },
   back: {
-    href: "/conditions",
+    href: "/conditions/arthritis",
     label: "Browse condition guides",
     sub: "Back pain has many causes; a GP can help find yours.",
   },
   neck: {
-    href: "/conditions",
+    href: "/conditions/arthritis",
     label: "Browse condition guides",
     sub: "Neck pain has many causes; a GP can help find yours.",
   },
   "all-over": {
-    href: "/conditions",
+    href: "/conditions/arthritis",
     label: "Browse condition guides",
     sub: "Widespread pain needs a proper assessment; start with the guide that fits.",
   },

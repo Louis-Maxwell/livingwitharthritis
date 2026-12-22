@@ -4,6 +4,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SeoHead from '@/components/SeoHead';
 import AnswerBox from '@/components/seo/AnswerBox';
+import EducationalDisclaimerBox from '@/components/seo/EducationalDisclaimerBox';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import guide from '@/data/glucosamineApproved.json';
 
@@ -11,31 +12,31 @@ const path = '/supplements/glucosamine';
 const url = `https://livingwitharthritis.org.uk${path}`;
 const illustrations = [
   {
-    "src": "/images/glucosamine-capsule-knee-joint-illustration.png",
+    "src": "/images/glucosamine-capsule-knee-joint-illustration.webp",
     "alt": "Illustration of a supplement capsule beside a knee joint with the cartilage layer highlighted."
   },
   {
-    "src": "/images/glucosamine-supplement-bottle-illustration.png",
+    "src": "/images/glucosamine-supplement-bottle-illustration.webp",
     "alt": "Illustration of a plain supplement bottle, capsules and a shopping basket."
   },
   {
-    "src": "/images/glucosamine-research-evidence-illustration.png",
+    "src": "/images/glucosamine-research-evidence-illustration.webp",
     "alt": "Illustration of a magnifying glass over research papers with simple charts, representing weighing up mixed evidence."
   },
   {
-    "src": "/images/glucosamine-pharmacist-check-illustration.png",
+    "src": "/images/glucosamine-pharmacist-check-illustration.webp",
     "alt": "Illustration of a pharmacist showing a supplement bottle to a customer holding a medicines list."
   },
   {
-    "src": "/images/glucosamine-seated-exercise-illustration.png",
+    "src": "/images/glucosamine-seated-exercise-illustration.webp",
     "alt": "Illustration of a person doing a gentle seated leg-strengthening exercise at home."
   },
   {
-    "src": "/images/glucosamine-park-walk-illustration.png",
+    "src": "/images/glucosamine-park-walk-illustration.webp",
     "alt": "Illustration of a person walking comfortably on a park path with a walking stick."
   }
 ];
-const article = { '@context': 'https://schema.org', '@type': 'Article', headline: guide.title, description: guide.description, mainEntityOfPage: url, about: { "@type": "MedicalEntity", name: "Glucosamine" }, inLanguage: 'en-GB', citation: guide.sources.map(source => source.url), author: { '@type': 'Organization', name: 'Living With Arthritis' } };
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: guide.title, description: guide.description, mainEntityOfPage: url, about: { "@type": "MedicalEntity", name: "Glucosamine" }, inLanguage: 'en-GB', citation: guide.sources.map(source => source.url), author: { '@type': 'Organization', name: 'Living With Arthritis' }, reviewedBy: { '@type': 'Person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' }, lastReviewed: '2026-12-12' };
 const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: guide.faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 const partHeadings: Record<number, string> = { 2: 'What the claims mean', 7: 'Before you take glucosamine', 10: 'What to do about joint pain' };
 
@@ -45,7 +46,7 @@ function Illustration({ index }: { index: number }) {
 }
 
 function DecisionTable() {
-  return <div className="overflow-x-auto my-6"><table className="w-full border-collapse text-left">
+  return <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Glucosamine evidence table"><table className="w-full border-collapse text-left">
     <caption className="text-lg font-semibold text-left mb-3">{guide.tableTitle}</caption>
     <thead className="bg-muted"><tr>{guide.tableColumns.map(label => <th className="p-3 border" scope="col" key={label}>{label}</th>)}</tr></thead>
     <tbody>{guide.tableRows.map(([situation, action]) => <tr key={situation}><th className="p-3 border align-top" scope="row">{situation}</th><td className="p-3 border align-top">{action}</td></tr>)}</tbody>
@@ -60,6 +61,7 @@ export default function Glucosamine() {
     <main id="main-content" className="container mx-auto max-w-3xl px-6 py-12 text-foreground"><article>
       <h1 className="font-display text-3xl md:text-5xl font-bold mb-6">{guide.title}</h1>
       <p className="text-lg mb-6">{guide.subtitle}</p>
+      <EducationalDisclaimerBox lastReviewed="2026-12-12" reviewer="Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483" />
       <Illustration index={0} />
       <AnswerBox question="Quick Answer"><p>{guide.answer}</p></AnswerBox>
       <p className="mt-6 leading-relaxed">{guide.intro}</p>

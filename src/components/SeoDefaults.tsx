@@ -92,6 +92,10 @@ function pruneStaticMetaDuplicates() {
   const normalised = normaliseRouteSchemaEntries(parsed, route, scripts.map(isAppManaged));
   scripts.forEach((node, index) => {
     if (parsed[index] === undefined) return;
+    // A null entry is a duplicate page/FAQ/breadcrumb/article node dropped
+    // by normaliseRouteSchemaEntries. Remove its script outright: leaving
+    // an empty {} ld+json block ships an invalid structured-data item.
+    if (normalised[index] === null) { node.remove(); return; }
     const json = JSON.stringify(normalised[index] || {});
     if (node.textContent !== json) node.textContent = json;
   });

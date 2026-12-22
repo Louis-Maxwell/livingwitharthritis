@@ -33,6 +33,6 @@ describe('leflunomide editorial safety boundaries', () => {
     expect(post.content).toContain('does not turn that difference into a personal safe allowance');
     expect(post.citations).toHaveLength(9);
     expect(post.key_takeaways).toHaveLength(3);
-    expect(post.cover).toBe('lwa-title-leflunomide-safety.webp');
+    expect(post.cover).toBe('cover-leflunomide-for-arthritis-blood-tests-side-effects.webp');
   });
 });

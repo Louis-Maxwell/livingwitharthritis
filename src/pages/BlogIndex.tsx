@@ -35,6 +35,8 @@ import {
 import { TOPIC_CLUSTERS } from "@/data/topicClusters";
 import BlogCard from "@/components/blog/BlogCard";
 import BlogSoftCTAs from "@/components/blog/BlogSoftCTAs";
+import HomeJobRouter from "@/components/landing/HomeJobRouter";
+import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
 import { getBookmarks } from "@/lib/bookmarkedArticles";
 import { getLastRead, type LastReadArticle } from "@/lib/lastReadArticle";
 
@@ -108,6 +110,13 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
   const [activeAuthor, setActiveAuthor] = useState<string | null>(null);
   const [bookmarkSlugs, setBookmarkSlugs] = useState<string[]>([]);
   const [lastRead, setLastReadState] = useState<LastReadArticle | null>(null);
+
+  useEffect(() => {
+    if (initialCategory || window.location.hash !== "#find-help") return;
+    const section = document.getElementById("find-help");
+    section?.scrollIntoView({ behavior: "instant", block: "start" });
+    section?.querySelector<HTMLElement>("h2")?.focus({ preventScroll: true });
+  }, [initialCategory]);
 
   const { data: blogPosts = [], isLoading } = useBlogArticlesList();
   const { data: editorPicks = [] } = useFeaturedArticles(6);
@@ -283,19 +292,19 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
     <>
       {!initialCategory && !heroTitle && (
       <Helmet>
-        <title>Arthritis blog UK | Exercise, diet, PIP and pain guides</title>
+        <title>Arthritis Blog: Exercise, Diet and Pain Guides</title>
         <meta
           name="description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta
           name="keywords"
           content="arthritis blog UK, joint pain advice, arthritis, anti-inflammatory diet UK, osteoarthritis exercises, arthritis help UK, joint pain diet, rheumatoid arthritis UK, swimming arthritis, yoga arthritis, turmeric arthritis, arthritis flare up"
         />
-        <meta property="og:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           property="og:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:type" content="website" />
@@ -304,13 +313,13 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
         <meta property="og:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:image:alt" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta name="twitter:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           name="twitter:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
@@ -455,7 +464,7 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
             <div
               role="group"
               aria-label="Filter by category"
-              className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 snap-x md:flex-wrap md:overflow-visible md:pb-0 [scrollbar-width:thin]"
+              tabIndex={0} className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 snap-x md:flex-wrap md:overflow-visible md:pb-0 [scrollbar-width:thin]"
             >
               {categories.map((cat) => {
                 const active = activeCategory === cat;
@@ -870,6 +879,12 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
 
           <BlogSoftCTAs variant="banner" />
         </div>
+        {!initialCategory && (
+          <>
+            <HomeJobRouter />
+            <HomeTopicGuides />
+          </>
+        )}
         </main>
         <InternalLinks />
         <Footer />

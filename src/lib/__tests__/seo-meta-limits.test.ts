@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX } from "../technicalSeo.mjs";
+import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, OWNER_APPROVED_EXACT_TITLE } from "../technicalSeo.mjs";
 // @ts-expect-error plain ESM build helper without types
 import { normalizeStaticMeta } from "../../../scripts/lib/meta-lengths.mjs";
 
@@ -18,10 +18,38 @@ describe("search title and description limits", () => {
     expect(fitSeoTitle(long).length).toBeLessThanOrEqual(SEO_TITLE_MAX);
   });
 
+  it("keeps the owner-approved exact diabetes title verbatim, suffix included", () => {
+    const exact = "Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis";
+    expect(OWNER_APPROVED_EXACT_TITLE).toBe(exact);
+    expect(exact.length).toBeGreaterThan(SEO_TITLE_MAX);
+    expect(fitSeoTitle(exact)).toBe(exact);
+    // normalizeStaticMeta calls with brand:false; the suffix must survive.
+    expect(fitSeoTitle(exact, { brand: false })).toBe(exact);
+    expect(normalizeStaticMeta({ title: exact, description: "x" }).title).toBe(exact);
+    const blog = JSON.parse(readFileSync(resolve("scripts/blog-head-data.json"), "utf8")) as Record<string, { title: string }>;
+    expect(blog["/blog/diabetes-arthritis-frailty-feet-uk"].title).toBe(exact);
+  });
+
   it("shortens at a clause break before falling back to an ellipsis", () => {
     expect(shortenTitle("Supporting a Partner With Arthritis: Practical and Emotional Strategies")).toBe("Supporting a Partner With Arthritis");
     expect(shortenTitle("Cycling for Arthritis: Benefits, Tips and Getting Started Again (UK)")).toBe("Cycling for Arthritis: Benefits");
     expect(shortenTitle("Morning stiffness and frailty: a slower start that still starts in the morning")).toBe("Morning stiffness and frailty");
+  });
+
+  it("drops a trailing parenthetical instead of cutting mid-parenthesis", () => {
+    expect(shortenTitle("Arthritis Support Groups for Arthritis in London (Greater London) — Local UK Guide"))
+      .toBe("Arthritis Support Groups for Arthritis in London");
+    expect(shortenTitle("Physiotherapy for Arthritis in Newcastle upon Tyne (North East) — Local UK Guide"))
+      .toBe("Physiotherapy for Arthritis in Newcastle upon Tyne");
+  });
+
+  it("ends descriptions on a complete sentence, never an ellipsis", () => {
+    const out = fitSeoDescription("Keep a painful shoulder moving gently, but avoid movements that aggravate it. A pharmacist can advise on suitable pain relief. Arrange GP review if pain is worsening or has not started improving after two weeks.");
+    expect(out).toBe("Keep a painful shoulder moving gently, but avoid movements that aggravate it. A pharmacist can advise on suitable pain relief.");
+    const single = fitSeoDescription("An optional activity diary for arthritis and frailty: record symptoms and energy, discuss patterns with your care team and use a safe, individual pacing plan.");
+    expect(single.length).toBeLessThanOrEqual(SEO_DESCRIPTION_MAX);
+    expect(single.endsWith("…")).toBe(false);
+    expect(single.endsWith(" and")).toBe(false);
   });
 
   it("caps descriptions at 155 on a word boundary", () => {
@@ -34,7 +62,8 @@ describe("search title and description limits", () => {
     for (const { route, data } of entries) {
       if (!data?.title) continue;
       const out = normalizeStaticMeta(data);
-      if (out.title.length > SEO_TITLE_MAX) over.push(`${route}: title ${out.title.length}`);
+      // Sole exemption: the owner-approved exact diabetes title (74 chars).
+      if (out.title.length > SEO_TITLE_MAX && out.title !== OWNER_APPROVED_EXACT_TITLE) over.push(`${route}: title ${out.title.length}`);
       if ((out.description || "").length > SEO_DESCRIPTION_MAX) over.push(`${route}: description ${out.description.length}`);
       if (/Living With Arthritis.*Living With Arthritis/.test(out.title)) over.push(`${route}: double brand`);
     }

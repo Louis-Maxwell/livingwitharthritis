@@ -126,6 +126,22 @@ export default function GlossaryTerm() {
               <p className="text-lg text-foreground/80 mb-6 font-medium">{entry.short}</p>
               <div className="prose prose-slate max-w-none mb-10">
                 <p className="text-base leading-relaxed">{entry.body}</p>
+                {entry.context && (
+                  <>
+                    <h2 className="text-xl font-bold mt-8 mb-3">Where you may see this term</h2>
+                    <p className="text-base leading-relaxed">{entry.context}</p>
+                  </>
+                )}
+                {!!entry.guideLinks?.length && (
+                  <>
+                    <h2 className="text-xl font-bold mt-8 mb-3">Related guides</h2>
+                    <ul className="list-disc pl-5 space-y-2">
+                      {entry.guideLinks.map((link) => (
+                        <li key={link.path}><Link className="underline underline-offset-4" to={link.path}>{link.label}</Link></li>
+                      ))}
+                    </ul>
+                  </>
+                )}
               </div>
             </>
           ) : (
@@ -149,7 +165,7 @@ export default function GlossaryTerm() {
             <section aria-label="Sources and references" className="mb-10">
               <h2 className="text-xl font-bold mb-4">Sources and references</h2>
               <ul className="list-disc pl-5 space-y-2">
-                {entry.sources.map((source) => <li key={source.url}><a className="underline underline-offset-4" href={source.url}>{source.name}</a></li>)}
+                {entry.sources.map((source) => <li key={source.url}><a className="underline underline-offset-4" href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}
               </ul>
             </section>
           )}

@@ -36,7 +36,7 @@ export default function LatestGrid() {
             </h2>
             <p className="mt-4 text-base md:text-lg text-foreground/90 leading-relaxed max-w-2xl">
               New guides, eyewitness research summaries, and updates from our
-              clinical reviewers.
+              editorial team; each guide shows its review status.
             </p>
           </div>
           <Link

@@ -62,13 +62,6 @@ const CONDITION_SLUGS = [
   ...read("src/data/arthritisConditions.ts").matchAll(/^\s*slug:\s*"([a-z0-9-]+)"/gm),
 ].map((m) => m[1]);
 
-const UK_CITY_SERVICES = [
-  "rheumatology",
-  "waiting-list-help",
-  "physiotherapy",
-  "support-groups",
-];
-
 const EXERCISE_TYPES = new Set(
   parseQuotedList(
     seoSrc.match(/const EXERCISE_TYPES = new Set\(\[([\s\S]*?)\]\)/)?.[1] ?? "",
@@ -156,27 +149,57 @@ export function exactRedirects() {
     add(`/blog/${slug}`, `/blog/${dest}`);
   }
 
+  // Bare legacy slugs (missing /blog/ prefix) → renamed article in one hop.
+  // Without a stub these soft-404 as the homepage shell on Lovable, which
+  // ignores _redirects. First-wins add() above protects any collision with
+  // an exact entry; verified zero collisions with live routes/published
+  // slugs (legacy keys are by definition unpublished).
+  for (const [slug, dest] of Object.entries(BLOG_SLUG_REDIRECTS)) {
+    add(`/${slug}`, `/blog/${dest}`);
+  }
+
   for (const [alias, city] of Object.entries(CITY_HUB_ALIASES)) {
     add(`/arthritis-support/${alias}`, `/arthritis-support/${city}`);
   }
 
-  // Finite city×condition and /uk/:city/:service stubs so Lovable SPA
+  // Finite city×condition stubs so Lovable SPA
   // fallback cannot serve homepage OG on those GSC doorways.
+  // /uk/:city/:service pages are real indexable content (16 Dec 2026).
   for (const city of CITY_SLUGS) {
     for (const condition of CONDITION_SLUGS) {
       add(`/arthritis-support/${city}/${condition}`, `/arthritis-support/${city}`);
     }
-    for (const service of UK_CITY_SERVICES) {
-      add(`/uk/${city}/${service}`, `/arthritis-support/${city}`);
-    }
   }
 
   for (const lang of ["es", "fr", "de", "pt"]) add(`/${lang}/404`, "/");
+  // Retired translated stubs (14 Dec 2026): static redirect documents so
+  // hosts ignoring _redirects still send readers/crawlers to English.
+  for (const lang of ["es", "fr", "de", "pt"]) {
+    add(`/${lang}`, "/");
+    add(`/${lang}/conditions/osteoarthritis`, "/conditions/osteoarthritis");
+  }
 
   for (const type of EXERCISE_TYPES) {
     for (const joint of EXERCISE_JOINTS) {
       add(`/exercises/${type}-for-${joint}`, `/exercises/${type}-for-${joint}-arthritis`);
     }
+  }
+
+  // Finite bare-joint stubs (/exercises/:joint). Destinations mirror
+  // JOINT_EXERCISE_HUB in seoRedirects.ts.
+  const JOINT_EXERCISE_HUB = {
+    neck: "/exercises/neck-arthritis-exercises",
+    ankle: "/exercises/ankle-arthritis-exercises",
+    knee: "/guides/knee-exercises-for-osteoarthritis",
+    hip: "/conditions/hip-arthritis",
+    shoulder: "/conditions/shoulder-arthritis",
+    hand: "/conditions/hand-arthritis",
+    back: "/exercises",
+  };
+  // /exercises/:joint/for/:condition pages are real indexable content
+  // (16 Dec 2026); only the bare joint stubs stay redirected.
+  for (const [joint, hub] of Object.entries(JOINT_EXERCISE_HUB)) {
+    add(`/exercises/${joint}`, hub);
   }
 
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.
@@ -193,7 +216,21 @@ export function exactRedirects() {
 
   for (const { from, to } of wrongPrefixBlogRedirects()) add(from, to);
 
-  return pairs;
+  // Flatten chains (A->B->C becomes A->C) so legacy URLs land on the final
+  // canonical page in one hop; cycle-safe.
+  const byFrom = new Map(pairs.map((r) => [r.from, r.to]));
+  const resolveFinal = (to) => {
+    const seen = new Set();
+    let current = to;
+    while (byFrom.has(current) && !seen.has(current)) {
+      seen.add(current);
+      current = byFrom.get(current);
+    }
+    return current;
+  };
+  return pairs
+    .map((r) => ({ from: r.from, to: resolveFinal(r.to) }))
+    .filter((r) => r.from !== r.to);
 }
 
 export function exactRedirectPathSet() {
@@ -247,7 +284,7 @@ export function buildRedirectHtml(from, to, social = null) {
     <meta name="description" content="${escapeHtml(description)}" />${socialTags}
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="${abs}" />
-    <script>location.replace(${jsDest}+location.search+location.hash);</script>
+    <script>var q=new URLSearchParams(location.search);['s','post_type','output','orderby','add-to-cart','product_cat','p','page_id','attachment_id','replytocom','_r'].forEach(function(k){q.delete(k)});var qs=q.toString();location.replace(${jsDest}+(qs?'?'+qs:'')+location.hash);</script>
   </head>
   <body>
     <main>
@@ -275,8 +312,10 @@ export function hostRedirectRules() {
     { source: "/de/404", destination: "/", permanent: true },
     { source: "/pt/404", destination: "/", permanent: true },
     { source: "/arthritis-support/:city/:condition", destination: "/arthritis-support/:city", permanent: true },
-    { source: "/uk/:city/:service", destination: "/arthritis-support/:city", permanent: true },
-    { source: "/exercises/:joint/for/:condition", destination: "/exercises", permanent: true },
+    { source: "/product/:slug", destination: "/supplements", permanent: true },
+    { source: "/product-category/:path*", destination: "/supplements", permanent: true },
+    { source: "/my-account/:path*", destination: "/community", permanent: true },
+    { source: "/author/:slug", destination: "/authors/maxwell", permanent: true },
   ];
   const seen = new Set(exact.map((r) => r.source));
   return [...exact, ...patterns.filter((r) => !seen.has(r.source))];

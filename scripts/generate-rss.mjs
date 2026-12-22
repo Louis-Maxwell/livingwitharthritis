@@ -17,7 +17,7 @@ writeFileSync("public/rss.xml", `<?xml version="1.0" encoding="UTF-8"?>
     <title>Living With Arthritis guides</title>
     <link>${BASE}/blog</link>
     <atom:link href="${BASE}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Free, clinically reviewed arthritis guides from Living With Arthritis, registered charity 1218461.</description>
+    <description>Free arthritis guides from Living With Arthritis, registered charity 1218461.</description>
     <language>en-gb</language>
 ${last ? `    <lastBuildDate>${last}</lastBuildDate>\n` : ""}${items}
   </channel>

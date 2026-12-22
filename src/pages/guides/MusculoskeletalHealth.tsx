@@ -30,8 +30,8 @@ export default function MusculoskeletalHealth() {
       '@context': 'https://schema.org', '@type': 'MedicalWebPage',
       headline: 'Musculoskeletal Health: Back, Neck and Repetitive Strain',
       description: 'UK guide to musculoskeletal health — acute vs chronic conditions, physiotherapy, workplace ergonomics and home strategies. Reviewed by HCPC physio.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-22', dateModified: '2026-12-02',
       reviewedBy: { ...LOUIS_MAXWELL_REF },
       lastReviewed: '2026-06-22',
@@ -92,7 +92,7 @@ export default function MusculoskeletalHealth() {
           <li><strong>Weakness</strong> in the surrounding muscles, often from disuse during a painful episode</li>
           <li><strong>Clicking, catching or grinding</strong> sensations within a joint</li>
         </ul>
-        <p className="leading-relaxed mb-4">Causes range from a one-off injury or overuse (repetitive strain from typing, lifting or sport), through mechanical wear (osteoarthritis), to inflammatory disease (rheumatoid or psoriatic arthritis), poor load management, deconditioning, or simply the accumulated effect of prolonged static posture at a desk.</p>
+        <p className="leading-relaxed mb-4">Causes range from a one-off injury or overuse (repetitive strain from typing, lifting or sport), through osteoarthritis, a condition of the whole joint, to inflammatory disease (rheumatoid or psoriatic arthritis), poor load management, deconditioning, or simply the accumulated effect of prolonged static posture at a desk.</p>
         <p className="leading-relaxed">Certain symptoms need same-day medical attention rather than self-management: sudden severe swelling, redness and heat over a joint, fever alongside joint pain, numbness or weakness spreading down a limb, or loss of bladder/bowel control alongside back pain. If any of these apply to you, contact 999 or 112 or your GP promptly rather than waiting.</p>
       </section>
 

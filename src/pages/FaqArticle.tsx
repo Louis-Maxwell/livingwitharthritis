@@ -17,7 +17,6 @@ import { fitSeoDescription } from '@/lib/technicalSeo.mjs';
 const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   'what-is-osteoarthritis': [
     { label: 'Osteoarthritis guide', href: '/conditions/osteoarthritis' },
-    { label: 'Osteoarthritis library note', href: '/library/osteoarthritis' },
     { label: 'Swimming exercises for hip osteoarthritis', href: '/blog/swimming-exercises-hip-osteoarthritis' },
     { label: 'Hip exercises for osteoarthritis', href: '/guides/hip-exercises-for-osteoarthritis' },
   ],
