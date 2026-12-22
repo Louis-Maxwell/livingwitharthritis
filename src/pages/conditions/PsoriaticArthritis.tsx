@@ -1,3 +1,6 @@
+import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
+import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
@@ -16,18 +19,21 @@ import ReadNextCards from "@/components/ReadNextCards";
 import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AnswerBox from "@/components/seo/AnswerBox";
+import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
+  "reviewedBy": LOUIS_MAXWELL_REF,
+  "lastReviewed": "2026-10-26",
   "name": "Psoriatic Arthritis – Symptoms, Causes & Treatment | Living With Arthritis",
   "description": "Complete UK guide to psoriatic arthritis (PsA): symptoms including joint pain and skin changes, diagnosis, treatment with DMARDs and biologics, exercises and lifestyle management.",
   "url": `${BASE}/conditions/psoriatic-arthritis`,
   "inLanguage": "en-GB",
   "datePublished": "2025-06-01",
-  "dateModified": "2025-12-15",
+  "dateModified": "2026-12-02",
   "author": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE },
   "publisher": { "@type": "Organization", "name": "Living With Arthritis", "url": BASE, "logo": { "@type": "ImageObject", "url": `${BASE}/og/landing-share.png` } },
   "about": {
@@ -70,7 +76,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -83,8 +89,8 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const PsoriaticArthritis = () => (
   <>
     <Helmet>
-      <title>Psoriatic Arthritis | Symptoms & Treatment (UK)</title>
-      <meta name="description" content="UK guide to psoriatic arthritis: the link between psoriasis and joint inflammation, symptoms, diagnosis, treatment and self-care." />
+      <title>Psoriatic Arthritis: Symptoms & Treatment (UK)</title>
+      <meta name="description" content="Psoriasis plus sore, swollen joints? Learn the early signs of psoriatic arthritis, when to see a GP, and NICE-backed treatment and self-care." />
       <meta name="keywords" content="psoriatic arthritis, psoriatic arthritis symptoms, psoriatic arthritis treatment, PsA, psoriasis arthritis, dactylitis, enthesitis, ankylosing spondylitis, biologic therapy, psoriatic arthritis diet, anti-inflammatory diet, autoimmune arthritis, joint inflammation, chronic pain management, what causes arthritis, arthritis medication" />
       <meta property="og:title" content="Psoriatic Arthritis – Symptoms, Causes & Treatment" />
       <meta property="og:description" content="Complete UK guide to psoriatic arthritis: symptoms, modern treatments, exercises and self-management." />
@@ -101,17 +107,16 @@ const PsoriaticArthritis = () => (
       <meta name="twitter:description" content="Complete UK guide to psoriatic arthritis: symptoms, modern treatments, exercises and self-management." />
       <meta name="twitter:image" content={`${BASE}/images/og-psoriatic-arthritis.webp`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={`${BASE}/conditions/psoriatic-arthritis`} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageBreadcrumb segments={[{ label: "Conditions", href: "/#conditions" }, { label: "Psoriatic Arthritis" }]} />
       <PageHero
         badge={
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase border border-primary/20">
-            <Fingerprint className="w-3.5 h-3.5" /> Joint & Skin Condition
+            <Fingerprint aria-hidden="true" className="w-3.5 h-3.5" /> Joint & Skin Condition
           </span>
         }
         title={<>Psoriatic <span className="text-gradient">Arthritis</span></>}
@@ -120,7 +125,7 @@ const PsoriaticArthritis = () => (
         pattern="diagonal"
       >
         <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 hover:gap-2.5 transition-all">
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+          <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
         </Link>
       </PageHero>
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
@@ -143,10 +148,10 @@ const PsoriaticArthritis = () => (
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Psoriatic Arthritis at a Glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="150K" label="People with PsA in the UK" icon={<Users className="w-6 h-6" />} color="violet" />
-            <StatCounter value="30" suffix="%" label="Of psoriasis patients develop PsA" icon={<Percent className="w-6 h-6" />} color="amber" />
-            <StatCounter value="5" label="Distinct PsA patterns" icon={<Fingerprint className="w-6 h-6" />} color="sky" />
-            <StatCounter value="80" suffix="%" label="Develop skin symptoms first" icon={<Eye className="w-6 h-6" />} color="rose" />
+            <StatCounter value="150K" label="People with PsA in the UK" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="violet" />
+            <StatCounter value="30" suffix="%" label="Of psoriasis patients develop PsA" icon={<Percent aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="5" label="Distinct PsA patterns" icon={<Fingerprint aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="80" suffix="%" label="Develop skin symptoms first" icon={<Eye aria-hidden="true" className="w-6 h-6" />} color="rose" />
           </div>
         </div>
       </section>
@@ -252,6 +257,13 @@ const PsoriaticArthritis = () => (
           <p>Some individuals report food triggers for skin flares (gluten, nightshades, dairy). Keeping a food diary may help identify personal triggers, though evidence for elimination diets is limited.</p>
         </Section>
 
+        <ArticleFaqSection
+          faqs={faqLd.mainEntity.map((f) => ({
+            question: f.name,
+            answer: f.acceptedAnswer.text,
+          }))}
+        />
+
         {/* Live Blog & Stories — Advice & Guidance */}
         <ConditionBlogStrip
           conditionName="Psoriatic Arthritis"
@@ -267,7 +279,7 @@ const PsoriaticArthritis = () => (
             {
               title: "Diet & supplements",
               links: [
-                { label: "Best diet for psoriatic arthritis", to: "/diet" },
+                { label: "Best diet for psoriatic arthritis", to: "/guides/diet" },
                 { label: "Mediterranean diet pillar guide", to: "/guides/diet" },
                 { label: "Foods to avoid with arthritis", to: "/blog/category/diet-lifestyle" },
                 { label: "Turmeric, omega-3 and collagen — what works", to: "/blog/category/diet-lifestyle" },
@@ -286,6 +298,9 @@ const PsoriaticArthritis = () => (
               title: "Flare-ups & support",
               links: [
                 { label: "Managing arthritis flare-ups", to: "/arthritis-flare-ups" },
+                { label: "How arthritis is diagnosed", to: "/guides/arthritis-diagnosis-guide" },
+                { label: "Your first rheumatology appointment", to: "/guides/first-rheumatology-appointment" },
+                { label: "Self-management for arthritis", to: "/guides/self-management-arthritis" },
                 { label: "Help while waiting for rheumatology", to: "/arthritis-waiting-list-help" },
                 { label: "Community & peer support", to: "/community" },
                 { label: "Browse the Advice Hub", to: "/blog-hub" },
@@ -312,7 +327,7 @@ const PsoriaticArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>
@@ -331,7 +346,7 @@ const PsoriaticArthritis = () => (
                 accent: "text-primary",
               },
               {
-                to: "/diet",
+                to: "/guides/diet",
                 eyebrow: "Nutrition",
                 title: "Anti-inflammatory diet for PsA",
                 description: "Foods that may calm both joint and skin inflammation in psoriatic disease.",
@@ -342,9 +357,9 @@ const PsoriaticArthritis = () => (
               },
               {
                 to: "/tools/waiting-time",
-                eyebrow: "Free tool",
-                title: "rheumatology waiting time",
-                description: "PsA needs early specialist input — estimate your local 2026 wait now.",
+                eyebrow: "Referral information",
+                title: "Rheumatology referral information",
+                description: "Check your referral and find out who to contact while you wait.",
                 readTime: "2 min",
                 icon: Timer,
                 tint: "bg-tint-sky",
@@ -362,6 +377,8 @@ const PsoriaticArthritis = () => (
             heading="Related arthritis reading"
           />
         </div>
+      <ClusterGpAndLinks path="/conditions/psoriatic-arthritis" badge />
+      <UrgentHelpAndSources path="/conditions/psoriatic-arthritis" />
       </main>
       <InternalLinks />
       <Footer />

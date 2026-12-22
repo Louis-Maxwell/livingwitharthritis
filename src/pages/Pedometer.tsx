@@ -54,14 +54,14 @@ export default function Pedometer() {
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb segments={[{ label: "Health Tools", href: "/health-tools" }, { label: "Pedometer" }]} />
 
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <Footprints className="w-3.5 h-3.5 mr-1.5" /> Step Tracking
+              <Footprints aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Step Tracking
             </Badge>
           }
           title={<>Daily <span className="text-primary">Step Counter</span></>}

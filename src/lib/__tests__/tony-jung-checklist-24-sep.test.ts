@@ -8,19 +8,19 @@ describe("Tony Jung checklist polish — 24 Sep evening (code-side)", () => {
   it("major visitor-job templates expose PageBreadcrumb (UI + BreadcrumbList)", () => {
     const mustHavePageBreadcrumb = [
       "src/pages/LibraryTopic.tsx",
-      "src/pages/BenefitsPipHub.tsx",
+      "src/pages/pillar/BenefitsPIPGuide.tsx",
       "src/pages/GuidesHub.tsx",
       "src/pages/Contact.tsx",
       "src/pages/FaqArticle.tsx",
       "src/pages/ExerciseHub.tsx",
-      "src/pages/DietHub.tsx",
+      "src/pages/pillar/DietGuide.tsx",
       "src/pages/SymptomChecker.tsx",
       "src/pages/ConditionSubpagePage.tsx",
       "src/components/conditions/ConditionPageTemplate.tsx",
       "src/pages/guides/UnderstandingPain.tsx",
     ];
     for (const file of mustHavePageBreadcrumb) {
-      const src = read(file);
+      const src = read(file) + (file === "src/pages/ExerciseHub.tsx" ? read("src/pages/ApprovedArthritisHub.tsx") : "");
       expect(src, `${file} should import/use PageBreadcrumb`).toMatch(
         /PageBreadcrumb/,
       );
@@ -38,7 +38,8 @@ describe("Tony Jung checklist polish — 24 Sep evening (code-side)", () => {
     const map = read("src/components/contact/GbpMapSection.tsx");
     const cfg = read("src/config/gbpMaps.ts");
     expect(contact).toMatch(/GbpMapSection/);
-    expect(map).toMatch(/Map goes live once Google Business Profile is verified/);
+    expect(map).toMatch(/[Ww]e serve the whole UK, not a single/);
+    expect(map).not.toMatch(/once Google Business Profile is verified/i);
     expect(map).toMatch(/Area served: United Kingdom \(GB\)/);
     // UI must not claim Oswestry; config may mention it only as a forbidden example.
     expect(contact).not.toMatch(/Oswestry/i);

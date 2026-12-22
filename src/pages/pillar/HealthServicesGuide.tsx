@@ -8,6 +8,7 @@ import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import ArticleCitations from "@/components/blog/ArticleCitations";
@@ -43,7 +44,7 @@ const CONTENT = `
 <p>To access an FCP, simply contact your GP practice and ask to book an appointment with the musculoskeletal physiotherapist or first contact practitioner. Not all practices have one, but the number is growing rapidly.</p>
 
 <h2 id="rheumatology-referral">Getting a Rheumatology Referral</h2>
-<p>If your GP or FCP suspects an inflammatory type of arthritis (such as RA, PsA or ankylosing spondylitis), they should refer you to a <strong>rheumatologist</strong> — a hospital-based consultant who specialises in inflammatory joint diseases. NICE guidelines (NG100) state that suspected RA should be referred <strong>urgently</strong>, ideally within <strong>3 working days</strong>, because early treatment with DMARDs within the first 12 weeks of symptom onset significantly improves long-term outcomes.</p>
+<p>If your GP or FCP suspects an inflammatory type of arthritis (such as RA, PsA or ankylosing spondylitis), they should refer you to a <strong>rheumatologist</strong> — a hospital-based consultant who specialises in inflammatory joint diseases. NICE guideline NG100 recommends urgent referral for suspected persistent synovitis. NICE quality standard QS33 sets a target for referral within three working days of presenting in primary care when more than one joint, or the small joints of the hands and feet, are affected. Early diagnosis and treatment improve long-term outcomes.</p>
 <p>What to expect at your first rheumatology appointment:</p>
 <ul>
 <li>A thorough clinical examination of your joints</li>
@@ -149,7 +150,7 @@ export default function HealthServicesGuide() {
   return (
     <>
       <Helmet>
-        <title>UK Arthritis Health Services Guide | Living With Arthritis</title>
+        <title>Arthritis Health Services Guide in the UK</title>
         <meta name="description" content="Guide to UK arthritis services: GP referral, first contact physio, rheumatology clinics, pain management, joint replacement and mental health." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
@@ -183,7 +184,7 @@ export default function HealthServicesGuide() {
         idPrefix="health-services-guide"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Arthritis Services Guide"
           subtitle="How to access free arthritis care through the public health service — from your first GP visit to specialist rheumatology, physiotherapy and joint replacement surgery."
@@ -197,13 +198,13 @@ export default function HealthServicesGuide() {
             times, and what to do while you wait for an appointment.
           </p>
           <TableOfContents html={html} />
-          <article className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }} />
+          <ArticleHtmlWithNextStep html={html} path="/guides/health-services" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               <Link to="/guides/uk-arthritis" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">← Previous Guide</p>
-                <p className="font-bold text-foreground">Complete UK Arthritis Guide</p>
+                <p className="font-bold text-foreground">Complete Arthritis Guide for the UK</p>
               </Link>
               <Link to="/guides/benefits-pip" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
                 <p className="text-xs text-primary font-bold mb-1">Next Guide →</p>
@@ -223,5 +224,4 @@ export default function HealthServicesGuide() {
     </>
   );
 }
-
 

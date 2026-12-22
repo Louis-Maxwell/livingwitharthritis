@@ -1,0 +1,66 @@
+{
+  "/guides/exercise": [
+    {
+      "q": "What is the best exercise for arthritis?",
+      "a": "NICE recommends therapeutic exercise tailored to your needs for osteoarthritis, including local muscle strengthening and general aerobic fitness. Choose activities that fit your symptoms, ability and preferences, with advice when needed."
+    },
+    {
+      "q": "Should I exercise if my joints hurt?",
+      "a": "Exercise choice depends on your symptoms, ability and preferences. Strengthening does not have to happen in a gym, and water-based exercise is one option rather than a better treatment for everyone. Some discomfort can happen when starting therapeutic exercise for osteoarthritis. New severe pain, swelling, skin colour change or difficulty moving a joint needs medical advice, not simply a smaller session next time. A joint infection can occur without fever."
+    },
+    {
+      "q": "How much exercise should someone with arthritis do per week?",
+      "a": "For osteoarthritis, NICE recommends therapeutic exercise tailored to your needs, including local muscle strengthening and general aerobic fitness. General adult activity guidance aims towards 150 minutes of moderate activity a week and strengthening on at least two days, but some activity is better than none. These are population goals, not a starting prescription or a requirement to exercise through a flare. Start with what is manageable and agree adaptations if you have other conditions, falls, surgery or significant symptoms."
+    },
+    {
+      "q": "Is walking good for arthritis?",
+      "a": "Walking is one option for general aerobic activity. Start with an amount that is manageable for you and ask about adaptations if pain, falls or other conditions make it difficult."
+    },
+    {
+      "q": "Is swimming better than the gym for arthritis?",
+      "a": "Exercise choice depends on your symptoms, ability and preferences. Strengthening does not have to happen in a gym, and water-based exercise is one option rather than a better treatment for everyone. Some discomfort can happen when starting therapeutic exercise for osteoarthritis. New severe pain, swelling, skin colour change or difficulty moving a joint needs medical advice, not simply a smaller session next time. A joint infection can occur without fever."
+    },
+    {
+      "q": "Can I do strength training with rheumatoid arthritis?",
+      "a": "Ask your physiotherapist which movements, supports and starting amounts fit your situation. Choose a manageable starting activity, review how you respond, and change the plan gradually when it is appropriate. There is no automatic weekly increase. The exercise examples on this page are not a personalised programme; omit or adapt any that your care team advises against."
+    }
+  ],
+  "/arthritis-flare-ups": [
+    {
+      "q": "How long does an arthritis flare-up last?",
+      "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."
+    },
+    {
+      "q": "Can weather trigger arthritis flare-ups?",
+      "a": "People notice different patterns in symptoms. A diary may help a discussion with your team, but a pattern does not prove a cause."
+    },
+    {
+      "q": "Should I rest or exercise during a flare-up?",
+      "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."
+    },
+    {
+      "q": "What foods make arthritis flare-ups worse?",
+      "a": "A balanced eating pattern can support general health. For rheumatoid arthritis, NICE says there is no strong evidence that dietary changes improve the arthritis, although a Mediterranean-style diet may be encouraged. No single food or supplement can be relied on to stop a flare. People notice different patterns in symptoms; a diary can help a discussion with your team, but a pattern does not prove a cause. Do not cut out major food groups without advice."
+    },
+    {
+      "q": "Is turmeric effective for arthritis flare-ups?",
+      "a": "Supplements are not a substitute for your prescribed arthritis treatment or an agreed flare plan. This guide does not recommend a dose of turmeric, curcumin, piperine or fish oil for treating a flare. Benefits and risks vary by product and condition, and herbal products can interact with medicines. Ask a pharmacist or your clinical team before taking one. NICE NG226 does not recommend these products as a flare treatment, and we should not describe them as equivalent to an NSAID."
+    },
+    {
+      "q": "How long do arthritis flares last?",
+      "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."
+    },
+    {
+      "q": "Should I stop all exercise in a flare?",
+      "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."
+    },
+    {
+      "q": "Where is the printable flare plan?",
+      "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."
+    },
+    {
+      "q": "When is a flare an emergency?",
+      "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."
+    }
+  ]
+}

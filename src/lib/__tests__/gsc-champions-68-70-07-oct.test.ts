@@ -55,7 +55,7 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
       "/exercises",
       "/blog/staying-active-arthritis-winter-uk",
       "/guides/fall-prevention-older-adults",
-      "/benefits-pip",
+      "/guides/benefits-pip",
       "/blog/attendance-allowance-arthritis-frailty-uk",
       "/blog/carers-allowance-help-if-you-care-for-someone",
       "/blog/cold-weather-arthritis-uk-winter",
@@ -67,7 +67,7 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
     slug: "best-sleep-positions-joint-pain",
     title: /Best Sleep Positions for Joint Pain.*\(UK\)/i,
     cites: [
-      "https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/",
+      "https://www.nhs.uk/live-well/sleep-and-tiredness/",
       "https://www.nhs.uk/conditions/insomnia/",
       "https://www.nice.org.uk/guidance/ng226",
     ],
@@ -143,7 +143,7 @@ describe("GSC Champions 68–70 (7 Oct): winter viruses + cold home + sleep posi
 
   it("chatbot KB and llms.txt surface the three gold-pass URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);
       expect(llms).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);

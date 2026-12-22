@@ -21,13 +21,13 @@ const FounderStoryBand = memo(() => {
             id="founder-story-heading"
             className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-6"
           >
-            Founded by a clinician who lived the lonely bit too
+            Shaped by a clinician who lived the lonely bit too
           </h2>
 
           {/* Body copy */}
           <div className="prose prose-sm md:prose-base max-w-none text-foreground/80 space-y-4 mb-8">
             <p>
-              Louis Maxwell is a First Contact Practitioner in UK primary care (HCPC PH128483).
+              Louis Maxwell is a Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483).
               When he was diagnosed with lumbar spine degeneration at just 28, he expected clear
               guidance. Instead, his GP handed him a sheet of home exercises — nothing else.
             </p>
@@ -46,8 +46,8 @@ const FounderStoryBand = memo(() => {
 
             <p>
               We are a young charity (registered 15 June 2026, no.&nbsp;1218461), serving people across the UK
-              and independent of Arthritis UK. We will not invent a large clinical board. Louis
-              reviews our content. Motion is lotion — and we are building this with you.
+              and independent of other arthritis organisations, founded by David Williams. We will not invent a large clinical board. Louis
+              is our only clinical reviewer, and each page shows whether its review is recorded. Motion is lotion — and we are building this with you.
             </p>
 
             <p>

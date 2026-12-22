@@ -1,6 +1,7 @@
 /* TEAM */
-Founder / clinical lead: Louis Maxwell (Maxwell)
-Role: First Contact Practitioner
+Founder: David Williams
+Operations Director / clinical reviewer: Louis Maxwell
+Role: Band 8 Advanced Practice Physiotherapist
 HCPC: PH128483
 Contact: info@livingwitharthritis.org.uk
 Location: United Kingdom
@@ -13,9 +14,9 @@ Charity number (England and Wales): 1218461
 Registered: 15 June 2026
 Scope: UK national charity (England and Wales registration)
 Site: https://livingwitharthritis.org.uk/
-Disambiguation: Independent of Arthritis UK (formerly Versus Arthritis) and of the US Arthritis Foundation.
+Disambiguation: Independent charity, not part of any other arthritis organisation.
 
 /* SITE */
-Standards: NICE-aligned patient information where applicable; YMYL content clinically reviewed
+Standards: NICE-aligned patient information where applicable; YMYL content clinically reviewed only where a reviewer and review date are recorded on the page (only verified reviewer: Louis Maxwell, HCPC PH128483)
 Languages: en-GB
-Last update: 2026-09-04
+Last update: 2026-12-20

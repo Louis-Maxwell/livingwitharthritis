@@ -16,10 +16,10 @@ const TOP_ARTICLES = [
   {
     to: "/guides/exercise",
     title: "Best exercises for arthritis",
-    blurb: "Low-impact routines for knees, hips and hands, clinically reviewed.",
+    blurb: "Low-impact routines for knees, hips and hands; each guide shows its review status.",
   },
   {
-    to: "/diet",
+    to: "/guides/diet",
     title: "Anti-inflammatory diet for arthritis",
     blurb: "Mediterranean eating that helps stiffness and joint pain.",
   },
@@ -38,6 +38,21 @@ const NotFound = () => {
   const location = useLocation();
   const [query, setQuery] = useState("");
 
+  // A not-found URL must not declare itself canonical or advertise hreflang
+  // alternates (SeoDefaults emits both globally). Strip them while this page
+  // is mounted; the next route's Helmet render restores them.
+  useEffect(() => {
+    const strip = () => {
+      document.head
+        .querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]')
+        .forEach((el) => el.remove());
+    };
+    strip();
+    const observer = new MutationObserver(strip);
+    observer.observe(document.head, { childList: true });
+    return () => observer.disconnect();
+  }, [location.pathname]);
+
   useEffect(() => {
     const missingPath = location.pathname + location.search;
     const referrer = typeof document !== "undefined" ? document.referrer : "";
@@ -54,9 +69,9 @@ const NotFound = () => {
   }, [query]);
 
   return (
-    <div className="min-h-screen bg-background flex flex-col">
+    <div className="min-h-dvh bg-background flex flex-col">
       <SeoHead
-        title="Page not found | Living With Arthritis"
+        title="Page Not Found (404) | Living With Arthritis"
         includeSiteName={false}
         description="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead."
         path={location.pathname}
@@ -117,7 +132,7 @@ const NotFound = () => {
                   <p className="font-semibold text-foreground">{a.title}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{a.blurb}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                    Read now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    Read now <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </Link>
               </li>

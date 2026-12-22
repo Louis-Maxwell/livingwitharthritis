@@ -11,22 +11,22 @@ import { CONTACT_EMAILS } from "@/config/contact";
 const fadeUp = { hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } };
 
 const keyFacts = [
-  { icon: Users, stat: "10M+", label: "UK adults live with arthritis" },
-  { icon: Heart, stat: "100%", label: "Free services — no cost to patients" },
-  { icon: Shield, stat: "Public Health", label: "Aligned with national clinical guidelines" },
-  { icon: Award, stat: "HCPC", label: "Registered physiotherapy team" },
+  { icon: Users, stat: "1218461", label: "Registered charity number (England and Wales)" },
+  { icon: Heart, stat: "Free", label: "Guides and printable resources, no cost to readers" },
+  { icon: Shield, stat: "NHS & NICE", label: "Guides cite NHS and NICE sources" },
+  { icon: Award, stat: "HCPC", label: "Clinical reviewer Louis Maxwell (PH128483); review recorded page by page" },
 ];
 
 const spokespeople = [
   {
-    name: "Operations Director",
-    role: "Founder & Operations Director",
-    bio: "Qualified physiotherapist with extensive experience in musculoskeletal health. Founded Living With Arthritis to bridge the gap between health service waiting lists and accessible patient support.",
+    name: "David Williams",
+    role: "Founder",
+    bio: "Founder of Living With Arthritis, registered charity 1218461.",
   },
   {
-    name: "Clinical Lead",
-    role: "Senior Physiotherapist",
-    bio: "HCPC-registered physiotherapist specialising in osteoarthritis, rheumatoid arthritis and joint rehabilitation. Available for expert commentary on exercise-based management of arthritis.",
+    name: "Louis Maxwell",
+    role: "Operations Director · Band 8 Advanced Physiotherapy Practitioner",
+    bio: "HCPC-registered physiotherapist (PH128483) specialising in osteoarthritis, rheumatoid arthritis and joint rehabilitation. Available for expert commentary on exercise-based management of arthritis.",
   },
 ];
 
@@ -52,13 +52,13 @@ export default function Press() {
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         {/* Hero */}
         <section className="relative bg-gradient-to-br from-primary/10 via-background to-accent/10 py-20 md:py-28">
           <div className="container mx-auto px-4 max-w-5xl text-center">
             <motion.div initial="hidden" animate="visible" variants={fadeUp}>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
-                <Newspaper className="w-4 h-4" /> Press & Media
+                <Newspaper aria-hidden="true" className="w-4 h-4" /> Press & Media
               </span>
               <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-4">Press & Media Kit</h1>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -91,13 +91,13 @@ export default function Press() {
           <div className="container mx-auto px-4 max-w-3xl">
             <h2 className="text-2xl font-bold text-foreground mb-4">About the Charity</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Living With Arthritis is a registered health charity dedicated to making expert physiotherapy, evidence-based diet plans and self-management tools freely accessible to the 10 million+ people living with arthritis across the United Kingdom.
+              Living With Arthritis is a registered charity in England and Wales (no. 1218461), founded by David Williams. We publish free, educational arthritis information: exercise routines, diet guides, benefits help and self-management tools for people living with arthritis and the people who care for them.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Our services are delivered by HCPC-registered physiotherapists and aligned with current national clinical and NICE clinical guidelines. We believe no one should face arthritis alone, and no one should have to wait months on a public health list for basic support.
+              Louis Maxwell, Operations Director and HCPC-registered physiotherapist (PH128483), is our only clinical reviewer; a guide counts as clinically reviewed only where his name and a review date are recorded on that page. Our guides cite NHS and NICE guidance. They are educational, not a diagnosis, and do not replace advice from your GP, physiotherapist or rheumatology team.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              From printable exercise routines and anti-inflammatory meal plans to an free symptom chat and peer support community, we provide a comprehensive digital platform — entirely free of charge — to help people manage joint pain, improve mobility and live well.
+              From printable exercise routines and flare-up plans to a PIP evidence diary, everything we publish is free to read and share. We are an independent charity, not part of any other arthritis organisation.
             </p>
           </div>
         </section>
@@ -111,7 +111,7 @@ export default function Press() {
                 <Card key={s.name} className="border-none shadow-md bg-card">
                   <CardContent className="pt-6">
                     <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4">
-                      <Users className="w-7 h-7 text-primary" />
+                      <Users aria-hidden="true" className="w-7 h-7 text-primary" />
                     </div>
                     <h3 className="font-semibold text-lg text-foreground">{s.role}</h3>
                     <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{s.bio}</p>
@@ -173,12 +173,12 @@ export default function Press() {
         {/* Media Contact */}
         <section className="py-16 bg-primary/5">
           <div className="container mx-auto px-4 max-w-lg text-center">
-            <Mail className="w-10 h-10 text-primary mx-auto mb-4" />
+            <Mail aria-hidden="true" className="w-10 h-10 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-2">Media Contact</h2>
             <p className="text-muted-foreground mb-4">For press enquiries, interview requests and media partnerships:</p>
             <a href={`mailto:${CONTACT_EMAILS.info}`}>
               <Button size="lg" className="gap-2">
-                <Mail className="w-4 h-4" /> {CONTACT_EMAILS.info}
+                <Mail aria-hidden="true" className="w-4 h-4" /> {CONTACT_EMAILS.info}
               </Button>
             </a>
           </div>

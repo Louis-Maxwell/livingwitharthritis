@@ -7,6 +7,7 @@ import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { ukCities } from "@/data/ukCities";
 import { MapPin, Hospital, ArrowRight, Stethoscope, Calculator, Users } from "lucide-react";
 import NotFound from "@/pages/NotFound";
+import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
@@ -135,7 +136,7 @@ const RegionHub = () => {
     <>
       <Helmet>
         <title>{`${r.name} Arthritis Support | Living With Arthritis`}</title>
-        <meta name="description" content={`${r.intro.slice(0, 155)}`} />
+        <meta name="description" content={`${fitSeoDescription(r.intro)}`} />
         <meta name="keywords" content={r.keywords} />
         <meta property="og:title" content={`Arthritis Support in ${r.name}`} />
         <meta property="og:description" content={r.intro} />
@@ -160,7 +161,7 @@ const RegionHub = () => {
 
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-10 max-w-5xl">
         <div className="flex items-center gap-2 text-primary mb-3">
-          <MapPin className="w-5 h-5" />
+          <MapPin aria-hidden="true" className="w-5 h-5" />
           <span className="text-sm font-medium uppercase tracking-wide">United Kingdom</span>
         </div>
         <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-5">
@@ -170,7 +171,7 @@ const RegionHub = () => {
 
         <section className="bg-card border border-border rounded-2xl p-6 mb-10">
           <div className="flex items-center gap-3 mb-4">
-            <Hospital className="w-5 h-5 text-primary" />
+            <Hospital aria-hidden="true" className="w-5 h-5 text-primary" />
             <h2 className="text-xl font-semibold">Major Rheumatology Centres</h2>
           </div>
           <ul className="grid sm:grid-cols-2 gap-3">
@@ -185,7 +186,7 @@ const RegionHub = () => {
 
         <section className="mb-10">
           <h2 className="text-2xl font-semibold mb-5 flex items-center gap-2">
-            <Users className="w-5 h-5 text-primary" /> Cities & Towns in {r.name}
+            <Users aria-hidden="true" className="w-5 h-5 text-primary" /> Cities & Towns in {r.name}
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {cities.map((c) => (
@@ -196,7 +197,7 @@ const RegionHub = () => {
               >
                 <p className="font-semibold text-foreground group-hover:text-primary">{c.name}</p>
                 <p className="text-xs text-muted-foreground mt-1">{c.localTrust}</p>
-                <ArrowRight className="w-4 h-4 text-primary mt-3 opacity-0 group-hover:opacity-100 transition" />
+                <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary mt-3 opacity-0 group-hover:opacity-100 transition" />
               </Link>
             ))}
           </div>
@@ -204,17 +205,17 @@ const RegionHub = () => {
 
         <section className="bg-primary/5 border border-primary/20 rounded-2xl p-6 mb-10">
           <div className="flex items-start gap-4">
-            <Calculator className="w-6 h-6 text-primary shrink-0 mt-1" />
+            <Calculator aria-hidden="true" className="w-6 h-6 text-primary shrink-0 mt-1" />
             <div>
               <h2 className="text-xl font-semibold mb-2">Worried about health service waiting times in {r.name}?</h2>
               <p className="text-muted-foreground mb-4">
-                Use our free Arthritis Waiting Time Calculator to estimate your referral wait and discover what to do while you wait.
+                Read our referral information for steps to check your referral and find out who to contact while you wait.
               </p>
               <Link
                 to="/tools/waiting-time"
                 className="inline-flex items-center gap-1.5 text-primary font-medium hover:underline"
               >
-                Open the calculator <ArrowRight className="w-4 h-4" />
+                Read referral information <ArrowRight aria-hidden="true" className="w-4 h-4" />
               </Link>
             </div>
           </div>
@@ -222,7 +223,7 @@ const RegionHub = () => {
 
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-            <Stethoscope className="w-5 h-5 text-primary" /> Common Conditions
+            <Stethoscope aria-hidden="true" className="w-5 h-5 text-primary" /> Common Conditions
           </h2>
           <div className="grid sm:grid-cols-3 gap-3">
             {[

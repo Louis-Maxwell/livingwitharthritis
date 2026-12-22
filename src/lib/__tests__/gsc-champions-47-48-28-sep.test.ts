@@ -1,6 +1,7 @@
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { inlineReviewRecords } from "@/test/inlineReviewRecords";
 import { describe, expect, it } from "vitest";
 import { TOPIC_CLUSTERS, getClusterForPath } from "@/data/topicClusters";
 
@@ -13,7 +14,7 @@ const OA_LINKS = [
   "/blog/best-supplement-for-knee-joint",
   "/blog/walking-with-arthritis-start-build-up-keep-going",
   "/blog/best-walking-shoes-arthritis-uk",
-  "/benefits-pip",
+  "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
   "/blog/joint-protection-easier-everyday-tasks",
 ];
@@ -24,7 +25,7 @@ const PAIN_LINKS = [
   "/blog/best-walking-shoes-arthritis-uk",
   "/conditions/osteoarthritis",
   "/exercises",
-  "/benefits-pip",
+  "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
   "/blog/omega-3-foods-for-joints",
 ];
@@ -45,20 +46,20 @@ const PIP_LINKS = [
 ];
 
 describe("GSC Champions 47–48 (28 Sep): early M3 pillar deepen (pain / OA / exercise / PIP)", () => {
-  const oa = readFileSync(
+  const oa = inlineReviewRecords(readFileSync(
     resolve(process.cwd(), "src/pages/conditions/Osteoarthritis.tsx"),
     "utf8",
-  );
+  ));
   const pain = readFileSync(
     resolve(process.cwd(), "src/pages/guides/ArthritisPainRelief.tsx"),
     "utf8",
   );
-  const exercise = readFileSync(
+  const exercise = inlineReviewRecords(readFileSync(
     resolve(process.cwd(), "src/pages/ExerciseHub.tsx"),
     "utf8",
-  );
+  ));
   const pip = readFileSync(
-    resolve(process.cwd(), "src/pages/BenefitsPipHub.tsx"),
+    resolve(process.cwd(), "src/pages/pillar/BenefitsPIPGuide.tsx"),
     "utf8",
   );
   const kb = readFileSync(
@@ -67,47 +68,34 @@ describe("GSC Champions 47–48 (28 Sep): early M3 pillar deepen (pain / OA / ex
   );
 
   it("OA pillar has review 2026-09-28 and customer-job cross-links", () => {
-    expect(oa).toContain(`EducationalDisclaimerBox lastReviewed="${REVIEW}"`);
+    expect(oa).toContain('ApprovedClinicalArticle path="/conditions/osteoarthritis"');
     for (const href of OA_LINKS) {
       expect(oa.includes(`"${href}"`) || oa.includes(`'${href}'`) || oa.includes(`to="${href}"`), `OA missing ${href}`).toBe(true);
     }
-    expect(oa).toMatch(/NICE|nhs\.uk/i);
+    expect(readFileSync("src/data/approvedClinicalRewrites.json","utf8")).toContain("NICE NG226");
     expect(oa).not.toMatch(/Oswestry/i);
     expect(oa).not.toMatch(/800-1,200\/mo/i);
     expect(getClusterForPath("/conditions/osteoarthritis")?.id).toBe("osteoarthritis");
   });
 
-  it("Pain pillar has review 2026-09-28 and denser cluster links", () => {
-    expect(pain).toContain(`EducationalDisclaimerBox lastReviewed="${REVIEW}"`);
-    for (const href of PAIN_LINKS) {
-      expect(
-        pain.includes(`to="${href}"`) || pain.includes(`"${href}"`),
-        `Pain missing ${href}`,
-      ).toBe(true);
-    }
-    expect(pain).not.toMatch(/Oswestry/i);
-    expect(getClusterForPath("/guides/arthritis-pain-relief")?.id).toBe("pain");
+  it("Pain and exercise use the source-aligned replacement hubs", () => {
+    expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
+    expect(exercise).toContain('ApprovedArthritisHub path="/exercises"');
+    const current = readFileSync("src/data/approvedHubPages.json", "utf8");
+    expect(current).toContain("No independent clinical review");
+    expect(current).toContain("swimming");
+    expect(current).toContain("Go to A&E or call 999");
   });
 
-  it("Exercise hub has review 2026-09-28 and surfaces swimming + walking", () => {
-    expect(exercise).toContain(`EducationalDisclaimerBox lastReviewed="${REVIEW}"`);
-    for (const href of EXERCISE_LINKS) {
-      expect(
-        exercise.includes(`"${href}"`) || exercise.includes(`to="${href}"`) || exercise.includes(`href: "${href}"`),
-        `Exercise missing ${href}`,
-      ).toBe(true);
-    }
-    expect(getClusterForPath("/exercises")?.id).toBe("exercises");
-  });
-
-  it("PIP hub has review 2026-09-28 and work/carer support blogs", () => {
-    expect(pip).toContain(`EducationalDisclaimerBox lastReviewed="${REVIEW}"`);
+  it("PIP hub labels unrecorded review and retains work/carer support blogs", () => {
+    expect(pip).toContain('EducationalDisclaimerBox reviewStatus="pending"');
+    expect(pip).not.toContain('"lastReviewed":');
     for (const href of PIP_LINKS) {
       expect(pip.includes(`"${href}"`) || pip.includes(`href: "${href}"`), `PIP missing ${href}`).toBe(true);
     }
     expect(pip.toLowerCase()).toContain("gov.uk");
     expect(pip).not.toMatch(/Oswestry/i);
-    expect(getClusterForPath("/benefits-pip")?.id).toBe("pip");
+    expect(getClusterForPath("/guides/benefits-pip")?.id).toBe("pip");
   });
 
   it("topicClusters fronts gold-pass / walking / joint-protection / PIP work blogs", () => {

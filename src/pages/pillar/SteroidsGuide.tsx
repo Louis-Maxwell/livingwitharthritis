@@ -7,6 +7,7 @@ import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
@@ -15,16 +16,6 @@ import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
-
-const STEROID_FAQS = [
-  { question: "What is a steroid injection for arthritis?", answer: "A steroid (corticosteroid) injection delivers a small dose of synthetic cortisone directly into an inflamed joint or the soft tissue around it. The medication dampens the inflammation that causes pain, swelling and stiffness — typically giving relief that lasts a few weeks to several months. Common drugs used include methylprednisolone, triamcinolone and hydrocortisone." },
-  { question: "How long does a steroid injection last for joint pain?", answer: "Most people feel improvement within 24–72 hours. Pain relief typically lasts 6 weeks to 6 months, depending on the joint, the severity of inflammation and the type of arthritis. Knees and shoulders often respond well; smaller joints in the hands may give shorter relief." },
-  { question: "What are the side effects of steroids for arthritis?", answer: "Short-term: a temporary flare of pain in the first 24–48 hours, facial flushing, raised blood sugar (especially in people with diabetes), mild mood changes and skin thinning or pigment change at the injection site. Long-term or repeated use can weaken cartilage, increase infection risk, cause weight gain, osteoporosis and high blood pressure. This is why injections are usually limited to 3–4 per joint per year." },
-  { question: "Are steroid tablets used for arthritis?", answer: "Yes. Oral steroids such as prednisolone are commonly used as a short-term 'bridge' in inflammatory arthritis (rheumatoid arthritis, polymyalgia rheumatica, lupus) while slower-acting disease-modifying drugs take effect. They are not routinely used for osteoarthritis because the risks of long-term oral steroids outweigh the benefits." },
-  { question: "Can I get a steroid injection on the public health service?", answer: "Yes. Steroid injections are available free through GPs trained in joint injections, First Contact Physiotherapists, rheumatology clinics and orthopaedic services. Waiting times vary from same-week (GP) to several months (hospital outpatient)." },
-  { question: "How often can I have steroid injections?", answer: "Most clinicians limit injections to a maximum of 3–4 per joint per year, with at least 3 months between injections in the same joint. Repeated frequent injections can accelerate cartilage damage in osteoarthritis." },
-  { question: "Do steroid injections work for osteoarthritis of the knee?", answer: "Evidence shows steroid injections give short-term pain relief (typically 4–8 weeks) for knee osteoarthritis, particularly during flare-ups. NICE guidance (NG226) supports their use as an option when conservative treatment hasn't controlled symptoms, but they should not be the first or only treatment." },
-];
 
 const CONTENT = `
 <h2 id="overview">Steroids for arthritis: an overview</h2>
@@ -161,12 +152,11 @@ export default function SteroidsGuide() {
           { name: "Guides", item: "/guides" },
           { name: "Steroids for Arthritis" },
         ]}
-        faqs={STEROID_FAQS}
         lastReviewed="2026-09-15"
         idPrefix="steroids-guide"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Steroids for Arthritis"
           subtitle="A plain-English guide to corticosteroid injections and tablets — how they work, what to expect, side effects and how to access them in the UK."
@@ -182,7 +172,7 @@ export default function SteroidsGuide() {
             they do, what to expect, and how to access them on the public health service.
           </p>
           <TableOfContents html={html} />
-          <article className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }} />
+          <ArticleHtmlWithNextStep html={html} path="/guides/steroids-for-arthritis" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { describe, expect, it } from "vitest";
 import { htmlToPlainText, stripHtml } from "@/lib/sanitize";
 
@@ -54,6 +55,12 @@ describe("htmlToPlainText entity decoding (CodeQL js/double-escaping guard)", ()
     const plain = htmlToPlainText("<p>&lt;script&gt;alert(1)&lt;/script&gt;Hi</p>");
     expect(plain).not.toMatch(/[<>]/);
     expect(plain).toContain("Hi");
+  });
+
+  it("decodes typographic entities to the visible characters", () => {
+    expect(
+      htmlToPlainText("<p>your council&rsquo;s team &mdash; ask&hellip;</p>"),
+    ).toBe("your council’s team — ask…");
   });
 
   it("leaves unknown or invalid entities untouched", () => {

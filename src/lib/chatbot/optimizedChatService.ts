@@ -327,6 +327,16 @@ export function matchKnowledge(query: string): EngineResult {
     };
   }
 
+  // Policy requests must never be answered by fuzzy health-topic matching.
+  // Emergency wording still takes priority over this navigation-only response.
+  if (!detectUrgent(trimmed) && /\b(privacy|gdpr|consent|refund|cancell?ation|terms|policy|policies|data protection|data deletion|delete my data|opening hours|response time|waiting time)\b/i.test(trimmed)) {
+    return {
+      topicId: "policy-signpost", score: 0, confidence: "low",
+      response: "I cannot confirm policies, refunds, eligibility or response times in this chat. Read our [privacy policy](/privacy), [terms](/terms) or [donation page](/donate). For a specific request, [contact the charity](/contact). I cannot make commitments on its behalf.",
+      related: [{ type: "guide", title: "Privacy policy", url: "/privacy" }, { type: "guide", title: "Contact", url: "/contact" }],
+    };
+  }
+
   const ranked = rankTopics(trimmed);
   const best = ranked[0];
   const second = ranked[1];

@@ -16,6 +16,7 @@ import {
   DIS_RIGHTS_QUICK_ANSWER,
   DIS_RIGHTS_TITLE,
 } from "@/data/benefitsGuides/disabilityRightsContent";
+import RecommendedNextStep from "@/components/RecommendedNextStep";
 
 /**
  * /guides/disability-support — "Your disability rights in the UK: the
@@ -32,7 +33,7 @@ export default function DisabilitySupport() {
       description: DIS_RIGHTS_DESCRIPTION,
       inLanguage: 'en-GB',
       author: { '@type': 'Organization', name: 'Living With Arthritis Editorial Team' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
       datePublished: '2026-06-22', dateModified: '2026-10-10',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/disability-support',
     };
@@ -77,6 +78,7 @@ export default function DisabilitySupport() {
         dangerouslySetInnerHTML={{ __html: sanitizeHtml(DIS_RIGHTS_HTML) }}
       />
 
+      <RecommendedNextStep path="/guides/disability-support" placement="mid" />
       <section id="faq" className="my-12">
         <h2 className="text-2xl font-bold mb-6">Frequently asked questions</h2>
         {DIS_RIGHTS_FAQS.map((f) => (
@@ -92,7 +94,7 @@ export default function DisabilitySupport() {
         <ul className="space-y-2">
           <li><Link to="/guides/work-with-arthritis" className="text-primary underline">Working with arthritis toolkit</Link></li>
           <li><Link to="/guides/benefits-pip" className="text-primary underline">Complete PIP guide</Link></li>
-          <li><Link to="/benefits-pip" className="text-primary underline">Benefits and financial help directory</Link></li>
+          <li><Link to="/guides/benefits-pip" className="text-primary underline">Benefits and financial help directory</Link></li>
           <li><Link to="/library/access-to-work" className="text-primary underline">Access to Work</Link></li>
           <li><Link to="/living-with-arthritis" className="text-primary underline">Living with arthritis</Link></li>
           <li><Link to="/guides/fall-prevention-older-adults" className="text-primary underline">Fall prevention for older adults</Link></li>

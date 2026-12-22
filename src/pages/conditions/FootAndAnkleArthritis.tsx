@@ -11,9 +11,7 @@ import ConditionBlogStrip from "@/components/ConditionBlogStrip";
 import CrossLinkBanner from "@/components/CrossLinkBanner";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
-import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 import AnswerBox from "@/components/seo/AnswerBox";
-import MedicalReviewBadge from "@/components/MedicalReviewBadge";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 
@@ -71,7 +69,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -84,7 +82,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const FootAndAnkleArthritis = () => (
   <>
     <Helmet>
-      <title>Foot & Ankle Arthritis: Symptoms, Footwear & Exercises (UK)</title>
+      <title>Foot & Ankle Arthritis: Symptoms & Treatment (UK)</title>
       <meta name="description" content="UK guide to foot and ankle arthritis: symptoms, supportive footwear, orthotics, gentle exercises and when to see your GP, physiotherapist or podiatrist." />
       <meta name="keywords" content="foot arthritis, ankle arthritis, hallux rigidus, big toe arthritis, midfoot arthritis, ankle osteoarthritis, rheumatoid foot, arthritis footwear UK, ankle exercises arthritis" />
       <meta property="og:title" content="Foot & Ankle Arthritis – Symptoms, Footwear & Exercises" />
@@ -102,12 +100,11 @@ const FootAndAnkleArthritis = () => (
       <meta name="twitter:description" content="UK guide to foot and ankle arthritis: footwear, orthotics, exercises and when to see a GP." />
       <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <link rel="canonical" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageBreadcrumb segments={[{ label: "Conditions", href: "/#conditions" }, { label: "Foot & Ankle Arthritis" }]} />
 
@@ -116,16 +113,16 @@ const FootAndAnkleArthritis = () => (
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
           <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Footprints className="w-3 h-3" /> Joint-specific guide
+              <Footprints aria-hidden="true" className="w-3 h-3" /> Joint-specific guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Foot & Ankle Arthritis
             </h1>
-            <LastReviewed date={LAST_REVIEWED_ISO} className="mb-5" />
+            <p className="text-xs text-muted-foreground mb-5">Clinical review date not recorded.</p>
             <AeoEnhancement route="/conditions/foot-and-ankle-arthritis" />
             <p className="text-lg text-muted-foreground leading-relaxed">
               Each foot has dozens of joints, so arthritis here changes every step — from a stiff big toe that blocks push-off to deep ankle ache after an old fracture. This UK educational guide covers the common patterns, footwear and orthotics that help, gentle exercises, and how NHS podiatry and physiotherapy fit in. It is not a diagnosis.
@@ -137,26 +134,24 @@ const FootAndAnkleArthritis = () => (
       <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
         <AnswerBox
           question="What helps foot and ankle arthritis most day to day?"
-          reviewed="2026-09-21"
         >
           <p>
-            Most people do best with a combination of <strong>supportive footwear</strong> (wide toe box, cushioned or rocker sole),
+            Options to discuss include <strong>supportive footwear</strong> (wide toe box, cushioned or rocker sole),
             {" "}daily <strong>gentle range-of-motion and balance work</strong>, and — where needed —{" "}
             <strong>podiatry orthotics</strong> plus activity pacing. Topical NSAID gel, heat before walking and rest after flares
-            settle many symptoms. See a GP or podiatrist if pain limits walking for weeks or a joint is hot and swollen.
+            may help symptoms. See a GP or podiatrist if pain limits walking. A hot, swollen joint or sudden severe pain needs urgent GP or NHS 111 advice.
           </p>
         </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="September 2026" />
       </section>
 
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Foot & ankle at a glance</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="33" label="Joints in each foot" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="50" suffix="+" label="Typical age for big-toe OA" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="90" suffix="%" label="RA patients develop foot problems" icon={<Footprints className="w-6 h-6" />} color="amber" />
-            <StatCounter value="1" label="Pair of shoes can change daily pain" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+            <StatCounter value="33" label="Joints in each foot" icon={<Users aria-hidden="true" className="w-6 h-6" />} color="emerald" />
+            <StatCounter value="50" suffix="+" label="Typical age for big-toe OA" icon={<Timer aria-hidden="true" className="w-6 h-6" />} color="sky" />
+            <StatCounter value="90" suffix="%" label="RA patients develop foot problems" icon={<Footprints aria-hidden="true" className="w-6 h-6" />} color="amber" />
+            <StatCounter value="1" label="Pair of shoes can change daily pain" icon={<TrendingUp aria-hidden="true" className="w-6 h-6" />} color="violet" />
           </div>
         </div>
       </section>
@@ -229,7 +224,7 @@ const FootAndAnkleArthritis = () => (
             <li><strong>Rocker or stiff sole</strong> for big toe arthritis to reduce joint bend at push-off</li>
             <li><strong>Removable insoles</strong> so NHS or private orthotics can fit</li>
             <li><strong>Low heel</strong> — under about 2.5 cm reduces forefoot pressure</li>
-            <li>Pair footwear changes with the same anti-inflammatory pattern in our <Link to="/diet" className="text-primary underline">Diet Hub</Link></li>
+            <li>Pair footwear changes with the same anti-inflammatory pattern in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link></li>
           </ul>
         </Section>
 
@@ -272,7 +267,7 @@ const FootAndAnkleArthritis = () => (
           </ul>
         </Section>
 
-        <EducationalDisclaimerBox lastReviewed="2026-09-21" />
+        <EducationalDisclaimerBox reviewStatus="pending" pendingText="Clinical review date not recorded." />
 
         <ArticleFaqSection
           faqs={faqLd.mainEntity.map((f) => ({
@@ -302,7 +297,7 @@ const FootAndAnkleArthritis = () => (
             {
               title: "Diet & daily life",
               links: [
-                { label: "Best diet for arthritis", to: "/diet" },
+                { label: "Best diet for arthritis", to: "/guides/diet" },
                 { label: "Pain relief guide", to: "/guides/arthritis-pain-relief" },
                 { label: "Best walking shoes (blog)", to: "/blog/best-walking-shoes-arthritis-uk" },
               ],
@@ -334,7 +329,7 @@ const FootAndAnkleArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog/foot-and-ankle-arthritis-uk" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog/foot-and-ankle-arthritis-uk" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read the detailed footwear article
             </Link>
           </div>

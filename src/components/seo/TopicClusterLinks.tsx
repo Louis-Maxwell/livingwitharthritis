@@ -1,8 +1,6 @@
 import { Link } from "react-router-dom";
-import clusters from "@/data/topicClusterLinks.json";
-
-const pretty = (slug: string) =>
-  slug.replace(/-uk$/, "").replace(/-/g, " ").replace(/^\w/, (c) => c.toUpperCase());
+import { resolvedClusters } from "@/lib/topicClusterLinks";
+import { visibleLinkLabel } from "@/lib/linkLabel";
 
 /** Hub-level internal links into each arthritis topic cluster. */
 export default function TopicClusterLinks() {
@@ -12,13 +10,13 @@ export default function TopicClusterLinks() {
         Browse guides by topic
       </h2>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {clusters.map((c) => (
+        {resolvedClusters.map((c) => (
           <div key={c.label}>
             <h3 className="font-semibold text-foreground mb-2">{c.label}</h3>
             <ul className="space-y-1 list-disc pl-5">
               {c.slugs.map((s) => (
                 <li key={s}>
-                  <Link to={`/blog/${s}`} className="text-primary underline underline-offset-2">{pretty(s)}</Link>
+                  <Link to={`/blog/${s}`} className="text-primary underline underline-offset-2">{visibleLinkLabel(`/blog/${s}`)}</Link>
                 </li>
               ))}
             </ul>

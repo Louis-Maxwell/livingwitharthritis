@@ -134,6 +134,7 @@ This chat cannot replace emergency services.`,
       "charity number",
       "hcpc",
       "louis maxwell",
+      "david williams",
       "motion is lotion",
     ],
     synonyms: ["about us", "independent", "who runs", "founder", "ph128483", "1218461", "are you versus"],
@@ -144,7 +145,8 @@ This chat cannot replace emergency services.`,
 We are **Living With Arthritis** — an independent UK charity (Charitable Incorporated Organisation, registered charity **1218461** in England and Wales).
 
 - We are **not** Arthritis UK (formerly Versus Arthritis) and **not** the US Arthritis Foundation.
-- Clinical review is led by our founder **Louis Maxwell**, an HCPC-registered First Contact Practitioner (**PH128483**) and CSP member.
+- Our founder is **David Williams**.
+- Clinical review is led by **Louis Maxwell**, Operations Director and an HCPC-registered Band 8 Advanced Physiotherapy Practitioner (**PH128483**) and CSP member.
 - Our motto: **Motion is Lotion** — gentle, regular movement is one of the best treatments for most arthritis.
 - Everything on the site is free; we do **not** diagnose or prescribe.
 
@@ -154,7 +156,7 @@ Ask about exercises, diet, flares, PIP, or browse **/about**.`,
       "Donate or get in touch if you want to support the work",
     ],
     related: [
-      { type: "guide", title: "About us", url: "/about", description: "Charity 1218461 · independent of Arthritis UK" },
+      { type: "guide", title: "About us", url: "/about", description: "Charity 1218461 · not part of any other arthritis organisation" },
       { type: "guide", title: "Contact", url: "/contact", description: "Email or WhatsApp the team" },
       { type: "guide", title: "Donate", url: "https://www.gofundme.com/f/help-fund-critical-arthritis-research", description: "Support free UK arthritis guidance" },
     ],
@@ -179,10 +181,10 @@ Ask about exercises, diet, flares, PIP, or browse **/about**.`,
     chips: ["Who are you?", "PIP benefits", "Exercise hub"],
     answer: `**Donate or contact Living With Arthritis**
 
-We are a small independent UK charity (**1218461**). Donations and Gift Aid help keep guides, exercises and this chat free.
+We are an independent UK charity (**1218461**). Donations and Gift Aid help keep guides, exercises and this chat free.
 
 **Contact**
-- Email: **info@livingwitharthritis.org.uk** (we aim to reply within two working days)
+- Email: **info@livingwitharthritis.org.uk**
 - Phone / WhatsApp: **07760 512 084**
 - Web forms: **/contact**
 
@@ -232,7 +234,7 @@ Ask me about a joint, condition, diet, flares or PIP and I will answer with link
     nextSteps: ["Open /exercises or /diet", "Browse /blog for recent articles"],
     related: [
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
       { type: "article", title: "Blog", url: "/blog" },
       { type: "guide", title: "Guides hub", url: "/guides" },
     ],
@@ -288,7 +290,7 @@ We cannot assess your entitlement or predict points — rules change and every c
     ],
     related: [
       { type: "guide", title: "Benefits & PIP guide", url: "/guides/benefits-pip", description: "UK PIP orientation for arthritis" },
-      { type: "guide", title: "Benefits hub", url: "/benefits-pip" },
+      { type: "guide", title: "Benefits hub", url: "/guides/benefits-pip" },
       { type: "article", title: "Arthritis disability benefits FAQ", url: "/faq/arthritis-disability-benefits-uk", description: "PIP, ESA, Blue Badge orientation" },
       { type: "article", title: "PIP for arthritis (UK blog)", url: "/blog/pip-for-arthritis-uk" },
       { type: "guide", title: "Access to Work", url: "/library/access-to-work" },
@@ -355,6 +357,7 @@ For benefit income support see **/guides/benefits-pip**. This is general informa
       { type: "article", title: "Carer's Allowance help", url: "/blog/carers-allowance-help-if-you-care-for-someone" },
       { type: "article", title: "Carer's assessment UK", url: "/blog/carers-assessment-arthritis-frailty-uk" },
       { type: "article", title: "Attendance Allowance UK", url: "/blog/attendance-allowance-arthritis-frailty-uk" },
+      { type: "article", title: "Council needs assessment: help at home", url: "/blog/social-care-needs-assessment-arthritis-uk" },
       { type: "article", title: "Arthritis at work UK", url: "/blog/arthritis-and-work-uk" },
       { type: "article", title: "Joint protection everyday tasks", url: "/blog/joint-protection-easier-everyday-tasks" },
       { type: "guide", title: "Contact", url: "/contact" },
@@ -431,7 +434,7 @@ Hearing a diagnosis can feel overwhelming. You do not need to fix everything tod
 - Aggressive new exercise programmes during an active flare
 - Relying on chat or social media instead of your clinical team
 
-We are Living With Arthritis (charity **1218461**), independent of Arthritis UK — free guides only; we do not diagnose or prescribe.`,
+We are Living With Arthritis (charity **1218461**), not part of any other arthritis organisation — free guides only; we do not diagnose or prescribe.`,
     nextSteps: [
       "Bookmark /exercises and /diet",
       "Read the flare-up guide",
@@ -441,9 +444,9 @@ We are Living With Arthritis (charity **1218461**), independent of Arthritis UK 
       { type: "guide", title: "Newly diagnosed checklist", url: "/guides/newly-diagnosed" },
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
       { type: "guide", title: "Pain relief", url: "/guides/arthritis-pain-relief" },
-      { type: "guide", title: "Benefits & PIP", url: "/benefits-pip" },
+      { type: "guide", title: "Benefits & PIP", url: "/guides/benefits-pip" },
       { type: "article", title: "Access to Work scheme", url: "/blog/access-to-work-scheme-arthritis-guide" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
       { type: "guide", title: "Flare-up guide", url: "/arthritis-flare-ups" },
       { type: "guide", title: "About us", url: "/about" },
     ],
@@ -488,7 +491,7 @@ Full guide: **/arthritis-flare-ups**`,
       { type: "article", title: "Inflammatory arthritis flare week: a plan", url: "/blog/inflammatory-arthritis-frailty-flare-week-uk" },
       { type: "guide", title: "Flare action plan", url: "/resources/flare-action-plan" },
       { type: "exercise", title: "Gentle exercises", url: "/exercises" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
     ],
   },
   {
@@ -619,6 +622,7 @@ Pair with pacing (**/exercises**) and flare plans (**/arthritis-flare-ups**).`,
     ],
     related: [
       { type: "article", title: "How to sleep with arthritis (UK)", url: "/blog/how-to-sleep-with-arthritis-uk" },
+      { type: "article", title: "Night pain and sleep in later life", url: "/blog/sleep-arthritis-frailty-night-pain-uk" },
       { type: "article", title: "Best sleep positions for joint pain", url: "/blog/best-sleep-positions-joint-pain" },
       { type: "article", title: "Poor sleep and arthritis pain: breaking the cycle", url: "/blog/sleep-quality-arthritis-pain" },
       { type: "article", title: "Arthritis and sleep problems: what keeps you awake", url: "/blog/arthritis-and-sleep-problems" },
@@ -675,6 +679,7 @@ We are Living With Arthritis (charity **1218461**) — educational support only.
       { type: "guide", title: "Arthritis & mental health", url: "/arthritis-mental-health" },
       { type: "article", title: "Arthritis & mental health UK guide", url: "/blog/arthritis-and-mental-health-uk" },
       { type: "article", title: "Depression and arthritis: when to ask for help", url: "/blog/depression-arthritis-when-to-seek-help" },
+      { type: "article", title: "Loneliness and arthritis: getting back in touch", url: "/blog/loneliness-arthritis-frailty-social-contact-uk" },
       { type: "article", title: "How to sleep with arthritis (UK)", url: "/blog/how-to-sleep-with-arthritis-uk" },
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
       { type: "guide", title: "Contact", url: "/contact" },
@@ -780,7 +785,8 @@ See **/exercises** and **/conditions/hand-arthritis**.`,
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
       { type: "condition", title: "Hand arthritis", url: "/conditions/hand-arthritis" },
       { type: "article", title: "Hand osteoarthritis: easier dressing and grip", url: "/blog/hand-osteoarthritis-frailty-dressing-cooking-uk" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "article", title: "Meal delivery when cooking is hard", url: "/blog/meal-delivery-arthritis-frailty-uk" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
     ],
   },
   {
@@ -903,7 +909,7 @@ A **Mediterranean-style** pattern has the strongest everyday evidence for joint-
 Modest weight loss, if relevant, often eases knee and hip load. Food patterns support care — they are **not a cure** for rheumatoid arthritis. Recipes and plans: **/diet**; RA-focused food-first guide: **/blog/anti-inflammatory-diet-rheumatoid-arthritis**.`,
     nextSteps: ["Shift one meal a day toward a Mediterranean plate", "Open /diet for UK-focused ideas"],
     related: [
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
       { type: "article", title: "Anti-inflammatory diet for RA", url: "/blog/anti-inflammatory-diet-rheumatoid-arthritis", description: "Food-first RA plates — not a cure" },
       { type: "article", title: "Omega-3 foods for joints", url: "/blog/omega-3-foods-for-joints" },
       { type: "guide", title: "Mediterranean diet", url: "/diet/mediterranean-diet-for-arthritis" },
@@ -940,7 +946,7 @@ Explore **/diet** and **/guides/diet**.`,
     nextSteps: ["Browse /diet", "Pair nutrition changes with /exercises"],
     related: [
       { type: "article", title: "Protein when cooking is hard", url: "/blog/protein-painful-joints-frailty-uk" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
       { type: "guide", title: "Diet guide", url: "/guides/diet" },
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
     ],
@@ -1073,6 +1079,11 @@ On flare days, reduce intensity rather than stopping completely. Browse **/exerc
       { type: "article", title: "Strength after a flare or illness week", url: "/blog/deconditioning-after-arthritis-flare-uk" },
       { type: "article", title: "Confidence after a fall", url: "/blog/confidence-after-fall-arthritis-frailty-uk" },
       { type: "article", title: "Living alone: your falls plan", url: "/blog/living-alone-falls-plan-arthritis-uk" },
+      { type: "article", title: "Getting up safely from a chair, bed, toilet or car", url: "/blog/hip-and-knee-oa-frailty-transfers-uk" },
+      { type: "article", title: "Using a wheelchair for longer distances", url: "/blog/wheelchair-for-distance-arthritis-frailty-uk" },
+      { type: "article", title: "Waiting for a community OT", url: "/blog/community-ot-waiting-arthritis-frailty-uk" },
+      { type: "article", title: "Borrowing mobility equipment: frames, commodes and wheelchairs", url: "/blog/short-term-equipment-loans-arthritis-uk" },
+      { type: "article", title: "COPD and arthritis: staying active", url: "/blog/copd-arthritis-frailty-breathlessness-uk" },
       { type: "article", title: "Sit-to-stand practice", url: "/blog/sit-to-stand-practice-frail-arthritis-uk" },
       { type: "article", title: "Chair yoga for stiff joints", url: "/blog/chair-yoga-elderly-arthritis-stiffness" },
       { type: "article", title: "Seated strength exercises", url: "/blog/seated-strength-frail-osteoarthritis-uk" },
@@ -1163,7 +1174,7 @@ Learn more: **/conditions/osteoarthritis**, **/conditions/rheumatoid-arthritis**
     chips: ["OA exercises", "Knee OA", "Diet hub"],
     answer: `**Osteoarthritis (OA) — essentials**
 
-OA is the most common arthritis. Cartilage cushioning wears, so joints feel stiff, achy and sometimes swollen — often knees, hips, hands and spine.
+OA is the most common arthritis. It involves changes in the cartilage that cushions bone ends and in other joint tissues, so joints feel stiff, achy and sometimes swollen — often knees, hips, hands and spine.
 
 **Typical pattern**
 - Pain worse with activity, easier with rest
@@ -1180,13 +1191,17 @@ Explore **/conditions/osteoarthritis** and **/exercises**. Hot/red joint with fe
     nextSteps: ["Build a weekly movement habit", "Open /exercises"],
     related: [
       { type: "article", title: "Joint protection everyday tasks", url: "/blog/joint-protection-easier-everyday-tasks" },
+      { type: "article", title: "Pacing housework with arthritis", url: "/blog/pacing-housework-arthritis-frailty-uk" },
       { type: "condition", title: "Osteoarthritis", url: "/conditions/osteoarthritis" },
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
       { type: "article", title: "Swimming for hip OA", url: "/blog/swimming-exercises-hip-osteoarthritis" },
       { type: "article", title: "Walking with arthritis", url: "/blog/walking-with-arthritis-start-build-up-keep-going" },
+      { type: "article", title: "Getting up safely from a chair, bed or car", url: "/blog/hip-and-knee-oa-frailty-transfers-uk" },
+      { type: "article", title: "Knee osteoarthritis: staying steady at home", url: "/blog/knee-osteoarthritis-frailty-staying-steady-home-uk" },
+      { type: "article", title: "Seated strength exercises", url: "/blog/seated-strength-frail-osteoarthritis-uk" },
       { type: "guide", title: "Pain relief", url: "/guides/arthritis-pain-relief" },
-      { type: "guide", title: "Benefits & PIP hub", url: "/benefits-pip" },
-      { type: "guide", title: "Diet hub", url: "/diet" },
+      { type: "guide", title: "Benefits & PIP hub", url: "/guides/benefits-pip" },
+      { type: "guide", title: "Diet hub", url: "/guides/diet" },
     ],
   },
   {
@@ -1422,7 +1437,7 @@ Urgent: sudden severe pain with hot swollen joint and fever → **NHS 111/999** 
       { type: "exercise", title: "Exercise hub", url: "/exercises" },
       { type: "condition", title: "Osteoarthritis", url: "/conditions/osteoarthritis" },
       { type: "article", title: "Swimming for hip OA", url: "/blog/swimming-exercises-hip-osteoarthritis" },
-      { type: "guide", title: "Benefits & PIP hub", url: "/benefits-pip" },
+      { type: "guide", title: "Benefits & PIP hub", url: "/guides/benefits-pip" },
     ],
   },
   {
@@ -1508,6 +1523,7 @@ Read **/guides/steroids-for-arthritis**. Urgent review if you are on steroids an
       { type: "article", title: "Steroids and infection: what to watch for", url: "/blog/ra-steroids-frailty-infection-watch-uk" },
       { type: "article", title: "Steroid emergency cards: when to show yours", url: "/blog/steroid-emergency-card-frail-arthritis-uk" },
       { type: "article", title: "Bone protection on steroids", url: "/blog/bone-protection-steroids-arthritis-frailty-uk" },
+      { type: "article", title: "Osteoporosis and arthritis: bones, scans and falls", url: "/blog/osteoporosis-arthritis-frailty-bone-joint-uk" },
       { type: "guide", title: "Bone density", url: "/guides/bone-density-osteoporosis" },
       { type: "guide", title: "Flare-ups", url: "/arthritis-flare-ups" },
       { type: "condition", title: "Rheumatoid arthritis", url: "/conditions/rheumatoid-arthritis" },
@@ -1548,6 +1564,7 @@ We do not provide doses or personal regimens.`,
       { type: "article", title: "Flu jab and arthritis (UK)", url: "/blog/flu-jab-arthritis-frailty-uk" },
       { type: "article", title: "Winter viruses and arthritis medicines", url: "/blog/covid-winter-arthritis-frailty-uk" },
       { type: "article", title: "Chest infections and arthritis", url: "/blog/chest-infection-arthritis-frailty-uk" },
+      { type: "article", title: "COPD and arthritis: staying active", url: "/blog/copd-arthritis-frailty-breathlessness-uk" },
       { type: "article", title: "Vaccines on DMARDs and biologics", url: "/blog/vaccines-on-dmards-and-biologics-uk-guide" },
       { type: "article", title: "Shingles vaccine and arthritis medicines", url: "/blog/shingles-vaccine-arthritis-frailty-uk" },
       { type: "article", title: "UTIs and sudden confusion", url: "/blog/uti-confusion-arthritis-frailty-uk" },
@@ -1620,6 +1637,7 @@ We do not provide doses. Confirm everything with your clinical team.`,
       { type: "article", title: "Methotrexate in later life: safety checks", url: "/blog/methotrexate-older-frail-adults-uk" },
       { type: "article", title: "RA monitoring in later life", url: "/blog/ra-monitoring-older-frail-adults-uk" },
       { type: "article", title: "Getting to blood tests when travel is hard", url: "/blog/blood-test-transport-arthritis-frailty-uk" },
+      { type: "article", title: "Hospital appointments: transport, parking and help on the day", url: "/blog/hospital-appointments-frailty-arthritis-uk" },
       { type: "guide", title: "Guides hub", url: "/guides" },
       { type: "condition", title: "Rheumatoid arthritis", url: "/conditions/rheumatoid-arthritis" },
       { type: "guide", title: "Contact", url: "/contact" },
@@ -1827,13 +1845,13 @@ Track duration for your clinician. Movement hub: **/exercises**. Condition overv
 - Flares and better days
 
 **Where to start on this site**
-- Condition pillars → **/conditions/osteoarthritis**, **/conditions/arthritis**, **/library/arthritis**
+- Condition pillars → **/conditions/osteoarthritis**, **/conditions/arthritis**
 - Movement (*Motion is Lotion*) → **/guides/exercise** and **/exercises**
 - Pain relief (educational) → **/guides/arthritis-pain-relief**
 - Diet & supplements caution → **/guides/diet**, **/supplements**
 - UK benefits orientation → **/benefits-pip**
 
-We are Living With Arthritis, charity **1218461**, independent of Arthritis UK (formerly Versus Arthritis). Clinically reviewed themes are led by Louis Maxwell (HCPC **PH128483**). We do **not** diagnose — see your GP for personal assessment.`,
+We are Living With Arthritis, charity **1218461**, not part of any other arthritis organisation. Clinically reviewed themes are led by Louis Maxwell (HCPC **PH128483**). We do **not** diagnose — see your GP for personal assessment.`,
     nextSteps: [
       "Name the joint or type (OA, RA, gout…) for a more specific answer",
       "Browse the health library at /library",
@@ -1844,7 +1862,7 @@ We are Living With Arthritis, charity **1218461**, independent of Arthritis UK (
       { type: "condition", title: "Osteoarthritis guide", url: "/conditions/osteoarthritis" },
       { type: "guide", title: "Exercise for arthritis", url: "/guides/exercise" },
       { type: "guide", title: "Arthritis pain relief", url: "/guides/arthritis-pain-relief" },
-      { type: "guide", title: "Benefits & PIP", url: "/benefits-pip" },
+      { type: "guide", title: "Benefits & PIP", url: "/guides/benefits-pip" },
       { type: "article", title: "Health library", url: "/library" },
       { type: "guide", title: "About us", url: "/about" },
     ],
@@ -1969,7 +1987,7 @@ Browse **/exercises**, **/diet**, **/arthritis-flare-ups**, **/guides/benefits-p
   ],
   related: [
     { type: "exercise", title: "Exercise hub", url: "/exercises" },
-    { type: "guide", title: "Diet hub", url: "/diet" },
+    { type: "guide", title: "Diet hub", url: "/guides/diet" },
     { type: "guide", title: "Benefits & PIP", url: "/guides/benefits-pip" },
     { type: "article", title: "Blog", url: "/blog" },
     { type: "guide", title: "About us", url: "/about" },

@@ -29,8 +29,9 @@ const CLINIC_LINKS = [
 const SHAREABLE = [
   { title: "Newly diagnosed checklist", href: "/guides/newly-diagnosed" },
   { title: "Exercise hub", href: "/exercises" },
-  { title: "Diet hub", href: "/diet" },
-  { title: "Benefits & PIP hub", href: "/benefits-pip" },
+  { title: "Arthritis pain relief", href: "/guides/arthritis-pain-relief" },
+  { title: "Diet hub", href: "/guides/diet" },
+  { title: "Benefits & PIP hub", href: "/guides/benefits-pip" },
   { title: "Symptom checker (educational)", href: "/symptom-checker" },
   { title: "Osteoarthritis guide", href: "/conditions/osteoarthritis" },
   { title: "Rheumatoid arthritis guide", href: "/conditions/rheumatoid-arthritis" },
@@ -43,7 +44,7 @@ const SHAREABLE = [
  */
 export default function HealthcareProfessionals() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Healthcare professionals"
         description="Free clinic pack, shareable patient guides and educational tools from Living With Arthritis for physiotherapists, GPs and rheumatology teams. Charity 1218461."
@@ -57,7 +58,7 @@ export default function HealthcareProfessionals() {
         <PageHero
           badge="For healthcare professionals"
           title="Shareable patient resources for clinic and waiting rooms"
-          subtitle={`Educational UK guides reviewed by Louis Maxwell (HCPC PH128483). Independent charity ${CHARITY.number} — not a diagnosis service, and independent of Arthritis UK.`}
+          subtitle={`Educational UK guides, with clinical review by Louis Maxwell (HCPC PH128483) recorded page by page where completed. Independent charity ${CHARITY.number} — not a diagnosis service, and not part of any other arthritis organisation.`}
         />
 
         <section
@@ -129,8 +130,8 @@ export default function HealthcareProfessionals() {
           </h2>
           <p className="text-muted-foreground leading-relaxed max-w-2xl mb-4">
             If you would like printable packs for a waiting room, a short teaching session,
-            or to flag a clinical accuracy concern, email us — a real person replies within
-            two working days.
+            or to flag a clinical accuracy concern, email us at
+            info@livingwitharthritis.org.uk.
           </p>
           <Link
             to="/contact"

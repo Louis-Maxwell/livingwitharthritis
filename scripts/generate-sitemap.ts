@@ -5,23 +5,123 @@
 // Growth-lever policy (not SEO theatre):
 //   - List indexable visitor-job URLs Google should crawl.
 //   - Omit thin/utility shells (search UI, AI meta pages, product SKUs, etc.).
-//   - Emit <lastmod> only from real content dates (blog JSON, ai-head-data
-//     updatedAt, or literal dateModified/lastReviewed in page sources).
-//   - Do NOT invent today's date. Prefer omitting lastmod over faking it.
+//   - Emit <lastmod> in W3C date form (YYYY-MM-DD) when a real date is
+//     known; omit it rather than inventing one.
+//   - Prefer the newest real date we can evidence: the last git commit that
+//     touched the page's source file (only when git history is trustworthy —
+//     see gitFileDates), a real content date (blog JSON, head-data updatedAt /
+//     lastReviewed / dateModified, a literal date in the page source, or a
+//     shared review date the template actually renders), and the date the
+//     previous committed sitemap already published for that URL.
+//   - Keeping the previous sitemap date as a floor reverses the old "do not
+//     keep a previous sitemap date" rule, deliberately: the hosting build
+//     (Lovable) runs from a shallow/no-history checkout, where every file's
+//     "last commit" is the single HEAD commit, so git alone flattened
+//     1,088/1,102 live lastmods to the build date (audit, 13 Dec 2026). The
+//     committed sitemap is the one artefact that survives into that build
+//     carrying the honest per-URL spread, so a date we have already
+//     published must never move backwards just because a later build could
+//     not see the history behind it. The floor is still guarded: if >90% of
+//     prior dates are identical the prior sitemap is itself flattened and
+//     is ignored, so a bad run cannot perpetuate itself.
+//   - Never stamp the build date. A build is not a content change; when no
+//     real date exists (genuinely new URL, no history), omit <lastmod>.
 //   - Omit <priority> and <changefreq> — Google ignores them.
 //
 // Run manually:  bun scripts/generate-sitemap.ts
 
-import { writeFileSync, readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { writeFileSync, readFileSync, existsSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { assertSafeBlogInventory } from "../src/lib/seoBuildSafety";
 import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
+// @ts-expect-error plain .mjs helper
+import { reviewRecordFor } from "./lib/review-records.mjs";
 import { readBlogCatalog } from "./lib/blog-posts.mjs";
+import { blogContentLastmod } from "./lib/content-lastmod.mjs";
 import {
   BLOG_CATEGORY_KEYS,
   canonicalBlogCategoryKey,
 } from "../src/data/blogCategories";
 const BASE_URL = "https://livingwitharthritis.org.uk";
+
+/** Newest commit date per tracked path. First sighting wins because git log is newest-first. */
+function gitFileDates(): Map<string, string> {
+  const out = new Map<string, string>();
+  let log = "";
+  try {
+    // A shallow checkout (the hosting build) has truncated history: the one
+    // visible commit appears to have touched every file, so its date would
+    // flatten every lastmod to that commit/build date. Distrust git then
+    // and let content dates + the previous committed sitemap carry lastmod.
+    const shallow = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+      encoding: "utf8",
+    }).trim();
+    if (shallow === "true") {
+      console.warn("[sitemap] shallow git history; ignoring git dates for lastmod");
+      return out;
+    }
+    log = execFileSync("git", ["log", "--pretty=format:COMMIT %cs", "--name-only"], {
+      encoding: "utf8",
+      maxBuffer: 128 * 1024 * 1024,
+    });
+  } catch {
+    return out;
+  }
+  const commitDates = new Set<string>();
+  let date = "";
+  for (const line of log.split("\n")) {
+    if (line.startsWith("COMMIT ")) {
+      date = line.slice(7);
+      commitDates.add(date);
+    } else if (line && date && !out.has(line)) out.set(line, date);
+  }
+  // A single distinct commit date (depth-1 clone, fresh import, squashed
+  // snapshot) carries no per-file history either — same flattening risk.
+  if (commitDates.size <= 1) {
+    console.warn("[sitemap] git history has <=1 distinct commit date; ignoring git dates for lastmod");
+    return new Map();
+  }
+  return out;
+}
+
+function staticRouteFiles(): Map<string, string> {
+  const app = read("src/App.tsx");
+  const compToFile = new Map<string, string>();
+  const lazyRe = /const\s+(\w+)\s*=\s*(?:lazy|lazyWithRetry)\(\s*\(\)\s*=>\s*import\(["']([^"']+)["']\)/g;
+  let match: RegExpExecArray | null;
+  while ((match = lazyRe.exec(app)) !== null) {
+    compToFile.set(match[1], match[2].replace(/^\.\//, "src/"));
+  }
+  const routeFiles = new Map<string, string>();
+  const routeRe = /<Route\s+path="([^"]+)"\s+element=\{\s*(?:<GuideLayout[^>]*>)?\s*<(\w+)/g;
+  while ((match = routeRe.exec(app)) !== null) {
+    const file = compToFile.get(match[2]);
+    if (!file || match[1].includes(":")) continue;
+    const withExt = /\.(tsx|ts|jsx|js)$/.test(file) ? file : `${file}.tsx`;
+    routeFiles.set(match[1], withExt);
+  }
+  return routeFiles;
+}
+
+function sourceFileFor(path: string, routeFiles: Map<string, string>): string | undefined {
+  if (path.startsWith("/blog/") && !path.startsWith("/blog/category/") && path !== "/blog/archive") {
+    const slug = path.slice("/blog/".length);
+    if (slug && !slug.includes("/")) return `src/content/blog/posts/${slug}.json`;
+  }
+  if (routeFiles.has(path)) return routeFiles.get(path);
+  if (path.startsWith("/faq/")) return "src/data/faqArticles.ts";
+  if (path.startsWith("/library/")) return "src/data/healthTopics.ts";
+  if (path.startsWith("/glossary")) return "src/data/glossary-content.ts";
+  if (path.startsWith("/daily-tips/")) return "src/data/dailyTips.ts";
+  if (path.startsWith("/arthritis-support/")) return "src/data/ukCities.ts";
+  if (path.startsWith("/pets")) return "src/data/pets-arthritis.generated.ts";
+  if (path.startsWith("/guides/")) return "src/data/comparison-content.ts";
+  if (path.startsWith("/exercises/")) return "src/data/exerciseJointMatrix.ts";
+  if (/^\/conditions\/[^/]+\/[^/]+$/.test(path)) return "src/data/conditionSubpages.ts";
+  return undefined;
+}
+const CONTENT_MODIFICATIONS = JSON.parse(readFileSync(resolve("src/data/content-modifications.json"), "utf8")) as Record<string, { modified: string; change: string }>;
 
 interface SitemapEntry {
   path: string;
@@ -74,7 +174,6 @@ const STATIC_EXCLUDE = new Set([
   "/unsubscribe",
   "/newsletter/confirm",
   "/sitemap",
-  "/site-index",
   "/buddy/match",
   // Alias / non-canonical routes (canonical points elsewhere)
   "/conditions/elbow-pain",
@@ -91,10 +190,20 @@ const STATIC_EXCLUDE = new Set([
   "/seo-content-framework",
   // AI/AEO trust pages are intentionally indexable: they give answer engines
   // clear attribution, citation, source and crawler-policy signals.
-  "/credits",
+  // /credits and /site-index are real pages (attribution list and A–Z index).
+  // They stay in the sitemap. Draft stubs below stay out.
   "/gallery",
   "/shop",
   "/buddy",
+  // Draft StubPage routes are useful to visitors but are noindex until their
+  // service claims and editorial content have been approved.
+  // Promoted to indexable 14 Dec 2026 (full website check item 6, approved
+  // by Louis): /guides/insurance-coverage, /events, /volunteer, /advocacy
+  // and /research now render index,follow via StubPage's `indexable` prop
+  // and are advertised here. The three below remain noindex drafts.
+  "/tools/find-specialist",
+  "/research/clinical-trials",
+  "/research/grants",
 ]);
 
 // Prefix-based exclusions for entire route trees that must never appear in
@@ -110,7 +219,7 @@ const STATIC_EXCLUDE = new Set([
 const EXCLUDE_PREFIXES = ["/admin", "/debug", "/auth", "/dashboard", "/checkout", "/callback", "/.lovable"];
 
 function parseNavigateAliasPaths(): Set<string> {
-  // <Route path="/zakat" element={<Navigate to="/zakat-appeal" replace />} />
+  // <Route path="/zakat" element={<Navigate to="/donate" replace />} />
   // and similar aliases must never appear in the sitemap (canonical ≠ loc).
   const src = read("src/App.tsx");
   const aliases = new Set<string>();
@@ -153,13 +262,21 @@ function maxIsoDate(...dates: Array<string | undefined>): string | undefined {
   return ok.sort().at(-1);
 }
 
-/** Real content dates from a head-data JSON file (`updatedAt` only). */
+/** Real content dates from a head-data JSON file. */
 function headDataLastmods(file: string): Map<string, string> {
   const out = new Map<string, string>();
   try {
-    const data = JSON.parse(read(file)) as Record<string, { updatedAt?: string }>;
+    const data = JSON.parse(read(file)) as Record<
+      string,
+      { updatedAt?: string; lastReviewed?: string; dateModified?: string; datePublished?: string }
+    >;
     for (const [path, row] of Object.entries(data)) {
-      const d = asIsoDate(row?.updatedAt);
+      const d = maxIsoDate(
+        asIsoDate(row?.updatedAt),
+        asIsoDate(row?.lastReviewed),
+        asIsoDate(row?.dateModified),
+        asIsoDate(row?.datePublished),
+      );
       if (path.startsWith("/") && d) out.set(path, d);
     }
   } catch {
@@ -217,6 +334,70 @@ function pageSourceLastmods(): Map<string, string> {
   return out;
 }
 
+/**
+ * Dates that dynamic templates render, which pageSourceLastmods cannot see
+ * because those routes are not one file per URL.
+ */
+function contentLastmods(): Map<string, string> {
+  const out = new Map<string, string>();
+  const put = (path: string, date: string | undefined) => {
+    if (date) out.set(path, maxIsoDate(out.get(path), date)!);
+  };
+
+  const faqSrc = read("src/data/faqArticles.ts");
+  const faqFallback = asIsoDate(
+    read("src/pages/FaqArticle.tsx").match(/lastReviewed=\{article\.lastReviewed \?\? "(\d{4}-\d{2}-\d{2})"\}/)?.[1],
+  );
+  for (const block of faqSrc.split(/\n {2}\{/)) {
+    const slug = block.match(/\bslug:\s*['"]([a-z0-9-]+)['"]/)?.[1];
+    if (!slug) continue;
+    put(
+      `/faq/${slug}`,
+      asIsoDate(block.match(/\blastReviewed:\s*['"](\d{4}-\d{2}-\d{2})['"]/)?.[1]) || faqFallback,
+    );
+  }
+
+  const libraryStatus = JSON.parse(read("src/data/libraryReviewStatus.json")) as Record<
+    string,
+    { reviewStatus?: string; lastReviewed?: string }
+  >;
+  const librarySitewide = asIsoDate(
+    read("src/data/libraryReview.ts").match(/LIBRARY_SITEWIDE_REVIEW_DATE = "(\d{4}-\d{2}-\d{2})"/)?.[1],
+  );
+  for (const slug of libraryTopicSlugs()) {
+    const entry = libraryStatus[slug];
+    if (entry?.reviewStatus === "pending") continue;
+    put(`/library/${slug}`, asIsoDate(entry?.lastReviewed) || librarySitewide);
+  }
+
+  const subpageDate = asIsoDate(
+    read("src/pages/ConditionSubpagePage.tsx").match(/lastReviewed="(\d{4}-\d{2}-\d{2})"/)?.[1],
+  );
+  if (subpageDate) {
+    for (const condition of conditionSubpageSlugs()) {
+      for (const sub of ["symptoms", "treatment", "exercises", "diet"]) {
+        put(`/conditions/${condition}/${sub}`, subpageDate);
+      }
+    }
+  }
+
+  const cityDate = asIsoDate(
+    read("src/pages/CityArthritisPage.tsx").match(/const LAST_REVIEWED_ISO = "(\d{4}-\d{2}-\d{2})"/)?.[1],
+  );
+  if (cityDate) for (const city of citySlugs()) put(`/arthritis-support/${city}`, cityDate);
+
+  const comparisonDate = asIsoDate(
+    read("src/pages/ComparisonPage.tsx").match(/const LAST_REVIEWED_ISO = "(\d{4}-\d{2}-\d{2})"/)?.[1],
+  );
+  if (comparisonDate) {
+    for (const path of extractAll(/"(\/guides\/[^"]+)"/g, read("src/data/comparison-routes.generated.ts"))) {
+      put(path, comparisonDate);
+    }
+  }
+
+  return out;
+}
+
 // ---------- 2. DYNAMIC ROUTES (regex over data files) ----------
 function extractAll(re: RegExp, src: string, group = 1): string[] {
   const out: string[] = [];
@@ -248,10 +429,28 @@ function regionSlugs(): string[] {
   return ["north-west", "midlands", "scotland", "wales"];
 }
 
+// Subpages consolidated into their parent (RETIRED_CONDITION_SUBPAGES in
+// conditionSubpages.ts) redirect to the parent and must stay out of the
+// sitemap and prerender routes.
+function retiredConditionSubpagePaths(): Set<string> {
+  const src = read("src/data/conditionSubpages.ts");
+  const block = src.match(
+    /export const RETIRED_CONDITION_SUBPAGES[^=]*= \{([\s\S]*?)\n\};/,
+  )?.[1];
+  const paths = new Set<string>();
+  if (!block) return paths;
+  for (const m of block.matchAll(/"([a-z0-9-]+)":\s*\[([^\]]+)\]/g)) {
+    for (const s of extractAll(/"([a-z]+)"/g, m[2])) {
+      paths.add(`/conditions/${m[1]}/${s}`);
+    }
+  }
+  return paths;
+}
+
 // Unique /conditions/:slug/:subpage URLs that have written copy in
 // conditionSubpages.ts. Do not invent combinations for remaining hub-only
 // conditions (for example calcific-periarthritis) — those would be empty
-// templates. Hip and elbow now have written subpages.
+// templates.
 function conditionSubpageSlugs(): string[] {
   const src = read("src/data/conditionSubpages.ts");
   const start = src.indexOf("export const conditionSubpages");
@@ -292,6 +491,29 @@ function exerciseJointSlugs(): string[] {
   return slugs;
 }
 
+function cityServiceSlugs(): string[] {
+  const src = read("src/data/city-services.ts");
+  const block = src.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function cityServiceServices(): string[] {
+  const src = read("src/data/city-services.ts");
+  const block = src.match(/export const services\s*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function exerciseConditionJoints(): string[] {
+  const src = read("src/data/exerciseConditionRecommendations.ts");
+  const block = src.match(/export const jointSlugs[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
+  return extractAll(/"([^"]+)"/g, block);
+}
+
+function exerciseConditionSlugs(): string[] {
+  const src = read("src/data/exerciseConditionRecommendations.ts");
+  return extractAll(/^\s{4}slug:\s*"([^"]+)"/gm, src);
+}
+
 // ---------- 3. LOCAL JSON: blog articles ----------
 function blogRedirectSlugs(): Set<string> {
   const redirectSrc = read("src/data/blogRedirects.ts");
@@ -300,15 +522,43 @@ function blogRedirectSlugs(): Set<string> {
   );
 }
 
-function previousBlogLastmods(): Map<string, string> {
+/**
+ * Per-URL lastmod from the previous committed public/sitemap.xml, read
+ * before this run overwrites it. Used as a floor (see header policy): a
+ * published date must not regress when a shallow build cannot see history.
+ * Guard: if >90% of prior dates are identical, that sitemap was itself
+ * flattened by a history-less build — ignore it rather than perpetuate it.
+ */
+function previousSitemapLastmods(): Map<string, string> {
   const lastmods = new Map<string, string>();
   try {
     const xml = read("public/sitemap.xml");
-    for (const match of xml.matchAll(/<url>\s*<loc>[^<]+\/blog\/([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>[\s\S]*?<\/url>/g)) {
-      if (!match[1].startsWith("category/")) lastmods.set(match[1], match[2]);
+    for (const match of xml.matchAll(/<url>\s*<loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)) {
+      lastmods.set(match[1], match[2]);
     }
   } catch {
-    // The generated slug snapshot below remains the fallback source of truth.
+    // No previous sitemap (bootstrap): content/git dates only.
+    return lastmods;
+  }
+  if (lastmods.size > 0) {
+    const counts = new Map<string, number>();
+    for (const d of lastmods.values()) counts.set(d, (counts.get(d) ?? 0) + 1);
+    const commonest = Math.max(...counts.values());
+    if (commonest / lastmods.size > 0.9) {
+      console.warn(
+        `[sitemap] previous sitemap lastmod looks flattened (${commonest}/${lastmods.size} identical); ignoring it as a floor`,
+      );
+      return new Map();
+    }
+  }
+  return lastmods;
+}
+
+function previousBlogLastmods(): Map<string, string> {
+  const lastmods = new Map<string, string>();
+  for (const [path, date] of previousSitemapLastmods()) {
+    const slug = path.match(/^\/blog\/([^/]+)$/)?.[1];
+    if (slug) lastmods.set(slug, date);
   }
   return lastmods;
 }
@@ -320,7 +570,7 @@ function staticCatalogBlogPosts(): BlogPostEntry[] {
       .filter((r) => r.slug && BLOG_SLUG_PATTERN.test(r.slug))
       .map((r) => ({
         slug: r.slug,
-        lastmod: String(r.updated_at || r.date || "").slice(0, 10) || undefined,
+        lastmod: blogContentLastmod(r, CONTENT_MODIFICATIONS[`/blog/${r.slug}`]?.modified),
         category: r.category,
       }));
   } catch {
@@ -423,8 +673,12 @@ function build(entries: SitemapEntry[]): string {
     seen.add(e.path);
     return true;
   });
-  // loc + optional real lastmod only. Google ignores priority/changefreq.
+  // W3C lastmod when a real date is known; omitted when unknown — never
+  // the build date. Google ignores priority/changefreq.
   const urls = unique.map((e) => {
+    if (e.lastmod && !/^\d{4}-\d{2}-\d{2}$/.test(e.lastmod)) {
+      throw new Error(`[sitemap] invalid lastmod for ${e.path}: ${e.lastmod}`);
+    }
     return [
       "  <url>",
       `    <loc>${BASE_URL}${e.path}</loc>`,
@@ -447,32 +701,64 @@ async function main() {
   // Hub guides store updatedAt in a separate file. Same rule: real dates only.
   const hubDates = headDataLastmods("scripts/hub-guide-head-data.json");
   const pageDates = pageSourceLastmods();
-  // Keep dates already published in sitemap.xml. A fresh run must not drop a
-  // real lastmod just because this pass did not re-discover its source.
-  const priorDates = new Map<string, string>();
-  try {
-    const priorXml = read("public/sitemap.xml");
-    for (const block of priorXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
-      const loc = block[1].match(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/);
-      const last = block[1].match(/<lastmod>([^<]+)<\/lastmod>/);
-      const path = loc ? (loc[1] || "/") : "";
-      const date = asIsoDate(last?.[1]);
-      if (path && date) priorDates.set(path, date);
-    }
-  } catch {
-    // First run, or sitemap not written yet.
-  }
+  const contentDates = contentLastmods();
+  const gitDates = gitFileDates();
+  const priorLastmods = previousSitemapLastmods();
+  const routeFiles = staticRouteFiles();
+  // Other generated head-data files, read with the same real-dates-only rule.
+  const extraHeadDates = ["scripts/condition-head-data.json", "scripts/library-head-data.json",
+    "scripts/editorial-head-data.json"].map(headDataLastmods);
 
   function lastmodFor(path: string, extra?: string): string | undefined {
-    return maxIsoDate(extra, aiDates.get(path), hubDates.get(path), pageDates.get(path), priorDates.get(path));
+    const file = sourceFileFor(path, routeFiles);
+    const git = file ? asIsoDate(gitDates.get(file)) : undefined;
+    const review = (reviewRecordFor(path) as { lastReviewed?: string } | null)?.lastReviewed;
+    // Newest evidenced date wins; the previously published date is a floor
+    // so a shallow build cannot move lastmod backwards or flatten it.
+    // Undefined (no real date anywhere) omits <lastmod> — never the build date.
+    return maxIsoDate(
+      git,
+      extra,
+      asIsoDate(CONTENT_MODIFICATIONS[path]?.modified),
+      aiDates.get(path),
+      hubDates.get(path),
+      pageDates.get(path),
+      contentDates.get(path),
+      review,
+      priorLastmods.get(path),
+      ...extraHeadDates.map((m) => m.get(path)),
+    );
   }
 
+  // A standalone, directly served resource is not declared in the SPA router.
+  // Indexing metadata changed on this date; this is not a clinical-review date.
+  entries.push({ path: "/resources/knee-joint-map.html", lastmod: "2026-11-17" });
+  const cardiacBooklet = JSON.parse(read("src/data/cardiacBookletRelease.json")) as { path: string; pdfPath: string };
+  if (!existsSync(resolve(`public${cardiacBooklet.pdfPath}`))) throw new Error("Cardiac rehab booklet PDF missing");
+  for (const path of [cardiacBooklet.path, cardiacBooklet.pdfPath]) entries.push({ path, lastmod: "2026-12-10" });
+  // Every downloadable PDF guide in public/downloads (linked from the
+  // Resource Centre). Bing flagged PDFs as "important pages missing in
+  // sitemaps" on 14 Dec 2026 when only two were listed; scanning the
+  // directory means new guides are advertised automatically and cannot
+  // drift out of the sitemap. lastmod is each file's genuine last-change
+  // date in git history (omitted when history is unavailable, e.g. a
+  // shallow hosting build — the prior-sitemap floor then applies).
+  // Same directory scan for the other published PDF folders: the four
+  // /resources/*.pdf guides and the /magazine/*.pdf issue were missing from
+  // the sitemap (full website check item 6, 14 Dec 2026).
+  for (const dir of ["downloads", "resources", "magazine"]) {
+    for (const file of readdirSync(resolve(`public/${dir}`)).sort()) {
+      if (!file.endsWith(".pdf")) continue;
+      const lastmod = gitDates.get(`public/${dir}/${file}`);
+      entries.push({ path: `/${dir}/${file}`, ...(lastmod ? { lastmod } : {}) });
+    }
+  }
   for (const p of parseStaticRoutes()) {
     const lastmod = lastmodFor(p);
     entries.push({ path: p, ...(lastmod ? { lastmod } : {}) });
   }
 
-  for (const slug of dailyTipSlugs()) {
+  for (const slug of [...dailyTipSlugs(), "overview", "daily-living", "health-tips"]) {
     const path = `/daily-tips/${slug}`;
     const lastmod = lastmodFor(path);
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
@@ -497,15 +783,32 @@ async function main() {
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
+  // City×service and exercise×condition pages are real, indexable content
+  // (Maxwell, 16 Dec 2026: index all real pages). Listed with their hubs.
+  for (const city of cityServiceSlugs())
+    for (const service of cityServiceServices()) {
+      const path = `/uk/${city}/${service}`;
+      const lastmod = lastmodFor(path);
+      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
+    }
+  for (const joint of exerciseConditionJoints())
+    for (const cond of exerciseConditionSlugs()) {
+      const path = `/exercises/${joint}/for/${cond}`;
+      const lastmod = lastmodFor(path);
+      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
+    }
+
   // Condition sub-pages have unique written content (src/data/conditionSubpages.ts).
-  // City×condition, city×service and exercise×condition matrices are thin
-  // templates — they 301 to a hub and must not appear in the sitemap.
+  // City×condition matrix URLs still 301 to their hub and stay out of the
+  // sitemap; city×service and exercise×condition pages are listed above.
   // Foot/ankle hub lands via App.tsx + conditionSubpages when PR #70 merges;
   // do not invent that URL while the route is absent from this branch.
   const SUBPAGES = ["symptoms", "treatment", "exercises", "diet"];
+  const retiredSubpages = retiredConditionSubpagePaths();
   for (const c of conditionSubpageSlugs())
     for (const s of SUBPAGES) {
       const path = `/conditions/${c}/${s}`;
+      if (retiredSubpages.has(path)) continue;
       const lastmod = lastmodFor(path);
       entries.push({ path, ...(lastmod ? { lastmod } : {}) });
     }
@@ -532,7 +835,9 @@ async function main() {
   let newestPost: string | undefined;
   for (const p of posts) {
     const postDate = asIsoDate(p.lastmod);
-    entries.push({ path: `/blog/${p.slug}`, lastmod: postDate });
+    const gitPost = asIsoDate(gitDates.get(`src/content/blog/posts/${p.slug}.json`));
+    const blogLastmod = maxIsoDate(gitPost, postDate, priorLastmods.get(`/blog/${p.slug}`));
+    entries.push({ path: `/blog/${p.slug}`, ...(blogLastmod ? { lastmod: blogLastmod } : {}) });
     newestPost = maxIsoDate(newestPost, postDate);
     if (p.category) {
       const category = canonicalBlogCategoryKey(p.category);
@@ -558,9 +863,8 @@ async function main() {
       if (entry) entry.lastmod = maxIsoDate(entry.lastmod, newestPost);
     }
   }
-  if (blogInventory.source === "checked-in-fallback") {
-    for (const path of previousBlogCategoryPaths()) entries.push({ path });
-  }
+  // A checked-in fallback may contain retired or empty category URLs.
+  // Only categories backed by the current published post inventory are indexable.
 
   // Programmatic SEO: glossary, comparison guides, city hubs & pet articles.
   // These come from generated data files so the sitemap stays in sync.
@@ -593,6 +897,9 @@ async function main() {
   push("/trust");
   push("/corporate-partnerships");
   push("/trusted-local-services");
+  push("/clinical-governance");
+  push("/evidence-register");
+  push("/corrections-policy");
 
   // Author & reviewer bio pages (E-E-A-T signals for AEO/GEO).
   push("/authors");
@@ -602,11 +909,6 @@ async function main() {
   for (const rec of Object.values(authors)) {
     const prefix = rec.kind === "reviewer" ? "reviewers" : "authors";
     push(`/${prefix}/${rec.slug}`);
-    // HCPC/GMC-registered authors also review content, so their /reviewers
-    // bio URL is a real page and belongs in the sitemap.
-    if (prefix === "authors" && /HCPC|GMC|NMC/i.test(rec.credential ?? "")) {
-      push(`/reviewers/${rec.slug}`);
-    }
   }
 
   // Final safety net: never ship empty locale stubs. Keep real city hubs.
@@ -620,12 +922,22 @@ async function main() {
   const blogNoindex = new Set<string>(
     (JSON.parse(read("src/data/blog-noindex.json")) as string[]).map((slug) => `/blog/${slug}`),
   );
+  // Duplicate keyword-variant routes (noindex,follow; see inject-canonicals).
+  const routeNoindex = new Set<string>(JSON.parse(read("src/data/route-noindex.json")) as string[]);
   const cleaned = entries.filter(
     (e) =>
+      !routeNoindex.has(e.path) &&
       !EXCLUDE_FROM_SITEMAP.some((re) => re.test(e.path)) &&
       !redirectSources.has(e.path) &&
       !blogNoindex.has(e.path),
   );
+
+  // Floor every entry (including hard-coded resource dates) at its
+  // previously published lastmod; leave genuinely unknown dates unset so
+  // build() omits <lastmod> instead of stamping the build date.
+  for (const entry of cleaned) {
+    entry.lastmod = maxIsoDate(entry.lastmod, priorLastmods.get(entry.path));
+  }
 
   const xml = build(cleaned);
   writeFileSync(resolve("public/sitemap.xml"), xml);
@@ -633,7 +945,11 @@ async function main() {
     `[sitemap] wrote ${cleaned.length} entries (dropped ${entries.length - cleaned.length} locale/redirect URLs) -> public/sitemap.xml`,
   );
 
-  // Honest single-child index (no fake locale sitemaps). lastmod = newest real URL date.
+  // Honest index (no fake locale sitemaps). lastmod = newest URL date.
+  // Only sitemap.xml + sitemap-images.xml are advertised here, deliberately:
+  // sitemap-articles.xml is a strict subset of sitemap.xml, kept on disk for
+  // image-metadata checks, and generate-article-sitemap.mjs strips it from
+  // this index so its URLs are not double-counted. Do not re-add it.
   const newest = cleaned
     .map((e) => e.lastmod)
     .filter((d): d is string => Boolean(d))
@@ -648,6 +964,7 @@ async function main() {
     `    <loc>${BASE_URL}/sitemap.xml</loc>`,
     ...(newest ? [`    <lastmod>${newest}</lastmod>`] : []),
     `  </sitemap>`,
+    `  <sitemap><loc>${BASE_URL}/sitemap-images.xml</loc>${newest ? `<lastmod>${newest}</lastmod>` : ""}</sitemap>`,
     `</sitemapindex>`,
     "",
   ].join("\n");
@@ -677,8 +994,15 @@ async function main() {
   // large array across two generated files.
   // City hubs get unique static HTML from write-city-hub-html.mjs — keep them
   // out of the Chromium prerender list (faster CI; avoids duplicate work).
-  const otherPaths = [...new Set(cleaned.map((e) => e.path))].filter(
+  // Noindexed route variants stay prerendered (noindex,follow static HTML)
+  // even though they are no longer listed in the sitemap.
+  const prerenderable = [...cleaned, ...entries.filter((e) => routeNoindex.has(e.path))];
+  const otherPaths = [...new Set(prerenderable.map((e) => e.path))].filter(
     (p) =>
+      !p.endsWith(".html") &&
+      // Standalone binary downloads (PDFs) are served as-is; there is no HTML
+      // to prerender, and snapshotting one collides with the copied file.
+      !p.endsWith(".pdf") &&
       (!p.startsWith("/blog/") || p.startsWith("/blog/category/")) &&
       !/^\/arthritis-support\/[^/]+$/.test(p),
   );

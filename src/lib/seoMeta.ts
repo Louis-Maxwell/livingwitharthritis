@@ -3,31 +3,24 @@
  *
  * Rules:
  *  - Composed <title> (including any " | Site Name" suffix) ≤ 60 chars.
- *  - <meta name="description"> between 120–160 chars.
+ *  - <meta name="description"> between 120–155 chars.
  *
  * Enforcement is applied at render time by SeoHead and by direct Helmet
  * callers via the exported helpers. Dev builds also warn when input
  * violates the limits so authors see the issue in the console.
  */
 
+import { cleanBrand, shortenTitle, fitSeoDescription, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX, OWNER_APPROVED_EXACT_TITLE } from './technicalSeo.mjs';
 const SITE_SUFFIX = " | Living With Arthritis";
 const SHORT_SITE_SUFFIX = " | LWA"; // legacy; no longer appended
-const MAX_TITLE = 60;
-const MAX_DESC = 160;
+const MAX_TITLE = SEO_TITLE_MAX;
+const MAX_DESC = SEO_DESCRIPTION_MAX;
 const MIN_DESC = 120;
 
 const isDev =
   typeof import.meta !== "undefined" &&
   // Vite injects import.meta.env.DEV; guard so non-Vite tooling doesn't crash.
   !!(import.meta as unknown as { env?: { DEV?: boolean } }).env?.DEV;
-
-function truncateOnWord(text: string, max: number): string {
-  if (text.length <= max) return text;
-  const slice = text.slice(0, max - 1);
-  const lastSpace = slice.lastIndexOf(" ");
-  const base = lastSpace > max * 0.6 ? slice.slice(0, lastSpace) : slice;
-  return base.replace(/[\s\-–—,;:.]+$/, "") + "…";
-}
 
 export interface EnforceTitleOptions {
   includeSiteName?: boolean;
@@ -40,12 +33,21 @@ export function enforceTitle(
   opts: EnforceTitleOptions = {},
 ): string {
   const { includeSiteName = true, route } = opts;
-  const title = (rawTitle ?? "").trim();
+  const title = cleanBrand(rawTitle).trim().replace(/\s+/g, " ");
+
+  // Owner-approved exact title (Louis, 21 Dec 2026): 74 chars, kept verbatim
+  // rather than shortened, so rendered and static titles match exactly.
+  // Matched on the title alone, not the route: SeoDefaults re-enforces
+  // document.title with includeSiteName:false and no route, and must not
+  // strip the suffix the static head shipped. Mirrors fitSeoTitle.
+  if (title === OWNER_APPROVED_EXACT_TITLE) {
+    return title;
+  }
 
   if (!includeSiteName) {
     if (title.length <= MAX_TITLE) return title;
     if (isDev) warnLength("title", title.length, MAX_TITLE, route, title);
-    return truncateOnWord(title, MAX_TITLE);
+    return shortenTitle(title, MAX_TITLE);
   }
 
   const composed = `${title}${SITE_SUFFIX}`;
@@ -57,18 +59,18 @@ export function enforceTitle(
   // page title to make room for the suffix caused hundreds of programmatic
   // city/condition pages to collapse onto identical titles.
   if (isDev) warnLength("title", composed.length, MAX_TITLE, route, composed);
-  return title.length <= MAX_TITLE ? title : truncateOnWord(title, MAX_TITLE);
+  return title.length <= MAX_TITLE ? title : shortenTitle(title, MAX_TITLE);
 }
 
-/** Returns a description ≤ 160 chars. Warns (dev only) when < 120. */
+/** Returns a description ≤ 155 chars. Warns (dev only) when < 120. */
 export function enforceDescription(
   rawDesc: string,
   route?: string,
 ): string {
-  const desc = (rawDesc ?? "").trim().replace(/\s+/g, " ");
+  const desc = cleanBrand(rawDesc).trim().replace(/\s+/g, " ");
   if (desc.length > MAX_DESC) {
     if (isDev) warnLength("description", desc.length, MAX_DESC, route, desc);
-    return truncateOnWord(desc, MAX_DESC);
+    return fitSeoDescription(desc);
   }
   if (isDev && desc.length > 0 && desc.length < MIN_DESC) {
     warnLength("description", desc.length, MIN_DESC, route, desc);
@@ -83,7 +85,7 @@ export function assertMetaLengths(
   description: string,
 ): void {
   if (!isDev) return;
-  if (title.length > MAX_TITLE) {
+  if (title.length > MAX_TITLE && title.trim() !== OWNER_APPROVED_EXACT_TITLE) {
     warnLength("title", title.length, MAX_TITLE, route, title);
   }
   if (description.length > MAX_DESC) {
@@ -100,7 +102,13 @@ function warnLength(
   route: string | undefined,
   value: string,
 ): void {
-   
+  const location = route ? ` for ${route}` : "";
+  const preview = value.length > 120 ? `${value.slice(0, 117)}…` : value;
+  // Authoring feedback only: this is guarded by isDev at the call sites and
+  // never changes rendered metadata or production behaviour.
+  console.warn(
+    `[seo] ${kind}${location} is ${actual} characters (limit ${max}): ${preview}`,
+  );
 }
 
 export const SEO_LIMITS = {

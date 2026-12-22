@@ -3,6 +3,8 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   buildPageTitle,
+  clipText,
+  extractBlogFaqs,
   looksTruncatedMeta,
   pickHeadline,
   resolveOgImage,
@@ -16,8 +18,9 @@ describe("generate-blog-head-data title + ogImage", () => {
     };
     expect(looksTruncatedMeta(row.meta_title, row.title)).toBe(true);
     expect(pickHeadline(row)).toBe(row.title);
+    // 71 characters: shortened at the colon rather than clipped mid-phrase.
     expect(buildPageTitle(pickHeadline(row))).toBe(
-      "Supporting a Partner With Arthritis: Practical and Emotional Strategies",
+      "Supporting a Partner With Arthritis",
     );
   });
 
@@ -42,6 +45,15 @@ describe("generate-blog-head-data title + ogImage", () => {
     );
   });
 
+  it("does not cut a description inside a word", () => {
+    const source = "What arthritis blood tests show and don't: CRP, ESR and the rest of a longer monitoring note for adults.";
+    const clipped = clipText(source, 42);
+    expect(clipped.endsWith("…")).toBe(true);
+    expect(clipped).not.toMatch(/don…$/);
+    expect(clipped).not.toMatch(/\bdon…?$/);
+    expect(clipped.startsWith("What arthritis blood tests show")).toBe(true);
+  });
+
   it("falls back to /og/landing-share.png only when no cover and no image_url", () => {
     expect(resolveOgImage("missing-slug", null, {})).toBe(
       "https://livingwitharthritis.org.uk/og/landing-share.png",
@@ -58,5 +70,23 @@ describe("generate-blog-head-data catalog preference", () => {
     expect(src).toMatch(/Catalog is source of truth/);
     expect(src).toMatch(/readPublishedBlogPosts/);
     expect(src).not.toMatch(/blogArticles\.json/);
+  });
+});
+
+
+describe("complete build-side FAQ answers", () => {
+  it("keeps all authored PIP wording beyond 500 characters", () => {
+    const pip = JSON.parse(readFileSync(resolve("src/content/blog/posts/pip-for-arthritis-uk.json"), "utf8"));
+    const actual = extractBlogFaqs(pip.content);
+    expect(actual).toHaveLength(3);
+    expect(actual.map((faq: { a: string }) => faq.a.length)).toEqual([845, 1220, 699]);
+    const head = JSON.parse(readFileSync(resolve("scripts/blog-head-data.json"), "utf8"));
+    expect(head["/blog/pip-for-arthritis-uk"].faqs).toEqual(actual);
+  });
+
+  it("does not cut a long Markdown answer mid-word", () => {
+    const answer = "Complete authored sentence. ".repeat(30).trim();
+    const faqs = extractBlogFaqs("## Does this preserve the whole answer?\n\n" + answer + "\n\n## Next section\nOther text.");
+    expect(faqs).toEqual([{ q: "Does this preserve the whole answer?", a: answer }]);
   });
 });

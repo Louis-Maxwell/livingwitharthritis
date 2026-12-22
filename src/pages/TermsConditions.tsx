@@ -40,14 +40,14 @@ const TermsConditions = () => (
         <meta property="og:image:alt" content="Terms & Conditions | Living With Arthritis" />
         <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageHero
         gradient="from-muted/30 via-background to-muted/10"
         pattern="grid"
         badge={
           <Badge className="bg-muted text-muted-foreground border-0 text-xs font-bold px-3 py-1.5">
-            <FileText className="w-3 h-3 mr-1.5" /> Last updated: September 2026
+            <FileText aria-hidden="true" className="w-3 h-3 mr-1.5" /> Last updated: September 2026
           </Badge>
         }
         title="Terms & Conditions"
@@ -112,7 +112,7 @@ const TermsConditions = () => (
               We make every effort to ensure our content is accurate, evidence-based, and up to date,
               but we do not guarantee the completeness or reliability of any information on the site.
               Using the site does not create a clinician–patient relationship with the charity or its
-              clinical lead unless separately agreed.
+              clinical reviewers unless separately agreed.
             </p>
           </section>
 

@@ -1,38 +1,46 @@
-﻿import { Helmet } from "react-helmet-async";
+import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
+import { Helmet } from "react-helmet-async";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import Header from "@/components/Header";
+import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { Suspense } from "react";
 import { Link } from "react-router-dom";
 import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
-import AnswerBox from "@/components/seo/AnswerBox";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_DIET } from "@/data/clinical/ukCitations";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
+import KeyFactsTable, { QuestionHeadings } from "@/components/seo/KeyFactsTable";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
 const DIET_GUIDE_FAQS = [
   { question: "What is an anti-inflammatory diet for arthritis in the UK?", answer: "An anti-inflammatory diet for arthritis is essentially a Mediterranean-style pattern: plenty of vegetables, fruit, wholegrains, extra virgin olive oil, oily fish, nuts, pulses and herbs, with less ultra-processed food, sugary drinks and excess red or processed meat. NHS and UK charity guidance support this pattern for general health; it may help some people with joint symptoms but does not replace prescribed treatment." },
-  { question: "What is the best arthritis diet advice in the UK?", answer: "The strongest evidence points to a Mediterranean / anti-inflammatory pattern plus, for knee osteoarthritis, gradual weight loss where appropriate (often discussed as around 5–10% of body weight with a clinician). Focus on oily fish twice weekly, olive oil, colourful plants and limiting ultra-processed foods — not miracle single foods." },
+  { question: "What is the best arthritis diet advice in the UK?", answer: "The NHS advises a healthy, balanced diet and a healthy weight. NICE NG226 says that if you have osteoarthritis and are living with overweight or obesity, any weight loss is likely to help, and losing 10% of body weight is likely to be better than 5%. No single food is a cure." },
   { question: "What is the best diet for arthritis in the UK?", answer: "The Mediterranean diet has the strongest evidence base for arthritis. It is rich in vegetables, fruits, wholegrains, olive oil, oily fish, nuts and pulses, and limits red meat, sugar and processed food. NHS and Arthritis UK (formerly Versus Arthritis) guidance supports Mediterranean-style eating for general health; individual results vary." },
   { question: "What foods make arthritis worse?", answer: "Ultra-processed foods, sugary drinks, refined carbohydrates, processed meats, excessive red meat and high-omega-6 vegetable oils are linked to higher inflammation. For gout specifically, alcohol (especially beer) and high-purine foods like organ meats and shellfish can trigger flares." },
   { question: "Does turmeric really help arthritis?", answer: "Some clinical trials of standardised curcumin extracts suggest modest pain benefit for knee osteoarthritis for some people. Cooking turmeric is healthy, but study products differ from kitchen spice. Supplements can interact with medicines (including blood-thinners) — ask a pharmacist or your clinician before starting any high-dose curcumin product." },
-  { question: "How much oily fish should I eat with arthritis?", answer: "At least 2 portions per week, with one being oily (salmon, mackerel, sardines, trout). If you don't eat fish, a daily algae-based or fish-oil supplement providing 2–4 g of combined EPA and DHA is the closest equivalent." },
-  { question: "Can losing weight reduce arthritis pain?", answer: "Yes — for knee osteoarthritis, losing 5–10% of body weight produces clinically meaningful pain and function gains. Every 1 kg lost reduces knee load by about 4 kg with each step. Combined with exercise, weight loss is the most effective non-drug treatment for knee OA." },
-  { question: "Are supplements like glucosamine and collagen worth taking?", answer: "Evidence is mixed and product quality varies. Some trials of glucosamine sulphate or hydrolysed collagen report modest joint comfort benefits; neither replaces diet, exercise, weight management or prescribed treatment. Discuss with a pharmacist if you take other medicines." },
+  { question: "How much oily fish should I eat with arthritis?", answer: "The NHS Eatwell Guide includes fish. A practical pattern is at least two portions a week, with one being oily, such as salmon, mackerel, sardines or trout, unless you have been advised otherwise. If you do not eat fish, ask a pharmacist before taking a supplement." },
+  { question: "Can losing weight reduce arthritis pain?", answer: "If you have osteoarthritis and are living with overweight or obesity, NICE NG226 says weight loss improves quality of life and physical function, and reduces pain. Any amount is likely to help, and losing 10% of body weight is likely to be better than 5%. Exercise remains a core treatment." },
+  { question: "Are supplements like glucosamine and collagen worth taking?", answer: "NICE guideline NG226 says glucosamine should not be offered to manage osteoarthritis because there is no strong evidence that it helps. Evidence for collagen is limited and product quality varies. No supplement replaces exercise, weight management or prescribed treatment. Check with a GP or pharmacist before starting one, especially if you take other medicines." },
+  { question: "Can diet cure arthritis?", answer: "No. No food, supplement or eating pattern cures arthritis. Diet is one part of self-management, alongside exercise, pacing, weight management and any treatment your GP or rheumatology team recommends." },
+  { question: "Should I speak to someone before changing my diet?", answer: "Yes, if you have other health conditions, take regular medicines, or plan to cut out whole food groups. Speak to your GP, pharmacist or a registered dietitian. Call NHS 111 for urgent advice, or 999 in an emergency." },
 ];
 
 const CONTENT = `
+<h2 id="best-diet-for-arthritis">Best diet for arthritis</h2>
+<p>No single diet cures arthritis. A balanced pattern, with weight support if you are overweight, is the practical starting point recommended alongside the NHS and NICE guidance below.</p>
 <h2 id="diet-and-arthritis">Why Diet Matters for Arthritis</h2>
 <p>The relationship between diet and arthritis is one of the most researched areas in rheumatology. While no single food can cure arthritis, mounting evidence demonstrates that what you eat can significantly influence <strong>inflammation levels, pain intensity, joint stiffness, disease activity</strong> and even the effectiveness of medications. Reviews of Mediterranean-style and anti-inflammatory dietary patterns (including work summarised for clinicians in journals such as <em>Nutrients</em>) suggest diet can support lower pain and inflammatory markers for some people — effects vary, and diet does not replace prescribed treatment.</p>
-<p>For people with osteoarthritis, diet also plays a critical role in <strong>weight management</strong>. Excess weight is the single most modifiable risk factor for OA: every 1 kg of body weight lost reduces the load on each knee by approximately <strong>4 kg</strong> with every step (Messier et al., 2013). For overweight individuals with knee OA, losing just <strong>5–10% of body weight</strong> can produce clinically meaningful reductions in pain and improvements in function.</p>
+<p>For people with osteoarthritis who are living with overweight or obesity, <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a> says weight loss improves quality of life and physical function, and reduces pain. Any amount of weight loss is likely to help, and losing 10% of body weight is likely to be better than 5%. Agree a realistic goal with your GP.</p>
 
 <h2 id="mediterranean-diet">The Mediterranean Diet: The Gold Standard</h2>
 <p>The Mediterranean diet is the most extensively studied dietary pattern for arthritis and chronic inflammation. It consistently outperforms other diets in clinical trials for reducing inflammatory markers, joint pain and cardiovascular risk — which is elevated in people with inflammatory arthritis.</p>
@@ -50,11 +58,11 @@ const CONTENT = `
 <li><strong>Limited red meat</strong> — no more than 1–2 portions per week; processed meats avoided</li>
 <li><strong>Limited sugar and refined carbohydrates</strong> — these promote inflammation</li>
 </ul>
-<p>A landmark 2023 trial in <em>Annals of the Rheumatic Diseases</em> found that RA patients following a Mediterranean diet for 16 weeks experienced a <strong>significant reduction in DAS28 scores</strong> (a composite measure of disease activity) compared to controls, with improvements in fatigue and quality of life.</p>
+<p><a href="https://www.nice.org.uk/guidance/ng100/chapter/Recommendations">NICE NG100</a> says there is no strong evidence that changing your diet will improve rheumatoid arthritis. It still describes a Mediterranean-style pattern people can be encouraged to follow: more bread, fruit, vegetables and fish, less meat, and plant oils instead of butter and cheese. Diet does not replace prescribed treatment.</p>
 
 <h2 id="anti-inflammatory-foods">Key Anti-Inflammatory Foods</h2>
 <h3 id="omega-3-fatty-acids">Omega-3 Fatty Acids</h3>
-<p>Omega-3s are the most well-evidenced dietary component for arthritis. EPA and DHA — found primarily in oily fish — are converted into anti-inflammatory compounds called resolvins and protectins that actively help resolve inflammation. A 2017 meta-analysis in the <em>British Journal of Clinical Pharmacology</em> found that fish oil supplementation (2–4 g/day of combined EPA/DHA) significantly reduced joint pain, morning stiffness and NSAID use in RA patients.</p>
+<p>Omega-3s are the most well-evidenced dietary component for arthritis. EPA and DHA — found primarily in oily fish — are converted into anti-inflammatory compounds called resolvins and protectins that actively help resolve inflammation. Oily fish is the food source the NHS includes in a balanced diet. This page does not recommend a supplement dose. Ask a pharmacist before taking fish oil, especially if you take blood thinners.</p>
 <p><strong>Best food sources:</strong></p>
 <ul>
 <li>Salmon (wild-caught) — 2.2 g omega-3 per 100 g</li>
@@ -68,17 +76,17 @@ const CONTENT = `
 <p><strong>Recommendation:</strong> Aim for 2 portions of oily fish per week plus daily plant sources. If you don't eat fish, consider an algae-based omega-3 supplement (providing EPA/DHA directly).</p>
 
 <h3 id="turmeric-and-curcumin">Turmeric and Curcumin</h3>
-<p>Turmeric's active compound, curcumin, is one of the most extensively studied natural anti-inflammatory agents. It works by blocking NF-ÎºB — a master regulator of inflammation — and inhibiting COX-2 and LOX enzymes (similar mechanisms to NSAIDs like ibuprofen). A 2016 systematic review and meta-analysis published in the <em>Journal of Medicinal Food</em> concluded that <strong>1,000 mg/day of curcumin</strong> significantly reduced pain and improved function in knee OA patients.</p>
+<p>Turmeric is a cooking spice. Concentrated curcumin supplements are a different product, and <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a> does not recommend them as an osteoarthritis treatment. A <a href="https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis">Cochrane review published in November 2026</a> found low-certainty evidence that turmeric may make little or no difference to knee osteoarthritis pain. Ask a pharmacist before taking a supplement, and do not stop prescribed treatment.</p>
 <p>Key considerations:</p>
 <ul>
-<li>Curcumin has poor bioavailability on its own — pairing with <strong>black pepper (piperine)</strong> increases absorption by up to <strong>2,000%</strong></li>
+<li>Some concentrated products add piperine from black pepper to increase curcumin absorption. That can also change interactions with medicines. Ask a pharmacist before using one.</li>
 <li>Study curcumin products differ from cooking turmeric — ask a clinician or pharmacist before using concentrated supplements</li>
-<li>Some trials show curcumin provides comparable pain relief to diclofenac with fewer side effects</li>
+<li>Do not treat a supplement as a substitute for a prescribed anti-inflammatory</li>
 <li>Consult your doctor if taking blood thinners or diabetes medication, as curcumin may interact</li>
 </ul>
 
 <h3 id="ginger">Ginger</h3>
-<p>Ginger contains gingerols and shogaols — bioactive compounds with anti-inflammatory and analgesic properties. A 2015 meta-analysis of 5 randomised controlled trials found that ginger supplementation (500–1,000 mg/day) significantly reduced OA pain compared to placebo. Fresh ginger can be used in cooking (1–2 cm fresh root daily) or as a tea.</p>
+<p>Ginger is a cooking spice. Trial evidence for ginger supplements in osteoarthritis is limited, and products can interact with medicines. Use it in food if you like it, and ask a pharmacist before taking a concentrated supplement.</p>
 
 <h3 id="berries-and-antioxidants">Berries and Antioxidant-Rich Foods</h3>
 <p>Berries — particularly blueberries, strawberries, cherries and blackcurrants — are rich in anthocyanins, powerful antioxidants that reduce oxidative stress and inflammation. Tart cherry juice has been specifically studied for gout, where it has been shown to reduce uric acid levels and flare frequency. Other antioxidant-rich foods include dark leafy greens (kale, spinach), beetroot, sweet potatoes and dark chocolate (70%+ cocoa).</p>
@@ -100,16 +108,17 @@ const CONTENT = `
 <p>These are the most widely used OA supplements in the UK. Evidence is mixed: a 2018 Cochrane review found glucosamine provides <strong>small, uncertain benefits</strong> for pain compared to placebo. Chondroitin alone showed similarly modest effects. Combined glucosamine/chondroitin may offer slightly better outcomes, but the evidence is not strong enough for NICE to recommend routine use.</p>
 
 <h3>Collagen (Hydrolysed)</h3>
-<p>Emerging research suggests hydrolysed collagen peptides (10 g/day) may modestly reduce joint pain and stiffness in OA. A 2019 meta-analysis in <em>International Orthopaedics</em> found statistically significant improvements in pain and function, though effect sizes were small. Collagen is generally well-tolerated.</p>
+<p>Evidence for collagen in osteoarthritis is mixed and still developing. Some trials and meta-analyses report small average improvements in pain and function, but products and doses vary and results are inconsistent. A dose of 10 g a day has been used in some studies; it is not an established recommended dose. Collagen is not a substitute for therapeutic exercise, weight management where appropriate, or prescribed treatment. Ask a pharmacist or clinician before taking it, especially if you have allergies or take other medicines.</p>
 
 <h3>Vitamin D</h3>
-<p>Vitamin D deficiency is extremely common in the UK (affecting up to <strong>1 in 5 adults</strong>) and is associated with worse arthritis outcomes. The health service recommends all UK adults take a <strong>10 mcg (400 IU) vitamin D supplement daily</strong> during autumn and winter. People with inflammatory arthritis may benefit from higher doses (discuss with your doctor).</p>
+<p>Low vitamin D status is common. In the National Diet and Nutrition Survey 2019 to 2023, 18% of adults aged 19 to 64 and 12% of adults aged 65 and over had a blood vitamin D level below 25 nmol/L, the level linked with increased risk of poor bone and muscle health. NHS advice is that everyone should consider a daily supplement containing 10 micrograms (400 IU) of vitamin D during autumn and winter; some people at higher risk should consider one throughout the year. Do not take a higher dose for arthritis unless a clinician advises it for you.</p>
 
 <h3>Fish Oil (Omega-3 Supplements)</h3>
-<p>If you don't consume enough oily fish, a high-quality fish oil supplement providing <strong>1–3 g of combined EPA/DHA daily</strong> is the most well-evidenced supplement for arthritis. Look for purified, sustainably sourced products with high EPA content. Algae-based alternatives are equally effective for vegetarians and vegans.</p>
+<p>Oily fish is the preferred food source of EPA and DHA. Omega-3 supplements are not routinely recommended for everyone, and there is no single supplement dose proven for all types of arthritis. If you do not eat oily fish and are considering a supplement, ask a pharmacist, GP or dietitian what is suitable for you, especially if you take blood-thinning medicines. Higher-dose omega-3 has mainly been studied in rheumatoid arthritis and should not replace prescribed treatment.</p>
+<p>Some rheumatoid arthritis trials used at least 2.7 g a day for at least three months and found reduced use of anti-inflammatory painkillers, but effects on joint counts, stiffness and function were not conclusive in that analysis.</p>
 
 <h2 id="sample-meal-plan">Sample 7-Day Anti-Inflammatory Meal Plan</h2>
-<p>This plan follows Mediterranean diet principles and provides approximately 1,800–2,000 kcal/day:</p>
+<p>This plan follows a Mediterranean-style pattern. Portions should fit your appetite, weight goal and any advice from a dietitian. It is an example, not a prescription:</p>
 <h3>Day 1</h3>
 <ul>
 <li><strong>Breakfast:</strong> Overnight oats with blueberries, walnuts, chia seeds and honey</li>
@@ -176,6 +185,30 @@ const CONTENT = `
 </ul>
 <p>Blend until smooth. This provides omega-3 (flaxseed), betalains (beetroot), anthocyanins (berries), gingerols (ginger) and curcumin (turmeric) — a powerhouse of anti-inflammatory compounds in one glass.</p>
 
+<h2 id="eat-more-eat-less">Eat more, eat less: a quick swap guide</h2>
+<p>This is a practical summary of everyday swaps, not a strict list. No single food causes or cures arthritis.</p>
+<table>
+<thead><tr><th>Food group</th><th>Eat more</th><th>Eat less</th></tr></thead>
+<tbody>
+<tr><td>Fats</td><td>Olive oil, oily fish, nuts</td><td>Fried food and foods with trans fats</td></tr>
+<tr><td>Protein</td><td>Fish, lentils, beans, eggs</td><td>Processed meats such as bacon and sausages</td></tr>
+<tr><td>Carbohydrates</td><td>Wholegrains and oats</td><td>White bread, pastries and sugary cereals</td></tr>
+<tr><td>Drinks</td><td>Water and unsweetened tea</td><td>Sugary drinks and too much alcohol</td></tr>
+</tbody>
+</table>
+<h2 id="nutrition-quick-tips">Nutrition quick tips</h2>
+<ul>
+<li><strong>Eat oily fish:</strong> the NHS recommends at least 2 portions of fish a week, one of them oily, such as salmon, mackerel or sardines. Tinned fish counts.</li>
+<li><strong>Use olive oil:</strong> choose olive or other plant oils instead of butter where you can.</li>
+<li><strong>Add fruit:</strong> frozen supermarket berries count towards your 5 A Day.</li>
+<li><strong>Go green:</strong> add a portion of vegetables, such as frozen spinach, to one meal today.</li>
+<li><strong>Cook with spices:</strong> turmeric or ginger can flavour food. Supplements are optional and are not a cure.</li>
+<li><strong>Drink well:</strong> water or unsweetened tea instead of sugary drinks.</li>
+</ul>
+<h2 id="condition-specific-diets">Diet for specific types of arthritis</h2>
+<p>Read the condition guides for advice that applies to your type of arthritis: <a href="/conditions/osteoarthritis">osteoarthritis</a>, <a href="/conditions/rheumatoid-arthritis">rheumatoid arthritis</a>, <a href="/conditions/gout">gout</a> and <a href="/conditions/lupus">lupus</a>. Condition-specific diet pages include <a href="/conditions/reactive-arthritis/diet">diet for reactive arthritis</a>, <a href="/conditions/ankylosing-spondylitis/diet">diet for ankylosing spondylitis</a>, <a href="/conditions/gout/diet">diet for gout</a> and <a href="/conditions/knee-arthritis/diet">diet for knee arthritis</a>. For meal ideas, see the <a href="/diet/mediterranean-diet-for-arthritis">7-day Mediterranean plan</a> and <a href="/diet/foods-to-avoid-with-arthritis">foods to limit</a>. For supplements, see the <a href="/supplements">supplements hub</a>.</p>
+<p>Speak to your GP, pharmacist or a registered dietitian before changing your diet if you have other health conditions, take regular medicines, or plan to cut out whole food groups.</p>
+
 <h2 id="sources-diet">Sources &amp; Disclaimer</h2>
 <p>This guide is based on evidence from NICE guidelines (NG226), systematic reviews published in <em>Nutrients</em>, <em>Annals of the Rheumatic Diseases</em>, <em>British Journal of Clinical Pharmacology</em>, <em>Journal of Medicinal Food</em>, and guidance from the British Dietetic Association. Statistics cited are from the most recent publications available as of 2024. This information is for educational purposes only. Always consult a registered dietitian or your GP before making significant dietary changes, especially if you take medication.</p>
 `;
@@ -186,12 +219,12 @@ export default function DietGuide() {
   return (
     <>
       <Helmet>
-        <title>Arthritis Diet UK | Mediterranean Eating Guide</title>
-        <meta name="description" content="Explore UK arthritis diet guidance: Mediterranean meals, omega-3, foods to limit, supplement evidence and a sample meal plan from Living With Arthritis." />
+        <title>Arthritis Diet: Mediterranean Foods, Limits and Meal Plan</title>
+        <meta name="description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en_GB" />
-      <meta property="og:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta property="og:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta property="og:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta property="og:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/guides/diet" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -200,8 +233,8 @@ export default function DietGuide() {
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Best arthritis diet advice UK – Anti-inflammatory Mediterranean diet" />
-      <meta name="twitter:description" content="Evidence-based guide to the best diet for arthritis: Mediterranean diet, anti-inflammatory foods, omega-3s, turmeric, supplements, sample meal plans and weight management tips for UK patients." />
+      <meta name="twitter:title" content="Arthritis Diet: Mediterranean Foods, Limits and Meal Plan" />
+      <meta name="twitter:description" content="Arthritis diet guide: Mediterranean-style meals, omega-3 foods, what to limit, supplement evidence and a practical sample meal plan to follow." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
       <PageSchema
@@ -216,36 +249,47 @@ export default function DietGuide() {
           { name: "Diet Guide" },
         ]}
         faqs={DIET_GUIDE_FAQS}
-        lastReviewed="2026-09-17"
+
         idPrefix="diet-guide"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <PageBreadcrumb segments={[{ label: "Guides", href: "/guides" }, { label: "Diet" }]} />
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
-          title="Best arthritis diet advice UK: anti-inflammatory Mediterranean guide"
+          lead={<DirectAnswerCapsule route="/guides/diet" />}
+          title="Arthritis diet: Mediterranean eating guide"
           subtitle="Evidence-based anti-inflammatory and Mediterranean eating for arthritis in the UK — what helps, what to limit, omega-3s, supplements and a practical meal plan."
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <p className="speakable-intro text-lg text-muted-foreground leading-relaxed mb-6">
-            Best arthritis diet advice UK: an anti-inflammatory Mediterranean pattern — vegetables, oily fish, olive oil, wholegrains and pulses — is the best-evidenced approach. It may support joint comfort for some people but does not replace prescribed treatment.
+          <p className="answer-first speakable-intro text-lg text-muted-foreground leading-relaxed mb-6">
+            No diet cures arthritis. The NHS advises a balanced diet and a healthy weight, because extra weight strains joints. For osteoarthritis, NICE says any weight loss is likely to help if you are overweight, and losing more is likely to help more.
           </p>
-          <AeoEnhancement route="/guides/diet" />
+          <KeyFactsTable
+            caption="Diet and arthritis: key facts"
+            rows={[
+              { fact: "Cure", detail: "No food pattern cures arthritis or replaces prescribed treatment." },
+              { fact: "NHS advice", detail: "Eat a healthy, balanced diet and keep to a healthy weight, because extra weight strains joints." },
+              { fact: "Osteoarthritis", detail: "If you are living with overweight or obesity, any weight loss is likely to help. Losing 10% of body weight is likely to be better than 5%." },
+              { fact: "Rheumatoid arthritis", detail: "NICE says there is no strong evidence that changing your diet will improve the arthritis. A Mediterranean-style pattern can still be encouraged." },
+              { fact: "Fish", detail: "The NHS Eatwell Guide includes fish. Aim for at least two portions a week, including one oily fish, unless you have been advised otherwise." },
+              { fact: "Supplements", detail: "NICE says not to offer glucosamine for osteoarthritis. Check any supplement with a pharmacist." },
+            ]}
+            sources={[
+              { href: "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations", label: "NICE NG226" },
+              { href: "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations", label: "NICE NG100" },
+              { href: "https://www.nhs.uk/conditions/arthritis/", label: "NHS: arthritis" },
+            ]}
+          />
+          <ClusterCanonicalNotice path="/guides/diet" />
+          <QuestionHeadings items={DIET_GUIDE_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
+          <AeoEnhancement route="/guides/diet" hideReviewBadge />
           <TopicClusterNav path="/guides/diet" />
-          <AnswerBox
-            question="What is the best diet for arthritis joint pain?"
-            reviewed="2026-06-13"
-          >
-            <p>
-              The best diet for arthritis is the <strong>Mediterranean diet</strong> — rich in
-              vegetables, fruit, wholegrains, olive oil, oily fish, nuts and pulses. NHS and Arthritis UK (formerly Versus Arthritis) guidance supports a Mediterranean-style pattern for general health and joint-friendly eating. For
-              osteoarthritis, gradual weight loss where appropriate (often discussed as around 5–10% of body weight with a clinician) can ease load on weight-bearing joints — this is educational, not a personal target.
-            </p>
-          </AnswerBox>
+
           <TableOfContents html={html} />
-          <article className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }} />
-          <section id="diet-guide-faq" className="mt-16 pt-8 border-t border-border/30">
-            <h2 className="font-display font-bold text-2xl mb-6">Frequently asked questions</h2>
+          <ArticleHtmlWithNextStep html={html} path="/guides/diet" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
+          <section id="diet-guide-faq" aria-labelledby="diet-faq-heading" className="mt-16 pt-8 border-t border-border/30">
+            <h2 id="diet-faq-heading" className="font-display font-bold text-2xl mb-6">Frequently asked questions</h2>
             <FaqAccordion
               idPrefix="diet-guide-faq"
               items={DIET_GUIDE_FAQS}
@@ -259,9 +303,9 @@ export default function DietGuide() {
                 <p className="text-xs text-primary font-bold mb-1">Next Guide →</p>
                 <p className="font-bold text-foreground">Exercise Guide for Arthritis</p>
               </Link>
-              <Link to="/diet" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
-                <p className="text-xs text-primary font-bold mb-1">Interactive →</p>
-                <p className="font-bold text-foreground">Visit the Diet Hub</p>
+              <Link to="/diet/mediterranean-diet-for-arthritis" className="p-5 rounded-xl border border-border/30 bg-card hover:shadow-md transition-all hover:-translate-y-0.5">
+                <p className="text-xs text-primary font-bold mb-1">Meal plan →</p>
+                <p className="font-bold text-foreground">7-day Mediterranean meal plan</p>
               </Link>
             </div>
           </div>
@@ -270,12 +314,11 @@ export default function DietGuide() {
       
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_DIET} />
-        <EducationalDisclaimerBox lastReviewed="2026-09-17" />
+        <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       </div>
+      <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/diet" />
       <Suspense fallback={null}><Footer /></Suspense>
     </>
   );
 }
-
-

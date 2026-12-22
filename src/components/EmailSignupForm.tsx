@@ -1,7 +1,7 @@
-import { memo, useState } from "react";
+import { memo, useId, useState } from "react";
 import { CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 import { toast } from "sonner";
-import { trackEvent, trackNewsletterSignup } from "@/lib/analytics";
+import { trackEvent } from "@/lib/analytics";
 import { subscribeNewsletter } from "@/lib/backendSubmit";
 import { CONTACT_EMAILS } from "@/config/contact";
 import { reportFormFailure } from "@/lib/errorReporting";
@@ -11,7 +11,8 @@ interface EmailSignupFormProps {
   label?: string;
   buttonText?: string;
   sequence?: string;
-  onSuccess?: () => void;
+  /** Called after a signup. `via` is "formsubmit" (confirmed by the form service) or "mailto" (mail app opened; not confirmed). */
+  onSuccess?: (via: "formsubmit" | "mailto") => void;
   compact?: boolean;
   className?: string;
 }
@@ -27,7 +28,10 @@ const EmailSignupForm = memo(({
   compact = false,
   className = "",
 }: EmailSignupFormProps) => {
+  const inputId = useId();
+  const errorId = `${inputId}-error`;
   const [email, setEmail] = useState("");
+  const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -38,6 +42,7 @@ const EmailSignupForm = memo(({
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (loading || success) return;
+    if (!consent) { setError("Please choose whether you want these emails before sending."); return; }
 
     const addr = email.trim().toLowerCase();
     if (!EMAIL_RE.test(addr)) {
@@ -49,30 +54,29 @@ const EmailSignupForm = memo(({
 
     setLoading(true);
     setError(null);
+    trackEvent("newsletter_attempt", { sequence });
 
     try {
-      const result = await subscribeNewsletter({ email: addr, source: sequence });
+      const result = await subscribeNewsletter({ email: addr, source: sequence, consent: true });
       if (result.ok && result.via === "formsubmit") {
-        trackNewsletterSignup();
-        trackEvent("email_signup", { sequence, via: "formsubmit" });
+        trackEvent("email_signup", { method: "newsletter", sequence_id: sequence });
         setSuccessCopy(
-          "Request emailed to the charity inbox — nothing is stored in a website database.",
+          "Request accepted by the email service. Newsletter membership is not yet confirmed.",
         );
         setSuccess(true);
         setEmail("");
         toast.message(result.message);
-        onSuccess?.();
+        onSuccess?.("formsubmit");
         setTimeout(() => setSuccess(false), 10000);
       } else if (result.via === "mailto") {
-        trackNewsletterSignup();
-        trackEvent("email_signup", { sequence, via: "mailto" });
+        trackEvent("newsletter_mailto_open", { sequence, via: "mailto" });
         setSuccessCopy(
           "Almost there — please send the email that opened so we can add you.",
         );
         setSuccess(true);
         setEmail("");
         toast.message(result.message);
-        onSuccess?.();
+        onSuccess?.("mailto");
         setTimeout(() => setSuccess(false), 8000);
       } else if (result.via === "throttled") {
         setError(null);
@@ -97,9 +101,20 @@ const EmailSignupForm = memo(({
     }
   };
 
+  const consentControl = (
+    <label className="flex items-start gap-2 text-xs text-foreground leading-relaxed">
+      <input type="checkbox" checked={consent} onChange={e => setConsent(e.target.checked)}
+        className="mt-1 h-4 w-4 shrink-0 accent-primary" />
+      <span>I want educational emails and campaign updates from Living With Arthritis.
+        I can unsubscribe by emailing {CONTACT_EMAILS.info}. My email address and request go through FormSubmit to our inbox.
+        Do not enter another person's email. <a href="/privacy" className="underline text-foreground">Privacy policy</a>.</span>
+    </label>
+  );
+
   if (compact) {
     return (
-      <form onSubmit={handleSubmit} className={`flex gap-2 items-stretch ${className}`} noValidate>
+      <form onSubmit={handleSubmit} className={`flex flex-col gap-2 ${className}`} noValidate>
+        <div className="flex gap-2 items-stretch">
         <input
           type="email"
           value={email}
@@ -112,21 +127,24 @@ const EmailSignupForm = memo(({
           disabled={loading || success}
           autoComplete="email"
           aria-invalid={!!error}
-          aria-describedby={error ? "email-signup-compact-err" : undefined}
+          aria-describedby={error ? errorId : undefined}
           className="flex-1 min-h-11 px-4 py-2 rounded-full bg-background border border-border text-sm placeholder:text-muted-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 disabled:opacity-50"
           aria-label="Email address"
         />
         <button
           type="submit"
-          disabled={loading || success || !email.trim()}
+          disabled={loading || success || !email.trim() || !consent}
           className="min-h-11 min-w-11 px-5 rounded-full bg-primary text-primary-foreground font-semibold text-sm hover:bg-primary/90 transition-colors disabled:opacity-50 inline-flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-          aria-label={loading ? "Sending request" : success ? "Request sent" : "Join newsletter"}
+          aria-label={loading ? "Sending request" : success ? successCopy : "Join newsletter"}
         >
           {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : null}
-          {success ? "Sent" : loading ? "Sending…" : "Join"}
+          {success ? "Check email" : loading ? "Sending…" : "Join"}
         </button>
+        </div>
+        {consentControl}
+        {success ? <span role="status" className="sr-only">{successCopy}</span> : null}
         {error ? (
-          <span id="email-signup-compact-err" className="sr-only" role="alert">
+          <span id={errorId} className="sr-only" role="alert">
             {error}
           </span>
         ) : null}
@@ -139,10 +157,10 @@ const EmailSignupForm = memo(({
       <form onSubmit={handleSubmit} className="space-y-4" noValidate>
         {label && (
           <div>
-            <label htmlFor="email-signup" className="block text-sm font-semibold text-foreground mb-2">
+            <label htmlFor={inputId} className="block text-sm font-semibold text-foreground mb-2">
               {label}
             </label>
-            <p className="text-xs text-foreground/60 mb-3">
+            <p className="text-xs text-foreground mb-3">
               Practical guides and campaign updates when we have something useful to share. Unsubscribe anytime.
             </p>
           </div>
@@ -153,14 +171,15 @@ const EmailSignupForm = memo(({
             <CheckCircle2 className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <p className="font-semibold text-emerald-900 text-sm">{successCopy}</p>
-              <p className="text-xs text-emerald-800 mt-1">We do not save signups in a website database. Delivery is by email to the charity inbox (or a draft if email delivery is unavailable).</p>
+              <p className="text-xs text-emerald-800 mt-1">We do not save signups in a website database. Delivery is by email to our inbox (or a draft if email delivery is unavailable).</p>
             </div>
           </div>
         ) : (
           <>
+            {consentControl}
             <div className="flex flex-col sm:flex-row gap-2">
               <input
-                id="email-signup"
+                id={inputId}
                 type="email"
                 value={email}
                 onChange={(e) => {
@@ -172,13 +191,13 @@ const EmailSignupForm = memo(({
                 disabled={loading}
                 autoComplete="email"
                 aria-invalid={!!error}
-                aria-describedby={error ? "email-signup-err" : undefined}
+                aria-describedby={error ? errorId : undefined}
                 className="flex-1 min-h-11 px-4 py-3 rounded-lg bg-background border border-border text-sm placeholder:text-muted-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 disabled:opacity-50"
                 aria-label="Email address"
               />
               <button
                 type="submit"
-                disabled={loading || !email.trim()}
+                disabled={loading || !email.trim() || !consent}
                 className="min-h-11 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold text-sm hover:bg-primary/90 transition-colors disabled:opacity-50 shadow-lg shadow-primary/20 inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 {loading ? (
@@ -193,13 +212,13 @@ const EmailSignupForm = memo(({
             </div>
 
             {error && (
-              <div id="email-signup-err" className="rounded-lg bg-red-500/10 border border-red-200 p-3 flex gap-2" role="alert">
+              <div id={errorId} className="rounded-lg bg-red-500/10 border border-red-200 p-3 flex gap-2" role="alert">
                 <AlertCircle className="w-4 h-4 text-red-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="text-xs text-red-700">{error}</p>
               </div>
             )}
 
-            <p className="text-[11px] text-muted-foreground leading-relaxed">
+            <p className="text-xs text-muted-foreground leading-relaxed">
               Educational emails from Living With Arthritis (charity 1218461).
               Unsubscribe anytime. See our{" "}
               <a href="/privacy" className="underline hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">

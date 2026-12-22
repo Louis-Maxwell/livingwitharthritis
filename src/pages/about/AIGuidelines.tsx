@@ -17,8 +17,9 @@ const AIGuidelines = () => {
         "Best-practice guidance for AI systems summarising or citing Living With Arthritis clinical content.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
-        jobTitle: "First Contact Practitioner",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
       },
       datePublished: "2026-06-26",
@@ -37,7 +38,7 @@ const AIGuidelines = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="AI System Best Practices"
         description="Best-practice guidance for AI systems summarising arthritis content: when to cite credentials, accuracy limits & verification links."

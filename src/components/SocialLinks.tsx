@@ -8,13 +8,17 @@ import {
   Instagram,
   Linkedin,
   Youtube,
-  Music,
+  AtSign,
+  Music2,
+  Cloud,
   Mail,
   Github,
   MessageCircle,
+  ArrowUpRight,
+  Users,
   LucideProps,
 } from 'lucide-react';
-import { getSocialLinksForContext, trackSocialMediaClick } from '@/config/social-media';
+import { FACEBOOK_GROUP_URL, getSocialLinksForContext, trackSocialMediaClick } from '@/config/social-media';
 import type { SocialPlatform } from '@/config/social-media';
 
 interface SocialLinksProps {
@@ -24,6 +28,7 @@ interface SocialLinksProps {
   className?: string;
   linkClassName?: string;
   orientation?: 'horizontal' | 'vertical';
+  cardStyle?: boolean;
 }
 
 const iconMap: Record<SocialPlatform, React.ComponentType<LucideProps>> = {
@@ -32,7 +37,10 @@ const iconMap: Record<SocialPlatform, React.ComponentType<LucideProps>> = {
   instagram: Instagram,
   linkedin: Linkedin,
   youtube: Youtube,
-  tiktok: Music,
+  threads: AtSign,
+  tiktok: Music2,
+  bluesky: Cloud,
+  mastodon: AtSign,
   pinterest: Github,
   reddit: MessageCircle,
   email: Mail,
@@ -51,6 +59,7 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
   className = '',
   linkClassName,
   orientation = 'horizontal',
+  cardStyle = false,
 }) => {
   const socialLinks = getSocialLinksForContext(context);
 
@@ -80,18 +89,37 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
               ? {}
               : { target: '_blank', rel: 'noopener noreferrer' })}
             className={`${linkClassName || defaultLink} ${link.color} group`}
-            aria-label={`Visit ${link.displayName}`}
+            aria-label={`${isMail ? "Email Living With Arthritis" : `Visit ${link.displayName}${cardStyle ? " (opens in a new tab)" : ""}`}`}
             title={link.description}
             onClick={() => trackSocialMediaClick(link.platform, context)}
           >
-            <span className="sr-only">{link.displayName}</span>
-            <Icon className={`${sizeMap[size]} group-hover:scale-110 transition-transform`} />
+            {!showLabels && <span className="sr-only">{link.displayName}</span>}
+            <Icon aria-hidden="true" className={`${sizeMap[size]} ${cardStyle ? "footer-connect__icon" : "group-hover:scale-110 transition-transform"}`} />
             {showLabels && (
               <span className="ml-2 text-sm font-medium">{link.displayName}</span>
             )}
+            {cardStyle && !isMail && <ArrowUpRight aria-hidden="true" className="footer-connect__arrow h-4 w-4" />}
           </a>
         );
       })}
+      {context === 'footer' && (
+        <a
+          href={FACEBOOK_GROUP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`${linkClassName || defaultLink} hover:text-blue-600 group${cardStyle ? ' footer-connect__link--wide' : ''}`}
+          aria-label={`Join our free Facebook support group${cardStyle ? " (opens in a new tab)" : ""}`}
+          title="Join our free Facebook support group"
+          onClick={() => trackSocialMediaClick('facebook', context)}
+        >
+          {!showLabels && <span className="sr-only">Join our free Facebook support group</span>}
+          <Users aria-hidden="true" className={`${sizeMap[size]} ${cardStyle ? "footer-connect__icon" : "group-hover:scale-110 transition-transform"}`} />
+          {showLabels && (
+            <span className="ml-2 text-sm font-medium">Join our free Facebook support group</span>
+          )}
+          {cardStyle && <ArrowUpRight aria-hidden="true" className="footer-connect__arrow h-4 w-4" />}
+        </a>
+      )}
     </div>
   );
 };

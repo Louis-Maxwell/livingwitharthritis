@@ -1,14 +1,18 @@
+import { correctLibraryCopy } from "../src/data/libraryCopyCorrections";
 // Builds scripts/library-head-data.json from reviewed library topics
 // (src/data/healthTopics.ts) plus unique SEO overlays. inject-canonicals.mjs
 // bakes this into the first HTML response so /library/:slug is not a
 // "Library — slug" teaser (the Soft 404 pattern GSC rejected on 12 Sep 2026).
 
+import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules";
 import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { healthTopics, type HealthTopicSection } from "../src/data/healthTopics";
 import { getLibraryTopicSeo, type ExtraSection } from "../src/data/libraryTopicSeo";
 import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
+import { LIBRARY_META_DESCRIPTIONS } from "../src/data/libraryMetaDescriptions";
+import { fitSeoDescription, fitSeoTitle } from "../src/lib/technicalSeo.mjs";
 
 const OUT = resolve("scripts/library-head-data.json");
 
@@ -25,7 +29,7 @@ function sectionHtml(section: HealthTopicSection | ExtraSection): string {
         .split("\n\n")
         .map((p) => p.trim())
         .filter(Boolean)
-        .map((p) => `<p>${esc(p)}</p>`)
+        .map((p) => `<p>${esc(correctLibraryCopy(p))}</p>`)
         .join("")
     : "";
   const bullets =
@@ -33,14 +37,6 @@ function sectionHtml(section: HealthTopicSection | ExtraSection): string {
       ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
       : "";
   return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
-}
-
-function firstParagraph(topicBody: string, fallback: string): string {
-  const para = topicBody
-    .split("\n\n")
-    .map((p) => p.trim())
-    .find((p) => p.length > 40);
-  return (para || fallback).slice(0, 320);
 }
 
 export function buildLibraryHeadData() {
@@ -67,25 +63,34 @@ export function buildLibraryHeadData() {
 
     const seo = getLibraryTopicSeo(topic.slug);
     const heading = seo?.h1 ?? topic.title;
-    const title = (seo?.title ?? `${topic.title} | Living With Arthritis`).slice(
-      0,
-      115,
+    const title = fitSeoTitle(
+      seo?.title ?? `${topic.title} | Living With Arthritis`,
+      { brand: false },
     );
-    const description = (
+    const description = fitSeoDescription(
       seo?.description ||
-      topic.subtitle ||
-      `${topic.title} — plain-English information from Living With Arthritis.`
-    ).slice(0, 158);
-    const firstBody =
-      topic.sections.find((s) => s.body?.trim())?.body?.trim() ?? topic.subtitle;
+        LIBRARY_META_DESCRIPTIONS[topic.slug] ||
+        topic.subtitle ||
+        `${topic.title} — plain-English information from Living With Arthritis.`,
+    );
     const extra = seo?.extraSections ?? [];
-    const bodyHtml = [...topic.sections, ...extra].map(sectionHtml).join("");
+    // Mirror the visible FAQ section LibraryTopic.tsx renders from the same
+    // seo.faqs, so FAQPage schema answers are verbatim in the static body
+    // even when a section heading repeats a FAQ question.
+    const faqHtml =
+      seo?.faqs && seo.faqs.length > 0
+        ? `<h2>Frequently asked questions</h2>${seo.faqs
+            .map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
+            .join("")}`
+        : "";
+    const bodyHtml =
+      [...topic.sections, ...extra].map(sectionHtml).join("") + faqHtml;
 
     data[route] = {
       title,
       description,
       question: heading,
-      answer: firstParagraph(firstBody, description),
+      answer: LIBRARY_ANSWER_CAPSULES[topic.slug],
       breadcrumb: topic.title,
       about: topic.title,
       bodyHtml,
@@ -111,4 +116,4 @@ if (isDirectRun()) {
   console.log(
     `[library-head-data] wrote ${Object.keys(data).length} library topics -> ${OUT}`,
   );
-}
+                    }

@@ -35,6 +35,8 @@ import {
 import { TOPIC_CLUSTERS } from "@/data/topicClusters";
 import BlogCard from "@/components/blog/BlogCard";
 import BlogSoftCTAs from "@/components/blog/BlogSoftCTAs";
+import HomeJobRouter from "@/components/landing/HomeJobRouter";
+import HomeTopicGuides from "@/components/landing/HomeTopicGuides";
 import { getBookmarks } from "@/lib/bookmarkedArticles";
 import { getLastRead, type LastReadArticle } from "@/lib/lastReadArticle";
 
@@ -66,9 +68,9 @@ const PRIORITY_SLUGS = [
 /** Real, crawlable topic hubs surfaced above the grid. */
 const TOPIC_HUBS: { label: string; to: string; blurb: string }[] = [
   { label: "Exercise hub", to: "/exercises", blurb: "Joint-by-joint NICE-aligned routines" },
-  { label: "Diet hub", to: "/diet", blurb: "Anti-inflammatory & Mediterranean eating" },
+  { label: "Diet hub", to: "/guides/diet", blurb: "Anti-inflammatory & Mediterranean eating" },
   { label: "Conditions", to: "/conditions/osteoarthritis", blurb: "OA, RA and joint-specific guides" },
-  { label: "Benefits & PIP", to: "/benefits-pip", blurb: "Claims, evidence and appeals" },
+  { label: "Benefits & PIP", to: "/guides/benefits-pip", blurb: "Claims, evidence and appeals" },
   { label: "Treatments", to: "/blog/category/treatments", blurb: "Medicines, physio and NHS care" },
   { label: "Flare-ups", to: "/blog/arthritis-flare-up-what-to-do", blurb: "What to do when pain spikes" },
   { label: "Full archive", to: "/blog/archive", blurb: "All guides by date and topic" },
@@ -109,8 +111,22 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
   const [bookmarkSlugs, setBookmarkSlugs] = useState<string[]>([]);
   const [lastRead, setLastReadState] = useState<LastReadArticle | null>(null);
 
+  useEffect(() => {
+    if (initialCategory || window.location.hash !== "#find-help") return;
+    const section = document.getElementById("find-help");
+    section?.scrollIntoView({ behavior: "instant", block: "start" });
+    section?.querySelector<HTMLElement>("h2")?.focus({ preventScroll: true });
+  }, [initialCategory]);
+
   const { data: blogPosts = [], isLoading } = useBlogArticlesList();
   const { data: editorPicks = [] } = useFeaturedArticles(6);
+  // One visible article count everywhere on the page: the live list the
+  // visitor can actually browse, falling back to the build-time inventory
+  // only while the list is still loading.
+  const articleCount =
+    blogPosts.length > 0
+      ? String(blogPosts.length)
+      : formatInventoryCount(CONTENT_INVENTORY.blogArticles);
 
   useEffect(() => {
     setBookmarkSlugs([...getBookmarks()]);
@@ -184,10 +200,8 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
   }, [blogPosts, featuredSlugs]);
 
   const filtered = useMemo(() => {
-    const base =
-      activeCategory === "All" && !searchQuery.trim() && !activeTag && !activeAuthor
-        ? blogPosts.filter((p) => !featuredSlugs.has(p.slug))
-        : blogPosts;
+    // Featured is an additional route in, not an exclusion from All guides.
+    const base = blogPosts;
     let posts =
       activeCategory === "All"
         ? base
@@ -223,7 +237,7 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
       sorted.sort((a, b) => a.title.localeCompare(b.title, "en-GB", { sensitivity: "base" }));
     }
     return sorted;
-  }, [activeCategory, searchQuery, blogPosts, featuredSlugs, sortMode, activeTag, activeAuthor]);
+  }, [activeCategory, searchQuery, blogPosts, sortMode, activeTag, activeAuthor]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / POSTS_PER_PAGE));
   const safePage = Math.min(currentPage, totalPages);
@@ -276,20 +290,21 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
 
   return (
     <>
+      {!initialCategory && !heroTitle && (
       <Helmet>
-        <title>Arthritis blog UK | Exercise, diet, PIP and pain guides</title>
+        <title>Arthritis Blog: Exercise, Diet and Pain Guides</title>
         <meta
           name="description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta
           name="keywords"
           content="arthritis blog UK, joint pain advice, arthritis, anti-inflammatory diet UK, osteoarthritis exercises, arthritis help UK, joint pain diet, rheumatoid arthritis UK, swimming arthritis, yoga arthritis, turmeric arthritis, arthritis flare up"
         />
-        <meta property="og:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           property="og:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:type" content="website" />
@@ -298,17 +313,16 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
         <meta property="og:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta property="og:image:alt" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Arthritis blog UK | Exercise, diet, PIP and pain guides" />
+        <meta name="twitter:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta
           name="twitter:description"
-          content="Arthritis blog UK: evidence-based guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
+          content="Evidence-based arthritis guides on exercise, anti-inflammatory diet, PIP and benefits, treatments and flare-ups from Living With Arthritis."
         />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/blog" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -342,7 +356,8 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
           })}
         </script>
       </Helmet>
-      <div className="min-h-screen bg-background">
+      )}
+      <div className="min-h-dvh bg-background">
         <Header />
 
         <main id="main-content" role="main" tabIndex={-1} className="outline-none">
@@ -354,11 +369,11 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
             <div className="flex items-center gap-3">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
                 <Newspaper className="w-3 h-3 mr-1.5" aria-hidden="true" />
-                {blogPosts.length} Articles
+                {articleCount} Articles
               </Badge>
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
                 <Sparkles className="w-3 h-3 mr-1.5" aria-hidden="true" />
-                Evidence-Based
+                UK guides
               </Badge>
             </div>
           }
@@ -371,37 +386,12 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
           }
           subtitle={
             heroSubtitle ??
-            `${formatInventoryCount(CONTENT_INVENTORY.blogArticles)} articles for UK readers; clinical-review status is shown on each guide — practical help when living with arthritis feels exhausting. You are not alone.`
+            "Browse UK guides by topic or keyword. Check each article for its clinical-review status."
           }
         />
 
         <div className="container mx-auto max-w-6xl px-5 sm:px-6 md:px-10 py-8 md:py-12">
-          <p className="max-w-prose text-base md:text-[1.05rem] leading-relaxed text-muted-foreground mb-8">
-            This arthritis blog is written for people in the United Kingdom who need plain-English help
-            with joint pain, flare-ups, exercise, diet, PIP and treatments. Browse by topic below, or{" "}
-            <Link to="/search" className="text-primary underline underline-offset-2">
-              search
-            </Link>{" "}
-            when you know what you need, or browse the{" "}
-            <Link to="/blog/archive" className="text-primary underline underline-offset-2">
-              full archive by date
-            </Link>
-            . Living With Arthritis (registered charity 1218461)
-            publishes evidence-based guides — honest evidence, no invented miracle cures. Start
-            with{" "}
-            <Link to="/blog/category/exercise" className="text-primary underline underline-offset-2">
-              exercise articles
-            </Link>
-            , the{" "}
-            <Link to="/exercises" className="text-primary underline underline-offset-2">
-              exercise hub
-            </Link>
-            , or see{" "}
-            <Link to="/seo-content-framework" className="text-primary underline underline-offset-2">
-              how we write SEO content
-            </Link>
-            .
-          </p>
+
 
           {/* Continue reading — last opened article on this device */}
           {continuePost && (
@@ -474,7 +464,7 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
             <div
               role="group"
               aria-label="Filter by category"
-              className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 snap-x md:flex-wrap md:overflow-visible md:pb-0 [scrollbar-width:thin]"
+              tabIndex={0} className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 snap-x md:flex-wrap md:overflow-visible md:pb-0 [scrollbar-width:thin]"
             >
               {categories.map((cat) => {
                 const active = activeCategory === cat;
@@ -585,6 +575,13 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
               </div>
             </div>
           </section>
+
+          <p className="max-w-prose text-base leading-relaxed text-muted-foreground mb-8">
+            Prefer browsing by date? Open the <Link to="/blog/archive" className="text-primary underline underline-offset-2">full archive</Link>.
+            {" "}You can also use <Link to="/search" className="text-primary underline underline-offset-2">site search</Link>,
+            {" "}<Link to="/blog/category/exercise" className="text-primary underline underline-offset-2">exercise articles</Link>
+            {" "}or the <Link to="/exercises" className="text-primary underline underline-offset-2">exercise hub</Link>.
+          </p>
 
           {/* Editor's picks — lead card spans two columns on md+ */}
           {showDiscovery && featuredPosts.length > 0 && (
@@ -882,6 +879,12 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
 
           <BlogSoftCTAs variant="banner" />
         </div>
+        {!initialCategory && (
+          <>
+            <HomeJobRouter />
+            <HomeTopicGuides />
+          </>
+        )}
         </main>
         <InternalLinks />
         <Footer />

@@ -5,6 +5,9 @@ import MedicalReviewBadge from '@/components/MedicalReviewBadge';
 import AnswerBox from '@/components/seo/AnswerBox';
 import { injectJsonLd, buildBreadcrumb } from '@/lib/jsonLd';
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import WhatsAppShare from "@/components/share/WhatsAppShare";
+import RecommendedNextStep from "@/components/RecommendedNextStep";
 
 const FAQS = [
   { q: 'What is sarcopenia?', a: 'Sarcopenia is age-related loss of muscle mass, strength and function. It typically begins after age 40 and accelerates after 60, raising the risk of falls, frailty and disability.' },
@@ -21,9 +24,9 @@ export default function SarcopeniaMuscleControl() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Sarcopenia & Arthritis: How to Prevent Muscle Loss',
       description: 'Evidence-based guide to sarcopenia for adults with arthritis. Protein, strength training, supplements and home tests.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
+      datePublished: '2026-06-21',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/sarcopenia-muscle-loss',
     };
     const faq = {
@@ -69,11 +72,13 @@ export default function SarcopeniaMuscleControl() {
       <h1 className="text-4xl md:text-5xl font-bold mb-6">Sarcopenia &amp; Arthritis: How to Prevent Muscle Loss</h1>
             <AeoEnhancement route="/guides/sarcopenia-muscle-loss" />
 
+            <GpPrepSheet />
+            <WhatsAppShare path="/guides/sarcopenia-muscle-loss" title="Sarcopenia and muscle loss" />
       <AnswerBox question="What is sarcopenia and how is it linked to arthritis?" reviewed="2026-06-21">
         Sarcopenia is age-related loss of muscle mass and strength. Arthritis accelerates it because joint pain reduces activity and chronic inflammation breaks down muscle. Prevention combines 1.0–1.2 g/kg/day protein, twice-weekly resistance training, vitamin D, and treating pain so movement stays possible.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="what" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. What is sarcopenia and why arthritis speeds it up</h2>
@@ -91,16 +96,17 @@ export default function SarcopeniaMuscleControl() {
         </ul>
       </section>
 
+      <RecommendedNextStep path="/guides/sarcopenia-muscle-loss" placement="mid" />
       <section id="protein" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">3. Protein: how much and which sources work best</h2>
         <p className="leading-relaxed mb-4">Aim for 1.0–1.2 g/kg body weight daily. A 70 kg adult needs 70–84 g. Split across 3 meals — 25–30 g each — to maximise muscle protein synthesis. Leucine-rich sources (whey, eggs, dairy, fish, chicken, soya) are most effective.</p>
-        <p className="leading-relaxed">Plant-based? Combine legumes, tofu, tempeh, quinoa and a leucine-rich protein powder. See our <Link to="/diet" className="text-primary underline">diet hub</Link>.</p>
+        <p className="leading-relaxed">Plant-based? Combine legumes, tofu, tempeh, quinoa and a leucine-rich protein powder. See our <Link to="/guides/diet" className="text-primary underline">diet hub</Link>.</p>
       </section>
 
       <section id="strength" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">4. Strength training for sarcopenia (adapted for arthritis)</h2>
         <p className="leading-relaxed mb-4">Two sessions per week targeting all major muscle groups: legs (sit-to-stand, step-ups), hips (bridges, clamshells), back (band rows), chest (wall push-ups) and core. Use 8–12 reps at a load you can just complete.</p>
-        <p className="leading-relaxed">More in our <Link to="/exercises" className="text-primary underline">exercise hub</Link> and <Link to="/blog/knee-osteoarthritis-exercises" className="text-primary underline">knee OA exercises</Link>.</p>
+        <p className="leading-relaxed">More in our <Link to="/exercises" className="text-primary underline">exercise hub</Link> and <Link to="/guides/knee-exercises-for-osteoarthritis" className="text-primary underline">knee OA exercises</Link>.</p>
       </section>
 
       <section id="supplements" className="mb-12">

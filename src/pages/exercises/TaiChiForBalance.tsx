@@ -1,3 +1,4 @@
+import { STANDALONE_ANSWER_CAPSULES } from "@/data/standaloneAnswerCapsules";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { CheckCircle2, Clock, Activity, Heart, Shield, Sparkles, ArrowRight, AlertTriangle } from "lucide-react";
@@ -125,7 +126,7 @@ export default function TaiChiForBalance() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Tai Chi for Balance (Arthritis)"
         description="An evidence-based tai chi routine for arthritis. Reduce pain, improve balance and lower fall risk in 15 minutes a day. NICE-recommended, beginner-friendly."
@@ -160,17 +161,17 @@ export default function TaiChiForBalance() {
       <PageHero
         badge={<Badge variant="secondary" className="bg-background text-primary border-0">Evidence-based · NICE-recommended</Badge>}
         title="Tai Chi for Balance"
-        subtitle="A 15-minute, low-impact routine to ease joint pain, steady your balance and rebuild confidence on your feet — supported by Cochrane and BMJ evidence."
+        subtitle={STANDALONE_ANSWER_CAPSULES["/exercises/tai-chi-for-balance"]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-beginners">Brand new? 7-day beginner plan</Link></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises">Browse all exercises</Link></Button>
         </div>
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="Older and younger person practising tai chi together outdoors" width={1600} height={900} className="w-full h-auto object-cover" loading="eager" decoding="async" />
@@ -202,12 +203,12 @@ export default function TaiChiForBalance() {
       </section>
 
       {/* The routine */}
-      <section id="routine" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section id="routine" className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">15 minutes · 5 movements</Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">The beginner routine</h2>
-            <p className="text-muted-foreground leading-relaxed">Move through these in order. Each posture has an animated demonstration on the right — follow the figure at your own pace. Breathe slowly through the nose throughout.</p>
+            <p className="text-muted-foreground leading-relaxed">Move through these in order. Where a matching illustrative clip is available, you can open it alongside the written steps. Breathe slowly through the nose throughout.</p>
           </div>
 
           <ol className="space-y-5">
@@ -220,7 +221,7 @@ export default function TaiChiForBalance() {
                     <div className="grid md:grid-cols-[auto_1fr_280px] gap-6 md:gap-8 items-start">
                       <div className="flex md:flex-col items-center md:items-start gap-3 md:gap-2 md:w-20 shrink-0">
                         <div className="h-12 w-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-display text-lg font-bold">{i + 1}</div>
-                        <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock className="h-4 w-4" />{m.duration}</div>
+                        <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock aria-hidden="true" className="h-4 w-4" />{m.duration}</div>
                       </div>
                       <div className="min-w-0">
                         <h3 className="font-display text-xl md:text-2xl font-semibold mb-3">{m.name}</h3>
@@ -228,20 +229,24 @@ export default function TaiChiForBalance() {
                         <p className="text-sm text-muted-foreground leading-relaxed"><span className="font-medium text-foreground">Why it helps:</span> {m.why}</p>
                       </div>
                       <div className="md:sticky md:top-4">
-                        <ExerciseVideoModal src={video.src} poster={video.poster} title={`${i + 1}. ${m.name}`} description={m.how}>
+                        {m.anim === "rooted-stance" ? (
+                          <div className="rounded-xl border p-4 text-sm">
+                            <p>No matching standing demonstration is available for this movement. Follow the written steps and seek individual advice if you are unsure about standing balance work.</p>
+                          </div>
+                        ) : <ExerciseVideoModal src={video.src} poster={video.poster} title={`${i + 1}. ${m.name}`} description={m.how}>
                           <button
                             type="button"
                             aria-label={`Play ${m.name}`}
                             className="group relative block w-full rounded-2xl overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                           >
-                            <Anim />
+                            <span aria-hidden="true" className="block"><Anim /></span>
                             <span className="absolute inset-0 flex items-center justify-center bg-primary/0 group-hover:bg-primary/40 group-focus-visible:bg-primary/40 transition-colors">
                               <span className="h-14 w-14 rounded-full bg-background/90 backdrop-blur-sm flex items-center justify-center shadow-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
                                 <Play className="h-6 w-6 text-primary fill-primary ml-0.5" />
                               </span>
                             </span>
                           </button>
-                        </ExerciseVideoModal>
+                        </ExerciseVideoModal>}
                         <p className="mt-2 text-xs italic leading-snug text-foreground/80 bg-muted/40 border border-border/40 rounded-lg px-3 py-2 flex items-start gap-2" title="Tap the video to watch full size · loops while you follow along">
                           <Sparkles className="h-3.5 w-3.5 text-primary shrink-0 mt-0.5" aria-hidden="true" />
                           <span>{m.cue}</span>
@@ -256,7 +261,7 @@ export default function TaiChiForBalance() {
 
           <Card className="mt-8 p-6 border-l-4 border-l-primary bg-primary/5">
             <div className="flex items-start gap-3">
-              <AlertTriangle className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+              <AlertTriangle aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
               <div>
                 <h4 className="font-semibold mb-1">When to stop</h4>
                 <p className="text-sm text-muted-foreground leading-relaxed">Stop if you feel sharp joint pain, dizziness, or chest discomfort. Mild muscle fatigue the next day is normal; sharp pain is not. If symptoms persist beyond 24 hours, scale back the range of motion or consult your GP or physiotherapist.</p>
@@ -277,7 +282,7 @@ export default function TaiChiForBalance() {
             {evidence.map((e) => (
               <Card key={e.source} className="p-6 border border-border/40">
                 <div className="flex items-start gap-3">
-                  <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                   <div>
                     <p className="text-xs uppercase tracking-wider text-muted-foreground font-semibold mb-2">{e.source}</p>
                     <p className="text-sm text-foreground/90 leading-relaxed">{e.finding}</p>
@@ -290,7 +295,7 @@ export default function TaiChiForBalance() {
       </section>
 
       {/* 8-week plan */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-3">An 8-week build-up</h2>
           <p className="text-muted-foreground leading-relaxed mb-10 max-w-2xl">A realistic ramp from "never tried it" to a sustainable habit. Adjust to how you feel — progress is not linear with arthritis.</p>
@@ -332,7 +337,7 @@ export default function TaiChiForBalance() {
           <p className="text-primary-foreground max-w-2xl mx-auto mb-8 leading-relaxed">Combine tai chi with our other arthritis-friendly programmes — strength, mobility, and anti-inflammatory eating.</p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Button asChild size="lg" variant="secondary"><Link to="/exercises">All exercises</Link></Button>
-            <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"><Link to="/diet">Anti-inflammatory diet</Link></Button>
+            <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"><Link to="/guides/diet">Anti-inflammatory diet</Link></Button>
           </div>
         </div>
       </section>

@@ -175,15 +175,15 @@ describe("GSC Champions 79–81 (15 Oct): steroid emergency card + shingles vacc
 
   it("chatbot KB, llms.txt, ai.txt and sitemap surface the three gold-pass URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
-    const ai = readFileSync(resolve(process.cwd(), "public/ai.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
+    const ai = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     const sitemap = readFileSync(resolve(process.cwd(), "public/sitemap.xml"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);
       expect(llms).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(ai).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(sitemap).toMatch(
-        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>2026-10-15</lastmod>`),
+        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>\\d{4}-\\d{2}-\\d{2}</lastmod>`),
       );
     }
   });

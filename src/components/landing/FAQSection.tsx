@@ -79,12 +79,12 @@ const FAQSection = memo(() => {
             onClick={() => navigate("/chat")}
             className="rounded-full h-[54px] px-10 btn-primary-cta text-sm font-bold tracking-wider"
           >
-            <MessageCircle className="w-4 h-4 me-2" />
+            <MessageCircle aria-hidden="true" className="w-4 h-4 me-2" />
             Ask our help chat helper
           </Button>
           <Link to="/faq">
             <Button variant="outline" className="rounded-full h-[54px] px-10 text-sm font-bold tracking-wider border-2 border-primary/15 text-primary hover:bg-primary/[0.03]">
-              Browse all FAQs <ArrowRight className="w-4 h-4 ms-2 rtl:rotate-180" />
+              Browse all FAQs <ArrowRight aria-hidden="true" className="w-4 h-4 ms-2 rtl:rotate-180" />
             </Button>
           </Link>
         </div>

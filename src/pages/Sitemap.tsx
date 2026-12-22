@@ -4,6 +4,8 @@ import { useMemo } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ukCities } from "@/data/ukCities";
+import { COMPARISON_ROUTES } from "@/data/comparison-routes.generated";
+import { COMPARISON_CONTENT } from "@/data/comparison-content";
 
 interface SitemapLink {
   label: string;
@@ -64,17 +66,38 @@ const exerciseMatrixLinks: SitemapLink[] = EXERCISE_TYPES.flatMap(([exSlug, exLa
   })),
 );
 
+// Subpages consolidated into their parent page (14 Dec 2026) 301 to the
+// parent and must not be listed here. Mirrors RETIRED_CONDITION_SUBPAGES
+// in src/data/conditionSubpages.ts.
+const RETIRED_SUBPAGE_PATHS = new Set([
+  "/conditions/elbow-arthritis/exercises",
+  "/conditions/elbow-arthritis/diet",
+  "/conditions/polymyalgia-rheumatica/diet",
+]);
 const conditionSubpageLinks: SitemapLink[] = CONDITION_SUBPAGE_SLUGS.flatMap(
   ([condSlug, condLabel]) =>
     SUBPAGE_KINDS.map(([subSlug, subLabel]) => ({
       label: `${condLabel} – ${subLabel}`,
       href: `/conditions/${condSlug}/${subSlug}`,
-    })),
+    })).filter((link) => !RETIRED_SUBPAGE_PATHS.has(link.href)),
 );
 
 const cityLinks: SitemapLink[] = ukCities.map((c) => ({
   label: `Arthritis Support in ${c.name}`,
   href: `/arthritis-support/${c.slug}`,
+}));
+
+// Side-by-side comparison guides (/guides/*-vs-*). Several were only reachable
+// from other comparisons, so the rendered crawl flagged them as orphans.
+const comparisonLinks: SitemapLink[] = COMPARISON_ROUTES.map((href) => ({
+  label:
+    COMPARISON_CONTENT[href]?.title ??
+    href
+      .replace("/guides/", "")
+      .split("-")
+      .map((w) => (w === "vs" ? "vs" : w.charAt(0).toUpperCase() + w.slice(1)))
+      .join(" "),
+  href,
 }));
 
 // Curated set of every public, indexable page. Auth/admin/utility routes
@@ -87,7 +110,7 @@ const ALL_LINKS: SitemapLink[] = [
   // Main pages
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "UK Arthritis Search Insights", href: "/about/uk-arthritis-search-insights" },
+  { label: "Arthritis Search Insights in the UK", href: "/about/uk-arthritis-search-insights" },
   { label: "Accessibility", href: "/accessibility" },
   { label: "Blog", href: "/blog" },
   { label: "Blog Hub", href: "/blog-hub" },
@@ -98,7 +121,7 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Cookies Policy", href: "/cookies" },
   { label: "Corporate Giving", href: "/corporate-giving" },
   { label: "Credits", href: "/credits" },
-  { label: "Diet & Nutrition Hub", href: "/diet" },
+  { label: "Diet & Nutrition Hub", href: "/guides/diet" },
   { label: "Donate", href: "https://www.gofundme.com/f/help-fund-critical-arthritis-research", external: true },
   { label: "Exercise Hub", href: "/exercises" },
   { label: "Expert Articles", href: "/expert-articles" },
@@ -109,6 +132,7 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Health Tools", href: "/health-tools" },
   { label: "Impact Stories", href: "/impact" },
   { label: "Library", href: "/library" },
+  { label: "Monthly Magazine", href: "/magazine" },
   { label: "Lived Experiences", href: "/stories" },
   { label: "Partners", href: "/partners" },
   { label: "Pedometer", href: "/pedometer" },
@@ -122,7 +146,6 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Terms & Conditions", href: "/terms" },
   { label: "Trust & Credibility", href: "/trust" },
   { label: "Ways to Help", href: "/ways-to-help" },
-  { label: "Zakat Appeal", href: "/zakat-appeal" },
 
   // Conditions
   { label: "Ankylosing Spondylitis", href: "/conditions/ankylosing-spondylitis" },
@@ -130,6 +153,8 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Fibromyalgia", href: "/conditions/fibromyalgia" },
   { label: "Gout", href: "/conditions/gout" },
   { label: "Elbow Pain & Arthritis", href: "/conditions/elbow-arthritis" },
+  { label: "Back Pain & Arthritis", href: "/conditions/back-pain" },
+  { label: "Early Signs of Arthritis", href: "/conditions/early-arthritis-symptoms" },
   { label: "Foot & Ankle Arthritis", href: "/conditions/foot-and-ankle-arthritis" },
   { label: "Hand Arthritis", href: "/conditions/hand-arthritis" },
   { label: "Juvenile Arthritis", href: "/conditions/juvenile-arthritis" },
@@ -142,7 +167,7 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Calcific Periarthritis", href: "/conditions/calcific-periarthritis" },
 
   // Pillar guides
-  { label: "UK Arthritis Guide", href: "/guides/uk-arthritis" },
+  { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
   { label: "Exercise Guide", href: "/guides/exercise" },
   { label: "Knee Exercises for Osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis" },
   { label: "Hip Exercises for Osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis" },
@@ -165,18 +190,17 @@ const ALL_LINKS: SitemapLink[] = [
 
   // Waiting list & tools
   { label: "Arthritis Waiting List Help", href: "/arthritis-waiting-list-help" },
-  { label: "Waiting Time Calculator", href: "/tools/waiting-time" },
+  { label: "Referral and Waiting Time Information", href: "/tools/waiting-time" },
 
   // Buddy
-  { label: "Buddy Programme", href: "/buddy" },
-  { label: "Buddy Match", href: "/buddy/match" },
+  { label: "Connect groups", href: "/community/connect-groups" },
 
   // Regional hubs
   { label: "North West Region", href: "/regions/north-west" },
   { label: "Midlands Region", href: "/regions/midlands" },
   { label: "Scotland Region", href: "/regions/scotland" },
   { label: "Wales Region", href: "/regions/wales" },
-  { label: "UK Arthritis Support – All Cities", href: "/arthritis-support" },
+  { label: "Arthritis Support – All UK Cities", href: "/arthritis-support" },
 
   // Blog – Diet & nutrition articles
   { label: "Best Diet for Joint Pain UK", href: "/blog/best-diet-for-joint-pain-uk" },
@@ -196,7 +220,6 @@ const ALL_LINKS: SitemapLink[] = [
   { label: "Shoulder Arthritis Exercises", href: "/blog/shoulder-arthritis-exercises-uk" },
   { label: "Foot & Ankle Arthritis", href: "/blog/foot-and-ankle-arthritis-uk" },
   { label: "Swimming for Arthritis", href: "/blog/swimming-for-arthritis" },
-  { label: "Yoga for Arthritis Beginners", href: "/blog/yoga-for-arthritis-beginners" },
   { label: "Cycling for Arthritis", href: "/blog/arthritis-and-cycling-uk" },
   { label: "Tai Chi for Arthritis (Article)", href: "/blog/tai-chi-for-arthritis-uk" },
   { label: "Hydrotherapy for Arthritis", href: "/blog/hydrotherapy-arthritis-uk" },
@@ -234,6 +257,18 @@ const ALL_LINKS: SitemapLink[] = [
 
   // XML sitemap (external)
   { label: "XML Sitemap (machine-readable)", href: "/sitemap.xml", external: true },
+  // Pages the rendered crawl found with no inbound links
+  { label: "Arthritis Support in the Midlands", href: "/regions/midlands" },
+  { label: "Arthritis Support in North West England", href: "/regions/north-west" },
+  { label: "Arthritis Support in Scotland", href: "/regions/scotland" },
+  { label: "Arthritis Support in Wales", href: "/regions/wales" },
+  { label: "Step Counter & Pedometer", href: "/pedometer" },
+  { label: "Medical Reviewers", href: "/reviewers" },
+  { label: "Authors", href: "/authors" },
+  { label: "In-depth Arthritis Articles", href: "/expert-articles" },
+  { label: "Neck Arthritis Exercises", href: "/exercises/neck-arthritis-exercises" },
+  { label: "Fund 500 Personalised Exercise Plans", href: "/campaigns/exercise-circuit-500" },
+  ...comparisonLinks,
 ];
 
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
@@ -284,7 +319,7 @@ const Sitemap = () => {
         <meta property="og:locale" content="en_GB" />
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
 
         <main id="main-content" className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl pt-12 pb-20 md:pt-20 md:pb-28">

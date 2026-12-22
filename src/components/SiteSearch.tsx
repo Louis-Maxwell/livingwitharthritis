@@ -40,14 +40,13 @@ const headIndex: SearchItem[] = [
   { label: "Home", href: "/", category: "Pages", icon: FileText },
   { label: "About Us", href: "/about", category: "Pages", icon: FileText },
   { label: "Exercise Hub", href: "/exercises", category: "Pages", icon: Dumbbell },
-  { label: "Diet & Nutrition Hub", href: "/diet", category: "Pages", icon: Utensils },
+  { label: "Diet & Nutrition Hub", href: "/guides/diet", category: "Pages", icon: Utensils },
   { label: "Self Help Tool", href: "/self-help", category: "Pages", icon: Dumbbell },
   { label: "Virtual Assistant", href: "/chat", category: "Pages", icon: FileText },
   { label: "Trust & Credibility", href: "/trust", category: "Pages", icon: FileText },
   { label: "Community Hub", href: "/community", category: "Pages", icon: FileText },
   { label: "Blog", href: "/blog", category: "Pages", icon: FileText },
   { label: "Health Tools", href: "/health-tools", category: "Pages", icon: Dumbbell },
-  { label: "Zakat Appeal", href: "/zakat-appeal", category: "Pages", icon: FileText },
   { label: "Osteoarthritis", href: "/conditions/osteoarthritis", category: "Conditions", icon: Stethoscope },
   { label: "Rheumatoid Arthritis", href: "/conditions/rheumatoid-arthritis", category: "Conditions", icon: Stethoscope },
   { label: "Psoriatic Arthritis", href: "/conditions/psoriatic-arthritis", category: "Conditions", icon: Stethoscope },
@@ -62,7 +61,6 @@ const tailIndex: SearchItem[] = [
   { label: "Shoulder Arthritis Exercises UK", href: "/blog/shoulder-arthritis-exercises-uk", category: "Blog", icon: Dumbbell },
   { label: "Arthritis Exercises", href: "/blog/arthritis-exercises-uk-clinical", category: "Blog", icon: Dumbbell },
   { label: "Swimming for Arthritis (UK)", href: "/blog/swimming-for-arthritis", category: "Blog", icon: Dumbbell },
-  { label: "Yoga for Arthritis Beginners", href: "/blog/yoga-for-arthritis-beginners", category: "Blog", icon: Dumbbell },
   { label: "Arthritis & Sleep Problems", href: "/blog/arthritis-and-sleep-problems", category: "Blog", icon: FileText },
   { label: "Arthritis & Mental Health", href: "/blog/arthritis-and-mental-health-uk", category: "Blog", icon: FileText },
   { label: "Natural Arthritis Pain Relief (UK)", href: "/blog/arthritis-pain-relief-natural", category: "Blog", icon: FileText },
@@ -210,7 +208,7 @@ export default function SiteSearch() {
   return (
     <div ref={containerRef} className="relative">
       <div className="flex items-center gap-2 bg-background border border-primary/30 rounded-lg px-3 py-1.5 shadow-lg min-w-[240px] sm:min-w-[300px]">
-        <Search className="w-4 h-4 text-muted-foreground shrink-0" />
+        <Search aria-hidden="true" className="w-4 h-4 text-muted-foreground shrink-0" />
         <Input
           ref={inputRef}
           value={query}
@@ -220,7 +218,7 @@ export default function SiteSearch() {
           className="border-0 bg-transparent p-0 h-auto text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
         />
         <button onClick={() => { setOpen(false); setQuery(""); }} className="shrink-0" aria-label="Close search">
-          <X className="w-4 h-4 text-muted-foreground hover:text-foreground" />
+          <X aria-hidden="true" className="w-4 h-4 text-muted-foreground hover:text-foreground" />
         </button>
       </div>
 
@@ -234,12 +232,12 @@ export default function SiteSearch() {
                 onClick={() => goTo(item.href)}
                 className="w-full flex items-center gap-3 px-4 py-3 hover:bg-muted/50 transition-colors text-left border-b border-border/20"
               >
-                <Icon className="w-4 h-4 text-primary shrink-0" />
+                <Icon aria-hidden="true" className="w-4 h-4 text-primary shrink-0" />
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-medium text-foreground truncate">{item.label}</p>
                   <p className="text-xs text-muted-foreground">{item.category}</p>
                 </div>
-                <ArrowRight className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
+                <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
               </button>
             );
           })}

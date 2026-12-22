@@ -30,6 +30,7 @@ const isJoint = (v: string | undefined): v is JointSlug =>
 
 function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
   const jn = jointName.toLowerCase();
+  const isGout = cond.slug === "gout";
   return [
     {
       q: `What are the best ${jn} exercises for ${cond.name.toLowerCase()}?`,
@@ -37,22 +38,28 @@ function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
     },
     {
       q: `How long until ${jn} exercises reduce ${cond.shortName} pain?`,
-      a: `Most people notice reduced stiffness within 2–3 weeks of consistent practice. Meaningful pain reduction usually appears at 6–8 weeks, with the full benefit of a structured programme seen at 12 weeks.`,
+      a: isGout
+        ? "There is no set timetable. Gentle activity between gout attacks can help you stay active, but exercise does not treat the pain of an acute gout attack."
+        : `Most people notice reduced stiffness within 2–3 weeks of consistent practice. Meaningful pain reduction usually appears at 6–8 weeks, with the full benefit of a structured programme seen at 12 weeks.`,
     },
     {
       q: `Can exercise cure ${cond.name.toLowerCase()} in the ${jn}?`,
-      a: `No — exercise cannot reverse the underlying disease process, but it is the most effective non-surgical management for ${cond.name.toLowerCase()} and can significantly reduce pain, improve function and delay the need for stronger medical interventions.`,
+      a: isGout
+        ? "No. Exercise does not cure gout or replace treatment. Use the treatment plan you agreed with your healthcare team."
+        : `No — exercise cannot reverse the underlying disease process, but it is the most effective non-surgical management for ${cond.name.toLowerCase()} and can significantly reduce pain, improve function and delay the need for stronger medical interventions.`,
     },
     {
       q: `Should I modify these ${jn} exercises during a flare?`,
-      a: `Yes. During an active flare, reduce intensity to pain-free range-of-motion only. ${cond.modifications}`,
+      a: isGout
+        ? "Do not exercise the affected joint during a gout attack. Rest and raise the limb and follow the flare treatment plan you agreed with your healthcare team. If you develop sudden severe pain in one joint, especially if it is hot, swollen, has changed colour or is hard to move, ask for an urgent GP appointment or get help from NHS 111. Do not wait for a fever."
+        : `Yes. During an active flare, reduce intensity to pain-free range-of-motion only. ${cond.modifications}`,
     },
   ];
 }
 
 /**
  * Programmatic SEO page: /exercises/:joint/for/:condition
- * Generates 6 joints × 13 conditions = 78 unique pages.
+ * Generates 6 joints × 16 conditions = 96 unique pages. Served index,follow since 16 Dec 2026 (Maxwell: index all real pages).
  */
 const ExerciseConditionPage = () => {
   const { joint, condition } = useParams<{ joint: string; condition: string }>();
@@ -88,7 +95,6 @@ const ExerciseConditionPage = () => {
         audienceType: "Patient",
         geographicArea: { "@type": "Country", name: "United Kingdom" },
       },
-      dateModified: new Date().toISOString().slice(0, 10),
     };
     // BreadcrumbList intentionally not emitted here — <PageBreadcrumb> below covers it.
     // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
@@ -135,7 +141,6 @@ const ExerciseConditionPage = () => {
         title={title}
         description={description}
         path={path}
-        noindex
         keywords={`${jointName.toLowerCase()} exercises, ${cond.name.toLowerCase()}, arthritis exercises, physiotherapy, safe movement`}
       />
       <Header />
@@ -150,7 +155,7 @@ const ExerciseConditionPage = () => {
         {/* Hero */}
         <header className="mb-10">
           <div className="flex items-center gap-2 text-primary mb-3">
-            <Dumbbell className="w-5 h-5" />
+            <Dumbbell aria-hidden="true" className="w-5 h-5" />
             <span className="text-sm font-medium">
               {jointName} Exercises • {cond.shortName}
             </span>
@@ -163,10 +168,19 @@ const ExerciseConditionPage = () => {
           </p>
         </header>
 
+        {cond.slug === "hand-arthritis" && (
+          <aside aria-label="Hand exercises" className="mb-10 rounded-xl border border-primary/25 bg-primary/5 p-5">
+            <p className="font-semibold text-foreground mb-1">Looking for exercises for your hands, fingers and thumbs?</p>
+            <p className="text-foreground/85">
+              Our step-by-step guide to <Link to="/blog/hand-exercises-for-arthritis" className="text-primary underline">hand exercises for arthritis</Link> covers finger, thumb and wrist exercises, what to do in a flare and protecting your joints.
+            </p>
+          </aside>
+        )}
+
         {/* Why these exercises work */}
-        <section className="mb-10 bg-primary/5 rounded-xl p-6">
-          <h2 className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
-            <CheckCircle className="w-5 h-5 text-primary" />
+        <section aria-labelledby="exerciseconditionpage-section-1" className="mb-10 bg-primary/5 rounded-xl p-6">
+          <h2 id="exerciseconditionpage-section-1" className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
+            <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" />
             Why these {jointName.toLowerCase()} exercises work for {cond.name.toLowerCase()}
           </h2>
           <p className="text-foreground mb-3">
@@ -184,9 +198,9 @@ const ExerciseConditionPage = () => {
         </section>
 
         {/* Exercise picks */}
-        <section className="mb-10">
-          <h2 className="section-header-left text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
-            <BookOpen className="w-5 h-5 text-primary" />
+        <section aria-labelledby="exerciseconditionpage-section-2" className="mb-10">
+          <h2 id="exerciseconditionpage-section-2" className="section-header-left text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
+            <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
             Recommended {jointName.toLowerCase()} exercises
           </h2>
           <div className="space-y-4">
@@ -198,7 +212,7 @@ const ExerciseConditionPage = () => {
                   </h3>
                   <Link
                     to={`/exercises/${p.slug}`}
-                    className="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full whitespace-nowrap hover:bg-primary/20 transition-colors"
+                    className="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full whitespace-nowrap hover:text-foreground transition-colors"
                   >
                     Full guide →
                   </Link>
@@ -220,7 +234,7 @@ const ExerciseConditionPage = () => {
         {/* Warning */}
         {cond.warning && (
           <div className="mb-10 bg-destructive/5 border border-destructive/20 rounded-xl p-5 flex gap-3">
-            <AlertTriangle className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
+            <AlertTriangle aria-hidden="true" className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
             <p className="text-sm text-foreground">
               <strong>Important:</strong> {cond.warning}
             </p>
@@ -235,7 +249,7 @@ const ExerciseConditionPage = () => {
               className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
             >
               <span className="text-foreground font-medium">Read the full {cond.name} guide</span>
-              <ArrowRight className="w-4 h-4 text-primary" />
+              <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
             </Link>
           )}
           <Link
@@ -243,27 +257,27 @@ const ExerciseConditionPage = () => {
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Browse all arthritis exercises</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
-            to="/diet"
+            to="/guides/diet"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Anti-inflammatory diet guide</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
           <Link
             to="/chat"
             className="flex items-center justify-between p-4 bg-card border border-border rounded-xl hover:border-primary transition-colors"
           >
             <span className="text-foreground font-medium">Ask our help &amp; support team</span>
-            <ArrowRight className="w-4 h-4 text-primary" />
+            <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary" />
           </Link>
         </section>
 
         {/* Sibling links — other joints for this condition */}
-        <section className="mb-10">
-          <h2 className="section-header-left text-xl font-semibold text-foreground mb-4">
+        <section aria-labelledby="exerciseconditionpage-section-4" className="mb-10">
+          <h2 id="exerciseconditionpage-section-4" className="section-header-left text-xl font-semibold text-foreground mb-4">
             Exercises for other joints affected by {cond.name.toLowerCase()}
           </h2>
           <div className="flex flex-wrap gap-2">
@@ -280,8 +294,8 @@ const ExerciseConditionPage = () => {
         </section>
 
         {/* Sibling links — same joint, other conditions */}
-        <section className="mb-10">
-          <h2 className="section-header-left text-xl font-semibold text-foreground mb-4">
+        <section aria-labelledby="exerciseconditionpage-section-5" className="mb-10">
+          <h2 id="exerciseconditionpage-section-5" className="section-header-left text-xl font-semibold text-foreground mb-4">
             {jointName} exercises for other conditions
           </h2>
           <div className="flex flex-wrap gap-2">
@@ -298,8 +312,8 @@ const ExerciseConditionPage = () => {
         </section>
 
         {/* People Also Ask — FAQ */}
-        <section className="mb-10">
-          <h2 className="section-header-left text-xl font-semibold text-foreground mb-4">
+        <section aria-labelledby="exerciseconditionpage-section-6" className="mb-10">
+          <h2 id="exerciseconditionpage-section-6" className="section-header-left text-xl font-semibold text-foreground mb-4">
             {jointName} exercises for {cond.shortName} — People Also Ask
           </h2>
           <FaqAccordion
@@ -308,7 +322,7 @@ const ExerciseConditionPage = () => {
           />
         </section>
 
-        <SocialShareButtons title={title} slug={`exercises/${joint}/for/${cond.slug}`} />
+        <SocialShareButtons title={title} path={path} />
 
 
         <div className="mt-8 text-xs text-muted-foreground bg-muted/40 rounded-xl p-4">

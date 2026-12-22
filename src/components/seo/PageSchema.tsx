@@ -1,3 +1,4 @@
+import { LOUIS_MAXWELL_REF, isLouisMaxwell } from "@/lib/louisMaxwell";
 /**
  * PageSchema — reusable JSON-LD injector for AEO / AI-visibility.
  *
@@ -71,6 +72,9 @@ export interface PageSchemaProps {
     /** Professional registration, e.g. "HCPC PH128483". */
     identifier?: string;
   };
+  /** Use `reviewedBy` exactly as given (with Louis Maxwell's stable @id) instead
+   *  of the shared profile node, so the page's own stated reviewer role is kept. */
+  reviewerAsGiven?: boolean;
   /** Stable id prefix to scope script cleanup if multiple instances render. */
   idPrefix?: string;
 }
@@ -92,6 +96,7 @@ export default function PageSchema({
   speakableSelector,
   lastReviewed,
   reviewedBy,
+  reviewerAsGiven = false,
   idPrefix = "page-schema",
 }: PageSchemaProps) {
   useEffect(() => {
@@ -106,11 +111,14 @@ export default function PageSchema({
     // single source of truth; the `breadcrumbs` prop is kept for API
     // compatibility but no longer used.
     void breadcrumbs;
+    void speakableSelector;
 
     if (faqs && faqs.length > 0) {
       blocks.push({
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        "@id": `${absUrl}#faq`,
+        url: absUrl,
         mainEntity: faqs.map((f) => ({
           "@type": "Question",
           name: f.question,
@@ -123,16 +131,12 @@ export default function PageSchema({
       const medicalPage: Record<string, unknown> = {
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
+        "@id": `${absUrl}#medicalwebpage`,
         name,
         description,
         url: absUrl,
         inLanguage: "en-GB",
         publisher: { "@id": `${BASE}/#organization` },
-        audience: {
-          "@type": "MedicalAudience",
-          audienceType: "Patient",
-          geographicArea: { "@type": "Country", name: "United Kingdom" },
-        },
       };
       if (medical?.condition) {
         medicalPage.about = {
@@ -140,16 +144,11 @@ export default function PageSchema({
           name: medical.condition,
         };
       }
-      if (speakableSelector) {
-        medicalPage.speakable = {
-          "@type": "SpeakableSpecification",
-          cssSelector: [speakableSelector],
-        };
-      }
       if (lastReviewed && reviewedBy) {
         medicalPage.lastReviewed = lastReviewed;
-        medicalPage.reviewedBy = {
+        medicalPage.reviewedBy = isLouisMaxwell(reviewedBy.name, reviewedBy.identifier) && !reviewerAsGiven ? { ...LOUIS_MAXWELL_REF } : {
           "@type": "Person",
+          ...(isLouisMaxwell(reviewedBy.name, reviewedBy.identifier) ? { "@id": LOUIS_MAXWELL_REF["@id"] } : {}),
           name: reviewedBy.name,
           jobTitle: reviewedBy.jobTitle,
           ...(reviewedBy.identifier ? { identifier: reviewedBy.identifier } : {}),
@@ -162,6 +161,8 @@ export default function PageSchema({
       blocks.push({
         "@context": "https://schema.org",
         "@type": "HowTo",
+        "@id": `${absUrl}#howto`,
+        url: absUrl,
         name: howTo.name,
         ...(howTo.totalTime ? { totalTime: howTo.totalTime } : {}),
         step: howTo.steps.map((s, i) => ({
@@ -183,7 +184,7 @@ export default function PageSchema({
     });
 
     return () => nodes.forEach((n) => n.remove());
-  }, [url, name, description, breadcrumbs, faqs, medical, howTo, speakableSelector, lastReviewed, reviewedBy, idPrefix]);
+  }, [url, name, description, breadcrumbs, faqs, medical, howTo, speakableSelector, lastReviewed, reviewedBy, reviewerAsGiven, idPrefix]);
 
   return null;
 }

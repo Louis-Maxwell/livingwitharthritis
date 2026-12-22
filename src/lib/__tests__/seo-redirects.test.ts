@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   isIndexableCityHubPath,
   resolveSeoRedirect,
+  stripLegacyQueryParams,
 } from "@/lib/seoRedirects";
 
 describe("resolveSeoRedirect", () => {
@@ -39,9 +40,15 @@ describe("resolveSeoRedirect", () => {
     );
   });
 
-  it("does not redirect real translated routes", () => {
-    expect(resolveSeoRedirect("/es")).toBeNull();
-    expect(resolveSeoRedirect("/fr/conditions/osteoarthritis")).toBeNull();
+  it("redirects retired translated stubs to their English equivalents", () => {
+    expect(resolveSeoRedirect("/es")).toBe("/");
+    expect(resolveSeoRedirect("/fr")).toBe("/");
+    expect(resolveSeoRedirect("/de")).toBe("/");
+    expect(resolveSeoRedirect("/pt")).toBe("/");
+    expect(resolveSeoRedirect("/es/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/fr/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/de/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
+    expect(resolveSeoRedirect("/pt/conditions/osteoarthritis")).toBe("/conditions/osteoarthritis");
     expect(resolveSeoRedirect("/")).toBeNull();
     expect(resolveSeoRedirect("/donate")).toBeNull();
     expect(resolveSeoRedirect("/community")).toBeNull();
@@ -58,7 +65,7 @@ describe("resolveSeoRedirect", () => {
       "/arthritis-support/glasgow",
     );
     expect(resolveSeoRedirect("/arthritis-support/winchester")).toBe(
-      "/arthritis-support/southampton",
+      "/arthritis-support/portsmouth",
     );
   });
 
@@ -71,10 +78,8 @@ describe("resolveSeoRedirect", () => {
     ).toBe("/arthritis-support/manchester");
   });
 
-  it("301s UK city×service templates onto the city hub", () => {
-    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBe(
-      "/arthritis-support/coventry",
-    );
+  it("serves UK city×service pages directly, no 301 (indexable since 16 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBeNull();
   });
 
   it("301s legacy short exercise slugs onto the -arthritis canonical", () => {
@@ -98,6 +103,17 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/exercise-hub")).toBe("/exercises");
   });
 
+  it("301s library OA/RA notes onto the condition primaries", () => {
+    expect(resolveSeoRedirect("/library/osteoarthritis")).toBe(
+      "/conditions/osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/library/rheumatoid-arthritis")).toBe(
+      "/conditions/rheumatoid-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/osteoarthritis")).toBeNull();
+    expect(resolveSeoRedirect("/conditions/rheumatoid-arthritis")).toBeNull();
+  });
+
   it("301s unrouted library cluster hubs onto real condition or guide pages", () => {
     expect(resolveSeoRedirect("/library/osteoarthritis-hub")).toBe(
       "/conditions/osteoarthritis",
@@ -109,7 +125,7 @@ describe("resolveSeoRedirect", () => {
       "/guides/arthritis-pain-relief",
     );
     expect(resolveSeoRedirect("/library/exercise-hub")).toBe("/exercises");
-    expect(resolveSeoRedirect("/library/nutrition-hub")).toBe("/diet");
+    expect(resolveSeoRedirect("/library/nutrition-hub")).toBe("/guides/diet");
   });
 
   it("does not redirect real library or FAQ articles that still have copy", () => {
@@ -118,8 +134,9 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/faq/arthritis-and-cold-weather")).toBeNull();
   });
 
-  it("301s /zakat onto the appeal page", () => {
-    expect(resolveSeoRedirect("/zakat")).toBe("/zakat-appeal");
+  it("redirects both retired appeal URLs directly to donations", () => {
+    expect(resolveSeoRedirect("/zakat")).toBe("/donate");
+    expect(resolveSeoRedirect("/zakat-appeal")).toBe("/donate");
   });
 
   it("301s legacy alias paths onto their canonical English pages", () => {
@@ -130,7 +147,7 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/regions/northern-ireland")).toBe(
       "/blog/free-arthritis-support-northern-ireland",
     );
-    expect(resolveSeoRedirect("/finances")).toBe("/benefits-pip");
+    expect(resolveSeoRedirect("/finances")).toBe("/guides/benefits-pip");
     expect(resolveSeoRedirect("/lived-experiences")).toBe("/community");
     expect(resolveSeoRedirect("/impact-stories")).toBe("/community");
     expect(resolveSeoRedirect("/privacy-policy")).toBe("/privacy");
@@ -138,13 +155,9 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/claims-policy")).toBe("/about/editorial-claims-policy");
   });
 
-  it("301s exercise×condition templates to a real joint/condition page", () => {
-    expect(resolveSeoRedirect("/exercises/knee/for/osteoarthritis")).toBe(
-      "/guides/knee-exercises-for-osteoarthritis",
-    );
-    expect(resolveSeoRedirect("/exercises/neck/for/rheumatoid-arthritis")).toBe(
-      "/exercises/neck-arthritis-exercises",
-    );
+  it("serves exercise×condition pages directly, no 301 (indexable since 16 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/exercises/knee/for/osteoarthritis")).toBeNull();
+    expect(resolveSeoRedirect("/exercises/neck/for/rheumatoid-arthritis")).toBeNull();
   });
 
   it("301s the thin Sheffield RA doorway onto the RA hub, not a city template", () => {
@@ -173,6 +186,18 @@ describe("resolveSeoRedirect", () => {
     );
   });
 
+  it("301s consolidated condition subpages onto their parent pages", () => {
+    expect(resolveSeoRedirect("/conditions/elbow-arthritis/exercises")).toBe(
+      "/conditions/elbow-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/elbow-arthritis/diet")).toBe(
+      "/conditions/elbow-arthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/polymyalgia-rheumatica/diet")).toBe(
+      "/conditions/polymyalgia-rheumatica",
+    );
+  });
+
   it("301s GSC locale soft-404 glossary URLs onto English glossary pages", () => {
     expect(resolveSeoRedirect("/es/glossary/nice")).toBe("/glossary/nice");
     expect(resolveSeoRedirect("/fr/glossary/nice")).toBe("/glossary/nice");
@@ -186,8 +211,10 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/exercises/knee")).toBe(
       "/guides/knee-exercises-for-osteoarthritis",
     );
-    // Published slug: App Navigate + _redirects (not EXACT — keeps prerender catalog green)
-    expect(resolveSeoRedirect("/blog/knee-arthritis-exercises-uk")).toBeNull();
+    // Non-canonical published alias is excluded from both sitemap variants.
+    expect(resolveSeoRedirect("/blog/knee-arthritis-exercises-uk")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
     expect(resolveSeoRedirect("/blog/knee-osteoarthritis-exercises")).toBe(
       "/guides/knee-exercises-for-osteoarthritis",
     );
@@ -223,4 +250,39 @@ describe("isIndexableCityHubPath", () => {
     );
   });
 
+  it("301s bare legacy (renamed) blog slugs onto the current article in one hop", () => {
+    // Legacy keys are unpublished, so without this they soft-404ed as the
+    // homepage shell; the destination is the renamed slug, not /blog/{legacy}.
+    expect(resolveSeoRedirect("/cycling-with-arthritis")).toBe(
+      "/blog/arthritis-and-cycling-uk",
+    );
+    expect(resolveSeoRedirect("/psoriatic-vs-rheumatoid-arthritis")).toBe(
+      "/blog/psoriatic-arthritis-vs-rheumatoid-arthritis-tests-treatments",
+    );
+  });
+
+  it("301s legacy WordPress/WooCommerce paths (GSC soft-404/blocked groups)", () => {
+    expect(resolveSeoRedirect("/cart")).toBe("/supplements");
+    expect(resolveSeoRedirect("/checkout")).toBe("/donate");
+    expect(resolveSeoRedirect("/my-account")).toBe("/community");
+    expect(resolveSeoRedirect("/my-account/orders")).toBe("/community");
+    expect(resolveSeoRedirect("/product-category/supplements")).toBe("/supplements");
+    expect(resolveSeoRedirect("/author/admin")).toBe("/authors/maxwell");
+    expect(resolveSeoRedirect("/wp-content/uploads/2023/01/x.jpg")).toBe("/");
+  });
+
+  it("301s calcific tendinitis onto the canonical periarthritis page", () => {
+    expect(resolveSeoRedirect("/conditions/calcific-tendinitis")).toBe(
+      "/conditions/calcific-periarthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/calcific-periarthritis")).toBeNull();
+  });
+
+  it("strips legacy WP query params, keeps real ones", () => {
+    expect(stripLegacyQueryParams("?output=1")).toBe("");
+    expect(stripLegacyQueryParams("?s=arthritis&post_type=product")).toBe("");
+    expect(stripLegacyQueryParams("?orderby=price&utm_source=x")).toBe("?utm_source=x");
+    expect(stripLegacyQueryParams("?utm_source=x")).toBe("?utm_source=x");
+    expect(stripLegacyQueryParams("")).toBe("");
+  });
 });

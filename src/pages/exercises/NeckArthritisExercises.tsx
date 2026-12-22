@@ -1,3 +1,4 @@
+import { STANDALONE_ANSWER_CAPSULES } from "@/data/standaloneAnswerCapsules";
 import { Link } from "react-router-dom";
 import { useEffect } from "react";
 import Header from "@/components/Header";
@@ -138,12 +139,7 @@ export default function NeckArthritisExercises() {
             Neck arthritis exercises: 7 gentle moves for cervical osteoarthritis
           </h1>
           <p className="text-lg text-muted-foreground mb-10">
-            Cervical osteoarthritis (arthritis in the neck) causes stiffness,
-            aching and reduced rotation that can make driving, sleeping and
-            looking up uncomfortable. These seven exercises — used by UK
-            physiotherapy teams and aligned with NICE guidance for joint pain —
-            keep the neck mobile, build the deep stabilising muscles and ease
-            the upper-back tension that often drives symptoms.
+            {STANDALONE_ANSWER_CAPSULES["/exercises/neck-arthritis-exercises"]}
           </p>
 
           <aside className="mb-12 p-5 rounded-xl border border-primary/20 bg-primary/5 flex gap-3 text-sm">
@@ -159,7 +155,7 @@ export default function NeckArthritisExercises() {
           <h2 className="font-serif text-2xl font-semibold mb-6">Who these exercises are for</h2>
           <ul className="space-y-2 mb-12">
             {[
-              "Cervical osteoarthritis (wear-and-tear of the neck joints)",
+              "Cervical osteoarthritis (a condition of the whole neck joint, not only thinning of the cartilage)",
               "General neck stiffness from desk work or poor posture",
               "Rheumatoid arthritis affecting the cervical spine (under physio guidance)",
               "Recovery from a neck strain once acute pain has settled",
@@ -215,7 +211,7 @@ export default function NeckArthritisExercises() {
               {[
                 { to: "/conditions/osteoarthritis", label: "Osteoarthritis guide" },
                 { to: "/conditions/rheumatoid-arthritis", label: "Rheumatoid arthritis guide" },
-                { to: "/exercises/shoulder-arthritis-exercises", label: "Shoulder arthritis exercises" },
+                { to: "/conditions/shoulder-arthritis/exercises", label: "Shoulder arthritis exercises" },
                 { to: "/exercises/tai-chi-for-arthritis", label: "Tai chi for arthritis" },
                 { to: "/conditions/osteoarthritis", label: "About osteoarthritis" },
                 { to: "/guides/arthritis-pain-relief", label: "Arthritis pain-relief tips" },
@@ -226,7 +222,7 @@ export default function NeckArthritisExercises() {
                   className="group flex items-center justify-between p-4 rounded-xl border border-border hover:border-primary/40 hover:bg-muted/40 transition-colors"
                 >
                   <span className="font-medium">{r.label}</span>
-                  <ArrowRight
+                  <ArrowRight aria-hidden="true"
                     size={16}
                     className="text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all"
                   />
@@ -246,4 +242,4 @@ export default function NeckArthritisExercises() {
       <Footer />
     </>
   );
-}
+                          }

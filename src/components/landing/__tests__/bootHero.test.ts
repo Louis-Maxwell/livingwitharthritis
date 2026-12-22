@@ -3,6 +3,9 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
+import { MEDICAL_DISCLAIMER_SHORT } from "@/lib/medicalDisclaimer";
+import { htmlToPlainText } from "@/lib/sanitize";
+
 const here = dirname(fileURLToPath(import.meta.url));
 const hero = readFileSync(resolve(here, "../OAHero.tsx"), "utf8");
 const html = readFileSync(resolve(here, "../../../../index.html"), "utf8");
@@ -21,8 +24,42 @@ describe("homepage boot hero", () => {
     expect(compact(html)).toContain(LCP_SENTENCE);
   });
 
+  it("keeps the current headline and accessible help actions in both shells", () => {
+    for (const source of [compact(hero), compact(html)]) {
+      expect(source).toContain("Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.");
+      expect(source).toContain("home-practical-hero");
+      expect(source).toContain("/guides/arthritis-pain-relief");
+      expect(source).toContain("Find help for my situation");
+
+    }
+  });
+
+  it("keeps the exact shared safety warning in both shells", () => {
+    expect(hero).toContain("{MEDICAL_DISCLAIMER_SHORT}");
+    expect(htmlToPlainText(html)).toContain(MEDICAL_DISCLAIMER_SHORT);
+    expect(MEDICAL_DISCLAIMER_SHORT).toContain("Call 999 for a life-threatening emergency");
+  });
+
+  it("uses accessible red and white ink without reverting the current content or help routes", () => {
+    for (const source of [hero, html]) {
+      expect(source).toContain("home-practical-hero band-red");
+      expect(source).toContain("hero-help-primary");
+      expect(source).toContain("hero-help-secondary");
+      expect(source).not.toContain("home-practical-hero bg-white");
+    }
+    const css = readFileSync(resolve(here, "../../../index.css"), "utf8");
+    expect(css).toContain("--primary: 356.03524 97.42489% 45.68627%;");
+    expect(css).toContain("--primary-foreground: 0 0% 100%;");
+    expect(css).toContain(".home-practical-hero .hero-help-primary { background: #fff; color: #000; }");
+    expect(css).toContain(".home-practical-hero.band-red a:focus-visible { outline-color: hsl(var(--primary-foreground)); }");
+  });
+
   it("does not preload the hero photo ahead of the entry scripts", () => {
     expect(html).not.toContain("as=\"image\"");
     expect(html).not.toContain("hero-friends-");
+  });
+
+  it("leaves the hero photo at automatic priority so it does not outrank the LCP sentence", () => {
+    expect(hero).not.toMatch(/fetchpriority\s*=/);
   });
 });

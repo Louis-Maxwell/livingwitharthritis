@@ -1,11 +1,10 @@
 ﻿/**
  * Route stubs for navigation destinations that don't yet have full
  * editorial pages. Each export is a thin wrapper around `StubPage` so the
- * URL is indexable (AnswerBox + FAQ + Breadcrumb JSON-LD + MedicalReviewBadge)
- * instead of a 404 while we expand the content.
- *
- * Adding a new stub: add a new exported component below, then register
- * the route in `src/App.tsx` and append the URL to `public/sitemap.xml`.
+ * URL remains useful to visitors while editorial work is in progress.
+ * StubPage enforces noindex by default; do not add a stub URL to any
+ * sitemap unless it is promoted with the `indexable` prop (14 Dec 2026:
+ * insurance-coverage, events, volunteer, advocacy, research).
  */
 import StubPage, { type StubPageFAQ } from "@/components/StubPage";
 import HubGuidePage from "@/components/HubGuidePage";
@@ -26,7 +25,7 @@ const home = { label: "Home", href: "/" };
 const sharedRelated = [
   { label: "All conditions", href: "/conditions/arthritis" },
   { label: "Exercise hub", href: "/exercises" },
-  { label: "Diet & nutrition", href: "/diet" },
+  { label: "Diet & nutrition", href: "/guides/diet" },
   { label: "Supplements", href: "/supplements" },
 ];
 
@@ -52,7 +51,8 @@ const INSURANCE_FAQS: StubPageFAQ[] = [
 export const InsuranceStub = () => (
   <StubPage
     slug="guides/insurance-coverage"
-    title="Treatment Access & Costs: UK Arthritis Care Guide"
+    indexable
+    title="Treatment Access & Costs: Arthritis Care Guide for the UK"
     description="What arthritis care costs in the UK, typical healthcare waiting times, when private insurance helps (and when it doesn't), PIP claims and charity grants for equipment."
     answer="Most arthritis care in the UK is provided free at the point of use, including specialist appointments, medication, surgery and physiotherapy. Private insurance has limited value for established arthritis as pre-existing conditions are usually excluded. PIP and equipment grants can help with daily living costs."
     breadcrumbs={[home, guidesCrumb, { label: "Treatment Access", href: "/guides/insurance-coverage" }]}
@@ -85,7 +85,7 @@ const FIND_SPECIALIST_FAQS: StubPageFAQ[] = [
 export const FindSpecialistStub = () => (
   <StubPage
     slug="tools/find-specialist"
-    title="Find a UK Arthritis Specialist"
+    title="Find an Arthritis Specialist in the UK"
     description="How to find a rheumatologist, physiotherapist or occupational therapist in the UK — official registers, GP referrals, self-referral routes and what to expect from each."
     answer="UK arthritis specialists work through both UK healthcare and private routes. Rheumatology and complex care usually require a GP referral. Physiotherapists can be seen privately without referral. Always check professional registers (GMC, HCPC) before paying, and verify UK healthcare specialists through your local trust."
     breadcrumbs={[home, guidesCrumb, { label: "Find a Specialist", href: "/tools/find-specialist" }]}
@@ -101,32 +101,6 @@ export const FindSpecialistStub = () => (
 
 // â”€â”€â”€â”€â”€ Community & Support â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-const CONNECT_GROUPS_FAQS: StubPageFAQ[] = [
-  { q: "What are connect groups?", a: "Connect groups are small, peer-led communities of people living with arthritis who meet regularly — online or in person — to share experiences, swap tips, and support each other through flares, treatment changes and life events." },
-  { q: "Are the groups moderated?", a: "Yes — every group has a trained volunteer facilitator who follows our community guidelines. Medical advice is never given peer-to-peer; the facilitator signposts to appropriate clinical resources where needed." },
-  { q: "Do I need to book?", a: "Most groups ask you to register once so they can send the meeting link and a welcome note. Drop-in spaces are also available for people who prefer to attend anonymously." },
-  { q: "Can I join more than one?", a: "Yes. Many members join a condition-specific group (e.g., rheumatoid arthritis) and a life-stage group (e.g., parents with arthritis, young adults, retirees) to cover different aspects of their experience." },
-  { q: "Is it free?", a: "Yes — all groups are free to join. Donations are welcomed but never required, and no one is turned away on cost grounds." },
-  { q: "Can I start my own group?", a: "Yes. We provide a facilitator training pack, group resources and ongoing support. Get in touch through our contact form to express interest." },
-];
-
-export const ConnectGroupsStub = () => (
-  <StubPage
-    slug="community/connect-groups"
-    title="Connect Groups: UK Arthritis Peer Support Communities"
-    description="Free, volunteer-led peer support groups for people with arthritis across the UK — meet online or in person, by condition, life stage or location."
-    answer="Connect groups are free, facilitated peer communities for people living with arthritis. They meet online or in person, organised by condition (OA, RA, gout, lupus) or life stage (young adults, parents, retirees). Every group is moderated, and joining is free."
-    breadcrumbs={[home, communityCrumb, { label: "Connect Groups", href: "/community/connect-groups" }]}
-    faqs={CONNECT_GROUPS_FAQS}
-    relatedLinks={[
-      { label: "Community hub", href: "/community" },
-      { label: "Buddy programme", href: "/buddy" },
-      { label: "Patient stories", href: "/stories" },
-      { label: "Helpline & support", href: "/helpline" },
-    ]}
-  />
-);
-
 const EVENTS_FAQS: StubPageFAQ[] = [
   { q: "What kinds of events do you run?", a: "Monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise demonstrations, family workshops, and occasional in-person community days across the UK." },
   { q: "Are events free?", a: "Yes — all our educational events are free. Some specialist workshops invite a voluntary donation to cover speaker costs, but this is never a condition of attendance." },
@@ -139,7 +113,8 @@ const EVENTS_FAQS: StubPageFAQ[] = [
 export const EventsStub = () => (
   <StubPage
     slug="events"
-    title="Events & Webinars: Living With Arthritis"
+    indexable
+    title="Events & Webinars"
     description="Monthly online webinars, condition Q&As, exercise demos and UK community days — all free, captioned, and led by clinicians and people living with arthritis."
     answer="We run monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise classes and UK community days. Events are free, recorded, captioned, and open to everyone — including carers and family."
     breadcrumbs={[home, communityCrumb, { label: "Events", href: "/events" }]}
@@ -147,60 +122,7 @@ export const EventsStub = () => (
     relatedLinks={[
       { label: "Connect groups", href: "/community/connect-groups" },
       { label: "Patient stories", href: "/stories" },
-      { label: "Podcasts", href: "/podcasts" },
       { label: "Community hub", href: "/community" },
-    ]}
-  />
-);
-
-const PODCAST_FAQS: StubPageFAQ[] = [
-  { q: "When does the podcast launch?", a: "Our first season is in production now, with episodes scheduled to start releasing soon. Subscribe to our updates to be notified when episode one drops." },
-  { q: "What will the podcast cover?", a: "Episode topics include living with newly-diagnosed arthritis, pain management approaches that work, navigating medication choices, work and family with chronic illness, and conversations with leading UK rheumatologists and researchers." },
-  { q: "Who are the hosts?", a: "Episodes are hosted by Maxwell, a HCPC-registered physiotherapist (PH128483), alongside rotating guest experts and people sharing their own arthritis experiences." },
-  { q: "Where will it be available?", a: "Spotify, Apple Podcasts, Google Podcasts, and as a direct stream from this page. Full transcripts will be published alongside every episode for accessibility." },
-  { q: "Can I suggest a topic?", a: "Yes — we'd love to hear what you want covered. Email suggestions through our contact form and we'll add them to the editorial calendar." },
-  { q: "Will there be a video version?", a: "Yes, video episodes will be published on our YouTube channel with closed captions for those who prefer to watch rather than listen." },
-];
-
-export const PodcastsStub = () => (
-  <StubPage
-    slug="podcasts"
-    title="The Living With Arthritis Podcast"
-    description="A new UK podcast on living well with arthritis — practical advice, expert interviews and real-life stories, hosted by a HCPC-registered physiotherapist."
-    answer="Our podcast launches soon, with episodes on managing newly-diagnosed arthritis, medication choices, pain relief, work, family life, and interviews with leading UK rheumatologists. Subscribe to be notified when episode one releases."
-    breadcrumbs={[home, communityCrumb, { label: "Podcasts", href: "/podcasts" }]}
-    faqs={PODCAST_FAQS}
-    relatedLinks={[
-      { label: "Events & webinars", href: "/events" },
-      { label: "Patient stories", href: "/stories" },
-      { label: "Expert articles", href: "/expert-articles" },
-      { label: "Connect groups", href: "/community/connect-groups" },
-    ]}
-  />
-);
-
-const HELPLINE_FAQS: StubPageFAQ[] = [
-  { q: "How do I contact the helpline?", a: "Email info@livingwitharthritis.org.uk, call 07760 512 084 (Mon–Fri, 9am–5pm), or message us on WhatsApp. A real person — not a chatbot — responds within 2 working days." },
-  { q: "What can the helpline help with?", a: "Signposting to UK services, understanding your diagnosis, questions about medications, support during a flare, accessing benefits and equipment, and general emotional support. We don't replace your clinical team but help you navigate the system." },
-  { q: "Is the helpline confidential?", a: "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties." },
-  { q: "Can you give me medical advice?", a: "No — we can't diagnose, prescribe or recommend specific treatments. We can explain what your clinician has told you, suggest questions to ask, and signpost evidence-based resources." },
-  { q: "How quickly will I get a reply?", a: "Email and WhatsApp: within 2 working days. Phone: within office hours, or leave a voicemail and we'll call back. Complex queries that need research may take longer — we'll let you know." },
-  { q: "Is there a cost?", a: "No — all our support is free. We're funded by donations and grants, never by selling your data or by advertising." },
-];
-
-export const HelplineStub = () => (
-  <StubPage
-    slug="helpline"
-    title="Support & Helpline: Talk to a Real Person"
-    description="Free UK arthritis helpline — email, call or WhatsApp. A real person responds within 2 working days for signposting, emotional support and help navigating services."
-    answer="Our free helpline is staffed by trained people, not a chatbot. Email info@livingwitharthritis.org.uk, call 07760 512 084 (Mon–Fri 9–5), or message us on WhatsApp. We respond within 2 working days for signposting, emotional support and help understanding your diagnosis."
-    breadcrumbs={[home, communityCrumb, { label: "Helpline", href: "/helpline" }]}
-    faqs={HELPLINE_FAQS}
-    relatedLinks={[
-      { label: "Contact us", href: "/contact" },
-      { label: "Connect groups", href: "/community/connect-groups" },
-      { label: "Newly diagnosed", href: "/guides/newly-diagnosed" },
-      { label: "Mental health support", href: "/arthritis-mental-health" },
     ]}
   />
 );
@@ -219,6 +141,7 @@ const VOLUNTEER_FAQS: StubPageFAQ[] = [
 export const VolunteerStub = () => (
   <StubPage
     slug="volunteer"
+    indexable
     title="Volunteer With Living With Arthritis"
     description="Flexible UK volunteer roles for people living with arthritis — facilitate groups, support our helpline, review content. Training provided, expenses paid, no fixed hours."
     answer="We offer flexible UK volunteer roles around lived experience: connect-group facilitators, helpline support, content reviewers, event hosts and social media volunteers. Most roles take 2–4 hours a month, can be done remotely, and don't affect most benefits."
@@ -245,15 +168,45 @@ const ADVOCACY_FAQS: StubPageFAQ[] = [
 export const AdvocacyStub = () => (
   <StubPage
     slug="advocacy"
-    title="Patient Advocacy & Awareness"
-    description="Help shape arthritis research, services and public understanding by sharing your story, joining patient panels and contributing to consultations — strictly non-partisan."
-    answer="Our advocacy work amplifies patient voices in research and service design — sharing stories, joining research panels and contributing to UK consultations. We're strictly non-partisan and never use your story without explicit, withdrawable consent."
+    indexable
+    title="Patient Advocacy & Awareness for Arthritis"
+    description="Shape UK arthritis research and services: share your story, join patient panels, respond to consultations and raise awareness — strictly non-partisan, consent-first."
+    answer="Advocacy here means putting lived experience at the centre of arthritis research, NHS service design and public understanding. You can share a story, join a patient panel, answer a consultation or help a local awareness event — always non-partisan, and never without your consent."
     breadcrumbs={[home, involvedCrumb, { label: "Advocacy", href: "/advocacy" }]}
     faqs={ADVOCACY_FAQS}
+    intro={
+      <>
+        <p>
+          Living with arthritis often means navigating long waits, fragmented services and advice that does not match day-to-day life with pain, fatigue or flares.
+          Patient advocacy closes that gap: it brings real experience into research priorities, clinic design and public conversation so decisions reflect what people actually need.
+        </p>
+        <p>
+          You do not need to be a campaigner. Most people start with one small step — a short story, a survey, a research panel meeting, or feedback on a local rheumatology pathway.
+          We are strictly non-partisan. We do not endorse parties or candidates. Stories are used only with explicit, withdrawable consent, and anonymous contributions are welcome.
+        </p>
+        <h2 className="text-xl font-semibold text-foreground mt-8 mb-3">Ways to take part</h2>
+        <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+          <li><strong className="text-foreground">Share your story</strong> — help others feel less alone and show clinicians what good support looks like. Start on our <a href="/stories" className="text-primary underline">patient stories</a> page or contact us.</li>
+          <li><strong className="text-foreground">Join a patient panel</strong> — advise researchers and service teams on plain-English materials, trial design and access barriers.</li>
+          <li><strong className="text-foreground">Respond to consultations</strong> — when UK musculoskeletal or disability policy asks for public input, we summarise the ask and how to reply.</li>
+          <li><strong className="text-foreground">Local awareness</strong> — talks, workplace education or community events that explain arthritis without stigma.</li>
+        </ul>
+        <p className="mt-4">
+          Advocacy sits alongside practical support: <a href="/community/connect-groups" className="text-primary underline">connect groups</a>, the{" "}
+          <a href="/helpline" className="text-primary underline">helpline</a>, and guides on{" "}
+          <a href="/guides/exercise" className="text-primary underline">exercise</a> and{" "}
+          <a href="/guides/diet" className="text-primary underline">diet</a>. If you want to get involved, email{" "}
+          <a href="mailto:info@livingwitharthritis.org.uk" className="text-primary underline">info@livingwitharthritis.org.uk</a>.
+        </p>
+      </>
+    }
     relatedLinks={[
       { label: "Patient stories", href: "/stories" },
+      { label: "Connect groups", href: "/community/connect-groups" },
       { label: "Volunteer", href: "/volunteer" },
       { label: "Research", href: "/research" },
+      { label: "Exercise hub", href: "/guides/exercise" },
+      { label: "Diet hub", href: "/guides/diet" },
       { label: "Contact us", href: "/contact" },
     ]}
   />
@@ -273,6 +226,7 @@ const RESEARCH_FAQS: StubPageFAQ[] = [
 export const ResearchStub = () => (
   <StubPage
     slug="research"
+    indexable
     title="Arthritis Research at Living With Arthritis"
     description="Patient-priority arthritis research — seed grants, patient-and-public-involvement, UK clinical trials and transparent reporting, independent of commercial interests."
     answer="Our research work supports patient-priority studies in UK arthritis care: seed grants, patient-and-public-involvement, clinical-trials listings and dissemination. We're independent of pharmaceutical and device companies, with priorities set through structured patient–clinician–researcher partnerships."
@@ -299,7 +253,7 @@ const TRIALS_FAQS: StubPageFAQ[] = [
 export const ClinicalTrialsStub = () => (
   <StubPage
     slug="research/clinical-trials"
-    title="UK Arthritis Clinical Trials: How to Find & Join"
+    title="Arthritis Clinical Trials in the UK: How to Find & Join"
     description="Plain-English guide to UK arthritis clinical trials — how they work, how to find one near you, what to expect, your rights, and how trials are kept safe."
     answer="UK arthritis clinical trials test new treatments under strict ethical oversight by the MHRA and research ethics committees. The Be Part of Research portal (NIHR) lists active studies you can search by condition and location. You can withdraw at any time without affecting your care."
     breadcrumbs={[home, researchCrumb, { label: "Clinical Trials", href: "/research/clinical-trials" }]}

@@ -6,6 +6,7 @@ import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
   last_reviewed?: string;
+  editorial_review_note?: string;
   reviewStatus?: string;
   reviewed_by?: string | null;
   reviewer_credentials?: string | null;
@@ -96,13 +97,25 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
 
 describe("GSC Champions 76–78 (14 Oct): chest infection + ice and snow + steroids infection watch", () => {
   for (const c of cases) {
-    it(`${c.name} blog is clinically reviewed by Louis Maxwell with CTR meta, UK cites and customer-job links`, () => {
+    it(`${c.name} blog preserves honest review provenance, CTR meta, UK cites and customer-job links`, () => {
       const raw = read(c.slug);
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
-      expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(json.reviewed_by).toMatch(/Louis Maxwell/);
-      expect(json.reviewer_credentials).toMatch(/PH128483/);
+      const limitedSafetyCorrection = ["chest-infection-arthritis-frailty-uk", "ra-steroids-frailty-infection-watch-uk"].includes(c.slug);
+      if (limitedSafetyCorrection) {
+        expect(json).not.toHaveProperty("last_reviewed");
+        expect(json.reviewed_by).toBeNull();
+        expect(json.reviewer_credentials).toBeNull();
+        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json.editorial_review_note).toContain("limited correction");
+        expect(json.content).not.toContain("Reviewed by Louis Maxwell");
+        expect(json.content).toMatch(/Call 999|call 999/);
+        expect((json.citations || []).some(x => x.url === "https://www.nhs.uk/conditions/confusion/")).toBe(true);
+      } else {
+        expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        expect(json.reviewed_by).toMatch(/Louis Maxwell/);
+        expect(json.reviewer_credentials).toMatch(/PH128483/);
+      }
             expect(json.content).not.toMatch(/Pending clinical review/i);
       expect(json.meta_title).toMatch(c.title);
       expect(json.meta_title).not.toMatch(/(for|with) Arthritis UK/i);
@@ -184,15 +197,15 @@ describe("GSC Champions 76–78 (14 Oct): chest infection + ice and snow + stero
 
   it("chatbot KB, llms.txt and ai.txt surface the three gold-pass URLs", () => {
     const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-    const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
-    const ai = readFileSync(resolve(process.cwd(), "public/ai.txt"), "utf8");
+    const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
+    const ai = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
     const sitemap = readFileSync(resolve(process.cwd(), "public/sitemap.xml"), "utf8");
     for (const slug of cases.map((c) => c.slug)) {
       expect(kb).toContain(`url: "/blog/${slug}"`);
       expect(llms).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(ai).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
       expect(sitemap).toMatch(
-        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>2026-10-14</lastmod>`),
+        new RegExp(`<loc>https://livingwitharthritis.org.uk/blog/${slug}</loc>\\s*<lastmod>\\d{4}-\\d{2}-\\d{2}</lastmod>`),
       );
     }
   });

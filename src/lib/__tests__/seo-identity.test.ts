@@ -20,7 +20,8 @@ const wellKnownAi = readFileSync(resolve("public/.well-known/ai.txt"), "utf8");
 const llms = readFileSync(resolve("public/llms.txt"), "utf8");
 const answerEngine = readFileSync(resolve("public/answer-engine.json"), "utf8");
 const aboutUs = readFileSync(resolve("src/pages/AboutUs.tsx"), "utf8");
-const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8");
+// The homepage <head> lives in landing/HomeHead.tsx since Index.tsx was split.
+const homepage = readFileSync(resolve("src/pages/Index.tsx"), "utf8") + readFileSync(resolve("src/components/landing/HomeHead.tsx"), "utf8");
 const trustStrip = readFileSync(
   resolve("src/components/landing/HomeTrustStrip.tsx"),
   "utf8",
@@ -56,7 +57,7 @@ describe("public SEO / AEO identity", () => {
     expect(CONTACT_PHONE).toBe("07760 512 084");
     expect(CONTACT_PHONE_E164).toBe("+447760512084");
     expect(FACEBOOK_PAGE_ID).toBe("61583723925315");
-    expect(ORGANIZATION_PAYLOAD.founder.identifier.value).toBe("PH128483");
+    expect(ORGANIZATION_PAYLOAD.founder.name).toBe("David Williams");
     expect(ORGANIZATION_PAYLOAD.contactPoint[0].telephone.replace(/\D/g, "")).toBe(
       "447760512084",
     );
@@ -82,12 +83,19 @@ describe("public SEO / AEO identity", () => {
     expect(hasCharityAddress()).toBe(false);
   });
 
-  it("ships one NGO + Organization + MedicalOrganization node with charity 1218461", () => {
+  it("ships one NGO + Organization node with charity 1218461", () => {
     const org = jsonLdFromIndex("root-organization-jsonld");
     expect(org["@id"]).toBe("https://livingwitharthritis.org.uk/#organization");
-    expect(org["@type"]).toEqual(
-      expect.arrayContaining(["NGO", "Organization", "MedicalOrganization"]),
-    );
+    expect(org["@type"]).toEqual(["NGO", "Organization"]);
+    expect(JSON.stringify(org)).not.toContain("LocalBusiness");
+    expect(JSON.stringify(ORGANIZATION_PAYLOAD)).not.toContain("LocalBusiness");
+    expect(org.telephone).toBe("+44 7760 512084");
+    expect(JSON.stringify(org.identifier)).toContain("CE043880");
+    expect(org).not.toHaveProperty("priceRange");
+    expect(org).not.toHaveProperty("geo");
+    expect(ORGANIZATION_PAYLOAD).not.toHaveProperty("openingHoursSpecification");
+    expect(ORGANIZATION_PAYLOAD.areaServed[0].name).toBe("United Kingdom");
+    expect(org["@type"]).not.toContain("MedicalOrganization");
     expect(JSON.stringify(org.identifier)).toContain("1218461");
     expect(org.name).toBe("Living With Arthritis");
     expect(org.legalName).toBe("Living With Arthritis");
@@ -97,9 +105,9 @@ describe("public SEO / AEO identity", () => {
         "Living With Arthritis (charity 1218461)",
       ]),
     );
-    expect(org.founder.name).toBe("Louis Maxwell");
-    expect(org.founder.identifier.value).toBe("PH128483");
-    expect(ORGANIZATION_PAYLOAD.founder.identifier.value).toBe("PH128483");
+    expect(org.founder.name).toBe("David Williams");
+    expect(ORGANIZATION_PAYLOAD.founder.name).toBe("David Williams");
+    expect(org.founder).not.toHaveProperty("identifier");
     expect(org.sameAs).toEqual(OFFICIAL_SAME_AS);
     expect(org.sameAs).toEqual(ORGANIZATION_PAYLOAD.sameAs);
     expect(org).not.toHaveProperty("address");
@@ -116,16 +124,58 @@ describe("public SEO / AEO identity", () => {
     expect(org.founder).toEqual(ORGANIZATION_PAYLOAD.founder);
     expect(org.identifier).toEqual(ORGANIZATION_PAYLOAD.identifier);
     expect(org.email).toBe(ORGANIZATION_PAYLOAD.email);
+    // Non-JS crawlers only see the static copy: helpline contactPoint and
+    // hours (Mon–Fri 10:00–16:00) must not exist solely in the runtime payload.
+    expect(org.contactPoint).toEqual(ORGANIZATION_PAYLOAD.contactPoint);
+    expect(org.areaServed).toEqual(ORGANIZATION_PAYLOAD.areaServed);
+    expect(org.description).toBe(ORGANIZATION_PAYLOAD.description);
+    expect(org.disambiguatingDescription).toBe(
+      ORGANIZATION_PAYLOAD.disambiguatingDescription,
+    );
   });
 
-  it("ships a WebSite node with an EntryPoint SearchAction", () => {
+  it("ships a WebSite node without SearchAction (SPA search is not crawlable)", () => {
     const site = jsonLdFromIndex("root-website-jsonld");
     expect(site["@id"]).toBe("https://livingwitharthritis.org.uk/#website");
-    expect(site.potentialAction.target["@type"]).toBe("EntryPoint");
-    expect(site.potentialAction.target.urlTemplate).toContain("/search?q=");
-    expect(WEBSITE_PAYLOAD.potentialAction.target["@type"]).toBe("EntryPoint");
+    expect(site.name).toBe("Living With Arthritis");
+    expect(site).not.toHaveProperty("potentialAction");
+    expect(WEBSITE_PAYLOAD).not.toHaveProperty("potentialAction");
+    expect(WEBSITE_PAYLOAD.name).toBe("Living With Arthritis");
     expect(WEBSITE_PAYLOAD.about).toEqual(
       expect.arrayContaining(["Osteoarthritis", "Frailty and musculoskeletal health"]),
+    );
+  });
+
+  it("ships exactly one Organization/WebSite graph — no stale un-identified ld+json", () => {
+    // A stale @graph (favicon logo, self-only sameAs, SearchAction to
+    // SPA-only /search) used to duplicate/conflict with the lockstep copies
+    // on every page and was removed; guard against it coming back.
+    const scripts = [
+      ...indexHtml.matchAll(
+        /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi,
+      ),
+    ];
+    expect(scripts.length).toBeGreaterThan(0);
+    for (const [tag, body] of scripts) {
+      expect(tag).toMatch(/id="/);
+      const parsed = JSON.parse(body);
+      expect(parsed).not.toHaveProperty("@graph");
+      expect(JSON.stringify(parsed)).not.toContain("SearchAction");
+      expect(JSON.stringify(parsed)).not.toContain("favicon.svg");
+    }
+  });
+
+  it("ships no duplicate Organization/WebSite graph outside the id'd static copies", () => {
+    // Regression guard for the stale @graph block removed 10 Dec 2026: it
+    // duplicated the Organization node with a favicon logo and a self-only
+    // sameAs, and carried an invalid SearchAction to the SPA-only /search.
+    // The only Organization/WebSite JSON-LD in index.html must be the id'd
+    // static copies kept in lockstep with the TS payload (checked above).
+    expect(indexHtml).not.toContain('<script type="application/ld+json">');
+    expect(indexHtml).not.toContain('"potentialAction"');
+    expect(indexHtml).not.toContain('"/search?q={search_term_string}"');
+    expect(indexHtml).not.toContain(
+      '"logo": "https://livingwitharthritis.org.uk/favicon.svg"',
     );
   });
 
@@ -156,16 +206,14 @@ describe("public SEO / AEO identity", () => {
   });
 
   it("does not invent social sameAs URLs", () => {
-    expect(cityPage.toLowerCase().includes("twitter.com/livingwarthritis")).toBe(false);
-    expect(indexHtml.toLowerCase().includes("facebook.com/livingwitharthritis")).toBe(
-      false,
-    );
+    expect(cityPage).not.toMatch(/https?:\/\/(?:www\.)?twitter\.com\/livingwarthritis["']/i);
+    expect(indexHtml).not.toMatch(/https?:\/\/(?:www\.)?facebook\.com\/livingwitharthritis["']/i);
     const sameAsHosts = ORGANIZATION_PAYLOAD.sameAs.map((url) => {
       const host = new URL(url).hostname;
       return host.startsWith("www.") ? host.slice(4) : host;
     });
-    expect(sameAsHosts.includes("twitter.com")).toBe(false);
-    expect(sameAsHosts.includes("x.com")).toBe(false);
+    expect(sameAsHosts.every((host) => host !== "twitter.com")).toBe(true);
+    expect(ORGANIZATION_PAYLOAD.sameAs).not.toContain("https://twitter.com/[your-handle]");
   });
 
   it("keeps Bytespider blocked and private paths disallowed for FacebookBot", () => {
@@ -178,7 +226,7 @@ describe("public SEO / AEO identity", () => {
 
   it("includes clinician identity on the machine-readable ai.txt", () => {
     expect(wellKnownAi).toMatch(/1218461/);
-    expect(wellKnownAi).toMatch(/Independent of Arthritis UK/);
+    expect(wellKnownAi).toMatch(/not part of any other arthritis organisation/i);
     expect(wellKnownAi).toMatch(/PH128483/);
     expect(wellKnownAi).toContain("Living With Arthritis (charity 1218461)");
     expect(llms).toContain("Living With Arthritis (charity 1218461)");
@@ -186,11 +234,35 @@ describe("public SEO / AEO identity", () => {
     expect(llms).toContain("answer-engine.json");
     expect(answerEngine).toContain("Living With Arthritis");
     expect(answerEngine).toContain("1218461");
-    expect(answerEngine).toMatch(/independent of Arthritis UK/i);
+    expect(answerEngine).toMatch(/not part of any other arthritis organisation/i);
   });
 
   it("does not mark city hubs as a MedicalBusiness", () => {
     expect(cityPage).not.toMatch(/MedicalBusiness/);
     expect(cityPage).not.toMatch(/14 to 22 weeks/);
+  });
+});
+
+describe("founder attribution", () => {
+  it("names David Williams as founder and never calls Louis Maxwell founder", () => {
+    expect((ORGANIZATION_PAYLOAD.founder as { name: string }).name).toBe("David Williams");
+    const files = [
+      "index.html",
+      "public/llms.txt",
+      "public/llms-full.txt",
+      "public/.well-known/llms.txt",
+      "public/ai.txt",
+      "public/.well-known/ai.txt",
+      "public/humans.txt",
+      "public/answer-engine.json",
+      "scripts/ai-head-data.json",
+      "scripts/data/rendered-bodies.json",
+    ];
+    for (const f of files) {
+      const text = readFileSync(resolve(f), "utf8");
+      expect(text, f).not.toMatch(/founded by (Louis|Maxwell)/i);
+      expect(text, f).not.toMatch(/founder[^.\n]{0,40}(Louis|Maxwell)/i);
+      expect(text, f).not.toMatch(/(Louis|Maxwell)[^.\n]{0,40}\b(co-)?founder\b/i);
+    }
   });
 });

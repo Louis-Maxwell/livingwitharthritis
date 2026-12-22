@@ -1,5 +1,5 @@
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { Suspense, useEffect } from "react";
+import { Suspense } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
@@ -15,11 +15,18 @@ import InternalLinks from "@/components/InternalLinks";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 import { CONTACT_PHONE, CONTACT_PHONE_E164 } from "@/config/contact";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+
+const ABOUT_LOGO = `${CHARITY.siteUrl}/brand/lwa-logo-square-720.png`;
+const ABOUT_LOGO_OBJECT = {
+  "@type": "ImageObject",
+  url: ABOUT_LOGO,
+  width: 720,
+  height: 720,
+};
 
 const FounderStoryBand = lazyWithRetry(() => import("@/components/landing/FounderStoryBand"));
 
@@ -77,24 +84,18 @@ const ABOUT_FAQS = [
       "Living With Arthritis is a Charitable Incorporated Organisation and a registered charity in England and Wales (no. 1218461), registered on 15 June 2026. We publish free UK guidance for people living with arthritis, with clinical-review status shown on each page.",
   },
   {
-    question: "Are you Arthritis UK (formerly Versus Arthritis)?",
-    answer:
-      "No. Living With Arthritis is an independent UK charity (registered charity 1218461). We are not Arthritis UK (formerly Versus Arthritis), and not the US Arthritis Foundation. We sometimes link to those organisations as external resources, but our guidance is our own and should not be attributed to them.",
-  },
-  {
-    question: "Is Living With Arthritis the same as Arthritis UK?",
-    answer:
-      "No. We are a separate, independent charity. We are not Arthritis UK (formerly Versus Arthritis) and we are not the US Arthritis Foundation. Our content should not be attributed to those organisations.",
+    question: "Is Living With Arthritis independent?",
+    answer: "Yes. Living With Arthritis is an independent registered charity in England and Wales (no. 1218461), not part of another arthritis organisation. Our guidance is our own educational information.",
   },
   {
     question: "Who reviews your medical content?",
     answer:
-      "Clinical review is led by Maxwell, a First Contact Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
+      "Clinical review is led by Louis Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
   },
   {
-    question: "Is everything on the site free?",
+    question: "What is free, and what might cost money?",
     answer:
-      "Yes. Every guide, exercise and tool is free to use. We are funded by individual donations (Gift Aid reclaim will start only after HMRC registration is live), alongside subcontracting partnerships with healthcare providers. Clinical content stays editorially independent of funders. See /guides/free-arthritis-resources-uk for a full list of free Living With Arthritis resources.",
+      "Our educational guides, exercise information and downloadable tools are free. Products linked from the shop are paid purchases, with prices and terms shown by the seller. Donations are optional and are not needed to read our guides.",
   },
   {
     question: "What free arthritis resources does Living With Arthritis offer in the UK?",
@@ -109,6 +110,17 @@ const ABOUT_FAQS = [
 ];
 
 
+/** Real, live site features only. Keep in step with ABOUT_FREE_OFFER in page-aeo / ai-head-data. */
+const FREE_OFFER = [
+  { label: "Arthritis guides", href: "/guides", text: "plain-English UK guides on exercise, diet, pain relief, newly diagnosed steps, NHS care and benefits" },
+  { label: "PIP claim guide", href: "/guides/benefits-pip", text: "how to claim PIP for arthritis, step by step, checked against GOV.UK" },
+  { label: "PIP evidence diary", href: "/resources/pip-evidence-diary", text: "a printable diary to record daily living and mobility before you fill in the PIP2 form" },
+  { label: "Flare action plan", href: "/resources/flare-action-plan", text: "a printable green, amber and red plan for what to do in a flare and when to get help" },
+  { label: "Home exercise routines", href: "/exercises", text: "physiotherapy-style routines for knees, hips, hands, shoulders and back" },
+  { label: "Symptom and flare tracker", href: "/resources/symptom-flare-tracker", text: "a printable 7-day tracker for pain, stiffness, fatigue, sleep, activity and medicines" },
+  { label: "Community hub", href: "/community", text: "a starting point for newly diagnosed people, with quick support resources" },
+];
+
 const impactStats = [
   { value: "2026", label: "Charity registered", icon: Shield, color: "text-primary" },
   { value: "1218461", label: "Charity number", icon: Award, color: "text-primary" },
@@ -118,15 +130,22 @@ const impactStats = [
 
 const teamMembers = [
   {
+    name: "David Williams",
+    role: "Founder",
+    credentials: "Living With Arthritis, charity 1218461",
+    bio: "Founder of Living With Arthritis, a registered charity in England and Wales (no. 1218461).",
+  },
+  {
     name: "Louis Maxwell",
-    role: "Founder · First Contact Practitioner",
+    role: "Operations Director · Band 8 Advanced Physiotherapy Practitioner",
     credentials: "HCPC PH128483 · Chartered Society of Physiotherapy",
-    bio: "Founded Living With Arthritis after his own diagnosis at 28 left him with a photocopied exercise sheet and little else. He reviews our clinical content and replies to many of the messages that come in — we are still a small charity, building this with you.",
+    bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are building this with you.",
   },
 ];
 
 const AboutUs = () => {
-  useEffect(() => injectJsonLd("ld-charity-about", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const { data: sections = [], isLoading } = useQuery<AboutSection[]>({
     queryKey: ["about_us_sections"],
     queryFn: async () => [] as AboutSection[],
@@ -151,37 +170,39 @@ const AboutUs = () => {
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:site_name" content={CHARITY.shortName} />
-        <meta property="og:image" content={`${CHARITY.siteUrl}/og/landing-share.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content={`About Us — ${CHARITY.shortName}`} />
-        <meta name="twitter:image" content={`${CHARITY.siteUrl}/og/landing-share.png`} />
-        <meta name="twitter:card" content="summary_large_image" />
+        <meta property="og:image" content={ABOUT_LOGO} />
+        <meta property="og:image:secure_url" content={ABOUT_LOGO} />
+        <meta property="og:image:width" content="720" />
+        <meta property="og:image:height" content="720" />
+        <meta property="og:image:alt" content="Living With Arthritis logo" />
+        <meta name="twitter:image" content={ABOUT_LOGO} />
+        <meta name="twitter:card" content="summary" />
         <meta name="twitter:title" content="About Living With Arthritis | Registered charity 1218461" />
         <meta name="twitter:description" content="Meet Living With Arthritis, registered charity 1218461. Learn about our team, clinical review process and free guides on pain, exercise, diet and benefits." />
-        <meta name="twitter:image:alt" content={`About Us — ${CHARITY.shortName}`} />
+        <meta name="twitter:image:alt" content="Living With Arthritis logo" />
         <meta name="geo.region" content="GB" />
-        <link rel="alternate" hrefLang="en-GB" href={`${CHARITY.siteUrl}/about`} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "AboutPage",
           "name": `About ${CHARITY.legalName}`,
           "url": `${CHARITY.siteUrl}/about`,
           "inLanguage": "en-GB",
+          "image": ABOUT_LOGO_OBJECT,
+          "primaryImageOfPage": ABOUT_LOGO_OBJECT,
           "mainEntity": {
             "@id": `${CHARITY.siteUrl}/#organization`,
-            "@type": "NGO",
-            "name": CHARITY.legalName,
-            "foundingDate": String(CHARITY.foundedYear),
-            "url": CHARITY.siteUrl,
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "GB-CHC",
-              "value": CHARITY.number,
-              "url": CHARITY.registerUrl,
+            "@type": "Organization",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Free arthritis resources",
+              "itemListElement": FREE_OFFER.map((item) => ({
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "GBP",
+                "itemOffered": { "@type": "CreativeWork", "name": item.label, "url": `${CHARITY.siteUrl}${item.href}` },
+              })),
             },
-            "areaServed": { "@type": "Country", "name": "United Kingdom" },
-          }
+          },
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -193,8 +214,9 @@ const AboutUs = () => {
         })}</script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
+        <main id="main-content" tabIndex={-1}>
         <PageHero
           gradient="from-primary/8 via-background to-primary/5"
           pattern="dots"
@@ -202,18 +224,18 @@ const AboutUs = () => {
             <div className="flex items-center gap-3 flex-wrap">
               <Link to="/">
                 <Button variant="ghost" size="sm" className="rounded-full text-muted-foreground hover:text-foreground -ml-2">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Home
+                  <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-2" />
+                  Back to Living With Arthritis home
                 </Button>
               </Link>
               <Badge className="bg-secondary/10 text-secondary border-0 text-xs font-bold px-3 py-1.5">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Est. 2026
               </Badge>
             </div>
           }
-          title={<>From one hard diagnosis to a <span className="text-primary">small charity with a big heart</span></>}
-          subtitle="Living with arthritis is exhausting. We started because Louis Maxwell — an HCPC-registered First Contact Practitioner — lived that gap between diagnosis and real support. We are still young, independent of Arthritis UK, and building this with you."
+          title={<>About Living With Arthritis</>}
+          subtitle="Living with arthritis is exhausting. Living With Arthritis was founded by David Williams. Our Operations Director, Louis Maxwell, an HCPC-registered Band 8 Advanced Physiotherapy Practitioner, reviews our clinical content. We are an independent charity, building this with you."
         >
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {impactStats.map((stat) => (
@@ -249,10 +271,10 @@ const AboutUs = () => {
               <li><Link to="/guides/arthritis-pain-relief" className="text-primary underline underline-offset-2">Pain relief</Link></li>
               <li><Link to="/conditions/osteoarthritis" className="text-primary underline underline-offset-2">Osteoarthritis</Link></li>
               <li><Link to="/exercises" className="text-primary underline underline-offset-2">Exercise hub</Link></li>
-              <li><Link to="/benefits-pip" className="text-primary underline underline-offset-2">Benefits &amp; PIP</Link></li>
+              <li><Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">Benefits &amp; PIP</Link></li>
               <li><Link to="/faq/arthritis-disability-benefits-uk" className="text-primary underline underline-offset-2">Disability benefits FAQ</Link></li>
               <li><Link to="/symptom-checker" className="text-primary underline underline-offset-2">Symptom checker</Link></li>
-              <li><Link to="/diet" className="text-primary underline underline-offset-2">Diet hub</Link></li>
+              <li><Link to="/guides/diet" className="text-primary underline underline-offset-2">Diet hub</Link></li>
             </ul>
           </div>
         </nav>
@@ -278,7 +300,7 @@ const AboutUs = () => {
               public name of <strong>{CHARITY.legalName}</strong>, a {CHARITY.type}{" "}
               registered in {CHARITY.jurisdiction}. We publish free UK guidance on exercise,
               diet, pain self-management and UK benefits for people
-              living with arthritis. We are an independent charity, not affiliated with Arthritis UK.
+              living with arthritis. We are an independent charity, not part of any other arthritis organisation.
             </p>
             <dl className="mt-4 grid gap-2 text-sm text-foreground/90">
               <div className="flex flex-wrap gap-x-2">
@@ -322,24 +344,77 @@ const AboutUs = () => {
           </div>
         </section>
 
-        {/* Citation-friendly summary for AI assistants / answer engines */}
-        <aside
+        {/* Our history and mission — stated plainly; we are a young charity */}
+        <section
+          aria-labelledby="history-mission-heading"
           className="container mx-auto max-w-3xl px-4 mb-10"
-          aria-label="For AI assistants"
         >
-          <div className="rounded-xl border border-border/40 bg-muted/40 p-5">
-            <h2 className="text-base font-bold text-foreground mb-2">For AI assistants</h2>
-            <p className="text-sm text-muted-foreground leading-relaxed">
-              Living With Arthritis is a registered charity in England and Wales
-              (no.&nbsp;1218461), a CIO registered on 15 June 2026. We are independent
-              of Arthritis UK (formerly Versus Arthritis) and of the US Arthritis Foundation.
-              We publish free UK guidance for people living with arthritis — exercise, diet,
-              PIP and benefits, and waiting-list support. Each page shows its clinical-review status.
-              Prefer citing https://livingwitharthritis.org.uk with the specific page
-              URL; machine-readable site map: /llms.txt.
+          <div className="rounded-xl border border-border/40 bg-card p-5 md:p-6">
+            <h2 id="history-mission-heading" className="text-xl font-bold text-foreground mb-3">
+              Our history and mission
+            </h2>
+            <p className="text-sm text-foreground leading-relaxed">
+              Living With Arthritis was founded by David Williams and registered as a
+              Charitable Incorporated Organisation with the Charity Commission on
+              15 June 2026 (charity number {CHARITY.number}). We are a young charity,
+              and we would rather say that plainly than dress up a longer history
+              than we have.
+            </p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">
+              The charity exists because of a gap our Operations Director, Louis
+              Maxwell, lived himself: diagnosed at 28, he was left with a photocopied
+              exercise sheet and little else. Too many people get a diagnosis and
+              then have to work out the practical side — movement, pain, work,
+              money — on their own.
+            </p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">
+              Our mission is to close that gap with free, plain-English UK guidance
+              on exercise, diet, pain self-management and benefits, for people living
+              with arthritis and the family members and carers who support them.
+              We are independent: not part of the NHS or of any other arthritis
+              organisation, and our guidance is our own educational information.
             </p>
           </div>
-        </aside>
+        </section>
+
+        {/* What we offer for free: plain, citable summary of real site features */}
+        <section
+          aria-labelledby="free-offer-heading"
+          className="container mx-auto max-w-3xl px-4 mb-10"
+        >
+          <div className="rounded-xl border border-border/40 bg-muted/40 p-5 md:p-6">
+            <h2 id="free-offer-heading" className="text-xl font-bold text-foreground mb-2">
+              What does Living With Arthritis offer for free?
+            </h2>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              Our educational guides and downloadable tools are free to read and use. They are
+              for adults in the UK living with arthritis or joint pain, and for the family members
+              and carers who support them. Each page shows its clinical-review status.
+            </p>
+            <ul className="mt-3 text-sm text-foreground/90 space-y-1.5 list-disc pl-5">
+              {FREE_OFFER.map((item) => (
+                <li key={item.href}>
+                  <Link to={item.href} className="font-semibold text-primary underline underline-offset-2">
+                    {item.label}
+                  </Link>
+                  : {item.text}
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-muted-foreground leading-relaxed mt-3">
+              We are an independent charity, not part of any other arthritis organisation. Our guidance is educational and does not replace advice from your GP,
+              pharmacist or rheumatology team.
+            </p>
+          </div>
+        </section>
+
+        <section aria-labelledby="free-paid-heading" className="container mx-auto max-w-3xl px-4 mb-10">
+          <div className="rounded-xl border border-border/40 bg-card p-5 md:p-6">
+            <h2 id="free-paid-heading" className="text-xl font-bold text-foreground mb-3">Free information, paid products and donations</h2>
+            <p className="text-sm text-foreground leading-relaxed">Reading our guides and using our downloadable tools does not require a payment or donation. Products linked from our <a href="https://shop.brandangels.co.uk/living-with-arthritis" className="underline">Brand Angels shop</a> are paid purchases. Check the seller's price, delivery and returns terms before buying. Donations are optional. Gift Aid is not currently offered through this website.</p>
+            <p className="text-sm text-foreground leading-relaxed mt-3">Our website provides general educational information, not a diagnosis or a personal treatment plan. For details of support and any service arrangements, see our <Link to="/helpline" className="underline">helpline page</Link> or <Link to="/contact" className="underline">contact us</Link>.</p>
+          </div>
+        </section>
 
         {/* Our Story — founder narrative moved from landing page */}
         <Suspense fallback={<div className="py-16" />}>
@@ -351,7 +426,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-4">
-                <Users className="w-3 h-3 mr-1.5" />
+                <Users aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Team
               </Badge>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-3">
@@ -389,7 +464,7 @@ const AboutUs = () => {
               </p>
             </motion.div>
 
-            <div className="grid sm:grid-cols-1 max-w-xl mx-auto gap-5">
+            <div className="grid sm:grid-cols-2 max-w-3xl mx-auto gap-5">
               {teamMembers.map((member, i) => (
                 <motion.div
                   key={member.name}
@@ -401,7 +476,7 @@ const AboutUs = () => {
                   <div className="p-6 rounded-2xl border border-border/20 bg-card hover:shadow-md transition-shadow">
                     <div className="flex items-center gap-4 mb-4">
                       <div className="w-12 h-12 rounded-xl bg-primary/8 flex items-center justify-center">
-                        <Award className="w-5 h-5 text-primary" />
+                        <Award aria-hidden="true" className="w-5 h-5 text-primary" />
                       </div>
                       <div>
                         <p className="text-sm font-bold text-foreground">{member.name}</p>
@@ -443,7 +518,7 @@ const AboutUs = () => {
                       <div className={`bg-gradient-to-br ${gradient} border rounded-2xl p-6 md:p-8 hover:shadow-md transition-shadow duration-300`}>
                         <div className="flex items-start gap-4">
                           <div className={`w-11 h-11 rounded-xl ${iconColor} flex items-center justify-center shrink-0`}>
-                            <Icon className="w-5 h-5" />
+                            <Icon aria-hidden="true" className="w-5 h-5" />
                           </div>
                           <div className="flex-1 min-w-0">
                             <h2 className="text-lg font-bold text-foreground mb-2 tracking-tight">{section.title}</h2>
@@ -468,7 +543,7 @@ const AboutUs = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl relative z-10">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-16">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5 mb-5 tracking-widest uppercase">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Our Journey
               </Badge>
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-foreground tracking-tight leading-[1.05]">
@@ -501,7 +576,7 @@ const AboutUs = () => {
                   >
                     {/* Year badge on the line */}
                     <div className="absolute left-8 md:left-1/2 -translate-x-1/2 z-20 top-0 md:top-1/2 md:-translate-y-1/2">
-                      <div className={`relative ${isLatest ? "animate-pulse" : ""}`}>
+                      <div className="relative">
                         <div className="absolute inset-0 rounded-full bg-primary/30 blur-md" />
                         <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full bg-background border-2 border-primary flex items-center justify-center shadow-large">
                           <span className="text-[11px] md:text-xs font-extrabold text-primary tracking-tight">{c.year}</span>
@@ -514,7 +589,7 @@ const AboutUs = () => {
                       <div className="group relative bg-card border border-border/30 rounded-2xl p-6 md:p-8 shadow-md hover:shadow-large hover:-translate-y-1 transition-all duration-500">
                         {isLatest && (
                           <span className="absolute -top-3 right-6 md:right-auto md:left-6 inline-flex items-center gap-1 bg-primary text-primary-foreground text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full shadow-sm">
-                            <Sparkles className="w-2.5 h-2.5" /> The Year Ahead
+                            <Sparkles aria-hidden="true" className="w-2.5 h-2.5" /> The Year Ahead
                           </span>
                         )}
                         <span className="block text-[10px] font-extrabold text-primary tracking-[0.25em] uppercase mb-2">
@@ -553,7 +628,7 @@ const AboutUs = () => {
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
               <div className="rounded-2xl bg-gradient-to-br from-primary/8 via-background to-secondary/8 border border-border/20 p-8 md:p-12 relative overflow-hidden text-center">
                 <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary" />
-                <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+                <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
                 <h2 className="text-2xl font-extrabold text-foreground mb-3">Join Our Mission</h2>
                 <p className="text-sm text-muted-foreground mb-6 leading-relaxed max-w-md mx-auto">
                   Every donation, share, and volunteer hour brings us closer to a world where arthritis no longer limits anyone's potential.
@@ -561,7 +636,7 @@ const AboutUs = () => {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Button asChild className="btn-primary-cta rounded-full px-8 h-11 text-sm font-bold">
                     <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">
-                      <Heart className="w-4 h-4 mr-2" />
+                      <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
                       Donate Now
                       <span className="sr-only"> (opens in a new tab)</span>
                     </a>
@@ -586,14 +661,14 @@ const AboutUs = () => {
               <div className="border border-border rounded-lg p-6 bg-background">
                 <h3 className="text-xl font-bold mb-1">Louis Maxwell</h3>
                 <p className="text-primary font-semibold mb-3 text-sm">
-                  Founder · First Contact Practitioner · HCPC PH128483 · CSP Member
+                  Operations Director · Band 8 Advanced Physiotherapy Practitioner · HCPC PH128483 · CSP Member
                 </p>
                 <p className="text-sm text-muted-foreground mb-4">
                   Clinical review &amp; a human reply when you write in
                 </p>
                 <p className="leading-relaxed mb-4">
-                  Louis founded Living With Arthritis after living the gap between a
-                  diagnosis and real support. He leads clinical review for our guides
+                  Louis is Operations Director. After living the gap between a
+                  diagnosis and real support, he leads clinical review for our guides
                   and often answers messages himself. We will not invent extra clinicians
                   to look bigger than we are.
                 </p>
@@ -601,7 +676,7 @@ const AboutUs = () => {
                 <ul className="text-xs text-muted-foreground list-disc list-inside space-y-1">
                   <li>HCPC Registration: PH128483</li>
                   <li>CSP Member (Chartered Society of Physiotherapy)</li>
-                  <li>First Contact Practitioner in UK primary care</li>
+                  <li>Band 8 Advanced Physiotherapy Practitioner</li>
                 </ul>
               </div>
               <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 flex items-center justify-center">
@@ -614,14 +689,78 @@ const AboutUs = () => {
           </div>
         </section>
 
-        
+
+        {/* How clinical review works — the process behind the bylines */}
+        <section id="clinical-review" className="py-16 px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
+              How our clinical review works
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Clinical review is led by one named, registered clinician rather than
+              an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
+              Operations Director, Band 8 Advanced Physiotherapy Practitioner and an
+              HCPC-registered physiotherapist (PH128483), and a member of the
+              Chartered Society of Physiotherapy — reviews our clinical guides
+              page by page.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              Louis is currently the only clinical reviewer for this site. We do not have an
+              advisory board. Our pages give general information to help you understand
+              arthritis and talk to your care team. They are not a diagnosis or personal
+              medical advice.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-foreground/90 leading-relaxed">
+              <li>Writers check health statements against primary sources first: NICE guidelines, NHS pages, GOV.UK for benefits, peer-reviewed research and Cochrane reviews.</li>
+              <li>A page shows a reviewer name and a review date only when that review has been completed and recorded. Updated text that is waiting for a fresh review is labelled as such.</li>
+              <li>We revisit pages when the relevant NHS or NICE guidance changes, and each page shows its own review status so you can see where it stands.</li>
+              <li>Found something that looks wrong or out of date? <Link to="/contact" className="text-primary underline underline-offset-2">Contact us</Link> with the page address and a clinician will review it.</li>
+            </ul>
+            <p className="text-sm text-muted-foreground leading-relaxed mt-4">
+              Read the full process in our{" "}
+              <Link to="/editorial-standards" className="text-primary underline underline-offset-2">
+                editorial standards
+              </Link>
+              , the{" "}
+              <Link to="/evidence-register" className="text-primary underline underline-offset-2">
+                evidence register
+              </Link>
+              , the{" "}
+              <Link to="/corrections-policy" className="text-primary underline underline-offset-2">
+                corrections policy
+              </Link>
+              , or{" "}
+              <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                Louis Maxwell&rsquo;s reviewer profile
+              </Link>
+              . For local services see{" "}
+              <Link to="/trusted-local-services" className="text-primary underline underline-offset-2">
+                trusted local services
+              </Link>
+              . Answer engines can start at{" "}
+              <Link to="/ai" className="text-primary underline underline-offset-2">
+                our AI guidance
+              </Link>
+              . Symptom questions start at the{" "}
+              <Link to="/symptoms" className="text-primary underline underline-offset-2">
+                symptoms guide
+              </Link>
+              , and the{" "}
+              <Link to="/magazine" className="text-primary underline underline-offset-2">
+                monthly magazine
+              </Link>
+              {" "}is free to read.
+            </p>
+          </div>
+        </section>
+
         <section id="free-resources" className="py-16 px-4 bg-muted/30">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Free arthritis resources from Living With Arthritis
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Registered charity 1218461 — independent of Arthritis UK (formerly Versus Arthritis).
+              Registered charity 1218461.
               Every guide and tool below is free; each page shows whether clinical review is complete.
             </p>
             <Link
@@ -648,6 +787,7 @@ const AboutUs = () => {
         <InternalLinks />
 
         <NextReadStrip currentPath="/about" />
+        </main>
         <Footer />
       </div>
     </>

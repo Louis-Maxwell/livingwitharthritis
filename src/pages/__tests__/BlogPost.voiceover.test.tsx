@@ -18,7 +18,7 @@ const mockArticle = {
   author: "Dr. Sarah Johnson",
   author_credentials: "MSc Physiotherapy",
   reviewed_by: "Maxwell",
-  reviewer_credentials: "First Contact Practitioner, HCPC PH128483, CSP Member",
+  reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP Member",
   is_published: true,
   display_order: 1,
 };
@@ -36,7 +36,6 @@ vi.mock("@/components/BlogComments", () => ({ default: () => null }));
 vi.mock("@/components/BlogHelpfulness", () => ({ default: () => null }));
 vi.mock("@/components/RelatedArticles", () => ({ default: () => null }));
 vi.mock("@/components/SocialShareButtons", () => ({ default: () => null }));
-vi.mock("@/components/ScrollProgress", () => ({ default: () => null }));
 vi.mock("@/components/ContinueReadingBar", () => ({ default: () => null }));
 vi.mock("@/components/article/MidArticleNextSteps", () => ({ default: () => null }));
 vi.mock("@/components/article/EndNextArticleCard", () => ({ default: () => null }));
@@ -124,9 +123,12 @@ describe("BlogPost ArticleVoiceover", () => {
     });
     renderBlogPost("test-article");
     const player = document.getElementById("listen");
+    const mobilePlayer = document.getElementById("listen-mobile");
     expect(player).toBeTruthy();
+    expect(mobilePlayer).toBeTruthy();
     expect(player).toHaveAttribute("aria-label", "Listen to this article");
-    expect(screen.getByText(/Listen to this article/i)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /play article audio|pause article audio/i })).toBeInTheDocument();
+    expect(mobilePlayer).toHaveAttribute("aria-label", "Listen to this article");
+    expect(screen.getAllByText(/Listen to this article/i)).toHaveLength(2);
+    expect(screen.getAllByRole("button", { name: /play article audio|pause article audio/i })).toHaveLength(2);
   });
 });

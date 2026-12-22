@@ -6,8 +6,8 @@ import { trackEvent } from "@/lib/analytics";
 const resources = [
   {
     icon: FileText,
-    title: "UK Arthritis Fact Sheet",
-    desc: "Key statistics, prevalence data and economic impact of arthritis in the UK. Perfect for articles, presentations and resource pages.",
+    title: "Arthritis Fact Sheet",
+    desc: "Plain-English facts on the main types of arthritis, risk factors and what helps, with NICE and NHS sources. For articles, talks and resource pages.",
     fn: "generateArthritisFactSheet" as const,
     image: "/og/conditions-rheumatoid-arthritis.png",
   },
@@ -67,7 +67,7 @@ export default function DownloadableResources() {
             <h3 className="font-semibold text-foreground mb-1">{r.title}</h3>
             <p className="text-sm text-muted-foreground mb-4 flex-1">{r.desc}</p>
             <Button variant="outline" size="sm" onClick={() => handleDownload(r.fn, r.title)} className="gap-2 w-fit">
-              <FileText className="w-4 h-4" /> Download PDF
+              <FileText aria-hidden="true" className="w-4 h-4" /> Download PDF
             </Button>
           </CardContent>
         </Card>

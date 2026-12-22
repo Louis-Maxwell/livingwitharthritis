@@ -1,3 +1,5 @@
+import { trackEvent } from "@/lib/analytics";
+
 /**
  * Centralized Social Media Configuration
  * Single source of truth for all social platform links and metadata
@@ -9,7 +11,10 @@ export type SocialPlatform =
   | 'instagram'
   | 'linkedin'
   | 'youtube'
+  | 'threads'
   | 'tiktok'
+  | 'bluesky'
+  | 'mastodon'
   | 'pinterest'
   | 'reddit'
   | 'email';
@@ -25,9 +30,13 @@ export interface SocialLink {
   enabled: boolean;
 }
 
-/** Charity Facebook Page (numeric id — vanity URL is not owned). */
+/** Canonical Facebook Page. The older profile.php id redirects here. */
 export const FACEBOOK_PAGE_ID = '61583723925315';
-export const FACEBOOK_PAGE_URL = `https://www.facebook.com/profile.php?id=${FACEBOOK_PAGE_ID}`;
+export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315/';
+
+/** Free Facebook support group run by the charity. A group, not a profile, so it
+ * is linked from the footer but kept out of the schema sameAs list. */
+export const FACEBOOK_GROUP_URL = 'https://www.facebook.com/groups/1089611276848908/';
 
 /**
  * All social media profiles for Living With Arthritis
@@ -39,19 +48,19 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   // do not prove ownership — enable others only after verifying the account.
   twitter: {
     platform: 'twitter',
-    url: 'https://x.com/ArthritisOrg',
-    label: 'X / Twitter',
-    displayName: 'X (Twitter)',
+    url: 'https://x.com/ArthritisOrgHQ',
+    label: 'X',
+    displayName: 'X',
     icon: 'Twitter',
     color: 'hover:text-blue-400',
     description: 'Follow us on X for daily arthritis tips and updates',
-    enabled: false, // @ArthritisOrg is a different organisation — do not link
+    enabled: true, // charity-owned X account (@ArthritisOrgHQ) - the authorised posting target
   },
   facebook: {
     platform: 'facebook',
     url: FACEBOOK_PAGE_URL,
     label: 'Facebook',
-    displayName: 'Facebook',
+    displayName: 'Facebook Page',
     icon: 'Facebook',
     color: 'hover:text-blue-600',
     description: 'Connect with us on Facebook',
@@ -59,7 +68,7 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   },
   instagram: {
     platform: 'instagram',
-    url: 'https://www.instagram.com/livingwitharthritisuk/',
+    url: 'https://www.instagram.com/livingwitharthritisorg/',
     label: 'Instagram',
     displayName: 'Instagram',
     icon: 'Instagram',
@@ -79,7 +88,7 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   },
   youtube: {
     platform: 'youtube',
-    url: 'https://www.youtube.com/@livingwitharthritisuk',
+    url: 'https://www.youtube.com/@livingwitharthritisorg',
     label: 'YouTube',
     displayName: 'YouTube',
     icon: 'Youtube',
@@ -87,15 +96,45 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
     description: 'Subscribe to our YouTube channel for exercise videos and tutorials',
     enabled: true, // confirmed charity-owned profile
   },
+  threads: {
+    platform: 'threads',
+    url: 'https://www.threads.com/@livingwitharthritisuk',
+    label: 'Threads',
+    displayName: 'Threads',
+    icon: 'AtSign',
+    color: 'hover:text-black dark:hover:text-white',
+    description: 'Follow Living With Arthritis on Threads',
+    enabled: true, // Public charity profile and website backlink checked 18 November 2026
+  },
   tiktok: {
     platform: 'tiktok',
-    url: 'https://www.tiktok.com/@livingwitharthritisuk',
+    url: 'https://www.tiktok.com/@arthritis.org.uk',
     label: 'TikTok',
     displayName: 'TikTok',
-    icon: 'Music',
-    color: 'hover:text-black dark:hover:text-white',
-    description: 'Follow us on TikTok for quick arthritis tips',
-    enabled: false, // ownership not verified
+    icon: 'Music2',
+    color: 'hover:text-primary',
+    description: 'Follow Living With Arthritis on TikTok',
+    enabled: true,
+  },
+  bluesky: {
+    platform: 'bluesky',
+    url: 'https://bsky.app/profile/lwarthritis.bsky.social',
+    label: 'Bluesky',
+    displayName: 'Bluesky',
+    icon: 'Cloud',
+    color: 'hover:text-primary',
+    description: 'Follow Living With Arthritis on Bluesky',
+    enabled: true,
+  },
+  mastodon: {
+    platform: 'mastodon',
+    url: 'https://mastodon.social/@livingwitharthritis',
+    label: 'Mastodon',
+    displayName: 'Mastodon',
+    icon: 'AtSign',
+    color: 'hover:text-primary',
+    description: 'Follow Living With Arthritis on Mastodon',
+    enabled: true,
   },
   pinterest: {
     platform: 'pinterest',
@@ -173,20 +212,17 @@ export const getSchemaOrgSameAs = (): string[] => {
  * Track social media clicks (analytics)
  */
 export const trackSocialMediaClick = (platform: SocialPlatform, source: string = 'unknown'): void => {
-  if (typeof window === 'undefined') return;
-
-  try {
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', 'social_media_click', {
-        platform,
-        source,
-        event_category: 'engagement',
-        event_label: `social_${platform}`,
-      });
-    }
-  } catch (e) {
-    // Silently fail if analytics not available
-  }
+  // The email icon is a mailto: link. Delegated auto-events already record
+  // it once as helpline_engagement (channel: email); also emitting
+  // social_media_click here would double-count one click.
+  if (platform === 'email') return;
+  const link = SOCIAL_LINKS[platform];
+  trackEvent("social_media_click", {
+    platform: platform === "twitter" ? "x" : platform,
+    link_location: source === "footer" ? "footer_connect" : source === "header" ? "site_header" : "other",
+    target_url: link?.url,
+    interaction_type: "intent",
+  });
 };
 
 /**
@@ -202,12 +238,18 @@ export const validateSocialUrl = (url: string): boolean => {
       'instagram.com',
       'linkedin.com',
       'youtube.com',
+      'threads.com',
+      'threads.net',
       'tiktok.com',
+      'bsky.app',
+      'mastodon.social',
       'pinterest.com',
       'pinterest.co.uk',
       'reddit.com',
     ];
-    return validDomains.some(domain => urlObj.hostname.includes(domain)) || url.startsWith('mailto:');
+    return (urlObj.protocol === 'https:' && validDomains.some(domain =>
+      urlObj.hostname === domain || urlObj.hostname.endsWith(`.${domain}`)
+    )) || urlObj.protocol === 'mailto:';
   } catch {
     return false;
   }

@@ -42,6 +42,21 @@ await Promise.all(['http://livingwitharthritis.org.uk', 'http://www.livingwithar
 const home = await request(site + '/');
 record('HTTPS homepage and HSTS', home.status === 200 && /max-age=[1-9]\d*/i.test(home.header('strict-transport-security')),
   { status: home.status, hsts: home.header('strict-transport-security'), error: home.error });
+const csp = home.header('content-security-policy') || '';
+record('Edge security headers match public/_headers',
+  home.header('x-frame-options') === 'DENY' &&
+  /frame-ancestors 'none'/.test(csp) &&
+  !/script-src[^;]*unsafe-inline/.test(csp) &&
+  /max-age=63072000/.test(home.header('strict-transport-security') || '') &&
+  home.header('cross-origin-opener-policy') === 'same-origin' &&
+  home.header('cross-origin-resource-policy') === 'same-origin' &&
+  /camera=\(\)/.test(home.header('permissions-policy') || ''),
+  {
+    xfo: home.header('x-frame-options'),
+    coop: home.header('cross-origin-opener-policy'),
+    corp: home.header('cross-origin-resource-policy'),
+    permissions: home.header('permissions-policy'),
+  });
 const mixed = [...home.body.matchAll(/<(?:img|script|iframe|link|source)\b[^>]*\b(?:src|href|srcset)=["']http:\/\/[^"']*/gi)].map((m) => m[0]);
 record('No HTTP assets in homepage response HTML', home.status === 200 && mixed.length === 0, mixed);
 

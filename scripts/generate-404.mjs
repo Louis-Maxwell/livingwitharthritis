@@ -14,6 +14,8 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFileAtomicSync } from './lib/atomic-write.mjs';
 import { resolve } from 'node:path';
+import { forcePermanentRedirects } from './lib/host-routing.mjs';
+import { knownPathPatterns, injectFallbackNoindex } from './lib/fallback-noindex.mjs';
 
 const DIST = resolve('dist');
 const indexPath = resolve(DIST, 'index.html');
@@ -35,7 +37,7 @@ const assetTags = [
   .map((m) => `    ${m[0]}`)
   .join('\n');
 
-const TITLE = 'Page not found | Living With Arthritis';
+const TITLE = 'Page Not Found (404) | Living With Arthritis';
 const DESCRIPTION =
   'The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.';
 
@@ -110,11 +112,27 @@ for (const p of SPA_PREFIXES) {
 // files on disk; only missing slugs hit 404.html.
 const HARD_404_PREFIXES = new Set([
   '/blog',
-  '/arthritis-support',
-  '/uk',
+  '/guides',
+  '/conditions',
+  '/exercises',
+  '/library',
+  '/faq',
+  '/glossary',
+  '/supplements',
+  '/diet',
+  '/pets',
+  '/daily-tips',
   '/authors',
   '/reviewers',
+  '/arthritis-support',
+  '/uk',
+  '/regions',
+  '/stories',
+  '/expert',
 ]);
+
+const isHard404Prefix = (prefix) =>
+  [...HARD_404_PREFIXES].some((root) => prefix === root || prefix.startsWith(`${root}/`));
 
 for (const p of routePaths) {
   if (p === '*' || p === '/') continue;
@@ -124,7 +142,7 @@ for (const p of routePaths) {
     // Real prerendered files still win over rewrite rules.
     const prefix = p.slice(0, p.indexOf('/:'));
     if (!prefix) continue;
-    if (HARD_404_PREFIXES.has(prefix)) {
+    if (isHard404Prefix(prefix)) {
       spaRules.add(`${prefix}/* /404.html 404`);
     } else {
       spaRules.add(`${prefix}/* /index.html 200`);
@@ -147,5 +165,22 @@ const block = [
   '',
 ].join('\n');
 
-writeFileAtomicSync(redirectsPath, `${existing.trimEnd()}\n${block}`, 'utf8');
+// 301! beats the noindex stub files written for hosts that ignore
+// redirects. Without the force flag, dist/shop/index.html is served as 200.
+writeFileAtomicSync(
+  redirectsPath,
+  forcePermanentRedirects(`${existing.trimEnd()}\n${block}`),
+  'utf8',
+);
 console.log(`[404] appended ${spaRules.size} SPA rules + catch-all 404 to dist/_redirects`);
+
+// Soft-404 guard on the fallback shell: Lovable ignores _redirects and serves
+// dist/index.html (200) for unknown URLs. Mark those noindex before hydration;
+// "/" and every known route keep "index".
+const prerenderRoutesPath = resolve('src/data/prerender-routes.generated.json');
+const prerenderRoutes = existsSync(prerenderRoutesPath)
+  ? JSON.parse(readFileSync(prerenderRoutesPath, 'utf8')).filter((path) => typeof path === 'string')
+  : [];
+const shellPatterns = knownPathPatterns(prerenderRoutes, SPA_PREFIXES);
+writeFileAtomicSync(indexPath, injectFallbackNoindex(readFileSync(indexPath, 'utf8'), shellPatterns), 'utf8');
+console.log(`[404] fallback-noindex guard injected into dist/index.html (${prerenderRoutes.length} exact routes, ${SPA_PREFIXES.length} app prefixes)`);

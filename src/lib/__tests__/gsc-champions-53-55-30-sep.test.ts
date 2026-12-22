@@ -8,7 +8,7 @@ const REVIEW = "2026-09-30";
 
 const SICK_LINKS = [
   "/blog/access-to-work-scheme-arthritis-guide",
-  "/benefits-pip",
+  "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
   "/blog/pip-for-arthritis-uk",
   "/blog/carers-allowance-help-if-you-care-for-someone",
@@ -18,7 +18,7 @@ const SICK_LINKS = [
 ];
 
 const CARERS_LINKS = [
-  "/benefits-pip",
+  "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
   "/blog/pip-for-arthritis-uk",
   "/blog/carers-assessment-arthritis-frailty-uk",
@@ -36,7 +36,7 @@ const JOINT_LINKS = [
   "/blog/swimming-exercises-hip-osteoarthritis",
   "/blog/energy-management-and-pacing-arthritis",
   "/guides/newly-diagnosed",
-  "/benefits-pip",
+  "/guides/benefits-pip",
 ];
 
 describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection", () => {
@@ -56,7 +56,7 @@ describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection",
     "utf8",
   );
   const kb = readFileSync(resolve(process.cwd(), "src/lib/chatbot/knowledgeBase.ts"), "utf8");
-  const llms = readFileSync(resolve(process.cwd(), "public/llms.txt"), "utf8");
+  const llms = readFileSync(resolve(process.cwd(), "public/llms-full.txt"), "utf8");
 
   const sickJson = JSON.parse(sick) as {
     last_reviewed?: string;
@@ -150,7 +150,7 @@ describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection",
 
   it("pip/osteoarthritis topicClusters front the three champion spokes", () => {
     const pip = TOPIC_CLUSTERS.find((c) => c.id === "pip")!;
-    expect(pip.supportingPaths.slice(0, 7)).toEqual(
+    expect(pip.supportingPaths.slice(0, 8)).toEqual(
       expect.arrayContaining([
         "/blog/sick-pay-fit-notes-time-off-work-arthritis",
         "/blog/carers-allowance-help-if-you-care-for-someone",

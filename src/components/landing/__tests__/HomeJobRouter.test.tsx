@@ -114,7 +114,7 @@ describe("HomeJobRouter", () => {
   it("puts the flare action plan first under the pain job", () => {
     const pain = VISITOR_JOBS.find((j) => j.id === "pain");
     expect(pain?.more[0]?.href).toBe("/resources/flare-action-plan");
-    expect(pain?.more.map((m) => m.href)).toContain("/blog/arthritis-flare-up-what-to-do");
+    expect(pain?.more.map((m) => m.href)).toContain("/arthritis-flare-ups");
   });
 
   it("routes money job to the PIP guide and diary", () => {

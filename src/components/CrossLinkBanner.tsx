@@ -17,7 +17,7 @@ const LINK_LIBRARY: Record<string, CrossLink> = {
     description: "clinically aligned routines for knees, hands, shoulders and more",
   },
   diet: {
-    to: "/diet",
+    to: "/guides/diet",
     icon: Apple,
     label: "Diet & Nutrition Hub",
     description: "Anti-inflammatory Mediterranean diet plans and recipes",
@@ -106,13 +106,25 @@ const LINK_LIBRARY: Record<string, CrossLink> = {
     label: "PIP evidence diary",
     description: "Printable one-week diary for PIP claim prep",
   },
+  advocacy: {
+    to: "/advocacy",
+    icon: Heart,
+    label: "Patient advocacy",
+    description: "Share your story and shape arthritis research and services",
+  },
+  "connect-groups": {
+    to: "/community/connect-groups",
+    icon: MessageCircle,
+    label: "Connect groups",
+    description: "Free peer support communities — the buddy programme lives here",
+  },
 };
 
 /** Preset link groups by page context */
 const PRESETS: Record<string, string[]> = {
   "condition": ["exercises", "diet", "chat", "flareups"],
-  "exercise": ["guide-knee-oa", "diet", "guide-free-resources", "osteoarthritis"],
-  "diet": ["exercises", "osteoarthritis", "guide-diet", "chat"],
+  "exercise": ["guide-knee-oa", "diet", "connect-groups", "advocacy"],
+  "diet": ["exercises", "connect-groups", "advocacy", "guide-diet"],
   "blog": ["exercises", "diet", "osteoarthritis", "chat"],
   "flareup": ["flare-action-plan", "exercises", "guide-benefits", "guide-health-services"],
   "guide": ["exercises", "diet", "blog", "chat"],
@@ -153,7 +165,7 @@ const CrossLinkBanner = memo(({ preset = "blog", links, exclude, title }: CrossL
               className="group flex items-start gap-3.5 rounded-xl border border-border/60 bg-card p-4 hover:shadow-md hover:border-primary/25 transition-all duration-300"
             >
               <span className="flex items-center justify-center w-9 h-9 rounded-lg bg-primary/8 text-primary shrink-0 group-hover:bg-primary/15 transition-colors">
-                <Icon className="w-4.5 h-4.5" />
+                <Icon aria-hidden="true" className="w-4.5 h-4.5" />
               </span>
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight mb-0.5">
@@ -163,7 +175,7 @@ const CrossLinkBanner = memo(({ preset = "blog", links, exclude, title }: CrossL
                   {item.description}
                 </p>
               </div>
-              <ArrowRight className="w-3.5 h-3.5 text-muted-foreground/40 group-hover:text-primary shrink-0 mt-1 group-hover:translate-x-0.5 transition-all" />
+              <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-muted-foreground/40 group-hover:text-primary shrink-0 mt-1 group-hover:translate-x-0.5 transition-all" />
             </Link>
           );
         })}

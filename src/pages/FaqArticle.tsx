@@ -1,4 +1,7 @@
 import { useEffect } from 'react';
+import relatedNavigation from "@/data/relatedNavigationLinks.json";
+import nextStep from '@/data/niceNextStep24.json';
+import REVIEW_RECORDS from "@/data/reviewRecords.json";
 import { useParams, Link, Navigate } from 'react-router-dom';
 import SeoHead from '@/components/SeoHead';
 import Header from '@/components/Header';
@@ -9,11 +12,11 @@ import EducationalDisclaimerBox from '@/components/seo/EducationalDisclaimerBox'
 import TopicClusterNav from '@/components/seo/TopicClusterNav';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import { getClusterForPath } from '@/data/topicClusters';
+import { fitSeoDescription } from '@/lib/technicalSeo.mjs';
 
 const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   'what-is-osteoarthritis': [
     { label: 'Osteoarthritis guide', href: '/conditions/osteoarthritis' },
-    { label: 'Osteoarthritis library note', href: '/library/osteoarthritis' },
     { label: 'Swimming exercises for hip osteoarthritis', href: '/blog/swimming-exercises-hip-osteoarthritis' },
     { label: 'Hip exercises for osteoarthritis', href: '/guides/hip-exercises-for-osteoarthritis' },
   ],
@@ -23,7 +26,7 @@ const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
     { label: 'Hip exercises for osteoarthritis', href: '/guides/hip-exercises-for-osteoarthritis' },
   ],
   'arthritis-disability-benefits-uk': [
-    { label: 'Benefits & PIP hub', href: '/benefits-pip' },
+    { label: 'Benefits & PIP hub', href: '/guides/benefits-pip' },
     { label: 'PIP for arthritis in the UK (blog)', href: '/blog/pip-for-arthritis-uk' },
     { label: 'Disability support guide', href: '/guides/disability-support' },
     { label: 'Access to Work', href: '/library/access-to-work' },
@@ -46,7 +49,7 @@ const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   ],
   'weight-management-osteoarthritis': [
     { label: 'Osteoarthritis guide', href: '/conditions/osteoarthritis' },
-    { label: 'Diet hub', href: '/diet' },
+    { label: 'Diet hub', href: '/guides/diet' },
   ],
 };
 
@@ -57,9 +60,15 @@ const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
 export default function FaqArticle() {
   const { slug } = useParams<{ slug: string }>();
   const article = faqArticles.find((a) => a.slug === slug);
+  const relatedByPath = relatedNavigation as Record<string, { href: string; title: string }[]>;
+  const linkedSlugs = relatedByPath[`/faq/${slug}`]?.map((row) => row.href.replace('/faq/', ''));
+  const relatedSlugs = [...new Set([...(article?.relatedArticles || []), ...(linkedSlugs || [])])];
+
+  const safetyUpdated = ["arthritis-and-nutrition", "arthritis-exercise-myths", "reduce-arthritis-pain-naturally"].includes(article?.slug ?? "");
+  const reviewPending = article?.reviewStatus === "pending";
 
   useEffect(() => {
-    if (!article) return;
+    if (!article || safetyUpdated) return;
     const faq = {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -81,7 +90,7 @@ export default function FaqArticle() {
     return () => {
       cleanup1();
     };
-  }, [article]);
+  }, [article, safetyUpdated]);
 
   if (!article) {
     return <Navigate to="/living-with-arthritis" replace />;
@@ -92,6 +101,7 @@ export default function FaqArticle() {
   return (
     <>
     <Header />
+    <main id="main-content" tabIndex={-1}>
     <PageBreadcrumb
       segments={[
         { label: 'FAQ', href: '/faq' },
@@ -101,13 +111,13 @@ export default function FaqArticle() {
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={article.seoTitle ?? article.question}
-        description={(article.metaDescription ?? article.quickAnswer).slice(0, 160)}
+        description={fitSeoDescription(article.metaDescription ?? article.quickAnswer)}
         path={`/faq/${article.slug}`}
         type="article"
         keywords={`${article.title}, arthritis, ${article.category}`}
       />
 
-      <h1 className="text-3xl md:text-4xl font-bold mb-6">{article.question}</h1>
+      <h1 className="text-3xl md:text-4xl font-bold mb-6">{article.h1 ?? article.question}</h1>
 
       <div className="bg-accent/40 border-l-4 border-primary p-6 rounded-r-lg my-6 text-lg font-semibold">
         {article.quickAnswer}
@@ -123,7 +133,8 @@ export default function FaqArticle() {
       </div>
 
 
-      <EducationalDisclaimerBox lastReviewed={article.lastReviewed ?? "2026-09-16"} />
+      {safetyUpdated && <section className="my-8"><h2 className="text-2xl font-bold mb-3">{nextStep.heading}</h2>{nextStep.paragraphs.map(text => <p key={text} className="leading-relaxed mb-4">{text}</p>)}</section>}
+      <EducationalDisclaimerBox lastReviewed={safetyUpdated || reviewPending ? undefined : article.lastReviewed ?? REVIEW_RECORDS.faqArticleFallback} reviewStatus={safetyUpdated || reviewPending ? "pending" : "reviewed"} />
       {getClusterForPath(`/faq/${article.slug}`) && (
         <TopicClusterNav path={`/faq/${article.slug}`} />
       )}
@@ -156,23 +167,23 @@ export default function FaqArticle() {
         </section>
       )}
 
-      {(article.relatedArticles.length > 0 || extraLinks.length > 0) && (
+      {(relatedSlugs.length > 0 || extraLinks.length > 0) && (
         <section className="bg-muted p-6 rounded-lg my-12">
           <h2 className="text-xl font-bold mb-4">Related questions and guides</h2>
           <ul className="space-y-2">
             {extraLinks.map((link) => (
               <li key={link.href}>
-                <Link to={link.href} className="text-primary hover:underline font-semibold">
+                <Link to={link.href} className="text-foreground hover:underline font-semibold">
                   → {link.label}
                 </Link>
               </li>
             ))}
-            {article.relatedArticles.map((relSlug) => {
+            {relatedSlugs.map((relSlug) => {
               const rel = faqArticles.find((a) => a.slug === relSlug);
               if (!rel) return null;
               return (
                 <li key={relSlug}>
-                  <Link to={`/faq/${rel.slug}`} className="text-primary hover:underline font-semibold">
+                  <Link to={`/faq/${rel.slug}`} className="text-foreground hover:underline font-semibold">
                     → {rel.title}
                   </Link>
                 </li>
@@ -189,6 +200,7 @@ export default function FaqArticle() {
         </Link>
       </section>
     </article>
+    </main>
     <Footer />
     </>
   );

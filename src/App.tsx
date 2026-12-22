@@ -1,8 +1,9 @@
-import { analyticsUrl } from "@/lib/analytics-url";
+import { useAnalyticsPageView } from "@/hooks/useAnalyticsPageView";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
 import SeoRedirectGate from "./components/SeoRedirectGate";
+import { SiteHeaderLayout } from "@/components/Header";
 import { Suspense, useEffect, type ReactNode } from "react";
 
 // Defer Sonner toaster — it triggers layout reads on mount that cause forced reflow
@@ -18,18 +19,20 @@ import { ThemeProvider } from "next-themes";
 import { DeferredMount } from "@/components/DeferredMount";
 import SeoDefaults from "@/components/SeoDefaults";
 import RootOrganizationSchema from "@/components/seo/RootOrganizationSchema";
+import CrawlableResourceLinks from "@/components/seo/CrawlableResourceLinks";
 import SkipToContent from "@/components/SkipToContent";
 import RouteFocus from "@/components/RouteFocus";
 import { COMPARISON_ROUTES } from "@/data/comparison-routes.generated";
 import { isPrerenderDocumentReady } from "@/lib/prerenderReady";
+import SiteMotion from "@/components/motion/SiteMotion";
+import ScrollProgress from "@/components/ScrollProgress";
 import ErrorBoundary from "@/components/ErrorBoundary";
 
 // Home is eager — it's the top entry point (~36% of pageviews) so
 // shipping it in the main bundle removes a Suspense round-trip on first paint.
 import Index from "./pages/Index";
 import GuideLayout from "./components/layouts/GuideLayout";
-const LocalizedHome = lazyWithRetry(() => import("./pages/LocalizedHome"));
-const LocalizedOsteoarthritis = lazyWithRetry(() => import("./pages/LocalizedOsteoarthritis"));
+const ApprovedArthritisHub = lazyWithRetry(() => import("./pages/ApprovedArthritisHub"));
 
 const ChatBotWidget = lazyWithRetry(() => import("./components/ChatBotWidget"));
 const CookieBanner = lazyWithRetry(() => import("./components/landing/CookieBanner"));
@@ -44,7 +47,6 @@ const BlogIndex = lazyWithRetry(() => import("./pages/BlogIndex"));
 const BlogArchive = lazyWithRetry(() => import("./pages/BlogArchive"));
 const Library = lazyWithRetry(() => import("./pages/Library"));
 const GuidesHub = lazyWithRetry(() => import("./pages/GuidesHub"));
-const BenefitsPipHub = lazyWithRetry(() => import("./pages/BenefitsPipHub"));
 const SearchPage = lazyWithRetry(() => import("./pages/SearchPage"));
 const LibraryTopic = lazyWithRetry(() => import("./pages/LibraryTopic"));
 const BlogHub = lazyWithRetry(() => import("./pages/BlogHub"));
@@ -62,6 +64,7 @@ const AccessibilityForAi = lazyWithRetry(() => import("./pages/about/Accessibili
 const EditorialClaimsPolicy = lazyWithRetry(() => import("./pages/about/EditorialClaimsPolicy"));
 const SymptomFlareTracker = lazyWithRetry(() => import("./pages/resources/SymptomFlareTracker"));
 const FlareActionPlan = lazyWithRetry(() => import("./pages/resources/FlareActionPlan"));
+const CardiacFriendlyExerciseBooklet = lazyWithRetry(() => import("./pages/resources/CardiacFriendlyExerciseBooklet"));
 const PipEvidenceDiary = lazyWithRetry(() => import("./pages/resources/PipEvidenceDiary"));
 const ClinicPack = lazyWithRetry(() => import("./pages/resources/ClinicPack"));
 const HealthcareProfessionals = lazyWithRetry(() => import("./pages/HealthcareProfessionals"));
@@ -79,15 +82,15 @@ const HipArthritis = lazyWithRetry(() => import("./pages/conditions/HipArthritis
 const HandArthritis = lazyWithRetry(() => import("./pages/conditions/HandArthritis"));
 const ShoulderArthritis = lazyWithRetry(() => import("./pages/conditions/ShoulderArthritis"));
 const ElbowArthritis = lazyWithRetry(() => import("./pages/conditions/ElbowArthritis"));
+const BackPain = lazyWithRetry(() => import("./pages/conditions/BackPain"));
+const EarlyArthritisSymptoms = lazyWithRetry(() => import("./pages/conditions/EarlyArthritisSymptoms"));
 const FootAndAnkleArthritis = lazyWithRetry(() => import("./pages/conditions/FootAndAnkleArthritis"));
 const PolymyalgiaRheumatica = lazyWithRetry(() => import("./pages/conditions/PolymyalgiaRheumatica"));
 const ReactiveArthritis = lazyWithRetry(() => import("./pages/conditions/ReactiveArthritis"));
 const CalcificPeriarthritis = lazyWithRetry(() => import("./pages/conditions/CalcificPeriarthritis"));
 const SelfHelpTool = lazyWithRetry(() => import("./pages/SelfHelpTool"));
 const SymptomChecker = lazyWithRetry(() => import("./pages/SymptomChecker"));
-const ZakatAppeal = lazyWithRetry(() => import("./pages/ZakatAppeal"));
 const ExerciseHub = lazyWithRetry(() => import("./pages/ExerciseHub"));
-const DietHub = lazyWithRetry(() => import("./pages/DietHub"));
 const MediterraneanDietForArthritis = lazyWithRetry(() => import("./pages/diet/MediterraneanDietForArthritis"));
 const FoodsToAvoidWithArthritis = lazyWithRetry(() => import("./pages/diet/FoodsToAvoidWithArthritis"));
 const KneeOsteoarthritisExercises = lazyWithRetry(() => import("./pages/blog/KneeOsteoarthritisExercises"));
@@ -95,6 +98,9 @@ const DoesCrackingKnucklesCauseArthritis = lazyWithRetry(() => import("./pages/m
 const TrustCredibility = lazyWithRetry(() => import("./pages/TrustCredibility"));
 const CommunityHub = lazyWithRetry(() => import("./pages/CommunityHub"));
 const TrustedLocalServices = lazyWithRetry(() => import("./pages/TrustedLocalServices"));
+const ClinicalGovernance = lazyWithRetry(() => import("./pages/ClinicalGovernance"));
+const EvidenceRegister = lazyWithRetry(() => import("./pages/EvidenceRegister"));
+const CorrectionsPolicy = lazyWithRetry(() => import("./pages/CorrectionsPolicy"));
 const PrivacyPolicy = lazyWithRetry(() => import("./pages/PrivacyPolicy"));
 const CookiesPolicy = lazyWithRetry(() => import("./pages/CookiesPolicy"));
 const AccessibilityPage = lazyWithRetry(() => import("./pages/Accessibility"));
@@ -128,6 +134,25 @@ const CanExerciseMakeOsteoarthritisWorse = lazyWithRetry(() => import("./pages/g
 const HipExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides/HipExercisesForOsteoarthritis"));
 const KneeExercisesForOsteoarthritis = lazyWithRetry(() => import("./pages/guides/KneeExercisesForOsteoarthritis"));
 const FreeArthritisResourcesUK = lazyWithRetry(() => import("./pages/guides/FreeArthritisResourcesUK"));
+const CaringForSomeoneWithArthritis = lazyWithRetry(() => import("./pages/support/CaringForSomeoneWithArthritis"));
+const WhatCausesJointPain = lazyWithRetry(() => import("./pages/guides/WhatCausesJointPain"));
+const CanArthritisBePrevented = lazyWithRetry(() => import("./pages/guides/CanArthritisBePrevented"));
+const NewlyDiagnosedRheumatoidArthritis = lazyWithRetry(() => import("./pages/guides/NewlyDiagnosedRheumatoidArthritis"));
+const PipAssessmentArthritis = lazyWithRetry(() => import("./pages/guides/PipAssessmentArthritis"));
+const CausesOfJointPainOver50 = lazyWithRetry(() => import("./pages/guides/CausesOfJointPainOver50"));
+const FrailtyAndArthritis = lazyWithRetry(() => import("./pages/guides/FrailtyAndArthritis"));
+const UkArthritisHelplines = lazyWithRetry(() => import("./pages/guides/UkArthritisHelplines"));
+const CarerSupportArthritis = lazyWithRetry(() => import("./pages/guides/CarerSupportArthritis"));
+const HomeExercisesForArthritis = lazyWithRetry(() => import("./pages/guides/HomeExercisesForArthritis"));
+const OsteoarthritisExerciseOlderAdults = lazyWithRetry(() => import("./pages/guides/OsteoarthritisExerciseOlderAdults"));
+const PipResourcesCompared = lazyWithRetry(() => import("./pages/guides/PipResourcesCompared"));
+const SelfManagementArthritis = lazyWithRetry(() => import("./pages/guides/SelfManagementArthritis"));
+const ArthritisDiagnosisGuide = lazyWithRetry(() => import("./pages/guides/ArthritisDiagnosisGuide"));
+const FirstRheumatologyAppointment = lazyWithRetry(() => import("./pages/guides/FirstRheumatologyAppointment"));
+const HandExercisesArthritis = lazyWithRetry(() => import("./pages/guides/HandExercisesArthritis"));
+const HipExercisesArthritis = lazyWithRetry(() => import("./pages/guides/HipExercisesArthritis"));
+const ArthritisPeerSupport = lazyWithRetry(() => import("./pages/guides/ArthritisPeerSupport"));
+const SupportingSomeoneWithArthritis = lazyWithRetry(() => import("./pages/guides/SupportingSomeoneWithArthritis"));
 const ShoulderPainRelief = lazyWithRetry(() => import("./pages/guides/ShoulderPainRelief"));
 const SteroidsGuide = lazyWithRetry(() => import("./pages/pillar/SteroidsGuide"));
 const AzathioprineGuide = lazyWithRetry(() => import("./pages/pillar/AzathioprineGuide"));
@@ -136,6 +161,7 @@ const PainkillersNsaidsGuide = lazyWithRetry(() => import("./pages/pillar/Painki
 const BenefitsPIPGuide = lazyWithRetry(() => import("./pages/pillar/BenefitsPIPGuide"));
 const KneeReplacementSurgeryGuide = lazyWithRetry(() => import("./pages/pillar/KneeReplacementSurgeryGuide"));
 const Press = lazyWithRetry(() => import("./pages/Press"));
+const Magazine = lazyWithRetry(() => import("./pages/Magazine"));
 const Partners = lazyWithRetry(() => import("./pages/Partners"));
 const LivedExperiences = lazyWithRetry(() => import("./pages/LivedExperiences"));
 const ExpertArticles = lazyWithRetry(() => import("./pages/ExpertArticles"));
@@ -148,6 +174,7 @@ const Contact = lazyWithRetry(() => import("./pages/Contact"));
 const RegionHub = lazyWithRetry(() => import("./pages/regions/RegionHub"));
 const WaitingListHelp = lazyWithRetry(() => import("./pages/WaitingListHelp"));
 const WaitingTimeCalculator = lazyWithRetry(() => import("./pages/tools/WaitingTimeCalculator"));
+const FlarePlanBuilderPage = lazyWithRetry(() => import("./pages/tools/FlarePlanBuilderPage"));
 const Gallery = lazyWithRetry(() => import("./pages/Gallery"));
 const Credits = lazyWithRetry(() => import("./pages/Credits"));
 const TaiChiForBalance = lazyWithRetry(() => import("./pages/exercises/TaiChiForBalance"));
@@ -186,6 +213,7 @@ const PreventativeMSKHealth = lazyWithRetry(() => import("./pages/guides/Prevent
 const BoneDensityOsteoporosis = lazyWithRetry(() => import("./pages/guides/BoneDensityOsteoporosis"));
 const FallPreventionOlderAdults = lazyWithRetry(() => import("./pages/guides/FallPreventionOlderAdults"));
 const Arthritis = lazyWithRetry(() => import("./pages/conditions/Arthritis"));
+const ArthritisTreatment = lazyWithRetry(() => import("./pages/conditions/ArthritisTreatment"));
 const MusculoskeletalHealth = lazyWithRetry(() => import("./pages/guides/MusculoskeletalHealth"));
 const DisabilitySupport = lazyWithRetry(() => import("./pages/guides/DisabilitySupport"));
 const PetsHub = lazyWithRetry(() => import("./pages/PetsHub"));
@@ -218,15 +246,11 @@ const TravelStub = lazyWithRetry(() =>
 const FindSpecialistStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.FindSpecialistStub })),
 );
-const ConnectGroupsStub = lazyWithRetry(() =>
-  import("./pages/stubs").then((m) => ({ default: m.ConnectGroupsStub })),
-);
+const ConnectGroups = lazyWithRetry(() => import("./pages/support/ConnectGroups"));
 const EventsStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.EventsStub })),
 );
-const HelplineStub = lazyWithRetry(() =>
-  import("./pages/stubs").then((m) => ({ default: m.HelplineStub })),
-);
+const Helpline = lazyWithRetry(() => import("./pages/support/Helpline"));
 const VolunteerStub = lazyWithRetry(() =>
   import("./pages/stubs").then((m) => ({ default: m.VolunteerStub })),
 );
@@ -267,57 +291,28 @@ function withRouteBoundary(node: ReactNode) {
 function AnimatedRoutes() {
   const location = useLocation();
 
-  // GA4 SPA pageview tracker. GA4 is loaded with send_page_view:false and only
-  // after analytics consent, so this sends every pageview — including the first
-  // one, which is re-sent when `analytics-ready` fires post-consent.
-  useEffect(() => {
-    let lastKey = "";
-    let lastAt = 0;
-    const sendPageView = () => {
-      const w = window as unknown as { gtag?: (...a: unknown[]) => void };
-      if (typeof w.gtag !== "function") return;
-      const page_location = analyticsUrl(window.location.href);
-      const page_path = page_location ? new URL(page_location).pathname : location.pathname;
-      const now = Date.now();
-      if (page_path === lastKey && now - lastAt < 1000) return;
-      lastKey = page_path;
-      lastAt = now;
-      w.gtag("event", "page_view", {
-        page_path,
-        page_location,
-        page_referrer: analyticsUrl(document.referrer) || "",
-        page_title: document.title,
-        send_to: "G-ZLLSD3PXZ9",
-      });
-    };
-    sendPageView();
-    window.addEventListener("analytics-ready", sendPageView);
-    return () => window.removeEventListener("analytics-ready", sendPageView);
-  }, [location.pathname, location.search]);
+  useAnalyticsPageView(location.pathname);
 
+  // One reading-progress bar for every blog post and guide (homepage mounts its own).
+  const showReadingProgress = /^\/(blog|guides)\/[^/]+\/?$/.test(location.pathname);
 
   return (
     <ErrorBoundary resetKey={location.pathname}>
+    {showReadingProgress && <ScrollProgress />}
+    <SiteMotion key={location.pathname} />
     <SeoRedirectGate>
+    <SiteHeaderLayout>
     <PageTransition key={location.pathname}>
       <Routes location={location}>
         <Route path="/" element={<Index />} />
-        {/* Localized landing pages (ES/FR/DE/PT). Foundation set —
-            other localized routes fall through to English until
-            translated equivalents exist. */}
-        <Route path="/es" element={<LocalizedHome />} />
-        <Route path="/fr" element={<LocalizedHome />} />
-        <Route path="/de" element={<LocalizedHome />} />
-        <Route path="/pt" element={<LocalizedHome />} />
-        <Route path="/es/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/fr/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/de/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
-        <Route path="/pt/conditions/osteoarthritis" element={<LocalizedOsteoarthritis />} />
+        {/* Translated stubs retired 14 Dec 2026: /es, /fr, /de, /pt and
+            their osteoarthritis pages 301 to the English equivalents
+            (SeoRedirectGate + public/_redirects). Dictionary and page
+            components stay dormant in the codebase. */}
         <Route path="/chat" element={<Chat />} />
         <Route path="/blog" element={withRouteBoundary(<BlogIndex />)} />
         <Route path="/library" element={<Library />} />
         <Route path="/guides" element={<GuidesHub />} />
-        <Route path="/benefits-pip" element={<BenefitsPipHub />} />
         <Route path="/search" element={<SearchPage />} />
         <Route path="/library/:slug" element={<LibraryTopic />} />
         <Route path="/blog-hub" element={withRouteBoundary(<BlogHub />)} />
@@ -331,6 +326,7 @@ function AnimatedRoutes() {
         <Route path="/about/editorial-claims-policy" element={<EditorialClaimsPolicy />} />
         <Route path="/resources/symptom-flare-tracker" element={<SymptomFlareTracker />} />
         <Route path="/resources/flare-action-plan" element={<FlareActionPlan />} />
+        <Route path="/resources/cardiac-friendly-exercise-booklet" element={<CardiacFriendlyExerciseBooklet />} />
         <Route path="/resources/pip-evidence-diary" element={<PipEvidenceDiary />} />
         <Route path="/resources/clinic-pack" element={<ClinicPack />} />
         <Route path="/healthcare-professionals" element={withRouteBoundary(<HealthcareProfessionals />)} />
@@ -361,6 +357,8 @@ function AnimatedRoutes() {
         <Route path="/conditions/hip-arthritis" element={<HipArthritis />} />
         <Route path="/conditions/shoulder-arthritis" element={<ShoulderArthritis />} />
         <Route path="/conditions/elbow-arthritis" element={<ElbowArthritis />} />
+        <Route path="/conditions/back-pain" element={<BackPain />} />
+        <Route path="/conditions/early-arthritis-symptoms" element={<EarlyArthritisSymptoms />} />
         <Route path="/conditions/elbow-pain" element={<ElbowArthritis />} />
         <Route path="/conditions/foot-and-ankle-arthritis" element={<FootAndAnkleArthritis />} />
         <Route path="/conditions/ankle-arthritis" element={<FootAndAnkleArthritis />} />
@@ -368,7 +366,6 @@ function AnimatedRoutes() {
         <Route path="/conditions/polymyalgia-rheumatica" element={<PolymyalgiaRheumatica />} />
         <Route path="/conditions/reactive-arthritis" element={<ReactiveArthritis />} />
         <Route path="/conditions/calcific-periarthritis" element={<CalcificPeriarthritis />} />
-        <Route path="/conditions/calcific-tendinitis" element={<CalcificPeriarthritis />} />
         <Route path="/conditions/axial-spondyloarthritis" element={<AnkylosingSpondylitis />} />
         <Route path="/supplements" element={<SupplementsHub />} />
         <Route path="/supplements/glucosamine" element={<Glucosamine />} />
@@ -379,6 +376,7 @@ function AnimatedRoutes() {
           path="/supplements/collagen-alternatives"
           element={<CollagenAlternatives />}
         />
+        <Route path="/guides/free-arthritis-advice-websites-compared" element={<ApprovedArthritisHub path="/guides/free-arthritis-advice-websites-compared" />} />
         <Route path="/living-with-arthritis" element={<LivingWithArthritis />} />
         <Route path="/arthritis-mental-health" element={<ArthritisMentalHealth />} />
         <Route path="/guides/frailty-management-hub" element={<GuideLayout currentPath="/guides/frailty-management-hub"><FrailtyManagementHub /></GuideLayout>} />
@@ -387,6 +385,9 @@ function AnimatedRoutes() {
         <Route path="/guides/bone-density-osteoporosis" element={<GuideLayout currentPath="/guides/bone-density-osteoporosis"><BoneDensityOsteoporosis /></GuideLayout>} />
         <Route path="/guides/fall-prevention-older-adults" element={<GuideLayout currentPath="/guides/fall-prevention-older-adults"><FallPreventionOlderAdults /></GuideLayout>} />
         <Route path="/conditions/arthritis" element={<Arthritis />} />
+        <Route path="/conditions/arthritis-treatment" element={<ArthritisTreatment />} />
+        <Route path="/arthritis" element={<ApprovedArthritisHub path="/arthritis" />} />
+        <Route path="/symptoms" element={<ApprovedArthritisHub path="/symptoms" />} />
         <Route path="/guides/musculoskeletal-health" element={<GuideLayout currentPath="/guides/musculoskeletal-health"><MusculoskeletalHealth /></GuideLayout>} />
         <Route path="/guides/disability-support" element={<GuideLayout currentPath="/guides/disability-support"><DisabilitySupport /></GuideLayout>} />
         <Route path="/faq/:slug" element={<FaqArticle />} />
@@ -402,15 +403,17 @@ function AnimatedRoutes() {
         <Route path="/exercises/tai-chi-for-beginners" element={<TaiChiForBeginners />} />
         <Route path="/exercises/ankle-arthritis-exercises" element={<AnkleArthritisExercises />} />
         <Route path="/exercises/neck-arthritis-exercises" element={<NeckArthritisExercises />} />
-        <Route path="/diet" element={<DietHub />} />
         <Route path="/diet/mediterranean-diet-for-arthritis" element={<MediterraneanDietForArthritis />} />
         <Route path="/diet/foods-to-avoid-with-arthritis" element={<FoodsToAvoidWithArthritis />} />
         <Route path="/myths/does-cracking-knuckles-cause-arthritis" element={<DoesCrackingKnucklesCauseArthritis />} />
-        <Route path="/zakat-appeal" element={<ZakatAppeal />} />
-        <Route path="/zakat" element={<Navigate to="/zakat-appeal" replace />} />
+        <Route path="/zakat-appeal" element={<Navigate to="/donate" replace />} />
+        <Route path="/zakat" element={<Navigate to="/donate" replace />} />
         <Route path="/trust" element={<TrustCredibility />} />
         <Route path="/community" element={<CommunityHub />} />
         <Route path="/trusted-local-services" element={<TrustedLocalServices />} />
+        <Route path="/clinical-governance" element={<ClinicalGovernance />} />
+        <Route path="/evidence-register" element={<EvidenceRegister />} />
+        <Route path="/corrections-policy" element={<CorrectionsPolicy />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/cookies" element={<CookiesPolicy />} />
         <Route path="/accessibility" element={<AccessibilityPage />} />
@@ -446,14 +449,34 @@ function AnimatedRoutes() {
         <Route path="/guides/hip-exercises-for-osteoarthritis" element={<HipExercisesForOsteoarthritis />} />
         <Route path="/guides/knee-exercises-for-osteoarthritis" element={<KneeExercisesForOsteoarthritis />} />
         <Route path="/guides/free-arthritis-resources-uk" element={<FreeArthritisResourcesUK />} />
+        <Route path="/guides/caring-for-someone-with-arthritis" element={<CaringForSomeoneWithArthritis />} />
+        <Route path="/guides/what-causes-joint-pain" element={<WhatCausesJointPain />} />
+        <Route path="/guides/can-arthritis-be-prevented" element={<CanArthritisBePrevented />} />
+        <Route path="/guides/newly-diagnosed-rheumatoid-arthritis" element={<NewlyDiagnosedRheumatoidArthritis />} />
         <Route path="/guides/shoulder-pain-relief" element={<ShoulderPainRelief />} />
         <Route path="/guides/benefits-pip" element={<BenefitsPIPGuide />} />
+        <Route path="/guides/pip-assessment-arthritis" element={<PipAssessmentArthritis />} />
+        <Route path="/guides/causes-of-joint-pain-over-50" element={<CausesOfJointPainOver50 />} />
+        <Route path="/guides/frailty-and-arthritis" element={<FrailtyAndArthritis />} />
+        <Route path="/guides/uk-arthritis-helplines-and-support" element={<UkArthritisHelplines />} />
+        <Route path="/guides/carer-support-arthritis-uk" element={<CarerSupportArthritis />} />
+        <Route path="/guides/home-exercises-for-arthritis" element={<HomeExercisesForArthritis />} />
+        <Route path="/guides/osteoarthritis-exercise-older-adults" element={<OsteoarthritisExerciseOlderAdults />} />
+        <Route path="/guides/pip-resources-compared" element={<PipResourcesCompared />} />
+        <Route path="/guides/self-management-arthritis" element={<SelfManagementArthritis />} />
+        <Route path="/guides/arthritis-diagnosis-guide" element={<ArthritisDiagnosisGuide />} />
+        <Route path="/guides/first-rheumatology-appointment" element={<FirstRheumatologyAppointment />} />
+        <Route path="/guides/hand-exercises-arthritis" element={<HandExercisesArthritis />} />
+        <Route path="/guides/hip-exercises-arthritis" element={<HipExercisesArthritis />} />
+        <Route path="/guides/arthritis-peer-support" element={<ArthritisPeerSupport />} />
+        <Route path="/guides/supporting-someone-with-arthritis" element={<SupportingSomeoneWithArthritis />} />
         <Route path="/guides/knee-replacement-surgery" element={<KneeReplacementSurgeryGuide />} />
         <Route path="/guides/steroids-for-arthritis" element={<SteroidsGuide />} />
         <Route path="/guides/azathioprine-for-arthritis" element={<AzathioprineGuide />} />
         <Route path="/guides/febuxostat-for-gout" element={<FebuxostatGoutGuide />} />
         <Route path="/guides/painkillers-and-nsaids" element={<PainkillersNsaidsGuide />} />
         <Route path="/press" element={<Press />} />
+        <Route path="/magazine" element={<Magazine />} />
         <Route path="/partners" element={<Partners />} />
         <Route path="/stories" element={<LivedExperiences />} />
         <Route path="/expert-articles" element={<ExpertArticles />} />
@@ -466,6 +489,7 @@ function AnimatedRoutes() {
         <Route path="/regions/:region" element={<RegionHub />} />
         <Route path="/arthritis-waiting-list-help" element={<WaitingListHelp />} />
         <Route path="/tools/waiting-time" element={<WaitingTimeCalculator />} />
+        <Route path="/tools/flare-plan-builder" element={<FlarePlanBuilderPage />} />
         <Route path="/pedometer" element={<Pedometer />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/credits" element={<Credits />} />
@@ -483,9 +507,9 @@ function AnimatedRoutes() {
         <Route path="/guides/work-with-arthritis" element={<WorkStub />} />
         <Route path="/guides/travel-with-arthritis" element={<TravelStub />} />
         <Route path="/tools/find-specialist" element={<FindSpecialistStub />} />
-        <Route path="/community/connect-groups" element={<ConnectGroupsStub />} />
+        <Route path="/community/connect-groups" element={<ConnectGroups />} />
         <Route path="/events" element={<EventsStub />} />
-        <Route path="/helpline" element={<HelplineStub />} />
+        <Route path="/helpline" element={<Helpline />} />
         <Route path="/volunteer" element={<VolunteerStub />} />
         <Route path="/advocacy" element={<AdvocacyStub />} />
         <Route path="/research" element={<ResearchStub />} />
@@ -523,6 +547,7 @@ function AnimatedRoutes() {
         <Route path="*" element={<NotFound />} />
       </Routes>
     </PageTransition>
+    </SiteHeaderLayout>
     </SeoRedirectGate>
     </ErrorBoundary>
   );
@@ -567,7 +592,27 @@ function AppWithSync() {
       <SkipToContent />
       <RouteFocus />
       <RootOrganizationSchema />
+      <CrawlableResourceLinks />
       <AnimatedRoutes />
+      {/* Mount optional in-flow controls only after this route tree commits.
+          A loaded window is not proof that a lazy route has finished loading. */}
+      <DeferredMount timeout={1200}>
+        <ErrorBoundary>
+          <Suspense fallback={null}>
+            <EngagementTracker />
+            <CookieBanner />
+            <MobileBottomNav />
+            <MobileNextStepBar />
+          </Suspense>
+        </ErrorBoundary>
+      </DeferredMount>
+      <DeferredMount timeout={4000}>
+        <ErrorBoundary>
+          <Suspense fallback={null}>
+            <ChatBotWidget />
+          </Suspense>
+        </ErrorBoundary>
+      </DeferredMount>
     </>
   );
 }
@@ -588,23 +633,6 @@ const App = () => {
               <Suspense fallback={null}>
                 <AppWithSync />
               </Suspense>
-              <DeferredMount timeout={1200}>
-                <ErrorBoundary>
-                  <Suspense fallback={null}>
-                    <EngagementTracker />
-                    <CookieBanner />
-                    <MobileBottomNav />
-                    <MobileNextStepBar />
-                  </Suspense>
-                </ErrorBoundary>
-              </DeferredMount>
-              <DeferredMount timeout={4000}>
-                <ErrorBoundary>
-                  <Suspense fallback={null}>
-                    <ChatBotWidget />
-                  </Suspense>
-                </ErrorBoundary>
-              </DeferredMount>
             </BrowserRouter>
         </QueryClientProvider>
       </ThemeProvider>

@@ -37,11 +37,11 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
-    --primary: 0 100% 42%;              /* #D60000 brand primary red — 5.4:1 on white, passes WCAG AA */
-    --primary-text: 0 100% 36%;         /* #B80000 red for text — 6.8:1 on white, 5.3:1 on primary-tinted chips (bg-primary/10–15) */
+    --primary: 356.03524 97.42489% 45.68627%; /* #E60312: white text 4.79:1; 90% fill on white 4.52:1. */
+    --primary-text: 0 100% 29%; /* Reading and link contrast: #940000. Brand fill alone fails normal-text AA on white. */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 100% 35%;            /* #B30000 brand secondary red — 7.2:1 on white */
+    --secondary: var(--primary); /* Brand fill; use the separate text and destructive tokens for readability. */
     --secondary-foreground: 0 0% 100%;
 
     --accent: 0 90% 96%;                /* light red wash — tint of primary, not a foreign hue */
@@ -50,20 +50,20 @@
     --muted: 0 0% 92%;                  /* neutral light grey band (greyscale, not an off-palette hue) */
     --muted-foreground: 0 0% 20%;       /* de-emphasised UI text (captions/placeholders) kept dark grey, not pure black, to preserve hierarchy against main black body copy */
 
-    --destructive: 0 100% 35%;          /* secondary red — distinct from primary CTA red */
+    --destructive: 0 100% 29%;          /* secondary red — distinct from primary CTA red, WCAG AAA */
     --destructive-foreground: 0 0% 100%;
 
     --border: 0 0% 88%;                 /* neutral grey border */
-    --input: 0 0% 85%;
-    --ring: 0 100% 42%;
+    --input: 0 0% 54%;                 /* input border: 3.47:1 on card, 3.25:1 on background — WCAG 1.4.11 non-text 3:1 */
+    --ring: 0 100% 32%;
 
     /* Legacy aliases — all collapsed into the red/white/black palette */
-    --gold: 0 100% 42%;
+    --gold: var(--primary);
     --gold-foreground: 0 0% 100%;
     --gold-muted: 0 90% 96%;
-    --amber: 0 100% 35%;
+    --amber: 0 100% 29%;
 
-    --navy: 0 100% 35%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
+    --navy: 0 100% 29%;                 /* was near-black surface; surfaces must be red or white per brief, black reserved for text */
     --navy-foreground: 0 0% 100%;
 
     --warm: 0 0% 92%;
@@ -79,22 +79,22 @@
     --tint-lavender: 0 90% 95%;
     --tint-coral: 0 90% 95%;
 
-    --emerald: 0 100% 42%;
-    --sky: 0 100% 42%;
-    --violet: 0 100% 42%;
-    --coral: 0 100% 42%;
-    --teal: 0 100% 42%;
-    --magenta: 0 100% 42%;
-    --indigo: 0 100% 42%;
-    --lime: 0 100% 42%;
+    --emerald: var(--primary);
+    --sky: var(--primary);
+    --violet: var(--primary);
+    --coral: var(--primary);
+    --teal: var(--primary);
+    --magenta: var(--primary);
+    --indigo: var(--primary);
+    --lime: var(--primary);
 
     /* Gradients — red on white only */
-    --gradient-mesh: radial-gradient(at 18% 22%, hsl(0 100% 42% / 0.05) 0px, transparent 50%),
-                     radial-gradient(at 82% 78%, hsl(0 100% 42% / 0.04) 0px, transparent 50%);
-    --gradient-aurora: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
-    --gradient-sunset: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
-    --gradient-ocean: linear-gradient(135deg, hsl(0 100% 48%), hsl(0 100% 38%));
-    --gradient-cosmic: linear-gradient(135deg, hsl(0 100% 42%), hsl(0 100% 35%));
+    --gradient-mesh: radial-gradient(at 18% 22%, hsl(var(--primary) / 0.05) 0px, transparent 50%),
+                     radial-gradient(at 82% 78%, hsl(var(--primary) / 0.04) 0px, transparent 50%);
+    --gradient-aurora: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
+    --gradient-cosmic: linear-gradient(135deg, hsl(var(--primary)), hsl(0 100% 29%));
 
     /* Shadows — soft warm grey, no garish red glow */
     --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.06), 0 1px 2px -1px hsl(0 0% 0% / 0.04);
@@ -102,9 +102,9 @@
     --shadow-large: 0 24px 60px -16px hsl(0 0% 0% / 0.12), 0 8px 24px -8px hsl(0 0% 0% / 0.06);
     --shadow-xl: 0 36px 72px -20px hsl(0 0% 0% / 0.14), 0 16px 40px -12px hsl(0 0% 0% / 0.08);
     --shadow-2xl: 0 56px 100px -30px hsl(0 0% 0% / 0.16), 0 24px 56px -16px hsl(0 0% 0% / 0.1);
-    --shadow-primary: 0 12px 36px -8px hsl(0 100% 42% / 0.28);
-    --shadow-glow: 0 0 56px -16px hsl(0 100% 42% / 0.2);
-    --shadow-gold: 0 12px 36px -8px hsl(0 100% 42% / 0.25);
+    --shadow-primary: 0 12px 36px -8px hsl(var(--primary) / 0.28);
+    --shadow-glow: 0 0 56px -16px hsl(var(--primary) / 0.2);
+    --shadow-gold: 0 12px 36px -8px hsl(var(--primary) / 0.25);
     --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.06), inset 0 1px 0 rgb(255 255 255 / 0.9);
 
     --radius: 0.625rem;
@@ -115,12 +115,12 @@
 
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 42%;
+    --sidebar-primary: var(--primary);
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 90% 96%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 42%;
+    --sidebar-ring: var(--primary);
   }
 
   /* Dark mode aliased to light — site is always white bg / near-black ink / red accent */
@@ -131,30 +131,30 @@
     --card-foreground: 0 0% 0%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
-    --primary: 0 100% 42%;
-    --primary-text: 0 100% 36%;
+    --primary: 356.03524 97.42489% 45.68627%; /* #E60312: white text 4.79:1; 90% fill on white 4.52:1. */
+    --primary-text: 0 100% 29%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 100% 35%;
+    --secondary: var(--primary);
     --secondary-foreground: 0 0% 100%;
     --accent: 0 90% 96%;
     --accent-foreground: 0 0% 0%;
     --muted: 0 0% 92%;
     --muted-foreground: 0 0% 20%;
-    --destructive: 0 100% 35%;
+    --destructive: 0 100% 29%;
     --destructive-foreground: 0 0% 100%;
     --border: 0 0% 88%;
-    --input: 0 0% 85%;
-    --ring: 0 100% 42%;
-    --navy: 0 100% 35%;
+    --input: 0 0% 54%;                 /* input border: 3.47:1 on card, 3.25:1 on background — WCAG 1.4.11 non-text 3:1 */
+    --ring: 0 100% 32%;
+    --navy: 0 100% 29%;
     --navy-foreground: 0 0% 100%;
     --sidebar-background: 0 0% 97%;
     --sidebar-foreground: 0 0% 0%;
-    --sidebar-primary: 0 100% 42%;
+    --sidebar-primary: var(--primary);
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 92%;
     --sidebar-accent-foreground: 0 0% 0%;
     --sidebar-border: 0 0% 88%;
-    --sidebar-ring: 0 100% 42%;
+    --sidebar-ring: var(--primary);
   }
 }
 
@@ -276,17 +276,19 @@
     -webkit-text-fill-color: hsl(var(--foreground));
   }
 
-  /* Buttons / surfaces filled with primary/destructive keep white text */
-  [class*="bg-primary"]:not([class*="bg-primary-foreground"]):not([class*="bg-primary/"]),
-  [class*="bg-destructive"]:not([class*="bg-destructive-foreground"]) {
+  /* Match whole class tokens: a hover-only red fill must not whiten idle text. */
+  .bg-primary {
     color: hsl(var(--primary-foreground));
+  }
+  .bg-destructive {
+    color: hsl(var(--destructive-foreground));
   }
 
   /* Placeholder readability */
   /* Full opacity keeps placeholders at ≥4.5:1 contrast (WCAG AA). */
   ::placeholder { color: hsl(var(--muted-foreground)); opacity: 1; }
 
-  a:hover { color: hsl(var(--primary)); }
+  a:hover { color: hsl(var(--primary-text)); }
 
   ::selection {
     background: hsl(var(--primary) / 0.15);
@@ -504,17 +506,6 @@
     @apply absolute rounded-full pointer-events-none;
     filter: blur(140px);
     opacity: 0.04;
-  }
-
-  /* ─── Animations ─── */
-  .reveal-up {
-    animation: revealUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    opacity: 0;
-  }
-
-  @keyframes revealUp {
-    from { opacity: 0; transform: translateY(32px); }
-    to { opacity: 1; transform: translateY(0); }
   }
 
   /* ─── Section Dividers ─── */
@@ -789,12 +780,18 @@
   }
 
   /* ─── Hover lift for interactive cards ─── */
+  /* Uses the individual translate/scale properties so it composes with any
+     Tailwind transform utilities already on the element. */
   .hover-lift {
-    transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: translate 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
   }
-  .hover-lift:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-large);
+  /* Only for devices that can really hover with a fine pointer (not touch). */
+  @media (hover: hover) and (pointer: fine) {
+    .hover-lift:hover {
+      translate: 0 -3px;
+      box-shadow: var(--shadow-large);
+      border-color: hsl(var(--primary) / 0.3);
+    }
   }
 
   /* ─── Magnetic hover — subtle tilt effect ─── */
@@ -947,10 +944,12 @@
 
   /* ─── Button press effect ─── */
   .btn-press {
-    transition: transform 0.15s ease;
+    transition-property: color, background-color, border-color, scale;
+    transition-duration: 0.15s;
+    transition-timing-function: ease;
   }
-  .btn-press:active {
-    transform: scale(0.97);
+  .btn-press:active:not(:disabled) {
+    scale: 0.98;
   }
 
   /* ─── Magnetic card hover with border glow ─── */
@@ -1003,7 +1002,6 @@
   /* ─── Reading progress indicator ─── */
   .reading-progress {
     background: hsl(var(--primary));
-    transition: width 0.15s ease-out;
   }
 
   /* ─── Smooth count-up transition ─── */
@@ -1128,18 +1126,18 @@
   --card-foreground: 0 0% 100%;
   --popover: 0 0% 5%;
   --popover-foreground: 0 0% 100%;
-  --primary: 350 90% 55%;
-  --primary-text: 350 90% 55%;
-  --primary-foreground: 0 0% 0%;
-  --secondary: 350 90% 55%;
-  --secondary-foreground: 0 0% 0%;
+  --primary: 0 100% 29%;
+  --primary-text: 350 90% 71%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 100% 29%;
+  --secondary-foreground: 0 0% 100%;
   --muted: 0 0% 15%;
   --muted-foreground: 0 0% 75%;
   --accent: 0 0% 15%;
   --accent-foreground: 0 0% 100%;
   --border: 0 0% 40%;
-  --input: 0 0% 20%;
-  --ring: 350 90% 55%;
+  --input: 0 0% 45%;                   /* input border: 4.41:1 on black, 4.09:1 on card — WCAG 1.4.11 non-text 3:1 */
+  --ring: 350 90% 71%;
 }
 
 .high-contrast img {
@@ -1357,23 +1355,117 @@
 
 /* ───────────────────────── Motion primitives ───────────────────────── */
 
-/* Reveal on scroll */
-.reveal {
-  opacity: 0;
-  transition:
-    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+/* Reveal on scroll (RevealOnScroll). Visible by default; only elements the
+   component arms after hydration (below the fold, motion allowed) start
+   14px lower and glide up once. Translate only: text keeps full opacity, so
+   colour contrast passes at every frame, and there is no layout shift. */
+.reveal[data-reveal="armed"] {
+  transition: translate 0.45s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.reveal-up { transform: translate3d(0, 24px, 0); filter: blur(2px); }
-.reveal-left { transform: translate3d(-24px, 0, 0); filter: blur(2px); }
-.reveal-right { transform: translate3d(24px, 0, 0); filter: blur(2px); }
-.reveal-fade { filter: blur(2px); }
-.reveal.is-visible {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-  filter: blur(0);
+.reveal[data-reveal="armed"]:not(.is-visible) {
+  translate: 0 14px;
+}
+.reveal.hover-lift[data-reveal="armed"] {
+  transition: translate 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+
+/* Site-wide motion (SiteMotion). Same rules as above, driven by data
+   attributes so React re-renders never drop the state: cards below the fold
+   are armed after hydration and glide up 14px once ("shown"); text keeps full
+   opacity at every frame. */
+[data-site-reveal] {
+  transition: translate 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+[data-site-reveal="armed"] {
+  translate: 0 14px;
+}
+/* Tactile lift on cards and list-link grids, fine pointers only. */
+[data-site-lift] {
+  transition: translate 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+[data-site-lift][data-site-reveal] {
+  transition: translate 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-site-lift]:not([data-site-reveal="armed"]):hover {
+    translate: 0 -3px;
+    box-shadow: var(--shadow-large);
+  }
+}
+/* Subtle press on every button (zero specificity, so components can opt out). */
+:where(button, [role="button"], input[type="submit"], input[type="button"]):not(:disabled):active {
+  scale: 0.98;
+}
+/* Gentler FAQ opening for native <details> (Radix accordions use the
+   accordion-down keyframes in tailwind.config.ts). */
+details[open] > :not(summary) {
+  animation: details-open 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes details-open {
+  from {
+    translate: 0 -6px;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+
+/* Site-wide 3D depth. Only cards/actions move, never long-form paragraphs,
+   form fields, navigation, live messages or the page/LCP wrapper. Content is
+   fully visible in every frame. Native CSS handles reduced-motion changes. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-site-depth="card"],
+  [data-site-depth="card"][data-site-lift][data-site-reveal],
+  .reveal[data-site-depth="card"][data-reveal],
+  .reveal.hover-lift[data-site-depth="card"][data-reveal] {
+    transform-origin: center center;
+    transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
+      translate 450ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 250ms ease, border-color 250ms ease;
+  }
+  [data-site-depth="card"][data-site-reveal="armed"],
+  .reveal[data-site-depth="card"][data-reveal="armed"]:not(.is-visible) {
+    transform: perspective(1000px) rotateX(5deg) translateZ(-8px);
+  }
+  [data-site-depth="action"] {
+    transition: transform 180ms ease, scale 150ms ease, box-shadow 180ms ease, background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+  }
+  [data-site-depth="action"]:not(:disabled):not(:focus-visible):active {
+    transform: perspective(800px) translateZ(-5px) rotateX(2deg);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    [data-site-depth="card"][data-site-lift]:not([data-site-reveal="armed"]):not(:focus-within):hover {
+      transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) translateZ(8px);
+      box-shadow: 4px 10px 0 hsl(var(--primary) / 0.12), var(--shadow-large);
+    }
+    [data-site-depth="action"]:not(:disabled):not(:focus-visible):hover {
+      transform: perspective(800px) translateZ(5px) rotateX(-2deg);
+      box-shadow: 0 4px 0 hsl(var(--foreground) / 0.16);
+    }
+  }
+  /* Stable focus on fine, coarse and hybrid pointer devices. Override the
+     existing higher-specificity hover translate as well as the new tilt. */
+  [data-site-depth]:focus-visible,
+  [data-site-depth="card"]:focus-within {
+    transform: none !important;
+    translate: none !important;
+    scale: none !important;
+    transition: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce), print {
+  [data-site-depth],
+  [data-site-depth]:hover,
+  [data-site-depth]:active,
+  .reveal[data-site-depth][data-reveal="armed"]:not(.is-visible) {
+    transform: none !important;
+    translate: none !important;
+    transition: none !important;
+    box-shadow: none !important;
+  }
 }
 
 /* Text split reveal */
@@ -1412,7 +1504,7 @@
 .duotone-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, hsl(0 100% 42% / 0.0), hsl(0 100% 42% / 0.0));
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.0), hsl(var(--primary) / 0.0));
   mix-blend-mode: multiply;
   pointer-events: none;
   transition: background 0.7s ease-out;
@@ -1424,7 +1516,7 @@
   transform: scale(1.03);
 }
 .duotone.group:hover .duotone-overlay {
-  background: linear-gradient(135deg, hsl(0 100% 42% / 0.15), hsl(0 100% 42% / 0.0));
+  background: linear-gradient(135deg, hsl(var(--primary) / 0.15), hsl(var(--primary) / 0.0));
 }
 
 /* SVG illustration stroke draw-in */
@@ -1461,10 +1553,6 @@
 /* Reduced motion override — kill all of the above */
 @media (prefers-reduced-motion: reduce) {
   .reveal,
-  .reveal-up,
-  .reveal-left,
-  .reveal-right,
-  .reveal-fade,
   .text-split-word,
   .duotone-img,
   .duotone-overlay {
@@ -1581,8 +1669,9 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     border-radius: 0;
-    transition: background-color 150ms ease;
+    transition: background-color 150ms ease, scale 150ms ease;
   }
+  .btn-map:active:not(:disabled) { scale: 0.98; }
   .btn-map:hover { background: hsl(var(--secondary)); color: hsl(var(--secondary-foreground)); }
   .btn-map:focus-visible {
     outline: 3px solid hsl(var(--ring));
@@ -1596,20 +1685,17 @@
   .btn-map.btn-map-dark { background: hsl(var(--secondary)); color: hsl(var(--secondary-foreground)); }
   .btn-map.btn-map-dark:hover { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
 
-  /* Scroll reveal — staggered fade-up */
-  .reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    transition: opacity 600ms ease-out, transform 600ms ease-out;
-  }
-  .reveal.is-visible { opacity: 1; transform: translateY(0); }
-
   /* Full-bleed red band (MAP hero) */
   .band-red {
     background: hsl(var(--primary));
     color: hsl(var(--primary-foreground));
   }
-  .band-red h1, .band-red h2, .band-red h3, .band-red p, .band-red li { color: hsl(var(--primary-foreground)); }
+  .band-red :where(h1, h2, h3, h4, h5, h6, p, li) { color: hsl(var(--primary-foreground)); }
+  :is(.bg-primary, .bg-secondary, .bg-destructive, .bg-gold, .bg-navy)
+    :where(h1, h2, h3, h4, h5, h6) { color: inherit; }
+  .band-red a:not([class*="bg-"]):not(.btn-map):hover {
+    color: hsl(var(--primary-foreground));
+  }
 
   /* Keep keyboard focus visible against the red hero, including .btn-map. */
   .band-red a:focus-visible,
@@ -1617,6 +1703,13 @@
     outline: 3px solid hsl(var(--primary-foreground));
     outline-offset: 3px;
   }
+
+  /* Same brand fill and readable ink in the boot and hydrated hero. */
+  .home-practical-hero .hero-help-primary { background: #fff; color: #000; }
+  .home-practical-hero .hero-help-primary:hover { background: #f2f2f2; color: #000; }
+  .home-practical-hero .hero-help-secondary { background: transparent; color: hsl(var(--primary-foreground)); border: 2px solid currentColor; }
+  .home-practical-hero .hero-help-secondary:hover { background: #fff; color: #000; }
+  .home-practical-hero.band-red a:focus-visible { outline-color: hsl(var(--primary-foreground)); }
 
   /* Softer octagon for inline cards / thumbnails */
   .clip-octagon-soft {
@@ -1629,7 +1722,7 @@
     font-size: 0.8125rem;
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: hsl(var(--primary));
+    color: hsl(var(--primary-text));
     display: inline-block;
     line-height: 1;
   }
@@ -1685,67 +1778,218 @@
   .article-callout--note .article-callout__label { color: hsl(var(--foreground)); }
 }
 
-/* Header DonationQuickBar placeholder (Header.tsx Suspense fallback).
-   Below 640px the bar is a single compact row (Donate + Zakat) that expands
-   on request. From 640px it is flex-wrap, so its height depends on viewport
-   width. Heights measured on the live bar (Inter loaded) at 1px steps:
-   <640 52 · 640–702 140 · 703–1339 96 · ≥1340 52 (single row; 1340 leaves
-   room for a desktop scrollbar). Update these if DonationQuickBar's content
-   changes. */
-.donation-quickbar-placeholder { height: 52px; }
-@media (min-width: 640px) { .donation-quickbar-placeholder { height: 140px; } }
-@media (min-width: 703px) { .donation-quickbar-placeholder { height: 96px; } }
-@media (min-width: 1340px) { .donation-quickbar-placeholder { height: 52px; } }
-
-/* Lightweight, seamless right-to-left encouragement banner. */
+/* Encouragement banner: readable by default; slow right-to-left motion is optional. */
 .motivation-marquee {
-  display: flex;
-  align-items: center;
   position: relative;
-  overflow: hidden;
   margin: 0 clamp(0.75rem, 2vw, 1.5rem) 1rem;
   border-radius: 0 0 1.5rem 1.5rem;
-  background: #c84308;
-  color: #fff;
+  background: #8a2c04;
+  color: #FFFFFF;
   border-top: 2px solid #ffab76;
+  padding: 1.5rem 1.25rem 0.625rem;
+  text-align: center;
 }
-.motivation-marquee__viewport { flex: 1; min-width: 0; overflow: hidden; }
+.motivation-marquee__viewport { overflow: hidden; }
 .motivation-marquee__track {
   display: flex;
-  width: max-content;
-  animation: lwaMotivationScroll 36s linear infinite;
+  animation: lwaMotivationScroll 18s ease-in-out infinite;
 }
-.motivation-marquee__group { display: flex; flex-shrink: 0; }
-.motivation-marquee__message {
-  flex-shrink: 0;
-  padding: 1rem clamp(2rem, 4vw, 4rem);
-  white-space: nowrap;
-  font-size: clamp(1rem, 1.2vw, 1.25rem);
-  font-weight: 600;
-  letter-spacing: -0.015em;
+.motivation-marquee__text {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+  padding-inline: 0.25rem;
+  font-size: 1.375rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
 }
 .motivation-marquee__toggle {
-  flex-shrink: 0;
+  margin-top: 0.375rem;
   min-height: 44px;
-  padding: 0.5rem 1rem;
-  margin-right: 0.5rem;
-  border: 1px solid #fff9;
-  border-radius: 999px;
-  font-size: 0.75rem;
+  min-width: 72px;
+  padding-inline: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
-.motivation-marquee__toggle:focus-visible { outline: 2px solid white; outline-offset: 2px; }
-.motivation-marquee:hover .motivation-marquee__track,
-.motivation-marquee:focus-within .motivation-marquee__track { animation-play-state: paused !important; }
+.motivation-marquee__toggle:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.motivation-marquee__track[data-paused="true"] { animation: none; }
+@media (min-width: 768px) {
+  .motivation-marquee { padding: 1.75rem 2rem 0.625rem; }
+  .motivation-marquee__text { font-size: 2rem; }
+}
+@media (min-width: 1280px) {
+  .motivation-marquee__text { font-size: 2.25rem; }
+}
 @keyframes lwaMotivationScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  0%, 82% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .motivation-marquee__track { animation: none; width: auto; }
-  .motivation-marquee__group { display: block; width: 100%; }
-  .motivation-marquee__group + .motivation-marquee__group,
-  .motivation-marquee__message + .motivation-marquee__message,
+  .motivation-marquee { padding-bottom: 1.5rem; }
+  .motivation-marquee__track { animation: none; }
+  .motivation-marquee__text[aria-hidden="true"],
   .motivation-marquee__toggle { display: none; }
-  .motivation-marquee__message { display: block; white-space: normal; text-align: center; padding: 1rem; }
+}
+
+
+/* Accessibility and interaction-performance baseline. Keep motion optional for
+   users who request reduced motion, and avoid transition/animation work that
+   can otherwise contribute to poor INP on low-powered devices. */
+@media (prefers-reduced-motion: reduce) {
+  .footer-connect *, .footer-connect *::before, .footer-connect *::after { animation: none !important; transition: none !important; transform: none !important; }
+  .reveal {
+    transition: none !important;
+    translate: none !important;
+    opacity: 1 !important;
+  }
+  .hover-lift,
+  .hover-lift:hover {
+    transition: none !important;
+    translate: none !important;
+  }
+  .btn-press:active,
+  .btn-map:active {
+    scale: none !important;
+  }
+  [data-site-reveal],
+  [data-site-lift],
+  [data-site-lift]:hover {
+    transition: none !important;
+    translate: none !important;
+  }
+  :where(button, [role="button"], input[type="submit"], input[type="button"]):active {
+    scale: none !important;
+  }
+  details[open] > :not(summary) {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:where(a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 3px solid hsl(var(--ring));
+  outline-offset: 3px;
+}
+
+/* Touch: give stand-alone text links in lists (sources, related links,
+   contact details) a 44px-tall hit area. Vertical padding on an inline box
+   does not change line layout, so nothing moves. */
+@media (pointer: coarse) {
+  :is(li, dd, p, h3) > a:only-child:not([class*="flex"]):not([class*="block"]):not([class*="grid"]) {
+    padding-block: 0.75rem;
+  }
+}
+
+/* GP prep sheet clean print: only the sheet prints when triggered from it */
+@media print {
+  body.gp-prep-printing #main-content > *:not(:has(.gp-prep-sheet-root)) { display: none !important; }
+  body.gp-prep-printing .gp-sheet-keep > *:not(.gp-prep-sheet-root) { display: none !important; }
+}
+
+
+/* Footer Connect: quiet, pointer-triggered movement only. No new script,
+   autoplay, hidden links or layout changes during interaction. */
+.footer-connect { padding-top: 1.75rem; border-top: 1px solid hsl(var(--border)); }
+.footer-connect .footer-connect__links {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.625rem;
+}
+.footer-connect .footer-connect__link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  min-width: 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.75rem;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  text-decoration: none;
+}
+.footer-connect .footer-connect__link > span { margin-left: 0; }
+.footer-connect .footer-connect__link--wide { grid-column: 1 / -1; }
+.footer-connect__icon { flex-shrink: 0; color: hsl(var(--primary)); }
+.footer-connect__arrow { margin-left: auto; flex-shrink: 0; color: hsl(var(--muted-foreground)); }
+.footer-connect .footer-connect__link:focus-visible {
+  outline: 3px solid hsl(var(--primary));
+  outline-offset: 3px;
+  background: hsl(var(--muted));
+}
+@media (min-width: 480px) {
+  .footer-connect .footer-connect__links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 640px) {
+  .footer-connect .footer-connect__links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .footer-connect .footer-connect__links { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .footer-connect .footer-connect__link:hover {
+    color: hsl(var(--foreground));
+    background: hsl(var(--muted));
+    border-color: hsl(var(--primary));
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .footer-connect .footer-connect__link,
+  .footer-connect__arrow { transition: transform 160ms ease-out, background-color 160ms ease-out, border-color 160ms ease-out; }
+  .footer-connect .footer-connect__link:hover { transform: translateY(-2px); }
+  .footer-connect .footer-connect__link:hover .footer-connect__arrow { transform: translate(2px, -2px); }
+  .footer-connect .footer-connect__link:active { transform: translateY(0); }
+}
+
+/* Keep this reviewed equipment guide within the no-red-body-text brand rule. */
+.blog-prose a.assistive-equipment-link {
+  color: inherit;
+}
+
+/* Scope no-red body links to the reviewed knee osteoarthritis PIP guide. */
+.blog-prose a.pip-knees-source-link {
+  color: inherit;
+}
+
+/* Keep reviewed weather article body links within the brand text palette. */
+.blog-prose a.weather-source-link {
+  color: inherit;
+}
+
+/* Keep reviewed activity diary body links within the brand text palette. */
+.blog-prose a.activity-diary-source-link {
+  color: inherit;
+}
+
+/* Keep only newly revised clinical source links in the body text palette. */
+.blog-prose a.evidence-27nov-source-link {
+  color: inherit;
+}
+
+/* Homepage sections ease in as they scroll into view. Only where the
+   browser can tie the animation to scrolling, so content is never left
+   hidden, and never for visitors who ask for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .home-reveal {
+      animation: home-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    @keyframes home-reveal {
+      from { opacity: 0.25; }
+      to { opacity: 1; }
+    }
+  }
 }

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -49,14 +50,14 @@ export default function HealthTools() {
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb segments={[{ label: "Health Tools" }]} />
 
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <Sparkles className="w-3.5 h-3.5 mr-1.5" /> Interactive Tools
+              <Sparkles aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Interactive Tools
             </Badge>
           }
           title={<>Your Arthritis <span className="text-primary">Health Toolkit</span></>}
@@ -72,9 +73,9 @@ export default function HealthTools() {
                   <TabsTrigger
                     key={tool.id}
                     value={tool.id}
-                    className="flex flex-col items-center gap-1 py-3 px-2 rounded-lg data-[state=active]:bg-background data-[state=active]:shadow-sm text-xs sm:text-sm"
+                    className="flex flex-col min-w-0 whitespace-normal break-words text-center items-center gap-1 py-3 px-2 rounded-lg data-[state=active]:bg-background data-[state=active]:shadow-sm text-xs sm:text-sm"
                   >
-                    <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
+                    <Icon aria-hidden="true" className="w-4 h-4 sm:w-5 sm:h-5" />
                     <span className="font-semibold leading-tight">{tool.label}</span>
                     <span className="text-[10px] text-muted-foreground hidden sm:block">{tool.desc}</span>
                   </TabsTrigger>
@@ -94,6 +95,18 @@ export default function HealthTools() {
               </TabsContent>
             </div>
           </Tabs>
+
+          <section aria-label="More tools" className="mt-10 rounded-xl border border-border/50 bg-muted/20 p-5">
+            <h2 className="font-display text-lg font-bold text-foreground">More tools</h2>
+            <p className="mt-2 text-foreground/85 leading-relaxed">
+              <Link to="/tools/flare-plan-builder" className="text-primary font-semibold underline underline-offset-2">
+                My Flare Plan builder
+              </Link>{" "}
+              — answer 8 plain-English questions and get a one-page flare plan
+              you can print or save as a PDF. Free, no sign-up, and nothing you
+              type is sent to us or stored.
+            </p>
+          </section>
         </main>
 
         <Footer />

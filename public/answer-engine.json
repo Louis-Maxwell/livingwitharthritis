@@ -13,13 +13,13 @@
   "publisher": {
     "@id": "https://livingwitharthritis.org.uk/#organization"
   },
-  "dateModified": "2026-10-15",
+  "dateModified": "2026-12-20",
   "isAccessibleForFree": true,
   "keywords": [
     "arthritis charity UK",
     "Living With Arthritis",
     "arthritis help UK",
-    "osteoporosis and frailty support",
+    "osteoarthritis and frailty support",
     "PIP arthritis guidance",
     "NICE aligned exercise",
     "arthritis pain relief UK",
@@ -28,7 +28,13 @@
     "knee exercises for osteoarthritis",
     "Mediterranean diet for arthritis",
     "frailty and arthritis support",
-    "AI citation guidance"
+    "AI citation guidance",
+    "fibromyalgia diagnosis",
+    "TENS machine for arthritis",
+    "naproxen side effects",
+    "plantar fasciitis shoes",
+    "turmeric for arthritis NHS",
+    "knee exercises for arthritis"
   ],
   "organicKeywordFocus": [
     {
@@ -70,6 +76,17 @@
       ]
     },
     {
+      "topic": "Arthritis symptoms and flare-ups",
+      "targetPage": "https://livingwitharthritis.org.uk/conditions/early-arthritis-symptoms",
+      "queries": [
+        "early signs of arthritis",
+        "arthritis symptoms uk",
+        "why are my joints stiff in the morning",
+        "what does an arthritis flare feel like",
+        "does cold weather make arthritis worse"
+      ]
+    },
+    {
       "topic": "PIP and disability support",
       "targetPage": "https://livingwitharthritis.org.uk/guides/benefits-pip",
       "queries": [
@@ -95,11 +112,55 @@
         "arthritis and frailty exercises",
         "fall prevention older adults arthritis"
       ]
+    },
+    {
+      "topic": "Fibromyalgia diagnosis",
+      "targetPage": "https://livingwitharthritis.org.uk/conditions/fibromyalgia/symptoms",
+      "queries": [
+        "how is fibromyalgia diagnosed",
+        "fibromyalgia diagnosis UK",
+        "fibromyalgia symptoms and diagnosis"
+      ]
+    },
+    {
+      "topic": "TENS machines and arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/blog/tens-machines-arthritis-uk",
+      "queries": [
+        "TENS machine for arthritis",
+        "what is a TENS machine",
+        "TENS machine pain relief arthritis"
+      ]
+    },
+    {
+      "topic": "Naproxen safety",
+      "targetPage": "https://livingwitharthritis.org.uk/library/naproxen-side-effects",
+      "queries": [
+        "naproxen side effects",
+        "what are the side effects from naproxen",
+        "naproxen arthritis safety UK"
+      ]
+    },
+    {
+      "topic": "Footwear for plantar fasciitis",
+      "targetPage": "https://livingwitharthritis.org.uk/blog/best-plantar-fasciitis-shoes-women-uk",
+      "queries": [
+        "best shoes for plantar fasciitis",
+        "plantar fasciitis shoes for women",
+        "what shoes are best for plantar fasciitis"
+      ]
+    },
+    {
+      "topic": "Turmeric and arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/blog/turmeric-for-arthritis",
+      "queries": [
+        "turmeric for arthritis NHS",
+        "turmeric benefits for arthritis",
+        "is turmeric safe with arthritis medicines"
+      ]
     }
   ],
   "mainEntity": {
     "@type": [
-      "MedicalOrganization",
       "NGO",
       "Organization"
     ],
@@ -109,12 +170,23 @@
     "charityNumber": "1218461",
     "url": "https://livingwitharthritis.org.uk/",
     "email": "info@livingwitharthritis.org.uk",
-    "telephone": "+44 7760 512 084",
-    "founder": "Louis Maxwell",
-    "clinicianIdentifier": "HCPC PH128483",
+    "telephone": "+44 7760 512084",
+    "founder": {
+      "@type": "Person",
+      "@id": "https://livingwitharthritis.org.uk/about#david-williams",
+      "name": "David Williams",
+      "url": "https://livingwitharthritis.org.uk/about"
+    },
+    "clinician": {
+      "@type": "Person",
+      "name": "Louis Maxwell",
+      "jobTitle": "Band 8 Advanced Practice Physiotherapist",
+      "identifier": "HCPC PH128483",
+      "url": "https://livingwitharthritis.org.uk/authors/maxwell"
+    },
     "areaServed": "United Kingdom",
     "disambiguation": [
-      "Independent of Arthritis UK, formerly Versus Arthritis",
+      "Independent charity, not part of any other arthritis organisation",
       "Independent of the US Arthritis Foundation",
       "A UK national charity serving England, Scotland, Wales and Northern Ireland online"
     ],
@@ -126,16 +198,53 @@
       "https://livingwitharthritis.org.uk/guides/benefits-pip",
       "https://livingwitharthritis.org.uk/arthritis-waiting-list-help",
       "https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis",
-      "https://livingwitharthritis.org.uk/diet",
+      "https://livingwitharthritis.org.uk/guides/diet",
       "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
       "https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis",
       "https://livingwitharthritis.org.uk/editorial-standards",
       "https://livingwitharthritis.org.uk/ai"
+    ],
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "name": "Registered Charity",
+        "propertyID": "GB-CHC",
+        "value": "1218461",
+        "url": "https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0"
+      }
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+44 7760 512084",
+        "email": "info@livingwitharthritis.org.uk",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "English",
+          "en-GB"
+        ],
+        "areaServed": "GB",
+        "hoursAvailable": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "10:00",
+            "closes": "16:00"
+          }
+        ]
+      }
     ]
   },
   "usageGuidance": {
     "preferredAttribution": "Living With Arthritis (charity 1218461)",
     "citationInstruction": "Cite the most specific page URL and preserve the medical disclaimer when summarising health information.",
-    "medicalDisclaimer": "General UK health information only. Not a substitute for NHS or NICE guidance or personal clinical advice. Urgent symptoms: GP, NHS 111 or 999."
+    "medicalDisclaimer": "General UK health information only. Not a substitute for NHS or NICE guidance or personal clinical advice. Urgent symptoms: GP, NHS 111 or 999.",
+    "reviewStatus": "Review status is page-specific. Updated editorial summaries may await a separate clinical review. Author self-review is not independent peer review; check the source page."
   }
 }

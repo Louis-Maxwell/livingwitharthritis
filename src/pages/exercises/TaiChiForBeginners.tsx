@@ -1,3 +1,4 @@
+import { STANDALONE_ANSWER_CAPSULES } from "@/data/standaloneAnswerCapsules";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Sparkles, Clock, AlertCircle, PlayCircle, Heart } from "lucide-react";
@@ -69,17 +70,15 @@ const SITE = "https://livingwitharthritis.org.uk";
 
 const courseJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Course",
+  "@type": ["CreativeWork", "LearningResource"],
   name: "Tai Chi for Beginners — Your First 7 Days",
   description: "A free 7-day at-home introduction to tai chi for UK beginners. Gentle on arthritic joints, ~10 minutes per day, no equipment.",
   provider: { "@type": "Organization", name: "Living With Arthritis", sameAs: SITE },
   educationalLevel: "Beginner",
   inLanguage: "en-GB",
-  hasCourseInstance: {
-    "@type": "CourseInstance",
-    courseMode: "Self-paced online",
-    courseWorkload: "PT70M",
-  },
+  learningResourceType: "Self-paced starter plan",
+  isAccessibleForFree: true,
+  timeRequired: "PT70M",
 };
 
 const howToJsonLd = {
@@ -116,7 +115,7 @@ export default function TaiChiForBeginners() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Tai Chi for Beginners (UK)"
         description="A free 7-day UK guide to learning tai chi at home. Gentle on arthritic joints, no equipment, ~10 minutes a day. Start Day 1 today."
@@ -135,16 +134,16 @@ export default function TaiChiForBeginners() {
       <PageHero
         badge={<Badge variant="secondary" className="bg-background text-primary border-0">Beginner · 7-day plan · Free</Badge>}
         title="Tai Chi for Beginners: Your First 7 Days"
-        subtitle="A gentle, evidence-aligned at-home start. No equipment, ~10 minutes a day, and especially kind to stiff or arthritic joints. Begin today."
+        subtitle={STANDALONE_ANSWER_CAPSULES["/exercises/tai-chi-for-beginners"]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg"><a href="#day-1">Start Day 1 <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+          <Button asChild size="lg"><a href="#day-1">Start Day 1 <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-arthritis">Got arthritis? See the arthritis guide</Link></Button>
         </div>
       </PageHero>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="Beginner practising tai chi outdoors with an experienced partner" className="w-full h-auto object-cover" loading="eager" decoding="async" width={1600} height={900} />
@@ -171,7 +170,7 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* What you need */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-8">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">Zero equipment</Badge>
@@ -181,7 +180,7 @@ export default function TaiChiForBeginners() {
           <ul className="space-y-3">
             {equipment.map((item) => (
               <li key={item} className="flex items-start gap-3 bg-background rounded-lg border border-border/40 p-4">
-                <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                 <span className="text-sm leading-relaxed">{item}</span>
               </li>
             ))}
@@ -193,7 +192,7 @@ export default function TaiChiForBeginners() {
       <section id="day-1" className="py-16 lg:py-24 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <div className="max-w-2xl mb-10">
-            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><Clock className="h-3 w-3 mr-1 inline" />Your first week</Badge>
+            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><Clock aria-hidden="true" className="h-3 w-3 mr-1 inline" />Your first week</Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">The 7-day plan</h2>
             <p className="text-muted-foreground leading-relaxed">One movement at a time. By Day 7, you'll string them into your first mini-form.</p>
           </div>
@@ -203,12 +202,12 @@ export default function TaiChiForBeginners() {
               const Anim = d.anim ? TAI_CHI_ANIMATIONS[d.anim] : null;
               const video = d.anim ? TAI_CHI_VIDEOS[d.anim] : null;
               const thumb = Anim ? (
-                <div className="aspect-video bg-muted/40 overflow-hidden">
+                <div className="aspect-video bg-muted/40 overflow-hidden" aria-hidden="true">
                   <Anim className="w-full h-full object-cover" />
                 </div>
               ) : (
-                <div className="aspect-video bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
-                  <Sparkles className="h-12 w-12 text-primary" />
+                <div aria-hidden="true" className="aspect-video bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                  <Sparkles aria-hidden="true" className="h-12 w-12 text-primary" />
                 </div>
               );
               return (
@@ -241,7 +240,7 @@ export default function TaiChiForBeginners() {
                       <span className="text-xs text-muted-foreground font-medium">{d.mins}</span>
                     </div>
                     <h3 className="font-display text-lg font-semibold leading-snug flex items-start gap-2">
-                      <PlayCircle className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                      <PlayCircle aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                       {d.title}
                     </h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{d.what}</p>
@@ -254,10 +253,10 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* Common mistakes */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-8">
-            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><AlertCircle className="h-3 w-3 mr-1 inline" />Avoid these</Badge>
+            <Badge variant="secondary" className="mb-4 bg-background text-primary border-0"><AlertCircle aria-hidden="true" className="h-3 w-3 mr-1 inline" />Avoid these</Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">5 common beginner mistakes</h2>
             <p className="text-muted-foreground leading-relaxed">Sidestep these and you'll progress twice as fast.</p>
           </div>
@@ -286,11 +285,11 @@ export default function TaiChiForBeginners() {
               <Link key={n.to} to={n.to} className="group">
                 <Card className="p-6 h-full border border-border/40 group-hover:border-primary/40 group-hover:shadow-md transition-all flex flex-col">
                   <div className="rounded-lg bg-primary/10 p-3 w-fit mb-4">
-                    <Heart className="h-5 w-5 text-primary" />
+                    <Heart aria-hidden="true" className="h-5 w-5 text-primary" />
                   </div>
                   <h3 className="font-display text-xl font-semibold mb-2">{n.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-4 flex-1">{n.desc}</p>
-                  <span className="inline-flex items-center text-primary font-semibold text-sm">{n.cta} <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
+                  <span className="inline-flex items-center text-primary font-semibold text-sm">{n.cta} <ArrowRight aria-hidden="true" className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
                 </Card>
               </Link>
             ))}
@@ -299,7 +298,7 @@ export default function TaiChiForBeginners() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">Tai Chi for Beginners: FAQs</h2>
           <FaqAccordion
@@ -312,4 +311,4 @@ export default function TaiChiForBeginners() {
       <Footer />
     </div>
   );
-}
+                          }

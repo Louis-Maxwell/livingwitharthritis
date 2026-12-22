@@ -17,6 +17,7 @@ export default function SeoContentFrameworkPage() {
     <>
       <Helmet>
         <title>How we write SEO content | Living With Arthritis</title>
+        <meta name="robots" content="noindex, follow" />
         <meta
           name="description"
           content="Louis Maxwell's 8-step SEO content framework: search intent, keyword, strong title, H2/H3 outline, helpful content, on-page SEO, internal links and readability."
@@ -35,7 +36,6 @@ export default function SeoContentFrameworkPage() {
         <meta name="twitter:image" content={`${BASE}/og/seo-content-framework.png`} />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
         <link rel="canonical" href={URL} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -60,7 +60,7 @@ export default function SeoContentFrameworkPage() {
         })}</script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb
           segments={[
@@ -79,7 +79,7 @@ export default function SeoContentFrameworkPage() {
             <p className="text-lg text-muted-foreground leading-relaxed">
               Living With Arthritis (charity 1218461, UK national charity) publishes free, clinically
               reviewed guidance. This page documents the framework every new guide and blog post
-              should follow — independent of Arthritis UK.
+              should follow. We are an independent charity.
             </p>
           </header>
 

@@ -32,7 +32,7 @@ export default function LocalizedHome() {
         <html lang={lang} />
       </Helmet>
 
-      <main id="main-content" className="min-h-screen bg-background text-foreground">
+      <main id="main-content" className="min-h-dvh bg-background text-foreground">
         <section className="px-6 py-20 md:py-32 max-w-4xl mx-auto">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary mb-4">
             {t.home.heroEyebrow}
@@ -47,7 +47,7 @@ export default function LocalizedHome() {
           <div className="flex flex-wrap gap-3">
             <Button asChild size="lg" className="rounded-full">
               <Link to={buildLangUrl(lang, "/conditions/osteoarthritis")}>
-                {t.home.ctaPrimary} <ArrowRight className="ml-2 w-4 h-4" />
+                {t.home.ctaPrimary} <ArrowRight aria-hidden="true" className="ml-2 w-4 h-4" />
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="rounded-full">
@@ -68,7 +68,7 @@ export default function LocalizedHome() {
           {[
             { label: t.home.sectionConditions, to: buildLangUrl(lang, "/conditions/osteoarthritis") },
             { label: t.home.sectionExercises, to: "/exercises" },
-            { label: t.home.sectionDiet, to: "/diet" },
+            { label: t.home.sectionDiet, to: "/guides/diet" },
           ].map((card) => (
             <Link
               key={card.label}
@@ -77,7 +77,7 @@ export default function LocalizedHome() {
             >
               <h2 className="text-lg font-semibold mb-2">{card.label}</h2>
               <span className="text-sm text-primary inline-flex items-center gap-1">
-                {t.common.learnMore} <ArrowRight className="w-3.5 h-3.5" />
+                {t.common.learnMore} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
               </span>
             </Link>
           ))}

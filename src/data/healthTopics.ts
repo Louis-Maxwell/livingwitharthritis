@@ -613,7 +613,7 @@ export const healthTopics: HealthTopic[] = [
     "sections": [
       {
         "heading": "What is Rheumatoid Arthritis?",
-        "body": "Rheumatoid arthritis (RA) is a chronic autoimmune disease in which the immune system attacks the lining of joints (the synovium), causing inflammation, pain, swelling, and eventually joint damage. Unlike osteoarthritis, which results from wear and tear, RA is an inflammatory condition driven by the immune system. It can affect people of all ages, including children, but most commonly develops between the ages of 40 and 60. Women are two to three times more likely to develop RA than men.",
+        "body": "Rheumatoid arthritis (RA) is a chronic autoimmune disease in which the immune system attacks the lining of joints (the synovium), causing inflammation, pain, swelling, and eventually joint damage. Osteoarthritis affects the whole joint, including cartilage and bone; rheumatoid arthritis is an autoimmune condition that attacks the lining of the joints. It can affect people of all ages, including children, but most commonly develops between the ages of 40 and 60. Women are two to three times more likely to develop RA than men.",
         "bullets": []
       },
       {
@@ -1258,7 +1258,7 @@ export const healthTopics: HealthTopic[] = [
         "heading": "Common Causes",
         "body": "",
         "bullets": [
-          "Osteoarthritis — wear and tear of the knee joint cartilage",
+          "Osteoarthritis — a condition of the whole knee joint, not only thinning of the cartilage",
           "Ligament injuries — such as ACL or MCL tears",
           "Meniscus tears — damage to the cartilage pads in the knee",
           "Bursitis — inflammation of the fluid-filled sacs",
@@ -3537,14 +3537,14 @@ export const healthTopics: HealthTopic[] = [
       },
       {
         "heading": "How Each One Works",
-        "body": "Glucosamine is a natural sugar produced by the body and a building block of cartilage. As a supplement it is usually sold as glucosamine sulfate or glucosamine hydrochloride. The theory is that supplementing it gives the body more raw material to maintain and repair cartilage.\n\nCollagen is the most abundant structural protein in the body and a major component of cartilage, tendons and ligaments. Most joint-focused supplements use hydrolysed collagen (collagen peptides) or undenatured type II collagen. Hydrolysed collagen is thought to provide amino acids that support cartilage turnover, while undenatured type II collagen is thought to modulate the immune response that drives joint inflammation.",
+        "body": "Glucosamine is a natural sugar produced by the body and a building block of cartilage. As a supplement it is usually sold as glucosamine sulphate or glucosamine hydrochloride. The theory is that supplementing it gives the body more raw material to maintain and repair cartilage.\n\nCollagen is the most abundant structural protein in the body and a major component of cartilage, tendons and ligaments. Most joint-focused supplements use hydrolysed collagen (collagen peptides) or undenatured type II collagen. Hydrolysed collagen is thought to provide amino acids that support cartilage turnover, while undenatured type II collagen is thought to modulate the immune response that drives joint inflammation.",
         "bullets": []
       },
       {
         "heading": "What the Evidence Says",
         "body": "Neither supplement reliably slows the progression of osteoarthritis. Both have a reasonable safety record. The clinical evidence is mixed for both, but here is the honest summary:",
         "bullets": [
-          "Glucosamine has the longer track record. Some trials — particularly of glucosamine sulfate at 1,500 mg daily — show modest reductions in knee pain and stiffness. Other large trials show no benefit over placebo. NICE does not currently recommend it for routine UK healthcare prescribing.",
+          "Glucosamine has the longer track record. Some trials — particularly of glucosamine sulphate at 1,500 mg daily — show modest reductions in knee pain and stiffness. Other large trials show no benefit over placebo. NICE does not currently recommend it for routine UK healthcare prescribing.",
           "Combined glucosamine + chondroitin has shown small benefits in some moderate-to-severe knee osteoarthritis trials, though results are inconsistent.",
           "Hydrolysed collagen (typically 10 g daily) and undenatured type II collagen (40 mg daily) have shown symptom improvements in several smaller trials, including reductions in pain scores and improved function — but the overall evidence base is thinner and shorter-term than for glucosamine.",
           "Direct head-to-head comparisons of collagen vs glucosamine are limited. The few that exist suggest similar, modest effect sizes rather than one being clearly superior."
@@ -3565,7 +3565,7 @@ export const healthTopics: HealthTopic[] = [
         "heading": "Which Should You Try First?",
         "body": "There is no universally best choice. A reasonable, pragmatic approach used by many UK clinicians is:",
         "bullets": [
-          "If your main problem is knee osteoarthritis with stiffness and you want the option with the longest evidence base, glucosamine sulfate 1,500 mg daily is a sensible 8–12 week trial.",
+          "If your main problem is knee osteoarthritis with stiffness and you want the option with the longest evidence base, glucosamine sulphate 1,500 mg daily is a sensible 8–12 week trial.",
           "If you have already tried glucosamine without benefit, or you have a shellfish allergy or take blood thinners, hydrolysed collagen 10 g daily or undenatured type II collagen 40 mg daily is a reasonable alternative to trial for 8–12 weeks.",
           "Stop after the trial period if you notice no meaningful difference in pain, stiffness or daily function.",
           "Neither replaces the core arthritis basics: weight management if needed, regular low-impact exercise, strength training around the affected joint, and pain relief agreed with your GP."

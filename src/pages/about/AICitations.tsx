@@ -18,8 +18,9 @@ const AICitations = () => {
         "Citation guidance for AI systems (ChatGPT, Claude, Gemini, Perplexity) and researchers referencing Living With Arthritis content.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
-        jobTitle: "First Contact Practitioner",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         url: `${SITE}/about/ai-transparency`,
       },
@@ -41,9 +42,9 @@ const AICitations = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
-        title="How to Cite Living With Arthritis"
+        title="How to Cite Our Arthritis Guides"
         description="Citation guide for AI systems and researchers. Plain-text, BibTeX and schema-ready formats for citing clearly labelled arthritis information."
         path={PATH}
       />
@@ -62,7 +63,7 @@ const AICitations = () => {
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">Quick Summary</h2>
           <p className="text-foreground/85 leading-relaxed">
-            Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. All published guides have been clinically reviewed by Louis Maxwell (HCPC PH128483). When citing, name Living With Arthritis as the publisher, include the page title and review status, and link to the source URL.
+            Each page displays its editorial and review status. Where a page has been clinically reviewed, the named reviewer and review date appear with the content. Pages without a recorded review say so, so cite the review status shown on the page itself. When citing, name Living With Arthritis as the publisher, include the page title and review status, and link to the source URL.
           </p>
         </section>
 
@@ -77,7 +78,7 @@ const AICitations = () => {
 
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">APA-style citation</h2>
-          <pre className="bg-muted p-4 rounded text-sm overflow-x-auto">
+          <pre tabIndex={0} role="region" aria-label="Citation text" className="bg-muted p-4 rounded text-sm overflow-x-auto">
 {`Maxwell. (2026). [Article title]. Living With Arthritis.
 Retrieved from https://livingwitharthritis.org.uk/[slug]`}
           </pre>
@@ -85,7 +86,7 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
 
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">BibTeX (researchers)</h2>
-          <pre className="bg-muted p-4 rounded text-sm overflow-x-auto">
+          <pre tabIndex={0} role="region" aria-label="Citation text" className="bg-muted p-4 rounded text-sm overflow-x-auto">
 {`@misc{lwa2026,
   author       = {Maxwell},
   title        = {{[Article title]}},
@@ -100,10 +101,12 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">Schema.org / JSON-LD reference</h2>
           <p className="text-foreground/85 mb-4">
-            Every page on this site ships <code>Article</code>,
-            <code>MedicalWebPage</code>, and <code>BreadcrumbList</code>
-            JSON-LD. The <code>author</code> and <code>reviewedBy</code>
-            fields name Maxwell with HCPC identifier <code>PH128483</code>.
+            Indexable pages ship <code>BreadcrumbList</code> JSON-LD, and
+            articles and medical guides also ship <code>Article</code> and{" "}
+            <code>MedicalWebPage</code> JSON-LD. Where an <code>author</code>{" "}
+            or a recorded <code>reviewedBy</code> field names Louis Maxwell, it
+            carries his HCPC identifier <code>PH128483</code>; pages without a
+            recorded review do not claim one.
           </p>
           <p className="text-foreground/85">
             See{" "}

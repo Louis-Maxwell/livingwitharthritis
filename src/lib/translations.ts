@@ -40,10 +40,14 @@ export const HREFLANG_CODES: Record<Lang, string> = {
  * (blog posts, other conditions, comparisons, city pages, glossary,
  * etc.) does NOT and must not get a hreflang cluster.
  */
-export const TRANSLATED_BASE_PATHS: string[] = [
-  "/",
-  "/conditions/osteoarthritis",
-];
+// Retired 14 Dec 2026 (Louis approved removal of the translated stubs):
+// the eight machine-translated routes (/es, /fr, /de, /pt and their
+// osteoarthritis pages) are no longer registered in App.tsx and 301 to
+// their English equivalents. The dictionary below stays dormant so a
+// future funded translation project with named native clinician
+// reviewers does not start from zero. Only add a path back here once
+// its translated routes genuinely exist again for every locale.
+export const TRANSLATED_BASE_PATHS: string[] = [];
 
 type Dict = {
   nav: {
@@ -99,7 +103,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Living With Arthritis",
       heroTitle: "Evidence-based arthritis support — for everyone",
       heroSubtitle:
-        "Free guides, exercises and clinical content reviewed by a HCPC-registered chartered physiotherapist.",
+        "Free guides and exercises. Where a guide has been clinically reviewed by Louis Maxwell (HCPC PH128483), the reviewer and review date are recorded on that page.",
       ctaPrimary: "Explore conditions",
       ctaSecondary: "Find exercises",
       sectionConditions: "Conditions we cover",
@@ -109,7 +113,7 @@ export const translations: Record<Lang, Dict> = {
     osteoarthritis: {
       title: "Osteoarthritis",
       intro:
-        "Osteoarthritis is the most common form of arthritis — a wear-and-tear condition where joint cartilage breaks down over time, causing pain, stiffness and reduced movement.",
+        "Osteoarthritis is the most common form of arthritis — a condition of the whole joint, not only thinning of the cartilage, causing pain, stiffness and reduced movement.",
       symptomsHeading: "Common symptoms",
       symptoms: [
         "Joint pain that worsens with activity",
@@ -144,7 +148,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Vivir con Artritis",
       heroTitle: "Apoyo basado en evidencia para la artritis — para todos",
       heroSubtitle:
-        "Guías, ejercicios y contenido clínico gratuito revisado por un fisioterapeuta colegiado HCPC.",
+        "Guías y ejercicios gratuitos. Cuando una guía ha sido revisada clínicamente por Louis Maxwell (HCPC PH128483), el revisor y la fecha de revisión constan en esa página.",
       ctaPrimary: "Explorar condiciones",
       ctaSecondary: "Buscar ejercicios",
       sectionConditions: "Condiciones que cubrimos",
@@ -189,7 +193,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Vivre avec l'arthrite",
       heroTitle: "Un soutien fondé sur des preuves pour l'arthrite — pour tous",
       heroSubtitle:
-        "Guides, exercices et contenu clinique gratuits, validés par un kinésithérapeute agréé HCPC.",
+        "Guides et exercices gratuits. Lorsqu'un guide a été relu cliniquement par Louis Maxwell (HCPC PH128483), le relecteur et la date de relecture sont indiqués sur cette page.",
       ctaPrimary: "Explorer les pathologies",
       ctaSecondary: "Trouver des exercices",
       sectionConditions: "Les pathologies couvertes",
@@ -234,7 +238,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Leben mit Arthritis",
       heroTitle: "Evidenzbasierte Unterstützung bei Arthritis — für alle",
       heroSubtitle:
-        "Kostenlose Anleitungen, Übungen und klinische Inhalte, geprüft von einem HCPC-registrierten Physiotherapeuten.",
+        "Kostenlose Anleitungen und Übungen. Wurde ein Ratgeber klinisch von Louis Maxwell (HCPC PH128483) geprüft, sind Prüfer und Prüfdatum auf dieser Seite vermerkt.",
       ctaPrimary: "Erkrankungen entdecken",
       ctaSecondary: "Übungen finden",
       sectionConditions: "Behandelte Erkrankungen",
@@ -279,7 +283,7 @@ export const translations: Record<Lang, Dict> = {
       heroEyebrow: "Viver com Artrite",
       heroTitle: "Apoio baseado em evidências para a artrite — para todos",
       heroSubtitle:
-        "Guias, exercícios e conteúdo clínico gratuitos, revistos por um fisioterapeuta registado pela HCPC.",
+        "Guias e exercícios gratuitos. Quando um guia foi revisto clinicamente por Louis Maxwell (HCPC PH128483), o revisor e a data de revisão estão registados nessa página.",
       ctaPrimary: "Explorar condições",
       ctaSecondary: "Encontrar exercícios",
       sectionConditions: "Condições que cobrimos",

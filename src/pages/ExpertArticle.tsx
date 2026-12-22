@@ -27,7 +27,7 @@ export default function ExpertArticle() {
         identifier: article.authorCredential,
       },
       datePublished: article.publishDate,
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
     };
     return injectJsonLd(`expert-${article.slug}`, payload);
   }, [article]);
@@ -35,6 +35,7 @@ export default function ExpertArticle() {
   if (!article) return <Navigate to="/" replace />;
 
   return (
+    <main id="main-content" tabIndex={-1}>
     <article className="max-w-3xl mx-auto py-12 px-4">
       <SeoHead
         title={article.title}
@@ -67,5 +68,6 @@ export default function ExpertArticle() {
         </p>
       </aside>
     </article>
+    </main>
   );
 }

@@ -1,4 +1,5 @@
 ﻿import { Helmet } from "react-helmet-async";
+import { enforceTitle } from "@/lib/seoMeta";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/ui/PageHero";
@@ -11,7 +12,7 @@ import { motion } from "framer-motion";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const CONTRIBUTOR_BYLINE = "Living With Arthritis editorial team";
-const REVIEW_STATUS_LABEL = "Clinically reviewed";
+const REVIEW_STATUS_LABEL = "Review status shown on each article";
 
 const articles = [
   {
@@ -204,14 +205,14 @@ export default function ExpertArticles() {
   return (
     <>
       <Helmet>
-        <title>In-depth Arthritis Articles (UK guide) | Living With Arthritis</title>
+        <title>{enforceTitle("In-depth arthritis articles", { includeSiteName: true, route: "/expert-articles" })}</title>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           "name": "In-depth Arthritis Articles",
           "url": "https://livingwitharthritis.org.uk/expert-articles",
           "inLanguage": "en-GB",
-          "description": "In-depth, evidence-informed arthritis articles from the Living With Arthritis editorial team, drawing on NICE guidance, NHS information and peer-reviewed research. Clinically reviewed.",
+          "description": "In-depth, evidence-informed arthritis articles from the Living With Arthritis editorial team, drawing on NICE guidance, NHS information and peer-reviewed research. Each article shows its own review status; only articles naming a reviewer and review date have a recorded clinical review.",
           "isPartOf": { "@type": "WebSite", "name": "Living With Arthritis", "url": "https://livingwitharthritis.org.uk" },
           "hasPart": articles ? undefined : undefined
         })}</script>
@@ -225,7 +226,7 @@ export default function ExpertArticles() {
               "@type": "Article",
               "headline": a.title,
               "author": { "@type": "Organization", "name": a.author },
-              "datePublished": a.date,
+              "datePublished": { "March 2026": "2026-03", "February 2026": "2026-02", "January 2026": "2026-01", "December 2025": "2025-12" }[a.date] ?? a.date,
               "description": a.summary,
               "publisher": { "@type": "Organization", "name": "Living With Arthritis" }
             }
@@ -247,7 +248,7 @@ export default function ExpertArticles() {
       <meta name="twitter:description" content="In-depth arthritis articles on biologics, exercise, diet and emotional health from a UK charity, drawing on NICE and NHS guidance. Educational, not diagnostic." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <main id="main-content">
           <PageHero
@@ -260,7 +261,7 @@ export default function ExpertArticles() {
             <div className="container mx-auto px-4 max-w-3xl text-center space-y-3">
               <h2 id="who-writes" className="text-lg font-semibold text-foreground">Who writes these articles</h2>
               <p className="text-sm text-muted-foreground">
-                These articles are prepared by the Living With Arthritis editorial team. Living With Arthritis is a UK charity (registered charity 1218461) founded by Louis Maxwell, an HCPC-registered physiotherapist (PH128483). These articles have been clinically reviewed. They are general information, not a diagnosis or personal medical advice.
+                These articles are prepared by the Living With Arthritis editorial team. Living With Arthritis is a UK charity (registered charity 1218461) founded by David Williams, with clinical review by Louis Maxwell, an HCPC-registered physiotherapist (PH128483). Each article shows its own review status; only articles that name a reviewer and a review date have a recorded clinical review. They are general information, not a diagnosis or personal medical advice.
               </p>
               <p className="text-sm">
                 <Link to="/about/editorial-claims-policy" className="text-primary underline underline-offset-4">Read our editorial and claims policy</Link>
@@ -285,12 +286,12 @@ export default function ExpertArticles() {
                         <Badge variant="secondary" className="gap-1">
                           <article.icon className="w-3 h-3" />{article.category}
                         </Badge>
-                        <Badge variant="outline"><Clock className="w-3 h-3 mr-1" />{article.readTime}</Badge>
+                        <Badge variant="outline"><Clock aria-hidden="true" className="w-3 h-3 mr-1" />{article.readTime}</Badge>
                         <span className="text-xs text-muted-foreground ml-auto">{article.date}</span>
                       </div>
                       <CardTitle className="text-xl leading-tight">{article.title}</CardTitle>
                       <div className="flex items-center gap-2 mt-2">
-                        <Shield className="w-4 h-4 text-primary" />
+                        <Shield aria-hidden="true" className="w-4 h-4 text-primary" />
                         <span className="text-sm text-muted-foreground">{article.author} — <span className="text-primary">{REVIEW_STATUS_LABEL}</span></span>
                       </div>
                     </CardHeader>
@@ -338,7 +339,7 @@ export default function ExpertArticles() {
             <div className="container mx-auto px-4 text-center max-w-2xl space-y-4">
               <h2 className="text-2xl font-bold text-foreground">Looking for more guides?</h2>
               <p className="text-muted-foreground">Our blog has plain-English guides on pain, exercise, diet, work and benefits in the UK.</p>
-              <Button asChild><Link to="/blog">Browse All Articles <ArrowRight className="w-4 h-4 ml-1" /></Link></Button>
+              <Button asChild><Link to="/blog">Browse All Articles <ArrowRight aria-hidden="true" className="w-4 h-4 ml-1" /></Link></Button>
             </div>
           </section>
         </main>

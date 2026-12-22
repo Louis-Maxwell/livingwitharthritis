@@ -155,7 +155,7 @@ const Pedometer = () => {
       <div className="container mx-auto px-6 md:px-10 max-w-4xl">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-            <Footprints className="w-5 h-5 text-primary" />
+            <Footprints aria-hidden="true" className="w-5 h-5 text-primary" />
           </div>
           <div>
             <h2 className="text-2xl font-bold text-foreground">Step Counter</h2>
@@ -182,24 +182,24 @@ const Pedometer = () => {
                   animate={{ scale: 1 }}
                   className="flex items-center gap-2 text-primary"
                 >
-                  <Trophy className="w-5 h-5" />
+                  <Trophy aria-hidden="true" className="w-5 h-5" />
                   <span className="text-sm font-bold">Goal reached! </span>
                 </motion.div>
               )}
 
               <div className="grid grid-cols-3 gap-4 w-full">
                 <div className="text-center p-3 rounded-xl bg-background/60 border border-border/30">
-                  <Flame className="w-4 h-4 text-primary mx-auto mb-1" />
+                  <Flame aria-hidden="true" className="w-4 h-4 text-primary mx-auto mb-1" />
                   <p className="stat-number text-lg">{calories}</p>
                   <p className="text-[10px] text-muted-foreground">kcal</p>
                 </div>
                 <div className="text-center p-3 rounded-xl bg-background/60 border border-border/30">
-                  <TrendingUp className="w-4 h-4 text-primary mx-auto mb-1" />
+                  <TrendingUp aria-hidden="true" className="w-4 h-4 text-primary mx-auto mb-1" />
                   <p className="stat-number text-lg">{distance}</p>
                   <p className="text-[10px] text-muted-foreground">km</p>
                 </div>
                 <div className="text-center p-3 rounded-xl bg-background/60 border border-border/30">
-                  <Target className="w-4 h-4 text-primary mx-auto mb-1" />
+                  <Target aria-hidden="true" className="w-4 h-4 text-primary mx-auto mb-1" />
                   <p className="stat-number text-lg">{goalPercent}%</p>
                   <p className="text-[10px] text-muted-foreground">of goal</p>
                 </div>
@@ -218,9 +218,9 @@ const Pedometer = () => {
                     className={`flex-1 min-h-[44px] ${isTracking ? "bg-primary hover:bg-primary" : "bg-primary hover:bg-primary"} text-primary-foreground`}
                   >
                     {isTracking ? (
-                      <><Pause className="w-4 h-4 mr-2" /> Pause</>
+                      <><Pause aria-hidden="true" className="w-4 h-4 mr-2" /> Pause</>
                     ) : (
-                      <><Play className="w-4 h-4 mr-2" /> Start Walking</>
+                      <><Play aria-hidden="true" className="w-4 h-4 mr-2" /> Start Walking</>
                     )}
                   </Button>
                   <Button
@@ -229,13 +229,13 @@ const Pedometer = () => {
                     className="min-h-[44px]"
                     aria-label="Reset today's steps"
                   >
-                    <RotateCcw className="w-4 h-4" />
+                    <RotateCcw aria-hidden="true" className="w-4 h-4" />
                   </Button>
                 </div>
               )}
 
               {isTracking && (
-                <Badge variant="outline" className="bg-primary/10 text-primary border-primary/20 animate-pulse">
+                <Badge variant="outline" className="bg-primary/10 text-primary border-primary/20">
                   ● Tracking active — keep your phone in your pocket
                 </Badge>
               )}

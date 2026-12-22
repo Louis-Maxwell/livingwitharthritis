@@ -11,7 +11,7 @@ function nodes(html, tag) {
   visit(parse(html)); return found;
 }
 const article = { slug: 'fixture', title: 'Full patient-facing title', content: '<h2>How can I start?</h2><p>Choose an activity you can manage and discuss your plan with your care team.</p>',
-  author: 'Louis Maxwell', author_credentials: 'First Contact Practitioner, HCPC PH128483',
+  author: 'Louis Maxwell', author_credentials: 'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483',
   reviewed_by: 'Louis Maxwell', reviewer_credentials: 'HCPC PH128483',
   date: '2026-10-01', updated_at: '2026-10-11',
   citations: [{ label: 'NHS arthritis', url: 'https://www.nhs.uk/conditions/arthritis/' }] };
@@ -45,13 +45,60 @@ test('first-response Article schema names the real reviewer and links real autho
   const entry = graphs.find((g) => g['@type'] === 'Article');
   assert.equal(entry.headline, article.title);
   assert.equal(entry.author.url, 'https://livingwitharthritis.org.uk/authors/maxwell');
-  assert.equal(entry.reviewedBy.name, 'Louis Maxwell');
-  assert.equal(entry.reviewedBy.jobTitle, 'HCPC PH128483');
+  // reviewedBy is a WebPage property, so it lives on MedicalWebPage, not Article.
+  assert.ok(!('reviewedBy' in entry));
+  const page = graphs.find((g) => g['@type'] === 'MedicalWebPage');
+  assert.equal(page.reviewedBy.name, 'Louis Maxwell');
+  assert.equal(page.reviewedBy.jobTitle, 'Band 8 Advanced Physiotherapy Practitioner');
+  assert.equal(page.reviewedBy.identifier.value, 'PH128483');
   assert.equal(entry.citation[0].url, article.citations[0].url);
   assert.equal(graphs.find((g) => g['@type'] === 'BreadcrumbList').itemListElement.length, 3);
   const ordinary = buildJsonLd('/donate', 'https://livingwitharthritis.org.uk/donate', { title: 'Donate', description: 'Support the charity.' });
   assert.match(ordinary, /"@type":"WebPage"/);
   assert.doesNotMatch(ordinary, /"@type":"MedicalCondition"/);
+});
+
+test('health advice guides are MedicalWebPage and keep recorded review fields', () => {
+  const origin = 'https://livingwitharthritis.org.uk';
+  const graphsFor = (route) => nodes(
+    buildJsonLd(route, origin + route, headDataFor(route)),
+    'script',
+  ).map((n) => JSON.parse(n.childNodes[0].value));
+
+  const hipData = headDataFor('/guides/hip-exercises-for-osteoarthritis');
+  const hipGraphs = graphsFor('/guides/hip-exercises-for-osteoarthritis');
+  const hip = hipGraphs.find((g) => g['@type'] === 'MedicalWebPage');
+  assert.ok(hip, 'hip exercises guide is a MedicalWebPage');
+  assert.equal(hip.dateModified, hipData.updatedAt);
+  assert.equal(hip.reviewedBy, undefined);
+  assert.ok(hipGraphs.some((g) => g['@type'] === 'BreadcrumbList'));
+
+  const knee = graphsFor('/guides/knee-exercises-for-osteoarthritis').find((g) => g['@type'] === 'MedicalWebPage');
+  // The knee guide was revised after its recorded review, so headDataFor
+  // deliberately strips reviewedBy/lastReviewed (see inject-canonicals);
+  // schema must not re-assert that review for the current edition.
+  assert.equal(knee.reviewedBy, undefined);
+  assert.equal(knee.lastReviewed, undefined);
+  assert.ok(knee.about, 'knee guide MedicalWebPage names its topic');
+
+  const flare = graphsFor('/guides/fall-prevention-older-adults').find((g) => g['@type'] === 'MedicalWebPage');
+  assert.ok(flare);
+  const drug = graphsFor('/treatments/drug-guide').find((g) => g['@type'] === 'MedicalWebPage');
+  assert.equal(drug.about.name, headDataFor('/treatments/drug-guide').about);
+
+  const parking = buildJsonLd(
+    '/guides/blue-badge-vs-disability-parking',
+    origin + '/guides/blue-badge-vs-disability-parking',
+    { title: 'Blue Badge', description: 'Parking comparison.' },
+  );
+  assert.match(parking, /"@type":"WebPage"/);
+  assert.doesNotMatch(parking, /MedicalWebPage/);
+
+  const about = buildJsonLd('/about', origin + '/about', {
+    title: 'About', description: 'The charity.', pageType: 'AboutPage',
+  });
+  assert.match(about, /"@type":"AboutPage"/);
+  assert.doesNotMatch(about, /MedicalWebPage/);
 });
 
 test('FAQ markup reuses the existing visible question instead of duplicating it', () => {

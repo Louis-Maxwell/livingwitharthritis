@@ -168,8 +168,7 @@ const RelatedArticles = memo(
             <div className="sm:w-48 md:w-56 aspect-[16/9] sm:aspect-auto overflow-hidden bg-muted/20 shrink-0">
               <img
                 src={safeCoverSrc(coverImage(featured.category, featured.title, featured.slug).src)}
-                alt=""
-                aria-hidden="true"
+                alt={featured.title}
                 width={400}
                 height={250}
                 loading="lazy"
@@ -220,8 +219,7 @@ const RelatedArticles = memo(
                 <div className="aspect-[16/9] overflow-hidden bg-muted/20">
                   <img
                     src={safeCoverSrc(coverImage(post.category, post.title, post.slug).src)}
-                    alt=""
-                    aria-hidden="true"
+                    alt={post.title}
                     width={400}
                     height={250}
                     loading="lazy"

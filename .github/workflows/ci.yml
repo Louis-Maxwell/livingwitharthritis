@@ -35,33 +35,42 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: AI identity check
         run: node scripts/validate-ai-identity.mjs
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version-file: .nvmrc
           cache: 'npm'
 
-      - uses: oven-sh/setup-bun@v2
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          bun-version: latest
+          bun-version: 1.4.5
 
       - name: Install
         run: npm ci --prefer-offline --no-audit --no-fund
 
+      - name: Generate current content surfaces
+        run: npm run content:generate
+
       - name: Technical SEO regression checks
-        run: node --test scripts/tests/technical-seo.test.mjs scripts/tests/growth-seo.test.mjs scripts/tests/built-site-audit.test.mjs
+        run: node --test scripts/tests/technical-seo.test.mjs scripts/tests/growth-seo.test.mjs scripts/tests/built-site-audit.test.mjs scripts/tests/built-status.test.mjs
 
       # The root tsconfig.json has "files": [] (project references only), so a
       # bare `tsc --noEmit` checked nothing. Check both real projects; this also
       # fails on missing or misspelled imports.
       - name: Typecheck
         run: npm run typecheck
+
+      # Keep authoring-time metadata limits enforced in CI as well as at
+      # render-time. This catches static title/description regressions before
+      # they reach the prerendered build and social previews.
+      - name: SEO metadata length check
+        run: npm run seo:meta-lengths
 
       # Alerts on Tailwind utilities that are ambiguous (e.g. duration-[1200ms])
       # or that bypass the design tokens, before they reach a build.
@@ -70,7 +79,7 @@ jobs:
 
       - name: Upload CSS utility report
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: css-utility-report
           path: .preflight-reports/css-utilities-*.json
@@ -81,6 +90,11 @@ jobs:
       # so it is what the meta/indexing checks below must audit.
       - name: Build (prerendered)
         run: npm run build:prerender
+
+      # serve -s answers every path with HTTP 200. This check uses the
+      # Vercel rule order instead: redirects, then files, then 404.html.
+      - name: Unknown route is HTTP 404 and /shop is a 301
+        run: npm run seo:built-status
 
       # Fails if any built page still ships the generic homepage
       # title/description, or a noindex robots tag.
@@ -102,9 +116,13 @@ jobs:
       - name: Sitemap route word-count gate
         run: npm run seo:route-words
 
+      # Soft-404 guard: h1, body, self canonical, unique meta, no not-found text.
+      - name: Sitemap HTML soft-404 gate
+        run: npm run seo:sitemap-html
+
       - name: Upload prerender meta report
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: prerender-meta-report
           path: .preflight-reports/prerender-meta-*.json

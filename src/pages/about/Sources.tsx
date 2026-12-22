@@ -14,8 +14,9 @@ const sections: { title: string; id: string; items: SrcLink[] }[] = [
     title: "UK Clinical Guidelines",
     id: "uk-guidelines",
     items: [
-      { id: "nice-oa", label: "NICE — Osteoarthritis: care and management (NG226)", url: "https://www.nice.org.uk/guidance/ng226" },
+      { id: "nice-oa", label: "NICE — Osteoarthritis in over 16s: diagnosis and management (NG226)", url: "https://www.nice.org.uk/guidance/ng226" },
       { label: "NICE — Rheumatoid arthritis in adults: management (NG100)", url: "https://www.nice.org.uk/guidance/ng100" },
+      { label: "NICE — Multimorbidity: clinical assessment and management (NG56)", url: "https://www.nice.org.uk/guidance/ng56" },
       { label: "Royal College of Physicians — Rheumatology clinical guidance", url: "https://www.rcp.ac.uk/" },
       { label: "Arthritis UK (formerly Versus Arthritis) — patient resources", url: "https://www.arthritis-uk.org/" },
       { label: "Arthritis Society Canada — exercise & lifestyle", url: "https://arthritis.ca/" },
@@ -61,15 +62,16 @@ const Sources = () => {
         "Clinical guidelines, peer-reviewed research and authoritative bodies used to inform content across Living With Arthritis.",
       author: {
         "@type": "Person",
-        name: "Maxwell",
-        jobTitle: "First Contact Practitioner",
+        "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+        name: "Louis Maxwell",
+        jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
         affiliation: { "@type": "Organization", name: "Chartered Society of Physiotherapy" },
       },
       publisher: { "@id": `${SITE}/#organization` },
       mainEntityOfPage: `${SITE}${PATH}`,
       inLanguage: "en-GB",
-      dateModified: "2026-06-25",
+      dateModified: "2026-12-02",
     });
     const c2 = injectJsonLd(
       "sources-breadcrumb",
@@ -82,7 +84,7 @@ const Sources = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Clinical Sources & Evidence"
         description="Clinical sources & evidence: NICE guidelines, Cochrane reviews, peer-reviewed research. Full bibliography of trusted sources."
@@ -110,7 +112,13 @@ const Sources = () => {
                   <a
                     href={item.url}
                     target="_blank"
-                    rel="noopener noreferrer nofollow"
+                    // Editorial source links (NHS, NICE, GOV.UK, journals)
+                    // are trusted citations, not paid or untrusted links:
+                    // they must not carry nofollow. (Dec 2026: the
+                    // nofollow here was the one genuine instance of the
+                    // "template nofollows all external links" finding;
+                    // share buttons and social links keep theirs.)
+                    rel="noopener noreferrer"
                     className="text-primary underline underline-offset-2 hover:opacity-80"
                   >
                     {item.label}

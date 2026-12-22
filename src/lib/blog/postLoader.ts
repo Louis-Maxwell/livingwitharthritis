@@ -2,6 +2,8 @@
  * Lazy loader for one full guide, kept apart from the listing catalog so the
  * article page does not download metadata for every guide just to show one.
  */
+import { correctApprovedUrgentJointSymptomsArticle } from '../urgentJointSymptoms.mjs';
+import { neutralBlogIdentity } from '../neutralIdentity.mjs';
 import type { BlogPost } from "./schema";
 
 const POST_LOADERS = import.meta.glob<BlogPost>("/src/content/blog/posts/*.json", {
@@ -18,5 +20,5 @@ export async function loadBlogPost(slug: string | undefined | null): Promise<Blo
   const loader = POST_LOADERS[key];
   if (typeof loader !== "function") return null;
   const post = await loader();
-  return post && post.is_published ? post : null;
+  return post && post.is_published ? correctApprovedUrgentJointSymptomsArticle(neutralBlogIdentity(post)) : null;
 }

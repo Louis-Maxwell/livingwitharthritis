@@ -136,7 +136,7 @@ export default function LivedExperiences() {
         })}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb segments={[{ label: "Community", href: "/community" }, { label: "Share your story" }]} />
         <main id="main-content">
@@ -274,11 +274,11 @@ export default function LivedExperiences() {
                 {situations.map((s) => (
                   <Card key={s.title} className="border border-border/40">
                     <CardContent className="p-6 space-y-3">
-                      <Badge className="bg-primary/10 text-primary hover:bg-primary/20">{s.condition}</Badge>
+                      <Badge className="bg-primary/10 text-primary hover:text-foreground">{s.condition}</Badge>
                       <h3 className="text-xl font-bold text-foreground">{s.title}</h3>
                       <p className="text-foreground/85 leading-relaxed">{s.text}</p>
                       <Button asChild variant="outline">
-                        <Link to={s.href}>Open the guide <ArrowRight className="w-4 h-4 ml-1" /></Link>
+                        <Link to={s.href}>Open the guide <ArrowRight aria-hidden="true" className="w-4 h-4 ml-1" /></Link>
                       </Button>
                     </CardContent>
                   </Card>

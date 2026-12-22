@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 import {
   Twitter,
   Facebook,
@@ -9,30 +9,47 @@ import {
   Check,
   Copy,
   Linkedin,
+  Pin,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 import { buildGroupShareText } from "@/lib/groupShareText";
 import { buildCanonicalBlogUrl } from "@/lib/blogShareUrl";
+import { buildShareLinks, canonicalPath, SITE_ORIGIN } from '@/lib/technicalSeo.mjs';
+
+function BlueskyIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <path fill="currentColor" d="M12 13.2c-1.1-2.1-4.1-6-6.8-8C3.9 4.2 3 4.8 3 6.2c0 .5.3 4.4.5 5 .7 2 3.3 2.7 5.6 2.5-3.3.5-6.1 1.9-6.1 4.3 0 2.9 2.6 4 4.8 4 3 0 4.7-1.9 5.2-3.4.5 1.5 2.2 3.4 5.2 3.4 2.2 0 4.8-1.1 4.8-4 0-2.4-2.8-3.8-6.1-4.3 2.3.2 4.9-.5 5.6-2.5.2-.6.5-4.5.5-5 0-1.4-.9-2-2.2-1  -2.7 2-5.7 5.9-6.8 8z" />
+    </svg>
+  );
+}
 
 interface SocialShareButtonsProps {
   title: string;
-  slug: string;
+  slug?: string;
+  path?: string;
+  image?: string;
   excerpt?: string;
-  instance?: "header" | "footer";
+  instance?: "header" | "header-mobile" | "footer";
   variant?: "full" | "compact";
 }
 
 const SocialShareButtons = ({
   title,
   slug,
+  path,
+  image,
   excerpt,
   instance = "footer",
   variant = "full",
 }: SocialShareButtonsProps) => {
-  const url = buildCanonicalBlogUrl(slug);
-  const shareText = buildGroupShareText(title, url, excerpt);
-  const encodedUrl = encodeURIComponent(url);
+  const pathId = useId();
+  const shareUrlId = path ? `share-url-${instance}-${pathId}` : `share-url-${instance}-${slug}`;
+  const pagePath = path || `/blog/${slug || ''}`;
+  const canonicalUrl = path ? `${SITE_ORIGIN}${canonicalPath(path)}` : buildCanonicalBlogUrl(slug || '');
+  const shareText = buildGroupShareText(title, canonicalUrl, excerpt);
+  const encodedUrl = encodeURIComponent(canonicalUrl);
   const encodedTitle = encodeURIComponent(title);
   const encodedShare = encodeURIComponent(shareText);
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -43,7 +60,7 @@ const SocialShareButtons = ({
     {
       label: "WhatsApp",
       icon: MessageCircle,
-      href: `https://wa.me/?text=${encodedShare}`,
+      href: `https://api.whatsapp.com/send?text=${encodedShare}`,
     },
     {
       label: "Facebook",
@@ -56,9 +73,19 @@ const SocialShareButtons = ({
       href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
     },
     {
-      label: "Twitter",
+      label: "X",
       icon: Twitter,
       href: `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`,
+    },
+    {
+      label: "Bluesky",
+      icon: BlueskyIcon,
+      href: `https://bsky.app/intent/compose?text=${encodeURIComponent(`${title} ${canonicalUrl}`)}`,
+    },
+    {
+      label: 'Pinterest',
+      icon: Pin,
+      href: buildShareLinks(pagePath, title, image).find((link) => link.label === 'Pinterest')?.href || '',
     },
     {
       label: "Email",
@@ -92,7 +119,7 @@ const SocialShareButtons = ({
   const handleShare = async () => {
     if (!navigator.share) return;
     try {
-      await navigator.share({ title, text: shareText, url });
+      await navigator.share({ title, text: shareText, url: canonicalUrl });
     } catch {
       // cancelled
     }
@@ -126,27 +153,27 @@ const SocialShareButtons = ({
 
       <div className="flex flex-col gap-2.5">
         <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-2.5">
-          <label htmlFor={`share-url-${instance}-${slug}`} className="sr-only">
+          <label htmlFor={shareUrlId} className="sr-only">
             Copy link
           </label>
           <input
             ref={inputRef}
-            id={`share-url-${instance}-${slug}`}
+            id={shareUrlId}
             type="text"
             readOnly
             aria-label="Article URL"
-            value={url}
+            value={canonicalUrl}
             onFocus={(e) => e.currentTarget.select()}
             className={`min-w-0 w-full flex-1 rounded-full border border-border/50 bg-background px-4 text-sm text-foreground/80 overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
               compact ? "min-h-11 py-2" : "min-h-11 py-2.5"
             }`}
           />
-          <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center gap-2 w-full sm:w-auto shrink-0">
+          <div className="grid grid-cols-1 sm:flex sm:flex-wrap sm:items-center gap-2 w-full sm:w-auto shrink-0">
             <Button
               type="button"
               variant="default"
               size="sm"
-              onClick={() => writeClipboard(url, "link")}
+              onClick={() => writeClipboard(canonicalUrl, "link")}
               data-share="copy_link"
               aria-label={linkCopied ? "Copied" : "Copy link"}
               className="min-h-11 gap-2 rounded-full bg-primary px-4 text-primary-foreground hover:bg-primary/90 col-span-1"
@@ -164,7 +191,7 @@ const SocialShareButtons = ({
               size="sm"
               onClick={() => writeClipboard(shareText, "group")}
               title="Copy title, summary and link for groups"
-              className="min-h-11 gap-2 rounded-full px-3 col-span-1"
+              className="min-h-11 gap-2 rounded-full px-3 col-span-1 text-xs sm:text-sm"
             >
               {groupCopied ? (
                 <>
@@ -207,7 +234,7 @@ const SocialShareButtons = ({
               asChild
               className="h-11 w-11 min-h-11 min-w-11 p-0 rounded-full border-border/40 text-muted-foreground hover:text-primary hover:border-primary/30 hover:bg-primary/5 transition-all"
             >
-              <a href={href} target="_blank" rel="noopener noreferrer" aria-label={`Share on ${label}`}>
+              <a href={href} target="_blank" rel="nofollow noopener noreferrer" title={`Share on ${label}`} aria-label={`Share on ${label}`}>
                 <Icon className="w-4 h-4" aria-hidden="true" />
               </a>
             </Button>

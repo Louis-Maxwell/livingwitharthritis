@@ -39,6 +39,8 @@ interface ArticleVoiceoverProps {
   className?: string;
   /** Optional narration (plain text or HTML). When omitted, the article DOM is read. */
   text?: string;
+  /** Defaults to "listen". A second player on the same page needs its own id. */
+  id?: string;
 }
 
 function formatTime(seconds: number): string {
@@ -168,7 +170,7 @@ function resolveNarration(textProp?: string): string {
  * Speaks immediately via the Web Speech API (no network request).
  * Uses a recorded `/audio/{slug}.mp3` instead for guides in the audio registry.
  */
-export default function ArticleVoiceover({ slug, className, text }: ArticleVoiceoverProps) {
+export default function ArticleVoiceover({ slug, className, text, id = "listen" }: ArticleVoiceoverProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const narrationRef = useRef('');
@@ -581,7 +583,7 @@ export default function ArticleVoiceover({ slug, className, text }: ArticleVoice
 
   return (
     <section
-      id="listen"
+      id={id}
       aria-label="Listen to this article"
       className={cn(
         'no-print min-w-0 max-w-full overflow-hidden rounded-2xl bg-card bg-gradient-to-br from-primary/[0.07] via-card to-card',
@@ -641,9 +643,9 @@ export default function ArticleVoiceover({ slug, className, text }: ArticleVoice
                 aria-valuemax={duration || 0}
                 aria-valuenow={Math.round(currentTime)}
                 aria-valuetext={`${formatTime(currentTime)} of ${formatTime(duration)}`}
-                className="h-2 w-full min-w-0 cursor-pointer appearance-none rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-primary [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-primary"
+                className="h-11 w-full min-w-0 cursor-pointer appearance-none rounded-full bg-clip-content py-[18px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-primary [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-primary"
                 style={{
-                  background: `linear-gradient(to right, hsl(var(--primary)) ${progressPct}%, hsl(var(--border)) ${progressPct}%)`,
+                  backgroundImage: `linear-gradient(to right, hsl(var(--primary)) ${progressPct}%, hsl(var(--border)) ${progressPct}%)`,
                 }}
               />
               <span className="w-10 shrink-0 text-right text-xs tabular-nums text-muted-foreground">
@@ -657,7 +659,7 @@ export default function ArticleVoiceover({ slug, className, text }: ArticleVoice
             <select
               value={speed}
               onChange={(e) => handleSpeedChange(Number(e.target.value))}
-              className="h-8 rounded-full border-0 bg-primary/10 px-2.5 text-xs font-semibold text-primary ring-1 ring-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="h-11 rounded-full border-0 bg-primary/10 px-3 text-xs font-semibold text-primary ring-1 ring-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               {SPEEDS.map((s) => (
                 <option key={s} value={s}>

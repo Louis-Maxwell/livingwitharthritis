@@ -7,42 +7,17 @@ import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_EXERCISE_OA_SAFETY } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import WhatsAppShare from "@/components/share/WhatsAppShare";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
-
-const FAQS = [
-  {
-    question: "Can exercise make osteoarthritis worse?",
-    answer:
-      "No — for the vast majority of people, appropriate exercise does not wear joints out and does not accelerate osteoarthritis. UK NICE guidance (NG226) places exercise ahead of medication as the first-line treatment. Cartilage actually responds to gentle, repeated load by becoming better nourished. Problems arise from doing too much too soon, sudden high-impact loading, or ignoring acute flares — not from movement itself.",
-  },
-  {
-    question: "Is the pain I feel during exercise damaging my joints?",
-    answer:
-      "Usually not. A mild ache up to about 4/10 during or after exercise that settles within 24 hours is normal and safe. Sharp, catching, or locking pain — or swelling and pain that stays high overnight — is a signal to reduce load, not to stop moving altogether.",
-  },
-  {
-    question: "What's the difference between productive soreness and a flare?",
-    answer:
-      "Productive soreness feels diffuse, eases as you warm up, and settles within a day. A flare feels hot, swollen, sharp or stiff for more than 24–48 hours, and often comes with reduced range of motion. During a flare, switch to gentle range-of-motion work, water-based exercise, or rest the joint for 24–48 hours, then rebuild gradually.",
-  },
-  {
-    question: "Should I rest if my knees or hips hurt?",
-    answer:
-      "Short rest (24–48 hours) is reasonable during an acute flare, but prolonged rest makes osteoarthritis worse. Inactivity weakens the muscles that protect your joints, stiffens cartilage, and increases pain sensitivity. Movement — even gentle — is almost always part of the answer.",
-  },
-  {
-    question: "What exercises are safest for osteoarthritis?",
-    answer:
-      "Walking, swimming, water aerobics, stationary cycling, tai chi, and progressive strength training are all strongly evidenced for knee and hip osteoarthritis. Aim for 150 minutes of moderate activity weekly, plus two strength sessions, in line with UK Chief Medical Officer guidance.",
-  },
-];
 
 const CONTENT = `
 <h2 id="the-short-answer">The short answer</h2>
@@ -113,13 +88,13 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Living With Arthritis" />
-        <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-can-exercise-make-osteoarthritis-worse.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-can-exercise-make-osteoarthritis-worse.png" />
       </Helmet>
       <PageSchema
         url="/guides/can-exercise-make-osteoarthritis-worse"
@@ -132,12 +107,11 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
           { name: "Guides", item: "/guides" },
           { name: "Can exercise make osteoarthritis worse?" },
         ]}
-        faqs={FAQS}
         lastReviewed="2026-09-15"
         idPrefix="oa-exercise-myth"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Can exercise make osteoarthritis worse?"
           subtitle="The short answer is no. NICE puts exercise ahead of medication for osteoarthritis. Here's how to move with confidence — and how to tell productive soreness from a flare."
@@ -145,6 +119,8 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
           <AeoEnhancement route="/guides/can-exercise-make-osteoarthritis-worse" />
+          <GpPrepSheet />
+          <WhatsAppShare path="/guides/can-exercise-make-osteoarthritis-worse" title="Can exercise make osteoarthritis worse?" />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Exercise does not wear osteoarthritis joints out. UK NICE guidance
             (NG226) places structured movement <em>ahead of</em> medication as
@@ -153,10 +129,7 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
             learn to read your joints.
           </p>
           <TableOfContents html={html} />
-          <article
-            className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary"
-            dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }}
-          />
+          <ArticleHtmlWithNextStep html={html} path="/guides/can-exercise-make-osteoarthritis-worse" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

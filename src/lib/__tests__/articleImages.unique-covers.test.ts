@@ -13,7 +13,7 @@ describe("coverImage uniqueness", () => {
     expect(slugs.length).toBeGreaterThan(400);
     for (const slug of slugs) {
       const cover = coverImage("general", slug, slug);
-      expect(cover.src).toMatch(/^\/openverse\/.+\.webp$/);
+      expect(cover.src).toMatch(/^\/openverse\/.+\.(webp|png)$/);
       expect(cover.src.length).toBeGreaterThan("/openverse/x.webp".length);
     }
   });
@@ -52,5 +52,16 @@ describe("coverImage uniqueness", () => {
     const slug = Object.keys(map)[0];
     const cover = coverImage("Exercise", "Totally Unrelated Title That Would Hash Differently", slug);
     expect(cover.src).toBe(`/openverse/${map[slug]}`);
+  });
+});
+
+describe("blog cover files are real pictures", () => {
+  it("never maps a published slug to a blank placeholder image", async () => {
+    const { statSync } = await import("node:fs");
+    const map = blogCoverMap as Record<string, string>;
+    const tiny = Object.entries(map)
+      .filter(([, file]) => existsSync(join(OPENVERSE_DIR, file)) && statSync(join(OPENVERSE_DIR, file)).size < 2048)
+      .map(([slug, file]) => `${slug} => ${file}`);
+    expect(tiny, `Placeholder covers:\n${tiny.slice(0, 20).join("\n")}`).toEqual([]);
   });
 });

@@ -1,13 +1,18 @@
+import InstallBanner from '@/components/pwa/InstallBanner';
 import PageDownloads from '@/components/PageDownloads';
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { MapPin } from "lucide-react";
 import FooterMostRead from "@/components/FooterMostRead";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
+import { lazyWithRetry } from "@/lib/chunkRecovery";
 import DeferredMount from "@/components/DeferredMount";
-const RelatedGuidesBlock = lazy(() => import("@/components/blog/RelatedGuidesBlock"));
+import ViewportSection from "@/components/ViewportSection";
+const RelatedGuidesBlock = lazyWithRetry(() => import("@/components/blog/RelatedGuidesBlock"));
+const PageShareButtons = lazyWithRetry(() => import('@/components/PageShareButtons'));
 import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
-import SocialLinks from "@/components/SocialLinks";
+import HubSpotlight from "@/components/HubSpotlight";
+import FooterConnect from "@/components/FooterConnect";
 import { CHARITY, hasCharityAddress } from "@/config/charity";
 
 const columns = [
@@ -17,7 +22,7 @@ const columns = [
       { label: "Our Services", href: "/services" },
       { label: "Virtual Physiotherapy", href: "/chat" },
       { label: "Exercise Hub", href: "/exercises" },
-      { label: "Diet & Nutrition Hub", href: "/diet" },
+      { label: "Diet & Nutrition Hub", href: "/guides/diet" },
       { label: "Supplements Guide", href: "/supplements" },
       { label: "Self Help Tool", href: "/self-help" },
       { label: "Arthritis Flare-Ups", href: "/arthritis-flare-ups" },
@@ -25,6 +30,7 @@ const columns = [
       { label: "PIP Evidence Diary", href: "/resources/pip-evidence-diary" },
       { label: "Clinic Pack", href: "/resources/clinic-pack" },
       { label: "Resource Centre", href: "/resource-centre" },
+      { label: "Monthly Magazine", href: "/magazine" },
       { label: "Healthcare Professionals", href: "/healthcare-professionals" },
       { label: "Contact Us", href: "/contact" },
       { label: "FAQ", href: "/faq" },
@@ -33,18 +39,16 @@ const columns = [
   {
     title: "About Arthritis",
     links: [
+      { label: "Types of arthritis", href: "/conditions/arthritis" },
       { label: "Osteoarthritis", href: "/conditions/osteoarthritis" },
       { label: "Rheumatoid Arthritis", href: "/conditions/rheumatoid-arthritis" },
       { label: "Psoriatic Arthritis", href: "/conditions/psoriatic-arthritis" },
       { label: "Blog & Research", href: "/blog" },
-      { label: "UK Arthritis Guide", href: "/guides/uk-arthritis" },
+      { label: "Arthritis Guide for the UK", href: "/guides/uk-arthritis" },
       { label: "Health Services Guide", href: "/guides/health-services" },
-      { label: "Diet & Nutrition Guide", href: "/guides/diet" },
-      { label: "Exercise Guide", href: "/guides/exercise" },
-      { label: "Guides Hub", href: "/guides" },
-      { label: "How to claim PIP for arthritis in the UK", href: "/guides/benefits-pip" },
+      { label: "Exercising Safely", href: "/guides/exercise" },
       { label: "Search", href: "/search" },
-      { label: "Benefits & PIP hub", href: "/benefits-pip" },
+      { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "Azathioprine Guide", href: "/guides/azathioprine-for-arthritis" },
     ],
   },
@@ -75,6 +79,9 @@ const columns = [
       { label: "Clinical Sources", href: "/sources" },
       { label: "Editorial Standards", href: "/editorial-standards" },
       { label: "Claims Policy", href: "/about/editorial-claims-policy" },
+      { label: "Clinical Governance", href: "/clinical-governance" },
+      { label: "Evidence Register", href: "/evidence-register" },
+      { label: "Corrections Policy", href: "/corrections-policy" },
       { label: "UK Search Insights", href: "/about/uk-arthritis-search-insights" },
       { label: "Governance", href: "/governance" },
       
@@ -105,25 +112,37 @@ const columns = [
 ];
 
 const Footer = () => {
+  const { pathname } = useLocation();
+  const showBlogArticles = pathname !== "/";
   return (
+    <>
+    {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
+    <HubSpotlight />
+    {/^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
+      <DeferredMount><Suspense fallback={null}>
+        <PageShareButtons path={pathname} />
+      </Suspense></DeferredMount>
+    )}
     <footer className="bg-muted/30 border-t border-border/20 pb-20 lg:pb-0" role="contentinfo" aria-label="Site footer">
       {/* Helpline strip — sits above the footer on every page */}
-      <DeferredMount>
-        <Suspense fallback={null}>
+      {/* Keep catalogue-backed recommendations off the initial route request.
+          Mount near the footer, without removing any links or changing their order. */}
+      {showBlogArticles && (
+        <ViewportSection>
           <RelatedGuidesBlock />
-        </Suspense>
-      </DeferredMount>
+        </ViewportSection>
+      )}
       <HelplineWidget />
 
-      <FooterMostRead />
+      {showBlogArticles && <FooterMostRead />}
       <PageDownloads />
       <div className="container mx-auto px-6 pt-6 text-sm">
-        <p>Educational information only, not a diagnosis or individual treatment plan. For emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
-        <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>
+        <p>Educational information only, not a diagnosis or individual treatment plan. For urgent advice use NHS 111; for emergencies call 999. <Link to="/disclaimer" className="underline">Medical disclaimer</Link>.</p>
+        {showBlogArticles && <p className="mt-2"><Link to="/blog/inclusive-arthritis-frailty-support-plan-uk" className="underline">Our inclusive arthritis and frailty support plan</Link> · <Link to="/blog/cauda-equina-warning-signs-uk" className="underline">Cauda equina warning signs</Link></p>}
       </div>
       <div className="container mx-auto px-6 md:px-12 py-16 lg:py-20">
         <div className="mb-14">
-          <SiteLogo variant="full" markClassName="h-10 md:h-12" textClassName="text-3xl md:text-4xl" />
+          <SiteLogo context="footer" />
           <p className="text-sm text-muted-foreground mt-3 max-w-sm leading-relaxed">
             Practical educational advice and support for people living with arthritis and frailty across the UK.
           </p>
@@ -133,7 +152,7 @@ const Footer = () => {
           {columns.map((col) => (
             <nav key={col.title} aria-label={col.title}>
               <h3 className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-5">{col.title}</h3>
-              <ul className="space-y-2.5">
+              <ul className="lg:space-y-2.5">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     {link.href.startsWith("http") ? (
@@ -141,21 +160,21 @@ const Footer = () => {
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-foreground/85 hover:text-primary transition-colors duration-200 text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
+                        className="inline-flex min-h-11 items-center text-xs text-foreground/85 hover:text-primary transition-colors duration-200 lg:min-h-0 lg:text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
                       >
                         {link.label}
                       </a>
                     ) : link.href.startsWith("#") ? (
                       <a
                         href={link.href}
-                        className="text-foreground/85 hover:text-primary transition-colors duration-200 text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
+                        className="inline-flex min-h-11 items-center text-xs text-foreground/85 hover:text-primary transition-colors duration-200 lg:min-h-0 lg:text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
                       >
                         {link.label}
                       </a>
                     ) : (
                       <Link
                         to={link.href}
-                        className="text-foreground/85 hover:text-primary transition-colors duration-200 text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
+                        className="inline-flex min-h-11 items-center text-xs text-foreground/85 hover:text-primary transition-colors duration-200 lg:min-h-0 lg:text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm"
                       >
                         {link.label}
                       </Link>
@@ -166,23 +185,13 @@ const Footer = () => {
             </nav>
           ))}
 
-          {/* Social Media Section */}
-          <nav aria-label="Social and connect">
-            <h3 className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-5">Connect</h3>
-            <SocialLinks
-              context="footer"
-              size="md"
-              orientation="vertical"
-              linkClassName="text-foreground/85 hover:text-primary transition-colors duration-200 text-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-sm flex items-center gap-2"
-              showLabels={true}
-            />
-          </nav>
+          <FooterConnect />
         </div>
       </div>
 
       <div className="border-t border-border/15">
         <div className="container mx-auto px-6 md:px-12 py-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
-          <div className="text-[11px] text-muted-foreground tracking-wide">
+          <div className="text-xs lg:text-[11px] text-muted-foreground tracking-wide">
             <p>
               © {new Date().getFullYear()} {CHARITY.legalName}™ ·{" "}
               <a
@@ -205,7 +214,7 @@ const Footer = () => {
             )}
             <p className="mt-1.5">Recently registered with the Charity Commission for England and Wales.</p>
             <p className="mt-1.5">
-              {CHARITY.shortName} is an independent charity, not affiliated with Arthritis UK.
+              {CHARITY.shortName} is an independent charity, not part of any other arthritis organisation.
             </p>
             <p className="mt-1.5">
               Educational health information only —{" "}
@@ -233,6 +242,7 @@ const Footer = () => {
         </div>
       </div>
     </footer>
+    </>
   );
 };
 

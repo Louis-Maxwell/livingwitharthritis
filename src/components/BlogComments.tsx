@@ -56,7 +56,7 @@ export default function BlogComments({ slug }: { slug: string }) {
   return (
     <section className="mt-14 border-t border-border pt-10">
       <h2 className="font-display text-2xl font-bold text-foreground mb-6 flex items-center gap-2">
-        <MessageSquare className="w-5 h-5 text-primary" />
+        <MessageSquare aria-hidden="true" className="w-5 h-5 text-primary" />
         Comments
       </h2>
 
@@ -83,7 +83,7 @@ export default function BlogComments({ slug }: { slug: string }) {
               {CONTACT_EMAILS.info}.
             </p>
             <Button type="submit" disabled={submitting} size="sm" className="gap-1.5">
-              <Send className="w-3.5 h-3.5" />
+              <Send aria-hidden="true" className="w-3.5 h-3.5" />
               {submitting ? "Sending…" : "Post comment"}
             </Button>
           </div>

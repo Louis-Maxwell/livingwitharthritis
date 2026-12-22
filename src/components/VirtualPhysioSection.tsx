@@ -17,24 +17,9 @@ const imageMap: Record<string, string> = {
 
 
 
-const sourceLabels = [
-  "NICE & Cochrane Review",
-  "Versus Arthritis (now Arthritis UK) data",
-  "Journal of the American Board of Family Medicine",
-  "NICE Clinical Guidelines",
-];
-
-const keyStats = [
-  { stat: "25–30%", label: "less pain with exercise" },
-  { stat: "15,000", label: "UK children with JIA" },
-  { stat: "60 years", label: "of knuckle-cracking studied" },
-  { stat: "10M+", label: "people affected in UK" },
-];
 
 const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => {
   const imageSrc = item.image_url ? (imageMap[item.image_url] || item.image_url) : null;
-  
-  const stat = keyStats[index % keyStats.length];
 
   return (
     <motion.div
@@ -59,11 +44,6 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
                 Myth #{index + 1}
               </span>
             </div>
-            {/* Key stat floating badge */}
-            <div className="absolute bottom-4 right-4 bg-card/95 backdrop-blur-sm rounded-xl px-4 py-2.5 shadow-md border border-border/20">
-              <p className="text-xl font-bold text-primary leading-none">{stat.stat}</p>
-              <p className="text-[10px] text-muted-foreground mt-0.5">{stat.label}</p>
-            </div>
           </div>
         )}
 
@@ -71,7 +51,7 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
           {/* Myth */}
           <div className="flex items-start gap-3">
             <div className="flex-shrink-0 w-9 h-9 rounded-full bg-destructive/10 flex items-center justify-center mt-0.5">
-              <X className="w-4.5 h-4.5 text-destructive" strokeWidth={2.5} />
+              <X aria-hidden="true" className="w-4.5 h-4.5 text-destructive" strokeWidth={2.5} />
             </div>
             <div className="flex-1">
               <span className="text-[10px] font-semibold text-destructive uppercase tracking-[0.15em] mb-1 block">
@@ -88,7 +68,7 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
           {/* Fact */}
           <div className="flex items-start gap-3">
             <div className="flex-shrink-0 w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center mt-0.5">
-              <Check className="w-4.5 h-4.5 text-primary" strokeWidth={2.5} />
+              <Check aria-hidden="true" className="w-4.5 h-4.5 text-primary" strokeWidth={2.5} />
             </div>
             <div className="flex-1">
               <span className="text-[10px] font-semibold text-primary uppercase tracking-[0.15em] mb-1 block">
@@ -98,11 +78,11 @@ const MythCard = memo(({ item, index }: { item: PhysioMyth; index: number }) => 
             </div>
           </div>
 
-          {/* Source citation */}
+          {/* Review line (no per-card source labels: we cannot tie a named source to each CMS card) */}
           <div className="flex items-center gap-2 pt-2 border-t border-border/20">
-            <ShieldCheck className="w-3.5 h-3.5 text-primary flex-shrink-0" />
+            <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary flex-shrink-0" />
             <p className="text-[11px] text-muted-foreground italic">
-              Source: {sourceLabels[index % sourceLabels.length]}
+              Reviewed by Louis Maxwell (HCPC PH128483). Educational, not personal advice.
             </p>
           </div>
         </div>
@@ -137,7 +117,7 @@ const VirtualPhysioSection = memo(() => {
           className="text-center mb-16"
         >
           <div className="inline-flex items-center gap-2 bg-primary/5 border border-primary/10 rounded-full px-5 py-2 mb-6">
-            <BookOpen className="w-4 h-4 text-primary" />
+            <BookOpen aria-hidden="true" className="w-4 h-4 text-primary" />
             <span className="text-xs font-semibold text-primary uppercase tracking-[0.15em]">
               Physiotherapy Education
             </span>
@@ -151,23 +131,23 @@ const VirtualPhysioSection = memo(() => {
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-8">
             Outdated beliefs prevent millions from getting effective arthritis treatment.
             Here's what the <strong className="text-foreground">latest clinical evidence</strong> actually says —
-            summarised by our editorial team from NICE, NHS and peer-reviewed sources, clinically reviewed by Louis Maxwell (HCPC PH128483).
+            summarised by our editorial team from NICE, NHS and peer-reviewed sources. Where a guide has been clinically reviewed by Louis Maxwell (HCPC PH128483), the reviewer and review date are recorded on that page.
           </p>
 
           {/* Trust badges */}
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-muted-foreground">
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               HCPC Registered
             </span>
             <span className="w-1 h-1 rounded-full bg-border" />
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               Clinically Aligned
             </span>
             <span className="w-1 h-1 rounded-full bg-border" />
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-primary/50" />
+              <ShieldCheck aria-hidden="true" className="w-3.5 h-3.5 text-primary/50" />
               Evidence-Based
             </span>
           </div>
@@ -201,10 +181,10 @@ const VirtualPhysioSection = memo(() => {
           className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20"
         >
           {[
-            { value: "150 min", desc: "Weekly exercise recommended by NICE", icon: Activity },
-            { value: "10M+", desc: "UK adults living with arthritis", icon: Users },
-            { value: "1 in 6", desc: "Adults affected across the UK", icon: Heart },
-            { value: "93%", desc: "Patients report improved mobility", icon: Check },
+            { value: "150 min", desc: "Weekly moderate activity in UK CMO guidelines", icon: Activity },
+            { value: "Little and often", desc: "Short daily sessions you can build up", icon: Users },
+            { value: "Free", desc: "Guides and routines, no sign-up needed", icon: Heart },
+            { value: "Stop if", desc: "Pain is sharp or getting worse: seek advice", icon: Check },
           ].map((s, i) => (
             <div key={i} className="bg-card rounded-xl border border-border/20 p-5 text-center">
               <s.icon className="w-5 h-5 text-primary mx-auto mb-2" />
@@ -230,8 +210,8 @@ const VirtualPhysioSection = memo(() => {
 
           <div className="relative max-w-xl mx-auto">
             <div className="inline-flex items-center gap-2 bg-background/10 rounded-full px-4 py-1.5 mb-6">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span className="text-xs font-medium text-primary-foreground">Appointments available this week</span>
+              <span className="w-2 h-2 rounded-full bg-primary" />
+              <span className="text-xs font-medium text-primary-foreground">Ask about appointment availability</span>
             </div>
 
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-display font-bold mb-4 leading-tight">
@@ -239,7 +219,7 @@ const VirtualPhysioSection = memo(() => {
               <span className="italic font-normal opacity-90">it's the now.</span>
             </h3>
             <p className="text-primary-foreground mb-10 text-base sm:text-lg leading-relaxed">
-              HCPC-registered physiotherapists. No waiting lists. No referral needed.
+              Contact us about virtual physiotherapy and current appointment availability.
               Flexible sessions from the comfort of your home.
             </p>
 
@@ -248,7 +228,7 @@ const VirtualPhysioSection = memo(() => {
                 trigger={
                   <Button size="lg" className="bg-background text-primary hover:bg-background/90 px-8 h-13 rounded-full text-sm font-semibold tracking-wide shadow-lg">
                     Book a Free Consultation
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight aria-hidden="true" className="ml-2 w-4 h-4" />
                   </Button>
                 }
               />

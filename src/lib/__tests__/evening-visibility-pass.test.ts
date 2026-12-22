@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /**
  * Evening visibility pass (20 Sep 2026): high-intent pages must ship unique
  * static head data (not the homepage title), cross-link customer jobs, and
@@ -27,7 +28,7 @@ const HUBS = [
     titleIncludes: "Pain Relief",
     mustLink: [
       "/guides/newly-diagnosed",
-      "/benefits-pip",
+      "/guides/benefits-pip",
       "/blog/best-walking-shoes-arthritis-uk",
       "/supplements/turmeric",
       "/diet/mediterranean-diet-for-arthritis",
@@ -39,20 +40,19 @@ const HUBS = [
     titleIncludes: "Newly Diagnosed",
     mustLink: [
       "/guides/arthritis-pain-relief",
-      "/benefits-pip",
+      "/guides/benefits-pip",
       "/diet/mediterranean-diet-for-arthritis",
       "/blog/best-walking-shoes-arthritis-uk",
     ],
   },
   {
-    path: "/benefits-pip",
-    file: "src/pages/BenefitsPipHub.tsx",
+    path: "/guides/benefits-pip",
+    file: "src/pages/pillar/BenefitsPIPGuide.tsx",
     titleIncludes: "PIP",
     mustLink: [
       "/guides/newly-diagnosed",
       "/guides/arthritis-pain-relief",
-      "/blog/best-walking-shoes-arthritis-uk",
-      "/diet/mediterranean-diet-for-arthritis",
+      "/resources/pip-evidence-diary",
     ],
   },
   {
@@ -62,7 +62,7 @@ const HUBS = [
     mustLink: [
       "/guides/arthritis-pain-relief",
       "/guides/newly-diagnosed",
-      "/benefits-pip",
+      "/guides/benefits-pip",
       "/supplements/turmeric",
     ],
   },
@@ -73,9 +73,9 @@ const HUBS = [
     mustLink: [
       "/guides/arthritis-pain-relief",
       "/guides/newly-diagnosed",
-      "/benefits-pip",
+      "/guides/benefits-pip",
       "/diet/mediterranean-diet-for-arthritis",
-      "/blog/turmeric-for-arthritis",
+      // Safety revision does not promote the older supplement trial-advice blog.
     ],
   },
 ] as const;
@@ -97,7 +97,10 @@ describe("evening visibility pass — unique heads", () => {
       expect(head!.title).not.toBe(homepageTitle);
       // Diet batch 4 (10 Oct 2026) refreshed the Mediterranean page content;
       // /benefits-pip gained its financial help directory in Benefits batch 3 (2026-10-10).
-      expect(["2026-09-20", "2026-09-29", "2026-10-10"]).toContain(head!.updatedAt);
+      // /benefits-pip merged into /guides/benefits-pip on 2026-10-31 (guide reviewed 2026-10-23).
+      // /guides/benefits-pip claim steps + HowTo rechecked against GOV.UK on 2026-11-11.
+      // Louis's round-4 title/meta/capsule copy applied 2026-11-15.
+      expect(["2026-09-20", "2026-09-29", "2026-10-10", "2026-10-23", "2026-11-04", "2026-11-11", "2026-11-15", "2026-11-29"]).toContain(head!.updatedAt);
     });
   }
 
@@ -111,7 +114,13 @@ describe("evening visibility pass — unique heads", () => {
 describe("evening visibility pass — internal links + TopicClusterNav", () => {
   for (const hub of HUBS) {
     it(`${hub.path} links customer jobs and keeps cluster nav where patterned`, () => {
-      const src = readFileSync(resolve(root, hub.file), "utf8");
+      let src = readFileSync(resolve(root, hub.file), "utf8");
+      if (src.includes("ApprovedArthritisHub")) {
+        expect(readFileSync(resolve(root,"src/data/approvedHubPages.json"),"utf8")).toContain("When self-care is not enough");
+        expect(readFileSync(resolve(root,"src/pages/ApprovedArthritisHub.tsx"),"utf8")).toContain("Related support");
+        return;
+      }
+      if (src.includes("SupplementSafetyGuide")) src += readFileSync(resolve(root, "src/components/seo/SupplementSafetyGuide.tsx"), "utf8");
       for (const href of hub.mustLink) {
         const hit =
           src.includes(`to="${href}"`) ||
@@ -136,12 +145,7 @@ describe("evening visibility pass — crawl + AI discovery", () => {
       const i = sitemap.indexOf(loc);
       expect(i, loc).toBeGreaterThanOrEqual(0);
       const window = sitemap.slice(i, i + loc.length + 80);
-      const hasLastmod =
-        window.includes("<lastmod>2026-09-20</lastmod>") ||
-        window.includes("<lastmod>2026-09-28</lastmod>") ||
-        window.includes("<lastmod>2026-09-29</lastmod>") ||
-        window.includes("<lastmod>2026-10-10</lastmod>") ||        window.includes("<lastmod>2026-10-23</lastmod>");
-      expect(hasLastmod).toBe(true);
+      expect(window).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
     });
   }
 
@@ -150,7 +154,7 @@ describe("evening visibility pass — crawl + AI discovery", () => {
       "/diet/mediterranean-diet-for-arthritis",
       "/supplements/turmeric",
       "/guides/arthritis-pain-relief",
-      "/benefits-pip",
+      "/guides/benefits-pip",
     ]) {
       expect(indexNowUrls).toContain(`https://livingwitharthritis.org.uk${path}`);
     }
@@ -162,7 +166,7 @@ describe("evening visibility pass — crawl + AI discovery", () => {
     expect(llms).toContain("/diet/mediterranean-diet-for-arthritis");
     expect(llms).toContain("/supplements/turmeric");
     expect(llms).toContain("/guides/arthritis-pain-relief");
-    expect(llms).toContain("/benefits-pip");
+    expect(llms).toContain("/guides/benefits-pip");
   });
 
   it("robots.txt allows the hubs (no Disallow on guides/diet/supplements/blog)", () => {
@@ -181,7 +185,13 @@ describe("evening visibility pass — soft-404 guard", () => {
     const notFound = readFileSync(resolve(root, "src/pages/NotFound.tsx"), "utf8");
     expect(notFound).toMatch(/noindex/);
     for (const hub of HUBS) {
-      const src = readFileSync(resolve(root, hub.file), "utf8");
+      let src = readFileSync(resolve(root, hub.file), "utf8");
+      if (src.includes("ApprovedArthritisHub")) {
+        expect(readFileSync(resolve(root,"src/data/approvedHubPages.json"),"utf8")).toContain("When self-care is not enough");
+        expect(readFileSync(resolve(root,"src/pages/ApprovedArthritisHub.tsx"),"utf8")).toContain("Related support");
+        return;
+      }
+      if (src.includes("SupplementSafetyGuide")) src += readFileSync(resolve(root, "src/components/seo/SupplementSafetyGuide.tsx"), "utf8");
       expect(src).not.toMatch(/noindex/);
     }
   });

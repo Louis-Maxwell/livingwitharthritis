@@ -14,7 +14,7 @@ const HUB_LINKS = [
   { label: "Managing arthritis pain", href: "/guides/arthritis-pain-relief" },
   { label: "Arthritis flare-ups", href: "/arthritis-flare-ups" },
   { label: "Exercise hub", href: "/exercises" },
-  { label: "Diet & nutrition hub", href: "/diet" },
+  { label: "Diet & nutrition hub", href: "/guides/diet" },
   { label: "Benefits & PIP guide", href: "/guides/benefits-pip" },
 ] as const;
 
@@ -67,12 +67,12 @@ export default function UkArthritisSearchInsights() {
     <>
       <Helmet>
         <html lang="en-GB" />
-        <title>UK arthritis search insights | Living With Arthritis</title>
+        <title>Arthritis search insights in the UK | Living With Arthritis</title>
         <meta
           name="description"
           content="Sourced UK search insights on where people look for arthritis help, related topics, and which sites compete — with honest data caveats. Charity 1218461."
         />
-        <meta property="og:title" content="UK arthritis search insights | Living With Arthritis" />
+        <meta property="og:title" content="Arthritis search insights in the UK | Living With Arthritis" />
         <meta
           property="og:description"
           content="Where UK search demand and MSK need concentrate, related topic clusters, and the competitive set for managing arthritis pain — sourced only."
@@ -82,7 +82,7 @@ export default function UkArthritisSearchInsights() {
         <meta property="og:locale" content="en_GB" />
         <meta property="og:site_name" content={CHARITY.shortName} />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content="UK arthritis search insights | Living With Arthritis" />
+        <meta name="twitter:title" content="Arthritis search insights in the UK | Living With Arthritis" />
         <meta
           name="twitter:description"
           content="Sourced UK arthritis search geography, related topics and competitor set — with Trends and Semrush API caveats."
@@ -90,15 +90,14 @@ export default function UkArthritisSearchInsights() {
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
         <link rel="canonical" href={URL} />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb
           segments={[
             { label: "About", href: "/about" },
-            { label: "UK arthritis search insights" },
+            { label: "Arthritis search insights in the UK" },
           ]}
         />
 
@@ -108,7 +107,7 @@ export default function UkArthritisSearchInsights() {
               <Search className="w-3 h-3" aria-hidden="true" /> Research notes
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-4 leading-tight">
-              UK arthritis search insights
+              Arthritis search insights in the UK
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               A plain-English summary of sourced UK search and MSK research for{" "}
@@ -125,8 +124,8 @@ export default function UkArthritisSearchInsights() {
               >
                 {CHARITY.number}
               </a>
-              ). We are <strong>independent of Arthritis UK</strong> (formerly Versus
-              Arthritis) and of the US Arthritis Foundation.
+              ). We are <strong>an independent charity</strong>, not part of any other
+              arthritis organisation.
             </p>
           </header>
 
@@ -203,7 +202,7 @@ export default function UkArthritisSearchInsights() {
                 average. Deprived areas also concentrate MSK burden (OHID; Arthritis UK
                 State of MSK Health 2025).
               </p>
-              <div className="overflow-x-auto not-prose my-6">
+              <div className="overflow-x-auto not-prose my-6" tabIndex={0} role="region" aria-label="Search insights table">
                 <table className="w-full text-sm border border-border/40 rounded-lg overflow-hidden">
                   <thead className="bg-muted/40 text-left">
                     <tr>

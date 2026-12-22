@@ -1,3 +1,4 @@
+import keyword25 from "./libraryKeyword25.json" with { type: "json" };
 /**
  * Unique titles, descriptions, extra UK sections and cross-links for
  * high-value library topics. Overlay only — do not rewrite
@@ -52,7 +53,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
     ],
   },
   amitriptyline: {
-    title: "Amitriptyline for pain: UK arthritis and fibro guide",
+    title: "Amitriptyline for pain: arthritis and fibro guide for the UK",
     description:
       "How amitriptyline is used in the UK for nerve pain, fibromyalgia and sleep — typical doses, side effects, and what to ask your GP or pharmacist.",
     related: [
@@ -160,15 +161,15 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       "How arthritis symptoms present in the UK — joint pain, morning stiffness, swelling and fatigue — and which patterns need a prompt GP appointment.",
     h1: "Arthritis symptoms: what to notice before a diagnosis has a name",
     related: [
-      { label: "Arthritis overview", href: "/library/arthritis" },
+      { label: "Arthritis overview", href: "/conditions/arthritis" },
       { label: "Osteoarthritis guide", href: "/conditions/osteoarthritis" },
       { label: "Arthritis pain relief", href: "/guides/arthritis-pain-relief" },
       { label: "Understanding pain", href: "/guides/understanding-pain" },
-      { label: "Benefits & PIP", href: "/benefits-pip" },
+      { label: "Benefits & PIP", href: "/guides/benefits-pip" },
     ],
     extraSections: [
       {
-        heading: "Inflammatory versus wear-and-tear patterns",
+        heading: "Inflammatory arthritis versus osteoarthritis",
         body: "Two patterns help a GP decide what to do next. Osteoarthritis pain usually builds over months or years, worsens with use, and stiffness lasts under half an hour. Inflammatory arthritis (RA, PsA, lupus, AS) more often causes prolonged morning stiffness, warmth, swelling of several joints, and fatigue that feels systemic. Either pattern deserves a GP visit if it is limiting work, sleep or walking — but inflammatory features should be mentioned explicitly because NICE expects earlier rheumatology referral.",
       },
       {
@@ -237,7 +238,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       { label: "Exercise for arthritis", href: "/guides/exercise" },
       { label: "Arthritis pain relief", href: "/guides/arthritis-pain-relief" },
       { label: "Understanding pain", href: "/guides/understanding-pain" },
-      { label: "Benefits & PIP", href: "/benefits-pip" },
+      { label: "Benefits & PIP", href: "/guides/benefits-pip" },
     ],
   },
   "access-to-work": {
@@ -246,7 +247,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       "Access to Work can fund equipment, travel and support workers if arthritis affects your job. Who can apply in England, Scotland and Wales, and how.",
     h1: "Access to Work for arthritis: UK workplace support explained",
     related: [
-      { label: "Benefits & PIP hub", href: "/benefits-pip" },
+      { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "Full PIP & benefits guide", href: "/guides/benefits-pip" },
       { label: "Disability support", href: "/guides/disability-support" },
       { label: "Working with arthritis (rights)", href: "/blog/working-with-arthritis-uk-rights" },
@@ -357,7 +358,7 @@ export function getLibraryPillarRelated(
 
   if (category === "Support" || slug.includes("pip") || slug.includes("access-to-work") || slug.includes("benefit")) {
     return [
-      { label: "Benefits & PIP hub", href: "/benefits-pip" },
+      { label: "Benefits & PIP hub", href: "/guides/benefits-pip" },
       { label: "PIP guide", href: "/guides/benefits-pip" },
       { label: "Disability support", href: "/guides/disability-support" },
       { label: "Exercise for arthritis", href: "/guides/exercise" },
@@ -385,5 +386,6 @@ export function getLibraryPillarRelated(
 }
 
 export function getLibraryTopicSeo(slug: string): LibraryTopicSeo | undefined {
-  return LIBRARY_TOPIC_SEO[slug];
+  const revised = keyword25[slug as keyof typeof keyword25];
+  return revised ? { ...LIBRARY_TOPIC_SEO[slug], title: revised.title, h1: revised.h1, description: revised.description } : LIBRARY_TOPIC_SEO[slug];
 }

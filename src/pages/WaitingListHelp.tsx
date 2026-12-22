@@ -9,6 +9,8 @@ import FaqAccordion from "@/components/faq/FaqAccordion";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import ArticleCitations from "@/components/blog/ArticleCitations";
+import { CITATIONS_WAITING_LIST } from "@/data/clinical/ukCitations";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import {
   WAIT_LIST_DESCRIPTION,
@@ -76,7 +78,7 @@ const WaitingListHelp = () => {
 
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-12 max-w-3xl">
         <div className="flex items-center gap-2 text-primary mb-3">
-          <Hospital className="w-5 h-5" />
+          <Hospital aria-hidden="true" className="w-5 h-5" />
           <span className="text-sm font-medium uppercase tracking-wide">UK patient guide</span>
         </div>
         <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-5">{WAIT_LIST_TITLE}</h1>
@@ -100,6 +102,7 @@ const WaitingListHelp = () => {
             </Link>
           ))}
         </section>
+        <ArticleCitations citations={CITATIONS_WAITING_LIST} />
         <TopicClusterNav path={PATH} />
       </main>
       <Footer />

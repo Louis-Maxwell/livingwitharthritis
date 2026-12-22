@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /// <reference types="node" />
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -11,9 +12,27 @@ import {
 } from "../../../scripts/seo-redirect-map.mjs";
 import { writeRedirectHtml } from "../../../scripts/write-redirect-html.mjs";
 import { hostRedirectsDrift } from "../../../scripts/sync-host-redirects.mjs";
-import { collectRoutes, rewriteHead } from "../../../scripts/inject-canonicals.mjs";
+import { collectRoutes, rewriteHead, headDataFor } from "../../../scripts/inject-canonicals.mjs";
 
 describe("host + client SEO redirects", () => {
+  it("marks unknown blog and category slugs as not found and noindex", () => {
+    for (const path of [
+      "/blog/this-article-does-not-exist-12345",
+      "/blog/category/not-a-real-category-12345",
+    ]) {
+      const head = headDataFor(path);
+      expect(head?.noindex).toBe(true);
+      expect(head?.title).toContain("Page Not Found (404)");
+    }
+  });
+
+  it("redirects wrong-prefix blog URLs to the canonical guide or condition page", () => {
+    expect(resolveSeoRedirect("/blog/can-exercise-make-osteoarthritis-worse")).toBe(
+      "/guides/can-exercise-make-osteoarthritis-worse",
+    );
+    expect(exactRedirectPathSet().has("/blog/can-exercise-make-osteoarthritis-worse")).toBe(true);
+  });
+
   it("maps the live GSC soft-404s onto real pages", () => {
     expect(resolveSeoRedirect("/arthritis-support/stockport")).toBe(
       "/arthritis-support/manchester",
@@ -35,20 +54,19 @@ describe("host + client SEO redirects", () => {
     }
   });
 
-  it("writes stub HTML with noindex, canonical, refresh and no article body", () => {
+  it("writes crawlable redirect HTML with canonical, noindex and a JS redirect (no meta-refresh)", () => {
     const html = buildRedirectHtml(
       "/blog/mindfulness-meditation-chronic-pain",
       "/blog/mindfulness-chronic-pain-arthritis-guide",
     );
     expect(html).toContain('name="robots" content="noindex, follow"');
-    expect(html).toContain('name="googlebot" content="noindex, follow"');
     expect(html).not.toContain("nofollow");
     expect(html).toContain(
       'rel="canonical" href="https://livingwitharthritis.org.uk/blog/mindfulness-chronic-pain-arthritis-guide"',
     );
-    expect(html).toContain(
-      'http-equiv="refresh" content="0;url=/blog/mindfulness-chronic-pain-arthritis-guide"',
-    );
+    // Meta-refresh is flagged by search engines; the redirect is delivered
+    // by the canonical link (crawlers) and location.replace (browsers).
+    expect(html).not.toContain('http-equiv="refresh"');
     expect(html).toContain("location.replace");
     expect(html).toContain("This URL has permanently moved");
     expect(html).not.toContain('id="static-article"');

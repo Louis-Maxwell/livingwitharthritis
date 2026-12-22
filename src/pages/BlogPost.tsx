@@ -1,18 +1,26 @@
+import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
+import { nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
-import { isVerifiedMaxwellReviewer } from "@/lib/blog/review";
+import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useEffect, useState } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
 import blogNoindex from "@/data/blog-noindex.json";
+import matchingGenericBanners from "@/data/matching-generic-blog-banners.json";
+import { BLOG_VIDEOS } from "@/data/blogVideos";
+import { readableParagraphs } from "@/lib/readableParagraphs.mjs";
 
 const BLOG_NOINDEX = new Set<string>(blogNoindex as string[]);
+// Only visually matched title cards, not all similarly named cover files.
+const HIDDEN_ARTICLE_BANNERS = new Set<string>(matchingGenericBanners);
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import { DisclaimerStripShown } from "@/components/disclaimerChrome";
-import Footer from "@/components/Footer";
+import DeferredMount from '@/components/DeferredMount';
 import MedicalReviewBadge from "@/components/MedicalReviewBadge";
 import { BookOpen, ChevronRight, Download, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -23,13 +31,15 @@ import { htmlToPlainText } from "@/lib/sanitize";
 import { useBlogArticle } from "@/hooks/useBlogArticle";
 import { useBlogViews } from "@/hooks/useBlogViews";
 import SocialShareButtons from "@/components/SocialShareButtons";
+import { FACEBOOK_PAGE_URL, SOCIAL_LINKS } from "@/config/social-media";
+import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import ArticleBookmarkButton from "@/components/blog/ArticleBookmarkButton";
-import ClusterRelatedLinks from "@/components/blog/ClusterRelatedLinks";
 import BlogSoftCTAs from "@/components/blog/BlogSoftCTAs";
+import RecommendedNextStep from "@/components/RecommendedNextStep";
+import { splitHtmlAfterFirstSection, splitHtmlAtMiddleH2 } from "@/lib/splitHtmlAtMiddleH2";
 
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import ScrollProgress from "@/components/ScrollProgress";
 import ViewportSection from "@/components/ViewportSection";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 import { getMarkdownParser, loadMarkdownParser } from "@/lib/markdownParser";
@@ -40,7 +50,9 @@ import {
 } from "@/lib/articleHtmlCodeBlocks.mjs";
 import type { Citation } from "@/components/blog/ArticleCitations";
 import AnswerBox from "@/components/seo/AnswerBox";
+import { PIP_ANSWER_HEADING } from "@/data/reviewedPublicCopy";
 import KeyTakeaways from "@/components/article/KeyTakeaways";
+import GeoPageActions from "@/components/geo/GeoPageActions";
 import ArticleVoiceover from "@/components/article/ArticleVoiceover";
 import { renderCallouts } from "@/components/article/Callouts";
 import { markVisited } from "@/lib/visitedArticles";
@@ -54,10 +66,13 @@ import { getClusterForPath } from "@/data/topicClusters";
 import { getBlogReviewMeta } from "@/lib/blog/reviewIndex";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
-import TopicPrevNext from "@/components/blog/TopicPrevNext";
+import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
 // (ViewportSection), so the first paint only pays for the article itself.
+const ArticleVideo = lazyWithRetry(() => import("@/components/blog/ArticleVideo"));
+const ClusterRelatedLinks = lazyWithRetry(() => import("@/components/blog/ClusterRelatedLinks"));
+const TopicPrevNext = lazyWithRetry(() => import("@/components/blog/TopicPrevNext"));
 const KeywordRelatedLinks = lazyWithRetry(() => import("@/components/seo/KeywordRelatedLinks"));
 const TopicClusterNav = lazyWithRetry(() => import("@/components/seo/TopicClusterNav"));
 const BlogComments = lazyWithRetry(() => import("@/components/BlogComments"));
@@ -74,18 +89,23 @@ const ArticleClosingCTA = lazyWithRetry(() => import("@/components/article/Artic
 const MidArticleNextSteps = lazyWithRetry(() => import("@/components/article/MidArticleNextSteps"));
 const EndNextArticleCard = lazyWithRetry(() => import("@/components/article/EndNextArticleCard"));
 const ArticleCitations = lazyWithRetry(() => import("@/components/blog/ArticleCitations"));
+const Footer = lazyWithRetry(() => import('@/components/Footer'));
 
 
 /**
  * Remove any H2/H3 whose text ends in "?" plus everything up to the next
  * heading. These get rendered as a dedicated FAQ block below the body, so
  * we drop them from the main prose to prevent duplicate content.
+ * Headings marked class="q-heading" are search-question subheadings that
+ * belong to the body, so they stay in the prose and out of the FAQ.
  */
 function stripQuestionHeadings(html: string): string {
-  return html.replace(
-    /<h([23])[^>]*>([^<]*\?)\s*<\/h\1>[\s\S]*?(?=<h[1-3][^>]*>|$)/gi,
-    "",
-  );
+  return html
+    .replace(
+      /<h([23])(?![^>]*\bq-heading\b)[^>]*>([^<]*\?)\s*<\/h\1>[\s\S]*?(?=<h[1-3][^>]*>|$)/gi,
+      "",
+    )
+    .replace(/<h2[^>]*>\s*Frequently asked questions\s*<\/h2>/gi, "");
 }
 
 /** Build a fallback direct-answer sentence from the first substantive paragraph. */
@@ -177,7 +197,8 @@ function extractFaqs(html: string): { question: string; answer: string }[] {
   while ((m = headingRe.exec(html)) !== null) {
     const qRaw = htmlToPlainText(m[1]);
     if (!qRaw.endsWith("?")) continue;
-    const aRaw = htmlToPlainText(m[2]).slice(0, 500);
+    if (/^<h[23][^>]*\bq-heading\b/i.test(m[0])) continue;
+    const aRaw = htmlToPlainText(m[2].split(/<p class="article-disclaimer">/i, 1)[0]);
     if (qRaw && aRaw && aRaw.length > 30) {
       faqs.push({ question: qRaw, answer: aRaw });
     }
@@ -219,14 +240,14 @@ const BlogPost = () => {
 
   if (isLoading || (article && !markdownReady)) {
     return (
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <main id="main-content" role="main" tabIndex={-1} className="container mx-auto px-6 md:px-10 py-24 max-w-[860px] outline-none">
           <Skeleton className="h-8 w-3/4 mb-4" />
           <Skeleton className="h-4 w-1/2 mb-8" />
           <Skeleton className="h-64 w-full" />
         </main>
-        <Footer />
+        <DeferredMount><ViewportSection><Footer /></ViewportSection></DeferredMount>
       </div>
     );
   }
@@ -235,24 +256,28 @@ const BlogPost = () => {
     return <NotFound />;
   }
 
-  const htmlContent = markdownToHtml(article.content);
+  const illustratedGout = slug === "lwa-archive-gout-causes-symptoms-and-treatment";
+  const htmlContent = markdownToHtml(article.content).replace(/<(\/?)h1\b/gi, '<$1h2');
   const faqs = extractFaqs(htmlContent);
-  const bodyForRender = renderCallouts(stripQuestionHeadings(htmlContent));
+  const bodyForRender = renderCallouts(illustratedGout ? htmlContent : stripQuestionHeadings(htmlContent));
   const htmlWithIds = addHeadingIds(bodyForRender);
-  // Split after the first </h2> so we can inject an inline related-strip mid-article.
-  const firstH2End = htmlWithIds.search(/<\/h2>/i);
-  const splitAt = firstH2End >= 0 ? firstH2End + "</h2>".length : -1;
-  const htmlBeforeStrip = splitAt > 0 ? htmlWithIds.slice(0, splitAt) : htmlWithIds;
-  const htmlAfterStrip = splitAt > 0 ? htmlWithIds.slice(splitAt) : "";
+  // Do not separate a heading from its explanation or cut an authored wrapper.
+  const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(htmlWithIds);
+  const splitAt = htmlBeforeStrip.length;
+  // Second split at the section boundary (<h2>) closest to the halfway point,
+  // for the prerendered "Recommended next step" module.
+  const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, htmlWithIds.length / 2 - splitAt);
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
   const cover = coverFromFile(article.cover);
-  // Topic-matched body figures only (may be empty). Hero always uses unique cover.
-  const relatedImages = pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
+  const showCoverBanner = !HIDDEN_ARTICLE_BANNERS.has(cover.src.replace(/^.*\//, ""));
+  // Topic-matched body figures are independent of the visible cover banner.
+  const relatedImages = illustratedGout ? [] : pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
   const coverAbsolute = cover?.src
     ? `https://livingwitharthritis.org.uk${cover.src}`
     : `https://livingwitharthritis.org.uk${DEFAULT_OG_PATH}`;
   const directAnswer = article.direct_answer || firstParagraphSummary(htmlContent);
+  const keyTakeaways = Array.isArray(article.key_takeaways) ? article.key_takeaways.filter(Boolean) : [];
   const readingTime = getReadingTime(htmlContent);
   const publishDate = new Date(article.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   const updatedAtRaw = (article as { updated_at?: string | null }).updated_at ?? null;
@@ -260,10 +285,10 @@ const BlogPost = () => {
     ? new Date(updatedAtRaw).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
     : null;
   const showUpdated = !!updatedAtRaw && new Date(updatedAtRaw).toDateString() !== new Date(article.date).toDateString();
-  const metaTitle = enforceTitle(article.meta_title || article.title, {
+  const metaTitle = distinctSeoTitle(enforceTitle(article.meta_title || article.title, {
     includeSiteName: false,
     route: `/blog/${slug}`,
-  });
+  }), article.title);
   const metaDesc = enforceDescription(
     article.meta_description || article.excerpt || "",
     `/blog/${slug}`,
@@ -274,17 +299,18 @@ const BlogPost = () => {
   const authorCreds = /PH123456/i.test(rawAuthorCreds)
     ? "Editorial content"
     : rawAuthorCreds;
-  const MAXWELL_NAME = "Louis Maxwell";
-  const MAXWELL_CREDS = "First Contact Practitioner, HCPC PH128483, CSP member";
-  const rawReviewerName = article.reviewed_by || "";
-  const rawReviewerCreds = article.reviewer_credentials || "";
-  // Normalise any legacy placeholder credentials to the verified clinician
-  const isPlaceholderReviewer =
-    /sarah\s+jennings/i.test(rawReviewerName) || /PH123456/i.test(rawReviewerCreds);
-  const reviewerName = isPlaceholderReviewer ? MAXWELL_NAME : rawReviewerName;
-  const reviewerCreds = isPlaceholderReviewer ? MAXWELL_CREDS : rawReviewerCreds;
-  // Every published guide has been clinically reviewed by Louis Maxwell (Oct 2026).
-  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds);
+  // Reviewer identity is taken exactly as recorded on the post. A legacy
+  // placeholder reviewer must never be normalised into the verified
+  // clinician: without a verified name, credentials and review date the
+  // post simply does not claim clinical review.
+  const reviewerName = article.reviewed_by || "";
+  const reviewerCreds = article.reviewer_credentials || "";
+  // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
+  const editorialReviewNote = article.editorial_review_note;
+  const blogLastReviewedEarly = editorialReviewNote ? undefined :
+    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote && Boolean(blogLastReviewedEarly);
+  const selfReview = isDisclosedSelfReview(authorName, reviewerName);
   const citations = Array.isArray(article.citations)
     ? article.citations.filter(
         (citation): citation is Citation =>
@@ -293,46 +319,28 @@ const BlogPost = () => {
     : [];
   const dateModifiedIso = updatedAtRaw || article.date;
   // Only an explicitly recorded date establishes when clinical review occurred.
-  const blogLastReviewed =
-    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+  const blogLastReviewed = blogLastReviewedEarly;
+  // PDF/print stamp: "Last reviewed" only for a verified, recorded review.
+  // Unrecorded posts get an honest status plus their update date, never a
+  // modified date relabelled as a review date.
+  const pdfDateLine = `${
+    editorialReviewNote ||
+    (hasVerifiedReviewer && blogLastReviewed
+      ? `Last reviewed: ${String(blogLastReviewed).slice(0, 10)}`
+      : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
+  } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
 
-  const maxwellSchemaFields = {
-    "identifier": "HCPC PH128483",
-    "url": "https://livingwitharthritis.org.uk/authors/maxwell",
-    "affiliation": { "@type": "Organization", "name": "Chartered Society of Physiotherapy" },
-  };
   const isMaxwellAuthor =
     /\bmaxwell\b/i.test(authorName) && /\bPH128483\b/.test(authorCreds);
   const isNamedPersonAuthor =
     isMaxwellAuthor ||
     (/louis\s+maxwell/i.test(authorName) && authorName.length < 80);
-  const authorSchema = isMaxwellAuthor
-    ? {
-        "@type": "Person",
-        "name": authorName,
-        "jobTitle": authorCreds,
-        ...maxwellSchemaFields,
-      }
-    : isNamedPersonAuthor
-      ? {
-          "@type": "Person",
-          "name": authorName,
-          ...(authorCreds && authorCreds !== "Editorial content"
-            ? { "jobTitle": authorCreds }
-            : {}),
-        }
-      : {
-          "@type": "Organization",
-          "name": authorName,
-        };
+  const authorSchema = isNamedPersonAuthor
+    ? { ...LOUIS_MAXWELL_REF }
+    : { "@type": "Organization", "name": authorName };
   const reviewedBySchema = hasVerifiedReviewer
-    ? {
-        "@type": "Person",
-        "name": reviewerName,
-        "jobTitle": reviewerCreds,
-        ...maxwellSchemaFields,
-      }
+    ? { ...LOUIS_MAXWELL_REF }
     : null;
   const reviewSchemaFields = blogReviewSchemaFields({ reviewedBy: reviewedBySchema, lastReviewed: blogLastReviewed });
   const citationSchema = citations.map((citation) => ({
@@ -394,13 +402,12 @@ const BlogPost = () => {
           "datePublished": article.date,
           "dateModified": dateModifiedIso,
           "author": authorSchema,
-          "publisher": { "@id": "https://livingwitharthritis.org.uk/#organization" },
+          "publisher": GUIDE_PUBLISHER_SCHEMA,
           "inLanguage": "en-GB",
           "mainEntity": { "@id": `${pageUrl}#article` },
           "about": { "@type": "MedicalCondition", "name": "Arthritis" },
           "audience": { "@type": "MedicalAudience", "audienceType": "Patient", "geographicArea": { "@type": "Country", "name": "United Kingdom" } },
           ...reviewSchemaFields,
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".speakable-intro", ".speakable-takeaways", ".speakable-faq"] },
           ...(citationSchema.length ? { "citation": citationSchema } : {})
         })}</script>
@@ -421,7 +428,6 @@ const BlogPost = () => {
           "isAccessibleForFree": true,
           "articleSection": article.category || "Health",
           "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".speakable-intro", ".speakable-takeaways", ".speakable-faq"] },
-          ...reviewSchemaFields,
           ...(citationSchema.length ? { "citation": citationSchema } : {})
         })}</script>
 
@@ -451,8 +457,7 @@ const BlogPost = () => {
           })}</script>
         )}
       </Helmet>
-      <div className="min-h-screen bg-background">
-        <div className="no-print print:hidden"><ScrollProgress /></div>
+      <div className="min-h-dvh bg-background">
         <div className="no-print print:hidden"><Header /></div>
 
         <main id="main-content" tabIndex={-1} className="outline-none">
@@ -462,31 +467,42 @@ const BlogPost = () => {
         <header className="border-b border-border/30">
           <div className="container mx-auto px-5 sm:px-6 md:px-10 max-w-[1100px]">
           <div className="max-w-[760px]">
-            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden">
-              <Link to="/" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link to="/blog" className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Guides</Link>
-              <ChevronRight className="w-3 h-3" aria-hidden="true" />
+            <nav aria-label="Breadcrumb" className="pt-4 pb-2 flex items-center gap-1.5 text-xs text-muted-foreground no-print print:hidden whitespace-nowrap overflow-hidden">
+              <Link to="/" className="hidden sm:inline hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">Home</Link>
+              <ChevronRight className="hidden sm:inline w-3 h-3" aria-hidden="true" />
+              <Link to="/blog" className={`${topicKey ? "hidden sm:inline" : ""} hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm`}>Guides</Link>
+              <ChevronRight className={`${topicKey ? "hidden sm:inline" : ""} w-3 h-3`} aria-hidden="true" />
               {topicKey && (
                 <>
-                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
-                  <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                  <Link to={`/blog/category/${topicKey}`} className="hover:text-primary transition-colors rounded-sm shrink-0">{BLOG_CATEGORY_LABELS[topicKey]}</Link>
+                  <ChevronRight className="w-3 h-3 shrink-0" aria-hidden="true" />
                 </>
               )}
-              <span className="text-foreground/70 truncate max-w-[200px]" aria-current="page">{article.title}</span>
+              <span className="text-foreground/70 truncate" aria-current="page">{article.title}</span>
             </nav>
 
             <div className="pb-6 md:pb-8">
+              {/* The site header already announces the charity; this mark brands the article only. */}
+              <img
+                data-blog-brand-badge
+                src="/brand/lwa-blog-rectangular-logo.svg"
+                width={1440}
+                height={520}
+                alt=""
+                decoding="async"
+                {...({ fetchpriority: "low" } as Record<string, string>)}
+                className="mb-3 block h-auto w-40 max-w-full sm:w-52"
+              />
               {article.category && (
                 topicKey ? (
                   <Link
                     to={`/blog/category/${topicKey}`}
-                    className="mb-3 inline-flex min-h-8 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary hover:bg-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:bg-primary/15 no-print print:hidden"
+                    className="mb-3 inline-flex min-h-11 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:bg-primary/15 no-print print:hidden"
                   >
                     {article.category}
                   </Link>
                 ) : (
-                  <span className="mb-3 inline-flex min-h-8 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary">
+                  <span className="mb-3 inline-flex min-h-11 items-center rounded-full bg-primary/[0.07] px-3 text-xs font-semibold text-primary">
                     {article.category}
                   </span>
                 )
@@ -527,7 +543,7 @@ const BlogPost = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-[65ch] text-pretty">
-                {metaDesc}
+                {illustratedGout ? article.excerpt : metaDesc}
               </p>
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 flex-wrap">
@@ -546,40 +562,42 @@ const BlogPost = () => {
                 {hasVerifiedReviewer && (
                   <>
                     <div className="hidden sm:block w-px h-8 bg-border/40" />
-                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/5 border border-primary/10 w-fit">
-                      <BookOpen className="w-3.5 h-3.5 text-primary" />
+                    <div className="flex flex-col items-start gap-2 px-4 py-3 rounded-2xl bg-primary/5 border border-primary/10 w-fit max-w-full">
+                      <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-primary" />
                       <Link to="/authors/maxwell" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
-                        Clinically reviewed by {reviewerName} (HCPC PH128483, Band 8 Advanced Practice Physiotherapist)
+                        {selfReview
+                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner). ${SELF_REVIEW_DISCLOSURE}`
+                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner)`}
                       </Link>
-                      {(blogLastReviewed || dateModifiedIso) && (
-                        <span className="text-xs text-muted-foreground">· Last reviewed {String(blogLastReviewed || dateModifiedIso).slice(0, 10)}</span>
+                      {blogLastReviewed && (
+                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed))}</span>
                       )}
                     </div>
                   </>
                 )}
 
                 {slug && (
-                  <div className="sm:ml-auto no-print print:hidden">
+                  <div className="hidden md:block sm:ml-auto no-print print:hidden">
                     <ArticleBookmarkButton slug={slug} title={article.title} prominent />
                   </div>
                 )}
               </div>
 
-              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px]" />
+              <ArticleVoiceover slug={article.slug} text={htmlContent} className="mt-4 max-w-[640px] hidden md:block" />
 
               {slug && (
-                <div className="no-print print:hidden mt-4">
-                  <SocialShareButtons title={article.title} slug={slug} excerpt={metaDesc} instance="header" variant="compact" />
+                <div className="no-print print:hidden mt-4 hidden md:block">
+                  <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header" variant="compact" />
                 </div>
               )}
 
-              <figure className="mt-4 mb-0">
+              {showCoverBanner && <figure data-article-cover-banner className="mt-4 mb-0">
                 <img
                   src={safeCoverSrc(cover.src)}
                   alt={cover.alt}
                   onError={onCoverImgError}
-                  width={1600}
-                  height={900}
+                  width={illustratedGout ? 1672 : 1600}
+                  height={illustratedGout ? 941 : 900}
                   sizes="(min-width: 800px) 760px, 100vw"
                   loading="eager"
                   decoding="async"
@@ -587,9 +605,9 @@ const BlogPost = () => {
                   className="w-full h-auto rounded-xl shadow-sm object-cover aspect-[16/9]"
                 />
                 <figcaption className="text-xs text-muted-foreground mt-1.5">
-                  {cover.credit}
+                  {illustratedGout ? "AI-generated illustration for Living With Arthritis" : cover.credit}
                 </figcaption>
-              </figure>
+              </figure>}
             </div>
           </div>
           </div>
@@ -601,10 +619,25 @@ const BlogPost = () => {
           <div className="min-w-0 max-w-[760px]">
           {directAnswer && (
             <AnswerBox
-              question={article.title.replace(/[?.!]+$/, "").trim() + "?"}
+              question={slug === "pip-for-arthritis-uk" ? PIP_ANSWER_HEADING : article.title.replace(/[?.!]+$/, "").trim() + "?"}
             >
-              {directAnswer}
+              {readableParagraphs(directAnswer).map((paragraph, index) => <p key={index} className="mb-4 last:mb-0">{paragraph}</p>)}
             </AnswerBox>
+          )}
+          <aside className="my-6 rounded-xl border border-border bg-muted/40 p-4 text-sm" aria-label="Follow Living With Arthritis">
+            <p className="font-medium text-foreground">Follow Living With Arthritis for free, NHS-based tips on joints, strength and healthy ageing.</p>
+            <p className="mt-2 flex flex-wrap gap-3">
+              <a className="underline" href={FACEBOOK_PAGE_URL}>Facebook</a>
+              <a className="underline" href={SOCIAL_LINKS.youtube.url}>YouTube</a>
+            </p>
+          </aside>
+          <div className="md:hidden no-print print:hidden space-y-3 mb-6">
+            {slug && <ArticleBookmarkButton slug={slug} title={article.title} prominent />}
+            <ArticleVoiceover id="listen-mobile" slug={article.slug} text={htmlContent} className="max-w-[640px]" />
+            {slug && <SocialShareButtons title={article.title} slug={slug} image={coverAbsolute} excerpt={metaDesc} instance="header-mobile" variant="compact" />}
+          </div>
+          {keyTakeaways.length >= 3 && (
+            <KeyTakeaways html="" title={article.title} items={keyTakeaways} heading={editorialReviewNote ? "Key takeaways" : "Key clinical takeaways"} />
           )}
 
           {/* Print header: only visible when saving to PDF / printing */}
@@ -615,13 +648,15 @@ const BlogPost = () => {
             </div>
             {hasVerifiedReviewer && (
               <div className="text-[10px] mt-1">
-                Reviewed by {reviewerName}, {reviewerCreds}
+                {selfReview
+                  ? `Written and reviewed by ${reviewerName}, ${reviewerCreds}. ${SELF_REVIEW_DISCLOSURE}`
+                  : `Reviewed by ${reviewerName}, ${reviewerCreds}`}
               </div>
             )}
           </div>
 
           <div className="no-print mb-6 flex flex-wrap justify-end gap-2">
-            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} />
+            <BlogPdfDownload title={article.title} html={htmlContent} slug={slug ?? "article"} dateLine={pdfDateLine} />
             <Button
               variant="outline"
               size="sm"
@@ -633,18 +668,21 @@ const BlogPost = () => {
             </Button>
           </div>
 
+          {editorialReviewNote && <aside className="my-6 rounded-xl border border-amber-500/30 p-5 text-sm" aria-label="Editorial revision and clinical review">{editorialReviewNote}</aside>}
           {hasVerifiedReviewer && (
             <MedicalReviewBadge
               reviewer={reviewerName}
-              title="First Contact Practitioner"
+              title="Band 8 Advanced Physiotherapy Practitioner"
               credential="HCPC PH128483"
               authorSlug="maxwell"
               date={updatedDate ?? publishDate}
+              selfReview={selfReview}
             />
           )}
 
+          {slug && <ClusterCanonicalNotice path={`/blog/${slug}`} />}
           {slug === 'cauda-equina-warning-signs-uk' && <CaudaEquinaQuestions />}
-          <KeyTakeaways html={htmlContent} title={article.title} />
+          {!illustratedGout && keyTakeaways.length < 3 && <KeyTakeaways html={htmlContent} title={article.title} />}
           <div className="lg:hidden">
             <TableOfContents html={htmlWithIds} variant="inline" />
           </div>
@@ -693,8 +731,14 @@ const BlogPost = () => {
                 />
               </ViewportSection>
             )}
-            {htmlAfterStrip && (
-              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlAfterStrip)) }} />
+            {htmlAfterA && (
+              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlAfterA)) }} />
+            )}
+            {slug && htmlAfterB && (
+              <RecommendedNextStep path={`/blog/${slug}`} context={`${article.title} ${article.keywords ?? ""}`} placement="mid" />
+            )}
+            {htmlAfterB && (
+              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlAfterB)) }} />
             )}
 
             {relatedImages[1] && (
@@ -716,8 +760,18 @@ const BlogPost = () => {
             )}
           </section>
 
-          <ArticleFaqSection faqs={faqs} />
+          {slug && BLOG_VIDEOS[slug] && (
+            <ViewportSection fallback={<div data-testid="article-video-placeholder" className="min-h-[760px]" />} rootMargin="200px 0px">
+              <ArticleVideo key={slug} video={BLOG_VIDEOS[slug]} />
+            </ViewportSection>
+          )}
+          {slug && <GeoPageActions path={`/blog/${slug}`} title={article.title} />}
+          {!illustratedGout && <ArticleFaqSection faqs={faqs} />}
+          {slug && (
+            <RecommendedNextStep path={`/blog/${slug}`} context={`${article.title} ${article.keywords ?? ""}`} placement="end" />
+          )}
             {slug && (
+              <ViewportSection>
               <ClusterRelatedLinks
                 slug={slug}
                 title={article.title}
@@ -725,6 +779,7 @@ const BlogPost = () => {
                 category={article.category}
                 keywords={article.keywords}
               />
+              </ViewportSection>
             )}
 
 
@@ -777,7 +832,7 @@ const BlogPost = () => {
               html={htmlContent}
               slug={slug ?? "article"}
               label="Download this guide (PDF)"
-              dateLine={`Last reviewed: ${blogLastReviewed || dateModifiedIso || article.date} · Downloaded: ${new Date().toLocaleDateString("en-GB")}`}
+              dateLine={pdfDateLine}
             />
           </section>
 
@@ -840,9 +895,11 @@ const BlogPost = () => {
         {slug && (
           <DisclaimerStripShown>
           <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8 no-print">
+            <UrgentHelpAndSources path={`/blog/${slug}`} />
             <EducationalDisclaimerBox
               lastReviewed={blogLastReviewed}
-              reviewStatus="reviewed"
+              reviewStatus={editorialReviewNote ? "pending" : "reviewed"}
+              pendingText={editorialReviewNote}
             />
             {getClusterForPath(`/blog/${slug}`) && (
               <ViewportSection>
@@ -873,7 +930,7 @@ const BlogPost = () => {
             />
             <NextReadStrip currentPath={`/blog/${slug}`} heading="Keep reading arthritis insights" />
           </ViewportSection>
-          <Footer />
+          <ViewportSection><Footer /></ViewportSection>
         </div>
 
       </div>

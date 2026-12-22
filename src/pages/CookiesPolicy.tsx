@@ -39,14 +39,14 @@ const CookiesPolicy = () => (
         <meta property="og:image:alt" content="Cookies Policy | Living With Arthritis" />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageHero
         gradient="from-muted/30 via-background to-muted/10"
         pattern="dots"
         badge={
           <Badge className="bg-muted text-muted-foreground border-0 text-xs font-bold px-3 py-1.5">
-            <FileText className="w-3 h-3 mr-1.5" /> Last updated: March 2026
+            <FileText aria-hidden="true" className="w-3 h-3 mr-1.5" /> Last updated: March 2026
           </Badge>
         }
         title="Cookies Policy"
@@ -75,7 +75,7 @@ const CookiesPolicy = () => (
             <p>These cookies allow us to remember your preferences and choices (such as your language or region) to provide a more personalised experience. They may also be used to provide services you have requested, such as remembering items in a donation form.</p>
 
             <h3 className="text-lg font-semibold text-foreground mt-5 mb-2">Analytics Cookies</h3>
-            <p>We use analytics cookies to understand how visitors interact with our website. This helps us improve our content, navigation and overall experience. The information collected is aggregated and anonymous. We do not use this data to identify individual visitors.</p>
+            <p>Google Analytics and the optional analytics tools controlled by this site start only if you choose Accept All or turn on Analytics in Customise. Essential Only keeps those tools off. A Marketing-only choice does not turn on Google Analytics. If both categories are on, Google may also use advertising cookies.</p>
 
             <h3 className="text-lg font-semibold text-foreground mt-5 mb-2">Payment Cookies</h3>
             <p>Donations open our GoFundMe campaign in a new tab. GoFundMe may set its own cookies on that site. We do not take card payments on this website.</p>
@@ -85,7 +85,8 @@ const CookiesPolicy = () => (
             <h2 className="text-xl font-bold text-foreground mt-8 mb-3">3. Third-Party Cookies</h2>
             <p>Some cookies on our site are set by third-party services that appear on our pages. We do not control these cookies. The third parties we work with include:</p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
-                            <li><strong>Google Fonts:</strong> For typography delivery (no tracking cookies set).</li>
+                            <li><strong>Weglot:</strong> Provides optional machine translation of our pages. It loads only if you accept cookies. It sends page content to Weglot's servers to translate it and stores your chosen language in your browser. Translations are automatic and may contain errors.</li>
+                            <li><strong>Fonts:</strong> Our typeface is self-hosted on this website, so no font files are loaded from Google or any other third party.</li>
             </ul>
           </section>
 

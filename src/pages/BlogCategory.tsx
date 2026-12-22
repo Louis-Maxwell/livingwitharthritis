@@ -1,4 +1,5 @@
 import { useParams, Navigate } from "react-router-dom";
+import NotFound from "./NotFound";
 import { Helmet } from "react-helmet-async";
 import BlogIndex from "./BlogIndex";
 import SeoHead from "@/components/SeoHead";
@@ -14,7 +15,7 @@ import {
 
 const validCategories = new Set<string>(BLOG_CATEGORY_KEYS);
 
-const CATEGORY_META = categoryMeta as Record<BlogCategoryKey, { title: string; description: string }>;
+const CATEGORY_META = categoryMeta as Record<BlogCategoryKey, { title: string; heading: string; description: string }>;
 
 const BlogCategory = () => {
   const { category } = useParams<{ category: string }>();
@@ -31,7 +32,7 @@ const BlogCategory = () => {
 
   if (!category || !canonicalKey) {
     const legacy = LEGACY_BLOG_CATEGORY_KEYS[key];
-    return <Navigate to={legacy ? `/blog/category/${legacy}` : "/blog"} replace />;
+    return legacy ? <Navigate to={`/blog/category/${legacy}`} replace /> : <NotFound />;
   }
 
   const meta = CATEGORY_META[canonicalKey];
@@ -86,7 +87,10 @@ const BlogCategory = () => {
       )}
       <BlogIndex
         initialCategory={category}
-        heroTitle={meta?.title}
+        // H1 must differ from the <title> (Semrush flagged all 9 category
+        // pages as duplicate h1/title): the heading is the plain topic
+        // label, the title keeps ": UK Guides" + the site name.
+        heroTitle={meta?.heading ?? meta?.title}
         heroSubtitle={meta?.description}
       />
     </>

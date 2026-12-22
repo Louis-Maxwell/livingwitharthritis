@@ -1,0 +1,49 @@
+{
+  "heading": "Find arthritis information and support",
+  "intro": "Choose what you are looking for and go straight to the relevant page.",
+  "resources": [
+    {
+      "title": "Guides, tools and downloads",
+      "description": "Browse arthritis guides, printable resources and online tools.",
+      "path": "/resource-centre"
+    },
+    {
+      "title": "Exercise and gentle movement",
+      "description": "Browse exercise guides by joint and find gentler ways to get started.",
+      "path": "/exercises"
+    },
+    {
+      "title": "Benefits and PIP information",
+      "description": "Find information on PIP for arthritis, the claims process and supporting evidence.",
+      "path": "/guides/benefits-pip"
+    },
+    {
+      "title": "Community support resources",
+      "description": "Find community features, information and links to support resources.",
+      "path": "/community"
+    }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "faqs": [
+    {
+      "title": "Where can I find something to print or download?",
+      "description": "Go to the Resource Centre for printable resources and longer PDF guides.",
+      "path": "/resource-centre"
+    },
+    {
+      "title": "Where can I find exercises for a particular joint?",
+      "description": "The Exercise Hub groups its guides by joint, so you can start with the area you want to read about.",
+      "path": "/exercises"
+    },
+    {
+      "title": "Where can I find information about benefits and PIP?",
+      "description": "The benefits and PIP guide explains the application process and has links to further help.",
+      "path": "/guides/benefits-pip"
+    },
+    {
+      "title": "How can I ask Living With Arthritis a question?",
+      "description": "Use the Contact page to see the available ways to get in touch.",
+      "path": "/contact"
+    }
+  ]
+}

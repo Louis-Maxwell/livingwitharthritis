@@ -20,9 +20,10 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_SYMPTOM_CHECKER } from "@/data/clinical/ukCitations";
+import { enforceTitle } from "@/lib/seoMeta";
 
 const PAGE_URL = "https://livingwitharthritis.org.uk/symptom-checker";
-const TITLE = "Arthritis Symptom Checker (UK) — Educational Guide Finder";
+const TITLE = "Arthritis Symptom Checker";
 const DESCRIPTION =
   "Free UK arthritis symptom checker: urgent red-flag screen, joint areas, duration and severity. Get educational links to condition hubs, exercise, diet and PIP — not a diagnosis.";
 
@@ -72,24 +73,24 @@ export default function SymptomChecker() {
   return (
     <>
       <Helmet>
-        <title>{TITLE} | Living With Arthritis</title>
+        <title>{enforceTitle(TITLE, { route: "/symptom-checker" })}</title>
         <meta name="description" content={DESCRIPTION} />
         <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-        <meta property="og:title" content={`${TITLE} | Living With Arthritis`} />
+        <meta property="og:title" content={enforceTitle(TITLE, { route: "/symptom-checker" })} />
         <meta property="og:description" content={DESCRIPTION} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:locale" content="en_GB" />
         <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${TITLE} | Living With Arthritis`} />
+        <meta name="twitter:title" content={enforceTitle(TITLE, { route: "/symptom-checker" })} />
         <meta name="twitter:description" content={DESCRIPTION} />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <script type="application/ld+json">{JSON.stringify(webPageJsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb
           segments={[
@@ -119,9 +120,10 @@ export default function SymptomChecker() {
           >
             <p className="text-base sm:text-lg text-foreground leading-relaxed">
               Use this checker to organise symptoms and open relevant Living With Arthritis guides on conditions,
-              exercise, diet and PIP. If you have emergency symptoms such as a suddenly hot red joint with fever, or
-              loss of bladder or bowel control with back pain, call <strong>999</strong>. For urgent non-emergency
-              advice, contact <strong>NHS 111</strong>. This tool does not diagnose arthritis.
+              exercise, diet and PIP. A hot swollen joint or sudden severe joint pain needs an urgent GP
+              appointment or NHS 111, even without fever. Go to A&amp;E or call 999 for severe joint injury
+              with inability to bear weight, or new bladder/bowel changes or saddle numbness with back pain.
+              Call 999 for life-threatening symptoms. This tool cannot diagnose arthritis or rule out an emergency.
             </p>
           </aside>
 
@@ -129,7 +131,7 @@ export default function SymptomChecker() {
             <MedicalDisclaimerStrip variant="tool" />
           </div>
           <DisclaimerStripShown>
-          <EducationalDisclaimerBox lastReviewed="2026-09-21" />
+          <EducationalDisclaimerBox reviewStatus="pending" />
           <TopicClusterNav path="/symptom-checker" />
           </DisclaimerStripShown>
           <ArticleCitations citations={CITATIONS_SYMPTOM_CHECKER} />

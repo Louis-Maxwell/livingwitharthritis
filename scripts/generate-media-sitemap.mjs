@@ -8,7 +8,10 @@ export function imageSitemap(xml) {
     const loc = match[1].match(/<loc>([^<]+)<\/loc>/)?.[1];
     const images = match[1].match(/<image:image>[\s\S]*?<\/image:image>/g) ?? [];
     if (!loc || !images.length) return [];
-    return [`  <url><loc>${loc}</loc>${images.join('')}</url>`];
+    // Carry the canonical sitemap's lastmod; omit it when unknown rather
+    // than stamping the build date (a build is not a content change).
+    const lastmod = match[1].match(/<lastmod>\s*(\d{4}-\d{2}-\d{2})\s*<\/lastmod>/)?.[1];
+    return [`  <url><loc>${loc}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${images.join('')}</url>`];
   });
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries.join('\n')}\n</urlset>\n`;
 }

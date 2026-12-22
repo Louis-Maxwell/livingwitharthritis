@@ -33,7 +33,6 @@ const StripeDonationModal = ({ isOpen, onClose, amount, currency, fundType, recu
       case "research": return "Arthritis Research Fund";
       case "support": return "Patient Support Fund";
       case "helpline": return "Helpline Support";
-      case "zakat": return "Zakat Appeal";
       default: return "General Donation";
     }
   };
@@ -46,7 +45,7 @@ const StripeDonationModal = ({ isOpen, onClose, amount, currency, fundType, recu
         <div className="bg-gradient-to-br from-primary/12 via-primary/6 to-accent px-6 pt-8 pb-6 border-b border-border/30">
           <DialogHeader>
             <div className="inline-flex items-center gap-2 bg-primary/10 text-foreground text-xs font-semibold px-3 py-1.5 rounded-full w-fit mb-3">
-              {recurring ? <RefreshCw className="w-3.5 h-3.5" /> : <Heart className="w-3.5 h-3.5" />}
+              {recurring ? <RefreshCw aria-hidden="true" className="w-3.5 h-3.5" /> : <Heart aria-hidden="true" className="w-3.5 h-3.5" />}
               {recurring ? "Monthly Giving" : "Thank You"}
             </div>
             <DialogTitle className="text-xl font-bold text-foreground">
@@ -78,7 +77,7 @@ const StripeDonationModal = ({ isOpen, onClose, amount, currency, fundType, recu
                 onClose();
               }}
             >
-              <Heart className="w-4 h-4 mr-2" />
+              <Heart aria-hidden="true" className="w-4 h-4 mr-2" />
               Donate on GoFundMe
               <ExternalLink className="w-4 h-4 ml-2" aria-hidden="true" />
               <span className="sr-only"> (opens in a new tab)</span>

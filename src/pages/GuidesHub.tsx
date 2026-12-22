@@ -7,8 +7,8 @@ import PageHero from "@/components/ui/PageHero";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import TopicClusterLinks from "@/components/seo/TopicClusterLinks";
 import { ArrowRight, BookOpen } from "lucide-react";
+import { dailyTips } from "@/data/dailyTips";
 import {
   GUIDE_REGISTRY,
   type GuideCluster,
@@ -41,7 +41,7 @@ const GuidesHub = () => {
   return (
     <>
       <Helmet>
-        <title>Arthritis Guides Hub | Living With Arthritis</title>
+        <title>Arthritis Guides: Exercise, Diet and Pain Relief</title>
         <meta
           name="description"
           content="Browse clinician-written UK arthritis guides: PIP and benefits, exercise, diet, pain relief, newly diagnosed steps, and navigating NHS care."
@@ -77,11 +77,10 @@ const GuidesHub = () => {
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/guides" />
       </Helmet>
 
       <Header />
-      <main id="main-content" className="min-h-screen bg-background text-foreground">
+      <main id="main-content" className="min-h-dvh bg-background text-foreground">
         <PageBreadcrumb segments={[{ label: "Guides" }]} />
         <PageHero
           badge={
@@ -114,7 +113,7 @@ const GuidesHub = () => {
           </p>
           <nav aria-label="Related hubs" className="flex flex-wrap gap-2 text-sm">
             <Link to="/exercises" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">Exercise hub</Link>
-            <Link to="/diet" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">Diet hub</Link>
+            <Link to="/guides/diet" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">Diet hub</Link>
             <Link to="/guides/benefits-pip" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">Benefits &amp; PIP</Link>
             <Link to="/blog" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">Blog</Link>
             <Link to="/editorial-standards" className="rounded-full border border-border/60 px-3 py-1.5 hover:border-primary/40 hover:text-primary">How we write</Link>
@@ -125,7 +124,7 @@ const GuidesHub = () => {
               Popular guides
             </h2>
             <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
-              Free starting points most UK readers ask for — clinically reviewed, no sign-up.
+              Free starting points most UK readers ask for — each guide shows its review status, no sign-up.
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               <Link
@@ -179,6 +178,78 @@ const GuidesHub = () => {
             </div>
           </section>
 
+          <section aria-labelledby="condition-guides-heading" className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <h2 id="condition-guides-heading" className="text-lg font-semibold mb-1">
+              Condition guides
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
+              Start with the two main types of arthritis, then explore the topic guides below.
+            </p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <Link
+                to="/conditions/osteoarthritis"
+                className="group rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                <p className="text-xs font-bold uppercase tracking-wide text-primary mb-1">Condition</p>
+                <p className="font-semibold text-foreground group-hover:text-primary">
+                  Osteoarthritis: symptoms, causes and treatment
+                </p>
+                <p className="text-sm text-muted-foreground mt-1">
+                  Symptoms, causes and diagnosis, treatment options, and when to seek help.
+                </p>
+              </Link>
+              <Link
+                to="/conditions/rheumatoid-arthritis"
+                className="group rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                <p className="text-xs font-bold uppercase tracking-wide text-primary mb-1">Condition</p>
+                <p className="font-semibold text-foreground group-hover:text-primary">
+                  Rheumatoid arthritis: symptoms, causes and treatment
+                </p>
+                <p className="text-sm text-muted-foreground mt-1">
+                  Symptoms, causes and diagnosis, treatment options, and when to seek help.
+                </p>
+              </Link>
+            </div>
+          </section>
+
+          <section aria-labelledby="daily-tips-heading" className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <h2 id="daily-tips-heading" className="text-lg font-semibold mb-1">
+              Daily tips for joint health
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
+              Short daily-living ideas for mornings, movement, food, hydration, sleep and pacing.
+            </p>
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <li>
+                <Link to="/daily-tips/overview" className="group block h-full rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span className="font-semibold text-foreground group-hover:text-primary">Daily tips overview: small habits for joint health</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Start here for the full set of daily-living tips.</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/daily-tips/daily-living" className="group block h-full rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span className="font-semibold text-foreground group-hover:text-primary">Daily living for joint health</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Movement, food, hydration, rest and pacing habits for everyday life.</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/daily-tips/health-tips" className="group block h-full rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span className="font-semibold text-foreground group-hover:text-primary">Health tips for living with arthritis</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">Everyday health habits to support joints, energy and mood.</span>
+                </Link>
+              </li>
+              {dailyTips.map((tip) => (
+                <li key={tip.slug}>
+                  <Link to={`/daily-tips/${tip.slug}`} className="group block h-full rounded-xl border border-border/60 bg-background p-4 hover:border-primary/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                    <span className="font-semibold text-foreground group-hover:text-primary">{tip.title} daily tip for arthritis</span>
+                    <span className="mt-1 block text-sm text-muted-foreground">{tip.desc}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+
           {CLUSTER_ORDER.map((cluster) => {
             const guides = byCluster(cluster);
             if (!guides.length) return null;
@@ -213,7 +284,6 @@ const GuidesHub = () => {
             );
           })}
         </section>
-        <div className="container mx-auto px-4"><TopicClusterLinks /></div>
       </main>
       <InternalLinks />
       <Footer />

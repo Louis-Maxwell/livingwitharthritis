@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { getClustersForArticle, scoreCandidate } from "@/lib/relatedClusters";
+import { relatedBlogPosts } from "@/lib/relatedBlogPosts.mjs";
 import type { BlogPost } from "@/lib/blog/schema";
 
 export { readEmbeddedBlogArticle } from "@/lib/embeddedBlogArticle";
@@ -13,7 +13,7 @@ export { useBlogArticle } from "./useBlogArticle";
 export function useBlogArticlesList() {
   return useQuery({
     queryKey: ["blog_articles_list"],
-    queryFn: async () => (await import("@/lib/blog/catalog")).getBlogCatalog(),
+    queryFn: async () => (await import("@/lib/blog/catalog")).getListedBlogCatalog(),
   });
 }
 
@@ -21,7 +21,7 @@ export function useBlogArticlesList() {
 export function useFeaturedArticles(limit = 3) {
   return useQuery({
     queryKey: ["blog_articles_featured", limit],
-    queryFn: async () => (await import("@/lib/blog/catalog")).getBlogCatalog().slice(0, limit),
+    queryFn: async () => (await import("@/lib/blog/catalog")).getListedBlogCatalog().slice(0, limit),
   });
 }
 
@@ -30,9 +30,9 @@ export function useConditionArticles(categories: string[] = [], limit = 4) {
   return useQuery({
     queryKey: ["blog_articles_by_categories", categories, limit],
     queryFn: async () => {
-      const { expandCategoryAliases, getBlogCatalog } = await import("@/lib/blog/catalog");
+      const { expandCategoryAliases, getListedBlogCatalog } = await import("@/lib/blog/catalog");
       const aliases = expandCategoryAliases(categories);
-      return getBlogCatalog()
+      return getListedBlogCatalog()
         .filter((article) => (categories.length === 0 ? true : aliases.has(article.category)))
         .slice(0, limit);
     },
@@ -76,48 +76,12 @@ export function useRelatedArticles(currentSlug: string, options: RelatedArticles
       seedTitle ?? null,
     ],
     queryFn: async () => {
-      const { getBlogCatalog, getBlogMeta } = await import("@/lib/blog/catalog");
-      let sourceClusters: string[] = seedClusters ?? [];
-      let sourceCategory: string | null = seedCategory ?? null;
-
-      const current = getBlogMeta(currentSlug) ?? null;
-      if (current && (sourceClusters.length === 0 || !sourceCategory)) {
-        sourceCategory = sourceCategory ?? current.category ?? null;
-        if (sourceClusters.length === 0) sourceClusters = getClustersForArticle(current);
-      }
-      if (sourceClusters.length === 0) {
-        sourceClusters = getClustersForArticle({
-          title: seedTitle,
-          excerpt: seedExcerpt,
-          category: sourceCategory,
-          keywords: seedKeywords,
-        });
-      }
-
-      const candidates: RelatedArticle[] = getBlogCatalog()
-        .filter((a) => a.slug !== currentSlug)
-        .map((a) => ({
-          slug: a.slug,
-          title: a.title,
-          excerpt: a.excerpt,
-          date: a.date,
-          category: a.category,
-          keywords: a.keywords,
-        }));
-
-      const scored = candidates
-        .map((article) => ({ article, score: scoreCandidate(article, sourceClusters, sourceCategory) }))
-        .sort((a, b) => {
-          if (b.score !== a.score) return b.score - a.score;
-          return (b.article.date ?? "").localeCompare(a.article.date ?? "");
-        });
-
-      const top = scored.filter((s) => s.score > 0).slice(0, 3);
-      if (top.length >= 3) return top.map((s) => s.article);
-
-      const picked = new Set(top.map((t) => t.article.slug));
-      const filler = candidates.filter((c) => !picked.has(c.slug)).slice(0, 3 - top.length);
-      return [...top.map((s) => s.article), ...filler];
+      const { getListedBlogCatalog, getBlogMeta } = await import("@/lib/blog/catalog");
+      const current = getBlogMeta(currentSlug) ?? {
+        slug: currentSlug, title: seedTitle || '', excerpt: seedExcerpt || '',
+        category: seedCategory || '', keywords: seedKeywords || '',
+      };
+      return relatedBlogPosts(current, getListedBlogCatalog());
     },
   });
 }

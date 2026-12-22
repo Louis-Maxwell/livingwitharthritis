@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import REVIEW_RECORDS from "@/data/reviewRecords.json";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
@@ -15,6 +16,14 @@ import {
 } from "@/data/healthTopics";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
+
+/** Consolidated topics whose primary page is the condition guide (301s in
+    seoRedirects); library cards link straight to the primary. */
+const LIBRARY_PRIMARY_LINKS: Record<string, string> = {
+  arthritis: "/conditions/arthritis",
+  osteoarthritis: "/conditions/osteoarthritis",
+  "rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
+};
 
 const Library = () => {
   const [query, setQuery] = useState("");
@@ -84,18 +93,19 @@ const Library = () => {
 
       <Header />
 
-      <main id="main-content" className="min-h-screen bg-background text-foreground">
+      <main id="main-content" className="min-h-dvh bg-background text-foreground">
         <PageHero
           badge={
             <span className="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary bg-primary/10 rounded-full">
               Knowledge Base
             </span>
           }
-          title="UK arthritis health library"
+          title="Arthritis health library for the UK"
           subtitle="Plain-English explanations of conditions, medications, supplements and treatments — including fibromyalgia, osteoarthritis and common UK medicines."
         />
 
-        <section className="container mx-auto px-6 sm:px-8 lg:px-16 max-w-6xl py-12">
+        <section aria-labelledby="library-topics-heading" className="container mx-auto px-6 sm:px-8 lg:px-16 max-w-6xl py-12">
+          <h2 id="library-topics-heading" className="text-2xl font-semibold mb-6">Browse health topics</h2>
           <div className="relative mb-6">
             <Search
               className="absolute start-4 top-1/2 -translate-y-1/2 text-muted-foreground"
@@ -143,7 +153,7 @@ const Library = () => {
               {filtered.map((topic) => (
                 <Link
                   key={topic.slug}
-                  to={`/library/${topic.slug}`}
+                  to={LIBRARY_PRIMARY_LINKS[topic.slug] ?? `/library/${topic.slug}`}
                   className="group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-2xl"
                 >
                   <Card className="h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-lg border-border/70 hover:border-primary/40">
@@ -164,7 +174,7 @@ const Library = () => {
                       )}
                       <span className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-primary">
                         Read topic
-                        <ArrowRight
+                        <ArrowRight aria-hidden="true"
                           size={14}
                           className="transition-transform group-hover:translate-x-1"
                         />
@@ -176,7 +186,7 @@ const Library = () => {
             </div>
           )}
           <div className="mt-14 space-y-6 max-w-3xl">
-            <EducationalDisclaimerBox lastReviewed="2026-09-18" />
+            <EducationalDisclaimerBox lastReviewed={REVIEW_RECORDS.pages["/library"]} />
             <TopicClusterNav path="/library" />
             <nav
               aria-label="Related arthritis pillars"
@@ -202,7 +212,7 @@ const Library = () => {
                   </Link>
                 </li>
                 <li>
-                  <Link className="text-primary hover:underline font-medium" to="/benefits-pip">
+                  <Link className="text-primary hover:underline font-medium" to="/guides/benefits-pip">
                     Benefits &amp; PIP
                   </Link>
                 </li>

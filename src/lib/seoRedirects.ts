@@ -7,6 +7,7 @@
  * source of truth when the host honours it.
  */
 import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
+import prerenderRoutes from "@/data/prerender-routes.generated.json";
 import blogSlugsGenerated from "@/data/blog-slugs.generated.json";
 import { ukCities } from "@/data/ukCities";
 import {
@@ -24,11 +25,13 @@ const PUBLISHED_BLOG_SLUGS = new Set(
 export const CITY_HUB_ALIASES: Record<string, string> = {
   stockport: "manchester",
   stirling: "glasgow",
-  winchester: "southampton",
+  // southampton/cambridge/wolverhampton hubs are noindex thin doorways →
+  // alias GSC soft-404s onto nearby indexable city hubs instead.
+  winchester: "portsmouth",
   bradford: "leeds",
-  "milton-keynes": "cambridge",
+  "milton-keynes": "london",
   oswestry: "stoke-on-trent",
-  shrewsbury: "wolverhampton",
+  shrewsbury: "birmingham",
 };
 
 const EXERCISE_TYPES = new Set([
@@ -60,15 +63,113 @@ const JOINT_EXERCISE_HUB: Record<string, string> = {
   back: "/exercises",
 };
 
+const LIVE_PATHS = new Set(
+  (prerenderRoutes as string[])
+    .filter((path): path is string => typeof path === "string")
+    .map((path) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path)),
+);
+
+const CANONICAL_PREFIX_ORDER = [
+  "guides",
+  "conditions",
+  "exercises",
+  "faq",
+  "library",
+  "supplements",
+] as const;
+
+function canonicalPathForKnownSlug(slug: string): string | null {
+  for (const prefix of CANONICAL_PREFIX_ORDER) {
+    const candidate = `/${prefix}/${slug}`;
+    if (!LIVE_PATHS.has(candidate)) continue;
+    if (EXACT_SEO_REDIRECTS[candidate]) {
+      // Never treat a redirect stub as the canonical home.
+      continue;
+    }
+    return candidate;
+  }
+  return null;
+}
+
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
+  "/tracker": "/resources/symptom-flare-tracker",
+  "/pip": "/guides/benefits-pip",
+  "/authors/louis-maxwell": "/authors/maxwell",
+  "/reviewers/louis-maxwell": "/authors/maxwell",
+  "/reviewers/maxwell": "/authors/maxwell",
+  "/blog/knee-arthritis-exercises": "/guides/knee-exercises-for-osteoarthritis",
+  "/blog/knee-arthritis-exercises-uk": "/guides/knee-exercises-for-osteoarthritis",
+  // Pillar consolidation 2026-10-31: thin duplicate hubs merged into the
+  // full pillar guides; the old OA blog slug never had a post.
+  "/diet": "/guides/diet",
+  "/benefits-pip": "/guides/benefits-pip",
+  "/blog/osteoarthritis-guide": "/conditions/osteoarthritis",
   // Paused placeholder pages removed 2026-09 (shop never launched, buddy
   // matching and podcast not running). 301 to the closest live page.
   "/shop": "/supplements",
+  // Legacy WordPress/WooCommerce URLs (GSC Page indexing, 14 Dec 2026 data:
+  // soft-404 + blocked-by-robots groups). No shop/account/checkout route
+  // exists on this site, so these 301 to the closest live equivalent and
+  // stay crawlable (not robots-blocked) so Google can recrawl and drop them.
+  "/cart": "/supplements",
+  "/checkout": "/donate",
+  "/my-account": "/community",
+  "/product-category": "/supplements",
+  "/author/admin": "/authors/maxwell",
+  // Duplicate without canonical (GSC: Google chose a different canonical):
+  // calcific tendinitis rendered the calcific periarthritis page verbatim.
+  "/conditions/calcific-tendinitis": "/conditions/calcific-periarthritis",
   "/buddy": "/community/connect-groups",
   "/buddy/match": "/community/connect-groups",
   "/podcasts": "/community",
+  // Bing Webmaster 13 Dec 2026: legacy URLs Bing still crawls with no
+  // route. 301 to the closest live canonical page; kept out of sitemaps.
+  "/connect": "/community/connect-groups",
+  "/nhs-waiting-list-help": "/arthritis-waiting-list-help",
+  "/about-arthritis": "/conditions/arthritis",
+  "/pain-journal": "/resources/symptom-flare-tracker",
+  "/ai-safety": "/ai-guidelines",
+  // Superseded by Louis's reviewed gout guide (12 Dec 2026).
+  "/blog/lwa-archive-gout-causes-symptoms-and-treatment": "/blog/gout-symptoms-treatment-self-management",
   "/exercise-hub": "/exercises",
   "/conditions": "/conditions/arthritis",
+  // Flagship consolidation (Dec 2026, confirmed by Louis): "arthritis" /
+  // "what is arthritis" has one flagship — /conditions/arthritis. The
+  // blog and library duplicates retire here. Their source files stay
+  // published in data, as with /blog/knee-arthritis-exercises-uk, so the
+  // redirect tables and catalog stay consistent; the gate, sitemap and
+  // listings all treat these as retired.
+  "/library/arthritis": "/conditions/arthritis",
+  // OA/RA cannibalisation consolidation (14 Dec 2026, approved by Louis):
+  // the condition pages are the primaries; the thin library notes retire
+  // here. Source topics stay in data, as with /library/arthritis above.
+  "/library/osteoarthritis": "/conditions/osteoarthritis",
+  "/library/rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
+  "/blog/what-is-arthritis": "/conditions/arthritis",
+  "/blog/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // The statistics archive post was merged into "what is arthritis" in
+  // Oct 2026; that guide is now the flagship, so the statistics slug
+  // hops directly there (single hop).
+  "/blog/lwa-archive-arthritis-statistics-in-the-uk": "/conditions/arthritis",
+  // Bare slugs, as with "/knee-arthritis-exercises-uk" above: the shared
+  // map lists /{slug} -> /blog/{slug} for every published slug, and the
+  // resolver collapses that hop to the flagship — so the bare slug must
+  // be an exact entry too, or the map/resolver lockstep test fails.
+  "/what-is-arthritis": "/conditions/arthritis",
+  "/lwa-archive-what-is-arthritis": "/conditions/arthritis",
+  // /arthritis is already a client-side Navigate in App.tsx; listed here
+  // so the shared map (and public/_redirects) is the single registry.
+  "/arthritis": "/conditions/arthritis",
+  // Arthritis treatment consolidation (Dec 2026, clinically reviewed by
+  // Louis): the blog treatment hub retires into the dedicated
+  // /conditions/arthritis-treatment page. Source post stays published in
+  // data, as with the flagship consolidation above; gate, sitemap and
+  // listings treat it as retired. Bare/archive slugs are exact entries
+  // too, or the map/resolver lockstep test fails.
+  "/blog/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/arthritis-treatment-hub": "/conditions/arthritis-treatment",
+  "/blog/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
+  "/lwa-archive-arthritis-treatment-options": "/conditions/arthritis-treatment",
   "/about-us": "/about",
   "/trust-credibility": "/trust",
   "/medical-disclaimer": "/disclaimer",
@@ -76,7 +177,8 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/privacy-policy": "/privacy",
   "/cookies-policy": "/cookies",
   "/terms-conditions": "/terms",
-  "/zakat": "/zakat-appeal",
+  "/zakat": "/donate",
+  "/zakat-appeal": "/donate",
   "/es/corporate-partnerships": "/corporate-partnerships",
   "/fr/corporate-partnerships": "/corporate-partnerships",
   "/de/corporate-partnerships": "/corporate-partnerships",
@@ -86,7 +188,7 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/library/rheumatoid-arthritis-hub": "/conditions/rheumatoid-arthritis",
   "/library/pain-management-hub": "/guides/arthritis-pain-relief",
   "/library/exercise-hub": "/exercises",
-  "/library/nutrition-hub": "/diet",
+  "/library/nutrition-hub": "/guides/diet",
   // Duplicate without canonical — keep one clear glucosamine URL.
   // Blog taxonomy v2 (Oct 2026): old category hubs -> new primary categories.
   "/blog/category/nutrition": "/blog/category/diet-lifestyle",
@@ -97,18 +199,40 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/blog/category/treatment": "/blog/category/treatments",
   "/blog/category/frailty": "/blog/category/exercise",
   "/library/glucosamine": "/supplements/glucosamine",
+  // Crawl hygiene Nov 2026: typo / duplicate library topics + noindex doorways
+  // consolidate to canonical pages so crawlers stop wasting budget.
+  "/library/mtx-methotrexal": "/library/methotrexate",
+  "/library/osteoporosis-osteoporosis": "/library/osteoporosis",
+  "/library/hypermobility-and": "/library/hypermobility",
+  "/library/sore-bottom-back": "/library/back-exercises",
+  "/library/naproxen-500mg": "/library/naproxen",
+  "/library/naproxen-adverse": "/library/naproxen-side-effects",
+  "/library/turmeric-benefits": "/library/turmeric",
+  "/library/discomfort-knee": "/library/knee-support",
+  "/library/manchester-marathon": "/library",
+  "/library/lower-back-back": "/library/back-exercises",
+  // Thin / low-value paths discovered-not-indexed — point to live hubs.
   // Alternate canonical — no dedicated hip exercises subpage; send to the guide.
   "/conditions/hip-arthritis/exercises": "/guides/hip-exercises-for-osteoarthritis",
+  // Diet-subpages consolidation (approved 14 Dec 2026, Option A): thin
+  // subpages folded into their parent condition pages, which already
+  // cover exercises/diet. Out of sitemap and internal subpage nav.
+  "/conditions/elbow-arthritis/exercises": "/conditions/elbow-arthritis",
+  "/conditions/elbow-arthritis/diet": "/conditions/elbow-arthritis",
+  "/conditions/polymyalgia-rheumatica/diet": "/conditions/polymyalgia-rheumatica",
   "/exercises/knee": "/guides/knee-exercises-for-osteoarthritis",
   // Guessed diet guide URL served the homepage shell (soft 404); send to the diet hub.
-  "/guides/arthritis-diet": "/diet",
-  "/guides/anti-inflammatory-diet": "/diet",
+  "/guides/arthritis-diet": "/guides/diet",
+  "/guides/anti-inflammatory-diet": "/guides/diet",
   // Published slug kept out of EXACT so prerender/catalog integrity still list it;
   // App.tsx Navigate + public/_redirects 301 to the guide. Legacy variants below
   // hop directly to the guide (no soft intermediate).
   "/blog/knee-osteoarthritis-exercises": "/guides/knee-exercises-for-osteoarthritis",
   "/blog/knee-exercises-arthritis": "/guides/knee-exercises-for-osteoarthritis",
   "/knee-arthritis-exercises-uk": "/guides/knee-exercises-for-osteoarthritis",
+  // Flare-up consolidation (31 Oct 2026): duplicate flare guides 301 to the pillar.
+  "/blog/arthritis-flare-management": "/arthritis-flare-ups",
+  "/faq/arthritis-flare-management": "/arthritis-flare-ups",
   "/guides/sarcopenia-muscle-control": "/guides/sarcopenia-muscle-loss",
   // Thin GSC city doorway — send to the RA hub, do not promote city×condition pages.
   "/arthritis-support/sheffield/rheumatoid-arthritis": "/conditions/rheumatoid-arthritis",
@@ -138,14 +262,14 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/disability-support": "/guides/disability-support",
   "/waiting-list": "/arthritis-waiting-list-help",
   "/waiting-list-help": "/arthritis-waiting-list-help",
-  "/diet-hub": "/diet",
+  "/diet-hub": "/guides/diet",
   "/de/uk/coventry/waiting-list-help": "/arthritis-support/coventry",
   // Semrush soft-404 / duplicate-homepage-title URLs (still live as SPA shell).
   "/self-help-tool": "/self-help",
   "/sitemap": "/site-index",
   "/regions/england": "/arthritis-support",
   "/regions/northern-ireland": "/blog/free-arthritis-support-northern-ireland",
-  "/finances": "/benefits-pip",
+  "/finances": "/guides/benefits-pip",
   "/lived-experiences": "/community",
   "/impact-stories": "/community",
 };
@@ -173,8 +297,23 @@ function resolveOnce(path: string): string | null {
   // Locale 404s must not stay as crawlable URLs.
   if (/^\/(es|fr|de|pt)\/404$/.test(path)) return "/";
 
+  // Retired legacy article PDFs: send readers to the accessible HTML guide.
+  const legacyPdf = path.match(/^\/articles\/(?:\d{3}-)?([a-z0-9-]+)\.pdf$/);
+  if (legacyPdf) {
+    const slug = BLOG_SLUG_REDIRECTS[legacyPdf[1]] ?? legacyPdf[1];
+    return PUBLISHED_BLOG_SLUGS.has(slug) ? `/blog/${slug}` : "/blog";
+  }
+  if (path === "/articles" || path === "/downloads/arthritis-starter-guide-preview.pdf") {
+    return path === "/articles" ? "/blog" : "/arthritis-starter-guide";
+  }
+
   // Shop never launched; old product links land on the supplements hub.
   if (/^\/product\/[^/]+$/.test(path)) return "/supplements";
+  if (/^\/product-category(\/|$)/.test(path)) return "/supplements";
+  if (/^\/my-account(\/|$)/.test(path)) return "/community";
+  if (/^\/author\/[^/]+$/.test(path)) return "/authors/maxwell";
+  if (/^\/(wp-content|wp-admin|wp-includes)(\/|$)/.test(path)) return "/";
+  if (path === "/wp-login.php" || path === "/xmlrpc.php") return "/";
 
   const lang = detectLangFromPath(path);
   if (lang !== "en") {
@@ -184,16 +323,27 @@ function resolveOnce(path: string): string | null {
     return base === path ? "/" : base;
   }
 
-  // Bare /{published-slug} (missing /blog/) — common soft-404 share typo.
+  // Bare /{slug} (missing /blog/) — common soft-404 share typo. Legacy
+  // renamed slugs resolve straight to the current article in one hop
+  // (mirrors the bare-legacy stubs in scripts/seo-redirect-map.mjs);
+  // published slugs resolve to themselves under /blog/.
   const bareBlog = path.match(/^\/([^/]+)$/);
-  if (bareBlog && PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
-    return `/blog/${bareBlog[1]}`;
+  if (bareBlog) {
+    const legacyDest = BLOG_SLUG_REDIRECTS[bareBlog[1]];
+    if (legacyDest) return `/blog/${legacyDest}`;
+    if (PUBLISHED_BLOG_SLUGS.has(bareBlog[1])) {
+      return `/blog/${bareBlog[1]}`;
+    }
   }
 
   const blogMatch = path.match(/^\/blog\/([^/]+)$/);
   if (blogMatch) {
     const dest = BLOG_SLUG_REDIRECTS[blogMatch[1]];
     if (dest) return `/blog/${dest}`;
+    if (!PUBLISHED_BLOG_SLUGS.has(blogMatch[1])) {
+      const canonical = canonicalPathForKnownSlug(blogMatch[1]);
+      if (canonical) return canonical;
+    }
   }
 
   const cityCondition = path.match(/^\/arthritis-support\/([^/]+)\/([^/]+)$/);
@@ -204,17 +354,12 @@ function resolveOnce(path: string): string | null {
     return cityHubOrIndex(cityHub[1]);
   }
 
-  const ukService = path.match(/^\/uk\/([^/]+)\/([^/]+)$/);
-  if (ukService) return cityHubOrIndex(ukService[1]);
-
-  const exerciseCondition = path.match(/^\/exercises\/([^/]+)\/for\/([^/]+)$/);
-  if (exerciseCondition) {
-    return JOINT_EXERCISE_HUB[exerciseCondition[1]] ?? "/exercises";
-  }
-
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);
   if (exerciseSlug) {
     const slug = exerciseSlug[1];
+    if (JOINT_EXERCISE_HUB[slug] && !LIVE_PATHS.has(path)) {
+      return JOINT_EXERCISE_HUB[slug];
+    }
     const short = slug.match(/^([a-z0-9-]+)-for-([a-z]+)$/);
     if (
       short &&
@@ -249,6 +394,24 @@ export function resolveSeoRedirect(pathname: string): string | null {
     current = next;
   }
   return dest;
+}
+
+/** WordPress/WooCommerce query params that only ever produced duplicate
+ * variants of a clean URL (GSC alternate-canonical ?output=1 group). */
+export const LEGACY_QUERY_PARAMS = [
+  "s", "post_type", "output", "orderby", "add-to-cart", "product_cat",
+  "p", "page_id", "attachment_id", "replytocom",
+] as const;
+
+export function stripLegacyQueryParams(search: string): string {
+  const params = new URLSearchParams(search);
+  let changed = false;
+  for (const key of LEGACY_QUERY_PARAMS) {
+    if (params.has(key)) { params.delete(key); changed = true; }
+  }
+  if (!changed) return search;
+  const rest = params.toString();
+  return rest ? `?${rest}` : "";
 }
 
 export function isIndexableCityHubPath(path: string): boolean {

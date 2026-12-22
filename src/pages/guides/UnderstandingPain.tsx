@@ -17,8 +17,11 @@ import { motion } from "framer-motion";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import WhatsAppShare from "@/components/share/WhatsAppShare";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import RecommendedNextStep from "@/components/RecommendedNextStep";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const PATH = "/guides/understanding-pain";
@@ -27,7 +30,7 @@ const URL = `${BASE}${PATH}`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  name: "Understanding Pain – UK Arthritis Guide",
+  name: "Understanding Pain – Arthritis Guide for the UK",
   description:
     "Learn about pain types — inflammatory, mechanical, focal, systemic, bilateral, fibromyalgia, acute, chronic and neuropathic — and how to talk about pain with your GP.",
   url: URL,
@@ -186,7 +189,7 @@ const Section = ({
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -221,13 +224,12 @@ const UnderstandingPain = () => (
       <meta name="twitter:title" content="Understanding Pain – UK Guide" />
       <meta name="twitter:description" content="Pain types explained in plain English, plus questions to take to your GP." />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <link rel="canonical" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
 
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageBreadcrumb segments={[{ label: "Guides", href: "/guides" }, { label: "Understanding pain" }]} />
 
@@ -237,15 +239,17 @@ const UnderstandingPain = () => (
             to="/"
             className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all"
           >
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to home
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to home
           </Link>
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-            <Brain className="w-3 h-3" /> Pain education
+            <Brain aria-hidden="true" className="w-3 h-3" /> Pain education
           </span>
           <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
             Understanding Pain
           </h1>
           <AeoEnhancement route={PATH} />
+          <GpPrepSheet />
+          <WhatsAppShare path="/guides/understanding-pain" title="Understanding arthritis pain" />
           <p className="speakable-intro text-lg text-muted-foreground leading-relaxed mb-8">
             Learn about pain, the main ways clinicians describe it, and how to explain what you feel so your GP or rheumatology team can help more accurately.
           </p>
@@ -346,6 +350,8 @@ const UnderstandingPain = () => (
             Finding the cause matters: untreated psoriatic arthritis, osteoarthritis and rheumatoid arthritis can permanently damage joints.
           </p>
         </Section>
+
+        <RecommendedNextStep path="/guides/understanding-pain" placement="mid" />
 
         <Section icon={Sparkles} title="Fibromyalgia Pain">
           <p>
@@ -478,6 +484,12 @@ const UnderstandingPain = () => (
         <p className="text-sm font-semibold text-foreground m-0 mb-3">Related help</p>
         <ul className="text-sm text-muted-foreground space-y-2 m-0 list-disc list-inside">
           <li>
+            <Link to="/guides/what-causes-joint-pain" className="text-primary underline underline-offset-2">
+              What causes joint pain?
+            </Link>{" "}
+            — common causes and when to get help
+          </li>
+          <li>
             <Link to="/guides/arthritis-pain-relief" className="text-primary underline underline-offset-2">
               Arthritis pain relief
             </Link>{" "}
@@ -490,7 +502,7 @@ const UnderstandingPain = () => (
             — first steps after a diagnosis
           </li>
           <li>
-            <Link to="/benefits-pip" className="text-primary underline underline-offset-2">
+            <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">
               Benefits &amp; PIP
             </Link>{" "}
             — when pain limits daily living

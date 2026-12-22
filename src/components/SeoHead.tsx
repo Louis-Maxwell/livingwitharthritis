@@ -1,15 +1,27 @@
 import { Helmet } from "react-helmet-async";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import { DEFAULT_OG_PATH } from "@/lib/articleImages";
+import { canonicalPath } from '@/lib/technicalSeo.mjs';
 
 const SITE_URL = "https://livingwitharthritis.org.uk";
 const SITE_NAME = "Living With Arthritis";
 const DEFAULT_IMAGE = `${SITE_URL}${DEFAULT_OG_PATH}`;
 
+/** Unique share image for condition, guide and exercise routes when one exists. */
+function routeShareImage(path: string): string | undefined {
+  const clean = path.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
+  if (!/^\/(guides|conditions|exercises)(\/|$)/.test(clean) || clean === "/guides" || clean === "/exercises" || clean === "/conditions") {
+    return undefined;
+  }
+  const slug = clean.replace(/^\//, "").replace(/\//g, "-");
+  return `${SITE_URL}/og/${slug}.png`;
+}
+
+
 interface SeoHeadProps {
   /** Page title (will be appended with site name unless includeSiteName=false) */
   title: string;
-  /** Meta description, ideally 140–160 chars */
+  /** Meta description, ideally 140–155 chars */
   description: string;
   /** Canonical path starting with "/" (e.g. "/about-us") */
   path: string;
@@ -34,19 +46,20 @@ export default function SeoHead({
   title,
   description,
   path,
-  image = DEFAULT_IMAGE,
+  image,
   type = "website",
   noindex = false,
   includeSiteName = true,
   keywords,
 }: SeoHeadProps) {
+  const resolvedImage = image || routeShareImage(path) || DEFAULT_IMAGE;
   const fullTitle = enforceTitle(title, { includeSiteName, route: path });
   const safeDescription = enforceDescription(description, path);
-  const canonical = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+  const canonical = `${SITE_URL}${canonicalPath(path)}`;
   // Social crawlers require absolute image URLs.
-  const absoluteImage = /^https?:\/\//i.test(image)
-    ? image
-    : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+  const absoluteImage = /^https?:\/\//i.test(resolvedImage)
+    ? resolvedImage
+    : `${SITE_URL}${resolvedImage.startsWith("/") ? resolvedImage : `/${resolvedImage}`}`;
   const imageAlt = `${title} — ${SITE_NAME}`;
   // Silence unused-var lint when suffix is dropped for over-long titles.
   void SITE_NAME;
@@ -57,7 +70,7 @@ export default function SeoHead({
       <meta name="description" content={safeDescription} />
       {keywords && <meta name="keywords" content={keywords} />}
       {noindex ? (
-        <meta name="robots" content="noindex,nofollow" />
+        <meta name="robots" content="noindex,follow" />
       ) : (
         <meta
           name="robots"
@@ -69,7 +82,7 @@ export default function SeoHead({
           Helmet instead of this component. Emitting one here too would ship
           two canonicals (Helmet does not dedupe <link> by rel). */}
       <meta name="geo.region" content="GB" />
-      <meta name="theme-color" content="#D60000" media="(prefers-color-scheme: light)" />
+      <meta name="theme-color" content="#EF0312" media="(prefers-color-scheme: light)" />
       <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
       <meta name="format-detection" content="telephone=no" />
       <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -91,6 +104,8 @@ export default function SeoHead({
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:site" content="@ArthritisOrgHQ" />
+      <meta name="twitter:creator" content="@ArthritisOrgHQ" />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={safeDescription} />
       <meta name="twitter:image" content={absoluteImage} />
@@ -98,4 +113,3 @@ export default function SeoHead({
     </Helmet>
   );
 }
-

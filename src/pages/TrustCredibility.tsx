@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -8,12 +7,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
 import {
   Shield, Award, Users, BookOpen, Heart, ExternalLink,
-  Stethoscope, GraduationCap, Scale, FileCheck, Globe,
+  GraduationCap, Scale, FileCheck, Globe,
   Building2
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import CharityRegBadge from "@/components/CharityRegBadge";
-import { buildCharitySchema, injectJsonLd } from "@/lib/jsonLd";
 import { CHARITY } from "@/config/charity";
 
 const evidenceSources = [
@@ -22,7 +20,6 @@ const evidenceSources = [
   { name: "British Medical Journal", desc: "Peer-reviewed evidence on Mediterranean diet and arthritis outcomes", url: "https://www.bmj.com/", icon: BookOpen },
   { name: "Cochrane Library", desc: "Systematic reviews on physiotherapy and exercise interventions", url: "https://www.cochranelibrary.com/", icon: GraduationCap },
   { name: "World Health Organization", desc: "Global musculoskeletal health frameworks and data", url: "https://www.who.int/", icon: Globe },
-  { name: "Arthritis Research UK (legacy)", desc: "Foundational research informing UK arthritis care standards", url: "#", icon: Stethoscope },
 ];
 
 
@@ -30,44 +27,37 @@ const policies = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Cookies Policy", href: "/cookies" },
   { label: "Accessibility Statement", href: "/accessibility" },
-  { label: "Safeguarding Policy", href: "/about" },
-  { label: "GDPR Compliance", href: "/privacy" },
+  { label: "Safeguarding", href: "/safeguarding" },
+  { label: "Complaints", href: "/complaints" },
 ];
 
 const impactMetrics = [
-  { value: "88p", label: "of every £1 goes directly to patient support" },
-  { value: "10M+", label: "people in the UK affected by arthritis" },
-  { value: "40+", label: "evidence-based articles and guides" },
-  { value: "24/7", label: "help chat availability" },
+  { value: "1218461", label: "registered charity number" },
+  { value: "Free", label: "public guides and resources" },
+  { value: "UK-wide", label: "educational information" },
+  { value: "Independent", label: "not part of another organisation" },
 ];
 
 const TrustCredibility = () => {
-  useEffect(() => injectJsonLd("ld-charity-trust", buildCharitySchema()), []);
+  // Organization schema is emitted once sitewide by RootOrganizationSchema;
+  // a second charity node here duplicated/conflicted with #organization.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NGO",
-    "@id": `${CHARITY.siteUrl}/#organization`,
-    name: CHARITY.legalName,
-    url: CHARITY.siteUrl,
-    identifier: {
-      "@type": "PropertyValue",
-      propertyID: "GB-CHC",
-      value: CHARITY.number,
-      url: CHARITY.registerUrl,
-    },
-    description: "UK registered charity providing free physiotherapy resources, anti-inflammatory diet plans, and community support for people living with arthritis.",
-    areaServed: { "@type": "Country", name: "United Kingdom" },
-    knowsAbout: ["Arthritis", "Physiotherapy", "Anti-inflammatory diet", "Osteoarthritis", "Rheumatoid arthritis"],
+    "@type": "WebPage",
+    name: "Trust and credibility",
+    url: `${CHARITY.siteUrl}/trust`,
+    isPartOf: { "@id": `${CHARITY.siteUrl}/#website` },
+    about: { "@id": `${CHARITY.siteUrl}/#organization` },
   };
 
   return (
     <>
       <Helmet>
         <title>Trust & Credibility | {CHARITY.shortName} Charity</title>
-        <meta name="description" content="Our charity registration, medical advisors, evidence sources, partner organisations and governance. Trusted by the UK arthritis community." />
+        <meta name="description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <meta property="og:title" content={`Trust & Credibility | ${CHARITY.shortName} Charity`} />
-      <meta property="og:description" content="Our charity registration, medical advisors, evidence sources, partner organisations and governance. Trusted by the UK arthritis community." />
+      <meta property="og:description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={`${CHARITY.siteUrl}/trust`} />
       <meta property="og:site_name" content={CHARITY.shortName} />
@@ -78,16 +68,16 @@ const TrustCredibility = () => {
         <meta property="og:image:alt" content="Trust & Credibility | Living With Arthritis" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={`Trust & Credibility | ${CHARITY.shortName} Charity`} />
-      <meta name="twitter:description" content="Our charity registration, medical advisors, evidence sources, partner organisations and governance. Trusted by the UK arthritis community." />
+      <meta name="twitter:description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
     </Helmet>
 
       <Header />
 
       <PageHero
-        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Shield className="w-3.5 h-3.5 mr-1.5" /> Trust & Governance</Badge>}
+        badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Shield aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Trust & Governance</Badge>}
         title={<>Why You Can <span className="text-primary">Trust Us</span></>}
-        subtitle="We're a UK registered charity committed to transparency, medical accuracy and patient-centred care. Here's everything you need to know about our governance."
+        subtitle="We're a UK registered charity committed to transparency, medical accuracy and accessible public information. Here is how we describe our governance and evidence standards."
       />
 
       <main id="main-content">
@@ -96,10 +86,10 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="text-center mb-12">
               <div className="inline-flex items-center gap-2 bg-background border border-primary/20 text-primary px-5 py-2.5 rounded-full text-sm font-bold mb-6">
-                <Award className="w-4 h-4" /> UK Registered Charity
+                <Award aria-hidden="true" className="w-4 h-4" /> UK Registered Charity
               </div>
-              <h2 className="text-3xl font-bold text-foreground mb-3">Our Impact at a Glance</h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">Registered with the Charity Commission for England and Wales. Every donation is accounted for and reported.</p>
+              <h2 className="text-3xl font-bold text-foreground mb-3">Verified charity facts</h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto">Registered with the Charity Commission for England and Wales. Our public policies explain how the charity is governed and how claims are checked.</p>
             </div>
             <div className="max-w-3xl mx-auto mb-12">
               <CharityRegBadge variant="card" />
@@ -133,16 +123,16 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Users className="w-5 h-5 text-primary" />
+                <Users aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">Board of Trustees & Medical Advisors</h2>
-                <p className="text-sm text-muted-foreground">Qualified professionals overseeing our charity governance and clinical accuracy</p>
+                <h2 className="text-2xl font-bold text-foreground">Governance and clinical review</h2>
+                <p className="text-sm text-muted-foreground">Governance and clinical-review information</p>
               </div>
             </div>
             <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 text-center">
               <p className="text-muted-foreground text-sm">
-                Trustee and medical advisor names will be published here once confirmed.
+                We publish only confirmed trustee, adviser and reviewer information. Clinical review is led by Louis Maxwell (HCPC PH128483); each guide records its own review status.
               </p>
             </div>
           </div>
@@ -153,11 +143,11 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-primary" />
+                <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Evidence Sources</h2>
-                <p className="text-sm text-muted-foreground">All our content is informed by reputable, peer-reviewed medical sources</p>
+                <p className="text-sm text-muted-foreground">Our medical content cites relevant authoritative and peer-reviewed sources</p>
               </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
@@ -177,7 +167,7 @@ const TrustCredibility = () => {
                         </div>
                         <div className="flex-1 min-w-0">
                           <h3 className="font-semibold text-foreground text-sm group-hover:text-primary transition-colors flex items-center gap-1.5">
-                            {s.name} <ExternalLink className="w-3 h-3 text-muted-foreground" />
+                            {s.name} <ExternalLink aria-hidden="true" className="w-3 h-3 text-muted-foreground" />
                           </h3>
                           <p className="text-xs text-muted-foreground mt-0.5">{s.desc}</p>
                         </div>
@@ -196,11 +186,11 @@ const TrustCredibility = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Scale className="w-5 h-5 text-primary" />
+                <Scale aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">Policies & Compliance</h2>
-                <p className="text-sm text-muted-foreground">Our legal and safeguarding framework</p>
+                <h2 className="text-2xl font-bold text-foreground">Published policies and contact routes</h2>
+                <p className="text-sm text-muted-foreground">Read the published pages; a link is not an external accreditation.</p>
               </div>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -208,7 +198,7 @@ const TrustCredibility = () => {
                 <Link key={p.label} to={p.href} className="block group">
                   <Card className="border border-border/40 hover:border-primary/30 transition-colors">
                     <CardContent className="p-5 flex items-center gap-3">
-                      <FileCheck className="w-5 h-5 text-primary shrink-0" />
+                      <FileCheck aria-hidden="true" className="w-5 h-5 text-primary shrink-0" />
                       <span className="font-medium text-foreground text-sm group-hover:text-primary transition-colors">{p.label}</span>
                     </CardContent>
                   </Card>
@@ -218,12 +208,12 @@ const TrustCredibility = () => {
 
             <div className="mt-10 p-6 bg-background rounded-xl border border-border/40">
               <h3 className="font-semibold text-foreground mb-2 flex items-center gap-2">
-                <Heart className="w-4 h-4 text-primary" /> Medical Disclaimer
+                <Heart aria-hidden="true" className="w-4 h-4 text-primary" /> Medical Disclaimer
               </h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 The information provided on this website is for general educational purposes only and should not replace professional medical advice. 
                 Always consult your GP, rheumatologist or healthcare professional before making changes to your treatment, exercise or diet. 
-                Our content is reviewed by qualified medical advisors but is not a substitute for individual clinical assessment.
+                A page should be treated as clinically reviewed only when it names the reviewer and records a review date. Information on this site is not a substitute for individual clinical assessment.
               </p>
             </div>
           </div>

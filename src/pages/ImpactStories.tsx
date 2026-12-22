@@ -36,7 +36,7 @@ const situations = [
 
 const impactNotes = [
   { value: "Free", label: "Guides you can read without a paywall", icon: BookOpen },
-  { value: "UK", label: "National charity, independent of Arthritis UK", icon: Shield },
+  { value: "UK", label: "Independent registered charity", icon: Shield },
   { value: "2026", label: "Registered on 15 June (charity 1218461)", icon: Heart },
 ];
 
@@ -53,17 +53,17 @@ const publicBenefitEvidence = [
   {
     title: "How They Benefit",
     points: [
-      "Free access to clinically reviewed exercise and diet guides",
+      "Free access to exercise and diet guides based on NHS and NICE advice",
       "Plain-English help you can read while you wait for a health service appointment",
       "Community pages without a claimed membership total",
     ],
   },
   {
-    title: "What we will not claim",
+    title: "What we can measure",
     points: [
       "We do not publish visitor counts, people-supported totals or satisfaction scores we cannot verify",
       "We do not claim a panel of specialists or a measured pages-per-visit figure",
-      "The charity was registered on 15 June 2026. We will not invent earlier reach",
+      "Registration is not evidence of the number of people helped",
     ],
   },
 ];
@@ -72,11 +72,11 @@ const ImpactStories = () => {
   return (
     <>
       <Helmet>
-        <title>Patient Stories & Impact | Living With Arthritis</title>
+        <title>Our work and impact | Living With Arthritis</title>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          "name": "Impact & Patient Stories",
+          "name": "Our work and impact",
           "url": "https://livingwitharthritis.org.uk/impact",
           "inLanguage": "en-GB",
           "description": "Situations Living With Arthritis writes about. Not a count of people supported.",
@@ -85,8 +85,8 @@ const ImpactStories = () => {
         <meta name="description" content="Explore the everyday situations covered by Living With Arthritis, registered charity 1218461, and how our free guides support people with arthritis and carers." />
         <meta property="og:locale" content="en_GB" />
         <meta name="geo.region" content="GB" />
-      <meta property="og:title" content="Our Impact & Patient Stories | Living With Arthritis Charity" />
-      <meta property="og:description" content="Situations Living With Arthritis writes about. Young independent charity 1218461. Not audited outcomes." />
+      <meta property="og:title" content="Our Our work and impact | Living With Arthritis Charity" />
+      <meta property="og:description" content="What Living With Arthritis publishes, who it is for and the limits of the available impact evidence." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://livingwitharthritis.org.uk/impact" />
       <meta property="og:site_name" content="Living With Arthritis" />
@@ -96,8 +96,8 @@ const ImpactStories = () => {
       <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Impact Stories | Living With Arthritis" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Our Impact & Patient Stories | Living With Arthritis Charity" />
-      <meta name="twitter:description" content="Situations Living With Arthritis writes about. Young independent charity 1218461. Not audited outcomes." />
+      <meta name="twitter:title" content="Our Our work and impact | Living With Arthritis Charity" />
+      <meta name="twitter:description" content="What Living With Arthritis publishes, who it is for and the limits of the available impact evidence." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
     </Helmet>
 
@@ -106,7 +106,7 @@ const ImpactStories = () => {
       <PageHero
         badge={
           <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-            <Heart className="w-3.5 h-3.5 mr-1.5" /> Honest notes, not audited outcomes
+            <Heart aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Honest notes, not audited outcomes
           </Badge>
         }
         title={<>What this charity <span className="text-primary">is for</span></>}
@@ -114,7 +114,7 @@ const ImpactStories = () => {
       />
       <div className="container mx-auto px-6 md:px-10 max-w-5xl mt-2 mb-6 overflow-visible">
         <p className="text-xs text-muted-foreground flex items-center gap-1.5">
-          <Activity className="w-3 h-3" /> Registered charity 1218461 · 15 June 2026
+          <Activity aria-hidden="true" className="w-3 h-3" /> Registered charity 1218461 · 15 June 2026
         </p>
       </div>
 
@@ -147,7 +147,7 @@ const ImpactStories = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Quote className="w-5 h-5 text-primary" />
+                <Quote aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-foreground">Situations these guides are for</h2>
@@ -186,16 +186,16 @@ const ImpactStories = () => {
           </div>
         </section>
 
-        {/* Public Benefit Evidence */}
+        {/* Our intended public benefit */}
         <section className="py-14 lg:py-20 bg-muted/20">
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Target className="w-5 h-5 text-primary" />
+                <Target aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">Public Benefit Evidence</h2>
-                <p className="text-sm text-muted-foreground">Demonstrating who benefits from our charity and how, as required by the Charity Commission</p>
+                <h2 className="text-2xl font-bold text-foreground">Our intended public benefit</h2>
+                <p className="text-sm text-muted-foreground">Who our resources are intended for. These descriptions are not measured outcomes.</p>
               </div>
             </div>
 
@@ -205,12 +205,12 @@ const ImpactStories = () => {
                   <Card className="border border-border/40">
                     <CardContent className="p-6">
                       <h3 className="font-bold text-foreground text-base mb-4 flex items-center gap-2">
-                        <Sparkles className="w-4 h-4 text-primary" /> {section.title}
+                        <Sparkles aria-hidden="true" className="w-4 h-4 text-primary" /> {section.title}
                       </h3>
                       <ul className="space-y-2.5">
                         {section.points.map((point) => (
                           <li key={point} className="flex items-start gap-2.5 text-sm text-muted-foreground">
-                            <CheckCircle className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+                            <CheckCircle aria-hidden="true" className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                             <span>{point}</span>
                           </li>
                         ))}
@@ -228,11 +228,11 @@ const ImpactStories = () => {
           <div className="container mx-auto px-6 md:px-10 max-w-5xl">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Star className="w-5 h-5 text-primary" />
+                <Star aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold text-foreground">We do not publish a satisfaction survey</h2>
-                <p className="text-sm text-muted-foreground">There is no verified 2024/25 survey behind earlier percentages on this page. If something on the site helped or missed the mark, write to us.</p>
+                <h2 className="text-2xl font-bold text-foreground">Reporting outcomes</h2>
+                <p className="text-sm text-muted-foreground">We do not currently publish a verified satisfaction score or a total of people supported. Website visits are not the same as people helped. Contact us for the evidence behind an impact claim or to share feedback.</p>
               </div>
             </div>
 
@@ -245,7 +245,7 @@ const ImpactStories = () => {
         {/* CTA */}
         <section className="py-14 lg:py-20 bg-muted/20">
           <div className="container mx-auto px-6 md:px-10 max-w-2xl text-center">
-            <Heart className="w-8 h-8 text-primary mx-auto mb-4" />
+            <Heart aria-hidden="true" className="w-8 h-8 text-primary mx-auto mb-4" />
             <h2 className="text-2xl font-bold text-foreground mb-3">Help Us Support More People</h2>
             <p className="text-sm text-muted-foreground mb-6 max-w-md mx-auto">
               Every donation helps us reach more people living with arthritis across the UK with free, evidence-based support.
@@ -253,15 +253,15 @@ const ImpactStories = () => {
             <div className="flex flex-wrap gap-3 justify-center">
               <Button asChild className="btn-primary-cta rounded-full px-8 h-11 text-sm font-bold">
                 <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research" target="_blank" rel="noopener noreferrer">
-                  <Heart className="w-4 h-4 mr-2" /> Donate Now
+                  <Heart aria-hidden="true" className="w-4 h-4 mr-2" /> Donate Now
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
               </Button>
-              <Link to="/governance">
-                <Button variant="outline" className="rounded-full px-6 h-10 text-sm font-medium">
-                  <Shield className="w-4 h-4 mr-2" /> Our Governance
-                </Button>
-              </Link>
+              <Button asChild variant="outline" className="rounded-full px-6 h-11 min-h-[44px] text-sm font-medium">
+                <Link to="/governance">
+                  <Shield aria-hidden="true" className="w-4 h-4 mr-2" /> Our Governance
+                </Link>
+              </Button>
             </div>
           </div>
         </section>

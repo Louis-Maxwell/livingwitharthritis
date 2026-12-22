@@ -31,10 +31,10 @@ test.describe("Critical user flows", () => {
   test("contact form validates empty submissions", async ({ page }) => {
     await page.goto("/contact");
     await expect(page.locator("#c-name")).toBeVisible({ timeout: 15000 });
-    await page.getByRole("button", { name: /Open Mail App/ }).click();
-    await expect(page.locator("#c-name-err")).toBeVisible();
-    await expect(page.locator("#c-name")).toHaveAttribute("aria-invalid", "true");
-    await expect(page.locator("#c-name")).toBeFocused();
+    await page.getByRole("button", { name: /Open email draft/ }).click();
+    await expect(page.locator("#c-email-err")).toBeVisible();
+    await expect(page.locator("#c-email")).toHaveAttribute("aria-invalid", "true");
+    await expect(page.locator("#c-email")).toBeFocused();
   });
 
   test("contact form opens an email draft and says so honestly", async ({ page }) => {
@@ -44,7 +44,7 @@ test.describe("Critical user flows", () => {
     await page.locator("#c-email").fill("test@example.com");
     await page.locator("#c-subject").selectOption({ index: 1 });
     await page.locator("#c-message").fill("This is a test message for the contact form.");
-    await page.getByRole("button", { name: /Open Mail App/ }).click();
+    await page.getByRole("button", { name: /Open email draft/ }).click();
     await expect(page.getByText(/Email draft ready/i)).toBeVisible({ timeout: 10000 });
     await expect(page.getByText(/message received|thank you for your message/i)).toHaveCount(0);
   });

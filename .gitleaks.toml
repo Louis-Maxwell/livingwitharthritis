@@ -27,14 +27,22 @@ paths = [
 # Stripe `pk_*` keys are publishable by design.
 # Google Analytics measurement IDs are public by design.
 regexes = [
+  # Exact SHA-256 of the pinned MIT Cloudflare audit guide, not an API key.
+  '^4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c$',
   # IndexNow verification token: intentionally public at /<token>.txt.
   # Exact-value exception only; other API keys remain scanned.
   # See public/c98cc1e7f04d43b213d256e243f9ddd6.txt.
   '''c98cc1e7f04d43b213d256e243f9ddd6''',
   '''pk_(live|test)_[A-Za-z0-9]+''',
+  # Searchable Analytics site token: a public embed token by design,
+  # printed in the install snippet Searchable gives every site owner.
+  # Exact-value exception only; other API keys remain scanned.
+  '''pst_ddc284b40b4fbac5ee4030fc''',
+  # Weglot client-side API key: public by design, sent to the browser in the
+  # install snippet. Exact-value exception only.
+  '''wg_292d072b0dbd669209c149d73f1b9f503''',
   '''G-[A-Z0-9]{8,}''',
 ]
 
 # Specific commits or stop-words can be added here if false positives appear:
 # stopwords = ["example", "dummy"]
-

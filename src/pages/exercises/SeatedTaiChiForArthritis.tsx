@@ -1,4 +1,5 @@
-﻿import { useEffect } from "react";
+import { STANDALONE_ANSWER_CAPSULES } from "@/data/standaloneAnswerCapsules";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { CheckCircle2, ArrowRight, Clock, Accessibility, Heart, Shield } from "lucide-react";
 import Header from "@/components/Header";
@@ -115,7 +116,7 @@ export default function SeatedTaiChiForArthritis() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Seated Tai Chi for Arthritis"
         description="Chair-based tai chi for arthritis. A 13-minute seated routine for severe knee or hip OA, post-surgery recovery and balance concerns. UK guidance, no equipment."
@@ -134,16 +135,16 @@ export default function SeatedTaiChiForArthritis() {
       <PageHero
         badge={<Badge variant="secondary" className="bg-background text-primary border-0">Chair-based Â· No equipment</Badge>}
         title="Seated Tai Chi for Arthritis"
-        subtitle="A 13-minute chair routine adapted from the NICE-recommended Sun-style 'Tai Chi for Arthritis' programme. For severe knee or hip OA, post-surgery recovery, and anyone unsteady on their feet."
+        subtitle={STANDALONE_ANSWER_CAPSULES["/exercises/seated-tai-chi-for-arthritis"]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+          <Button asChild size="lg"><a href="#routine">Start the routine <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-beginners">New to tai chi? 7-day plan</Link></Button>
           <Button asChild variant="outline" size="lg"><Link to="/exercises/tai-chi-for-arthritis">Back to tai chi guide</Link></Button>
         </div>
       </PageHero>
 
-      <section className="bg-secondary/30 border-b border-border/15">
+      <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
             <img src={heroImage} alt="A seated tai chi practitioner moving the arms slowly while sitting upright" className="w-full h-auto object-cover" loading="eager" decoding="async" width={1600} height={900} />
@@ -171,7 +172,7 @@ export default function SeatedTaiChiForArthritis() {
       </section>
 
       {/* The routine */}
-      <section id="routine" className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section id="routine" className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="max-w-2xl mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">13 minutes Â· 5 movements</Badge>
@@ -186,7 +187,7 @@ export default function SeatedTaiChiForArthritis() {
                   <div className="grid md:grid-cols-[auto_1fr] gap-6 items-start">
                     <div className="flex md:flex-col items-center md:items-start gap-3 md:gap-2 md:w-20 shrink-0">
                       <div className="h-12 w-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-display text-lg font-bold">{i + 1}</div>
-                      <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock className="h-4 w-4" />{m.duration}</div>
+                      <div className="flex items-center gap-1.5 text-sm text-muted-foreground"><Clock aria-hidden="true" className="h-4 w-4" />{m.duration}</div>
                     </div>
                     <div className="min-w-0">
                       <h3 className="font-display text-xl md:text-2xl font-semibold mb-3">{m.name}</h3>
@@ -208,7 +209,7 @@ export default function SeatedTaiChiForArthritis() {
           <ul className="space-y-3">
             {safety.map((s) => (
               <li key={s} className="flex items-start gap-3 text-muted-foreground leading-relaxed">
-                <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                <CheckCircle2 aria-hidden="true" className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                 <span>{s}</span>
               </li>
             ))}
@@ -217,7 +218,7 @@ export default function SeatedTaiChiForArthritis() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">Seated Tai Chi: FAQs</h2>
           <FaqAccordion

@@ -40,7 +40,10 @@ function pathFromSitemapLoc(loc) {
 const xml = readFileSync("public/sitemap.xml", "utf8");
 const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map((m) => pathFromSitemapLoc(m[1]))
-  .filter(Boolean);
+  .filter(Boolean)
+  // Non-HTML assets (PDFs and similar) have no crawler HTML to audit; the
+  // built-site audit checks the file itself instead.
+  .filter((p) => !/\.(?!html$)[a-z0-9]{2,5}$/i.test(new URL(p, "http://localhost").pathname));
 const sourceIndex = readFileSync("index.html", "utf8");
 console.log(`[audit] ${paths.length} URLs vs ${BASE}`);
 
@@ -72,7 +75,7 @@ const GENERIC_H1 = h1Of(sourceIndex);
 const NOT_FOUND_MARKERS = [
   "404 — Page Not Found",
   "404 - Page Not Found",
-  "Page Not Found",
+  "<title>Page Not Found",
   ">404<",
   "<title>404",
   "Oops! Page not found",
@@ -95,7 +98,9 @@ async function checkOne(path) {
     let res;
     if (DIST_DIR) {
       const pathname = new URL(target).pathname;
-      const file = resolve(DIST_DIR, `.${pathname}`, "index.html");
+      const file = /\.html$/i.test(pathname)
+        ? resolve(DIST_DIR, `.${pathname}`)
+        : resolve(DIST_DIR, `.${pathname}`, "index.html");
       if (!file.startsWith(DIST_DIR + sep)) {
         return { url: path, status: 0, reason: "bad-path" };
       }

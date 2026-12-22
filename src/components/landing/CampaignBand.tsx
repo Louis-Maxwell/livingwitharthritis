@@ -155,9 +155,9 @@ const CampaignBand = memo(({
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
               <div>
-                <h3 className="text-lg font-bold text-foreground mb-2">
+                <h2 className="text-lg font-bold text-foreground mb-2">
                   {cta || "Join us in making a difference"}
-                </h3>
+                </h2>
                 <p className="text-foreground/70">
                   {meterOn && percentage === 100
                     ? "Thank you! This campaign has reached its goal."

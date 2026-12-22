@@ -21,6 +21,7 @@ import { getPublishedBlogList } from "@/lib/staticBlogCatalog";
 import { getSiteSearchCatalog } from "@/lib/siteSearchCatalog";
 import { ALL_BLOG_POSTS, BLOG_POSTS_BY_SLUG, PUBLISHED_BLOG_POSTS } from "@/test/blogPosts";
 import { PRERENDER_ROUTES } from "../../../scripts/prerender-routes.mjs";
+import { resolveSeoRedirect } from '@/lib/seoRedirects';
 import {
   buildBlogCatalogArtifacts,
   serializeArtifacts,
@@ -100,13 +101,15 @@ describe("blog source of truth: src/content/blog/posts/*.json", () => {
     expect(bad, bad.slice(0, 15).join("\n")).toEqual([]);
   });
 
+  // Rebuilds the catalogue and reads every committed cover. After the cover
+  // files were committed this regularly took just over the 5s default in CI.
   it("keeps the committed listing index, cover map and content stats in sync (run bun scripts/generate-blog-catalog.ts)", () => {
     const artifacts = buildBlogCatalogArtifacts(root);
     expect(artifacts.errors).toEqual([]);
     for (const [rel, body] of Object.entries(serializeArtifacts(artifacts))) {
       expect(read(rel) === body, `${rel} is stale — run bun scripts/generate-blog-catalog.ts`).toBe(true);
     }
-  });
+  }, 20_000);
 
   it("ships a metadata-only listing index (no article bodies) with valid rows", () => {
     const catalog = getBlogCatalog();
@@ -179,13 +182,15 @@ describe("generated surfaces agree with the catalog", () => {
   it("includes every published slug in public/sitemap.xml", () => {
     const noindex = new Set<string>(blogNoindexSlugs as string[]);
     const missing = catalogSlugs.filter(
-      (slug) => !noindex.has(slug) && !sitemapXml.includes(`https://livingwitharthritis.org.uk/blog/${slug}<`),
+      (slug) => !noindex.has(slug) && !resolveSeoRedirect(`/blog/${slug}`)
+        && !sitemapXml.includes(`https://livingwitharthritis.org.uk/blog/${slug}<`),
     );
     expect(missing, missing.slice(0, 10).join("\n")).toEqual([]);
   });
 
   it("lists every published slug on PRERENDER_ROUTES", () => {
-    const missing = catalogSlugs.filter((slug) => !PRERENDER_ROUTES.includes(`/blog/${slug}`));
+    const missing = catalogSlugs.filter((slug) => !resolveSeoRedirect(`/blog/${slug}`)
+      && !PRERENDER_ROUTES.includes(`/blog/${slug}`));
     expect(missing).toEqual([]);
   });
 
@@ -216,19 +221,19 @@ describe("generated surfaces agree with the catalog", () => {
 describe("champion guides", () => {
   it("keeps high-intent champion posts cited with UK sources in body + citations", () => {
     const needHosts = ["nice.org.uk", "nhs.uk"];
-    // Versus Arthritis rebranded to Arthritis UK. Either live host counts.
-    const charityHosts = ["versusarthritis.org", "arthritis-uk.org"];
+    // Independently rewritten footwear advice uses primary NHS/NICE sources.
     for (const slug of ["best-walking-shoes-arthritis-uk", "turmeric-for-arthritis"]) {
       const row = BLOG_POSTS_BY_SLUG.get(slug);
       expect(row, slug).toBeTruthy();
       const body = String(row?.content ?? "").toLowerCase();
       for (const host of needHosts) expect(body, `${slug} missing ${host}`).toContain(host);
-      expect(charityHosts.some((host) => body.includes(host)), `${slug} missing charity host`).toBe(true);
+      const evidenceHosts = slug === "turmeric-for-arthritis" ? ["cochrane.org"] : ["nice.org.uk"];
+      expect(evidenceHosts.some((host) => body.includes(host)), `${slug} missing supporting evidence host`).toBe(true);
       const cites = row?.citations ?? [];
       expect(cites.length, `${slug} citations`).toBeGreaterThanOrEqual(3);
       const citeHosts = cites.map((c) => String(c.url)).join(" ");
       for (const host of needHosts) expect(citeHosts, `${slug} citation ${host}`).toContain(host);
-      expect(charityHosts.some((host) => citeHosts.includes(host)), `${slug} citation charity host`).toBe(true);
+      expect(evidenceHosts.some((host) => citeHosts.includes(host)), `${slug} citation supporting evidence host`).toBe(true);
       expect(String(row?.excerpt ?? "").trim().length).toBeGreaterThanOrEqual(100);
       expect(String(row?.content ?? "").trim().length).toBeGreaterThan(5000);
     }

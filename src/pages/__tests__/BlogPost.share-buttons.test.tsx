@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
@@ -16,9 +16,9 @@ const mockArticle = {
   meta_description: "Expert tips for managing arthritis pain.",
   keywords: "arthritis, pain management",
   author: "Louis Maxwell",
-  author_credentials: "First Contact Practitioner, HCPC PH128483",
+  author_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   reviewed_by: "Maxwell",
-  reviewer_credentials: "First Contact Practitioner, HCPC PH128483, CSP Member",
+  reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP Member",
   is_published: true,
   display_order: 1,
 };
@@ -37,7 +37,6 @@ vi.mock("@/components/Footer", () => ({ default: () => <div data-testid="footer"
 vi.mock("@/components/BlogComments", () => ({ default: () => <div data-testid="comments" /> }));
 vi.mock("@/components/BlogHelpfulness", () => ({ default: () => <div data-testid="helpfulness" /> }));
 vi.mock("@/components/RelatedArticles", () => ({ default: () => <div data-testid="related" /> }));
-vi.mock("@/components/ScrollProgress", () => ({ default: () => null }));
 vi.mock("@/components/ContinueReadingBar", () => ({ default: () => null }));
 vi.mock("@/components/article/InlineRelatedStrip", () => ({ default: () => null }));
 vi.mock("@/components/article/MidArticleNextSteps", () => ({ default: () => null }));
@@ -60,9 +59,10 @@ beforeAll(async () => {
   await loadMarkdownParser();
 });
 
-function renderBlogPost(slug: string) {
+async function renderBlogPost(slug: string) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
-  return render(
+  let result!: ReturnType<typeof render>;
+  await act(async () => { result = render(
     <HelmetProvider>
       <QueryClientProvider client={qc}>
         <MemoryRouter initialEntries={[`/blog/${slug}`]}>
@@ -72,7 +72,8 @@ function renderBlogPost(slug: string) {
         </MemoryRouter>
       </QueryClientProvider>
     </HelmetProvider>,
-  );
+  ); });
+  return result;
 }
 
 let BlogPostPage: React.ComponentType;
@@ -82,7 +83,9 @@ beforeAll(async () => {
 });
 
 const HEADER_ID = "share-url-header-test-article";
+const MOBILE_ID = "share-url-header-mobile-test-article";
 const FOOTER_ID = "share-url-footer-test-article";
+const SHARE_IDS = [HEADER_ID, MOBILE_ID, FOOTER_ID];
 const EXPECTED_URL = "https://livingwitharthritis.org.uk/blog/test-article";
 
 function shareBlocks() {
@@ -99,31 +102,40 @@ describe("BlogPost SocialShareButtons regression", () => {
     });
   });
 
-  it("renders SocialShareButtons twice with unique input ids for header and footer", () => {
-    renderBlogPost("test-article");
+  it("places one decorative rectangular badge in the article masthead before its title", async () => {
+    await renderBlogPost("test-article");
+    const masthead = document.querySelector("main article > header");
+    const badge = masthead?.querySelector("img[data-blog-brand-badge]");
+    const title = masthead?.querySelector("h1");
+    expect(document.querySelectorAll("[data-blog-brand-badge]")).toHaveLength(1);
+    expect(badge).toHaveAttribute("src", "/brand/lwa-blog-rectangular-logo.svg");
+    expect(badge).toHaveAttribute("alt", "");
+    expect(badge?.compareDocumentPosition(title!)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+
+  it("renders SocialShareButtons three times with unique input ids for header, mobile and footer", async () => {
+    await renderBlogPost("test-article");
 
     const blocks = shareBlocks();
-    expect(blocks).toHaveLength(2);
+    expect(blocks).toHaveLength(3);
 
-    const headerInput = document.getElementById(HEADER_ID);
-    const footerInput = document.getElementById(FOOTER_ID);
-    expect(headerInput).toBeInstanceOf(HTMLInputElement);
-    expect(footerInput).toBeInstanceOf(HTMLInputElement);
-    expect(headerInput).not.toBe(footerInput);
+    for (const id of SHARE_IDS) {
+      const input = document.getElementById(id);
+      expect(input).toBeInstanceOf(HTMLInputElement);
+      expect(input).toHaveValue(EXPECTED_URL);
+    }
 
     const ids = [...document.querySelectorAll<HTMLInputElement>('input[id^="share-url-"]')].map(
       (el) => el.id,
     );
-    expect(ids).toEqual([HEADER_ID, FOOTER_ID]);
-    expect(new Set(ids).size).toBe(2);
-    expect(headerInput).toHaveValue(EXPECTED_URL);
-    expect(footerInput).toHaveValue(EXPECTED_URL);
+    expect(ids).toEqual(SHARE_IDS);
+    expect(new Set(ids).size).toBe(3);
   });
 
-  it("points each Copy link label htmlFor at the matching share URL input", () => {
-    renderBlogPost("test-article");
+  it("points each Copy link label htmlFor at the matching share URL input", async () => {
+    await renderBlogPost("test-article");
 
-    for (const id of [HEADER_ID, FOOTER_ID]) {
+    for (const id of SHARE_IDS) {
       const label = document.querySelector<HTMLLabelElement>(`label[for="${id}"]`);
       expect(label, `missing Copy link label for ${id}`).not.toBeNull();
       expect(label).toHaveTextContent("Copy link");
@@ -134,19 +146,17 @@ describe("BlogPost SocialShareButtons regression", () => {
     }
   });
 
-  it("keeps share buttons and copy inputs keyboard-navigable with aria-labels in both locations", () => {
-    renderBlogPost("test-article");
+  it("keeps share buttons and copy inputs keyboard-navigable with aria-labels in both locations", async () => {
+    await renderBlogPost("test-article");
     const blocks = shareBlocks();
-    expect(blocks).toHaveLength(2);
+    expect(blocks).toHaveLength(3);
 
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
-    blocks.forEach((block, index) => {
-      const instance = index === 0 ? "header" : "footer";
-      const inputId = instance === "header" ? HEADER_ID : FOOTER_ID;
+    blocks.forEach((block) => {
       const input = within(block).getByRole("textbox", { name: "Article URL" });
-      expect(input).toHaveAttribute("id", inputId);
+      expect(SHARE_IDS).toContain(input.getAttribute("id"));
       expect(input).not.toHaveAttribute("tabindex", "-1");
       expect(input).not.toBeDisabled();
       input.focus();
@@ -159,7 +169,7 @@ describe("BlogPost SocialShareButtons regression", () => {
       copy.focus();
       expect(copy).toHaveFocus();
 
-      for (const network of ["Twitter", "Facebook", "WhatsApp", "Email"]) {
+      for (const network of ["X", "Bluesky", "Facebook", "WhatsApp", "Pinterest", "LinkedIn", "Email"]) {
         const share = within(block).getByRole("link", { name: `Share on ${network}` });
         expect(share).toHaveAttribute("aria-label", `Share on ${network}`);
         expect(share).not.toHaveAttribute("tabindex", "-1");
@@ -176,12 +186,12 @@ describe("BlogPost SocialShareButtons regression", () => {
       value: { writeText },
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
-    for (const [index, id] of [HEADER_ID, FOOTER_ID].entries()) {
-      fireEvent.click(copyButtons[index]);
+    for (const [index, id] of SHARE_IDS.entries()) {
+      await act(async () => { fireEvent.click(copyButtons[index]); });
       await vi.waitFor(() => {
         expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
       });
@@ -199,11 +209,11 @@ describe("BlogPost SocialShareButtons regression", () => {
       value: { writeText },
     });
 
-    renderBlogPost("test-article");
+    await renderBlogPost("test-article");
     const copyButtons = screen.getAllByRole("button", { name: "Copy link" });
-    expect(copyButtons).toHaveLength(2);
+    expect(copyButtons).toHaveLength(3);
 
-    fireEvent.click(copyButtons[0]);
+    await act(async () => { fireEvent.click(copyButtons[0]); });
     await vi.waitFor(() => {
       expect(writeText).toHaveBeenCalledWith(EXPECTED_URL);
     });

@@ -74,7 +74,7 @@ export const conditions: ConditionEntry[] = [
     shortName: "Gout",
     safeExercises: ["swimming", "cycling", "stretching", "walking", "tai-chi"],
     whyMovementHelps:
-      "Between attacks, regular non-weight-bearing exercise improves circulation, supports healthy weight, and reduces the frequency of gout flares.",
+      "Between gout attacks, staying active can support general health and help with weight management if needed. These exercises are for when the flare has settled, not for a hot, painful joint.",
     modifications:
       "Do not exercise the affected joint during an acute attack — rest, elevate, and follow your urate-lowering treatment plan. Resume gentle movement only once redness and severe pain settle.",
     warning:

@@ -4,6 +4,7 @@ import { ArrowLeft, AlertCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTranslation } from "@/hooks/useTranslation";
 import { buildLangUrl } from "@/lib/translations";
+import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 
 /**
  * Translated osteoarthritis condition page (ES/FR/DE/PT). Acts as
@@ -19,22 +20,22 @@ export default function LocalizedOsteoarthritis() {
         {/* Machine translation, not reviewed: keep out of search until native review. */}
         <meta name="robots" content="noindex, follow" />
         <title>{oa.title}</title>
-        <meta name="description" content={oa.intro.slice(0, 155)} />
+        <meta name="description" content={fitSeoDescription(oa.intro)} />
         <meta property="og:title" content={oa.title} />
-        <meta property="og:description" content={oa.intro.slice(0, 155)} />
+        <meta property="og:description" content={fitSeoDescription(oa.intro)} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={`https://livingwitharthritis.org.uk${buildLangUrl(lang, "/conditions/osteoarthritis")}`} />
         <meta property="og:locale" content={lang} />
         <meta name="twitter:title" content={oa.title} />
-        <meta name="twitter:description" content={oa.intro.slice(0, 155)} />
+        <meta name="twitter:description" content={fitSeoDescription(oa.intro)} />
         <html lang={lang} />
       </Helmet>
 
-      <main id="main-content" className="min-h-screen bg-background text-foreground">
+      <main id="main-content" className="min-h-dvh bg-background text-foreground">
         <article className="max-w-3xl mx-auto px-6 py-16 md:py-24">
           <Button asChild variant="ghost" size="sm" className="mb-6">
             <Link to={buildLangUrl(lang, "/")}>
-              <ArrowLeft className="w-4 h-4 mr-1" /> {t.common.backHome}
+              <ArrowLeft aria-hidden="true" className="w-4 h-4 mr-1" /> {t.common.backHome}
             </Link>
           </Button>
 

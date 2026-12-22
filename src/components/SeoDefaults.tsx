@@ -1,6 +1,12 @@
+import PriorityTechnicalSchema from "@/components/seo/PriorityTechnicalSchema";
+import { normaliseRouteSchemaEntries } from "@/lib/routeSchema";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
+import { cleanJsonLd, cleanBrand, hreflangLangsFor } from '@/lib/technicalSeo.mjs';
+import { enforceTitle, enforceDescription } from '@/lib/seoMeta';
+import approvedSearchMetadata from '@/data/approvedSearchMetadataDec10.json';
+import { ROUTE_TITLE_OVERRIDES } from '@/data/routeTitleOverrides';
 import {
   SUPPORTED_LANGS,
   HREFLANG_CODES,
@@ -52,6 +58,8 @@ const MANAGED_META = [
   { attr: "property", value: "og:image:height" },
   { attr: "property", value: "og:image:alt" },
   { attr: "name", value: "twitter:card" },
+  { attr: "name", value: "twitter:site" },
+  { attr: "name", value: "twitter:creator" },
   { attr: "name", value: "twitter:title" },
   { attr: "name", value: "twitter:description" },
   { attr: "name", value: "twitter:image" },
@@ -66,11 +74,43 @@ const MANAGED_META = [
  * Anything else came from the static index.html template and may be pruned.
  */
 function isAppManaged(el: Element): boolean {
-  if (el.hasAttribute("data-rh")) return true;
+  if (el.hasAttribute("data-rh") || el.id === "priority-technical-page") return true;
   return Object.keys(el).some((key) => key.startsWith("__react"));
 }
 
 function pruneStaticMetaDuplicates() {
+  const route = window.location.pathname.replace(/\/$/, "") || "/";
+  const approved = (approvedSearchMetadata as Record<string, { title: string; description: string }>)[route];
+  const editorialTitle = approved?.title ?? ROUTE_TITLE_OVERRIDES[route];
+  const safeTitle = enforceTitle(editorialTitle || document.title, { includeSiteName: false });
+  if (safeTitle !== document.title) document.title = safeTitle;
+  const scripts = [...document.querySelectorAll('script[type="application/ld+json"]')];
+  const parsed = scripts.map(node => {
+    try { return cleanJsonLd(JSON.parse(node.textContent || '{}')); }
+    catch { return undefined; }
+  });
+  const normalised = normaliseRouteSchemaEntries(parsed, route, scripts.map(isAppManaged));
+  scripts.forEach((node, index) => {
+    if (parsed[index] === undefined) return;
+    // A null entry is a duplicate page/FAQ/breadcrumb/article node dropped
+    // by normaliseRouteSchemaEntries. Remove its script outright: leaving
+    // an empty {} ld+json block ships an invalid structured-data item.
+    if (normalised[index] === null) { node.remove(); return; }
+    const json = JSON.stringify(normalised[index] || {});
+    if (node.textContent !== json) node.textContent = json;
+  });
+  for (const node of document.head.querySelectorAll('meta[content]')) {
+    const raw = node.getAttribute('content') || '';
+    const label = node.getAttribute('name') || node.getAttribute('property');
+    const isTitle = label === 'og:title' || label === 'twitter:title';
+    const isDescription = label === 'description' || label === 'og:description' || label === 'twitter:description';
+    const safe = isTitle && editorialTitle ? editorialTitle : isDescription ? approved?.description ?? enforceDescription(raw, route) : cleanBrand(raw);
+    if (raw !== safe) node.setAttribute('content', safe);
+  }
+  const languageLinks = Array.from(document.head.querySelectorAll('link[hreflang]'));
+  for (const node of languageLinks) {
+    if (location.search || (!isAppManaged(node) && languageLinks.some(isAppManaged))) node.remove();
+  }
   for (const { attr, value } of MANAGED_META) {
     const matches = document.head.querySelectorAll(`meta[${attr}="${value}"]`);
     if (matches.length < 2) continue;
@@ -113,14 +153,7 @@ function pruneStaticMetaDuplicates() {
  * homepage-only). Canonical <link> tags are emitted by <SeoHead>.
  */
 export default function SeoDefaults() {
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    pruneStaticMetaDuplicates();
-    const observer = new MutationObserver(pruneStaticMetaDuplicates);
-    observer.observe(document.head, { childList: true });
-    return () => observer.disconnect();
-  }, []);
+  const { pathname, search } = useLocation();
 
   const cleanPath = pathname.replace(/\/{2,}/g, "/");
   const path = cleanPath !== "/" && cleanPath.endsWith("/")
@@ -134,43 +167,81 @@ export default function SeoDefaults() {
   const pagePath = untranslatedLangPath ? basePath : path;
   const pageUrl = `${SITE_URL}${pagePath === "/" ? "/" : pagePath}`;
   // Full hreflang cluster only when a translated route genuinely exists
-  // (see TRANSLATED_BASE_PATHS). Other routes get self-referencing en-GB
-  // + x-default so they are not all pointed at the homepage.
+  // (see TRANSLATED_BASE_PATHS). Other routes get the classified English
+  // cluster from hreflangLangsFor (see the hreflang effect below).
   const hasTranslations = TRANSLATED_BASE_PATHS.includes(basePath);
   const bingVerify = bingSiteVerification();
 
+  useEffect(() => {
+    pruneStaticMetaDuplicates();
+    const observer = new MutationObserver(pruneStaticMetaDuplicates);
+    observer.observe(document.head, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, []);
+
+  // Hreflang links are injected into <head> imperatively. Two mechanisms
+  // were tried and both fail for a cluster: react-helmet-async 2.x dedupes
+  // <link> tags by rel (last primary attribute wins), so every
+  // rel="alternate" collapses to a single tag no matter the prop order or
+  // key; and plain JSX <link> elements are NOT hoisted to <head> by React
+  // 19 for rel="alternate" — they stay in the body, where crawlers ignore
+  // them for hreflang. DOM insertion is the only runtime mechanism that
+  // lands a full cluster in <head>. The cluster matches the static patch
+  // (scripts/lib/english-alternates.mjs) via the shared classifier in
+  // technicalSeo.mjs, so runtime and static HTML cannot drift; translated
+  // routes get the full language cluster plus the classified English
+  // regional variants. The prune observer above only removes
+  // non-app-managed hreflang links when an app-managed one exists — none
+  // does now, so these survive.
+  useEffect(() => {
+    if (search) return;
+    // Translated routes get the language cluster plus any regional
+    // English variants the classified English cluster adds (e.g. en-US
+    // for a universal clinical page, "en" for the homepage); the language
+    // cluster already covers en-GB and x-default, so those are not repeated.
+    const englishLangs = hreflangLangsFor(basePath);
+    const entries = hasTranslations
+      ? [
+          ...SUPPORTED_LANGS.map((lang) => ({
+            lang: HREFLANG_CODES[lang],
+            href: `${SITE_URL}${buildLangUrl(lang, basePath)}`,
+          })),
+          { lang: "x-default", href: `${SITE_URL}${basePath}` },
+          ...englishLangs
+            .filter((lang) => !["en-GB", "es", "fr", "de", "pt", "x-default"].includes(lang))
+            .map((lang) => ({ lang, href: `${SITE_URL}${basePath}` })),
+        ]
+      : englishLangs.map((lang) => ({ lang, href: pageUrl }));
+    const nodes = entries.map(({ lang, href }) => {
+      const el = document.createElement("link");
+      el.setAttribute("rel", "alternate");
+      el.setAttribute("hreflang", lang);
+      el.setAttribute("href", href);
+      document.head.appendChild(el);
+      return el;
+    });
+    return () => {
+      for (const el of nodes) el.remove();
+    };
+  }, [search, hasTranslations, basePath, pageUrl]);
+
   return (
+    <>
+    <PriorityTechnicalSchema />
     <Helmet>
       {untranslatedLangPath && <meta name="robots" content="noindex,follow" />}
       {bingVerify && (
         <meta name="msvalidate.01" content={bingVerify} />
       )}
+      <meta name="twitter:site" content="@ArthritisOrgHQ" />
+      <meta name="twitter:creator" content="@ArthritisOrgHQ" />
       {/* Exactly one self-referencing canonical per page. Emitted here so
           every route gets one, including pages that use raw Helmet rather
           than <SeoHead />. The static index.html canonical is pruned above
           once this one mounts. */}
       <link rel="canonical" key="canonical" href={pageUrl} />
-      {/* General English reaches English readers across countries without inventing regional versions. */}
-      <link rel="alternate" hrefLang="en" href={`${SITE_URL}${basePath}`} />
-      {hasTranslations ? (
-        <>
-          {SUPPORTED_LANGS.map((lang) => (
-            <link
-              key={lang}
-              rel="alternate"
-              hrefLang={HREFLANG_CODES[lang]}
-              href={`${SITE_URL}${buildLangUrl(lang, basePath)}`}
-            />
-          ))}
-          <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}${basePath}`} />
-        </>
-      ) : (
-        <>
-          <link rel="alternate" hrefLang="en-GB" href={pageUrl} />
-          <link rel="alternate" hrefLang="x-default" href={pageUrl} />
-        </>
-      )}
       <html lang={HREFLANG_CODES[currentLang]} />
     </Helmet>
+    </>
   );
 }

@@ -27,11 +27,11 @@ export default function Complaints() {
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
     </Helmet>
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <div className="container mx-auto px-6 md:px-10 py-16 max-w-3xl">
           <div className="flex items-center gap-3 mb-8">
             <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
-              <MessageSquareWarning className="w-6 h-6 text-primary" />
+              <MessageSquareWarning aria-hidden="true" className="w-6 h-6 text-primary" />
             </div>
             <div>
               <h1 className="text-3xl font-bold text-foreground">Complaints Procedure</h1>
@@ -64,10 +64,10 @@ export default function Complaints() {
                 <p className="text-muted-foreground text-sm">You can contact us by:</p>
                 <div className="space-y-2 text-sm">
                   <a href={`mailto:${CONTACT_EMAILS.info}`} className="flex items-center gap-2 text-primary hover:underline">
-                    <Mail className="w-4 h-4" /> {CONTACT_EMAILS.info}
+                    <Mail aria-hidden="true" className="w-4 h-4" /> {CONTACT_EMAILS.info}
                   </a>
                   <a href="tel:07760512084" className="flex items-center gap-2 text-primary hover:underline">
-                    <Phone className="w-4 h-4" /> 07760 512 084
+                    <Phone aria-hidden="true" className="w-4 h-4" /> 07760 512 084
                   </a>
                 </div>
               </div>
@@ -84,7 +84,7 @@ export default function Complaints() {
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 items-start">
                     <div className="shrink-0 w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                      <Clock className="w-4 h-4 text-primary" />
+                      <Clock aria-hidden="true" className="w-4 h-4 text-primary" />
                     </div>
                     <div>
                       <h3 className="text-sm font-semibold text-foreground">{item.step}: {item.title}</h3>

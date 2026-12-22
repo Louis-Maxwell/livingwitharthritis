@@ -19,6 +19,8 @@ import {
   type BlogTopicFilter,
 } from "@/lib/blog/topics";
 import { CONTENT_INVENTORY, formatInventoryCount } from "@/config/contentInventory";
+import { jsonLdScript } from "@/utils/sanitizeHtml";
+import { ARCHIVE_GUIDE_LINKS } from "@/data/hubArticleLinks";
 
 const SITE = "https://livingwitharthritis.org.uk";
 const ARCHIVE_PATH = "/blog/archive";
@@ -72,7 +74,10 @@ const BlogArchive = () => {
       url: SITE,
     },
     about: { "@type": "MedicalCondition", name: "Arthritis" },
-    numberOfItems: blogPosts.length,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: blogPosts.length,
+    },
   };
 
   const breadcrumbLd = {
@@ -86,7 +91,7 @@ const BlogArchive = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background flex flex-col">
+    <div className="min-h-dvh bg-background flex flex-col">
       <SeoHead
         title={TITLE}
         description={DESCRIPTION}
@@ -96,11 +101,11 @@ const BlogArchive = () => {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(collectionLd) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbLd) }}
       />
 
       <Header />
@@ -112,7 +117,7 @@ const BlogArchive = () => {
           badge={
             <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
               <Archive className="w-3 h-3 mr-1.5" aria-hidden="true" />
-              {formatInventoryCount(CONTENT_INVENTORY.blogArticles)} guides
+              {blogPosts.length > 0 ? String(blogPosts.length) : formatInventoryCount(CONTENT_INVENTORY.blogArticles)} guides
             </Badge>
           }
           title={
@@ -171,7 +176,7 @@ const BlogArchive = () => {
               <div
                 role="group"
                 aria-label="Filter by category"
-                className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
+                tabIndex={0} className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:flex-wrap md:overflow-visible md:pb-0"
               >
                 {CATEGORY_FILTERS.map((cat) => (
                   <button
@@ -250,7 +255,23 @@ const BlogArchive = () => {
             </p>
           </div>
 
-          {visibleGroups.length === 0 && !isLoading ? (
+          {isLoading && visibleGroups.length === 0 ? (
+            <section aria-hidden="true" className="mb-12">
+              <div className="mb-6 h-8 w-40 rounded bg-muted/40" />
+              <ul className="divide-y divide-border/50 overflow-hidden rounded-2xl border border-border/60 bg-card">
+                {Array.from({ length: 12 }).map((_, i) => (
+                  <li
+                    key={i}
+                    className="grid min-h-11 gap-1 px-4 py-3.5 sm:grid-cols-[7rem_minmax(0,1fr)_auto] sm:items-baseline sm:gap-4 sm:px-5"
+                  >
+                    <div className="h-4 w-16 rounded bg-muted/40" />
+                    <div className="h-4 w-3/4 rounded bg-muted/40" />
+                    <div className="hidden h-4 w-20 rounded bg-muted/40 sm:block" />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : visibleGroups.length === 0 && !isLoading ? (
             <p className="rounded-xl border border-dashed border-border/60 bg-muted/20 px-5 py-8 text-sm text-muted-foreground">
               No guides match this filter.{" "}
               <button
@@ -323,6 +344,27 @@ const BlogArchive = () => {
               </section>
             ))
           )}
+
+          <section aria-labelledby="archive-guides-heading" className="mt-12">
+            <h2 id="archive-guides-heading" className="text-xl font-semibold mb-2">
+              Archive guides by topic
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4 max-w-2xl">
+              Earlier Living With Arthritis guides on conditions, treatments, exercise and daily living.
+            </p>
+            <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+              {ARCHIVE_GUIDE_LINKS.map((guide) => (
+                <li key={guide.slug}>
+                  <Link to={`/blog/${guide.slug}`} className="text-primary underline underline-offset-2">
+                    {guide.title}
+                  </Link>
+                  {guide.category ? (
+                    <span className="text-sm text-muted-foreground"> — {guide.category}</span>
+                  ) : null}
+                </li>
+              ))}
+            </ul>
+          </section>
 
           <p className="text-sm text-muted-foreground mt-10">
             Prefer cards and search?{" "}

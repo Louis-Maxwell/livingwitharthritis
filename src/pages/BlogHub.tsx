@@ -1,5 +1,5 @@
 import { lazyWithRetry } from "@/lib/chunkRecovery";
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
@@ -50,11 +50,11 @@ const CLUSTERS: HubCluster[] = [
       "Mediterranean eating, foods that calm inflammation and supplements with real evidence — written for UK readers.",
     Icon: Apple,
     accent: "from-primary/15 to-primary/10",
-    primary: { label: "Visit the Diet Hub", to: "/diet" },
+    primary: { label: "Visit the Diet Hub", to: "/guides/diet" },
     questions: [
-      { label: "How to reduce joint inflammation through food", to: "/diet" },
+      { label: "How to reduce joint inflammation through food", to: "/guides/diet" },
       { label: "What is the best anti-inflammatory diet for arthritis?", to: "/guides/diet" },
-      { label: "Foods to avoid with arthritis", to: "/diet" },
+      { label: "Foods to avoid with arthritis", to: "/guides/diet" },
       { label: "Mediterranean diet for joint pain — UK guide", to: "/guides/diet" },
       { label: "Are turmeric, omega-3 and collagen worth taking?", to: "/blog/category/diet-lifestyle" },
     ],
@@ -72,7 +72,7 @@ const CLUSTERS: HubCluster[] = [
     accent: "from-primary/15 to-primary/5",
     primary: { label: "Visit the Exercise Hub", to: "/exercises" },
     questions: [
-      { label: "Knee arthritis exercises: practical guide", to: "/blog/knee-arthritis-exercises-uk" },
+      { label: "Knee arthritis exercises: practical guide", to: "/guides/knee-exercises-for-osteoarthritis" },
       { label: "Hand & wrist exercises for arthritis", to: "/exercises" },
       { label: "Hip arthritis: safe stretches and strength work", to: "/exercises" },
       { label: "Exercises to avoid with arthritis", to: "/guides/exercise" },
@@ -152,7 +152,7 @@ const CLUSTERS: HubCluster[] = [
       "UK-focused guidance on PIP, Access to Work, reasonable adjustments and practical help with employment.",
     Icon: BriefcaseBusiness,
     accent: "from-primary/10 to-primary/5",
-    primary: { label: "Visit the Benefits & PIP hub", to: "/benefits-pip" },
+    primary: { label: "Visit the Benefits & PIP hub", to: "/guides/benefits-pip" },
     questions: [
       { label: "Can you claim PIP for arthritis?", to: "/blog/pip-for-arthritis-uk" },
       { label: "Access to Work grants and support", to: "/blog/access-to-work-scheme-arthritis-guide" },
@@ -259,12 +259,12 @@ const BlogHub = () => {
       numberOfItems: 8,
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Living with arthritis", url: `${SITE}/living-with-arthritis` },
-        { "@type": "ListItem", position: 2, name: "Arthritis diet and nutrition", url: `${SITE}/diet` },
+        { "@type": "ListItem", position: 2, name: "Arthritis diet and nutrition", url: `${SITE}/guides/diet` },
         { "@type": "ListItem", position: 3, name: "Arthritis exercises", url: `${SITE}/exercises` },
         { "@type": "ListItem", position: 4, name: "Arthritis flare-ups and daily living", url: `${SITE}/arthritis-flare-ups` },
         { "@type": "ListItem", position: 5, name: "Arthritis treatment and pain relief", url: `${SITE}/blog/category/treatments` },
         { "@type": "ListItem", position: 6, name: "Arthritis conditions", url: `${SITE}/conditions/arthritis` },
-        { "@type": "ListItem", position: 7, name: "Benefits, PIP and work", url: `${SITE}/benefits-pip` },
+        { "@type": "ListItem", position: 7, name: "Benefits, PIP and work", url: `${SITE}/guides/benefits-pip` },
         { "@type": "ListItem", position: 8, name: "Frailty and carer support", url: `${SITE}/guides/frailty-management-hub` },
       ],
     };
@@ -279,6 +279,17 @@ const BlogHub = () => {
 
     return () => scripts.forEach((s) => s.remove());
   }, []);
+
+  const [query, setQuery] = useState("");
+  const q = query.trim().toLowerCase();
+  const visibleClusters = q
+    ? CLUSTERS.map((c) => ({
+        ...c,
+        questions: c.questions.filter((link) => link.label.toLowerCase().includes(q)),
+      })).filter((c) => c.questions.length > 0)
+    : CLUSTERS;
+  const visibleCount = visibleClusters.reduce((n, c) => n + c.questions.length, 0);
+
 
   return (
     <>
@@ -307,7 +318,6 @@ const BlogHub = () => {
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href={`${SITE}/blog-hub`} />
       </Helmet>
 
       <Header />
@@ -318,11 +328,11 @@ const BlogHub = () => {
           badge={
             <div className="flex items-center gap-3">
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
-                <Newspaper className="w-3 h-3 mr-1.5" />
+                <Newspaper aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Advice Hub
               </Badge>
               <Badge className="bg-background text-primary border-0 text-xs font-bold px-3 py-1.5">
-                <Sparkles className="w-3 h-3 mr-1.5" />
+                <Sparkles aria-hidden="true" className="w-3 h-3 mr-1.5" />
                 Evidence-Based
               </Badge>
             </div>
@@ -330,6 +340,27 @@ const BlogHub = () => {
           title={<>Arthritis Advice <span className="text-primary">by Topic</span></>}
           subtitle="Find clear, evidence-informed guidance organised by diet, exercise, flare-ups, treatment, conditions, benefits and frailty support."
         />
+
+        <section className="container mx-auto px-6 md:px-10 pt-8" aria-label="Search articles">
+          <label htmlFor="blog-search" className="block text-sm font-semibold text-foreground mb-2">
+            Search articles by keyword
+          </label>
+          <input
+            id="blog-search"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Try 'knee pain', 'PIP' or 'diet'"
+            className="w-full max-w-xl rounded-xl border border-border/60 bg-background px-4 py-3 text-base text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
+          />
+          {q && (
+            <p className="mt-2 text-sm text-muted-foreground" role="status">
+              {visibleCount === 0
+                ? "No articles match your search - try a different word."
+                : `${visibleCount} article${visibleCount === 1 ? "" : "s"} found`}
+            </p>
+          )}
+        </section>
 
         <section className="container mx-auto px-6 md:px-10 pt-8 md:pt-12">
           <div className="rounded-3xl border border-primary/20 bg-primary/5 p-6 md:p-8">
@@ -340,7 +371,7 @@ const BlogHub = () => {
             </p>
             <nav aria-label="Main arthritis topic guides" className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
               <Link to="/living-with-arthritis" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Living with arthritis</Link>
-              <Link to="/diet" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Diet & nutrition</Link>
+              <Link to="/guides/diet" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Diet & nutrition</Link>
               <Link to="/exercises" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Exercise</Link>
               <Link to="/arthritis-flare-ups" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Flares & daily life</Link>
               <Link to="/blog/category/treatments" className="rounded-xl bg-background p-4 font-semibold hover:ring-2 hover:ring-primary/30">Treatment</Link>
@@ -350,7 +381,7 @@ const BlogHub = () => {
 
         <section className="container mx-auto px-6 md:px-10 py-12 md:py-16">
           <div className="grid lg:grid-cols-2 gap-6 md:gap-8">
-            {CLUSTERS.map(({ id, title, intro, Icon, accent, primary, questions, related }) => (
+            {visibleClusters.map(({ id, title, intro, Icon, accent, primary, questions, related }) => (
               <article
                 key={id}
                 id={id}
@@ -369,7 +400,7 @@ const BlogHub = () => {
                 </div>
 
                 <h3 className="text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground mb-3 flex items-center gap-1.5">
-                  <HelpCircle className="w-3.5 h-3.5" /> People often ask
+                  <HelpCircle aria-hidden="true" className="w-3.5 h-3.5" /> People often ask
                 </h3>
                 <ul className="space-y-2 mb-6">
                   {questions.map((q) => (
@@ -378,7 +409,7 @@ const BlogHub = () => {
                         to={q.to}
                         className="group flex items-start gap-2 text-sm text-foreground hover:text-primary transition-colors leading-snug"
                       >
-                        <ArrowRight className="w-3.5 h-3.5 mt-1 text-primary group-hover:translate-x-0.5 transition-transform shrink-0" />
+                        <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 mt-1 text-primary group-hover:translate-x-0.5 transition-transform shrink-0" />
                         <span>{q.label}</span>
                       </Link>
                     </li>
@@ -388,7 +419,7 @@ const BlogHub = () => {
                 <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-border/30">
                   <Button asChild size="sm" className="rounded-full">
                     <Link to={primary.to}>
-                      {primary.label} <ArrowRight className="w-3.5 h-3.5 ml-1" />
+                      {primary.label} <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 ml-1" />
                     </Link>
                   </Button>
                   {related.map((r) => (

@@ -19,11 +19,11 @@ describe("23 Oct visibility pass", () => {
     const data = JSON.parse(read("scripts/ai-head-data.json"));
     expect(data["/resources/pip-evidence-diary"].title).toMatch(/PIP Evidence Diary/);
     expect(data["/resources/flare-action-plan"].title).toMatch(/Flare-Up Action Plan/);
-    expect(data["/exercises"].title).toMatch(/Physiotherapy Exercises for Arthritis at Home/);
-    expect(data["/guides/benefits-pip"].answer).toMatch(/0800 917 2222/);
+    expect(data["/exercises"].title).toMatch(/Arthritis exercises by joint/);
+    expect(data["/guides/benefits-pip"].answer).toMatch(/Personal Independence Payment/);
   });
 
-  it("redirects the guessed diet guide URL to the diet hub", () => {
-    expect(read("src/lib/seoRedirects.ts")).toMatch(/"\/guides\/arthritis-diet": "\/diet"/);
+  it("redirects the guessed diet guide URL to the diet guide", () => {
+    expect(read("src/lib/seoRedirects.ts")).toMatch(/"\/guides\/arthritis-diet": "\/guides\/diet"/);
   });
 });

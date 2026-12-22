@@ -98,3 +98,48 @@ test("Managing Arthritis dropdown scrolls to reveal every item", async ({ browse
 
   await context.close();
 });
+
+const APPROVED_DESKTOP_ORDER = [
+  "About Arthritis", "Managing Arthritis", "Community & Support", "Get Involved",
+  "Research", "Resources", "Shop", "Donate Now", "Ways to Help",
+];
+const GUIDES_DESTINATIONS = [
+  "/guides", "/blog/archive", "/blog/category/pain-flares", "/blog/category/exercise",
+  "/blog/category/conditions", "/blog/category/diet-lifestyle", "/blog/category/benefits-work",
+  "/resources/symptom-flare-tracker",
+];
+
+test("landing-page desktop row matches the approved order and retains Guides access", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 600 });
+  await page.goto(`${BASE_URL}/`, { waitUntil: "domcontentloaded" });
+  const nav = page.getByRole("navigation", { name: "Main navigation", exact: true });
+  await expect(nav).toBeVisible();
+  const controls = nav.locator(":scope > a, :scope > div > a, :scope > div > button");
+  await expect(controls).toHaveCount(APPROVED_DESKTOP_ORDER.length);
+  expect(await controls.evaluateAll((elements) => elements.map((e) => (e as HTMLElement).innerText.split("\n")[0])))
+    .toEqual(APPROVED_DESKTOP_ORDER);
+  const community = nav.getByRole("link", { name: "Community & Support", exact: true });
+  await community.click();
+  const menu = nav.getByRole("menu", { name: "Community & Support submenu" });
+  await expect(menu).toBeVisible();
+  for (const href of GUIDES_DESTINATIONS) {
+    await expect(menu.locator(`a[href="${href}"]`)).toHaveCount(1);
+  }
+  const tracker = menu.locator('a[href="/resources/symptom-flare-tracker"]');
+  await tracker.click();
+  await expect(page).toHaveURL(/\/resources\/symptom-flare-tracker$/);
+  await expect(menu).toBeHidden();
+  await expect(page.getByRole("contentinfo").getByRole("link", { name: "Our Mission", exact: true })).toHaveAttribute("href", "/about");
+});
+
+test("landing-page mobile menu keeps About Us and can open a guide", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(`${BASE_URL}/`, { waitUntil: "domcontentloaded" });
+  await expect(page.getByRole("navigation", { name: "Main navigation", exact: true })).toBeHidden();
+  await page.getByRole("button", { name: "Open menu", exact: true }).click();
+  const drawer = page.getByRole("dialog", { name: "Navigation menu" });
+  await expect(drawer.getByRole("link", { name: /^About Us/ })).toHaveAttribute("href", "/about");
+  await drawer.getByRole("link", { name: /^Newly Diagnosed/ }).click();
+  await expect(page).toHaveURL(/\/guides\/newly-diagnosed$/);
+  await expect(drawer).toBeHidden();
+});

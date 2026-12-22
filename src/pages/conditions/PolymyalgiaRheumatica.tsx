@@ -8,7 +8,7 @@ const data: ConditionPageData = {
     "Polymyalgia rheumatica (PMR) is an inflammatory condition that causes severe stiffness and pain across the shoulders, neck and hips — almost always in adults over 50. With low-dose steroids most people feel dramatically better within days.",
   metaTitle: "Polymyalgia Rheumatica: UK Symptoms & Treatment Guide",
   metaDescription:
-    "UK guide to polymyalgia rheumatica (PMR) — shoulder and hip stiffness in over-50s, GP diagnosis, steroid treatment and self-care. Written for patients by Living With Arthritis.",
+    "Polymyalgia rheumatica (PMR): sudden shoulder and hip stiffness over 50, low-dose steroid treatment, and what recovery looks like.",
   keywords:
     "polymyalgia rheumatica, PMR, polymyalgia symptoms, polymyalgia treatment, steroid for PMR, prednisolone, shoulder stiffness over 50, hip stiffness morning, giant cell arteritis, inflammatory arthritis UK, polymyalgia diet, polymyalgia exercise",
   alternateNames: ["PMR", "Polymyalgia"],
@@ -68,13 +68,20 @@ const data: ConditionPageData = {
       <p>
         There is no cure-by-diet for PMR, but a <strong>Mediterranean, anti-inflammatory
         pattern</strong> supports steroid treatment and protects bones during a long taper.
+        A balanced diet supports bone and muscle health during treatment for polymyalgia
+        rheumatica, especially when steroids are prescribed. Calcium, vitamin D and adequate
+        nutrition matter because treatment and reduced activity can affect bone health. Ask
+        your healthcare team about dietary needs and whether supplements are appropriate
+        for you.
       </p>
       <h3>Eat more</h3>
       <ul>
         <li>Oily fish (salmon, sardines, mackerel) for omega-3</li>
         <li>Leafy greens, broccoli and tinned fish for calcium</li>
         <li>Fortified milk, eggs and 10–20 minutes of daylight for vitamin D</li>
+        <li>Lean protein to protect muscle mass</li>
         <li>Olive oil, nuts, seeds and pulses</li>
+        <li>Plenty of fruit and vegetables, wholegrains and pulses</li>
         <li>Plenty of water and herbal teas</li>
       </ul>
       <h3>Limit</h3>
@@ -114,12 +121,12 @@ const data: ConditionPageData = {
     {
       question: "How long does polymyalgia rheumatica last?",
       answer:
-        "Most people need steroid treatment for 1 to 3 years. Around half of those affected have one or more flares during the taper, but the condition usually goes into long-term remission.",
+        "Most people need prednisolone for 12 months to 2 years, with the dose reduced slowly, and some need a low dose for several years. Relapses are common while the dose is being reduced, but they usually respond to restarting or increasing the dose.",
     },
     {
       question: "Is polymyalgia rheumatica an autoimmune disease?",
       answer:
-        "Yes — PMR is driven by an overactive immune response that inflames the lining of joints and bursae, particularly in the shoulders and hips. It is not contagious and is not caused by anything you have done.",
+        "The cause is not fully understood. The NHS says a combination of genetic and environmental factors is thought to be responsible. PMR is an inflammatory condition. It is not contagious and is not caused by anything you have done.",
     },
     {
       question: "What is the link with giant cell arteritis?",
@@ -140,7 +147,7 @@ const data: ConditionPageData = {
   related: [
     {
       label: "Anti-inflammatory diet",
-      to: "/diet",
+      to: "/guides/diet",
       desc: "Mediterranean meals that pair well with long-term steroid use",
     },
     {

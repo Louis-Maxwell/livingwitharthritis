@@ -53,7 +53,6 @@ export default function SelfHelpTool() {
         <meta name="twitter:description" content="Interactive self-help tool for arthritis joint exercises." />
         <meta name="geo.region" content="GB" />
         <meta name="geo.placename" content="United Kingdom" />
-        <link rel="alternate" hrefLang="en-GB" href="https://livingwitharthritis.org.uk/self-help" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "MedicalWebPage",
@@ -80,14 +79,14 @@ export default function SelfHelpTool() {
         })}</script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb segments={[{ label: "Self Help Tool" }]} />
 
         <PageHero
           badge={
             <Badge variant="outline" className="bg-primary/5 text-primary border-primary/20">
-              <HeartPulse className="w-3.5 h-3.5 mr-1.5" /> Personalised Self Help
+              <HeartPulse aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Personalised Self Help
             </Badge>
           }
           title={<>Your Virtual <span className="text-primary">Physio Assistant</span></>}
@@ -111,7 +110,7 @@ export default function SelfHelpTool() {
             <Badge className="bg-primary/10 text-primary border-primary border text-xs">
               HCPC Registered
             </Badge>
-            <Badge className="bg-sky/10 text-sky border-sky/20 border text-xs">
+            <Badge className="bg-primary/10 text-primary border-primary/20 border text-xs">
               CSP Accredited
             </Badge>
           </div>

@@ -1,3 +1,4 @@
+import { FACEBOOK_GROUP_URL } from "@/config/social-media";
 import {
   HeartPulse,
   BookOpen,
@@ -39,7 +40,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: HeartPulse,
     more: [
       { label: "Flare action plan", href: "/resources/flare-action-plan" },
-      { label: "Flare-up: what to do", href: "/blog/arthritis-flare-up-what-to-do" },
+      { label: "Help with flare-ups", href: "/arthritis-flare-ups" },
     ],
   },
   {
@@ -50,6 +51,8 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: BookOpen,
     more: [
       { label: "Condition guides", href: "/conditions/arthritis" },
+      { label: "Newly diagnosed with rheumatoid arthritis", href: "/guides/newly-diagnosed-rheumatoid-arthritis" },
+      { label: "What causes joint pain?", href: "/guides/what-causes-joint-pain" },
       { label: "Symptom checker", href: "/symptom-checker" },
     ],
   },
@@ -61,9 +64,11 @@ export const VISITOR_JOBS: VisitorJob[] = [
     icon: Dumbbell,
     more: [
       { label: "Knee exercises for osteoarthritis", href: "/guides/knee-exercises-for-osteoarthritis" },
-      { label: "Swimming exercises for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },
-      { label: "Knee joint supplements", href: "/blog/best-supplement-for-knee-joint" },
+      { label: "Hip exercise guides", href: "/guides/hip-exercises-for-osteoarthritis" },
+      { label: "Supplements guide", href: "/supplements" },
       { label: "Seated tai chi", href: "/exercises/seated-tai-chi-for-arthritis" },
+      { label: "Hand exercise guides", href: "/guides/hand-exercises-arthritis" },
+      { label: "Protect your joints", href: "/guides/can-arthritis-be-prevented" },
     ],
   },
   {
@@ -83,11 +88,10 @@ export const VISITOR_JOBS: VisitorJob[] = [
     id: "carers",
     title: "I care for someone with arthritis",
     desc: "Practical ways to help without taking over — and looking after yourself too.",
-    href: "/blog/caring-for-parent-with-arthritis",
+    href: "/guides/caring-for-someone-with-arthritis",
     icon: HandHeart,
     more: [
-      { label: "Helping without taking over", href: "/blog/carers-how-to-help-without-taking-over-uk" },
-      { label: "Carer's assessments", href: "/blog/carers-assessment-arthritis-frailty-uk" },
+      { label: "Support for carers", href: "/guides/carer-support-arthritis-uk" },
     ],
   },
   {
@@ -110,6 +114,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
     more: [
       { label: "Helpline & support", href: "/helpline" },
       { label: "Connect groups", href: "/community/connect-groups" },
+      { label: "Free Facebook support group", href: FACEBOOK_GROUP_URL, external: true },
     ],
   },
   {
@@ -129,7 +134,7 @@ export const VISITOR_JOBS: VisitorJob[] = [
 /** Quieter "everything else" links under the grid — all real routes. */
 export const MORE_TOPICS: JobLink[] = [
   { label: "Search all guides", href: "/search" },
-  { label: "Diet & nutrition", href: "/diet" },
+  { label: "Diet & nutrition", href: "/guides/diet" },
   { label: "Medicines explained", href: "/treatments/drug-guide" },
   { label: "Arthritis blog", href: "/blog" },
   { label: "Resource centre", href: "/resource-centre" },

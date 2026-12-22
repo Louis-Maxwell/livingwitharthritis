@@ -1,4 +1,6 @@
+import PublisherLine from "@/components/seo/PublisherLine";
 import { useEffect } from "react";
+import TECHNICAL from "@/data/priorityPageTechnical.json";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -50,6 +52,7 @@ export default function PipEvidenceDiary() {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@id": `https://livingwitharthritis.org.uk${PATH}#faq`,
       mainEntity: PIP_DIARY_FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,
@@ -61,7 +64,7 @@ export default function PipEvidenceDiary() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title={PIP_DIARY_META_TITLE}
         description={PIP_DIARY_DESCRIPTION}
@@ -89,12 +92,15 @@ export default function PipEvidenceDiary() {
           <strong>Quick answer:</strong> {PIP_DIARY_QUICK_ANSWER}
         </p>
 
-        <EducationalDisclaimerBox lastReviewed="2026-10-23" />
+        <p className="mb-3 text-sm text-foreground">Published by <Link to="/about" className="underline">Living With Arthritis</Link>. Contact <a href="mailto:info@livingwitharthritis.org.uk" className="underline">info@livingwitharthritis.org.uk</a> about corrections. A named original author and specialist welfare-rights review are not recorded for this resource.</p>
+        <p className="mb-4 text-sm text-muted-foreground">{TECHNICAL[PATH].note}</p>
+        <div className="mb-4"><PublisherLine /></div>
+        <EducationalDisclaimerBox reviewStatus="pending" pendingText="A historical clinical self-review label was shown for 23 October 2026. It does not establish a specialist benefits review or approval of this technical update." />
         <TopicClusterNav path="/guides/benefits-pip" />
 
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(PIP_DIARY_HTML_BEFORE) }} />
 
-        <div className="mb-10 overflow-x-auto print:overflow-visible">
+        <div className="mb-10 overflow-x-auto print:overflow-visible" tabIndex={0} role="region" aria-label="PIP evidence diary table">
           <table className="w-full min-w-[640px] border-collapse text-left text-xs">
             <thead>
               <tr>
@@ -139,10 +145,16 @@ export default function PipEvidenceDiary() {
           <p className="font-semibold text-foreground m-0 mb-2">Next steps</p>
           <ul className="m-0 list-disc space-y-1 pl-5">
             <li>
-              <Link to={`/guides/benefits-pip${PRINT_UTM}`} className="text-primary underline underline-offset-2">
-                Complete PIP guide for arthritis
+              <Link to="/blog/pip-for-arthritis-uk" className="text-primary underline underline-offset-2">
+                Can you get PIP for arthritis?
               </Link>
-              {" — "}eligibility, points, the form and challenges
+              {" — "}eligibility, points and rates. Separate from the claim steps.
+            </li>
+            <li>
+              <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">
+                How to claim PIP for arthritis: step-by-step guide
+              </Link>
+              {" — "}the phone call, the form, the assessment and appeals
             </li>
             <li>
               <a
@@ -156,7 +168,7 @@ export default function PipEvidenceDiary() {
               {" — "}official rules and claim routes
             </li>
             <li>
-              <Link to={`/benefits-pip${PRINT_UTM}`} className="text-primary underline underline-offset-2">
+              <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">
                 Benefits &amp; PIP hub
               </Link>
               {" — "}related finances and work links

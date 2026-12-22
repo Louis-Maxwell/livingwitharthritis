@@ -7,7 +7,12 @@ import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import RoutineBuilder from "@/components/tools/RoutineBuilder";
+import WhatsAppShare from "@/components/share/WhatsAppShare";
+import JointVisualizer from "@/components/exercises/JointVisualizer";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
@@ -48,9 +53,26 @@ const FAQS = [
     answer:
       "Exercise can improve pain and function for many people, and NICE recommends it before considering surgery. It cannot reverse joint damage, and some people still need a replacement. If you do need surgery, being stronger and fitter beforehand can help your recovery.",
   },
+  {
+    question: "Can I exercise during a hip flare?",
+    answer:
+      "Yes, gently. Keep moving with smaller, easier movements and reduce how much you do, then build back up as the flare settles. Avoid anything that causes sharp pain, and seek advice if a flare is not settling or you feel unwell.",
+  },
+  {
+    question: "Should I stretch a painful arthritic hip?",
+    answer:
+      "Gentle stretches for the front of the hip and the back of the thigh can ease stiffness. Move slowly and stay within comfort. Stop a stretch that causes sharp or pinching pain in the groin, and ask a physiotherapist for alternatives.",
+  },
+  {
+    question: "Do I need a gym for hip exercises?",
+    answer:
+      "No. Bridges, clamshells, side-lying leg lifts and sit-to-stands can all be done at home with a chair and a mat. A physiotherapist can tailor the routine and help you progress.",
+  },
 ];
 
 const CONTENT = `
+<h2 id="what-an-x-ray-can-show">What an X-ray can show</h2>
+<p>An X-ray can show joint space narrowing, osteophytes (bony spurs) and subchondral sclerosis, which is denser bone just under the joint surface. Clinicians sometimes grade that appearance with the Kellgren-Lawrence scale. <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226</a>, which replaced CG177, says osteoarthritis can usually be diagnosed without imaging in people aged 45 or over who have activity-related joint pain and morning stiffness of no more than 30 minutes. How the X-ray looks often does not match how much pain you have. The <a href="https://www.nhs.uk/conditions/osteoarthritis/">NHS osteoarthritis page</a> describes diagnosis from your symptoms and an examination.</p>
 <h2 id="who-this-is-for">Who this routine is for</h2>
 <p>This routine is for adults with hip osteoarthritis (OA), or long-standing hip or groin pain that a GP or physiotherapist has said is likely to be OA. It suits people starting out, people on a physiotherapy waiting list, and people preparing for a hip replacement. It is general guidance, not a personal prescription. If a physiotherapist has given you exercises, do theirs first.</p>
 <p>Hip OA often shows up as pain in the groin, buttock or front of the thigh, sometimes spreading to the knee. Stiffness is common when you first get up or after sitting, and everyday tasks such as putting on socks, getting in and out of the car, or climbing stairs can become harder.</p>
@@ -167,7 +189,7 @@ const CONTENT = `
 <p><strong>After a hip replacement,</strong> follow your surgical team's exercises and any advice about positions to avoid. Only return to a general routine like this when your physiotherapist or surgeon says it is suitable.</p>
 
 <h2 id="group-programmes">NHS physiotherapy and group programmes</h2>
-<p>In many areas you can refer yourself to NHS physiotherapy without seeing a GP first; check your GP practice or local NHS website. Some areas run group exercise and education programmes for knee and hip pain, such as ESCAPE-pain. For more options, including water-based and seated exercise, see our <a href="/exercises">exercise hub</a>. Knee pain often comes alongside hip OA; our <a href="/guides/knee-exercises-for-osteoarthritis">knee exercises for osteoarthritis</a> can be combined with this routine.</p>
+<p>In many areas you can refer yourself to NHS physiotherapy without seeing a GP first; check your GP practice or local NHS website. Some areas run group exercise and education programmes for knee and hip pain, such as ESCAPE-pain. For more options, including water-based and seated exercise, see our <a href="/exercises">exercise hub</a>. Knee pain often comes alongside hip OA; our <a href="/guides/knee-exercises-for-osteoarthritis">knee exercises for osteoarthritis</a> can be combined with this routine. For whole-body routines, see our <a href="/guides/home-exercises-for-arthritis">home exercises for arthritis</a> and our <a href="/guides/osteoarthritis-exercise-older-adults">gentle exercise for older adults with osteoarthritis</a>.</p>
 
 <h2 id="progression-and-red-flags">Stop rules and when to get medical help</h2>
 <p><strong>Stop the session if you get:</strong> sharp or stabbing pain, a feeling of the hip catching or giving way, pain that keeps increasing as you go, or pins and needles or numbness down the leg.</p>
@@ -203,13 +225,13 @@ export default function HipExercisesForOsteoarthritis() {
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Living With Arthritis" />
-        <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:image" content="https://livingwitharthritis.org.uk/og/guides-hip-exercises-for-osteoarthritis.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/guides-hip-exercises-for-osteoarthritis.png" />
       </Helmet>
       <PageSchema
         url="/guides/hip-exercises-for-osteoarthritis"
@@ -226,7 +248,7 @@ export default function HipExercisesForOsteoarthritis() {
         idPrefix="hip-oa-exercises"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Hip exercises for osteoarthritis"
           subtitle="A safe, physio-aligned home routine — eight moves, a weekly plan, and clear rules for progressing without provoking a flare."
@@ -234,6 +256,10 @@ export default function HipExercisesForOsteoarthritis() {
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
           <AeoEnhancement route="/guides/hip-exercises-for-osteoarthritis" />
+          <GpPrepSheet />
+          <RoutineBuilder />
+          <WhatsAppShare path="/guides/hip-exercises-for-osteoarthritis" title="Hip osteoarthritis exercises" />
+          <JointVisualizer joint="hip" />
           <ArticleCitations citations={CITATIONS_HIP_EXERCISES} />
           <EducationalDisclaimerBox lastReviewed="2026-10-23" />
           <TopicClusterNav path="/guides/hip-exercises-for-osteoarthritis" />
@@ -246,10 +272,7 @@ export default function HipExercisesForOsteoarthritis() {
             today.
           </p>
           <TableOfContents html={html} />
-          <article
-            className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary"
-            dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }}
-          />
+          <ArticleHtmlWithNextStep html={html} path="/guides/hip-exercises-for-osteoarthritis" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
 
           <div className="mt-12 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">

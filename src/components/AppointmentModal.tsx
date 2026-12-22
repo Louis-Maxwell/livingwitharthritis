@@ -105,7 +105,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
         <div className="bg-gradient-to-br from-primary/10 via-primary/5 to-accent px-6 pt-8 pb-6 border-b border-border/30">
           <DialogHeader>
             <div className="inline-flex items-center gap-2 bg-primary/10 text-primary text-xs font-semibold px-3 py-1.5 rounded-full w-fit mb-3">
-              <CalendarDays className="w-3.5 h-3.5" />
+              <CalendarDays aria-hidden="true" className="w-3.5 h-3.5" />
               Free Consultation
             </div>
             <DialogTitle className="text-xl font-bold text-foreground">
@@ -136,7 +136,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                 className="flex flex-col items-center justify-center py-10 gap-4"
               >
                 <div className="w-16 h-16 rounded-full bg-primary flex items-center justify-center">
-                  <CheckCircle2 className="w-8 h-8 text-primary" />
+                  <CheckCircle2 aria-hidden="true" className="w-8 h-8 text-primary" />
                 </div>
                 <p className="text-lg font-semibold text-foreground">Appointment Booked!</p>
                 <p className="text-sm text-muted-foreground text-center">We'll send a confirmation to {form.email}</p>
@@ -160,7 +160,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                       placeholder="Full name"
                       className={errors.name ? "border-destructive" : ""}
                     />
-                    {errors.name && <p className="text-xs text-destructive flex items-center gap-1"><AlertCircle className="w-3 h-3" />{errors.name}</p>}
+                    {errors.name && <p className="text-xs text-destructive flex items-center gap-1"><AlertCircle aria-hidden="true" className="w-3 h-3" />{errors.name}</p>}
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-semibold">Email *</Label>
@@ -173,7 +173,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                       placeholder="your@email.com"
                       className={errors.email ? "border-destructive" : ""}
                     />
-                    {errors.email && <p className="text-xs text-destructive flex items-center gap-1"><AlertCircle className="w-3 h-3" />{errors.email}</p>}
+                    {errors.email && <p className="text-xs text-destructive flex items-center gap-1"><AlertCircle aria-hidden="true" className="w-3 h-3" />{errors.email}</p>}
                   </div>
                 </div>
                 <div className="space-y-1.5">
@@ -194,7 +194,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                   </Select>
                 </div>
                 <Button type="button" onClick={handleNext} className="w-full h-12 rounded-xl text-sm font-bold">
-                  Continue to Date & Time →
+                  Continue to Date &amp; Time →
                 </Button>
               </motion.div>
             ) : (
@@ -217,24 +217,24 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                   />
                   {form.preferredDate && isWeekend(form.preferredDate) && (
                     <p className="text-xs text-destructive mt-1 flex items-center gap-1">
-                      <AlertCircle className="w-3 h-3" /> Weekends are not available.
+                      <AlertCircle aria-hidden="true" className="w-3 h-3" /> Weekends are not available.
                     </p>
                   )}
                 </div>
 
                 <div className="space-y-1.5">
                   <Label className="text-xs font-semibold flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5" /> Available Times *
+                    <Clock aria-hidden="true" className="w-3.5 h-3.5" /> Available Times *
                   </Label>
                   {!form.preferredDate ? (
                     <p className="text-xs text-muted-foreground mt-1">Select a date first</p>
                   ) : slotsLoading ? (
                     <div className="flex items-center gap-2 mt-2 text-sm text-muted-foreground">
-                      <Loader2 className="w-4 h-4 animate-spin" /> Checking availability...
+                      <Loader2 aria-hidden="true" className="w-4 h-4 animate-spin" /> Checking availability...
                     </div>
                   ) : slotsError ? (
                     <p className="text-xs text-destructive mt-1 flex items-center gap-1">
-                      <AlertCircle className="w-3 h-3" /> {slotsError}
+                      <AlertCircle aria-hidden="true" className="w-3 h-3" /> {slotsError}
                     </p>
                   ) : (
                     <div className="grid grid-cols-4 gap-2 mt-2">
@@ -283,7 +283,7 @@ export function AppointmentModal({ trigger }: AppointmentModalProps) {
                     disabled={isLoading || !form.preferredTime || !form.preferredDate || isWeekend(form.preferredDate)}
                     className="flex-[2] h-12 rounded-xl text-sm font-bold"
                   >
-                    {isLoading ? <><Loader2 className="mr-2 h-4 w-4 animate-spin" />Booking...</> : "Confirm Booking"}
+                    {isLoading ? <><Loader2 aria-hidden="true" className="mr-2 h-4 w-4 animate-spin" />Booking...</> : "Confirm Booking"}
                   </Button>
                 </div>
               </motion.form>

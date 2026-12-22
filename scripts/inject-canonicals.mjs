@@ -1,3 +1,4 @@
+import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
 // Post-build: emit per-route static HTML with the correct
 // <meta property="og:url">, titles, descriptions, FAQ JSON-LD and
 // unique article bodies so non-JS crawlers (Semrush, Bing, social
@@ -26,7 +27,11 @@
 // and re-running this script refreshes crawler meta without a full vite build.
 
 import { readFileSync, existsSync, mkdirSync } from "node:fs";
+import { trimDescription } from "./route-head-fallback.mjs";
+import { withReviewRecord } from "./lib/review-records.mjs";
 import { patchEnglishAlternates } from "./lib/english-alternates.mjs";
+import { aboutShareMeta, finalizeTechnicalHead } from './lib/technical-head.mjs';
+import { canonicalPath, cleanJsonLd, fitSeoTitle, isHealthAdviceGuide } from '../src/lib/technicalSeo.mjs';
 import { writeFileAtomicSync } from "./lib/atomic-write.mjs";
 import { normalizeStaticMeta } from "./lib/meta-lengths.mjs";
 import { articleJsonLd, ensureArticleJsonLd } from "./article-jsonld.mjs";
@@ -37,12 +42,17 @@ import { deriveHeadData } from "./route-head-fallback.mjs";
 import {
   buildStaticArticleInner,
   embedArticleJson,
+  stripDocumentBodyBloat,
   htmlHasFullArticle,
   replaceSeoFallback,
   stripToText,
 } from "./static-article-html.mjs";
+import { isRedirectedPath, rewriteRedirectedHrefs } from "./lib/internal-href.mjs";
 import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.mjs";
 
+import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
+const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
+const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
 const BASE = "https://livingwitharthritis.org.uk";
 const DIST = resolve("dist");
 const SRC = join(DIST, "index.html");
@@ -51,15 +61,30 @@ const BLOG_DATA_PATH = resolve("scripts/blog-head-data.json");
 const CONDITION_DATA_PATH = resolve("scripts/condition-head-data.json");
 const LIBRARY_DATA_PATH = resolve("scripts/library-head-data.json");
 const HUB_GUIDE_DATA_PATH = resolve("scripts/hub-guide-head-data.json");
+const INTERNATIONAL_LEXICON = JSON.parse(readFileSync(resolve("src/data/international-lexicon.json"), "utf8"));
+const PRIORITY_ANSWERS = JSON.parse(readFileSync(resolve("src/data/priority-direct-answers.json"), "utf8"));
+// slug -> hero file, the same map src/lib/articleImages.ts uses for the
+// rendered cover. Used to preload the article LCP image from static HTML.
+const BLOG_COVER_MAP = JSON.parse(readFileSync(resolve("src/data/blog-cover-map.generated.json"), "utf8"));
+// Priority-page entity data (about codes / sameAs, reviewedBy, citations).
+const GEO_PAGE_SCHEMA_PATH = resolve("src/data/geo-page-schema.json");
 
 const template = existsSync(SRC) ? readFileSync(SRC, "utf8") : "";
 
 const readJson = (path) =>
-  existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : {};
+  existsSync(path) ? JSON.parse(readFileSync(path, "utf8").replaceAll(
+    "https://www.nhsinform.scot/waiting-times/outpatient-waiting-times/",
+    "https://www.nhsinform.scot/care-support-and-rights/health-rights/access/nhs-scotland-waiting-times",
+  )) : {};
 
 // Vite build manifest (build.manifest in vite.config.ts). Used to preload a
 // route's own chunk from its static HTML so it downloads alongside the entry
-// bundle instead of only after the entry has run.
+// bundle instead of only after the entry has run. Only the route chunk
+// itself is preloaded: preloading its full static-import closure put 56
+// modulepreload tags (~241 KB gzip) on every blog article, competing with
+// the entry bundle and LCP image before paint. The route's dependencies
+// still download in parallel via Vite's runtime preload helper when the
+// router imports the route.
 const VITE_MANIFEST = readJson(join(DIST, ".vite", "manifest.json"));
 const BLOG_POST_ENTRY = "src/pages/BlogPost.tsx";
 const CRITICAL_ROUTE_ENTRIES = {
@@ -67,20 +92,10 @@ const CRITICAL_ROUTE_ENTRIES = {
   "/conditions/osteoarthritis": "src/pages/conditions/Osteoarthritis.tsx",
 };
 
-/** The chunk for `entry` plus its static imports, as /assets/... URLs. */
+/** The route's own chunk as a /assets/... URL (critical preload only). */
 export function chunkPreloadUrls(manifest, entry) {
-  const seen = new Set();
-  const urls = [];
-  const visit = (key) => {
-    if (seen.has(key)) return;
-    seen.add(key);
-    const chunk = manifest[key];
-    if (!chunk?.file) return;
-    urls.push(`/${chunk.file}`);
-    for (const dep of chunk.imports ?? []) visit(dep);
-  };
-  visit(entry);
-  return urls;
+  const chunk = manifest[entry];
+  return chunk?.file ? [`/${chunk.file}`] : [];
 }
 
 /** Adds modulepreload links for `urls` that the HTML does not already load. */
@@ -111,10 +126,11 @@ function authorHeadData() {
           ? `Medical reviewer profile`
           : `Author profile`;
       out[`/${prefix}/${record.slug}`] = {
-        title: `${record.name}, ${record.title} — ${label} | Living With Arthritis`.slice(0, 115),
-        description: `${role}: ${record.name}, ${record.title}${credential ? ` (${credential})` : ""}. ${bio}`
-          .replace(/\s+/g, " ")
-          .slice(0, 158),
+        title: `${record.name} — ${label} | Living With Arthritis`,
+        description: trimDescription(
+          `${role}: ${record.name}, ${record.title}${credential ? ` (${credential})` : ""}. ${bio}`
+            .replace(/\s+/g, " "),
+        ),
         question: `${record.name} — ${label.toLowerCase()} profile`,
         answer: [
           prefix === "reviewers"
@@ -163,16 +179,66 @@ export function mergeHeadLayers(...layers) {
   return out;
 }
 
+
 // Curated entries win over auto-generated blog/author entries; all of them
 // win over the slug-derived fallback applied in headDataFor().
+// Runtime AEO layer: src/data/page-aeo.ts is the question/answer/FAQ content
+// that <AeoEnhancement> renders visibly on its routes, so it is layered last
+// to keep the static crawler head byte-identical with what the page shows.
+// Empty fields are omitted so richer build-side data (e.g. a page's own
+// visible FAQ set mirrored in ai-head-data.json) is never wiped.
+import { medicalEntityForRoute } from "../src/lib/routeSchema.ts";
+import { PAGE_AEO } from "../src/data/page-aeo.ts";
+import { OSTEOARTHRITIS_FAQS } from "../src/data/osteoarthritisFaqs.ts";
+import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules.ts";
+const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
+import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
+const LIBRARY_ANSWER_LAYER = Object.fromEntries(Object.entries(LIBRARY_ANSWER_CAPSULES).map(([slug, answer]) => [`/library/${slug}`, { answer }]));
+import { conditionSubpages, isRetiredConditionSubpage } from "../src/data/conditionSubpages.ts";
+const CONDITION_ANSWER_LAYER = Object.fromEntries(Object.entries(conditionSubpages).flatMap(([condition, sections]) => Object.entries(sections).filter(([section]) => !isRetiredConditionSubpage(condition, section)).map(([section, data]) => [`/conditions/${condition}/${section}`, { answer: data.intro }])));
+import { ROUTE_TITLE_OVERRIDES } from "../src/data/routeTitleOverrides.ts";
+const EDITORIAL_TITLE_LAYER = Object.fromEntries(Object.entries(ROUTE_TITLE_OVERRIDES).map(([route, title]) => [route, { title }]));
+import { exerciseJointPages } from "../src/data/exerciseJointMatrix.ts";
+import { EXERCISE_URGENT_ADVICE, EXERCISE_EMERGENCY_ADVICE, EXERCISE_ROUTINE_ADVICE } from "../src/data/exerciseSafety.ts";
+const EXERCISE_JOINT_BY_ROUTE = new Map(exerciseJointPages.map((page) => [`/exercises/${page.slug}`, page]));
+const EXERCISE_ANSWER_LAYER = Object.fromEntries([...EXERCISE_JOINT_BY_ROUTE].map(([route, page]) => [route, { answer: page.intro }]));
+const PAGE_AEO_LAYER = Object.fromEntries(
+  Object.entries(PAGE_AEO).map(([route, page]) => [
+    route,
+    {
+      ...(page.question ? { question: page.question } : {}),
+      ...(page.answer ? { answer: page.answer } : {}),
+      ...(Array.isArray(page.faqs) && page.faqs.length ? { faqs: page.faqs } : {}),
+    },
+  ]),
+);
+const CHILD_HEAD_DATA = readJson(resolve("scripts/child-health-head-data.json"));
+const CONDITION_HEAD_DATA = readJson(CONDITION_DATA_PATH);
+const HUB_GUIDE_DATA = readJson(HUB_GUIDE_DATA_PATH);
+const NICE_SAFETY = readJson(resolve("scripts/nice-safety-overrides.json"));
 const AI_DATA = mergeHeadLayers(
   readJson(BLOG_DATA_PATH),
   readJson(CONDITION_DATA_PATH),
   readJson(LIBRARY_DATA_PATH),
-  readJson(HUB_GUIDE_DATA_PATH),
+  HUB_GUIDE_DATA,
   readJson(resolve("scripts/editorial-head-data.json")),
   authorHeadData(),
+  readJson(resolve("scripts/route-head-curated.json")),
   readJson(AI_DATA_PATH),
+  readJson(resolve("scripts/transparency-head-overrides.json")),
+  PAGE_AEO_LAYER,
+  EXERCISE_ANSWER_LAYER,
+  CONDITION_ANSWER_LAYER,
+  LIBRARY_ANSWER_LAYER,
+  STANDALONE_ANSWER_LAYER,
+  EDITORIAL_TITLE_LAYER,
+  readJson(resolve("scripts/pip-head-overrides.json")),
+  // Narrow source-checked clinical corrections override older seed answers.
+  readJson(resolve("scripts/clinical-head-overrides.json")),
+  // Source-checked glossary replacements must win over the older seed answers.
+  // Restrict this to definitions carrying their explicit pending-review note.
+  Object.fromEntries(Object.entries(readJson(resolve("scripts/editorial-head-data.json")))
+    .filter(([route, entry]) => route.startsWith("/glossary/") && entry.summaryReviewNote)),
 );
 
 const BLOG_SLUGS_PATH = resolve("src/data/blog-slugs.generated.json");
@@ -184,7 +250,7 @@ const STATIC_APP_ROUTES = new Set(appRoutes());
 function blogArchiveHeadData() {
   const posts = readJson(resolve("src/content/blog/catalog.generated.json"));
   const guides = (Array.isArray(posts) ? posts : [])
-    .filter((post) => BLOG_SLUGS.has(post.slug))
+    .filter((post) => BLOG_SLUGS.has(post.slug) && !isRedirectedPath(`/blog/${post.slug}`))
     .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
   return {
     title: "Arthritis blog archive — browse by date and topic | Living With Arthritis",
@@ -199,8 +265,27 @@ function blogArchiveHeadData() {
   };
 }
 
+// /uk/:city/:service pages are real, indexable content (Maxwell, 16 Dec
+// 2026). Parse the service matrix from its TS source (plain node cannot
+// import the .ts data module directly).
+const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
+const UK_SERVICE_CITY_SLUGS = new Set(
+  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
+);
+const UK_SERVICE_LABELS = Object.fromEntries(
+  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+
+const EX_COND_SRC = readFileSync(resolve("src/data/exerciseConditionRecommendations.ts"), "utf8");
+const EX_COND_JOINT_LABELS = Object.fromEntries(
+  [...(EX_COND_SRC.match(/export const jointLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/(\w+):\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
+);
+const EX_COND_CONDITIONS = Object.fromEntries(
+  [...EX_COND_SRC.matchAll(/^\s{4}slug:\s*"([^"]+)",\s*\n\s*name:\s*"([^"]+)"/gm)].map((m) => [m[1], m[2]]),
+);
+
 const NOT_FOUND_HEAD = {
-  title: "Page not found | Living With Arthritis",
+  title: "Page Not Found (404) | Living With Arthritis",
   description:
     "The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.",
   question: "Page not found",
@@ -229,7 +314,8 @@ function blogCategoryHeadData(key) {
   if (!meta) return null;
   const posts = readJson(resolve("src/content/blog/catalog.generated.json"));
   const guides = (Array.isArray(posts) ? posts : []).filter(
-    (post) => BLOG_SLUGS.has(post.slug) && BLOG_CATEGORY_LABEL_TO_KEY[post.category] === key,
+    (post) => BLOG_SLUGS.has(post.slug) && !isRedirectedPath(`/blog/${post.slug}`)
+      && BLOG_CATEGORY_LABEL_TO_KEY[post.category] === key,
   );
   const label = Object.entries(BLOG_CATEGORY_LABEL_TO_KEY).find(([, k]) => k === key)?.[0] ?? key;
   const others = Object.entries(BLOG_CATEGORY_LABEL_TO_KEY).filter(([, k]) => k !== key);
@@ -252,7 +338,11 @@ function baseHeadDataFor(route, override) {
   if (override) return override;
   if (route === "/blog/archive") return blogArchiveHeadData();
   const catMatch = /^\/blog\/category\/([^/]+)$/.exec(route);
-  if (catMatch && BLOG_CATEGORY_META[catMatch[1]]) return blogCategoryHeadData(catMatch[1]);
+  if (catMatch) {
+    return BLOG_CATEGORY_META[catMatch[1]]
+      ? blogCategoryHeadData(catMatch[1])
+      : NOT_FOUND_HEAD;
+  }
   // Soft-404: /blog/:slug not in the published catalog must not ship
   // homepage OG or a fabricated article title.
   const blogMatch = /^\/blog\/([^/]+)$/.exec(route);
@@ -280,7 +370,46 @@ function baseHeadDataFor(route, override) {
     }
     return NOT_FOUND_HEAD;
   }
-  // Legacy /uk/:city/:service matrix — thin; hosting hard-404s unknowns.
+  // /uk/:city/:service pages are real indexable content (16 Dec 2026);
+  // unknown city or service combos keep the not-found head.
+  const ukServiceMatch = /^\/uk\/([^/]+)\/([^/]+)$/.exec(route);
+  if (ukServiceMatch) {
+    const [, ukCitySlug, ukServiceSlug] = ukServiceMatch;
+    const ukCity = CITY_HUBS.find((c) => c.slug === ukCitySlug);
+    const ukServiceLabel = UK_SERVICE_LABELS[ukServiceSlug];
+    if (!ukCity || !UK_SERVICE_CITY_SLUGS.has(ukCitySlug) || !ukServiceLabel) {
+      return NOT_FOUND_HEAD;
+    }
+    return {
+      title: fitSeoTitle(`${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`, { brand: false }),
+      description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
+      question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
+      answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
+      breadcrumb: `${ukServiceLabel} in ${ukCity.name}`,
+      breadcrumbParent: { name: ukCity.name, item: `/arthritis-support/${ukCity.slug}` },
+      noindex: false,
+    };
+  }
+  // /exercises/:joint/for/:condition pages are real indexable content
+  // (16 Dec 2026); heads mirror ExerciseConditionPage. Unknown combos keep
+  // the not-found head.
+  const exCondMatch = /^\/exercises\/([^/]+)\/for\/([^/]+)$/.exec(route);
+  if (exCondMatch) {
+    const exJoint = EX_COND_JOINT_LABELS[exCondMatch[1]];
+    const exCond = EX_COND_CONDITIONS[exCondMatch[2]];
+    if (!exJoint || !exCond) return NOT_FOUND_HEAD;
+    return {
+      // Brand only the egregiously short gout/lupus titles (<30 chars);
+      // branding every matrix title would duplicate the knee OA guide.
+      title: (() => { const t = `${exJoint} Exercises for ${exCond}`; return t.length < 30 ? fitSeoTitle(t) : t; })(),
+      description: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}. Step-by-step instructions, benefits and modifications.`,
+      question: `What ${exJoint.toLowerCase()} exercises help ${exCond.toLowerCase()}?`,
+      answer: `Safe, physiotherapist-aligned ${exJoint.toLowerCase()} exercises for ${exCond.toLowerCase()}, with benefits and modifications.`,
+      breadcrumb: `${exJoint} for ${exCond}`,
+      breadcrumbParent: { name: "Exercises", item: "/exercises" },
+      noindex: false,
+    };
+  }
   if (/^\/uk\//.test(route)) {
     return NOT_FOUND_HEAD;
   }
@@ -296,38 +425,134 @@ const SITEMAP_PATHS = existsSync(resolve('public/sitemap.xml'))
       .map((m) => new URL(m[1]).pathname) : [];
 // Rendered-body snapshots (scripts/snapshot-rendered-bodies.mjs): each page's
 // own rendered content, used when its static data body is thin (soft-404 fix).
-const RENDERED_BODIES = existsSync(resolve('scripts/data/rendered-bodies.json'))
-  ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.json'), 'utf8')) : {};
-const textWords = (html) => String(html || '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+// Cross-market terminology blocks (src/data/page-aeo.ts synonyms, exported by
+// scripts/generate-aeo-synonyms.ts in prebuild). Static <dl> so answer engines
+// and no-JS readers see the regional equivalents without hydration.
+const AEO_SYNONYMS = existsSync(resolve('scripts/aeo-synonyms.json'))
+  ? JSON.parse(readFileSync(resolve('scripts/aeo-synonyms.json'), 'utf8')) : {};
+function withSynonyms(route, data) {
+  const rows = AEO_SYNONYMS[route];
+  if (!data || !Array.isArray(rows) || !rows.length) return data;
+  const items = rows
+    .filter((row) => row?.term && row?.variants)
+    .map((row) => `<dt>${escText(row.term)}</dt><dd>${escText(row.variants)}</dd>`);
+  if (!items.length) return data;
+  return { ...data, bodyHtml: `${data.bodyHtml || ''}<h2>Also known as</h2><dl>${items.join('')}</dl>` };
+}
+// rendered-bodies.overrides.json (small, per-route) is layered over the large
+// committed snapshot so a few routes can be re-captured without rewriting it.
+const RENDERED_BODIES = {
+  ...(existsSync(resolve('scripts/data/rendered-bodies.json'))
+    ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.json'), 'utf8')) : {}),
+  ...(existsSync(resolve('scripts/data/rendered-bodies.overrides.json'))
+    ? JSON.parse(readFileSync(resolve('scripts/data/rendered-bodies.overrides.json'), 'utf8')) : {}),
+  ...JSON.parse(readFileSync(resolve('scripts/data/priority-rendered-bodies.json'), 'utf8')),
+  ...readJson(resolve("scripts/data/transparency-rendered-bodies.json")),
+};
+// The blog archive body is generated from the live catalog in
+// blogArchiveHeadData(); a rendered snapshot goes stale as posts publish
+// (18 posts missing at 14 Dec 2026), so never let one override it.
+delete RENDERED_BODIES["/blog/archive"];
+// These independently rewritten articles must use their current authored bodies,
+// never the longer historical rendered snapshot. (driving-with-arthritis-uk:
+// the snapshot truncates the DVLA section mid-word, so its FAQ schema answer
+// was not verbatim in the static body.)
+for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk", "driving-with-arthritis-uk"]) {
+  delete RENDERED_BODIES[`/blog/${slug}`];
+}
+// Same counting rule as scripts/lib/route-words.mjs (the word gate).
+const textWords = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 function withRenderedBody(route, data) {
-  const snap = RENDERED_BODIES[route];
+  const rawCapture = RENDERED_BODIES[route];
+  const conditionAnswer = CONDITION_ANSWER_LAYER[route]?.answer || LIBRARY_ANSWER_LAYER[route]?.answer || STANDALONE_ANSWER_LAYER[route]?.answer;
+  const correctedCapture = rawCapture?.replace(/<strong>Last checked: 11 November 2026<\/strong> against/g, "<strong>Official sources:</strong>").replace('It is available on prescription and also over-the-counter (in lower doses) at pharmacies.', 'Naproxen is prescribed for arthritis. Some UK pharmacy products have limited indications: Naprosyn Pain Relief 250 mg is for short-term muscle and joint pain in adults aged 18 to 50, for no more than 3 days; period-pain products have separate eligibility rules. Ask a pharmacist which product is suitable, and do not use a pharmacy product as ongoing arthritis treatment without medical advice.');
+  const captured = correctedCapture && conditionAnswer
+    ? correctedCapture.replace(/<p>[\s\S]*?<\/p>/, `<p>${escText(conditionAnswer)}</p>`) : correctedCapture;
+  const exercisePage = EXERCISE_JOINT_BY_ROUTE.get(route);
+  // Keep the captured exercise body while replacing its stale opening copy
+  // with the same answer now rendered by the React matrix page.
+  const snap = captured && exercisePage
+    ? captured.replace(/<p>[\s\S]*?<\/p>/, `<p>${escText(exercisePage.intro)}</p><blockquote data-callout="note"><p><strong>Note</strong></p><p>${escText(EXERCISE_URGENT_ADVICE)}</p><p>${escText(EXERCISE_EMERGENCY_ADVICE)}</p><p>${escText(EXERCISE_ROUTINE_ADVICE)} <a href="https://www.nhs.uk/conditions/joint-pain/">NHS joint-pain advice</a></p></blockquote>`)
+      .replace("During an active flare — rest and let it settle first", "A hot, swollen joint or sudden severe joint pain needs urgent GP or NHS 111 advice, not routine exercise adaptation") : captured;
   if (!data || data.noindex) return data;
   let out = data;
-  if (snap && !(textWords(data.bodyHtml) + textWords(data.answer) >= 250 && textWords(data.bodyHtml) >= textWords(snap))) {
+  if (snap && !(textWords(data.bodyHtml) + textWords(data.answer) >= 300 && textWords(data.bodyHtml) >= textWords(snap))) {
     out = { ...data, bodyHtml: unwrapUnknownLinks(snap) };
   }
-  return withLinkedSummaries(route, out);
+  if (route === "/blog/vitamin-d-arthritis-uk") {
+    const article = readJson(resolve("src/content/blog/posts/vitamin-d-arthritis-uk.json"));
+    out = { ...out, title: article.meta_title || article.title, description: article.meta_description, answer: article.direct_answer, bodyHtml: article.content, dateModified: article.updated_at };
+  }
+  if (route === "/guides/knee-exercises-for-osteoarthritis") {
+    const supplement = readJson(resolve("src/data/kneeEditorialEnhancement.json"));
+    out = { ...out, bodyHtml: `${out.bodyHtml || ""}<section id="knee-editorial-supplement"><h2>${escText(supplement.title)}</h2><p>${escText(supplement.note)}</p>${supplement.html || ""}</section>` };
+  }
+  return withSynonyms(route, withHubSpotlight(route, withLinkedSummaries(route, withIntentLinks(route, out))));
 }
-// Keep only internal links that resolve to a sitemap page; others become text.
+// Strong hubs link to related guides Google had discovered but never crawled
+// (src/data/hub-spotlight.json, also rendered by <HubSpotlight /> in React).
+const HUB_SPOTLIGHT = existsSync(resolve('src/data/hub-spotlight.json'))
+  ? JSON.parse(readFileSync(resolve('src/data/hub-spotlight.json'), 'utf8')) : {};
+const RELATED_NAVIGATION = JSON.parse(readFileSync(resolve('src/data/relatedNavigationLinks.json'), 'utf8'));
+const READER_JOURNEY = existsSync(resolve('src/data/readerJourneyLinks.json'))
+  ? JSON.parse(readFileSync(resolve('src/data/readerJourneyLinks.json'), 'utf8')) : {};
+function withIntentLinks(route, data) {
+  const rows = RELATED_NAVIGATION[route] || READER_JOURNEY[route];
+  if (!data || !Array.isArray(rows) || !rows.length) return data;
+  return {
+    ...data,
+    relatedLinks: [...new Map([
+      ...(data.relatedLinks || []),
+      ...rows.filter((row) => row?.href && row?.title).map((row) => ({ path: row.href, title: row.title })),
+    ].map((row) => [row.path, row])).values()],
+  };
+}
+function withHubSpotlight(route, data) {
+  const spot = HUB_SPOTLIGHT[route];
+  if (!spot || !data) return data;
+  const items = spot.links
+    .filter((l) => SITEMAP_PATHS.includes(l.href))
+    .map((l) => `<li><a href="${l.href}">${escText(l.title)}</a></li>`);
+  if (!items.length) return data;
+  return { ...data, bodyHtml: `${data.bodyHtml || ''}<h2>${escText(spot.heading)}</h2><ul>${items.join('')}</ul>` };
+}
+// Standalone resources are served directly, not rewritten as SPA route folders.
+// PDFs remain downloads; the knee tool is an indexable supplemental page.
+const STATIC_RESOURCES = new Set([
+  "/resources/knee-joint-map.html",
+  "/resources/gp-appointment-symptom-medication-tracker.pdf",
+  "/resources/flare-up-daily-log.pdf",
+  "/resources/chair-exercise-guide.pdf",
+  "/resources/joint-friendly-eating-checklist.pdf",
+]);
+// Keep known sitemap pages and the explicit published resources; others become text.
 function unwrapUnknownLinks(html) {
   return String(html).replace(/<a href="(\/[^"#?]*)[^"]*">([\s\S]*?)<\/a>/g, (all, path, inner) =>
-    SITEMAP_PATHS.includes(path.replace(/\/$/, '') || '/') ? all : inner);
+    (SITEMAP_PATHS.includes(path.replace(/\/$/, '') || '/') || STATIC_RESOURCES.has(path)) ? all : inner);
 }
 // Still-thin pages (interactive tools, contact screens): describe the pages
 // they already link to, using each target's own meta description.
 function withLinkedSummaries(route, data) {
-  const have = textWords(data.bodyHtml) + textWords(data.answer);
-  if (have >= 250) return data;
+  if (!data) return data;
+  // Count the authored article as well as bodyHtml. A full guide is not a
+  // thin shell, even when bodyHtml is empty and the answer box is short.
+  const have = textWords(data.bodyHtml) + textWords(data.article?.content);
+  if (have >= 300) return data;
+  // Every blog URL shares the /blog/ prefix. Using that as a sibling list
+  // repeated the same intimacy and carer guides on unrelated articles.
+  const section = `/${String(route || "").split("/").filter(Boolean)[0] || ""}`;
+  const siblingPrefix = section && section !== "/blog" ? `${section}/` : "";
   const paths = [
     ...[...String(data.bodyHtml || '').matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]),
+    ...[...String(data.article?.content || '').matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]),
     ...(data.relatedLinks || []).map((l) => l.path),
-    ...SITEMAP_PATHS.filter((p) => p !== route && p.startsWith(`${route.split('/').slice(0, 2).join('/')}/`)),
-    '/guides/newly-diagnosed', '/conditions/osteoarthritis', '/conditions/rheumatoid-arthritis', '/exercises', '/diet', '/guides/benefits-pip', '/helpline',
+    ...(siblingPrefix ? SITEMAP_PATHS.filter((p) => p !== route && p.startsWith(siblingPrefix)) : []),
+    '/guides/newly-diagnosed', '/conditions/osteoarthritis', '/conditions/rheumatoid-arthritis', '/exercises', '/guides/diet', '/guides/benefits-pip', '/helpline', '/arthritis-waiting-list-help', '/living-with-arthritis', '/guides/arthritis-pain-relief',
   ];
   const items = [];
   let words = have;
   for (const path of [...new Set(paths)]) {
-    if (words >= 260) break;
+    if (words >= 310) break;
     if (path === route || !SITEMAP_PATHS.includes(path)) continue;
     const t = baseHeadDataFor(path);
     if (!t || t.noindex || !t.description) continue;
@@ -339,15 +564,207 @@ function withLinkedSummaries(route, data) {
   return { ...data, bodyHtml: `${data.bodyHtml || ''}<h2>Where to go next</h2><ul>${items.join('')}</ul>` };
 }
 export { withRenderedBody };
+const BLOG_PEER_HEADS = readJson(BLOG_DATA_PATH);
+function withBlogPeers(route, data) {
+  if (!data || !route.startsWith('/blog/')) return data;
+  const generated = BLOG_PEER_HEADS[route]?.relatedLinks || [];
+  return { ...data, relatedLinks: [...new Map([...(data.relatedLinks || []), ...generated].map(link => [link.path, link])).values()] };
+}
+
+function routeOgFile(route) {
+  const slug = String(route || "").replace(/^\/+|\/+$/g, "").replace(/\//g, "-");
+  if (!slug) return null;
+  const file = resolve(`public/og/${slug}.png`);
+  return existsSync(file) ? `${BASE}/og/${slug}.png` : null;
+}
+
+function withRouteOgImage(route, data) {
+  if (!data || data.ogImage) return data;
+  const ogImage = routeOgFile(route);
+  return ogImage ? { ...data, ogImage } : data;
+}
+
+function headDataForRaw(route, override) {
+  const cardiac = readJson(resolve("src/data/cardiacBookletRelease.json"));
+  if (route === cardiac.path) {
+    const pdfUrl = `${BASE}${cardiac.pdfPath}`;
+    return {
+      title: cardiac.title, description: cardiac.description, question: "Cardiac rehab booklet",
+      answer: cardiac.intro, updatedAt: "2026-12-10", medical: false,
+      breadcrumb: "Cardiac rehab booklet", breadcrumbParent: {name: "Resources", item: "/resource-centre"},
+      bodyHtml: `<p><strong>Check first.</strong> ${escText(cardiac.safety)}</p><p><a href="${escAttr(cardiac.pdfPath)}">${escText(cardiac.download)}</a></p><p>${escText(cardiac.downloadNote)}</p><h2>What is inside</h2><ul>${cardiac.contents.map(item => `<li>${escText(item)}</li>`).join("")}</ul>`,
+      faqs: cardiac.faq,
+      digitalDocument: { "@type": "DigitalDocument", "@id": `${pdfUrl}#document`, name: "Cardiac-friendly exercise booklet", description: cardiac.description, inLanguage: "en-GB", encodingFormat: "application/pdf", url: pdfUrl, publisher: { "@type": "Organization", name: "Living With Arthritis", url: BASE } },
+    };
+  }
+
+  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, APPROVED_HUB_HEADS[route]);
+  if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
+  let data = withReviewRecord(route, headDataForInner(route, override));
+  if (route === "/blog" && data) {
+    const movedGrids = readJson(resolve("scripts/data/blog-help-grids.json"));
+    data = { ...data, bodyHtml: `${data.bodyHtml || ""}${movedGrids}` };
+  }
+  if (data && TECHNICAL_PAGES[route]) {
+    const technical = TECHNICAL_PAGES[route];
+    data = {...data, title:technical.title, updatedAt:technical.updatedAt, ...(route === "/resources/pip-evidence-diary" ? {faqs:PIP_DIARY_FAQS.map(f=>({q:f.question,a:f.answer}))} : PRIORITY_PAGE_FAQS[route] ? {faqs:PRIORITY_PAGE_FAQS[route]} : {})};
+    if (route !== "/guides/exercise") { delete data.reviewedBy; delete data.lastReviewed; delete data.reviewLine; }
+  }
+  const priority = PRIORITY_ANSWERS[route];
+  if (priority && data) {
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    data = { ...editorial, question: priority.question, answer: priority.answer, internationalTerms: INTERNATIONAL_LEXICON.filter(term => term.term !== "Paracetamol" || route.includes("arthritis")), summaryReviewNote: "Source-based educational summary. This updated summary is awaiting a separate clinical review.", sources: [...(data.sources || []), ...priority.sources] };
+  }
+  if (route === "/guides/knee-exercises-for-osteoarthritis" && data) {
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    return editorial;
+  }
+  if (route === "/services" && data) {
+    const nav = readJson(resolve("src/data/reelResourceNavigationDec10.json"));
+    const link = ({ title, path }) => `<a href="${escAttr(path)}">${escText(title)}</a>`;
+    const resources = nav.resources.map(({ title, description, path }) => `<h3>${link({ title, path })}</h3><p>${escText(description)}</p>`).join("");
+    const faqs = nav.faqs.map(({ title, description, path }) => `<h3>${escText(title)}</h3><p>${link({ title: description, path })}</p>`).join("");
+    // Retain pre-existing links to reading, without carrying the unverified
+    // helpline listing or duplicating the exercises and PIP resource cards.
+    const previous = String(data.bodyHtml || "");
+    const resourcesStart = previous.indexOf("<h2>Where to go next</h2>");
+    const related = resourcesStart === -1 ? [] : [...previous.slice(resourcesStart).matchAll(/<li>([\s\S]*?)<\/li>/g)]
+      .map(([, item]) => item)
+      .filter((item) => !/^<a href="\/(?:helpline|exercises|guides\/benefits-pip)"/.test(item));
+    const previousBody = related.length ? `<section><h2>Where to go next</h2><ul>${related.map((item) => `<li>${item}</li>`).join("")}</ul></section>` : "";
+    data = {
+      ...data,
+      description: "Arthritis information, educational resources and support services. Contact Living With Arthritis about suitability and current availability.",
+      answer: "Explore arthritis information and support. Contact us to check which service is suitable and its current availability.",
+      bodyHtml: `<section><h2>${escText(nav.heading)}</h2><p>${escText(nav.intro)}</p>${resources}</section><section><h2>${escText(nav.faqHeading)}</h2>${faqs}</section>${previousBody}`,
+    };
+  }
+  // A newly source-checked guide must not inherit older captured text, seed
+  // answers or clinical-review metadata. Use its generated data as the final
+  // authority for this pending revision, including FAQs and visible sources.
+  const pendingGuide = CHILD_HEAD_DATA[route] || (route.startsWith("/conditions/juvenile-arthritis/") ? CONDITION_HEAD_DATA[route] : undefined) || HUB_GUIDE_DATA[route];
+  if (pendingGuide?.reviewStatus === "pending" && data) {
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    return withBlogPeers(route, { ...editorial, ...pendingGuide });
+  }
+  if (route === "/conditions/arthritis" && data) {
+    const flagship = readJson(resolve("src/data/arthritisFlagshipApproved.json"));
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    const paragraphs = (items) => items.map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(item => `<li>${escText(item.slice(2))}</li>`).join("")}</ul>` : `<p>${escText(p)}</p>`).join("");
+    return { ...editorial, title: flagship.title, description: flagship.description, question: flagship.h1, answer: flagship.answer, summaryReviewNote: flagship.note, bodyHtml: flagship.sections.map(s => `<section><h2>${escText(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join(""), faqs: flagship.faqs, sources: flagship.sources, updatedAt: "2026-11-26", relatedLinks: flagship.links };
+  }
+  if (route === "/conditions/arthritis-treatment") {
+    // Clinically reviewed by Louis Maxwell 12 Dec 2026. Same approved JSON
+    // the React page renders, so static and runtime wording cannot drift.
+    const treatment = readJson(resolve("src/data/arthritisTreatmentApproved.json"));
+    const inline = (text) => escText(text)
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\[([^\]]+)\]\((\/[^)]+)\)/g, (m, label, href) => `<a href="${escAttr(href)}">${label}</a>`)
+      .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, (m, label, href) => `<a href="${escAttr(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`);
+    const paragraphs = (items) => items.map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(item => `<li>${inline(item.slice(2))}</li>`).join("")}</ul>` : `<p>${inline(p)}</p>`).join("");
+    const { reviewedBy: _r, reviewerCredentials: _c, lastReviewed: _l, reviewLine: _rl, ...editorial } = data || {};
+    return { ...editorial, title: treatment.title, description: treatment.description, question: treatment.h1, answer: treatment.answer, summaryReviewNote: treatment.note, bodyHtml: treatment.sections.map(s => `<section><h2>${escText(s.heading)}</h2>${paragraphs(s.paragraphs)}</section>`).join(""), faqs: treatment.faqs, sources: treatment.sources, updatedAt: "2026-12-12", lastReviewed: "2026-12-12", reviewedBy: "Louis Maxwell", about: "Arthritis", breadcrumb: "Arthritis treatment", breadcrumbParent: { name: "Conditions", item: "/conditions/arthritis" }, ogImage: `${BASE}/og/conditions-arthritis.png`, relatedLinks: treatment.links };
+  }
+  const approved = readJson(resolve("scripts/clinical-head-overrides.json"))[route];
+  if (readJson(resolve("src/data/approvedClinicalRewrites.json"))[route] && approved?.bodyHtml && data) {
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    return withBlogPeers(route, { ...editorial, ...approved });
+  }
+  const safety = NICE_SAFETY[route];
+  if (safety && data) {
+    const { reviewedBy: _reviewer, reviewerCredentials: _credentials, lastReviewed: _reviewed, reviewLine: _line, ...editorial } = data;
+    return withBlogPeers(route, route === "/supplements/glucosamine" ? withReviewRecord(route, { ...editorial, ...safety }) : { ...editorial, ...safety });
+  }
+  return withBlogPeers(route, data);
+}
 function headDataFor(route, override) {
+  const data = headDataForRaw(route, override);
+  const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
+    ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
+    : data;
+  return withRouteOgImage(route, withFaqs);
+}
+// Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
+// site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
+// arthritis-treatment 19, donate 18). Descriptive anchors only; no new
+// clinical claims.
+const KEY_PAGE_LINKS = [
+  { path: '/conditions/arthritis-treatment', title: 'Arthritis treatment: exercise, medicines and surgery' },
+  { path: '/guides/uk-arthritis', title: 'Arthritis care in the UK: your next steps' },
+  { path: '/tools/flare-plan-builder', title: 'Build your arthritis flare plan' },
+  { path: '/donate', title: 'Donate to Living With Arthritis' },
+];
+const KEY_LINK_HUBS = new Set([
+  '/', '/guides', '/exercises', '/living-with-arthritis', '/arthritis-flare-ups',
+  '/conditions/osteoarthritis', '/conditions/rheumatoid-arthritis',
+]);
+// Standalone pages with no parent route; orphaned in raw HTML at the
+// 20 Dec 2026 scan, so the site index (and About) link them explicitly.
+// Striking-distance pages with very few inbound links in raw HTML at the
+// 20 Dec 2026 sweep (hip treatment 1, shoulder pain relief 3, cold-weather
+// FAQ 1; arthritis pain relief 474, PIP 280 and lupus 57 need no help).
+// Linked only from hubs where the topic is genuinely relevant.
+const STRIKING_LINKS = {
+  '/guides/arthritis-pain-relief': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+  '/library/hip-pain': [
+    { path: '/conditions/hip-arthritis/treatment', title: 'Hip arthritis treatment: NHS options and self-care' },
+  ],
+  '/library/shoulder-pain': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/conditions/shoulder-arthritis': [
+    { path: '/guides/shoulder-pain-relief', title: 'Shoulder pain relief: safe self-care and GP advice' },
+  ],
+  '/guides/travel-with-arthritis': [
+    { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
+  ],
+};
+const SINGLETON_LINKS = [
+  { path: '/ai', title: 'AI Systems Hub' },
+  { path: '/trusted-local-services', title: 'Trusted local services' },
+  { path: '/evidence-register', title: 'Evidence Register: NHS, NICE and research sources' },
+  { path: '/corrections-policy', title: 'Corrections policy' },
+  { path: '/magazine', title: 'Monthly Magazine' },
+];
+
+function headDataForInner(route, override) {
+
   const data = withRenderedBody(route, baseHeadDataFor(route, override));
   if (override || !data || data.noindex || route.startsWith('/blog/')) return data;
+  return augmentRelatedLinks(route, data);
+}
+
+function augmentRelatedLinks(route, data) {
+  if (!data || data.noindex) return data;
+  const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
   const children = SITEMAP_PATHS.filter((path) =>
-    (path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
+    (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
-    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)));
-  if (!children.length) return data;
-  const links = [...(data.relatedLinks || []), ...children.map((path) => {
+    (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
+    // Exercise condition variants have no /exercises/<joint> hub route, so
+    // the exercises hub is their parent in the static link graph.
+    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)) ||
+    // City service pages live under /uk/<city>/<topic> while their hub is
+    // /arthritis-support/<city> (write-city-hub-html.mjs adds the same
+    // links, as it overwrites city hub documents after this step).
+    (cityHub && path.startsWith(`/uk/${cityHub[1]}/`)));
+  const extra = [
+    ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
+    ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
+    ...(STRIKING_LINKS[route] || []),
+  ].filter((link) => link.path !== route && SITEMAP_PATHS.includes(link.path));
+  // Approved-hub heads use {href,label}; the static renderer expects
+  // {path,title}, so normalise before merging or those links never render.
+  const existing = (data.relatedLinks || []).map((link) => ({
+    path: link.path || link.href,
+    title: link.title || link.label,
+  })).filter((link) => link.path && link.title);
+  if (!children.length && !extra.length) return { ...data, relatedLinks: existing };
+  const links = [...existing, ...extra, ...children.map((path) => {
     const child = baseHeadDataFor(path);
     return { path, title: child.breadcrumb || child.question || child.title };
   })];
@@ -394,7 +811,12 @@ const BLOG_NOINDEX = new Set(
   existsSync(resolve("src/data/blog-noindex.json")) ? JSON.parse(readFileSync(resolve("src/data/blog-noindex.json"), "utf8")) : [],
 );
 
+const ROUTE_NOINDEX = new Set(
+  existsSync(resolve("src/data/route-noindex.json")) ? JSON.parse(readFileSync(resolve("src/data/route-noindex.json"), "utf8")) : [],
+);
+
 export function isNoindexRoute(route) {
+  if (ROUTE_NOINDEX.has(route)) return true;
   const blog = /^\/blog\/([^/]+)$/.exec(route);
   if (blog && BLOG_NOINDEX.has(blog[1])) return true;
   return NOINDEX_PREFIXES.some((p) => route === p || route.startsWith(`${p}/`));
@@ -514,24 +936,120 @@ function compact(obj) {
   );
 }
 
+// Health /guides routes that are medical information pages (MedicalWebPage).
+// Benefits, admin and pet guides deliberately stay WebPage.
+export const MEDICAL_GUIDE_ROUTES = new Set([
+  "/guides/hip-exercises-for-osteoarthritis",
+  "/guides/frailty-management-hub",
+  "/guides/sarcopenia-muscle-loss",
+  "/guides/preventative-msk-health",
+  "/guides/bone-density-osteoporosis",
+  "/guides/fall-prevention-older-adults",
+  "/guides/musculoskeletal-health",
+  "/guides/uk-arthritis",
+  "/guides/exercise",
+  "/guides/arthritis-pain-relief",
+  "/guides/understanding-pain",
+  "/guides/can-exercise-make-osteoarthritis-worse",
+  "/guides/shoulder-pain-relief",
+  "/guides/knee-replacement-surgery",
+  "/guides/steroids-for-arthritis",
+  "/guides/azathioprine-for-arthritis",
+  "/guides/febuxostat-for-gout",
+  "/guides/painkillers-and-nsaids",
+  "/guides/newly-diagnosed",
+  "/guides/febuxostat-vs-allopurinol",
+  "/guides/paracetamol-vs-ibuprofen-for-arthritis",
+  "/guides/topical-nsaid-vs-oral-nsaid-arthritis",
+  "/guides/physiotherapy-vs-surgery-knee-arthritis",
+  "/guides/swimming-vs-walking-arthritis",
+  "/guides/yoga-vs-pilates-arthritis",
+  "/guides/glucosamine-vs-turmeric-arthritis",
+  "/guides/heat-vs-cold-arthritis-pain",
+  "/guides/walking-stick-vs-crutch-arthritis",
+  "/guides/rollator-vs-walking-frame",
+  "/guides/dmards-vs-biologics",
+  "/guides/steroid-injection-vs-hyaluronic-acid",
+  "/guides/gout-vs-pseudogout",
+  "/guides/osteoarthritis-vs-rheumatoid-arthritis",
+  "/guides/arthritis-vs-fibromyalgia",
+  "/guides/tendonitis-vs-arthritis",
+  "/guides/bursitis-vs-arthritis",
+  "/guides/sciatica-vs-hip-arthritis",
+  "/guides/wet-vs-dry-heat-therapy",
+  "/guides/resistance-bands-vs-weights",
+  "/guides/mediterranean-diet-vs-anti-inflammatory-diet",
+  "/guides/magnesium-vs-vitamin-d",
+  "/guides/chair-yoga-vs-tai-chi",
+  "/guides/meditation-vs-cbt-arthritis-pain",
+  "/guides/cold-plunge-vs-warm-bath-arthritis",
+  "/guides/collagen-vs-glucosamine",
+]);
+const GEO_PAGE_SCHEMA = (() => {
+  const raw = existsSync(GEO_PAGE_SCHEMA_PATH) ? JSON.parse(readFileSync(GEO_PAGE_SCHEMA_PATH, "utf8")) : {};
+  delete raw._comment;
+  return raw;
+})();
+export { GEO_PAGE_SCHEMA };
+
+// These FAQ entries cover employment rights or benefits, not medical advice.
+const NON_MEDICAL_FAQ_ROUTES = new Set([
+  "/faq/arthritis-employment-rights-uk",
+  "/faq/arthritis-disability-benefits-uk",
+  "/faq/is-arthritis-a-disability",
+  "/faq/what-benefits-can-you-get-for-arthritis",
+]);
+
 export function buildJsonLd(route, url, d) {
   const graphs = [];
   const article = d.article;
-  const medical = Boolean(article) || /^\/(conditions|library|exercises|diet|supplements|faq)(\/|$)/.test(route);
-  const person = (name, credentials, prefix) => name && !/placeholder/i.test(name)
-    ? { "@type": /louis.*maxwell|^maxwell$/i.test(name) ? "Person" : "Organization", name,
-        ...(/louis.*maxwell|^maxwell$/i.test(name) ? {
-          ...(credentials ? { jobTitle: credentials } : {}), url: `${BASE}/${prefix}/maxwell` } : {}) } : undefined;
-  const author = person(article?.author, article?.author_credentials, "authors");
-  const reviewer = person(article?.reviewed_by, article?.reviewer_credentials, "reviewers");
+  const geo = GEO_PAGE_SCHEMA[route] || {};
+  const medical = !NON_MEDICAL_FAQ_ROUTES.has(route) && (Boolean(article) || geo.medical === true || Boolean(d.condition) || Boolean(d.reviewedBy)
+    || isHealthAdviceGuide(route)
+    || /^\/(conditions|library|exercises|diet|supplements|faq)(\/|$)/.test(route)
+    || MEDICAL_GUIDE_ROUTES.has(route));
+  // Louis Maxwell is the only registered clinician: one stable Person node
+  // (same @id as src/lib/louisMaxwell.ts) with his HCPC registration.
+  const person = (name) => name && !/placeholder/i.test(name)
+    ? /louis.*maxwell|^maxwell$/i.test(name)
+      ? { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell",
+          jobTitle: "Band 8 Advanced Practice Physiotherapist", url: `${BASE}/authors/maxwell`,
+          identifier: { "@type": "PropertyValue", propertyID: "HCPC", value: "PH128483" },
+          hasCredential: {
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "Professional registration",
+            name: "HCPC registered physiotherapist (PH128483)",
+            recognizedBy: { "@type": "Organization", name: "Health and Care Professions Council", url: "https://www.hcpc-uk.org/" },
+          } }
+      : { "@type": "Organization", name }
+    : undefined;
+  const author = person(article?.author);
+  const reviewer = article?.editorial_review_note ? undefined : person(article?.reviewed_by);
   const citations = (article?.citations || []).filter((c) => /^https?:\/\//i.test(c.url) && c.label)
     .map((c) => ({ "@type": "CreativeWork", name: c.label, url: c.url }));
+  // Non-article guides: reviewer only when the page itself states the review.
+  // src/data/geo-page-schema.json (priority pages) wins; otherwise the head
+  // data's own reviewedBy / condition (verified ICD-10 + sameAs) / sources.
+  const pageReviewer = article ? undefined
+    : geo.reviewedBy === "maxwell" ? person("Louis Maxwell") : person(d.reviewedBy);
+  const pageCitations = (article ? (geo.about ? citations : [])
+    : (Array.isArray(geo.citations) ? geo.citations : Array.isArray(d.sources) ? d.sources : []))
+    .filter((c) => /^https?:\/\//i.test(c.url) && (c.name || c.label))
+    .map((c) => ({ "@type": "CreativeWork", name: c.name || c.label, url: c.url }));
+  const conditionNode = d.condition ? {
+    "@type": "MedicalCondition",
+    name: d.condition.name,
+    ...(Array.isArray(d.condition.icd10) && d.condition.icd10.length ? {
+      code: d.condition.icd10.map((c) => ({ "@type": "MedicalCode", codeValue: c, codingSystem: "ICD-10" })),
+    } : {}),
+    ...(Array.isArray(d.condition.sameAs) && d.condition.sameAs.length ? { sameAs: d.condition.sameAs } : {}),
+  } : undefined;
 
   // 1) MedicalWebPage — the page entity itself, tied to the sitewide
   //    Organization/WebSite nodes already present in the static head.
   graphs.push({
     "@context": "https://schema.org",
-    "@type": medical ? "MedicalWebPage" : "WebPage",
+    "@type": d.pageType || (medical ? "MedicalWebPage" : "WebPage"),
     "@id": `${url}#webpage`,
     url,
     name: d.title,
@@ -539,13 +1057,27 @@ export function buildJsonLd(route, url, d) {
     description: d.description,
     inLanguage: "en-GB",
     isPartOf: { "@id": `${BASE}/#website` },
-    about: article ? { "@type": "MedicalCondition", name: "Arthritis" }
-      : d.about ? { "@type": "Thing", name: d.about } : undefined,
-    dateModified: d.updatedAt,
+    about: geo.about ? geo.about
+      : medicalEntityForRoute(route, d.condition?.name || d.about || d.question || d.title) || (article ? { "@type": "MedicalCondition", name: "Arthritis" }
+      : conditionNode ? conditionNode
+      // Medical guides/FAQ/supplement/diet pages without a mapped condition
+      // still name their topic (from the page's own title/question) rather
+      // than shipping a MedicalWebPage with no about entity at all.
+      : medical ? { "@type": "Thing", name: String(d.about || d.question || d.title || "Arthritis").replace(/\s*\|\s*Living With Arthritis$/i, "") }
+      : d.about ? { "@type": "Thing", name: d.about } : undefined),
+    dateModified: geo.dateModified || d.updatedAt,
     publisher: { "@id": `${BASE}/#organization` },
     ...(medical ? { audience: { "@type": "MedicalAudience", audienceType: "Patient" } } : {}),
     ...(article ? { mainEntity: { "@id": `${url}#article` }, author, reviewedBy: reviewer,
       ...(reviewer && article.last_reviewed ? { lastReviewed: article.last_reviewed } : {}) } : {}),
+    ...(pageReviewer ? { reviewedBy: pageReviewer, ...((geo.lastReviewed || d.lastReviewed) ? { lastReviewed: geo.lastReviewed || d.lastReviewed } : {}) } : {}),
+    ...(pageCitations.length ? { citation: pageCitations } : {}),
+    ...(d.organization ? { mainEntity: { "@id": d.organization["@id"] } } : {}),
+    ...((d.pageType === "AboutPage" || canonicalPath(route) === "/about") ? (() => {
+      const share = aboutShareMeta(BASE);
+      const img = { "@type": "ImageObject", url: share.ogImage, width: share.ogImageWidth, height: share.ogImageHeight };
+      return { image: img, primaryImageOfPage: img };
+    })() : {}),
     speakable: d.answer
       ? { "@type": "SpeakableSpecification", cssSelector: ["h1", ".answer-box"] }
       : undefined,
@@ -589,6 +1121,35 @@ export function buildJsonLd(route, url, d) {
     });
   }
 
+  // The About page points mainEntity at the sitewide Organization. Emit only
+  // the page-specific offer catalog so a second NGO node is not created.
+  if (d.organization?.hasOfferCatalog) {
+    graphs.push({ "@context": "https://schema.org", ...d.organization.hasOfferCatalog });
+  }
+
+  if (d.digitalDocument) graphs.push({ "@context": "https://schema.org", ...d.digitalDocument });
+
+  // HowTo — only for routes whose head data carries a howTo that mirrors
+  // visible numbered steps on the page (e.g. the knee exercise routine).
+  if (d.howTo && Array.isArray(d.howTo.steps) && d.howTo.steps.length > 0) {
+    graphs.push({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "@id": `${url}#howto`,
+      name: d.howTo.name,
+      description: d.howTo.description,
+      totalTime: d.howTo.totalTime,
+      supply: (d.howTo.supply || []).map((name) => ({ "@type": "HowToSupply", name })),
+      step: d.howTo.steps.map((st, i) => ({
+        "@type": "HowToStep",
+        position: i + 1,
+        name: st.name,
+        text: st.text,
+        url: `${url}#${st.id || `ex-${i + 1}`}`,
+      })),
+    });
+  }
+
   // 3) FAQPage — the primary Q&A plus any configured FAQs. This is the
   //    highest-value block for answer engines: it hands them a quotable,
   //    attributed question/answer pair per page.
@@ -613,16 +1174,17 @@ export function buildJsonLd(route, url, d) {
   return graphs
     .map(
       (g) =>
-        `  <script type="application/ld+json" data-static-route-schema>${JSON.stringify(compact(g)).replace(/</g, "\\u003c")}</script>`,
+        `  <script type="application/ld+json" data-static-route-schema>${JSON.stringify(cleanJsonLd(compact(g))).replace(/</g, "\\u003c")}</script>`,
     )
     .join("\n");
 }
 
 function enrichHead(html, route, url, override) {
+  // Strip the root-only trail even when a route has no curated metadata.
+  // Preserve a token boundary rather than joining surrounding HTML fragments.
+  let out = route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n");
   const d = normalizeStaticMeta(headDataFor(route, override));
-  if (!d) return html;
-
-  let out = html;
+  if (!d) return out;
 
   if (d.title) {
     out = out.replace(/<title>[^<]*<\/title>/i, `<title>${escText(d.title)}</title>`);
@@ -676,28 +1238,35 @@ function enrichHead(html, route, url, override) {
   // Unique visible article for non-JS readers. Replaces the entire
   // homepage #seo-fallback (not just the first H1) so Google cannot
   // treat the URL as an empty SPA shell or a homepage duplicate.
-  const sources = Array.isArray(d.sources) ? d.sources : [];
-  const sourcesHtml = sources.length
-    ? `<section><h2>Sources and further reading</h2><ul>${sources
-        .map(
-          (s) =>
-            `<li><a href="${escAttr(s.url)}" rel="noopener">${escText(s.name)}</a></li>`,
-        )
-        .join("")}</ul></section>`
-    : "";
-
   // Keep unique article HTML for crawlers, but clip it so JS visitors never
   // see a wall of unstyled text before React paints the designed page.
-  out = replaceSeoFallback(out, `${buildStaticArticleInner(d)}${sourcesHtml}`, {
+  out = replaceSeoFallback(out, `${buildStaticArticleInner(d)}`, {
     visible: false,
   });
   if (d.article) {
+    // Lean first response for crawlers/LLMs: drop decorative SVG icons,
+    // comments and stray JSON from <body>. JSON-LD lives in <head>, and the
+    // #static-article-data hydration payload is kept (it avoids a second
+    // network request before the article can paint).
+    out = stripDocumentBodyBloat(out);
     out = embedArticleJson(out, d.article);
-
   }
 
   // Discover the requested route and its dependencies in the first response,
   // avoiding the entry -> route -> dependency waterfall on mobile networks.
+  // Article hero is the LCP element on blog pages, but React only paints the
+  // <img> after boot, so the browser discovers the file late (entry -> route
+  // -> render -> fetch). Preloading it here starts the fetch with the initial
+  // HTML, in parallel with the scripts. fetchpriority=high mirrors the
+  // React-rendered image. Map key is the slug, the same source as
+  // articleImages.ts, so the preloaded file is always the rendered cover.
+  if (d.article) {
+    const coverSlug = route.split("/").filter(Boolean).pop();
+    const coverFile = coverSlug ? BLOG_COVER_MAP[coverSlug] : undefined;
+    if (coverFile && !out.includes('rel="preload" as="image"')) {
+      out = out.replace(/<\/head>/i, `    <link rel="preload" as="image" href="/openverse/${coverFile}" fetchpriority="high">\n</head>`);
+    }
+  }
   const routeEntry = d.article ? BLOG_POST_ENTRY : CRITICAL_ROUTE_ENTRIES[route];
   if (routeEntry) out = addModulePreloads(out, chunkPreloadUrls(VITE_MANIFEST, routeEntry));
   return out;
@@ -706,6 +1275,7 @@ function enrichHead(html, route, url, override) {
 // ---------- head rewrite (og:url + self-referencing canonical; keep AEO injection) ----------
 
 export function rewriteHead(html, route, dataOverride) {
+  route = canonicalPath(route);
   const url = `${BASE}${route}`;
   // Replace homepage og:url with route-specific og:url.
   let out = html.replace(
@@ -736,8 +1306,22 @@ export function rewriteHead(html, route, dataOverride) {
   }
 
   // AI-visibility enrichment (title, description, JSON-LD) for curated routes.
-  out = enrichHead(out, route, url, dataOverride);
-  return out;
+  // This printable route needs the same table regions and scoped stylesheet
+  // before React loads, including when JavaScript is disabled.
+  let staticOverride = dataOverride;
+  if (route === "/resources/flare-action-plan" && headMeta?.bodyHtml) {
+    let tableNumber = 0;
+    const body = headMeta.bodyHtml.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi, (table) => {
+      tableNumber += 1;
+      const label = tableNumber === 1 ? "Scrollable data table" : `Scrollable data table ${tableNumber}`;
+      return `<div class="table-scroll" tabindex="0" role="region" aria-label="${label}">${table}</div>`;
+    });
+    staticOverride = { ...headMeta, bodyHtml: `<div class="flare-plan-static flare-plan-content prose prose-neutral max-w-none">${body}</div>` };
+    const css = readFileSync(resolve("src/pages/resources/FlareActionPlan.css"), "utf8");
+    out = out.replace(/<\/head>/i, `<style id="flare-plan-static-layout">${css}</style>\n</head>`);
+  }
+  out = enrichHead(out, route, url, staticOverride);
+  return finalizeTechnicalHead(out, route, normalizeStaticMeta(headMeta), BASE);
 }
 
 function isDirectRun() {
@@ -756,7 +1340,38 @@ function writeRouteFiles() {
     return;
   }
   // collectRoutes excludes the root: enrich its English signals separately.
-  writeFileAtomicSync(SRC, patchEnglishAlternates(template, "/", BASE));
+  const rootData = {
+    title: 'Living With Arthritis: Pain Relief & Flare-Up Help',
+    description: 'Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461.',
+  };
+  let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
+  // Root is excluded from collectRoutes, so it never received the static
+  // WebPage/FAQPage blocks other routes get from buildJsonLd. Add them from
+  // the same head data (HOMEPAGE_FAQS via page-aeo) without duplicating the
+  // template's home breadcrumb or the sitewide Organization/WebSite nodes.
+  const rootHead = headDataFor("/");
+  if (rootHead?.faqs?.length && !rootHtml.includes(`${BASE}/#faq`)) {
+    const rootGraphs = [
+      {
+        "@context": "https://schema.org", "@type": "WebPage", "@id": `${BASE}/#webpage`,
+        url: `${BASE}/`, name: rootData.title, description: rootData.description,
+        inLanguage: "en-GB", isPartOf: { "@id": `${BASE}/#website` },
+        publisher: { "@id": `${BASE}/#organization` },
+      },
+      {
+        "@context": "https://schema.org", "@type": "FAQPage", "@id": `${BASE}/#faq`,
+        mainEntity: rootHead.faqs.map((f) => ({
+          "@type": "Question", name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ];
+    const rootScripts = rootGraphs
+      .map((g) => `  <script type="application/ld+json" data-static-route-schema>${JSON.stringify(g).replace(/</g, "\\u003c")}</script>`)
+      .join("\n");
+    rootHtml = rootHtml.replace(/<\/head>/i, `${rootScripts}\n</head>`);
+  }
+  writeFileAtomicSync(SRC, rootHtml);
   const routes = collectRoutes();
   let written = 0;
   let skipped = 0;
@@ -766,7 +1381,7 @@ function writeRouteFiles() {
 
   for (const route of routes) {
     // Sitemap entries may include downloadable assets; keep them as files.
-    if (/\.(?:pdf|mp4|mov|webm|png|jpe?g|svg|xml|txt)$/i.test(route)) continue;
+    if (STATIC_RESOURCES.has(route) || /\.(?:pdf|mp4|mov|webm|png|jpe?g|svg|xml|txt)$/i.test(route)) continue;
     const dir = join(DIST, route.replace(/^\//, ""));
     const file = join(dir, "index.html");
     const data = headDataFor(route);
@@ -778,13 +1393,14 @@ function writeRouteFiles() {
       // social crawlers pick up cover images after blog-head-data regen.
       const hasSupportDiscovery = !data?.article?.slug || existing.includes('aria-label="Arthritis support and guides"');
       if (!existing.includes('data-static-route-schema') && htmlHasFullArticle(existing, data) && hasSupportDiscovery) {
-        let patched = data ? patchShareMeta(existing, data) : existing;
+        let patched = data ? finalizeTechnicalHead(patchShareMeta(existing, data), route, normalizeStaticMeta(data), BASE) : existing;
         if (!isNoindexRoute(route) && !data?.noindex) {
           patched = patchEnglishAlternates(patched, route, BASE);
         }
         if (isNoindexRoute(route) || data?.noindex) {
           patched = applyNoindexMeta(patched);
         }
+        patched = rewriteRedirectedHrefs(patched);
         if (patched !== existing) {
           writeFileAtomicSync(file, patched);
           headPatched++;
@@ -795,7 +1411,7 @@ function writeRouteFiles() {
       rebuilt++;
     }
     mkdirSync(dirname(file), { recursive: true });
-    writeFileAtomicSync(file, rewriteHead(template, route));
+    writeFileAtomicSync(file, rewriteRedirectedHrefs(rewriteHead(template, route)));
     written++;
     if (data) enriched++;
   }
@@ -807,4 +1423,4 @@ function writeRouteFiles() {
 
 if (isDirectRun()) {
   writeRouteFiles();
-}
+                  }

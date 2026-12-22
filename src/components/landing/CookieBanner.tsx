@@ -23,6 +23,8 @@ const CookieBanner = memo(({ onAnalyticsChange }: CookieBannerProps) => {
     setShow(false);
     if (vals.a) {
       window.dispatchEvent(new Event("cookie-consent-accepted"));
+    } else {
+      window.dispatchEvent(new Event("cookie-consent-declined"));
     }
   };
 
@@ -35,7 +37,7 @@ const CookieBanner = memo(({ onAnalyticsChange }: CookieBannerProps) => {
 
   return (
     <div
-      className="fixed right-4 left-4 sm:left-auto z-[100] sm:max-w-sm max-w-full"
+      className="fixed right-4 left-4 sm:left-auto z-[100] sm:max-w-sm max-w-full min-h-[190px] sm:min-h-[172px]"
       // Sits just above the mobile bottom nav as a compact sheet, so it no
       // longer covers the page title on phones. It is above the help button
       // (z-50) while visible: one prompt at a time.
@@ -50,7 +52,7 @@ const CookieBanner = memo(({ onAnalyticsChange }: CookieBannerProps) => {
             <div>
               <h2 className="font-bold text-foreground text-base">We value your privacy</h2>
               <p className="text-sm text-muted-foreground mt-1">
-                Essential cookies keep this site working. Analytics (optional) help us improve.{" "}
+                Essential cookies keep this site working. Google Analytics and our optional analytics tools start only if you allow Analytics.{" "}
                 <Link to="/privacy" className="text-primary underline underline-offset-2">
                   Privacy Policy
                 </Link>

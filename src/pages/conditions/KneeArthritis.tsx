@@ -1,22 +1,24 @@
+import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
+import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
+import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Users, TrendingUp, Timer, Scale } from "lucide-react";
+import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun } from "lucide-react";
 import { motion } from "framer-motion";
-import { StatCounter, HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
+import { WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
 import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import ConditionBlogStrip from "@/components/ConditionBlogStrip";
 import CrossLinkBanner from "@/components/CrossLinkBanner";
 import ConditionSubpageLinks from "@/components/ConditionSubpageLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
-import AnswerBox from "@/components/seo/AnswerBox";
-import MedicalReviewBadge from "@/components/MedicalReviewBadge";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
-import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
+import ArticleCitations from "@/components/blog/ArticleCitations";
+import { CITATIONS_KNEE_ARTHRITIS } from "@/data/clinical/ukCitations";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/conditions/knee-arthritis`;
@@ -57,8 +59,8 @@ const faqLd = {
     { "@type": "Question", "name": "What does knee arthritis feel like?", "acceptedAnswer": { "@type": "Answer", "text": "Most people describe a deep ache around the kneecap or inner knee that worsens going up or down stairs, kneeling, or after long periods of sitting. Morning stiffness usually eases within 30 minutes of moving." } },
     { "@type": "Question", "name": "What is the best exercise for knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Quadriceps strengthening (straight-leg raises, wall sits) combined with low-impact cardio such as cycling, swimming or walking is the most evidence-based approach. NICE recommends exercise as a core treatment for everyone with knee OA." } },
     { "@type": "Question", "name": "Should I keep walking with knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that protect the joint and reduces pain over time. Build up gradually, wear cushioned shoes, and use walking poles if needed." } },
-    { "@type": "Question", "name": "When is a knee replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Knee replacement is usually considered when pain disturbs sleep, severely limits daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months." } },
-    { "@type": "Question", "name": "Does losing weight help knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — every pound of body weight transmits roughly four pounds of force through the knee. Studies show a 5–10% weight loss can significantly reduce pain and improve function." } }
+    { "@type": "Question", "name": "When is a knee replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Knee replacement may be considered when joint symptoms substantially affect quality of life, including sleep and daily activity, and non-surgical treatment such as exercise, weight management and pain relief is ineffective or unsuitable. NICE sets no fixed waiting period; referral is based on clinical assessment." } },
+    { "@type": "Question", "name": "Does losing weight help knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "For people living with overweight, weight loss is an effective non-surgical treatment for knee arthritis. NICE says any weight loss is likely to benefit quality of life, physical function and pain, and that losing 10% of body weight is likely to be better than losing 5%." } }
   ]
 };
 
@@ -72,7 +74,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -85,29 +87,28 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const KneeArthritis = () => (
   <>
     <Helmet>
-      <title>Knee Arthritis | Symptoms, Treatment & Exercises (UK)</title>
-      <meta name="description" content="Knee arthritis symptoms, treatment & exercises: Pain relief strategies, exercises & when to see a specialist. Complete management guide." />
+      <title>Knee Arthritis: Symptoms, Exercises & Treatment (UK)</title>
+      <meta name="description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
       <meta name="keywords" content="knee arthritis, knee osteoarthritis, knee OA, knee pain, arthritic knee, knee arthritis exercises, knee arthritis treatment, knee replacement, quadriceps exercises, NICE knee osteoarthritis" />
       <meta property="og:title" content="Knee Arthritis – Symptoms, Exercises & Treatment" />
-      <meta property="og:description" content="Knee arthritis symptoms, treatment & exercises: Pain relief strategies, exercises & when to see a specialist. Complete management guide." />
+      <meta property="og:description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
       <meta property="og:url" content={URL} />
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
       <meta property="og:site_name" content="Living With Arthritis" />
-      <meta property="og:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta property="og:image" content={`${BASE}/og/conditions-knee-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Knee arthritis – symptoms, exercises and treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Knee Arthritis – Symptoms, Exercises & Treatment" />
-      <meta name="twitter:description" content="Knee arthritis symptoms, treatment & exercises: Pain relief strategies, exercises & when to see a specialist. Complete management guide." />
-      <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta name="twitter:description" content="Stiff, painful knees? Plain-English guide to knee arthritis: symptoms, exercises that help, treatment options and when to see a GP." />
+      <meta name="twitter:image" content={`${BASE}/og/conditions-knee-arthritis.png`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageBreadcrumb segments={[{ label: "Conditions", href: "/#conditions" }, { label: "Knee Arthritis" }]} />
 
@@ -116,49 +117,32 @@ const KneeArthritis = () => (
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
           <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Activity className="w-3 h-3" /> Joint-specific guide
+              <Activity aria-hidden="true" className="w-3 h-3" /> Joint-specific guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Knee Arthritis
             </h1>
-            <LastReviewed date={LAST_REVIEWED_ISO} className="mb-5" />
+            <DirectAnswerCapsule route="/conditions/knee-arthritis" />
             <AeoEnhancement route="/conditions/knee-arthritis" />
             <p className="speakable-intro text-lg text-muted-foreground leading-relaxed">
-              The knee is the most commonly affected joint in osteoarthritis. This guide covers what knee arthritis feels like, the exercises that help most, and the treatment ladder used in the UK — from self-management through to knee replacement.
+              Osteoarthritis most often causes problems in the knees, hips and the small joints of the hands. This guide covers what knee arthritis feels like, the exercises that help most, and the treatment ladder used in the UK — from self-management through to knee replacement.
             </p>
           </motion.div>
         </div>
       </div>
 
-      <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
-        <AnswerBox
-          question="What is the best treatment for knee arthritis?"
-          reviewed="2026-06-13"
-        >
-          <p>
-            UK NICE guidance ranks <strong>quadriceps strengthening</strong> and
-            <strong> weight loss</strong> as the most effective treatments for knee osteoarthritis,
-            cutting pain by around 50%. Add topical NSAID gel for daily pain, oral NSAIDs for
-            flares, and a steroid injection if needed. Knee replacement is highly successful
-            but reserved for severe pain that limits daily life after non-surgical options have
-            been tried.
-          </p>
-        </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
-      </section>
-
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Knee arthritis at a glance</p>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="4.11" suffix="M" label="UK adults with knee OA" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="45" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="4" suffix="×" label="Force per lb of body weight" icon={<Scale className="w-6 h-6" />} color="amber" />
-            <StatCounter value="50" suffix="%" label="Pain drop with strength training" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <HighlightCard title="Common site" description="Osteoarthritis often affects the knees, hips and small joints of the hands." />
+            <HighlightCard title="Age" description="It becomes more common as people get older." />
+            <HighlightCard title="Core care" description="NICE recommends exercise, and weight management if you are overweight." />
+            <HighlightCard title="Activity" description="The NHS says regular strengthening and fitness exercise usually helps symptoms." />
           </div>
         </div>
       </section>
@@ -166,11 +150,13 @@ const KneeArthritis = () => (
 
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl">
 
+        <p className="my-8"><a href="/resources/knee-joint-map.html" className="inline-flex min-h-11 items-center rounded-lg border border-current px-4 py-3 font-semibold underline">Explore the optional simple knee diagram</a></p>
+
         <Section icon={Activity} title="What is knee arthritis?">
           <p>Knee arthritis is the gradual wearing down of the cartilage that lines the knee joint. The knee has three compartments — medial (inside), lateral (outside) and patellofemoral (under the kneecap) — and arthritis can affect any combination of them.</p>
           <p>As cartilage thins, the bones underneath thicken, small bony spurs (osteophytes) form, and the lining of the joint can become inflamed. This produces the familiar mix of pain, stiffness and swelling.</p>
           <h3>How common is it in the UK?</h3>
-          <p>Around <strong>4.11 million</strong> people in the UK live with knee osteoarthritis, making it the single most common cause of mobility loss in older adults.</p>
+          <p>The NHS notes that osteoarthritis most often causes problems in the knees, hips and small joints of the hands. This guide focuses on the knee.</p>
         </Section>
 
         <Section icon={ThermometerSun} title="What are the symptoms of knee arthritis?">
@@ -187,24 +173,13 @@ const KneeArthritis = () => (
         <Section icon={Heart} title="What causes knee arthritis?">
           <ul>
             <li><strong>Age</strong> — most cases develop after 45</li>
-            <li><strong>Body weight</strong> — every extra pound transmits ~4 lb of force through the knee</li>
-            <li><strong>Previous injury</strong> — meniscus tears, ACL ruptures and fractures multiply risk 3–6×</li>
+            <li><strong>Body weight</strong> — being overweight can place extra strain on the knees</li>
+            <li><strong>Previous injury</strong> — meniscus tears, ACL ruptures and fractures</li>
             <li><strong>Occupation</strong> — repeated kneeling, squatting or heavy lifting (carpet fitters, tilers, farmers)</li>
-            <li><strong>Sex</strong> — women are roughly 1.5× more likely to develop knee OA after menopause</li>
+            <li><strong>Sex</strong> — knee osteoarthritis is more common in women after menopause</li>
             <li><strong>Alignment</strong> — bow-legs (varus) load the medial compartment; knock-knees (valgus) load the lateral</li>
           </ul>
         </Section>
-
-        <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-12 p-6 rounded-2xl bg-tint-amber border border-border/30">
-          <h3 className="font-display text-lg font-bold text-foreground mb-4">Symptom impact (typical patient survey)</h3>
-          <HorizontalBar items={[
-            { label: "Pain on stairs", value: 88, color: "hsl(var(--primary))" },
-            { label: "Morning stiffness", value: 76, color: "hsl(var(--amber))" },
-            { label: "Swelling after activity", value: 64, color: "hsl(var(--sky))" },
-            { label: "Sleep disturbance", value: 52, color: "hsl(var(--violet))" },
-            { label: "Giving way", value: 38, color: "hsl(var(--emerald))" },
-          ]} />
-        </motion.div>
 
         <Section icon={Dumbbell} title="What are the best exercises for knee arthritis?">
           <p>NICE lists exercise as a <strong>core treatment</strong> for everyone with knee OA — not optional. The most effective programmes combine quadriceps strengthening with low-impact aerobic work.</p>
@@ -218,13 +193,13 @@ const KneeArthritis = () => (
           <h3>Low-impact cardio</h3>
           <ul>
             <li><strong>Stationary cycling</strong> — set the saddle high enough that the knee is almost straight at the bottom</li>
-            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy removes 70–90% of body weight from the joint</li>
+            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy reduces the load on the joint</li>
             <li><strong>Walking</strong> — start with 10-minute blocks, build to 30; cushioned shoes only</li>
           </ul>
         </Section>
 
         <Section icon={Apple} title="What diet helps knee arthritis?">
-          <p>Weight loss is the single most powerful non-surgical treatment for knee arthritis. A 5% reduction in body weight typically delivers a 20–30% drop in knee pain. Pair calorie control with the Mediterranean pattern covered in our <Link to="/diet" className="text-primary underline">Diet Hub</Link>:</p>
+          <p>For people living with overweight, weight loss is an effective non-surgical treatment for knee arthritis. NICE says any weight loss is likely to benefit quality of life, physical function and pain, and that losing 10% of body weight is likely to be better than losing 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
           <ul>
             <li>Oily fish twice a week (salmon, mackerel, sardines)</li>
             <li>Plenty of vegetables, berries, nuts, olive oil and whole grains</li>
@@ -237,7 +212,7 @@ const KneeArthritis = () => (
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <HighlightCard title="Strength" description="Straight-leg raises and wall sits — start small, build slowly." />
             <HighlightCard title="Cycle" description="Cycling is easier on the knee than running or jumping." />
-            <HighlightCard title="Weight" description="Losing 5% of body weight often eases knee load a lot." />
+            <HighlightCard title="Weight" description="If you are overweight, losing weight is likely to ease the load on the knee." />
             <HighlightCard title="Ice" description="Ten minutes after activity if the knee is warm or swollen." />
           </div>
         </motion.div>
@@ -253,12 +228,13 @@ const KneeArthritis = () => (
           <h3>Medical treatments</h3>
           <ul>
             <li><strong>Topical NSAIDs</strong> (ibuprofen or diclofenac gel) — first-line per NICE for knee OA</li>
-            <li><strong>Oral NSAIDs / paracetamol</strong> — short courses where topical isn't enough</li>
-            <li><strong>Corticosteroid injection</strong> — short-term flare relief, typically lasting 4–12 weeks</li>
+            <li><strong>Oral NSAIDs</strong> — considered when topical treatment is ineffective or unsuitable; NICE advises the lowest effective dose for the shortest possible time</li>
+            <li><strong>Paracetamol</strong> — not routinely recommended; NICE advises infrequent short-term use only when other medicines are unsuitable, as there is no strong evidence of benefit</li>
+            <li><strong>Corticosteroid injection</strong> — short-term relief only, typically 2 to 10 weeks (NICE NG226)</li>
             <li><strong>Physiotherapy</strong> — supervised exercise plus manual therapy</li>
           </ul>
           <h3>Surgery</h3>
-          <p><strong>Total or partial knee replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. Around 100,000 knee replacements are performed in the UK each year, with 90%+ still functioning well at 15 years.</p>
+          <p>Knee replacement may be considered when joint symptoms substantially affect quality of life, including sleep and daily activity, and non-surgical treatment such as exercise, weight management and pain relief is ineffective or unsuitable. NICE sets no fixed waiting period; referral is based on clinical assessment.</p>
         </Section>
 
         <ConditionBlogStrip
@@ -283,7 +259,7 @@ const KneeArthritis = () => (
             {
               title: "Diet & supplements",
               links: [
-                { label: "Best diet for arthritis", to: "/diet" },
+                { label: "Best diet for arthritis", to: "/guides/diet" },
                 { label: "Mediterranean diet pillar", to: "/guides/diet" },
                 { label: "Glucosamine, collagen, turmeric", to: "/blog/category/diet-lifestyle" },
               ],
@@ -315,12 +291,15 @@ const KneeArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>
 
-      <EducationalDisclaimerBox />
+      <ClusterGpAndLinks path="/conditions/knee-arthritis" />
+      <UrgentHelpAndSources path="/conditions/knee-arthritis" />
+      <ArticleCitations citations={CITATIONS_KNEE_ARTHRITIS} />
+      <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       <TopicClusterNav path="/conditions/knee-arthritis" />
 <CrossLinkBanner
           links={["guide-knee-oa", "flare-action-plan", "exercises", "guide-benefits"]}

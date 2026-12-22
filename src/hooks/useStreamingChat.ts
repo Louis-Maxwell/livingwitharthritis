@@ -25,7 +25,7 @@ function makeId(): string {
 }
 
 const EMAIL_NOTE =
-  `\n\nIf you would rather speak to a person, email ${CONTACT_EMAILS.info} — we reply within two working days.`;
+  `\n\nIf you would rather speak to a person, email ${CONTACT_EMAILS.info}.`;
 
 const SESSION_USER_KEY = "lwa_chat_rl_uid";
 
@@ -47,45 +47,6 @@ function getRateLimitUserId(): string {
 }
 
 /**
- * Prefer the robust local UK-safe engine.
- * If anything still attempts /api/chat, fail soft into the same engine immediately.
- */
-async function tryRemoteThenLocal(
-  input: string,
-  onStatus: (s: string) => void,
-): Promise<{ mode: "local" | "remote"; text: string }> {
-  const remoteEnabled =
-    typeof import.meta !== "undefined" &&
-    Boolean((import.meta as ImportMeta & { env?: Record<string, string> }).env?.VITE_CHAT_API);
-
-  if (remoteEnabled) {
-    onStatus("Searching guidance…");
-    try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 2500);
-      const res = await fetch("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: input }),
-        signal: controller.signal,
-      });
-      clearTimeout(timer);
-      if (res.ok) {
-        const data = (await res.json().catch(() => null)) as { reply?: string; content?: string } | null;
-        const text = data?.reply || data?.content;
-        if (text && text.trim()) {
-          return { mode: "remote", text: text.trim() };
-        }
-      }
-    } catch {
-      // fall through to local immediately
-    }
-  }
-
-  return { mode: "local", text: "" };
-}
-
-/**
  * Local UK-safe chat with streaming UX — Cloudflare Worker not required.
  */
 export function useStreamingChat() {
@@ -98,6 +59,13 @@ export function useStreamingChat() {
   const historyLoadedRef = useRef(false);
   const messagesRef = useRef<Message[]>([]);
   const isLoadingRef = useRef(false);
+  const requestIdRef = useRef(0);
+  const requestControllerRef = useRef<AbortController | null>(null);
+
+  useEffect(() => () => {
+    requestIdRef.current += 1;
+    requestControllerRef.current?.abort();
+  }, []);
 
   useEffect(() => {
     const saved = loadAnonChatHistory();
@@ -115,6 +83,9 @@ export function useStreamingChat() {
   }, [messages, userId]);
 
   const abortInFlight = useCallback(() => {
+    requestIdRef.current += 1;
+    requestControllerRef.current?.abort();
+    requestControllerRef.current = null;
     isLoadingRef.current = false;
     setIsLoading(false);
     setStatusLabel(null);
@@ -122,6 +93,12 @@ export function useStreamingChat() {
 
   const sendMessage = useCallback(async (input: string, _userProfile?: ChatProfile) => {
     if (!input.trim() || isLoadingRef.current) return;
+
+    const requestId = ++requestIdRef.current;
+    const controller = new AbortController();
+    requestControllerRef.current = controller;
+    const isCurrent = () => requestIdRef.current === requestId && !controller.signal.aborted;
+    const updateStatus = (status: string | null) => { if (isCurrent()) setStatusLabel(status); };
 
     const userMsg: Message = { role: "user", content: input.trim(), id: makeId() };
     const assistantId = makeId();
@@ -133,6 +110,7 @@ export function useStreamingChat() {
     setMessages((prev) => [...prev, userMsg, { role: "assistant", content: "", id: assistantId }]);
 
     const appendToAssistant = (chunk: string) => {
+      if (!isCurrent()) return;
       setMessages((prev) =>
         prev.map((m) =>
           m.id === assistantId ? { ...m, content: (m.content || "") + chunk } : m,
@@ -141,44 +119,36 @@ export function useStreamingChat() {
     };
 
     const replaceAssistant = (text: string) => {
+      if (!isCurrent()) return;
       setMessages((prev) =>
         prev.map((m) => (m.id === assistantId ? { ...m, content: text } : m)),
       );
     };
 
     try {
-      const remote = await tryRemoteThenLocal(userMsg.content, setStatusLabel);
-
-      if (remote.mode === "remote" && remote.text) {
-        replaceAssistant("");
-        setStatusLabel(null);
-        const parts = remote.text.match(/[^\n]+(?:\n+|$)/g) || [remote.text];
-        for (const p of parts) {
-          appendToAssistant(p);
-          await new Promise((r) => setTimeout(r, 10));
-        }
-        appendToAssistant(EMAIL_NOTE);
-      } else {
-        replaceAssistant("");
-        await chatService.sendMessage(
-          userMsg.content,
-          getRateLimitUserId(),
-          (chunk) => {
-            setStatusLabel(null);
-            appendToAssistant(chunk);
-          },
-          () => {},
-          (status) => setStatusLabel(status),
-        );
-        appendToAssistant(EMAIL_NOTE);
-      }
+      replaceAssistant("");
+      await chatService.sendMessage(
+        userMsg.content,
+        getRateLimitUserId(),
+        (chunk) => {
+          updateStatus(null);
+          appendToAssistant(chunk);
+        },
+        () => {},
+        (status) => updateStatus(status),
+      );
+      appendToAssistant(EMAIL_NOTE);
     } catch {
       const fallback = getFallbackAnswer(userMsg.content) + EMAIL_NOTE;
       replaceAssistant(fallback);
     } finally {
-      isLoadingRef.current = false;
-      setIsLoading(false);
-      setStatusLabel(null);
+      if (isCurrent()) {
+        isLoadingRef.current = false;
+        setIsLoading(false);
+        setStatusLabel(null);
+        requestControllerRef.current = null;
+        controller.abort();
+      }
     }
   }, []);
 

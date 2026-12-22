@@ -27,11 +27,11 @@ export default function Safeguarding() {
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
     </Helmet>
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <div className="container mx-auto px-6 md:px-10 py-16 max-w-3xl">
           <div className="flex items-center gap-3 mb-8">
             <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
-              <Shield className="w-6 h-6 text-primary" />
+              <Shield aria-hidden="true" className="w-6 h-6 text-primary" />
             </div>
             <div>
               <h1 className="text-3xl font-bold text-foreground">Safeguarding Policy</h1>
@@ -82,7 +82,7 @@ export default function Safeguarding() {
               <h2 className="text-xl font-semibold text-foreground">6. Reporting Concerns</h2>
               <div className="bg-destructive/5 border border-destructive/20 rounded-xl p-5 space-y-3">
                 <div className="flex items-center gap-2">
-                  <AlertTriangle className="w-5 h-5 text-destructive" />
+                  <AlertTriangle aria-hidden="true" className="w-5 h-5 text-destructive" />
                   <span className="font-semibold text-foreground">If someone is in immediate danger, call 999.</span>
                 </div>
                 <p className="text-muted-foreground text-sm">
@@ -90,10 +90,10 @@ export default function Safeguarding() {
                 </p>
                 <div className="space-y-2 text-sm">
                   <a href={`mailto:${CONTACT_EMAILS.safeguarding}`} className="flex items-center gap-2 text-primary hover:underline">
-                    <Mail className="w-4 h-4" /> {CONTACT_EMAILS.safeguarding}
+                    <Mail aria-hidden="true" className="w-4 h-4" /> {CONTACT_EMAILS.safeguarding}
                   </a>
                   <a href="tel:07760512084" className="flex items-center gap-2 text-primary hover:underline">
-                    <Phone className="w-4 h-4" /> 07760 512 084
+                    <Phone aria-hidden="true" className="w-4 h-4" /> 07760 512 084
                   </a>
                 </div>
               </div>

@@ -4,6 +4,9 @@ import { trackStartHereCard } from "@/lib/ga-events";
 // Keep these links in the initial render so visitors and crawlers do not
 // need to scroll or expand a control to discover the existing guides.
 const TOPIC_GROUPS = [
+  {title: "Understand arthritis", description: "Start with types, symptoms and getting assessed.", links: [{label: "Understand arthritis", href: "/conditions/arthritis"}]},
+  {title: "Live well day to day", description: "Practical help for daily life with arthritis.", links: [{label: "Live well day to day", href: "/living-with-arthritis"}]},
+  {title: "Find your next care step", description: "Prepare for an appointment and understand referrals.", links: [{label: "Find your next care step", href: "/guides/uk-arthritis"}]},
   {
     title: "Arthritis exercises",
     description: "Explore joint-specific movement and strengthening routines, with guidance on choosing a suitable starting point.",
@@ -24,9 +27,9 @@ const TOPIC_GROUPS = [
   },
   {
     title: "Explore movement and supplements",
-    description: "Find shoulder exercise guidance and explore the evidence and uncertainties around joint supplements.",
+    description: "Find exercise guidance and explore the evidence and uncertainties around joint supplements.",
     links: [
-      { label: "Shoulder exercises for arthritis", href: "/blog/shoulder-arthritis-exercises-uk" },
+      { label: "Browse exercise guides", href: "/exercises" },
       { label: "Glucosamine: evidence and safety", href: "/supplements/glucosamine" },
       { label: "MSM: evidence and safety", href: "/supplements/msm" },
     ],
@@ -36,7 +39,8 @@ const TOPIC_GROUPS = [
     description: "Explore symptoms, diagnosis and support, then choose the next step that fits your situation.",
     links: [
       { label: "What is arthritis?", href: "/conditions/arthritis" },
-      { label: "Rheumatoid arthritis", href: "/conditions/rheumatoid-arthritis" },
+      { label: "Osteoarthritis: symptoms, causes and treatment", href: "/conditions/osteoarthritis" },
+      { label: "Rheumatoid arthritis: symptoms, causes and treatment", href: "/conditions/rheumatoid-arthritis" },
       { label: "Axial spondyloarthritis and ankylosing spondylitis", href: "/conditions/ankylosing-spondylitis" },
       { label: "Gout", href: "/conditions/gout" },
     ],

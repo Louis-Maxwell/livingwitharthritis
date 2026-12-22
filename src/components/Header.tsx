@@ -1,20 +1,18 @@
-﻿import { useState, useEffect, useRef, useCallback, Suspense, type MouseEvent, type KeyboardEvent } from "react";
+import HomeSupportStrip from "@/components/landing/HomeSupportStrip";
+import { useState, useEffect, useRef, createContext, useContext, Suspense, type MouseEvent, type KeyboardEvent, type ReactNode } from "react";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Heart, BookOpen, ChevronDown, Stethoscope, Activity, Newspaper, HandHeart, ArrowRight, Utensils, MessageCircle, Dumbbell, Bone, ShieldCheck, HeartPulse, Sparkles, Globe, Search, ShoppingBag } from "lucide-react";
+import { Menu, X, Heart, BookOpen, BookMarked, ChevronDown, Stethoscope, Activity, Newspaper, HandHeart, ArrowRight, Utensils, MessageCircle, Dumbbell, Bone, ShieldCheck, HeartPulse, Sparkles, Globe, Search, ShoppingBag } from "lucide-react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
+import { createPortal } from "react-dom";
 import ThemeToggle from "@/components/ThemeToggle";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SiteLogo from "@/components/SiteLogo";
-import ErrorBoundary from "@/components/ErrorBoundary";
 
 
 const SHOP_URL = "https://shop.brandangels.co.uk/living-with-arthritis";
 
 const ResourceLibraryDrawer = lazyWithRetry(() => import("@/components/ResourceLibraryDrawer"));
 const SiteSearch = lazyWithRetry(() => import("@/components/SiteSearch"));
-const DonationQuickBar = lazyWithRetry(() => import("@/components/DonationQuickBar"));
-import SiteDonateBanner from "@/components/SiteDonateBanner";
 import { useExclusiveOverlay } from "@/hooks/useExclusiveOverlay";
 import { GOFUNDME_URL } from "@/components/landing/homeJobs";
 
@@ -35,10 +33,21 @@ type NavLink = {
   subs?: SubItem[];
 };
 
-const Header = () => {
+const SiteHeaderContext = createContext(false);
+
+export function SiteHeaderLayout({ children }: { children: ReactNode }) {
+  return (
+    <SiteHeaderContext.Provider value={true}>
+      <HeaderContent />
+      {children}
+    </SiteHeaderContext.Provider>
+  );
+}
+
+const HeaderContent = () => {
   const [scrolled, setScrolled] = useState(false);
-  const [visible, setVisible] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [resourceDrawerOpen, setResourceDrawerOpen] = useState(false);
   // Mount the drawer on first open, then keep it mounted so its close
@@ -52,7 +61,6 @@ const Header = () => {
   const navigate = useNavigate();
   const { pathname } = useLocation();
   const [activeHash, setActiveHash] = useState<string>("");
-  const lastScrollY = useRef(0);
 
   /* Track which in-page #section is currently in view (for hash links). */
   useEffect(() => {
@@ -79,61 +87,29 @@ const Header = () => {
     return () => observer.disconnect();
   }, [pathname]);
 
-  /* Determine if a top-level nav link is active (route OR hash match,
-     including any of its sub-items routes). */
-  const isLinkActive = useCallback(
-    (link: NavLink): boolean => {
-      const matchHref = (href: string) => {
-        if (!href) return false;
-        if (href.startsWith("#")) return activeHash === href;
-        if (href === "/") return pathname === "/";
-        return pathname === href || pathname.startsWith(`${href}/`);
-      };
-      if (matchHref(link.href)) return true;
-      return Boolean(link.subs?.some((s) => matchHref(s.href)));
-    },
-    [pathname, activeHash]
-  );
 
-  const handleScroll = useCallback(() => {
-    const currentY = window.scrollY;
-    setScrolled(currentY > 20);
-    if (currentY < 80) {
-      setVisible(true);
-    } else if (currentY < lastScrollY.current - 4) {
-      setVisible(true);
-    } else if (currentY > lastScrollY.current + 10) {
-      setVisible(false);
-    }
-    lastScrollY.current = currentY;
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 20);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [handleScroll]);
+    setActiveDropdown(null);
+    setMobileMenuOpen(false);
+    setMobileSearchOpen(false);
+    setResourceDrawerOpen(false);
+  }, [pathname]);
 
   const navLinks: NavLink[] = [
-    {
-      label: "Guides",
-      href: "/guides",
-      action: () => navigate("/guides"),
-      subs: [
-        { label: "Guides hub", desc: "Start here: every topic", icon: BookOpen, href: "/guides", action: () => navigate("/guides"), color: "text-primary bg-primary/10" },
-        { label: "All guides A–Z", desc: "Browse the full archive", icon: BookOpen, href: "/blog/archive", action: () => navigate("/blog/archive"), color: "text-primary bg-primary/10" },
-        { label: "Pain & flares", desc: "Flare plans and pain relief", icon: BookOpen, href: "/blog/category/pain-flares", action: () => navigate("/blog/category/pain-flares"), color: "text-primary bg-primary/10" },
-        { label: "Exercise & movement", desc: "Physio routines and walking", icon: BookOpen, href: "/blog/category/exercise", action: () => navigate("/blog/category/exercise"), color: "text-primary bg-primary/10" },
-        { label: "Conditions", desc: "OA, RA, PsA, gout and more", icon: BookOpen, href: "/blog/category/conditions", action: () => navigate("/blog/category/conditions"), color: "text-primary bg-primary/10" },
-        { label: "Diet & daily living", desc: "Food, aids and home", icon: BookOpen, href: "/blog/category/diet-lifestyle", action: () => navigate("/blog/category/diet-lifestyle"), color: "text-primary bg-primary/10" },
-        { label: "Benefits, PIP & work", desc: "Claims and your rights", icon: BookOpen, href: "/blog/category/benefits-work", action: () => navigate("/blog/category/benefits-work"), color: "text-primary bg-primary/10" },
-        { label: "Symptom & flare tracker", desc: "Free printable PDF", icon: BookOpen, href: "/resources/symptom-flare-tracker", action: () => navigate("/resources/symptom-flare-tracker"), color: "text-primary bg-primary/10" },
-      ],
-    },
     {
       label: "About Arthritis",
       href: "/conditions/arthritis",
       action: () => navigate("/conditions/arthritis"),
       subs: [
+        { label: "Symptoms", desc: "Signs and when to seek help", icon: Activity, href: "/symptoms", color: "text-primary bg-primary/10" },
         { label: "What Is Arthritis?", desc: "Overview of 100+ types", icon: Stethoscope, href: "/conditions/arthritis", action: () => navigate("/conditions/arthritis"), color: "text-primary bg-primary/10" },
         { label: "Osteoarthritis", desc: "The most common form", icon: Bone, href: "/conditions/osteoarthritis", action: () => navigate("/conditions/osteoarthritis"), color: "text-primary bg-primary/10" },
         { label: "Rheumatoid Arthritis", desc: "Autoimmune joint inflammation", icon: HeartPulse, href: "/conditions/rheumatoid-arthritis", action: () => navigate("/conditions/rheumatoid-arthritis"), color: "text-primary bg-primary/10" },
@@ -152,9 +128,9 @@ const Header = () => {
       action: () => navigate("/living-with-arthritis"),
       subs: [
         { label: "Newly Diagnosed", desc: "Your step-by-step first weeks", icon: Sparkles, href: "/guides/newly-diagnosed", action: () => navigate("/guides/newly-diagnosed"), color: "text-primary bg-primary/10" },
-        { label: "Pain Relief", desc: "Evidence-based pain management", icon: HeartPulse, href: "/guides/arthritis-pain-relief", action: () => navigate("/guides/arthritis-pain-relief"), color: "text-primary bg-primary/10" },
+        { label: "Treatments & Pain Relief", desc: "Treatment options and pain management", icon: HeartPulse, href: "/guides/arthritis-pain-relief", action: () => navigate("/guides/arthritis-pain-relief"), color: "text-primary bg-primary/10" },
         { label: "Exercise & Movement", desc: "Knee, hand, tai chi & more", icon: Dumbbell, href: "/exercises", action: () => navigate("/exercises"), color: "text-primary bg-primary/10" },
-        { label: "Nutrition & Diet", desc: "Anti-inflammatory eating", icon: Utensils, href: "/diet", action: () => navigate("/diet"), color: "text-primary bg-primary/10" },
+        { label: "Nutrition & Diet", desc: "Anti-inflammatory eating", icon: Utensils, href: "/guides/diet", action: () => navigate("/guides/diet"), color: "text-primary bg-primary/10" },
         { label: "Emotional Wellbeing", desc: "Mental health support", icon: Heart, href: "/arthritis-mental-health", action: () => navigate("/arthritis-mental-health"), color: "text-primary bg-primary/10" },
         { label: "Work & Career", desc: "Rights, adjustments, flare plans", icon: ShieldCheck, href: "/guides/work-with-arthritis", action: () => navigate("/guides/work-with-arthritis"), color: "text-primary bg-primary/10" },
         { label: "Travel Tips", desc: "Flying, insurance, Blue Badge", icon: Globe, href: "/guides/travel-with-arthritis", action: () => navigate("/guides/travel-with-arthritis"), color: "text-primary bg-primary/10" },
@@ -172,11 +148,19 @@ const Header = () => {
       action: () => navigate("/community"),
       subs: [
         { label: "Connect Groups", desc: "Free peer-support communities", icon: HandHeart, href: "/community/connect-groups", action: () => navigate("/community/connect-groups"), color: "text-primary bg-primary/10" },
-        { label: "Helpline & Support", desc: "Real people, 2-day response", icon: MessageCircle, href: "/helpline", action: () => navigate("/helpline"), color: "text-primary bg-primary/10" },
+        { label: "Helpline & Support", desc: "Talk to a real person", icon: MessageCircle, href: "/helpline", action: () => navigate("/helpline"), color: "text-primary bg-primary/10" },
         { label: "Events & Webinars", desc: "Free monthly online events", icon: Globe, href: "/events", action: () => navigate("/events"), color: "text-primary bg-primary/10" },
         { label: "Patient Stories", desc: "Lived experience from real people", icon: Heart, href: "/stories", action: () => navigate("/stories"), color: "text-primary bg-primary/10" },
         { label: "Guides Hub", desc: "PIP, exercise, diet & pain relief", icon: BookOpen, href: "/guides", action: () => navigate("/guides"), color: "text-primary bg-primary/10" },
+        { label: "All guides A–Z", desc: "Browse the full archive", icon: BookOpen, href: "/blog/archive", action: () => navigate("/blog/archive"), color: "text-primary bg-primary/10" },
+        { label: "Pain & flares", desc: "Flare plans and pain relief", icon: BookOpen, href: "/blog/category/pain-flares", action: () => navigate("/blog/category/pain-flares"), color: "text-primary bg-primary/10" },
+        { label: "Exercise & movement", desc: "Physio routines and walking", icon: BookOpen, href: "/blog/category/exercise", action: () => navigate("/blog/category/exercise"), color: "text-primary bg-primary/10" },
+        { label: "Conditions", desc: "OA, RA, PsA, gout and more", icon: BookOpen, href: "/blog/category/conditions", action: () => navigate("/blog/category/conditions"), color: "text-primary bg-primary/10" },
+        { label: "Diet & daily living", desc: "Food, aids and home", icon: BookOpen, href: "/blog/category/diet-lifestyle", action: () => navigate("/blog/category/diet-lifestyle"), color: "text-primary bg-primary/10" },
+        { label: "Benefits, PIP & work", desc: "Claims and your rights", icon: BookOpen, href: "/blog/category/benefits-work", action: () => navigate("/blog/category/benefits-work"), color: "text-primary bg-primary/10" },
+        { label: "Symptom & flare tracker", desc: "Free printable PDF", icon: BookOpen, href: "/resources/symptom-flare-tracker", action: () => navigate("/resources/symptom-flare-tracker"), color: "text-primary bg-primary/10" },
         { label: "Resource Centre", desc: "Guides, tools, PIP, exercise & chat", icon: BookOpen, href: "/resource-centre", action: () => navigate("/resource-centre"), color: "text-primary bg-primary/10" },
+        { label: "Monthly Magazine", desc: "Free NGO magazine to download", icon: BookMarked, href: "/magazine", action: () => navigate("/magazine"), color: "text-primary bg-primary/10" },
         { label: "Healthcare Professionals", desc: "Clinic pack & shareable patient pages", icon: Stethoscope, href: "/healthcare-professionals", action: () => navigate("/healthcare-professionals"), color: "text-primary bg-primary/10" },
         { label: "Search articles", desc: "Filter by topic and length", icon: Search, href: "/search", action: () => navigate("/search"), color: "text-primary bg-primary/10" },
         { label: "Blog & Library", desc: "100+ evidence-based articles", icon: BookOpen, href: "/blog", action: () => navigate("/blog"), color: "text-primary bg-primary/10" },
@@ -194,11 +178,9 @@ const Header = () => {
         { label: "Advocacy", desc: "Share your story, shape research", icon: ShieldCheck, href: "/advocacy", action: () => navigate("/advocacy"), color: "text-primary bg-primary/10" },
         { label: "Corporate Giving", desc: "Partner with us as an organisation", icon: Globe, href: "/corporate-giving", action: () => navigate("/corporate-giving"), color: "text-primary bg-primary/10" },
         { label: "Corporate Partnerships", desc: "Formal partnership programme", icon: Globe, href: "/corporate-partnerships", action: () => navigate("/corporate-partnerships"), color: "text-primary bg-primary/10" },
-        { label: "Zakat Appeal", desc: "Give your Zakat to joint health", icon: Globe, href: "/zakat-appeal", action: () => navigate("/zakat-appeal"), color: "text-primary bg-primary/10" },
         { label: "Ways to Help", desc: "All the ways you can support us", icon: Heart, href: "/ways-to-help", action: () => navigate("/ways-to-help"), color: "text-primary bg-primary/10" },
       ],
     },
-    { label: "Shop", href: SHOP_URL },
     {
       label: "Research",
       href: "/research",
@@ -212,7 +194,39 @@ const Header = () => {
       ],
     },
     { label: "Resources", href: "#resources", action: () => setResourceDrawerOpen(true) },
+    { label: "Shop", href: SHOP_URL },
   ];
+
+  /* Exactly one top-level nav item shows active at a time. Dropdowns share
+     destinations (e.g. "Ways to Help" is both Get Involved's destination
+     and one of its sub-links), so per-item matching highlighted several items on most pages.
+     Score every item and let the single best match win: an exact route match
+     beats a prefix match, a longer href beats a shorter one, and ties go to
+     the earliest item in nav order. Everything else stays neutral. Dropdown
+     membership and routes are unchanged. */
+  // Computed inline each render: navLinks is a per-render literal anyway,
+  // so memoizing would add hook-deps noise without saving work.
+  const activeNavLabel = (() => {
+    const score = (href: string): number => {
+      if (!href) return 0;
+      if (href.startsWith("#")) return activeHash === href ? 1 : 0;
+      if (href === "/") return pathname === "/" ? 1 : 0;
+      if (pathname === href) return 1000 + href.length;
+      if (pathname.startsWith(`${href}/`)) return href.length;
+      return 0;
+    };
+    let winner: string | null = null;
+    let best = 0;
+    for (const link of navLinks) {
+      let s = score(link.href);
+      for (const sub of link.subs ?? []) s = Math.max(s, score(sub.href));
+      if (s > best) {
+        best = s;
+        winner = link.label;
+      }
+    }
+    return winner;
+  })();
 
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
@@ -245,12 +259,16 @@ const Header = () => {
     { label: "Newly Diagnosed", icon: Sparkles, desc: "Your essential first steps guide", href: "/guides/newly-diagnosed", action: () => navigate("/guides/newly-diagnosed") },
     { label: "Self Help Tool", icon: Activity, desc: "Interactive joint exercise diagram", href: "/self-help", action: () => navigate("/self-help") },
     { label: "Exercises & Diet", icon: Dumbbell, desc: "Physio exercises & nutrition plans", href: "/exercises", action: () => navigate("/exercises") },
+    { label: "Conditions", icon: HeartPulse, desc: "Types of arthritis and where to start", href: "/conditions/arthritis" },
+    { label: "Symptoms", icon: Activity, desc: "Signs and when to seek help", href: "/symptoms" },
+    { label: "Treatments", icon: Stethoscope, desc: "Pain relief and treatment options", href: "/guides/arthritis-pain-relief" },
+    { label: "Living Well", icon: Heart, desc: "Practical support for daily life", href: "/living-with-arthritis" },
+    { label: "Blog & Stories", icon: Newspaper, desc: "Practical guides and personal stories", href: "/blog", action: () => navigate("/blog") },
     { label: "Pets & Arthritis", icon: HeartPulse, desc: "Dogs, cats, horses & more", href: "/pets", action: () => navigate("/pets") },
-    { label: "Conditions", icon: HeartPulse, desc: "OA, RA, Gout, PsA & more", href: "#conditions" },
-    { label: "Blog & Stories", icon: Newspaper, desc: "40+ evidence-based articles", href: "/blog", action: () => navigate("/blog") },
     { label: "Glossary", icon: BookOpen, desc: "Plain-English arthritis A–Z", href: "/glossary", action: () => navigate("/glossary") },
     { label: "Trust & Credibility", icon: ShieldCheck, desc: "Evidence, authors & governance", href: "/trust", action: () => navigate("/trust") },
-    { label: "Support Us", icon: HandHeart, desc: "Donate, volunteer & fundraise", href: "#involved" },
+    { label: "Donate", icon: HandHeart, desc: "Support the charity", href: "/donate" },
+    { label: "About Us", icon: ShieldCheck, desc: "Meet the charity", href: "/about" },
     { label: "Shop", icon: ShoppingBag, desc: "Living With Arthritis merchandise", href: SHOP_URL },
     { label: "Corporate Partnerships", icon: Globe, desc: "Formal partnership programme", href: "/corporate-partnerships", action: () => navigate("/corporate-partnerships") },
     { label: "Resource Centre", icon: BookOpen, desc: "Guides, tools, PIP, exercise & chat", href: "/resource-centre", action: () => navigate("/resource-centre") },
@@ -276,6 +294,8 @@ const Header = () => {
     const onKeyDown = (e: globalThis.KeyboardEvent) => {
       if (e.key === "Escape") {
         setMobileMenuOpen(false);
+        // Return focus to the control that opened the menu.
+        window.setTimeout(() => menuButtonRef.current?.focus(), 0);
         return;
       }
       if (e.key !== "Tab" || !panel) return;
@@ -301,76 +321,50 @@ const Header = () => {
     };
   }, [mobileMenuOpen]);
 
-  const isHidden = !visible && !mobileMenuOpen;
-
   return (
     <>
+      {/* Scrolls away with the page so the sticky bar stays short on phones. */}
+      <aside aria-label="Clinical review information" className="w-full border-b border-primary/20 bg-accent text-foreground">
+        <p className="container mx-auto max-w-7xl px-3 py-1.5 text-center text-[11px] leading-snug sm:px-6 sm:py-2 sm:text-sm sm:leading-relaxed">Clinical review status and review dates are shown on each guide. We update content when relevant evidence or guidance changes.</p>
+      </aside>
+      {pathname === "/" && <HomeSupportStrip />}
       {/* â”€â”€ STICKY WRAPPER — entire header block sticks together â”€â”€ */}
-      <div
-        className={`sticky top-0 z-50 transition-transform duration-300 ${isHidden ? "-translate-y-full" : "translate-y-0"}`}
+      <header
+        role="banner"
+        className="sticky top-0 z-50 [@media(max-height:480px)]:static no-print print:hidden"
       >
 
-
-        <SiteDonateBanner />
-
-        <aside aria-label="Clinical review information" className="w-full border-b border-primary/20 bg-accent text-foreground">
-          <p className="container mx-auto max-w-7xl px-4 py-2 text-center text-xs leading-relaxed sm:px-6 sm:text-sm">Clinical review status and review dates are shown on each guide. We update content when relevant evidence or guidance changes.</p>
-        </aside>
-
-        {/* Donation Quick Bar — top of sticky header */}
-        {/* Placeholder reserves the bar's real (flex-wrapped) height per
-            viewport width so the lazy bar mounting doesn't shift the page
-            (was a fixed 52px → CLS ~0.12 on phones). See
-            .donation-quickbar-placeholder in index.css. */}
-        <aside aria-label="Support the charity">
-          <ErrorBoundary fallback={null} resetKey={pathname}>
-            <Suspense fallback={<div className="bg-primary donation-quickbar-placeholder" aria-hidden="true" />}>
-              <DonationQuickBar />
-            </Suspense>
-          </ErrorBoundary>
-        </aside>
 
         {/* Logo Bar */}
         <div
           className={`transition-all duration-300 ${
             scrolled
-              ? "bg-background/95 backdrop-blur-xl border-b border-border/30"
+              ? "bg-background/95 backdrop-blur-xl border-b border-border/30 shadow-sm"
               : "bg-background border-b border-border/15"
           }`}
         >
-          <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
-            {/* Logo — stick figure mark + wordmark */}
-            <button
-              onClick={() => navigate("/")}
-              className="group cursor-pointer select-none shrink-0 transition-opacity hover:opacity-80"
-            >
-              <span className="sr-only">Go to homepage: </span>
-              <span className="flex flex-col items-start leading-none">
-                <SiteLogo
-                  variant="full"
-                  markClassName="h-7 sm:h-8 md:h-10"
-                  textClassName="text-[15px] sm:text-xl md:text-2xl"
-                />
-                <span className="mt-1 ms-9 sm:ms-11 md:ms-[3.25rem] text-[8px] sm:text-[9px] md:text-[10px] font-bold tracking-[0.18em] uppercase text-primary">
-                  Motion is Lotion
-                </span>
-              </span>
-            </button>
-
+          <div className="container mx-auto px-4 sm:px-6 md:px-10 py-2.5 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 sm:gap-4">
+            <div data-wg-notranslate="true" className="col-start-2 row-start-1 inline-flex items-center justify-self-center leading-none select-none">
+              <Link
+                to="/"
+                className="group inline-flex min-h-8 items-center select-none transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+              >
+                <span className="sr-only">Go to homepage: </span>
+                <SiteLogo context="header" />
+              </Link>
+            </div>
 
             {/* Desktop: search + theme on right of logo */}
-            <div className="hidden lg:flex items-center gap-2 flex-1 justify-end">
+            <div className="hidden xl:flex col-start-3 row-start-1 min-w-0 items-center gap-2 justify-end">
               <Suspense fallback={null}><SiteSearch /></Suspense>
-              <LanguageSwitcher />
               <ThemeToggle />
             </div>
 
             {/* Mobile: search icon + hamburger */}
-            <div className="flex items-center gap-1.5 lg:hidden min-w-0">
-              {/* Language + theme move into the drawer on narrow phones so the
+            <div className="col-start-3 row-start-1 flex min-w-0 items-center justify-self-end gap-1.5 xl:hidden">
+              {/* Theme moves into the drawer on narrow phones so the
                   header row never overflows the viewport. */}
               <span className="hidden sm:flex items-center gap-1.5">
-                <LanguageSwitcher />
                 <ThemeToggle />
               </span>
               <Button
@@ -387,6 +381,7 @@ const Header = () => {
                 variant="ghost"
                 size="icon"
                 className="rounded-lg h-11 w-11 min-h-11 min-w-11 shrink-0 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                ref={menuButtonRef}
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
                 aria-expanded={mobileMenuOpen}
@@ -399,7 +394,7 @@ const Header = () => {
 
           {/* Mobile search bar — slides in below logo */}
           {mobileSearchOpen && (
-            <div className="lg:hidden px-4 pb-3 border-t border-border/20 pt-3 bg-background/95 backdrop-blur-xl">
+            <div className="xl:hidden px-4 pb-3 border-t border-border/20 pt-3 bg-background/95 backdrop-blur-xl">
               <Suspense fallback={null}><SiteSearch /></Suspense>
             </div>
           )}
@@ -408,8 +403,7 @@ const Header = () => {
 
 
         {/* Nav Bar */}
-        <header
-          role="banner"
+        <div
           className={`transition-all duration-300 ${
             scrolled
               ? "bg-background/95 backdrop-blur-xl shadow-md border-b border-border/30"
@@ -419,12 +413,12 @@ const Header = () => {
           <div className="mx-auto px-6 md:px-10 max-w-[1400px]">
             {/* Desktop-only row: on phones it held nothing but a spacer and
                 left a 46px blank band above every page's first section. */}
-            <div className="hidden lg:flex justify-between items-center h-[46px]">
+            <div className="hidden xl:flex justify-between items-center h-[46px]">
 
               {/* Desktop nav */}
-              <nav className="hidden lg:flex items-center gap-0.5 mx-auto" aria-label="Main navigation">
+              <nav className="hidden xl:flex items-center gap-0.5 mx-auto tracking-normal" aria-label="Main navigation">
                 {navLinks.map((link) => {
-                  const active = isLinkActive(link);
+                  const active = link.label === activeNavLabel;
                   const open = activeDropdown === link.label;
                   const isHash = link.href.startsWith("#");
                   const isExternal = /^https?:\/\//.test(link.href);
@@ -451,7 +445,7 @@ const Header = () => {
                     "aria-expanded": link.subs ? open : undefined,
                     "aria-haspopup": link.subs ? ("true" as const) : undefined,
                     "aria-current": active ? ("page" as const) : undefined,
-                    className: `relative px-2 xl:px-3.5 py-1.5 text-[13px] font-semibold rounded-lg transition-all duration-200 cursor-pointer flex items-center gap-1 ${
+                    className: `relative shrink-0 whitespace-nowrap px-1.5 2xl:px-3 py-1.5 text-[12px] 2xl:text-[13px] font-semibold rounded-lg transition-all duration-200 cursor-pointer flex items-center gap-1 ${
                       open
                         ? "text-primary bg-primary/5"
                         : active
@@ -513,7 +507,7 @@ const Header = () => {
                             const itemBody = (
                               <>
                                 <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-200 group-hover/item:scale-110 ${sub.color || "text-primary bg-primary/10"}`}>
-                                  <Icon className="w-4 h-4" />
+                                  <Icon aria-hidden="true" className="w-4 h-4" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <span className="block text-[13px] font-semibold text-foreground group-hover/item:text-primary transition-colors">{sub.label}</span>
@@ -559,7 +553,7 @@ const Header = () => {
                                 role="menuitem"
                               >
                                 <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-200 group-hover/item:scale-110 ${sub.color || "text-primary bg-primary/10"}`}>
-                                  <Icon className="w-4 h-4" />
+                                  <Icon aria-hidden="true" className="w-4 h-4" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <span className="block text-[13px] font-semibold text-foreground group-hover/item:text-primary transition-colors">{sub.label}</span>
@@ -576,10 +570,20 @@ const Header = () => {
                   );
                 })}
 
+                <a
+                  href={GOFUNDME_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[12px] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                >
+                  <Heart className="h-3.5 w-3.5" aria-hidden="true" />
+                  Donate Now
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
                 {/* Ways to Help */}
                 <Link
                   to="/ways-to-help"
-                  className="ms-3 inline-flex items-center gap-1 text-[12px] font-semibold text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
+                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap text-[12px] font-semibold text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
                 >
                   Ways to Help
                 </Link>
@@ -587,28 +591,29 @@ const Header = () => {
 
             </div>
           </div>
-        </header>
-      </div>
+        </div>
+      </header>
 
       {/* Mobile menu — id ties to menu button aria-controls */}
-      {mobileMenuOpen && (
+      {/* Portalled to <body>: a transformed ancestor would otherwise make this
+          "fixed" drawer page-tall, and it must sit above the bottom nav (z-80). */}
+      {mobileMenuOpen && typeof document !== "undefined" && createPortal(
         <>
           <div
-            className="fixed inset-0 bg-foreground/20 backdrop-blur-sm z-[60] lg:hidden animate-in fade-in duration-200"
+            className="fixed inset-0 bg-foreground/20 backdrop-blur-sm z-[85] xl:hidden animate-in fade-in duration-200"
             onClick={() => setMobileMenuOpen(false)}
             aria-hidden="true"
           />
-          <div className="fixed inset-y-0 end-0 w-[min(80%,24rem)] max-w-sm bg-background z-[70] lg:hidden shadow-2xl flex flex-col border-s border-border/30 animate-in slide-in-from-right rtl:slide-in-from-left duration-300 pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]" id="mobile-primary-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" data-mobile-nav-panel>
-            <div className="flex items-center justify-between p-6 border-b border-border/20">
-              <div className="flex items-center gap-2.5">
-                <SiteLogo variant="mark" markClassName="h-8 w-auto" />
-                <span className="text-lg font-extrabold text-primary">Menu</span>
+          <div className="fixed inset-y-0 end-0 w-[min(88%,24rem)] max-w-sm bg-background z-[90] xl:hidden shadow-2xl flex flex-col border-s border-border/30 animate-in slide-in-from-right rtl:slide-in-from-left duration-300 pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]" id="mobile-primary-nav" role="dialog" aria-modal="true" aria-label="Navigation menu" data-mobile-nav-panel>
+            <div className="flex items-center justify-between gap-2 px-4 py-4 sm:p-6 border-b border-border/20">
+              <div className="flex min-w-0 items-center gap-2.5">
+                <SiteLogo context="drawer" />
+                <span className="text-lg font-extrabold text-primary max-[359px]:sr-only">Menu</span>
               </div>
               <div className="flex items-center gap-1.5">
                 {/* On narrow phones these controls live here instead of the
                     header row, which would otherwise overflow the viewport. */}
                 <span className="flex sm:hidden items-center gap-1.5">
-                  <LanguageSwitcher />
                   <ThemeToggle />
                   <Button
                     variant="ghost"
@@ -624,7 +629,7 @@ const Header = () => {
                   </Button>
                 </span>
                 <Button variant="ghost" size="icon" className="rounded-lg h-11 w-11 min-h-11 min-w-11" onClick={() => setMobileMenuOpen(false)} aria-label="Close menu">
-                  <X size={18} />
+                  <X aria-hidden="true" size={18} />
                 </Button>
               </div>
 
@@ -659,7 +664,7 @@ const Header = () => {
                   className: `relative flex items-center gap-3 w-full text-left px-4 py-4 text-[15px] font-semibold rounded-xl transition-all cursor-pointer group min-h-[56px] ${
                     active
                       ? "text-primary bg-primary/5 ring-1 ring-primary/15"
-                      : "text-muted-foreground hover:text-foreground hover:bg-accent active:bg-accent/80"
+                      : "text-foreground hover:bg-accent active:bg-accent/80"
                   }`,
                   style: { animationDelay: `${index * 50}ms` },
                 };
@@ -669,11 +674,11 @@ const Header = () => {
                       <span aria-hidden="true" className="absolute left-0 top-3 bottom-3 w-[3px] rounded-r bg-primary" />
                     )}
                     <div className={`w-10 h-10 rounded-lg flex items-center justify-center shrink-0 transition-colors ${active ? "bg-primary/15" : "bg-primary/8 group-hover:bg-primary/15"}`}>
-                      <Icon className="w-[18px] h-[18px] text-primary" />
+                      <Icon aria-hidden="true" className="w-[18px] h-[18px] text-primary" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <span className="block truncate">{item.label}{isExternalItem && <span className="sr-only"> (opens in a new tab)</span>}</span>
-                      <span className="text-[11px] font-normal text-muted-foreground truncate block">{item.desc}</span>
+                      <span className="text-sm font-normal text-foreground leading-relaxed block">{item.desc}</span>
                     </div>
                   </>
                 );
@@ -695,23 +700,13 @@ const Header = () => {
                   navigate("/chat");
                 }}
               >
-                <MessageCircle className="w-4 h-4 mr-2" />
+                <MessageCircle aria-hidden="true" className="w-4 h-4 mr-2" />
                 Start a chat
-              </Button>
-              <Button
-                variant="outline"
-                className="w-full h-12 rounded-full text-xs font-semibold"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  navigate("/zakat-appeal");
-                }}
-              >
-                <Globe className="w-3.5 h-3.5 mr-2" />
-                Zakat Appeal
               </Button>
             </div>
           </div>
-        </>
+        </>,
+        document.body,
       )}
 
       {resourceDrawerMounted && <Suspense fallback={null}><ResourceLibraryDrawer open={resourceDrawerOpen} onOpenChange={setResourceDrawerOpen} /></Suspense>}
@@ -719,4 +714,9 @@ const Header = () => {
   );
 };
 
-export default Header;
+/** Older page templates can still render in isolation without duplicating the app header. */
+export default function Header() {
+  const insideSiteLayout = useContext(SiteHeaderContext);
+  return insideSiteLayout ? null : <HeaderContent />;
+}
+

@@ -1,24 +1,24 @@
-﻿import { Helmet } from "react-helmet-async";
+import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
+import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
+import { Helmet } from "react-helmet-async";
+import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Users, TrendingUp, Timer, Scale, Moon } from "lucide-react";
+import { ArrowLeft, Activity, Heart, Apple, Dumbbell, Pill, ThermometerSun, Moon } from "lucide-react";
 import { motion } from "framer-motion";
-import { StatCounter, HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
+import { HorizontalBar, WaveDivider, HighlightCard } from "@/components/graphics/InfographicElements";
 import InternalLinks from "@/components/InternalLinks";
 import ContextualLinks from "@/components/ContextualLinks";
 import ConditionBlogStrip from "@/components/ConditionBlogStrip";
 import CrossLinkBanner from "@/components/CrossLinkBanner";
 import ConditionSubpageLinks from "@/components/ConditionSubpageLinks";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
-import AnswerBox from "@/components/seo/AnswerBox";
-import MedicalReviewBadge from "@/components/MedicalReviewBadge";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_HIP } from "@/data/clinical/ukCitations";
-import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -27,8 +27,8 @@ const URL = `${BASE}/conditions/hip-arthritis`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Hip Arthritis – Symptoms, Exercises & Pain Relief | Living With Arthritis",
-  "description": "UK guide to hip arthritis (osteoarthritis of the hip): symptoms, causes, best exercises, how to relieve hip pain while sleeping, treatment options and when to consider hip replacement.",
+  "name": "Hip Pain Treatment: Exercises, Relief and GP Advice",
+  "description": "Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks.",
   "url": URL,
   "inLanguage": "en-GB",
   "datePublished": "2026-06-01",
@@ -60,8 +60,8 @@ const faqLd = {
     { "@type": "Question", "name": "What does hip arthritis feel like?", "acceptedAnswer": { "@type": "Answer", "text": "Most people feel a deep ache in the groin or front of the hip that worsens with walking, standing up from a chair, or putting on socks. Stiffness is common after sitting and first thing in the morning, usually easing within 30 minutes of moving." } },
     { "@type": "Question", "name": "How do I relieve hip pain while sleeping?", "acceptedAnswer": { "@type": "Answer", "text": "Sleep on your back or on the unaffected side with a firm pillow between your knees to keep the hips aligned. A medium-firm mattress, a warm bath before bed, and a topical NSAID gel applied to the hip help reduce night pain. Avoid sleeping on the painful side and don't tuck your top knee in front of the bottom one — it twists the joint." } },
     { "@type": "Question", "name": "What is the best exercise for hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Glute and hip-abductor strengthening (bridges, clams, side-lying leg raises) combined with low-impact cardio such as cycling, swimming or pool walking is the most evidence-based approach. NICE recommends exercise as a core treatment for everyone with hip OA." } },
-    { "@type": "Question", "name": "Should I keep walking with hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that support the hip and reduces pain over time. Build up gradually, wear cushioned shoes, and use a walking pole in the hand opposite to the painful hip to offload the joint by up to 25%." } },
-    { "@type": "Question", "name": "When is a hip replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Hip replacement is usually considered when pain disturbs sleep, severely limits walking or daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months. UK outcomes are excellent — over 95% of hip replacements still function well at 10 years." } },
+    { "@type": "Question", "name": "Should I keep walking with hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular walking strengthens the muscles that support the hip and reduces pain over time. Build up gradually, wear cushioned shoes, and use a walking pole in the hand opposite to the painful hip if it feels more comfortable." } },
+    { "@type": "Question", "name": "When is a hip replacement needed?", "acceptedAnswer": { "@type": "Answer", "text": "Hip replacement is usually considered when pain disturbs sleep, severely limits walking or daily activity, and conservative measures (exercise, weight management, painkillers, injections) have not worked over several months. A hip replacement is a major operation, and your orthopaedic team can explain likely benefits, risks and recovery for your situation." } },
     { "@type": "Question", "name": "Does losing weight help hip arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The hip carries roughly three times body weight when walking and up to five times when climbing stairs, so even small weight loss meaningfully reduces joint load and pain." } },
     /* Added 2026-07-28; covered by Louis Maxwell's clinical review of all site content (recorded 23 and 26 Oct 2026, HCPC PH128483). */
     { "@type": "Question", "name": "Can hip arthritis cause pain down the leg?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — this is a well-recognised pattern called referred pain. Hip arthritis pain often radiates to the groin, the front or side of the thigh, and sometimes as far as the knee, because the hip joint shares nerve pathways with these areas. This can make it feel like the problem is in your leg or knee rather than your hip, which is one reason hip arthritis is sometimes initially misdiagnosed. Pain that's worse with weight-bearing or walking, combined with stiffness after rest, points more toward the hip as the true source." } }
@@ -78,7 +78,7 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
   >
     <div className="flex items-center gap-3 mb-5">
       <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-        <Icon className="w-5 h-5 text-primary" />
+        <Icon aria-hidden="true" className="w-5 h-5 text-primary" />
       </div>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">{title}</h2>
     </div>
@@ -91,29 +91,28 @@ const Section = ({ icon: Icon, title, children }: { icon: React.ElementType; tit
 const HipArthritis = () => (
   <>
     <Helmet>
-      <title>Hip Arthritis: Symptoms, Exercises & Relief | UK</title>
-      <meta name="description" content="Hip arthritis treatment: Exercise, mobility aids, injections & surgery options. Manage pain & maintain independence with evidence-based strategies." />
+      <title>Hip Pain Treatment: Exercises, Relief and GP Advice</title>
+      <meta name="description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
       <meta name="keywords" content="hip arthritis, hip osteoarthritis, hip OA, hip pain, how to relieve hip pain while sleeping, hip arthritis exercises, hip arthritis treatment, hip replacement, glute exercises hip" />
-      <meta property="og:title" content="Hip Arthritis – Symptoms, Exercises & Pain Relief" />
-      <meta property="og:description" content="Hip arthritis treatment: Exercise, mobility aids, injections & surgery options. Manage pain & maintain independence with evidence-based strategies." />
+      <meta property="og:title" content="Hip Pain Treatment: Exercises, Relief and GP Advice" />
+      <meta property="og:description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
       <meta property="og:url" content={URL} />
       <meta property="og:type" content="article" />
       <meta property="og:locale" content="en_GB" />
       <meta property="og:site_name" content="Living With Arthritis" />
-      <meta property="og:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta property="og:image" content={`${BASE}/og/conditions-hip-arthritis.png`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Hip arthritis – symptoms, exercises and treatment guide" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Hip Arthritis – Symptoms, Exercises & Pain Relief" />
-      <meta name="twitter:description" content="Hip arthritis treatment: Exercise, mobility aids, injections & surgery options. Manage pain & maintain independence with evidence-based strategies." />
-      <meta name="twitter:image" content={`${BASE}/images/og-osteoarthritis.webp`} />
+      <meta name="twitter:title" content="Hip Pain Treatment: Exercises, Relief and GP Advice" />
+      <meta name="twitter:description" content="Hip arthritis treatment starts with exercise, pacing and pain relief, with GP review if groin pain or stiffness limits walking, sleep or daily tasks." />
+      <meta name="twitter:image" content={`${BASE}/og/conditions-hip-arthritis.png`} />
       <meta name="geo.region" content="GB" />
-      <link rel="alternate" hrefLang="en-GB" href={URL} />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
     </Helmet>
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <Header />
       <PageBreadcrumb segments={[{ label: "Conditions", href: "/#conditions" }, { label: "Hip Arthritis" }]} />
 
@@ -122,16 +121,16 @@ const HipArthritis = () => (
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/4 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl relative z-10">
           <Link to="/#conditions" className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all">
-            <ArrowLeft className="w-3.5 h-3.5" /> Back to conditions
+            <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to conditions
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Activity className="w-3 h-3" /> Joint-specific guide
+              <Activity aria-hidden="true" className="w-3 h-3" /> Joint-specific guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Hip Arthritis
             </h1>
-            <LastReviewed date={LAST_REVIEWED_ISO} className="mb-5" />
+            <DirectAnswerCapsule route="/conditions/hip-arthritis" />
             <AeoEnhancement route="/conditions/hip-arthritis" />
             <p className="speakable-intro text-lg text-muted-foreground leading-relaxed">
               Hip osteoarthritis is one of the most common causes of groin and outer-hip pain in adults over 45. This educational guide covers what hip arthritis feels like, the exercises that help most, how to sleep without flaring it up, and the UK treatment ladder — from self-management through to hip replacement. It is not a diagnosis; speak to your GP or physiotherapist for personalised advice.
@@ -140,32 +139,14 @@ const HipArthritis = () => (
         </div>
       </div>
 
-      <section className="container mx-auto px-6 md:px-10 max-w-3xl pt-10">
-        <AnswerBox
-          question="What is the best treatment for hip arthritis?"
-          reviewed="2026-06-23"
-        >
-          <p>
-            UK NICE guidance ranks <strong>hip strengthening exercise</strong> and
-            <strong> weight loss</strong> as the most effective treatments for hip osteoarthritis,
-            cutting pain by around 40–50%. Add topical NSAID gel or oral NSAIDs for flares,
-            a steroid injection if needed, and a walking pole in the opposite hand to offload
-            the joint. Total hip replacement is one of the most successful operations in
-            medicine — reserved for severe pain that limits daily life after non-surgical
-            options have been tried.
-          </p>
-        </AnswerBox>
-        <MedicalReviewBadge compact reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
-      </section>
-
       <section className="py-12 lg:py-16 bg-tint-green">
         <div className="container mx-auto px-6 md:px-10 max-w-4xl">
           <p className="section-label text-primary mb-6">Hip arthritis at a glance</p>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCounter value="3.2" suffix="M" label="UK adults with hip OA" icon={<Users className="w-6 h-6" />} color="emerald" />
-            <StatCounter value="45" suffix="+" label="Typical age of onset" icon={<Timer className="w-6 h-6" />} color="sky" />
-            <StatCounter value="3" suffix="Ã—" label="Body weight through hip when walking" icon={<Scale className="w-6 h-6" />} color="amber" />
-            <StatCounter value="95" suffix="%" label="Hip replacements lasting 10+ yrs" icon={<TrendingUp className="w-6 h-6" />} color="violet" />
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <HighlightCard title="Common site" description="Osteoarthritis often affects the hips, knees and small joints of the hands." />
+            <HighlightCard title="Age" description="It becomes more common as people get older." />
+            <HighlightCard title="Core care" description="NICE recommends exercise, and weight management if you are overweight." />
+            <HighlightCard title="Surgery" description="Hip replacement may be considered when other treatments have not helped enough." />
           </div>
         </div>
       </section>
@@ -176,7 +157,7 @@ const HipArthritis = () => (
         <Section icon={Activity} title="What is hip arthritis?">
           <p>Hip arthritis is the gradual wearing down of the cartilage lining the ball-and-socket hip joint (the femoral head and acetabulum). As cartilage thins, the bones underneath thicken, small bony spurs (osteophytes) form, and the joint capsule can become inflamed — producing the familiar mix of groin pain, stiffness and reduced range of motion.</p>
           <h3>How common is it in the UK?</h3>
-          <p>Around <strong>3.2 million</strong> people in the UK live with hip osteoarthritis. Roughly 100,000 hip replacements are performed each year through the UK healthcare system and private sector combined.</p>
+          <p>The NHS notes that osteoarthritis most often causes problems in the knees, hips and small joints of the hands. Hip replacement may be considered when other treatments have not helped enough; discuss options with your clinician.</p>
         </Section>
 
         <Section icon={ThermometerSun} title="What are the symptoms of hip arthritis?">
@@ -224,7 +205,7 @@ const HipArthritis = () => (
           <h3>Low-impact cardio</h3>
           <ul>
             <li><strong>Stationary cycling</strong> — raise the saddle so the hip never bends past 90°</li>
-            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy removes 70–90% of body weight from the joint; avoid breaststroke kick if it provokes groin pain</li>
+            <li><strong>Swimming or aqua-aerobics</strong> — buoyancy reduces the load on the joint; avoid a breaststroke kick if it provokes groin pain</li>
             <li><strong>Walking</strong> — start with 10-minute blocks, build to 30; cushioned shoes and a pole in the opposite hand</li>
           </ul>
           <p>For a step-by-step home routine, follow our <Link to="/guides/hip-exercises-for-osteoarthritis" className="text-primary underline">8-move hip osteoarthritis exercise guide</Link>, or pair this page with our <Link to="/exercises" className="text-primary underline">exercise library</Link> for video-guided sessions.</p>
@@ -244,7 +225,7 @@ const HipArthritis = () => (
         </Section>
 
         <Section icon={Apple} title="What diet helps hip arthritis?">
-          <p>Weight loss is the single most powerful non-surgical treatment for hip arthritis. A 5% reduction in body weight typically delivers a 20–30% drop in hip pain. Pair calorie control with the Mediterranean pattern covered in our <Link to="/diet" className="text-primary underline">Diet Hub</Link>:</p>
+          <p>If you are overweight, NICE recommends weight management as a core treatment for osteoarthritis, alongside exercise. It advises that any amount of weight loss is likely to be beneficial, and that losing 10% of body weight is likely to be better than 5%. The NHS also notes that being overweight or obese often makes osteoarthritis worse because it places extra strain on the joints. Pair any plan with advice from your GP or a clinician, and with the Mediterranean pattern covered in our <Link to="/guides/diet" className="text-primary underline">Diet Hub</Link>:</p>
           <ul>
             <li>Oily fish twice a week (salmon, mackerel, sardines)</li>
             <li>Plenty of vegetables, berries, nuts, olive oil and whole grains</li>
@@ -268,7 +249,7 @@ const HipArthritis = () => (
             <li>Daily glute and hip-abductor programme</li>
             <li>Weight management</li>
             <li>Heat before activity, ice after</li>
-            <li>Walking pole in the hand opposite the painful hip — offloads the joint by ~25%</li>
+            <li>A walking pole in the hand opposite the painful hip may feel more comfortable when walking</li>
           </ul>
           <h3>Medical treatments</h3>
           <ul>
@@ -278,7 +259,7 @@ const HipArthritis = () => (
             <li><strong>Physiotherapy</strong> — supervised exercise plus manual therapy</li>
           </ul>
           <h3>Surgery</h3>
-          <p><strong>Total hip replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. UK outcomes are excellent — over 95% of hip replacements are still functioning well at 10 years and around 85% at 20 years.</p>
+          <p><strong>Total hip replacement</strong> is considered when pain disturbs sleep, severely limits daily activity, and at least 3–6 months of conservative treatment has not worked. A hip replacement is a major operation. The NHS explains what to expect from the procedure and recovery; your orthopaedic team can discuss likely benefits, risks and timescales for you.</p>
         </Section>
 
         <ArticleFaqSection
@@ -303,6 +284,7 @@ const HipArthritis = () => (
               title: "Exercises & movement",
               links: [
                 { label: "Hip exercises for osteoarthritis (8-move routine)", to: "/guides/hip-exercises-for-osteoarthritis" },
+                { label: "Hip exercises for arthritis at home", to: "/guides/hip-exercises-arthritis" },
                 { label: "Hip-specific exercise library", to: "/exercises" },
                 { label: "Tai Chi for balance", to: "/exercises/tai-chi-for-balance" },
                 { label: "Exercises to avoid", to: "/guides/exercise" },
@@ -311,7 +293,7 @@ const HipArthritis = () => (
             {
               title: "Diet & supplements",
               links: [
-                { label: "Best diet for arthritis", to: "/diet" },
+                { label: "Best diet for arthritis", to: "/guides/diet" },
                 { label: "Mediterranean diet pillar", to: "/guides/diet" },
                 { label: "Glucosamine, collagen, turmeric", to: "/blog/category/diet-lifestyle" },
               ],
@@ -343,12 +325,14 @@ const HipArthritis = () => (
             <Link to="/chat" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
               Start a chat
             </Link>
-            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors">
+            <Link to="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors">
               Read our articles
             </Link>
           </div>
           <ArticleCitations citations={CITATIONS_HIP} />
-          <EducationalDisclaimerBox lastReviewed="2026-09-15" />
+          <ClusterGpAndLinks path="/conditions/hip-arthritis" />
+      <UrgentHelpAndSources path="/conditions/hip-arthritis" />
+          <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
           <TopicClusterNav path="/conditions/hip-arthritis" />
           <CrossLinkBanner preset="condition" exclude="/conditions/hip-arthritis" title="Explore related resources" />
         </div>

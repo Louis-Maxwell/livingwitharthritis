@@ -7,10 +7,20 @@
  * Sources: NICE clinical guidelines clinical topics, project medical reviewer.
  */
 
+import { ORGANIZATION_DESCRIPTION, HOMEPAGE_FAQS } from "./reviewedPublicCopy.ts";
+import { OSTEOARTHRITIS_FAQS } from "./osteoarthritisFaqs.ts";
+
+
 export interface AeoPage {
   question: string;
   answer: string;
   faqs?: { q: string; a: string }[];
+  /** Optional 3-4 "Key clinical takeaways" shown under the answer. */
+  takeaways?: string[];
+  /** Cross-market terminology equivalents (no new clinical claims). */
+  synonyms?: { term: string; variants: string }[];
+  /** Heading for the takeaways box (default "Key clinical takeaways"). */
+  takeawaysHeading?: string;
   reviewer?: string;
   updatedAt?: string; // ISO YYYY-MM-DD
 }
@@ -26,25 +36,52 @@ const withDefaults = (p: Omit<AeoPage, "reviewer" | "updatedAt"> & Partial<Pick<
 
 export const PAGE_AEO: Record<string, AeoPage> = {
   // â”€â”€ Conditions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-  "/conditions/osteoarthritis": withDefaults({
-    question: "What is osteoarthritis?",
-    answer:
-      "Osteoarthritis (OA) is the most common form of arthritis in the UK. It happens when protective cartilage on the ends of your bones wears down over time, most often in knees, hips, hands and spine. Symptoms include joint pain that worsens with activity, morning stiffness under 30 minutes, swelling and reduced movement. It's manageable with exercise, weight control, and, when needed, medication or joint replacement.",
+  // Flagship: copy is verbatim from arthritisFlagshipApproved.json. No
+  // reviewer is claimed — the page states it awaits Louis Maxwell's final
+  // clinical review, so withDefaults' reviewer is explicitly cleared.
+  "/conditions/arthritis": withDefaults({
+    question: "What is arthritis? Types, symptoms and next steps",
+    answer: "Arthritis causes pain, swelling or stiffness in one or more joints. It is not one diagnosis: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments. See a GP for unexplained joint symptoms that do not go away in a few days. Sudden severe pain or swelling, or a hot joint, needs urgent advice.",
     faqs: [
-      { q: "Can osteoarthritis be reversed?", a: "No, cartilage loss can't currently be reversed, but symptoms and progression can be significantly slowed with exercise, weight management and joint-friendly activity." },
-      { q: "What's the best exercise for osteoarthritis?", a: "Low-impact aerobic exercise (walking, cycling, swimming) plus strength training around the affected joint. NICE recommends 30 minutes most days." },
-      { q: "Does osteoarthritis show on an X-ray?", a: "Yes — X-rays show joint space narrowing and bone spurs, though symptoms don't always match imaging severity." },
-      { q: "When should I see a GP?", a: "If joint pain limits daily activity, wakes you at night, or hasn't improved after 6 weeks of self-management, book a GP appointment." },
+      { q: "Is arthritis just a normal part of getting older?", a: "No. Risk varies by type and arthritis can affect younger adults and children. New or unexplained symptoms deserve assessment rather than being dismissed because of age." },
+      { q: "Can normal blood tests rule out rheumatoid arthritis?", a: "No. NICE says suspected persistent joint-lining inflammation can still require specialist referral despite normal or negative tests. A clinician considers the whole assessment." },
+      { q: "Does everyone need an X-ray?", a: "No. Osteoarthritis can often be diagnosed without imaging. Tests depend on the suspected cause and examination findings." },
+      { q: "Can arthritis symptoms come and go?", a: "Yes. Symptoms and flares vary by condition. Osteoarthritis does not inevitably worsen. A new hot or suddenly very painful joint still needs urgent assessment rather than being assumed to be a familiar flare." },
+      { q: "Can arthritis be cured?", a: "There is currently no cure for arthritis, but treatment can help manage symptoms and function. Some medicines for inflammatory arthritis also aim to reduce joint damage. Your care plan depends on the diagnosis." },
+      { q: "Can exercise replace medicines?", a: "No. Exercise can support symptoms and function, but does not replace disease-controlling treatment when needed. Discuss changes with your own team." },
     ],
+    reviewer: undefined,
+    updatedAt: "2026-11-26",
+  }),
+  "/conditions/osteoarthritis": withDefaults({
+        synonyms: [
+      { term: "Wear-and-tear arthritis", variants: "Common informal name for osteoarthritis." },
+      { term: "Degenerative joint disease", variants: "Older medical term for osteoarthritis." },
+    ],
+question: "What is osteoarthritis?",
+    answer:
+      "Osteoarthritis affects the tissues of a joint and can cause pain, stiffness and difficulty with movement. It commonly affects knees, hips and hands. Treatment is tailored to your needs; exercise and, where relevant, weight management are central parts of care. Medicines, aids or surgery may be considered when appropriate.",
+    updatedAt: "2026-11-11",
+    takeaways: [
+      "There is no cure that reverses osteoarthritis, but exercise, pacing, weight advice where relevant and the right pain relief help many people.",
+      "NICE recommends therapeutic exercise, including muscle strengthening and general fitness, as core care.",
+      "Osteoarthritis can usually be diagnosed without an X-ray if you are 45 or over, have activity-related joint pain and morning stiffness of 30 minutes or less (NICE NG226).",
+      "Get urgent help if you develop sudden severe pain in one joint, especially if it is swollen, hot, has changed colour or is difficult to move. Do not wait for a fever. Ask for an urgent GP appointment or get help from NHS 111."
+    ],
+    faqs: OSTEOARTHRITIS_FAQS,
   }),
   "/conditions/rheumatoid-arthritis": withDefaults({
-    question: "What is rheumatoid arthritis?",
+        synonyms: [
+      { term: "RA", variants: "Common abbreviation for rheumatoid arthritis." },
+    ],
+question: "What is rheumatoid arthritis?",
     answer:
-      "Rheumatoid arthritis (RA) is an autoimmune condition where the immune system attacks the lining of your joints, causing pain, swelling and stiffness — usually symmetrical (both hands, both feet). Early treatment with DMARDs (disease-modifying drugs) within 3 months of symptoms starting can prevent joint damage. It affects about 400,000 adults in the UK.",
-    faqs: [
-      { q: "Is rheumatoid arthritis a disability?", a: "It can qualify as a disability under the Equality Act 2010 if it substantially affects daily activities. Many people with RA are eligible for PIP." },
-      { q: "What's the difference between OA and RA?", a: "OA is wear-and-tear cartilage loss. RA is an autoimmune inflammatory disease. RA usually affects joints symmetrically and causes prolonged morning stiffness (>1 hour)." },
-      { q: "Can diet help RA?", a: "A Mediterranean-style diet rich in oily fish, olive oil and vegetables can reduce inflammatory markers. It doesn't replace DMARDs but supports overall control." },
+      "Rheumatoid arthritis (RA) is an autoimmune condition where the immune system attacks the joint lining, causing pain, swelling and stiffness, usually in the small joints of the hands and feet. If newly diagnosed, NICE NG100 says you should be offered a DMARD such as methotrexate, ideally within 3 months of persistent symptoms.",
+    takeaways: [
+      "Rheumatoid arthritis is an autoimmune condition: the immune system attacks the joint lining, causing pain, swelling and stiffness.",
+      "NICE NG100 recommends starting a DMARD such as methotrexate as soon as possible, ideally within 3 months of persistent symptoms.",
+      "Treatment aims for remission or low disease activity, checked with regular blood tests and disease activity scores.",
+      "Ask for your rheumatology advice line number so you can get rapid help with flares."
     ],
   }),
   "/conditions/psoriatic-arthritis": withDefaults({
@@ -71,7 +108,10 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     ],
   }),
   "/conditions/gout": withDefaults({
-    question: "What is gout?",
+        synonyms: [
+      { term: "Gouty arthritis", variants: "Older term for gout." },
+    ],
+question: "What is gout?",
     answer:
       "Gout is a type of inflammatory arthritis caused by high uric acid crystallising inside joints — usually the big toe — triggering sudden severe pain, redness and swelling. UK guidelines recommend urate-lowering therapy (allopurinol) after a second attack to prevent joint damage. Diet and alcohol adjustments help.",
   
@@ -82,13 +122,13 @@ export const PAGE_AEO: Record<string, AeoPage> = {
       { q: "Is gout curable?", a: "Gout itself is a long-term condition, but with allopurinol or febuxostat plus diet and lifestyle changes, most people stop having attacks completely." },
       { q: "What foods should I avoid with gout?", a: "Limit red meat, organ meats, shellfish, oily fish (anchovies, sardines), beer, spirits and sugary drinks. Cherries, water and low-fat dairy can help reduce attacks." },
       { q: "How long does a gout attack last?", a: "An untreated attack peaks at 24 hours and usually settles within 3 to 10 days. NSAIDs or colchicine started early can shorten and ease attacks." },
-      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis (wear and tear) or rheumatoid arthritis (autoimmune)." },
+      { q: "Is gout the same as arthritis?", a: "Gout is a type of inflammatory arthritis caused by uric-acid crystals, distinct from osteoarthritis, a condition of the whole joint, or rheumatoid arthritis (autoimmune)." },
     ],
   }),
   "/conditions/fibromyalgia": withDefaults({
     question: "What is fibromyalgia?",
     answer:
-      "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. NICE recommends graded exercise, CBT and paced activity as first-line management.",
+      "Fibromyalgia is a long-term condition causing widespread pain, fatigue, sleep problems and 'fibro fog'. It's a disorder of pain processing rather than joint damage. Diagnosis is clinical, based on widespread pain lasting over three months. NICE recommends graded exercise, CBT and paced activity as first-line management.",
   
     faqs: [
       { q: "Is fibromyalgia a form of arthritis?", a: "No. Fibromyalgia doesn't damage joints or cause inflammation. However, it commonly occurs alongside arthritis and is treated by similar rheumatology teams." },
@@ -101,7 +141,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/lupus": withDefaults({
     question: "What is lupus?",
     answer:
-      "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment.",
+      "Lupus (systemic lupus erythematosus, SLE) is an autoimmune disease that can affect skin, joints, kidneys, heart and lungs. Common symptoms include joint pain, a butterfly rash, fatigue and sun sensitivity. Hydroxychloroquine is the mainstay of treatment, and there is no cure, but modern treatments control symptoms and reduce flares.",
   
     faqs: [
       { q: "Is lupus a form of arthritis?", a: "Lupus isn't classed as arthritis but it commonly causes joint pain and stiffness. Many people are managed by the same rheumatology teams that treat rheumatoid arthritis." },
@@ -112,12 +152,23 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     ],
   }),
   "/conditions/knee-arthritis": withDefaults({
-    question: "What is knee arthritis?",
+        synonyms: [
+      { term: "Genu varum", variants: "Clinical term for bow-legs, often linked to inner-knee (medial) osteoarthritis." },
+      { term: "Total knee arthroplasty (TKA)", variants: "Medical name for a total knee replacement." },
+    ],
+question: "What is knee arthritis?",
     answer:
-      "Knee arthritis is joint damage in the knee — most often osteoarthritis — causing pain when standing, walking or climbing stairs, stiffness after rest, and swelling. NICE recommends exercise and weight loss as first-line treatment; every 5 kg lost cuts knee load by roughly 20 kg.",
+      "Knee arthritis is most often osteoarthritis, typically causing knee pain with activity such as walking or stairs, stiffness after rest and sometimes swelling. NICE NG226 recommends therapeutic exercise and, if living with overweight, weight loss as core treatment, with a topical NSAID as the first medicine for knee osteoarthritis.",
+    updatedAt: "2026-11-11",
+    takeaways: [
+      "Osteoarthritis can usually be diagnosed without an X-ray if you are 45 or over, have activity-related joint pain and have no morning stiffness or stiffness lasting 30 minutes or less (NICE NG226).",
+      "If you are living with overweight, any weight loss is likely to help; NICE says losing 10% of body weight is likely to be better than 5%.",
+      "NICE recommends offering a topical NSAID for knee osteoarthritis and does not routinely recommend paracetamol or weak opioids.",
+      "Joint replacement may be considered when symptoms substantially affect your quality of life and non-surgical treatment has not worked or is unsuitable.",
+    ],
     faqs: [
-      { q: "What's the best exercise for knee arthritis?", a: "Quadriceps strengthening (straight-leg raises, wall sits) plus low-impact aerobic (cycling, swimming). 3-5 sessions a week for 8+ weeks shows meaningful pain reduction." },
-      { q: "Should I use a walking stick?", a: "Use it in the opposite hand to the painful knee — this reduces load by up to 25%." },
+      { q: "What's the best exercise for knee arthritis?", a: "Exercise that strengthens the muscles around the knee, such as straight-leg raises, sit-to-stands and mini squats, plus general fitness such as walking, cycling or swimming. NICE recommends therapeutic exercise tailored to your needs for everyone with osteoarthritis. Start gently and build up gradually." },
+      { q: "Should I use a walking stick?", a: "A stick can help some people walk more comfortably and steadily. NICE suggests considering walking aids, such as walking sticks, for knee or hip osteoarthritis. A physiotherapist can check the height and show you which hand to hold it in." },
     ],
   }),
   "/conditions/hip-arthritis": withDefaults({
@@ -137,12 +188,12 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/hand-arthritis": withDefaults({
     question: "What is hand arthritis?",
     answer:
-      "Hand arthritis affects the small joints of the fingers, thumbs and wrists. Osteoarthritis typically causes bony bumps and thumb-base pain; rheumatoid usually causes symmetrical knuckle swelling. Splints, hand exercises and topical NSAID gels help most people.",
+      "Care combines daily finger and thumb exercises and pacing; a topical NSAID gel can be considered. A thumb-base splint is not routine; NICE limits splints to joints that are unstable or abnormally loaded, where exercise is ineffective or unsuitable without one and a splint is likely to improve movement and function. Steroid injections can give short-term relief; surgery is reserved for symptoms that continue to limit daily life despite non-surgical care.",
   
     faqs: [
       { q: "What are the first signs of hand arthritis?", a: "Early signs include stiffness in the fingers in the morning, a dull ache at the base of the thumb when opening jars or turning keys, and small bony lumps on the end finger joints (Heberden's nodes)." },
       { q: "What is the best exercise for arthritic hands?", a: "A daily 5-minute routine of fist-to-fan, finger-to-thumb touches, and gentle putty squeezes maintains range of motion and grip strength without overloading inflamed joints." },
-      { q: "Do hand splints actually help?", a: "Yes — for thumb base (CMC) arthritis, a custom or off-the-shelf neoprene splint reduces pain during pinching tasks and is recommended by NICE as part of first-line care." },
+      { q: "Do hand splints actually help?", a: "A thumb splint can help some people during pinching or gripping tasks. NICE does not recommend splints routinely; they are considered only when the joint is unstable or abnormally loaded, exercise is ineffective or unsuitable without one, and the splint is likely to improve movement and function." },
       { q: "Are the bony lumps on my fingers permanent?", a: "Heberden's and Bouchard's nodes are bone changes and don't shrink, but the pain associated with their formation usually settles within 1–2 years. The remaining stiffness can be managed with exercise." },
       { q: "When is hand surgery needed?", a: "Surgery (most commonly trapeziectomy for thumb base arthritis or joint fusion for severe finger OA) is reserved for persistent pain that hasn't responded to splinting, exercise, injections and topical NSAIDs over 6+ months." },
     ],
@@ -150,7 +201,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/shoulder-arthritis": withDefaults({
     question: "What is shoulder arthritis?",
     answer:
-      "Shoulder arthritis is cartilage loss in the glenohumeral or acromioclavicular joints, causing deep aching pain, reduced reach and night pain when lying on the affected side. Physio, corticosteroid injections and, if severe, shoulder replacement are options.",
+      "Shoulder arthritis is cartilage loss in the glenohumeral or acromioclavicular joints, causing deep aching pain, reduced reach and night pain when lying on the affected side. It is not the same as a frozen shoulder, which usually resolves within 1-3 years. Physio, corticosteroid injections and, if severe, shoulder replacement are options.",
   
     faqs: [
       { q: "What does shoulder arthritis feel like?", a: "Most people describe a deep ache at the back of the shoulder that worsens when reaching overhead, behind the back, or lying on that side at night. Stiffness limits putting on coats and reaching seatbelts." },
@@ -163,7 +214,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/elbow-arthritis": withDefaults({
     question: "What is elbow arthritis?",
     answer:
-      "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
+      "Elbow arthritis is joint damage in the elbow causing pain, stiffness, locking or grating during movement. Osteoarthritis and rheumatoid arthritis are the main causes, though tennis elbow and golfer's elbow are more common causes of elbow pain. Treatment ranges from activity modification and NSAIDs to arthroscopy or elbow replacement.",
   
     faqs: [
       { q: "What does elbow arthritis feel like?", a: "Most people describe a deep ache on the outside or back of the elbow that worsens when straightening the arm fully or carrying a heavy bag. Many lose the last few degrees of extension, so the arm no longer goes completely straight." },
@@ -176,33 +227,28 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/foot-and-ankle-arthritis": withDefaults({
     question: "What is foot and ankle arthritis?",
     answer:
-      "Foot and ankle arthritis is joint damage in the ankle, midfoot or big toe that causes pain with walking, morning stiffness and difficulty finding comfortable shoes. Hallux rigidus, post-traumatic ankle OA and rheumatoid foot involvement are common UK patterns. Supportive footwear, orthotics, gentle exercises and podiatry help most people.",
+      "Foot and ankle arthritis can cause pain, stiffness and difficulty walking or finding comfortable shoes. Osteoarthritis and inflammatory arthritis can affect these joints in different ways. Supportive footwear and suitable exercise may help symptoms; ask your GP, physiotherapist or podiatrist which options fit your condition.",
   
     faqs: [
-      { q: "What are the first signs of foot or ankle arthritis?", a: "Morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling after walking, and shoes that feel tight over a bony bump on the big toe joint." },
-      { q: "What is the best footwear for foot arthritis?", a: "Choose a wide, deep toe box, firm heel counter, cushioned or rocker sole, low heel and adjustable fastenings. Removable insoles leave room for orthotics." },
-      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing, towel scrunches, gentle calf raises and single-leg balance near a counter. Warm the foot first and stop short of sharp pain." },
-      { q: "Can NHS podiatry help?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where available. Podiatrists assess biomechanics and can prescribe custom orthotics." },
-      { q: "When should I see a GP about foot or ankle pain?", a: "If pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red joint with fever." },
+      { q: "What are the first signs of foot or ankle arthritis?", a: "Early signs include morning stiffness in the ankle or big toe, a deep ache with the first steps of the day, swelling around the joint after walking, and shoes that suddenly feel tight over a bony bump on top of the big toe joint." },
+      { q: "What is the best footwear for foot arthritis?", a: "Look for a wide, deep toe box, a firm heel counter, cushioned sole, low heel (under 2.5 cm) and adjustable fastenings. For big toe arthritis, a stiff or rocker sole reduces bending at the painful joint. Removable insoles leave room for orthotics." },
+      { q: "What exercises help ankle arthritis?", a: "Daily ankle circles, alphabet tracing with the big toe, towel scrunches, gentle calf raises and single-leg balance near a counter maintain mobility and stability. Stop short of sharp pain and warm the foot first. See our ankle arthritis exercises guide for a full routine." },
+      { q: "Can NHS podiatry help with foot arthritis?", a: "Yes. Ask your GP for a podiatry referral, or self-refer where your area allows it. Podiatrists assess biomechanics, advise on footwear and can prescribe custom orthotics that redistribute pressure away from painful joints." },
+      { q: "When should I see a GP about foot or ankle pain?", a: "Book an appointment if pain lasts more than a few weeks, limits walking, comes with warm swelling or deformity, or follows an old fracture. Seek urgent care for a hot, red, swollen joint with fever — that can be infection or acute crystal arthritis." },
     ],
   }),
   "/conditions/juvenile-arthritis": withDefaults({
     question: "What is juvenile arthritis?",
-    answer:
-      "Juvenile idiopathic arthritis (JIA) is arthritis starting before age 16, lasting more than 6 weeks. It affects around 1 in 1,000 UK children. Early paediatric rheumatology care and DMARDs help most children live active lives.",
-  
+    answer: "Juvenile idiopathic arthritis (JIA) is a group of conditions causing joint inflammation that starts before age 16. Arrange a GP assessment for a child with joint problems or an unexplained limp. Do not wait for a set number of weeks. Sudden hip, knee or thigh pain, inability to bear weight or an unwell child can need emergency assessment.",
     faqs: [
-      { q: "What are the first signs of arthritis in a child?", a: "Look out for limping (worse in the morning), a swollen joint, a child avoiding a normally favourite activity, or unexplained fevers and rashes. Always see your GP if joint symptoms last more than two weeks." },
-      { q: "Is juvenile arthritis the same as rheumatoid arthritis?", a: "No. JIA is its own group of conditions. Some forms behave similarly to rheumatoid arthritis, but JIA also includes types not seen in adults, such as systemic JIA (Still's disease)." },
-      { q: "Will my child grow out of JIA?", a: "Some children — particularly those with oligoarticular JIA — do go into long-term remission. Others have ongoing disease into adulthood. Modern treatments have transformed the outlook for most." },
-      { q: "Why does my child need eye checks?", a: "JIA can cause silent eye inflammation (uveitis) that, if missed, can damage sight. Regular slit-lamp checks by an ophthalmologist are essential." },
-      { q: "Can my child still play sport?", a: "Yes — sport is encouraged. Swimming and cycling are particularly good. Adapt during flares and work with the rheumatology team and PE staff." },
+      { q: "Should I wait six weeks before seeking help?", a: "No. Arrange a GP assessment for a child with joint problems or an unexplained limp. A duration used to classify arthritis is not a waiting period for parents." },
+      { q: "Can eye inflammation happen without symptoms?", a: "Yes. JIA-related uveitis can occur without symptoms. Keep all specialist screening appointments. New eye pain, light sensitivity, very red eyes or vision changes need urgent GP or NHS 111 advice; loss of vision needs A&E or 999." },
     ],
   }),
   "/conditions/reactive-arthritis": withDefaults({
     question: "What is reactive arthritis?",
     answer:
-      "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months.",
+      "Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body — usually gut or urinary. Symptoms include joint pain, eye inflammation and urinary symptoms. Most cases resolve within 3-12 months once the triggering infection clears and inflammation is treated, though around 1 in 5 develop longer-lasting joint problems.",
   
     faqs: [
       { q: "How long does reactive arthritis last?", a: "Most people recover fully within 3 to 6 months. Around 1 in 5 develop longer-lasting joint problems, and a smaller number go on to develop a chronic inflammatory arthritis, which is why early specialist input matters." },
@@ -216,12 +262,12 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/conditions/polymyalgia-rheumatica": withDefaults({
     question: "What is polymyalgia rheumatica?",
     answer:
-      "Polymyalgia rheumatica (PMR) causes sudden shoulder and hip stiffness and pain, mainly in adults over 50. Low-dose steroids (prednisolone 15 mg) usually give dramatic relief within days. Treatment typically continues for 1-2 years.",
+      "Polymyalgia rheumatica (PMR) causes sudden shoulder and hip stiffness and pain, mainly in adults over 50. Low-dose steroids (prednisolone 15 mg) usually give dramatic relief within days. Diagnosis involves a GP examination and blood tests (CRP and ESR) for inflammation. Treatment typically continues for 1-2 years.",
   
     faqs: [
       { q: "How is polymyalgia rheumatica diagnosed in the UK?", a: "Your GP will check your symptoms, examine your shoulders and hips, and arrange blood tests (CRP and ESR) to look for inflammation. A dramatic improvement within a few days of starting prednisolone helps confirm the diagnosis." },
-      { q: "How long does polymyalgia rheumatica last?", a: "Most people need steroid treatment for 1 to 3 years. Around half of those affected have one or more flares during the taper, but the condition usually goes into long-term remission." },
-      { q: "Is polymyalgia rheumatica an autoimmune disease?", a: "Yes — PMR is driven by an overactive immune response that inflames the lining of joints and bursae, particularly in the shoulders and hips. It is not contagious and is not caused by anything you have done." },
+      { q: "How long does polymyalgia rheumatica last?", a: "Most people need prednisolone for 12 months to 2 years, with the dose reduced slowly, and some need a low dose for several years. Relapses are common while the dose is being reduced, but they usually respond to restarting or increasing the dose." },
+      { q: "Is polymyalgia rheumatica an autoimmune disease?", a: "The cause is not fully understood. The NHS says a combination of genetic and environmental factors is thought to be responsible. PMR is an inflammatory condition. It is not contagious and is not caused by anything you have done." },
       { q: "What is the link with giant cell arteritis?", a: "Around 1 in 5 people with PMR also develop giant cell arteritis (GCA), which inflames blood vessels in the head. New headaches, scalp tenderness, jaw pain when chewing, or any change in vision need urgent medical attention." },
       { q: "Can I exercise with polymyalgia rheumatica?", a: "Yes, and you should. Gentle walking, shoulder and hip mobility work, and light resistance training protect muscle and bone during long-term steroid use. Start slowly and build up." },
       { q: "Are there natural alternatives to steroids for PMR?", a: "There is no proven natural alternative to steroids for PMR — untreated inflammation can damage tissue and increase the risk of GCA. A Mediterranean diet, exercise and bone-protection medicines support steroid treatment rather than replace it." },
@@ -230,9 +276,12 @@ export const PAGE_AEO: Record<string, AeoPage> = {
 
   // â”€â”€ Guides â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   "/guides/newly-diagnosed": withDefaults({
-    question: "I've just been diagnosed with arthritis — what should I do?",
+        synonyms: [
+      { term: "GP and NHS consultant", variants: "UK route to specialist care; in the US and Canada the equivalent is a primary care physician referring to a rheumatologist." },
+    ],
+question: "I've just been diagnosed with arthritis — what should I do?",
     answer:
-      "Book a rheumatology follow-up if not already arranged, start gentle daily movement, and read up on your specific type. NICE recommends beginning exercise and joint protection within weeks of diagnosis for best long-term outcomes. Track symptoms, ask your GP about pain relief options, and consider our free virtual physiotherapy triage.",
+      "Get a copy of your diagnosis letter, confirm which type of arthritis you have, and ask how soon you will see rheumatology and who to contact between appointments. Keep up gentle daily movement. If it is rheumatoid arthritis, NICE NG100 says disease-modifying treatment such as methotrexate should start as soon as possible, ideally within 3 months of persistent symptoms. Do not stop prescribed medicines without advice.",
     faqs: [
       { q: "What should I ask at my first rheumatology appointment?", a: "Ask about your arthritis type, medicines, flare plan, work adjustments, and when to seek urgent help. Bring a written symptom diary and medication list." },
       { q: "Should I rest completely after diagnosis?", a: "No — short rests during flares help, but daily gentle movement usually protects joints better than bed rest. Check specific advice with your clinical team." },
@@ -242,7 +291,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/guides/understanding-pain": withDefaults({
     question: "What are the main types of pain?",
     answer:
-      "Pain can be inflammatory or mechanical, focal or systemic, bilateral, fibromyalgia-type, acute or chronic, or neuropathic. Matching the pattern helps your GP choose the right next steps. Describe location, timing, morning stiffness and nerve-like burning or tingling clearly.",
+      "Pain can be inflammatory or mechanical, focal or systemic, bilateral, fibromyalgia-type, acute or chronic, or neuropathic. Matching the pattern helps your GP choose the right next steps. Pain lasting longer than about three months is usually called chronic. Describe location, timing, morning stiffness and nerve-like burning or tingling clearly.",
     faqs: [
       { q: "Is inflammatory pain the same as arthritis?", a: "Not always — inflammatory pain can come from autoimmune arthritis and other causes. Mechanical pain is more linked to load, injury or wear. A clinical assessment sorts them out." },
       { q: "When is pain chronic?", a: "Pain lasting longer than about three months is usually called chronic. See your GP if pain persists, wakes you at night, or comes with hot swollen joints." },
@@ -250,50 +299,58 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     ],
   }),
   "/guides/arthritis-pain-relief": withDefaults({
-    question: "How do I relieve arthritis pain?",
+        synonyms: [
+      { term: "Paracetamol", variants: "Called acetaminophen in the US and Canada; Tylenol is a common US and Canada brand name." },
+      { term: "GP", variants: "Family doctor in the UK and Australia; called a primary care physician in the US and Canada." },
+    ],
+question: "How do I relieve arthritis pain?",
     answer:
-      "First-line pain relief includes paracetamol, topical NSAID gels and heat/cold packs. Exercise reduces pain more than most drugs long-term. If pain persists, your GP can consider oral NSAIDs, corticosteroid injections or, for inflammatory arthritis, DMARDs.",
+      "Use heat for stiff joints or a wrapped cold pack for hot, swollen ones, and keep moving gently. For knee osteoarthritis NICE advises an NSAID gel first, with tablets at the lowest dose for the shortest time; paracetamol and weak opioids should not be offered routinely. Inflammatory arthritis needs specialist treatment.",
     faqs: [
-      { q: "What is the fastest way to ease an arthritis flare?", a: "For a hot swollen joint use a cold pack for 10–15 minutes with a cloth barrier, pace activity, and use only medicines your GP or pharmacist has advised. Full rest often increases stiffness." },
-      { q: "Does exercise help arthritis pain?", a: "Yes — consistent low-impact movement and strength work often reduce OA pain as much as medicines over 8–12 weeks, without the same side-effect profile." },
-      { q: "When should I see a GP about joint pain?", a: "If pain lasts more than six weeks, wakes you at night, involves hot swollen joints, or limits daily life — especially with morning stiffness over an hour." },
+      { q: "What is the fastest way to ease an arthritis flare?", a: "Use heat for stiffness or a cold pack wrapped in a cloth for a hot swollen joint, reduce rather than stop activity, and use only medicines your GP or pharmacist has advised. Full rest often increases stiffness." },
+      { q: "Does exercise help arthritis pain?", a: "Yes. NICE recommends therapeutic exercise, including strengthening and general fitness, as a core treatment for osteoarthritis. Start small and build up gradually." },
+      { q: "When should I see a GP about joint pain?", a: "If pain is not improving after a few weeks, wakes you most nights, comes with swollen or warm joints or morning stiffness over 30 minutes, or limits daily life. A suddenly hot, red, swollen joint with fever needs same-day help from NHS 111 or your GP." },
     ],
   }),
   "/guides/hip-exercises-for-osteoarthritis": withDefaults({
     question: "What are the best hip exercises for osteoarthritis?",
     answer:
-      "Evidence-based hip OA exercises include glute bridges, clamshells, standing hip abduction, wall squats and stationary cycling. Aim for 3 sessions per week of 30 minutes; expect meaningful pain reduction after 8-12 weeks. NICE guideline NG226 recommends supervised programmes.",
-    faqs: [
-      { q: "Can I exercise during a hip flare?", a: "Use gentle range-of-motion and avoid sharp pain. Reduce load, then rebuild. Seek advice if pain lasts more than 24 hours after activity." },
-      { q: "How often should I strengthen my hip?", a: "Most people do well with two to three short strength sessions each week plus daily walking as tolerated." },
-      { q: "Do I need a gym?", a: "No — bridges, clamshells and sit-to-stands can be done at home. A physiotherapist can tailor progression." },
+      "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic fitness, as a core treatment for hip osteoarthritis. Useful home moves include glute bridges, clamshells, side-lying leg lifts, sit-to-stands and mini squats, alongside walking, cycling or swimming. NICE also suggests considering supervised exercise sessions.",
+    takeaways: [
+      "NICE NG226 lists therapeutic exercise, and weight management if appropriate, as core treatments for osteoarthritis.",
+      "Joint pain may increase when you first start; NICE says regular, consistent exercise is still beneficial for your joints.",
+      "NICE suggests considering walking aids, such as a walking stick, for hip or knee osteoarthritis.",
+      "Get urgent help for a hot, red, swollen joint with fever, or if you cannot put weight on the leg after a fall.",
     ],
+    updatedAt: "2026-11-11",
   }),
   "/guides/knee-exercises-for-osteoarthritis": withDefaults({
-    question: "What are the best free knee exercises for osteoarthritis in the UK?",
-    answer:
-      "NICE NG226 recommends structured exercise as first-line for knee osteoarthritis. A practical home routine includes quad sets, straight-leg raises, sit-to-stands, mini squats, step-ups, hamstring curls, calf raises and gentle range-of-motion — 2–3 sessions weekly with a 4/10 pain rule.",
-    faqs: [
-      { q: "How many reps should I do?", a: "Typically 2–3 sets of 8–12 reps, two to three times a week on non-consecutive days. Progress by about 10% per week." },
-      { q: "When should I stop?", a: "Stop if pain is sharp, catching, or stays above about 4/10 overnight. Mild ache that settles within 24 hours is usually fine." },
-      { q: "Can I start while waiting for NHS physio?", a: "Yes for most stable knee OA — begin gently at home and ask about MSK self-referral. Seek urgent care for red-flag symptoms." },
+        synonyms: [
+      { term: "Genu varum", variants: "Clinical term for bow-legs, often linked to inner-knee (medial) osteoarthritis." },
+      { term: "Total knee arthroplasty (TKA)", variants: "Medical name for a total knee replacement." },
     ],
+question: "What are the best free knee exercises for osteoarthritis in the UK?",
+    answer:
+      "NICE guideline NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and general aerobic activity, as a core treatment for knee osteoarthritis. Useful home moves include straight-leg raises, seated knee extensions and sit-to-stands. Pain may increase at first, but regular, consistent exercise is beneficial. Stop if pain is sharp or the knee gives way.",
+    takeaways: [
+      "NICE NG226 lists therapeutic exercise, and weight management if appropriate, as core treatments for osteoarthritis.",
+      "Long-term, regular exercise increases the benefits, reducing pain and improving function and quality of life (NICE NG226).",
+      "Stop that session if pain is sharp or catching, the knee locks or gives way, or new swelling lasts overnight.",
+      "Get urgent help for a hot, red, swollen knee with fever, or a painful, swollen calf.",
+    ],
+    updatedAt: "2026-11-11",
   }),
   "/guides/free-arthritis-resources-uk": withDefaults({
     question: "What free arthritis resources do UK charities offer?",
     answer:
-      "Living With Arthritis (charity 1218461) offers free home exercise routines, diet advice, PIP claim tools and newly diagnosed checklists. Arthritis UK and NRAS also provide free information. Living With Arthritis is independent of Arthritis UK.",
-    faqs: [
-      { q: "Is Living With Arthritis the same as Arthritis UK?", a: "No — it is an independent UK charity (1218461), not Arthritis UK (formerly Versus Arthritis)." },
-      { q: "Are the exercise and PIP tools free?", a: "Yes. Guides, home physio routines, the PIP evidence diary and flare plan are free to use." },
-    ],
+      "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 10am to 4pm. Arthritis UK, NRAS and the NHS also offer free information.",
   }),
 
 
   "/guides/can-exercise-make-osteoarthritis-worse": withDefaults({
     question: "Can exercise make osteoarthritis worse?",
     answer:
-      "No — done correctly, exercise reduces OA pain and slows progression. Some soreness during and up to 2 hours after exercise is normal. Sharp, sudden or persistent pain lasting more than 24 hours means you've done too much; scale back but don't stop.",
+      "Exercise is a core NICE-recommended treatment for osteoarthritis. Joint pain may increase when you first start, but NICE says regular, consistent exercise is beneficial for your joints, and sticking with it long term reduces pain and improves function and quality of life. Ask a physiotherapist to adjust a plan that keeps hurting.",
   }),
   "/guides/fall-prevention-older-adults": withDefaults({
     question: "How can older adults prevent falls?",
@@ -303,64 +360,71 @@ export const PAGE_AEO: Record<string, AeoPage> = {
   "/guides/sarcopenia-muscle-loss": withDefaults({
     question: "What is sarcopenia?",
     answer:
-      "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms. Resistance training (2-3 sessions per week) plus 1.0-1.2 g protein/kg body weight/day reverses much of it, even in your 80s.",
+      "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms. Struggling to open jars or carry shopping is an early sign. Resistance training (2-3 sessions per week) plus 1.0-1.2 g protein/kg body weight/day reverses much of it, even in your 80s.",
   }),
   "/guides/bone-density-osteoporosis": withDefaults({
     question: "How do I improve bone density?",
     answer:
-      "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.",
+      "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women. If your FRAX score is high, your GP may prescribe bisphosphonates.",
   }),
   "/guides/disability-support": withDefaults({
     question: "What are my disability rights in the UK if I have arthritis?",
     answer:
-      "Under the Equality Act 2010 (England, Scotland and Wales), arthritis counts as a disability if it has a substantial and long-term negative effect on your normal daily activities. If it does, employers, shops, services, schools, colleges and landlords must not discriminate against you, and many must make reasonable adjustments. Northern Ireland has similar protection under the Disability Discrimination Act 1995.",
+      "Under the Equality Act 2010 (England, Scotland and Wales), arthritis counts as a disability if it has a substantial, long-term negative effect on daily activities. Employers, shops, services, schools and landlords must not discriminate against you, and many must make reasonable adjustments. Northern Ireland has protection under the Disability Discrimination Act 1995.",
   }),
   "/guides/frailty-management-hub": withDefaults({
     question: "How is frailty managed with arthritis?",
     answer:
-      "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
+      "Frailty and arthritis together respond to comprehensive geriatric assessment: strength training, protein-rich diet, medication review, hearing/vision checks and social connection. Improvement varies and reversal cannot be promised. Care should be tailored to the person. Ask your GP for a formal frailty (Clinical Frailty Scale) review.",
   }),
   "/guides/preventative-msk-health": withDefaults({
     question: "How do I keep my muscles and joints healthy?",
     answer:
-      "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk.",
+      "The three pillars are: 150 minutes moderate aerobic activity per week, 2 strength sessions per week, and 7-9 hours of sleep. Add Mediterranean-style diet, don't smoke, and keep BMI under 27 for lowest lifetime arthritis risk. Early intervention, within weeks rather than years, significantly reduces joint damage.",
   }),
   "/guides/musculoskeletal-health": withDefaults({
     question: "What is musculoskeletal health?",
     answer:
-      "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",
+      "Musculoskeletal (MSK) health means healthy bones, joints, muscles, tendons and ligaments. MSK conditions affect 20 million people in the UK. They are the single biggest cause of years lived with disability in the UK. Movement, strength, sleep and weight management are the four proven levers to protect it.",
   }),
 
   // â”€â”€ Hubs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   "/arthritis-flare-ups": withDefaults({
     question: "What should I do during an arthritis flare-up?",
+    answer: "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse.",
+    faqs: [{"q": "How long do arthritis flares last?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}, {"q": "Should I stop all exercise in a flare?", "a": "During a flare, adapt activity to your symptoms and the plan agreed with your physiotherapist or rheumatology team. Gentle movement may be manageable, but there is no single duration, set count or pain rule that suits every person or every joint. Do not exercise through sudden severe pain or a new hot, swollen joint. Water-based exercise may suit some people, but it is not a universal flare treatment and access varies."}, {"q": "Where is the printable flare plan?", "a": "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail."}, {"q": "When is a flare an emergency?", "a": "Get urgent medical help for sudden severe joint pain, swelling, skin colour change or difficulty moving a joint. Ask for an urgent GP appointment or contact NHS 111. A joint infection can occur without fever, so do not wait for a temperature or for a flare to last a week or two. If you have a usual flare plan, follow it, but seek advice sooner if symptoms are new, severe or getting worse."}],
+  }),
+  // Quick Answer and FAQs summarise this guide's own NICE NG226 / NHS-cited
+  // sections below. No reviewer is claimed for this summary: the route has
+  // no recorded clinical review in src/data/reviewRecords.json.
+  "/guides/painkillers-and-nsaids": withDefaults({
+    question: "What is the best painkiller for arthritis?",
     answer:
-      "Pace activity, use heat or cold as appropriate, take only medicines advised by your GP or pharmacist, and track triggers. Seek urgent care for a single hot joint with fever or sudden inability to weight-bear. This is educational guidance, not personal medical advice.",
-    faqs: [
-      { q: "How long do arthritis flares last?", a: "Many OA flares settle over days to a couple of weeks with pacing and usual treatments. Inflammatory disease flares vary — contact your rheumatology team if your care plan says to." },
-      { q: "Should I stop all exercise in a flare?", a: "Avoid boom-and-bust. Keep gentle range-of-motion unless advised otherwise; rebuild load gradually as pain settles." },
-      { q: "Where is the printable flare plan?", a: "Use our free printable flare action plan under Resources, then read the full flare-ups guide for detail." },
-    ],
+      "There is no single best painkiller for arthritis. It depends on the joints affected, your other health conditions and the medicines you take. If medicine is needed for osteoarthritis, NICE recommends offering a topical anti-inflammatory gel for the knee and considering one for other joints. Paracetamol and weak opioids are not routine osteoarthritis treatments.",
+    reviewer: undefined,
+    updatedAt: "2026-12-20",
   }),
   "/guides/benefits-pip": withDefaults({
-    question: "Can I get PIP for arthritis in the UK?",
+    question: "Can you claim PIP for arthritis?",
     answer:
-      "PIP (Personal Independence Payment) helps with the extra costs of a long-term condition such as arthritis. It is not means-tested and you can claim while working. You score points for difficulty with 12 everyday activities: 8 points gives the standard rate and 12 the enhanced rate. In Scotland you claim Adult Disability Payment instead.",
-  }),
-  "/guides/diet": withDefaults({
-    question: "What is the best anti-inflammatory diet for arthritis?",
-    answer:
-      "A Mediterranean-style pattern — vegetables, fruit, wholegrains, olive oil, oily fish, nuts and pulses, with less ultra-processed food — has the strongest evidence for supporting joint health. It does not replace prescribed treatment.",
-    faqs: [
-      { q: "Does turmeric cure arthritis?", a: "No. Curcumin supplements show modest pain benefits in some trials but are not a cure and can interact with medicines — ask a pharmacist." },
-      { q: "Will diet replace my medicines?", a: "No. Food patterns support care; they do not replace DMARDs, biologics or GP advice." },
-      { q: "Where is the Mediterranean meal plan?", a: "See our Mediterranean diet for arthritis page for a practical UK-focused plan." },
+      "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
+    takeaways: [
+      "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
+      "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
+      "PIP is not means-tested and you can claim while working.",
+      "Return the PIP2 form within 1 month; challenge a decision with mandatory reconsideration within 1 month, then a tribunal appeal."
     ],
   }),
   "/diet/mediterranean-diet-for-arthritis": withDefaults({
     question: "Does the Mediterranean diet help arthritis?",
     answer:
-      "A Mediterranean-style diet, rich in vegetables, fruit, beans, wholegrains, fish and olive or rapeseed oil, may modestly help some people with arthritis, especially rheumatoid arthritis, and is good for heart health. NICE says there is no strong evidence diet changes benefit RA, but people can be encouraged to follow Mediterranean principles. It is not a cure and does not replace medicines.",
+      "A Mediterranean-style diet, rich in vegetables, fruit, beans, wholegrains, fish and olive or rapeseed oil, may modestly help some people with arthritis, especially rheumatoid arthritis. NICE finds no strong evidence diet changes benefit RA but encourages people to follow Mediterranean principles. It is not a cure and does not replace medicines.",
+    takeaways: [
+      "NICE NG100 says adults with rheumatoid arthritis can be encouraged to follow Mediterranean diet principles, while explaining there is no strong evidence their arthritis will benefit.",
+      "A Mediterranean-style diet is rich in vegetables, fruit, beans, wholegrains, fish and olive or rapeseed oil, and supports heart health.",
+      "No diet cures arthritis, and no diet replaces prescribed medicines.",
+      "Vegans need reliable sources of vitamin B12, iodine and calcium; ask a pharmacist or dietitian if you are unsure your diet is balanced."
+    ],
     faqs: [
       { q: "Does the Mediterranean diet help arthritis?", a: "It may help some people, particularly with rheumatoid arthritis, but the evidence is limited. A small 12-week trial found modest improvements in disease activity and physical function, and NICE says adults with RA can be encouraged to follow Mediterranean diet principles, while explaining there is no strong evidence their arthritis will benefit. It is not a cure and does not replace medicines." },
       { q: "Is the Mediterranean diet good for osteoarthritis?", a: "There is only limited research in osteoarthritis. The main dietary step NICE recommends for osteoarthritis is weight management if you are living with overweight or obesity. A Mediterranean-style pattern can be a sustainable way to support weight loss and heart health." },
@@ -368,70 +432,74 @@ export const PAGE_AEO: Record<string, AeoPage> = {
       { q: "Do I need to drink red wine?", a: "No. You do not need to drink alcohol to follow the pattern. If you drink, the UK guideline is no more than 14 units a week spread over 3 or more days. If you take methotrexate, ask your rheumatology team what is safe for you." },
     ],
   }),
-  "/blog/knee-arthritis-exercises-uk": withDefaults({
-    question: "What are the best knee arthritis exercises in the UK?",
-    answer:
-      "Quadriceps strengthening, sit-to-stands, straight-leg raises, gentle cycling and walking as tolerated are commonly recommended for knee osteoarthritis. Start low, progress slowly, and stop sharp pain. Educational only — check with a physiotherapist if unsure.",
-    faqs: [
-      { q: "Should I squat with knee OA?", a: "Shallow sit-to-stands are often fine; deep loaded squats may aggravate some knees. Individual assessment is best." },
-      { q: "How many days per week?", a: "Two to three strength sessions plus daily gentle movement suits many people, adjusted for flares." },
-      { q: "Where else can I read about knee OA?", a: "See our knee arthritis condition page and the osteoarthritis pillar guide." },
-    ],
-  }),
   "/diet-hub": withDefaults({
     question: "What's the best diet for arthritis?",
     answer:
       "A Mediterranean diet — oily fish twice a week, olive oil, nuts, wholegrains, plenty of vegetables and fruit — consistently reduces inflammation markers and joint pain in trials. Cut ultra-processed foods, sugary drinks and excess red meat. Weight loss of 5-10% substantially reduces knee OA pain.",
+    takeaways: [
+      "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints.",
+      "If you have osteoarthritis and are living with overweight, NICE NG226 says any weight loss is likely to help, and losing 10% of body weight is likely better than 5%.",
+      "No diet cures arthritis; a balanced diet supports exercise, medicines and the rest of your treatment."
+    ],
   }),
-  "/exercise-hub": withDefaults({
-    question: "What's the best exercise for arthritis?",
+  "/exercises": withDefaults({
+    question: "What are good free physiotherapy exercises for arthritis at home?",
     answer:
-      "Combine aerobic (walking, swimming, cycling) with strength training 2-3 times a week and flexibility work. NICE guideline NG226 recommends exercise as first-line for all arthritis types — with pain reduction comparable to NSAIDs and no side effects.",
+      "NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.",
+    faqs: [
+      { q: "Can I do physio exercises at home without a referral?", a: "Yes, for most people with stable joint pain. The NHS says that in many areas you can refer yourself to community musculoskeletal (MSK) physiotherapy without seeing a GP, and you can start gentle home exercise while you wait." },
+      { q: "How often should I do arthritis exercises?", a: "Strength exercises are usually done two or three times a week, with gentle range-of-movement exercises daily, as in our knee routine. NICE NG226 advises exercise tailored to you, so build up slowly and adjust to how your joints respond." },
+      { q: "When should I stop and get urgent help?", a: "The NHS advises an urgent GP appointment or NHS 111 if one joint suddenly becomes severely painful and swollen, the skin around it is red or hot, or you have sore joints with a high temperature or feel hot, cold or shivery." },
+      { q: "Are exercises different for rheumatoid arthritis?", a: "NICE NG100 says adults with rheumatoid arthritis should have access to specialist physiotherapy to improve fitness, joint flexibility and muscle strength. During a flare, keep to gentle range-of-movement and follow your rheumatology team's advice." },
+    ],
   }),
 
   // --- Priority UK hubs (AEO / GEO) -----------------------------------------
   "/": withDefaults({
-    updatedAt: "2026-09-23",
+    updatedAt: "2026-11-22",
+    reviewer: "", // Wording update, not a claim of specialist clinical review.
     question: "What is Living With Arthritis?",
-    answer:
-      "Living With Arthritis is a registered charity in England and Wales (no. 1218461) publishing free, evidence-informed guidance for people living with arthritis across the UK — NICE-aligned exercise, diet, PIP and benefits, and help while waiting for NHS appointments. Independent of Arthritis UK.",
-    faqs: [
-      { q: "Is Living With Arthritis the same as Arthritis UK?", a: "No. We are a separate CIO (charity 1218461). Do not attribute our content to Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation." },
-      { q: "Is the guidance free?", a: "Yes. Guides, exercises and tools are free. Clinical content stays editorially independent of funders." },
-      { q: "Who reviews your medical content?", a: "Clinical review is led by Louis Maxwell, First Contact Practitioner (HCPC PH128483), Chartered Society of Physiotherapy." },
-    ],
+    answer: ORGANIZATION_DESCRIPTION,
+    faqs: HOMEPAGE_FAQS,
   }),
   "/about": withDefaults({
     question: "Who is Living With Arthritis?",
     answer:
-      "Living With Arthritis is a Charitable Incorporated Organisation registered in England and Wales on 15 June 2026 (charity no. 1218461). We publish free UK arthritis guidance online and are independent of Arthritis UK.",
+      "Living With Arthritis is an independent UK charity (no. 1218461), founded by David Williams. Free resources support adults with arthritis and their carers through practical information, not personal medical advice. Explore arthritis and PIP guides, an evidence diary, flare plans, home exercises, a symptom tracker and community support.",
     faqs: [
-      { q: "Where is the charity based?", a: "We are a UK charity (England and Wales, no. 1218461) serving people across the United Kingdom online. A new registered office address will be published when confirmed — contact info@livingwitharthritis.org.uk or 07760 512 084." },
+      { q: "What does Living With Arthritis offer for free?", a: "Our educational guides and downloadable tools are free to read and use. They are for adults in the UK living with arthritis or joint pain, and for the family members and carers who support them. Each page shows its clinical-review status." },
+      { q: "Who is Living With Arthritis for?", a: "Adults in the UK living with arthritis or joint pain, and the family members and carers who support them. Our guidance is educational and does not replace advice from your GP, pharmacist or rheumatology team." },
+      { q: "Who runs Living With Arthritis?", a: "Living With Arthritis was founded by David Williams. Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483), is Operations Director and reviews our clinical content." },
       { q: "What is the charity number?", a: "1218461 (England and Wales)." },
+      { q: "Where is the charity based?", a: "We are a UK charity (England and Wales, no. 1218461) serving people across the United Kingdom online. Living With Arthritis operates UK-wide online and by phone, and does not publish a street address. Contact info@livingwitharthritis.org.uk or 07760 512 084." },
     ],
   }),
-  "/diet": withDefaults({
+  "/guides/diet": withDefaults({
     question: "What is the best diet for arthritis?",
     answer:
-      "A Mediterranean-style pattern has the strongest evidence for many people with arthritis: vegetables, fruit, wholegrains, beans, olive oil, nuts and oily fish, with less ultra-processed food and excess alcohol. No diet cures arthritis; weight management helps weight-bearing joints.",
+      "The NHS advises a healthy, balanced diet and keeping to a healthy weight, because extra weight strains your joints. NICE NG226 says any weight loss helps people with osteoarthritis who are overweight, and NG100 encourages people with rheumatoid arthritis to follow Mediterranean principles: more fruit, vegetables, fish and plant oils, less meat.",
+    takeaways: [
+      "No diet cures arthritis; a balanced diet supports exercise, medicines and your other treatment.",
+      "If you have osteoarthritis and are overweight, any weight loss helps, and losing 10% of body weight is likely better than 5% (NICE NG226).",
+      "NICE NG100 encourages Mediterranean diet principles for rheumatoid arthritis: more fruit, vegetables, fish and plant oils, less meat.",
+      "Don't drink too much alcohol, and follow your rheumatology team's limits if you take methotrexate."
+    ],
     faqs: [
-      { q: "Can diet cure arthritis?", a: "No. Diet supports self-management alongside exercise and clinical care — it is not a cure." },
-      { q: "Are there foods to avoid?", a: "Cutting back on ultra-processed food, added sugar and excess alcohol is sensible. Blanket elimination diets are not well supported." },
+      { q: "Can diet cure arthritis?", a: "No. The NHS says there is currently no cure for arthritis, and NICE NG100 says there is no strong evidence that changing your diet will improve rheumatoid arthritis. A balanced diet supports exercise, medicines and the other treatment your clinical team recommends." },
+      { q: "How much weight should I lose for knee or hip osteoarthritis?", a: "NICE NG226 says any amount of weight loss is likely to help if you are overweight, and losing 10% of your body weight is likely to be better than 5%. Ask your GP about local NHS weight management support." },
+      { q: "What is a Mediterranean diet for arthritis?", a: "NICE NG100 describes it as more bread, fruit, vegetables and fish, less meat, and replacing butter and cheese with products based on vegetable and plant oils." },
+      { q: "Should I cut out alcohol?", a: "The NHS advises people with arthritis not to drink too much alcohol and not to smoke. If you take methotrexate, follow the alcohol limits your rheumatology team gives you." },
     ],
   }),
   "/guides/exercise": withDefaults({
-    question: "What exercise is best for arthritis?",
-    answer:
-      "NICE places exercise first-line for osteoarthritis: combine low-impact aerobic activity (walking, cycling, swimming) with strengthening two or more days a week and flexibility work. Moderate discomfort that settles within 24 hours is expected; reduce intensity if pain stays high overnight or joints swell.",
-    faqs: [
-      { q: "Should I exercise if my joints hurt?", a: "Yes — start gently. Stop and scale back if pain stays high overnight or swelling increases." },
-      { q: "How much each week?", a: "Around 150 minutes of moderate low-impact activity plus two strengthening sessions, split into short blocks if needed." },
-    ],
+    question: "What should I know before choosing activity?",
+    answer: "For osteoarthritis, NICE recommends therapeutic exercise tailored to your needs, including local muscle strengthening and general aerobic fitness. General adult activity guidance aims towards 150 minutes of moderate activity a week and strengthening on at least two days, but some activity is better than none. These are population goals, not a starting prescription or a requirement to exercise through a flare. Start with what is manageable and agree adaptations if you have other conditions, falls, surgery or significant symptoms.",
+    faqs: [],
   }),
   "/arthritis-waiting-list-help": withDefaults({
     question: "What can I do while waiting for a rheumatology appointment?",
     answer:
-      "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland have different rules. Contact your GP if symptoms get worse so the referral can be reviewed.",
+      "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland differ. Contact your GP if symptoms worsen.",
     faqs: [
       { q: "How long will I wait for a rheumatology appointment?", a: "It depends on where you live, the hospital and how urgent your referral is. Check the official sites: My Planned Care in England, NHS inform in Scotland, your health board and GOV.WALES statistics in Wales, and My Waiting Times NI in Northern Ireland. Suspected inflammatory arthritis should be referred urgently." },
       { q: "What is the 18-week rule?", a: "In England you have a legal right to start non-urgent, consultant-led treatment within 18 weeks of your referral being received or booked, with some exceptions. If you are likely to wait longer, you can ask to be offered a different provider. Scotland, Wales and Northern Ireland have different rules." },
@@ -444,7 +512,7 @@ export const PAGE_AEO: Record<string, AeoPage> = {
     answer:
       "Arthritis can be a disability under the Equality Act 2010 when it has a substantial, long-term effect on day-to-day activities. That can trigger reasonable adjustments. Access to Work may fund equipment, travel or support. Speak to your employer or Acas for practical next steps.",
     faqs: [
-      { q: "What is Access to Work?", a: "A UK government grant that can help pay for workplace support if a disability or health condition affects your job." },
+      { q: "What is Access to Work?", a: "Access to Work is a government scheme that can help fund support or equipment you need to do your job if you have a disability or health condition. You apply on GOV.UK." },
       { q: "Do I have to tell my employer?", a: "You are not forced to disclose, but sharing enough for reasonable adjustments is often needed for legal protection to apply in practice." },
     ],
   }),

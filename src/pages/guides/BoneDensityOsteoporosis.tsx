@@ -5,6 +5,9 @@ import MedicalReviewBadge from '@/components/MedicalReviewBadge';
 import AnswerBox from '@/components/seo/AnswerBox';
 import { injectJsonLd, buildBreadcrumb } from '@/lib/jsonLd';
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import WhatsAppShare from "@/components/share/WhatsAppShare";
+import RecommendedNextStep from "@/components/RecommendedNextStep";
 
 const FAQS = [
   { q: 'What is the difference between osteoporosis and osteoarthritis?', a: 'Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments.' },
@@ -17,6 +20,7 @@ const FAQS = [
   { q: 'What are the main risk factors for osteoporosis?', a: 'Being female and post-menopausal, family history of fracture, low body weight, smoking, high alcohol intake, long-term steroid use, and conditions that reduce mobility all raise risk. Early menopause and some inflammatory arthritis conditions also increase risk independently.' },
   { q: 'How does osteoporosis connect to falls and frailty?', a: 'Osteoporosis itself does not cause falls, but it turns a minor fall into a serious fracture. That is why bone density, muscle strength and falls prevention are usually managed together in older adults — see our falls prevention and frailty guides below.' },
   { q: 'Can osteoporosis be reversed?', a: 'Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results.' },
+  { q: 'Do steroid medicines affect my bones?', a: 'Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment.' },
 ];
 
 export default function BoneDensityOsteoporosis() {
@@ -25,9 +29,9 @@ export default function BoneDensityOsteoporosis() {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: 'Bone Density & Osteoarthritis: Managing Both Conditions',
       description: 'Dual management for osteoarthritis and osteoporosis. Calcium, vitamin D, magnesium, exercise and screening — UK guide.',
-      author: { '@type': 'Person', name: 'Maxwell', jobTitle: 'First Contact Practitioner', identifier: 'HCPC PH128483' },
-      publisher: { '@type': 'MedicalOrganization', name: 'Living With Arthritis' },
-      datePublished: '2026-06-21', dateModified: new Date().toISOString().slice(0, 10),
+      author: { '@type': 'Person', '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person', name: 'Louis Maxwell', jobTitle: 'Band 8 Advanced Physiotherapy Practitioner', identifier: 'HCPC PH128483' },
+      publisher: { '@id': 'https://livingwitharthritis.org.uk/#organization' },
+      datePublished: '2026-06-21', dateModified: '2026-12-02',
       mainEntityOfPage: 'https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis',
     };
     const faq = {
@@ -61,11 +65,13 @@ export default function BoneDensityOsteoporosis() {
       <h1 className="text-4xl md:text-5xl font-bold mb-6">Bone Density &amp; Osteoarthritis: Managing Both Conditions</h1>
             <AeoEnhancement route="/guides/bone-density-osteoporosis" />
 
+            <GpPrepSheet />
+            <WhatsAppShare path="/guides/bone-density-osteoporosis" title="Bone density and osteoporosis" />
       <AnswerBox question="Can you have osteoarthritis and osteoporosis at the same time?" reviewed="2026-06-21">
         Yes — they are different conditions but often coexist, especially in post-menopausal women. Osteoarthritis affects joint cartilage; osteoporosis weakens bones. Dual management focuses on calcium (700–1,200 mg/day), vitamin D, weight-bearing exercise, strength training and DEXA screening when appropriate.
       </AnswerBox>
 
-      <MedicalReviewBadge reviewer="Maxwell" title="First Contact Practitioner" credential="HCPC PH128483" date="June 2026" />
+      <MedicalReviewBadge reviewer="Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date="June 2026" />
 
       <section id="difference" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. Osteoporosis vs osteoarthritis: what is the difference?</h2>
@@ -93,6 +99,7 @@ export default function BoneDensityOsteoporosis() {
         </ul>
       </section>
 
+      <RecommendedNextStep path="/guides/bone-density-osteoporosis" placement="mid" />
       <section id="exercise" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">5. Load-bearing exercise for bone and joint health</h2>
         <p className="leading-relaxed mb-4">Bones respond to load. Walking, dancing, tai chi, stair climbing and progressive resistance training all stimulate bone formation. Aim for 30 minutes of weight-bearing activity most days plus 2 strength sessions weekly. Avoid high-impact loading on inflamed or already-damaged joints.</p>
@@ -120,6 +127,12 @@ export default function BoneDensityOsteoporosis() {
         </ul>
       </section>
 
+      <section id="steroids" className="mb-12">
+        <h2 className="text-2xl font-bold mb-4">9. Steroids and bone protection</h2>
+        <p className="leading-relaxed mb-4">Steroid medicines used for inflammatory arthritis directly reduce bone density, so bone protection should be planned alongside arthritis treatment rather than left until after a fracture. NICE recommends a DEXA scan for people on long-term steroids, and fracture risk can be estimated with the FRAX tool. Where risk is high enough, <Link to="/glossary/bisphosphonates" className="text-primary underline">bisphosphonates</Link> or other bone-protection medication may be offered alongside calcium and vitamin D.</p>
+        <p className="leading-relaxed">Read our blog guide to <Link to="/blog/bone-protection-steroids-arthritis-frailty-uk" className="text-primary underline">bone protection when taking steroids</Link> for the practical detail.</p>
+      </section>
+
       <section id="related" className="mb-12 bg-muted p-6 rounded-lg border-l-4 border-primary">
         <h2 className="text-2xl font-bold mb-4">Related guides</h2>
         <ul className="space-y-2">
@@ -128,7 +141,7 @@ export default function BoneDensityOsteoporosis() {
           <li><Link to="/guides/frailty-management-hub" className="text-primary underline">Frailty management</Link></li>
           <li><Link to="/guides/disability-support" className="text-primary underline">Disability support</Link></li>
           <li><Link to="/supplements" className="text-primary underline">Supplements hub</Link></li>
-          <li><Link to="/diet" className="text-primary underline">Diet hub</Link></li>
+          <li><Link to="/guides/diet" className="text-primary underline">Diet hub</Link></li>
         </ul>
       </section>
 

@@ -30,7 +30,7 @@ const SITE_PAGES: SitePage[] = [  { path: "/conditions/osteoarthritis", title: "
   { path: "/conditions/reactive-arthritis", title: "Reactive Arthritis", description: "Joint inflammation triggered by a recent infection — symptoms, recovery and treatment.", icon: Activity, tags: ["condition", "reactive-arthritis", "infection"] },
   { path: "/conditions/calcific-periarthritis", title: "Calcific Periarthritis", description: "Sudden shoulder or joint pain from calcium deposits in a tendon — symptoms, X-ray findings and treatment.", icon: Activity, tags: ["condition", "shoulder", "calcific-tendinitis", "inflammatory"] },
   { path: "/exercises", title: "Exercise Hub", description: "Low-impact exercises, physio routines and activity trackers to strengthen joints and reduce stiffness.", icon: Dumbbell, tags: ["exercise", "physio", "movement", "strength", "blog", "articles"] },
-  { path: "/diet", title: "Diet & Nutrition Hub", description: "Anti-inflammatory recipes, Mediterranean diet plans and foods that help manage arthritis symptoms.", icon: Apple, tags: ["diet", "nutrition", "anti-inflammatory", "food", "blog", "articles"] },
+  { path: "/guides/diet", title: "Diet & Nutrition Hub", description: "Anti-inflammatory recipes, Mediterranean diet plans and foods that help manage arthritis symptoms.", icon: Apple, tags: ["diet", "nutrition", "anti-inflammatory", "food", "blog", "articles"] },
   { path: "/community", title: "Community Hub", description: "Connect with others living with arthritis through peer support forums and shared stories.", icon: Users, tags: ["community", "support", "forum", "stories"] },
   { path: "/blog", title: "Blog & Articles", description: "Expert articles on managing arthritis, from cold-weather tips to supplement reviews.", icon: BookOpen, tags: ["blog", "articles", "tips", "research"] },
   { path: "/guides", title: "Guides Hub", description: "Practical UK arthritis guides — benefits, exercise, diet, pain relief and NHS pathways.", icon: BookOpen, tags: ["guide", "arthritis", "UK", "blog", "articles"] },
@@ -46,7 +46,7 @@ const SITE_PAGES: SitePage[] = [  { path: "/conditions/osteoarthritis", title: "
   { path: "/arthritis-flare-ups", title: "Flare-Up Guide", description: "What to do during an arthritis flare-up: triggers, relief strategies and when to seek help.", icon: Activity, tags: ["flare", "pain", "management", "relief", "blog"] },
   { path: "/about", title: "About Us", description: "Our mission, team and commitment to supporting people living with arthritis across the UK.", icon: Heart, tags: ["about", "charity", "mission"] },
   { path: "/editorial-standards", title: "Editorial standards", description: "How we review health content and how we write SEO content — intent, outline, helpful value.", icon: ShieldCheck, tags: ["about", "editorial", "seo", "trust"] },
-  { path: "/guides/uk-arthritis", title: "UK Arthritis Guide", description: "Comprehensive guide to living with arthritis in the United Kingdom — care pathways, treatments and support.", icon: BookOpen, tags: ["guide", "arthritis", "UK", "Public Health"] },
+  { path: "/guides/uk-arthritis", title: "Arthritis Guide for the UK", description: "Comprehensive guide to living with arthritis in the United Kingdom — care pathways, treatments and support.", icon: BookOpen, tags: ["guide", "arthritis", "UK", "Public Health"] },
   { path: "/guides/health-services", title: "Health Services Guide", description: "Navigate arthritis services: GP referrals, rheumatology, physiotherapy and specialist pathways.", icon: Stethoscope, tags: ["guide", "Public Health", "referral", "rheumatology"] },
   { path: "/guides/diet", title: "Diet Guide", description: "Complete anti-inflammatory diet guide for arthritis: Mediterranean diet, meal plans and foods to avoid.", icon: Apple, tags: ["guide", "diet", "anti-inflammatory", "food"] },
   { path: "/guides/exercise", title: "Exercise Guide", description: "Evidence-based exercise guide for arthritis: low-impact routines, swimming, yoga and strength training.", icon: Dumbbell, tags: ["guide", "exercise", "physio", "movement"] },
@@ -101,7 +101,7 @@ function getRelated(
       const isCondition = (p: SitePage) => p.tags.includes("condition");
       const crossBonus =
         current && isCondition(current) !== isCondition(page) ? 0.5 : 0;
-      const hubBonus = ["/exercises", "/diet", "/guides", "/benefits-pip", "/blog"].includes(page.path)
+      const hubBonus = ["/exercises", "/guides/diet", "/guides", "/guides/benefits-pip", "/blog"].includes(page.path)
         ? 0.25
         : 0;
       return { page, score: shared + crossBonus + hubBonus };
@@ -183,7 +183,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                 >
                   <div className="flex items-center gap-2.5 mb-3">
                     <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 text-primary">
-                      <Icon className="w-4 h-4" />
+                      <Icon aria-hidden="true" className="w-4 h-4" />
                     </span>
                     <h3 className="font-display text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight">
                       {page.title}
@@ -193,7 +193,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                     {page.description}
                   </p>
                   <span className="text-primary text-xs font-medium inline-flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto">
-                    Read {page.title} <ArrowRight className="w-3 h-3" />
+                    Read {page.title} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </span>
                 </a>
                 ) : (
@@ -203,7 +203,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                 >
                   <div className="flex items-center gap-2.5 mb-3">
                     <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 text-primary">
-                      <Icon className="w-4 h-4" />
+                      <Icon aria-hidden="true" className="w-4 h-4" />
                     </span>
                     <h3 className="font-display text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-tight">
                       {page.title}
@@ -213,7 +213,7 @@ const InternalLinks = memo(({ tags, keywords, count = 4 }: InternalLinksProps) =
                     {page.description}
                   </p>
                   <span className="text-primary text-xs font-medium inline-flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto">
-                    Read {page.title} <ArrowRight className="w-3 h-3" />
+                    Read {page.title} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </span>
                 </Link>
                 )}

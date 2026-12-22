@@ -29,10 +29,10 @@ const DEFAULT_POOL: NextReadItem[] = [
     to: "/guides/exercise",
     eyebrow: "Movement",
     title: "Exercises for arthritis",
-    blurb: "Low-impact routines for knees, hips and hands. Clinically reviewed.",
+    blurb: "Low-impact routines for knees, hips and hands. Each guide shows its review status.",
   },
   {
-    to: "/diet",
+    to: "/guides/diet",
     eyebrow: "Nutrition",
     title: "Anti-inflammatory diet",
     blurb: "Mediterranean eating that helps stiffness and joint pain.",
@@ -44,7 +44,7 @@ const DEFAULT_POOL: NextReadItem[] = [
     blurb: "A step-by-step plan for the first 24 hours.",
   },
   {
-    to: "/self-help-tool",
+    to: "/self-help",
     eyebrow: "Tool",
     title: "Self-help tool",
     blurb: "Find the right next step for your symptoms in two minutes.",
@@ -80,7 +80,7 @@ const NextReadStrip = memo(({ currentPath = "", items, heading = "Keep reading" 
             to="/library"
             className="hidden md:inline-flex items-center gap-1 text-sm font-semibold text-foreground hover:text-primary transition-colors"
           >
-            Browse the full library <ArrowRight className="h-4 w-4" />
+            Browse the full library <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </Link>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
@@ -101,7 +101,7 @@ const NextReadStrip = memo(({ currentPath = "", items, heading = "Keep reading" 
                 {item.blurb}
               </p>
               <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
-                Read now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                Read now <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </span>
             </Link>
           ))}

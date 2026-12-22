@@ -8,14 +8,15 @@ interface ClinicalReviewBadgeProps {
 }
 
 /**
- * Compact "reviewed by HCPC clinician" trust mark.
- * Use near  or clinical content.
+ * Compact "reviewed by" trust mark. Renders only with an explicit recorded
+ * reviewer and review date — never a default review claim.
  */
 export default function ClinicalReviewBadge({
-  reviewer = "HCPC-registered physiotherapist",
-  lastReviewed = "April 2026",
+  reviewer,
+  lastReviewed,
   className,
 }: ClinicalReviewBadgeProps) {
+  if (!reviewer || !lastReviewed) return null;
   return (
     <div
       className={cn(

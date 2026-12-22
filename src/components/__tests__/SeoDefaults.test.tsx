@@ -7,11 +7,65 @@ import SeoHead from "../SeoHead";
 
 afterEach(() => { cleanup(); document.head.innerHTML = ""; });
 
-function mount(page: React.ReactNode) {
-  return render(<MemoryRouter initialEntries={["/about"]}><HelmetProvider>
+function mount(page: React.ReactNode, entry = "/about") {
+  return render(<MemoryRouter initialEntries={[entry]}><HelmetProvider>
     <SeoDefaults />{page}
   </HelmetProvider></MemoryRouter>);
 }
+
+describe("Hreflang", () => {
+  it("emits the generic English cluster on a monolingual page", async () => {
+    mount(<></>);
+    await waitFor(() => {
+      const links = [...document.head.querySelectorAll("link[hreflang]")];
+      expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
+        ["en", "en-GB", "x-default"],
+      );
+      expect(links.map((l) => l.getAttribute("href"))).toEqual([
+        "https://livingwitharthritis.org.uk/about",
+        "https://livingwitharthritis.org.uk/about",
+        "https://livingwitharthritis.org.uk/about",
+      ]);
+    });
+  });
+
+  it("emits the full UK/US/CA/AU/IN cluster on a universal clinical page", async () => {
+    mount(<></>, "/conditions/rheumatoid-arthritis");
+    await waitFor(() => {
+      const links = [...document.head.querySelectorAll("link[hreflang]")];
+      expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
+        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+      );
+      expect(new Set(links.map((l) => l.getAttribute("href")))).toEqual(
+        new Set(["https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis"]),
+      );
+    });
+  });
+
+  it("emits only the English cluster on the osteoarthritis page (translated stubs retired)", async () => {
+    mount(<></>, "/conditions/osteoarthritis");
+    await waitFor(() => {
+      const links = [...document.head.querySelectorAll("link[hreflang]")];
+      expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
+        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+      );
+      expect(new Set(links.map((l) => l.getAttribute("href")))).toEqual(
+        new Set(["https://livingwitharthritis.org.uk/conditions/osteoarthritis"]),
+      );
+    });
+  });
+
+  it("emits no locale alternates for a retired translated route", async () => {
+    mount(<></>, "/de/conditions/osteoarthritis");
+    await waitFor(() => {
+      const links = [...document.head.querySelectorAll("link[hreflang]")];
+      expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
+        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+      );
+      expect(links.some((l) => /\/(es|fr|de|pt)(\/|$)/.test(l.getAttribute("href") || ""))).toBe(false);
+    });
+  });
+});
 
 describe("Social image metadata", () => {
   it("removes a stale secure image when a raw Helmet page changes the image", async () => {

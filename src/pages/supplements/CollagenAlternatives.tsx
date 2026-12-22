@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     q: 'What should I take instead of collagen for knee osteoarthritis?',
-    a: 'For knees specifically, the options with usable trial data are curcumin at about 1,000 mg/day, glucosamine sulfate at 1,500 mg/day, and MSM at 1.5–3 g/day. Effects are modest at best. A progressive quadriceps and glute strengthening programme reliably outperforms any of them.',
+    a: 'For knees specifically, some trials have looked at curcumin, glucosamine sulphate and MSM. Effects are modest at best, and NICE advises against glucosamine on the NHS. Check with your GP or pharmacist before starting any of them. A progressive quadriceps and glute strengthening programme reliably outperforms any of them.',
   },
   {
     q: 'Can diet replace a collagen supplement?',
@@ -74,7 +74,7 @@ export default function CollagenAlternatives() {
       lastReviewed: REVIEWED,
       about: [
         { '@type': 'Substance', name: 'Curcumin', alternateName: ['Turmeric'] },
-        { '@type': 'Substance', name: 'Glucosamine sulfate' },
+        { '@type': 'Substance', name: 'Glucosamine sulphate' },
         { '@type': 'Substance', name: 'Methylsulfonylmethane', alternateName: ['MSM'] },
         { '@type': 'Substance', name: 'Omega-3 fatty acids', alternateName: ['Algal oil', 'Fish oil'] },
         { '@type': 'Substance', name: 'Vitamin C' },
@@ -113,7 +113,6 @@ export default function CollagenAlternatives() {
           name="keywords"
           content="collagen alternatives, vegan collagen, collagen substitute joints, alternative to collagen for arthritis, halal joint supplements, plant based joint supplement, collagen free joint support UK"
         />
-        <link rel="alternate" hrefLang="en-GB" href={URL} />
         <meta name="geo.region" content="GB" />
         <meta property="og:title" content={META_TITLE} />
         <meta property="og:description" content={META_DESC} />
@@ -126,7 +125,7 @@ export default function CollagenAlternatives() {
         <meta name="twitter:description" content={META_DESC} />
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-dvh bg-background">
         <Header />
         <PageBreadcrumb
           segments={[
@@ -141,10 +140,10 @@ export default function CollagenAlternatives() {
               to="/supplements"
               className="text-primary text-sm font-medium inline-flex items-center gap-1.5 mb-6 hover:gap-2.5 transition-all"
             >
-              <ArrowLeft className="w-3.5 h-3.5" /> Back to supplements
+              <ArrowLeft aria-hidden="true" className="w-3.5 h-3.5" /> Back to supplements
             </Link>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3 bg-background border border-primary/20 px-3 py-1 rounded-full">
-              <Leaf className="w-3 h-3" /> Supplement Guide
+              <Leaf aria-hidden="true" className="w-3 h-3" /> Supplement Guide
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Collagen alternatives for joints
@@ -173,7 +172,7 @@ export default function CollagenAlternatives() {
               There is no such thing as vegan collagen, but you do not need collagen to
               support your joints. <strong>Turmeric/curcumin (~1,000 mg/day)</strong> has the
               strongest anti-inflammatory evidence,{' '}
-              <strong>glucosamine sulfate (1,500 mg/day)</strong> has the most data,{' '}
+              <strong>glucosamine sulphate (1,500 mg/day)</strong> has the most data,{' '}
               <strong>MSM (1.5–3 g/day)</strong> gives modest knee relief, and{' '}
               <strong>omega-3, vitamin C and vitamin D</strong> cover the nutritional side.
               Adequate protein plus vitamin C lets your body build its own collagen. None of
@@ -184,7 +183,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <ShieldAlert className="w-5 h-5 text-primary" />
+                <ShieldAlert aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Why look for an alternative to collagen?
@@ -223,7 +222,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <FlaskConical className="w-5 h-5 text-primary" />
+                <FlaskConical aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 What are the evidence-based alternatives?
@@ -243,9 +242,9 @@ export default function CollagenAlternatives() {
                 .
               </p>
 
-              <h3>Glucosamine sulfate — the most-studied option</h3>
+              <h3>Glucosamine sulphate — the most-studied option</h3>
               <p>
-                <strong>1,500 mg/day</strong> of glucosamine sulfate is the form with the best
+                <strong>1,500 mg/day</strong> of glucosamine sulphate is the form with the best
                 data, though results across trials are inconsistent and NICE does not
                 recommend it. Most glucosamine is made from shellfish shells; vegetarian
                 corn-fermented versions exist. Avoid it if you take warfarin, as it can raise
@@ -311,7 +310,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Scale className="w-5 h-5 text-primary" />
+                <Scale aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Which alternative suits which diet or allergy?
@@ -348,7 +347,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <Dumbbell className="w-5 h-5 text-primary" />
+                <Dumbbell aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 What actually outperforms every supplement?
@@ -375,7 +374,7 @@ export default function CollagenAlternatives() {
                 <li>
                   <strong>An anti-inflammatory eating pattern.</strong> Mediterranean-style
                   eating lowers pain and stiffness scores and supports weight control.{' '}
-                  <Link to="/diet" className="text-primary underline">
+                  <Link to="/guides/diet" className="text-primary underline">
                     Diet guide
                   </Link>
                   .
@@ -393,7 +392,7 @@ export default function CollagenAlternatives() {
           <section className="mb-12">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                <HelpCircle className="w-5 h-5 text-primary" />
+                <HelpCircle aria-hidden="true" className="w-5 h-5 text-primary" />
               </div>
               <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground">
                 Frequently asked questions
@@ -421,14 +420,14 @@ export default function CollagenAlternatives() {
                 Read the collagen guide
               </Link>
               <Link
-                to="/diet"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors"
+                to="/guides/diet"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors"
               >
                 Anti-inflammatory diet
               </Link>
               <Link
                 to="/exercises"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold hover:bg-secondary/20 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-background text-secondary text-sm font-semibold hover:text-foreground transition-colors"
               >
                 Exercise hub
               </Link>

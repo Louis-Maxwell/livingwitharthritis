@@ -6,8 +6,8 @@ import { Link, useLocation } from "react-router-dom";
 import PageHero from "@/components/ui/PageHero";
 import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
-import AnswerBox from "@/components/seo/AnswerBox";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
+import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleCitations from "@/components/blog/ArticleCitations";
@@ -17,24 +17,14 @@ import { sanitizeHtml } from "@/utils/sanitizeHtml";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
-const NSAID_FAQS = [
-  { question: "What is the best painkiller for arthritis?", answer: "There is no single 'best' painkiller — the right choice depends on the type of arthritis, the joints involved, your other health conditions and what else you take. NICE guidance (NG226) recommends topical NSAID gels (such as diclofenac or ibuprofen) as the first-line painkiller for knee and hand osteoarthritis, with oral NSAIDs added at the lowest effective dose if topical treatment isn't enough. Paracetamol is now considered a weak option for osteoarthritis but is still useful for short-term, mild pain." },
-  { question: "Are NSAIDs safe to take every day?", answer: "Long-term daily oral NSAIDs (ibuprofen, naproxen, diclofenac) raise the risk of stomach ulcers, kidney damage, raised blood pressure and cardiovascular events. They should be used at the lowest dose for the shortest time that controls symptoms, almost always with a stomach-protecting tablet (such as omeprazole or lansoprazole) if used for more than a few weeks. Topical NSAID gels are much safer for daily use because very little is absorbed into the bloodstream." },
-  { question: "Can I take paracetamol and ibuprofen together for arthritis?", answer: "They work through different mechanisms, so clinicians sometimes advise combining them — but only within the labelled maximums on the pack / BNF and after checking interactions. Ask a pharmacist or your GP before combining painkillers, especially if you take other medicines or have kidney, stomach or heart problems." },
-  { question: "What's the difference between ibuprofen, naproxen and diclofenac?", answer: "All three are non-steroidal anti-inflammatory drugs (NSAIDs) that block the COX enzymes which drive inflammation and pain. Ibuprofen is short-acting (every 6–8 hours), naproxen is longer-acting (twice daily) and often preferred for arthritis, and diclofenac is potent but carries a higher cardiovascular risk so is usually used as a topical gel rather than tablets. The choice depends on dosing convenience and your individual risk profile." },
-  { question: "Are codeine and tramadol safe for arthritis pain?", answer: "Weak opioids such as codeine, dihydrocodeine and tramadol can help short-term, but NICE no longer recommends routine opioid use for osteoarthritis because of limited benefit and significant risks — constipation, drowsiness, dependence and falls in older adults. They are reserved for short courses when other treatments have failed and a clear plan to stop is agreed." },
-  { question: "Why does my doctor prescribe a stomach-protector with NSAIDs?", answer: "NSAIDs reduce the protective mucus lining of the stomach, increasing the risk of ulcers and bleeding. A proton-pump inhibitor (omeprazole, lansoprazole, esomeprazole) blocks acid production and reduces this risk significantly. Anyone aged over 65, anyone with a history of ulcers, and anyone taking NSAIDs daily for more than a few weeks should be prescribed one." },
-  { question: "Can I use ibuprofen gel and ibuprofen tablets at the same time?", answer: "Topical NSAID absorption into the bloodstream is very low (around 5%), so combining the two is rarely a problem for short-term use. However, your prescriber may still advise against it if you are on a daily oral dose, have kidney problems, or are on other anti-inflammatory or blood-thinning medication. Check with a pharmacist." },
-];
-
 const CONTENT = `
 <h2 id="overview">Painkillers and NSAIDs for arthritis: an overview</h2>
 <p>Painkillers are the most widely used treatments for arthritis in the UK — and the most widely misunderstood. The right medication, at the right dose, for the right length of time can transform daily life. The wrong one, used for too long, can cause stomach bleeding, kidney damage and avoidable cardiovascular events.</p>
 <p>This guide covers the four main groups: <strong>topical NSAIDs</strong>, <strong>oral NSAIDs</strong>, <strong>paracetamol</strong>, and <strong>weak opioids</strong>. It follows NICE guidance (NG226 for osteoarthritis) and the British National Formulary recommendations used in UK clinical practice.</p>
 
-<h2 id="first-line">First-line: topical NSAID gels</h2>
-<p>For knee and hand osteoarthritis, NICE now recommends a <strong>topical NSAID gel</strong> as the first painkiller to try. Diclofenac (Voltarol) and ibuprofen (Nurofen) gels deliver the anti-inflammatory effect directly to the joint, with only about 5% of the drug absorbed into the bloodstream.</p>
-<p>This means most of the benefit with much less of the risk: very low rates of stomach ulcers, kidney problems and cardiovascular events compared with oral tablets. They are well-suited for older adults and anyone with high blood pressure, kidney disease or stomach problems.</p>
+<h2 id="first-line">Topical NSAID gels</h2>
+<p>For knee osteoarthritis, NICE recommends offering a topical NSAID if medicine is needed. For hand osteoarthritis or osteoarthritis in other joints, a topical NSAID is an option to consider.</p>
+<p>Diclofenac gel can cause fewer side effects than tablets because less medicine gets into your body, but side effects can still occur. Check with a pharmacist or prescriber before using an NSAID gel if you have kidney, heart or stomach problems, high blood pressure, or take other medicines.</p>
 <p>To get the most from a topical NSAID:</p>
 <ul>
 <li>Follow the product leaflet for how much gel to apply and how often</li>
@@ -119,7 +109,7 @@ const CONTENT = `
 
 <h2 id="key-takeaways">Key takeaways</h2>
 <ul>
-<li>Topical NSAID gels are first-line for knee and hand osteoarthritis — most of the benefit, very little of the risk.</li>
+<li>For knee osteoarthritis, NICE recommends offering a topical NSAID if medicine is needed. For hand osteoarthritis or osteoarthritis in other joints, consider whether a topical NSAID is suitable. Gels can still cause side effects.</li>
 <li>Oral NSAIDs work but should be used at the lowest dose for the shortest time, almost always with a stomach-protector.</li>
 <li>Paracetamol is helpful as a top-up or for people who can't take NSAIDs; it is no longer first-line.</li>
 <li>Opioids have a very limited role in arthritis pain — short courses only, with a stop plan.</li>
@@ -165,37 +155,26 @@ export default function PainkillersNsaidsGuide() {
           { name: "Guides", item: "/guides" },
           { name: "Painkillers & NSAIDs" },
         ]}
-        faqs={NSAID_FAQS}
         lastReviewed="2026-09-15"
         idPrefix="nsaids-guide"
       />
       <Header />
-      <main id="main-content" className="min-h-screen bg-background">
+      <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
           title="Painkillers & NSAIDs for Arthritis"
           subtitle="Topical gels, oral NSAIDs, paracetamol and opioids — what works, what to avoid, and how to use them safely."
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/painkillers-and-nsaids" />
+          <AeoEnhancement route="/guides/painkillers-and-nsaids" injectSchema={false} hideReviewBadge />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Painkillers and NSAIDs are among the most used arthritis treatments in the UK.
             This guide explains topical gels, oral NSAIDs, paracetamol and weak opioids —
             what NICE recommends, what to avoid long-term, and when to ask for a review.
             Educational information only; check with your GP or pharmacist before changing medicines.
           </p>
-          <AnswerBox question="What is the best painkiller for arthritis?" reviewed="2026-06-13">
-            <p>
-              There is no single "best" painkiller — it depends on which joints are affected
-              and your other health conditions. NICE now recommends <strong>topical NSAID
-              gels</strong> (diclofenac or ibuprofen) as first-line for knee and hand
-              osteoarthritis, with oral NSAIDs added at the lowest effective dose if that
-              isn't enough. Paracetamol and short-course opioids are reserved for specific
-              situations, not routine daily use.
-            </p>
-          </AnswerBox>
           <TableOfContents html={html} />
-          <article className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" dangerouslySetInnerHTML={{ __html: sanitizeHtml(html) }} />
+          <ArticleHtmlWithNextStep html={html} path="/guides/painkillers-and-nsaids" className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-display prose-headings:tracking-tight prose-a:text-primary" />
           <div className="mt-16 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">Continue Reading</h3>
             <div className="grid sm:grid-cols-2 gap-4">

@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 /// <reference types="node" />
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -7,11 +8,13 @@ import { patchShareMeta, rewriteHead } from "../../../scripts/inject-canonicals.
 import {
   HOME_SHELL_HEADING,
   buildStaticArticleInner,
+  composeArticleBody,
   htmlHasFullArticle,
   replaceSeoFallback,
 } from "../../../scripts/static-article-html.mjs";
 import { readEmbeddedBlogArticle } from "@/lib/embeddedBlogArticle";
 import blogSlugs from "@/data/blog-slugs.generated.json";
+import { resolveSeoRedirect } from '@/lib/seoRedirects';
 
 const TEMPLATE = `<!doctype html>
 <html lang="en-GB">
@@ -53,7 +56,7 @@ Prepare a short note covering your diagnosis, the tasks that are hardest, and th
   meta_description: "Managing arthritis while working in the UK.",
   keywords: null,
   author: "Maxwell",
-  author_credentials: "First Contact Practitioner",
+  author_credentials: "Band 8 Advanced Physiotherapy Practitioner",
   reviewed_by: "Maxwell",
   reviewer_credentials: "HCPC PH128483",
   is_published: true,
@@ -105,7 +108,8 @@ describe("static blog HTML for Soft 404s", () => {
 
   it("prerenders every published blog slug and the hand-arthritis exercises page", () => {
     const missing = (blogSlugs as string[]).filter(
-      (slug) => !PRERENDER_ROUTES.includes(`/blog/${slug}`),
+      (slug) => !resolveSeoRedirect(`/blog/${slug}`)
+        && !PRERENDER_ROUTES.includes(`/blog/${slug}`),
     );
     expect(missing).toEqual([]);
     expect(PRERENDER_ROUTES).toContain("/blog/arthritis-and-work-uk");
@@ -171,6 +175,32 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).toContain("Equality Act 2010");
     expect(html).toContain("clip:rect(0 0 0 0)");
     expect(html).not.not.toContain('id="seo-fallback" aria-hidden="true"');
+  });
+
+  it("keeps a full article when a thin where-to-go-next list is attached", () => {
+    const repeated = "Daily living and mobility are scored separately for PIP. ";
+    const html = buildStaticArticleInner({
+      question: "Can you get PIP for arthritis?",
+      answer: "Short answer only.",
+      bodyHtml:
+        '<h2>Where to go next</h2><ul><li><a href="/blog/sex-and-intimacy-with-arthritis">Sex and intimacy</a></li></ul>',
+      article: {
+        title: "Can you get PIP for arthritis?",
+        author: "Louis Maxwell",
+        author_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+        reviewed_by: "Louis Maxwell",
+        reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member",
+        content: `<p>${repeated.repeat(30)} Use the printable PIP evidence diary before the claim form.</p>`,
+      },
+    });
+    expect(html).toContain("PIP evidence diary");
+    expect(html).toContain("disclosed self-review");
+    expect(html).not.toContain("sex-and-intimacy-with-arthritis");
+    expect(html).not.toContain(">Reviewed by Louis Maxwell");
+    expect(composeArticleBody({
+      bodyHtml: "<p>Only a teaser.</p>",
+      article: { content: `<p>${repeated.repeat(30)}</p>` },
+    })).not.toContain("Only a teaser");
   });
 
   it("reads an embedded article only when the slug matches", () => {
@@ -261,7 +291,7 @@ describe("static blog HTML for Soft 404s", () => {
 
   it("unknown blog slug ships Page not found + noindex (never homepage OG)", () => {
     const html = rewriteHead(TEMPLATE, "/blog/this-slug-is-not-published-xyz");
-    expect(html).toContain("Page not found | Living With Arthritis");
+    expect(html).toContain("Page Not Found (404) | Living With Arthritis");
     expect(html).toContain('content="noindex, follow"');
     expect(html).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     expect(html).toContain(
@@ -269,16 +299,35 @@ describe("static blog HTML for Soft 404s", () => {
     );
   });
 
-  it("unknown city /uk paths ship Page not found + noindex (never homepage OG)", () => {
+  it("unknown city or service /uk paths ship Page not found + noindex (never homepage OG)", () => {
     for (const route of [
       "/arthritis-support/not-a-real-city-xyz",
-      "/uk/london/waiting-list-help",
+      "/uk/not-a-real-city-xyz/physiotherapy",
+      "/uk/london/not-a-real-service-xyz",
     ]) {
       const html = rewriteHead(TEMPLATE, route);
-      expect(html, route).toContain("Page not found | Living With Arthritis");
+      expect(html, route).toContain("Page Not Found (404) | Living With Arthritis");
       expect(html, route).toContain('content="noindex, follow"');
       expect(html, route).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     }
+  });
+
+  it("valid /exercises/:joint/for/:condition pages ship unique indexable heads (16 Dec 2026)", () => {
+    const a = rewriteHead(TEMPLATE, "/exercises/knee/for/osteoarthritis");
+    expect(a).toContain("Knee Exercises for Osteoarthritis");
+    expect(a).not.toContain("noindex");
+    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/osteoarthritis");
+    expect(b).toContain("Hip Exercises for Osteoarthritis");
+    expect(b).not.toContain(a.match(/<meta name="description" content="[^"]*"/)?.[0] ?? "impossible");
+    const bad = rewriteHead(TEMPLATE, "/exercises/elbow/for/osteoarthritis");
+    expect(bad).toContain("Page Not Found (404) | Living With Arthritis");
+  });
+
+  it("valid /uk/:city/:service pages ship unique indexable heads (16 Dec 2026)", () => {
+    const html = rewriteHead(TEMPLATE, "/uk/london/waiting-list-help");
+    expect(html).toContain("Waiting-List Help for Arthritis in London");
+    expect(html).not.toContain("noindex");
+    expect(html).not.toContain("Page Not Found");
   });
 
   it("known city hubs ship unique indexable heads (never homepage OG)", async () => {
@@ -292,14 +341,14 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).toContain("Arthritis Support in London");
     expect(html).toContain('content="index, follow"');
     expect(html).not.toContain("noindex");
-    expect(html).toContain('property="og:title" content="Arthritis Support in London"');
+    expect(html).toContain('property="og:title" content="Arthritis Support in London | Living With Arthritis"');
     expect(html).not.toMatch(/Living With Arthritis \| UK charity for arthritis/i);
     expect(html).toContain('id="main-content"');
     expect(html).toContain("not a diagnosis");
     expect(html).toContain("UK national charity");
     expect(html).toContain("/exercises");
     expect(html).toContain("/conditions/rheumatoid-arthritis");
-    expect(html).toContain("/benefits-pip");
+    expect(html).toContain("/guides/benefits-pip");
   });
 
   it("keeps city doorways out of the curated prerender list", () => {
@@ -311,4 +360,141 @@ describe("static blog HTML for Soft 404s", () => {
     expect(PRERENDER_ROUTES).toContain("/arthritis-support");
   });
 
+});
+
+it("replaces the retired urgent advice in the real generated article fallback", () => {
+  const html = rewriteHead(TEMPLATE, "/blog/topical-nsaids-often-overlooked-often-effective");
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const fallback = doc.querySelector("#seo-fallback");
+  expect(fallback?.textContent).not.toContain("New swelling, fever, or rapid loss of function deserve same-week review.");
+  const warning = [...(fallback?.querySelectorAll("li") || [])].find(li => li.textContent?.includes("Ask for an urgent GP appointment or contact NHS 111 where available"));
+  expect(warning?.textContent).toContain("Call 999 in an emergency.");
+  expect([...warning!.querySelectorAll("a")].map(link => link.getAttribute("href"))).toEqual([
+    "https://www.nhs.uk/conditions/septic-arthritis/",
+    "https://www.nhs.uk/symptoms/joint-pain/",
+    "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
+  ]);
+});
+
+it.each(["arthritis-and-gardening-uk", "cooking-with-arthritis-uk"])("uses the separately approved urgent warning in initial HTML for %s", (slug) => {
+  const html = rewriteHead(TEMPLATE, `/blog/${slug}`);
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const fallback = doc.querySelector("#seo-fallback");
+  expect(fallback?.textContent).not.toContain("especially with a fever");
+  const warning = [...(fallback?.querySelectorAll("p") || [])].find(p => p.textContent?.includes("Do not wait for a fever."));
+  expect(warning?.textContent).toContain("if severe pain starts suddenly in one joint");
+  expect([...warning!.querySelectorAll("a")].map(link => link.getAttribute("href"))).toEqual([
+    "https://www.nhs.uk/conditions/septic-arthritis/",
+    "https://www.nhs.uk/symptoms/joint-pain/",
+    "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
+  ]);
+  if (slug === "arthritis-and-gardening-uk") {
+    expect(warning?.textContent).toContain("if a cut becomes red, hot, swollen or painful, or you are unsure about your tetanus protection.");
+  } else {
+    expect(warning?.textContent).toContain("For a very large or deep burn or scald, a burn on the face, genitals or bottom, or a chemical or electrical burn, call 999 or go to A&E immediately. Do not drive yourself. If the burn is not an emergency and you are unsure what to do, contact NHS 111 where available or your local urgent-care service.");
+    expect(fallback?.textContent).not.toContain("Get urgent advice from NHS 111 for a burn larger than your palm, or a deep burn, and call 999 for a severe burn or a fire.");
+  }
+});
+
+it("shows the approved urgent advice and five sources for the Daily Arthritis Planner only", () => {
+  const slug = "daily-arthritis-planner-printable";
+  const route = `/blog/${slug}`;
+  const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
+  const article = readEmbeddedBlogArticle(doc, slug);
+  const embedded = article?.content ?? "";
+  const retired = "a joint becomes hot and swollen and you feel unwell or have a temperature";
+  const oldFooter = "If you feel very unwell, call 999 or go to A&E. For urgent advice, contact NHS 111.";
+  const newFooter = "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service.";
+  const sources = [
+    "https://www.nice.org.uk/guidance/ng219/chapter/recommendations",
+    "https://www.nhs.uk/conditions/septic-arthritis/",
+    "https://www.nhs.uk/symptoms/joint-pain/",
+    "https://www.nidirect.gov.uk/articles/gp-out-hours-service",
+    "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
+  ];
+  for (const body of [doc.querySelector("#seo-fallback")!]) {
+    expect(body.textContent).not.toContain(retired);
+    expect(body.textContent).not.toContain(oldFooter);
+    expect(body.textContent).toContain(newFooter);
+    const warning = [...body.querySelectorAll("p")].filter(p => p.textContent?.includes("Do not wait for a fever."));
+    expect(warning).toHaveLength(1);
+    expect(warning[0].textContent).toContain("your plan is no longer manageable, or you are struggling with daily tasks.");
+    expect(warning[0].textContent).toContain("Go to A&E if you cannot walk or put weight on the joint");
+    expect([...warning[0].querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual(sources);
+  }
+  expect(embedded).not.toContain(retired);
+  expect(embedded).not.toContain(oldFooter.replace("A&E", "A&amp;E"));
+  expect(embedded).toContain(newFooter);
+  expect(embedded).toContain("Do not wait for a fever.");
+  expect(embedded).toContain("Go to A&amp;E if you cannot walk or put weight on the joint");
+  for (const source of sources) expect(embedded).toContain(`href="${source}"`);
+  const unrelatedDoc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/blog/managing-arthritis-flare-ups-at-home"), "text/html");
+  expect(unrelatedDoc.querySelector("#seo-fallback")?.textContent).not.toContain("Sources for urgent joint symptoms:");
+});
+
+
+it("renders the six approved main flare changes without doing the separately held citation swap", () => {
+  const route = "/blog/arthritis-flare-up-what-to-do";
+  const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
+  const text = doc.querySelector("#seo-fallback")?.textContent;
+  const item = readEmbeddedBlogArticle<{ slug?: string; citations: { label: string }[]; direct_answer: string; key_takeaways: string[]; content: string }>(doc, "arthritis-flare-up-what-to-do")!;
+  const pairs = [
+  [
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.",
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow your agreed flare plan. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+  ],
+  [
+    "A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.",
+    "Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever."
+  ],
+  [
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. In the first 24–72 hours: protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your rheumatology team, and rest before you crash. Contact your GP, rheumatology advice line or NHS 111 if you have fever, a single very hot red joint, or symptoms that keep worsening.",
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow the plan agreed with your rheumatology team. In the first 24–72 hours, protect sore joints, keep gently moving if you can, use cold for swelling or heat for stiffness, and take short rests. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+  ],
+  [
+    "Fever, feeling systemically unwell, or a single joint that is extremely hot, red and swollen (infection must be ruled out)",
+    "Ask for an urgent GP appointment or contact NHS 111 where available if severe pain starts suddenly in one joint, a painful joint becomes hot and swollen, the skin around a painful joint changes colour, or the joint suddenly becomes hard to move. Get urgent advice if you have joint pain and feel unwell, feverish or shivery. Do not wait for a fever. In Northern Ireland, contact your GP or the GP out-of-hours service."
+  ],
+  [
+    "Use NHS 111 for urgent advice, or 999 / A&E if you feel severely unwell. Pair self-management with our longer flare-up guide and pain relief guide.",
+    "Go to A&E if you cannot walk or put weight on the joint, or if you have severe joint pain after a fall or injury. Call 999 in a life-threatening emergency. Pair self-management with our longer flare-up guide and pain relief guide."
+  ],
+  [
+    "If you feel very unwell, call 999 or go to A&E. For urgent advice, contact NHS 111.",
+    "Call 999 in a life-threatening emergency. For urgent advice, contact your GP or NHS 111 where available. In Northern Ireland, contact your GP or the GP out-of-hours service."
+  ]
+];
+  for (const [old, revised] of pairs) {
+    expect(text).not.toContain(old);
+    expect(text).toContain(revised);
+  }
+  expect(item.direct_answer).toBe(pairs[0][1]);
+  expect(item.key_takeaways).toContain(pairs[1][1]);
+  expect(item.content).toContain(pairs[2][1]);
+  expect(item.content).toContain(pairs[3][1]);
+  // The existing links split the closing paragraph; compare its exact HTML.
+  const closingHtml = pairs[4][1]
+    .replace("A&E", "A&amp;E")
+    .replace("flare-up guide", '<a href="/arthritis-flare-ups">flare-up guide</a>')
+    .replace("pain relief guide", '<a href="/guides/arthritis-pain-relief">pain relief guide</a>');
+  expect(item.content).toContain(closingHtml);
+  expect(item.content).toContain(pairs[5][1]);
+  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
+  for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
+    expect([...doc.querySelectorAll("#seo-fallback a")].some(a => a.getAttribute("href") === url)).toBe(true);
+  }
+});
+
+it("aligns the reviewed home article and flare hub takeaways without changing later urgent advice", () => {
+  const urgent = "Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever.";
+  const slug = "managing-arthritis-flare-ups-at-home";
+  const home = new DOMParser().parseFromString(rewriteHead(TEMPLATE, `/blog/${slug}`), "text/html");
+  const item = readEmbeddedBlogArticle<{ slug?: string; direct_answer: string; key_takeaways: string[]; content: string }>(home, slug)!;
+  expect(item.direct_answer).toContain(`${urgent} Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.`);
+  expect(item.key_takeaways).toContain(urgent);
+  expect(item.content).toContain("Seek urgent medical advice for sudden severe joint pain or swelling, a hot or red joint");
+  expect(home.querySelector("#seo-fallback")?.textContent).toContain(urgent);
+  const hub = new DOMParser().parseFromString(rewriteHead(TEMPLATE, "/arthritis-flare-ups"), "text/html");
+  expect(hub.querySelector("#seo-fallback")?.textContent).toContain(`${urgent} Go to A&E if you cannot walk or put weight on the joint.`);
+  expect(hub.querySelector("#seo-fallback")?.textContent).not.toContain("A single hot, swollen joint with fever");
 });

@@ -122,8 +122,9 @@ const articleJsonLd = {
   dateModified: '2026-08-22',
   author: {
     '@type': 'Person',
-    name: 'Maxwell',
-    jobTitle: 'First Contact Practitioner — Chartered Physiotherapist',
+    '@id': 'https://livingwitharthritis.org.uk/authors/maxwell#person',
+    name: 'Louis Maxwell',
+    jobTitle: 'Band 8 Advanced Physiotherapy Practitioner',
     identifier: 'HCPC PH128483',
     affiliation: {
       '@type': 'Organization',
@@ -215,7 +216,7 @@ export default function KneeOsteoarthritisExercises() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-dvh bg-background">
       <SeoHead
         title="Knee Arthritis Exercises for Pain"
         description="Knee arthritis exercises for strength and mobility, including seated leg raises, walking and water exercise, with practical safety advice."
@@ -235,7 +236,7 @@ export default function KneeOsteoarthritisExercises() {
       />
 
       {/* Hero */}
-      <section className="bg-secondary/30 border-b border-border/15 py-12">
+      <section className="bg-secondary/20 border-b border-border/15 py-12">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <div className="mb-6">
             <Badge variant="secondary" className="bg-background text-primary border-0">
@@ -251,7 +252,7 @@ export default function KneeOsteoarthritisExercises() {
           </p>
           <div className="flex flex-wrap gap-3">
             <Button asChild>
-              <a href="#tier1">See best exercises <ArrowRight className="ml-2 h-4 w-4" /></a>
+              <a href="#tier1">See best exercises <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" /></a>
             </Button>
             <Button asChild variant="outline">
               <Link to="/diet/foods-to-avoid-with-arthritis">Diet guide for knee pain</Link>
@@ -266,14 +267,14 @@ export default function KneeOsteoarthritisExercises() {
           <div className="mb-6">
             <MedicalReviewBadge
               reviewer="Maxwell"
-              title="First Contact Practitioner"
+              title="Band 8 Advanced Physiotherapy Practitioner"
               credential="HCPC PH128483"
               authorSlug="maxwell"
               date="Reviewed June 2026"
             />
           </div>
           <AeoEnhancement route="/blog/knee-arthritis-exercises-uk" />
-          <EducationalDisclaimerBox />
+          <EducationalDisclaimerBox lastReviewed="2026-06-21" />
           <TopicClusterNav path="/blog/knee-arthritis-exercises-uk" />
           <AnswerBox
             question="What are the best exercises for knee arthritis?"
@@ -289,7 +290,7 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* Hero image */}
-      <section className="bg-secondary/30 border-y border-border/15 py-10">
+      <section className="bg-secondary/20 border-y border-border/15 py-10">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px]">
           <img
             src={heroImage}
@@ -308,7 +309,7 @@ export default function KneeOsteoarthritisExercises() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Zap className="h-3 w-3 mr-1 inline" /> Tier 1
+              <Zap aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Tier 1
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Core exercises to consider
@@ -322,7 +323,7 @@ export default function KneeOsteoarthritisExercises() {
             {tier1Exercises.map((ex) => (
               <Card key={ex.title} className="p-8 border border-border/40">
                 <div className="flex items-start gap-4 mb-4">
-                  <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-0.5" />
+                  <CheckCircle2 aria-hidden="true" className="h-6 w-6 text-primary shrink-0 mt-0.5" />
                   <div className="flex-1">
                     <h3 className="font-display text-2xl font-bold mb-2">{ex.title}</h3>
                     <Badge variant="outline" className="mb-4">
@@ -347,11 +348,11 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* Tier 2 */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-background text-primary border-0">
-              <Droplet className="h-3 w-3 mr-1 inline" /> Tier 2
+              <Droplet aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Tier 2
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Additional strength exercises
@@ -377,7 +378,7 @@ export default function KneeOsteoarthritisExercises() {
         <div className="container mx-auto px-6 md:px-12 max-w-[1000px]">
           <div className="mb-10">
             <Badge variant="secondary" className="mb-4 bg-destructive/10 text-destructive border-0">
-              <AlertCircle className="h-3 w-3 mr-1 inline" /> Avoid
+              <AlertCircle aria-hidden="true" className="h-3 w-3 mr-1 inline" /> Avoid
             </Badge>
             <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
               Exercises to modify when needed
@@ -402,7 +403,7 @@ export default function KneeOsteoarthritisExercises() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 lg:py-24 bg-secondary/30 border-y border-border/15">
+      <section className="py-16 lg:py-24 bg-secondary/20 border-y border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[900px]">
           <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-8">
             Frequently asked questions
@@ -466,7 +467,7 @@ export default function KneeOsteoarthritisExercises() {
           <div className="grid md:grid-cols-3 gap-5">
             <Link
               to="/diet/foods-to-avoid-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Foods to avoid with arthritis</h3>
               <p className="text-sm text-muted-foreground">
@@ -475,7 +476,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/supplements"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Supplements for joint support</h3>
               <p className="text-sm text-muted-foreground">
@@ -484,7 +485,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/conditions/knee-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Knee arthritis overview</h3>
               <p className="text-sm text-muted-foreground">
@@ -493,7 +494,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/conditions/osteoarthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Osteoarthritis guide</h3>
               <p className="text-sm text-muted-foreground">
@@ -502,7 +503,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/diet/mediterranean-diet-for-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Mediterranean 7-day plan</h3>
               <p className="text-sm text-muted-foreground">
@@ -511,7 +512,7 @@ export default function KneeOsteoarthritisExercises() {
             </Link>
             <Link
               to="/living-with-arthritis"
-              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/40 transition-colors"
+              className="block p-6 border border-border/40 rounded-lg hover:bg-secondary/20 transition-colors"
             >
               <h3 className="font-display text-lg font-bold mb-2">Living with arthritis</h3>
               <p className="text-sm text-muted-foreground">

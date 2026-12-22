@@ -1,8 +1,11 @@
 /**
- * Clinical review helpers. All published blog guides were clinically reviewed
- * by Louis Maxwell (HCPC PH128483) in October 2026, so blog guides no longer
- * carry a pending state. `BlogReviewStatus` remains for the separate library
- * topic review flow (src/data/libraryReview.ts).
+ * Clinical review helpers. A blog guide counts as clinically reviewed only
+ * where a verified reviewer (Louis Maxwell, HCPC PH128483) and a recorded
+ * review date are both present on that post; guides without that record
+ * must not claim clinical review (full check, 14 Dec 2026: 383 of 588
+ * published posts recorded, 205 unrecorded — no blanket stamping).
+ * `BlogReviewStatus` also serves the library topic review flow
+ * (src/data/libraryReview.ts).
  */
 export const BLOG_REVIEW_STATUSES = ["reviewed", "pending"] as const;
 export type BlogReviewStatus = (typeof BLOG_REVIEW_STATUSES)[number];
@@ -39,3 +42,25 @@ export function isVerifiedMaxwellReviewer(
   const n = (name || "").replace(/\s+/g, " ").trim();
   return /\bmaxwell\b/i.test(n) && /\bPH128483\b/i.test(credentials || "");
 }
+
+function personKey(name: string | null | undefined): string {
+  return (name || "").toLowerCase().replace(/[^a-z]+/g, " ").trim();
+}
+
+/**
+ * True when the named author and reviewer are the same person.
+ * That review is a disclosed self-review, not an independent clinical review.
+ */
+export function isDisclosedSelfReview(
+  author: string | null | undefined,
+  reviewer: string | null | undefined,
+): boolean {
+  const a = personKey(author);
+  const r = personKey(reviewer);
+  if (!a || !r) return false;
+  if (a === r) return true;
+  return /\bmaxwell\b/.test(a) && /\bmaxwell\b/.test(r);
+}
+
+export const SELF_REVIEW_DISCLOSURE =
+  "This is a disclosed self-review by the author, not an independent clinical review.";
