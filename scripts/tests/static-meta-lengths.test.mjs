@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { normalizeStaticMeta } from '../lib/meta-lengths.mjs';
-import { SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, OWNER_APPROVED_EXACT_TITLE } from '../../src/lib/technicalSeo.mjs';
+import { SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, isOwnerApprovedExactTitle } from '../../src/lib/technicalSeo.mjs';
 import { patchShareMeta } from '../inject-canonicals.mjs';
 
 test('crawler title preserves the subject before shortening the brand', () => {
@@ -59,7 +59,7 @@ test('stored head-data titles and descriptions fit the live limits', () => {
     for (const [route, entry] of Object.entries(data)) {
       if (!entry || typeof entry !== 'object') continue;
       // Sole exemption: the owner-approved exact diabetes title (74 chars).
-      if (typeof entry.title === 'string' && entry.title.length > SEO_TITLE_MAX && entry.title !== OWNER_APPROVED_EXACT_TITLE) {
+      if (typeof entry.title === 'string' && entry.title.length > SEO_TITLE_MAX && !isOwnerApprovedExactTitle(entry.title)) {
         violations.push(`${file} ${route} title ${entry.title.length} > ${SEO_TITLE_MAX}`);
       }
       if (typeof entry.description === 'string' && entry.description.length > SEO_DESCRIPTION_MAX) {
