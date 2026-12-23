@@ -155,7 +155,8 @@ describe("Article evidence and FAQ visibility", () => {
     await waitFor(() => {
       expect(screen.getAllByText("When can I drive after a hip replacement?")).toHaveLength(1);
       expect(screen.getAllByText("How long will I need crutches or a walking frame after hip replacement?")).toHaveLength(1);
-      expect(screen.getAllByText(/not a promise about your operation/i).length).toBeGreaterThan(0);
+      expect(screen.getByText(/use these stages to plan questions for your team, not as deadlines/i)).toBeVisible();
+      expect(screen.getByText(/this timeline is for adults recovering from a planned first hip replacement/i)).toBeVisible();
     });
   });
 });
