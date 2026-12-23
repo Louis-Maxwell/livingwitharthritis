@@ -1156,6 +1156,10 @@
   --mobile-sticky-stack: calc(var(--mobile-bottom-nav) + 12rem + env(safe-area-inset-bottom, 0px));
 }
 
+.condition-hero-landmark {
+  scroll-margin-block-start: var(--condition-skip-clearance, 0px);
+}
+
 @media (max-width: 1023px) {
   /* Keep last paragraph / CTAs clear of stacked sticky bars */
   main,
