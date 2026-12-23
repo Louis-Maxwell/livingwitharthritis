@@ -5,7 +5,7 @@ describe("targeted safety source corrections", () => {
   it("does not suggest waiting six weeks before assessment for persistent swelling", () => {
     const j = post("signs-rheumatoid-arthritis-early-stages");
     expect(j.direct_answer).toContain("Persistent unexplained joint swelling needs prompt assessment");
-    expect(j.content).toContain("blood tests should not hold up an urgent referral");
+    expect(j.content).toContain("Normal or negative blood results do not make an urgent referral less urgent, and tests should not delay it.");
     expect(j.content).not.toContain("symptoms persist over 6 weeks");
   });
   it("separates urgent joint assessment from possible sepsis escalation", () => {
