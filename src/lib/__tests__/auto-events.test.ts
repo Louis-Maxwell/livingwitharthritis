@@ -80,6 +80,27 @@ describe("installAutoEvents", () => {
     link.click(); link.click();
     expect(w().gtag.mock.calls.filter(call => call[1] === "resource_download")).toHaveLength(2);
   });
+  it("does not mark a tool seen until a new interaction passes consent", () => {
+    installAutoEvents();
+    const original = window.location.href;
+    window.history.replaceState(null, "", "/tools/waiting-time");
+    try {
+      const button = document.createElement("button");
+      document.body.appendChild(button);
+      localStorage.removeItem("lwa_cv3");
+      button.click();
+      expect(w().gtag).not.toHaveBeenCalled();
+      localStorage.setItem("lwa_cv3", JSON.stringify({ a: true }));
+      expect(w().gtag).not.toHaveBeenCalled();
+      button.click();
+      button.click();
+      const events = w().gtag.mock.calls.filter(call => call[1] === "tool_use");
+      expect(events).toHaveLength(1);
+      expect(events[0][2]).toMatchObject({ tool_name: "waiting_time_calculator", interaction: "click" });
+    } finally {
+      window.history.replaceState(null, "", original);
+    }
+  });
   it("records the footer social email icon once, as helpline_engagement only", () => {
     installAutoEvents();
     const link = a("mailto:info@livingwitharthritis.org.uk");
