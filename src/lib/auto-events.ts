@@ -105,8 +105,11 @@ export function installAutoEvents(doc: Document = document): void {
     if (e.type === "click" && !target?.closest?.("button, [role='button'], input, select, label")) return;
     const key = `${window.location.pathname}|${tool}`;
     if (usedTools.has(key)) return;
-    usedTools.add(key);
-    trackEvent("tool_use", { tool_name: tool, interaction: e.type, page_path: window.location.pathname });
+    // A non-consenting interaction is neither sent nor replayed. If someone
+    // later consents and uses the tool again, count that new interaction.
+    if (trackEvent("tool_use", { tool_name: tool, interaction: e.type, page_path: window.location.pathname })) {
+      usedTools.add(key);
+    }
   };
   for (const type of ["click", "change", "submit"]) doc.addEventListener(type, onToolInteraction, { capture: true });
 
