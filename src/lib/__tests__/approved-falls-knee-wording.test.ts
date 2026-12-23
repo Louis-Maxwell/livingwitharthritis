@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { conditionBySlug, exerciseConditionIntro, jointSlugs } from "@/data/exerciseConditionRecommendations";
 import { PAGE_AEO } from "@/data/page-aeo";
-import { currentFeedEntries } from "../../../scripts/generate-llms-full.mjs";
+import { buildHeadDataSections, currentFeedEntries } from "../../../scripts/generate-llms-full.mjs";
 import { headDataFor } from "../../../scripts/inject-canonicals.mjs";
 
 const route = "/guides/fall-prevention-older-adults";
@@ -26,10 +26,10 @@ describe("Approved falls and knee exercise wording", () => {
     const visible = PAGE_AEO[route];
     const source = read("src/pages/guides/FallPreventionOlderAdults.tsx");
     const staticPage = headDataFor(route);
-    const digest = currentFeedEntries([route])[route].answer;
-    const snapshot = JSON.parse(read("scripts/data/rendered-bodies.json"))[route];
+    const digest = buildHeadDataSections(currentFeedEntries([route]), new Set([route])).join("\n");
+    const snapshot = JSON.parse(read("scripts/data/rendered-bodies.overrides.json"))[route];
     expect(visible.takeaways).toContain(approved[0]);
-    for (const answer of [visible.answer, staticPage.answer, digest, read("public/llms-full.txt")]) {
+    for (const answer of [visible.answer, staticPage.answer, digest]) {
       expect(answer).toContain(approved[0]);
       expect(answer).not.toContain(before[0]);
     }
