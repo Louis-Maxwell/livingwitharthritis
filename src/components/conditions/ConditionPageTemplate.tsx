@@ -3,7 +3,7 @@ import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
 import { hasPriorityDirectAnswer } from "@/lib/priorityDirectAnswer";
 import { recordedRouteReview } from "@/lib/routeSchema";
 import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
-import { Fragment, Suspense, type ReactNode, type ElementType } from "react";
+import { Fragment, Suspense, useLayoutEffect, useRef, type ReactNode, type ElementType } from "react";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Helmet } from "react-helmet-async";
@@ -165,6 +165,31 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
   const heroInMain = data.slug === "fibromyalgia";
   const HeroAndBody = heroInMain ? "main" : Fragment;
   const Body = heroInMain ? "div" : "main";
+  const landmarkRef = useRef<HTMLElement>(null);
+
+  useLayoutEffect(() => {
+    if (!heroInMain) return;
+    const landmark = landmarkRef.current;
+    const header = document.querySelector<HTMLElement>("header[role='banner']");
+    if (!landmark || !header) return;
+
+    // A skip-link jump must leave its first focusable link below the actual
+    // sticky header, including after the logo, wrapping or viewport changes.
+    const syncClearance = () => {
+      const pixels = getComputedStyle(header).position === "sticky"
+        ? Math.ceil(header.getBoundingClientRect().height) + 8
+        : 0;
+      landmark.style.setProperty("--condition-skip-clearance", `${pixels}px`);
+    };
+    syncClearance();
+    const resize = typeof ResizeObserver !== "undefined" ? new ResizeObserver(syncClearance) : undefined;
+    resize?.observe(header);
+    window.addEventListener("resize", syncClearance);
+    return () => {
+      resize?.disconnect();
+      window.removeEventListener("resize", syncClearance);
+    };
+  }, [heroInMain]);
 
   return (
     <>
@@ -216,7 +241,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           segments={[{ label: "Conditions", href: "/#conditions" }, { label: data.name }]}
         />
 
-        <HeroAndBody {...(heroInMain ? { id: "main-content", tabIndex: -1, className: "condition-hero-landmark" } : {})}>
+        <HeroAndBody {...(heroInMain ? { id: "main-content", tabIndex: -1, className: "condition-hero-landmark", ref: landmarkRef } : {})}>
         {/* Hero */}
         <div className="relative bg-gradient-to-br from-primary/8 via-background to-primary/5 border-b border-border/20 overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/6 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl pointer-events-none" />
