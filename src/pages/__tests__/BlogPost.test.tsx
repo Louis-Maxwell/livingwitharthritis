@@ -58,6 +58,7 @@ vi.mock("@/components/TableOfContents", () => ({
 
 import { useBlogArticle } from "@/hooks/useBlogArticle";
 import { loadMarkdownParser } from "@/lib/markdownParser";
+import sjogrensFatigue from "@/content/blog/posts/fatigue-and-sjogrens-disease.json";
 
 // Fixtures are markdown; load the on-demand parser up front so renders are synchronous.
 beforeAll(async () => {
@@ -134,6 +135,22 @@ describe("BlogPost Page", () => {
     // .print-only citation block (CSS-hidden on screen, jsdom doesn't apply
     // @media print so both are queryable here) — assert at least one match.
     expect(screen.getAllByText(/Reviewed by Maxwell/).length).toBeGreaterThan(0);
+  });
+
+  it("keeps the approved Sjögren’s fatigue lead separate from the search description", async () => {
+    (useBlogArticle as ReturnType<typeof vi.fn>).mockReturnValue({
+      data: sjogrensFatigue,
+      isLoading: false,
+      isSuccess: true,
+      isError: false,
+    });
+
+    await renderBlogPost(sjogrensFatigue.slug);
+    const lead = screen.getByRole("heading", { level: 1, name: sjogrensFatigue.title }).nextElementSibling;
+    expect(lead?.textContent).toBe(sjogrensFatigue.excerpt);
+    expect(lead?.textContent).not.toBe(sjogrensFatigue.meta_description);
+    await waitFor(() => expect(document.querySelector('meta[name="description"]'))
+      .toHaveAttribute("content", sjogrensFatigue.meta_description));
   });
 
   it("renders publish date in en-GB format", async () => {

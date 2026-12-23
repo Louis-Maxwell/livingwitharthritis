@@ -579,7 +579,7 @@ const BlogPost = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-[65ch] text-pretty">
-                {illustratedGout ? article.excerpt : metaDesc}
+                {(illustratedGout || slug === "fatigue-and-sjogrens-disease") ? article.excerpt : metaDesc}
               </p>
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 flex-wrap">
