@@ -410,13 +410,13 @@ const HeaderContent = () => {
               : "bg-background border-b border-border/20 xl:border-b-border"
           }`}
         >
-          <div className="mx-auto px-6 md:px-10 max-w-[1400px]">
-            {/* Desktop-only row: on phones it held nothing but a spacer and
-                left a 46px blank band above every page's first section. */}
-            <div className="hidden xl:flex justify-between items-center h-14">
+          <div className="mx-auto px-6 md:px-10 xl:px-4 max-w-[1400px]">
+            {/* Keep the usual horizontal row at desktop sizes, with room to
+                wrap if a visitor uses an unusually large or wide font. */}
+            <div className="hidden xl:flex justify-center items-center min-h-14 py-1">
 
               {/* Desktop nav */}
-              <nav className="hidden xl:flex items-center gap-1 2xl:gap-2 mx-auto tracking-normal" aria-label="Main navigation">
+              <nav className="hidden xl:flex flex-wrap justify-center items-center gap-0.5 2xl:gap-1 mx-auto tracking-normal" aria-label="Main navigation">
                 {navLinks.map((link, index) => {
                   const active = link.label === activeNavLabel;
                   const open = activeDropdown === link.label;
@@ -445,7 +445,7 @@ const HeaderContent = () => {
                     "aria-expanded": link.subs ? open : undefined,
                     "aria-haspopup": link.subs ? ("true" as const) : undefined,
                     "aria-current": active ? ("page" as const) : undefined,
-                    className: `relative min-h-11 shrink-0 whitespace-nowrap px-2 2xl:px-3 text-[15px] 2xl:text-[16px] font-bold rounded-lg transition-colors duration-200 cursor-pointer flex items-center gap-1 ${
+                    className: `relative min-h-11 shrink-0 whitespace-nowrap px-1.5 2xl:px-2 text-[15px] 2xl:text-[16px] font-bold rounded-lg transition-colors duration-200 cursor-pointer flex items-center gap-1 ${
                       open
                         ? "text-primary bg-primary/5"
                         : active
@@ -574,7 +574,7 @@ const HeaderContent = () => {
                   href={GOFUNDME_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[15px] 2xl:text-[16px] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  className="ms-1 2xl:ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[15px] 2xl:text-[16px] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
                 >
                   <Heart className="h-3.5 w-3.5" aria-hidden="true" />
                   Donate Now
@@ -583,7 +583,7 @@ const HeaderContent = () => {
                 {/* Ways to Help */}
                 <Link
                   to="/ways-to-help"
-                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-2 text-[15px] 2xl:text-[16px] font-bold text-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
+                  className="ms-1 2xl:ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-1.5 2xl:px-2 text-[15px] 2xl:text-[16px] font-bold text-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
                 >
                   Ways to Help
                 </Link>
@@ -719,4 +719,3 @@ export default function Header() {
   const insideSiteLayout = useContext(SiteHeaderContext);
   return insideSiteLayout ? null : <HeaderContent />;
 }
-
