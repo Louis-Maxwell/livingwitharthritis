@@ -9,6 +9,7 @@ import { useEffect } from "react";
 import {
   conditionBySlug,
   conditions,
+  exerciseConditionIntro,
   jointSlugs,
   jointLabel,
   type JointSlug,
@@ -164,7 +165,7 @@ const ExerciseConditionPage = () => {
             {jointName} Exercises for {cond.name}
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            {cond.whyMovementHelps}
+            {exerciseConditionIntro(joint, cond)}
           </p>
         </header>
 
