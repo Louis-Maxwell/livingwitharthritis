@@ -29,14 +29,17 @@ describe("static and hydrated article table semantics", () => {
     expect(result).toContain('rowspan="2"');
   });
 
-  it("keeps the published recovery milestones table equivalent before hydration", () => {
+  it("keeps the six recovery stages as equivalent headings before and after hydration", () => {
     const post = JSON.parse(readFileSync(resolve("src/content/blog/posts/hip-replacement-recovery-week-by-week.json"), "utf8"));
-    const result = renderArticleHtml(post.content);
-    const headers = scopes(result);
-    expect(headers.length).toBeGreaterThan(2);
-    expect(headers.slice(0, 2).map((h) => h.scope)).toEqual(["col", "col"]);
-    expect(headers.slice(2).every((h) => h.scope === "row")).toBe(true);
-    expect(headers).toEqual(scopes(sanitizeHtml(post.content)));
+    const stageHeadings = (html: string) => {
+      const root = document.createElement("div");
+      root.innerHTML = html;
+      expect(root.querySelector("#hip-recovery-opening table")).toBeNull();
+      return [...root.querySelectorAll("#hip-recovery-opening h3")].map((heading) => heading.textContent);
+    };
+    const expected = ["First few days", "Weeks 1 to 2", "Weeks 3 to 6", "Around week 6", "Weeks 6 to 12", "After 12 weeks"];
+    expect(stageHeadings(renderArticleHtml(post.content))).toEqual(expected);
+    expect(stageHeadings(sanitizeHtml(post.content))).toEqual(expected);
   });
 
   it("does not promote data cells or allow scripts through", () => {

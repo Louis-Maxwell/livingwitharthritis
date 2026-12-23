@@ -15,10 +15,16 @@ export const BRAND_SUFFIX = ' | Living With Arthritis';
  * /blog/diabetes-arthritis-frailty-feet-uk. At 74 characters it exceeds the
  * 60-character limit, but it is kept verbatim — suffix included — by both
  * the static generator (fitSeoTitle) and the runtime (enforceTitle in
- * seoMeta.ts) so the two never drift. This is the only exemption.
+ * seoMeta.ts) so the two never drift.
  */
 export const OWNER_APPROVED_EXACT_TITLE =
   'Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis';
+
+// Keep this approved 61-character title verbatim in the static and hydrated heads.
+const APPROVED_HIP_RECOVERY_TITLE = 'Hip Replacement Recovery Week by Week | Living With Arthritis';
+export function isOwnerApprovedExactTitle(title) {
+  return title === OWNER_APPROVED_EXACT_TITLE || title === APPROVED_HIP_RECOVERY_TITLE;
+}
 
 /** Last-resort cut at a word boundary, with an ellipsis. */
 export function truncateOnWord(text, max) {
@@ -78,7 +84,7 @@ export function shortenTitle(value, max = SEO_TITLE_MAX) {
  */
 export function fitSeoTitle(value, { brand = true } = {}) {
   const raw = cleanBrand(value).replace(/\s+/g, ' ').trim();
-  if (raw === OWNER_APPROVED_EXACT_TITLE) return raw;
+  if (isOwnerApprovedExactTitle(raw)) return raw;
   const headline = raw.endsWith(BRAND_SUFFIX) ? raw.slice(0, -BRAND_SUFFIX.length).trim() : raw;
   if (!headline) return brand ? BRAND_SUFFIX.slice(3) : '';
   if (brand || raw.endsWith(BRAND_SUFFIX)) {

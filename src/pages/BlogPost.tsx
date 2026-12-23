@@ -64,6 +64,7 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import { getClusterForPath } from "@/data/topicClusters";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
+import { HIP_RECOVERY_SLUG, HIP_RECOVERY_URGENT_ID, splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
@@ -213,6 +214,40 @@ const BlogPost = () => {
   const viewCount = useBlogViews(redirectTo ? undefined : slug);
   const markdownReady = useMarkdownParserReady(needsMarkdownParser(article?.content));
 
+  // The hip guide's early safety jump must clear the actual banner height,
+  // including translated/enlarged navigation that wraps to another line.
+  useEffect(() => {
+    if (slug !== HIP_RECOVERY_SLUG || !article || !markdownReady) return;
+    const heading = document.getElementById(HIP_RECOVERY_URGENT_ID);
+    const banner = document.querySelector<HTMLElement>('header[role="banner"]');
+    if (!heading) return;
+    const hash = `#${HIP_RECOVERY_URGENT_ID}`;
+    const setClearance = () => {
+      const sticky = banner && getComputedStyle(banner).position === "sticky";
+      const padding = Math.ceil(sticky ? banner.getBoundingClientRect().height : 0) + 12;
+      heading.style.scrollMarginTop = `${padding}px`;
+      return padding;
+    };
+    setClearance();
+    // A fragment in an initial SPA request may have had no target before render.
+    const frame = window.requestAnimationFrame(() => {
+      if (window.location.hash === hash) heading.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+    const resize = typeof ResizeObserver === "function" ? new ResizeObserver(() => {
+      const top = heading.getBoundingClientRect().top;
+      const padding = setClearance();
+      if (window.location.hash === hash && top >= 0 && top < padding - 1) {
+        heading.scrollIntoView({ block: "start", behavior: "instant" });
+      }
+    }) : null;
+    if (banner) resize?.observe(banner);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      resize?.disconnect();
+      heading.style.removeProperty("scroll-margin-top");
+    };
+  }, [slug, article, markdownReady]);
+
   // Persist last-read immediately for "Continue reading" on /blog.
   useEffect(() => {
     if (!slug || redirectTo || !article) return;
@@ -259,12 +294,13 @@ const BlogPost = () => {
   const faqs = extractFaqs(htmlContent);
   const bodyForRender = renderCallouts(illustratedGout ? htmlContent : stripQuestionHeadings(htmlContent));
   const htmlWithIds = addHeadingIds(bodyForRender);
+  const { opening: hipOpening, body: articleBodyHtml } = splitHipRecoveryOpening(slug, htmlWithIds);
   // Do not separate a heading from its explanation or cut an authored wrapper.
-  const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(htmlWithIds);
+  const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(articleBodyHtml);
   const splitAt = htmlBeforeStrip.length;
   // Second split at the section boundary (<h2>) closest to the halfway point,
   // for the prerendered "Recommended next step" module.
-  const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, htmlWithIds.length / 2 - splitAt);
+  const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
   const cover = coverFromFile(article.cover);
@@ -601,7 +637,14 @@ const BlogPost = () => {
           <div className="mb-6 print:hidden"><MedicalDisclaimerStrip variant="short" /></div>
           <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-10 lg:items-start">
           <div className="min-w-0 max-w-[760px]">
-          {directAnswer && (
+          {hipOpening && (
+            <div
+              itemProp="articleBody"
+              className="blog-prose prose prose-lg mb-6 max-w-[68ch] text-foreground/90 prose-headings:font-display prose-headings:text-foreground prose-headings:font-bold prose-headings:scroll-mt-24 prose-h2:text-[1.4rem] prose-h3:text-lg prose-p:leading-[1.75] prose-a:text-primary prose-a:underline"
+              dangerouslySetInnerHTML={{ __html: sanitizeHtml(hipOpening) }}
+            />
+          )}
+          {!hipOpening && directAnswer && (
             <AnswerBox
               question={slug === "pip-for-arthritis-uk" ? PIP_ANSWER_HEADING : article.title.replace(/[?.!]+$/, "").trim() + "?"}
             >
@@ -665,7 +708,7 @@ const BlogPost = () => {
           <section
             aria-label="Article body"
             itemProp="articleBody"
-            className="blog-prose prose prose-lg max-w-[68ch] text-foreground/90
+            className={`blog-prose prose prose-lg max-w-[68ch] text-foreground/90
               prose-headings:font-display prose-headings:text-foreground prose-headings:font-bold prose-headings:scroll-mt-24
               prose-h2:text-[1.4rem] prose-h2:md:text-[1.6rem] prose-h2:mt-8 prose-h2:mb-3 prose-h2:pb-2 prose-h2:border-b prose-h2:border-border/15
               prose-h3:text-lg prose-h3:md:text-xl prose-h3:mt-6 prose-h3:mb-2
@@ -675,7 +718,7 @@ const BlogPost = () => {
               prose-a:text-primary prose-a:font-medium prose-a:underline prose-a:underline-offset-3 prose-a:decoration-primary/30 hover:prose-a:decoration-primary prose-a:transition-colors
               prose-blockquote:border-l-[3px] prose-blockquote:border-l-primary prose-blockquote:bg-primary/[0.03] prose-blockquote:rounded-r-lg prose-blockquote:py-4 prose-blockquote:px-6 prose-blockquote:not-italic prose-blockquote:text-foreground/85 prose-blockquote:font-medium prose-blockquote:my-8
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
-              prose-ul:my-4 prose-ol:my-4"
+              prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-32 lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-60" : ""}`}
           >
             <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlBeforeStrip)) }} />
             {htmlAfterStrip && relatedImages[0] && (
