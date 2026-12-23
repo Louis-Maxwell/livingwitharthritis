@@ -33,6 +33,22 @@ describe('the one-off December 2026 site logo', () => {
     expect(showRegularSiteLogoOnServer()).toBe(false);
   });
 
+  it('does not capture a temporary logo into the mounted Chromium snapshot', () => {
+    const { page } = clock('2026-12-23T12:00:00.000Z');
+    Object.assign(page, { __PRERENDER_INJECTED__: { prerender: true } });
+    expect(showSeasonalSiteLogo()).toBe(false);
+    const check = vi.fn();
+    subscribeToSeasonalSiteLogo(check)();
+    expect(check).not.toHaveBeenCalled();
+    expect(vi.getTimerCount()).toBe(0);
+  });
+
+  it('also keeps the static badge for the exact prerender user agent', () => {
+    clock('2026-12-23T12:00:00.000Z');
+    vi.stubGlobal('navigator', { userAgent: 'Mozilla/5.0 (compatible; LWAPrerenderer/1.0; +https://livingwitharthritis.org.uk)' });
+    expect(showSeasonalSiteLogo()).toBe(false);
+  });
+
   it('updates an already-open page at midnight and tears down cleanly', () => {
     const { page, document } = clock('2026-12-31T23:59:59.900Z');
     const check = vi.fn(showSeasonalSiteLogo);
