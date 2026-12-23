@@ -1,8 +1,8 @@
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { conditionBySlug, exerciseConditionIntro, jointSlugs } from "@/data/exerciseConditionRecommendations";
 import { PAGE_AEO } from "@/data/page-aeo";
-import { buildHeadDataSections, currentFeedEntries } from "../../../scripts/generate-llms-full.mjs";
 import { headDataFor } from "../../../scripts/inject-canonicals.mjs";
 
 const route = "/guides/fall-prevention-older-adults";
@@ -19,21 +19,33 @@ const approved = [
   "Tailored therapeutic exercise is a core treatment for knee osteoarthritis. It can include strengthening the muscles around the affected joint and general aerobic exercise suited to the person."
 ];
 const read = (path: string) => readFileSync(path, "utf8");
-const withoutTags = (html: string) => html.replace(/<[^>]+>/g, "");
+const linkText = "tai chi for balance";
+const taiChiMarkup = [
+  '<Link to="/exercises/tai-chi-for-balance" className="text-primary underline">tai chi for balance</Link>',
+  '<a href="/exercises/tai-chi-for-balance">tai chi for balance</a>',
+];
+const withPlainTaiChiLink = (body: string) => taiChiMarkup.reduce((text, link) => text.replace(link, linkText), body);
 
 describe("Approved falls and knee exercise wording", () => {
   it("uses the approved falls wording in visible, static and discovery surfaces", () => {
     const visible = PAGE_AEO[route];
     const source = read("src/pages/guides/FallPreventionOlderAdults.tsx");
     const staticPage = headDataFor(route);
-    const digest = buildHeadDataSections(currentFeedEntries([route]), new Set([route])).join("\n");
     const snapshot = JSON.parse(read("scripts/data/rendered-bodies.overrides.json"))[route];
+    const digest = execFileSync(process.execPath, ["--input-type=module", "-e", `
+      import { buildHeadDataSections, currentFeedEntries } from "./scripts/generate-llms-full.mjs";
+      const route = process.argv[1];
+      console.log(buildHeadDataSections(currentFeedEntries([route]), new Set([route])).join("\\n"));
+    `, route], { encoding: "utf8" });
+    expect(digest).toContain(approved[0]);
+    expect(digest).not.toContain(before[0]);
     expect(visible.takeaways).toContain(approved[0]);
-    for (const answer of [visible.answer, staticPage.answer, digest]) {
+    for (const answer of [visible.answer, staticPage.answer]) {
       expect(answer).toContain(approved[0]);
       expect(answer).not.toContain(before[0]);
     }
-    for (const body of [withoutTags(source), withoutTags(staticPage.bodyHtml), withoutTags(snapshot)]) {
+    if (typeof staticPage.bodyHtml !== "string" || typeof snapshot !== "string") throw new Error("Missing falls route fallback body");
+    for (const body of [source, staticPage.bodyHtml, snapshot].map(withPlainTaiChiLink)) {
       expect(body).toContain(approved[1]);
       expect(body).toContain(approved[2]);
       expect(body).not.toContain(before[1]);
