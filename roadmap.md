@@ -1,7 +1,9 @@
 # Roadmap
 
 - [x] Project monitoring: care infographic fix passed 10 image tests and both phone-screen checks; only generated WebP variants are requested. Finding resolved; not published.
-- [ ] Project monitoring: six December article replacements are absent, but a GitHub revert and newer urgent-symptom corrections require a reviewed restoration plan before changing medical content.
+- [x] Project monitoring: approved restoration of six December articles completed with original covers, regenerated article payloads and feeds, retained newer safety wording, and full-body question headings; direct visits and Blog navigation passed for all six.
+- [ ] Clinical review: four reconciled restored articles explicitly await a fresh clinical review; no new sign-off is claimed.
+- [ ] Existing infrastructure checks: six assertions conflict with Lovable Cloud's generated files; leave protected generated files untouched pending the owner's separate infrastructure decision.
 
 - [x] Search snippets: owner rewrote all ten on 5-6 Dec; left as they are
 - [x] Direct answer blocks: PIP guide, hand arthritis and Mediterranean diet already open with an answer summary

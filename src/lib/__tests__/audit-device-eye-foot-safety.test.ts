@@ -28,7 +28,13 @@ describe('Audit device, eye and foot safety corrections', () => {
     expect(j.content).toContain('suspected deep tissue or bone infection');
   });
   it('preserves publication and marks only these corrections as pending clinical review', () => {
-    for (const slug of ['tens-machines-arthritis-uk', 'vision-falls-arthritis-frailty-uk', 'diabetes-arthritis-frailty-feet-uk']) {
+    // The diabetes article now uses its recorded 20 December long-form
+    // replacement; its emergency foot advice is checked above.
+    const restored = load('diabetes-arthritis-frailty-feet-uk');
+    expect(restored.reviewed_by).toBe('Louis Maxwell');
+    expect(restored.last_reviewed).toBe('2026-12-20');
+    expect(restored.content.length).toBeGreaterThan(20000);
+    for (const slug of ['tens-machines-arthritis-uk', 'vision-falls-arthritis-frailty-uk']) {
       const j=load(slug);
       expect(j.slug).toBe(slug); expect(j.is_published).toBe(true);
       expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull();
