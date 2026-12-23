@@ -44,6 +44,20 @@ describe("guide images", () => {
     expect(swapToFallback(img)).toBe(false);
   });
 
+  it.each([
+    '/openverse/lwa-pressure-care-everyday.svg',
+    '/openverse/lwa-wound-care-plan.svg',
+    '/openverse/photo.jpg',
+    '/openverse/photo.png',
+  ])('does not request an ungenerated narrow-screen variant for %s', (src) => {
+    expect(openverseSrcSet(src, true)).toBeUndefined();
+  });
+
+  it('does not nest variants or rewrite images outside Openverse', () => {
+    expect(openverseSrcSet('/openverse/w800/fruit.webp', true)).toBeUndefined();
+    expect(openverseSrcSet('/images/fruit.webp', true)).toBeUndefined();
+  });
+
   it("adds lazy loading, alt and intrinsic size to body images", () => {
     const out = withImageDefaults('<p>x</p><img src="/a.webp" class="w-full">');
     expect(out).toContain('loading="lazy"');
