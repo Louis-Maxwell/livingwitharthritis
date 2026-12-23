@@ -1,6 +1,6 @@
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
-import { nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
+import { formatReviewDate, nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
 import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
@@ -21,8 +21,7 @@ import Header from "@/components/Header";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import { DisclaimerStripShown } from "@/components/disclaimerChrome";
 import DeferredMount from '@/components/DeferredMount';
-import MedicalReviewBadge from "@/components/MedicalReviewBadge";
-import { BookOpen, ChevronRight, Download, Eye } from "lucide-react";
+import { ChevronRight, Download, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { openverseSrcSet, withImageDefaults } from "@/lib/imageFallback";
@@ -63,7 +62,6 @@ import NotFound from "@/pages/NotFound";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import { getClusterForPath } from "@/data/topicClusters";
-import { getBlogReviewMeta } from "@/lib/blog/reviewIndex";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
@@ -308,7 +306,7 @@ const BlogPost = () => {
   // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
   const blogLastReviewedEarly = editorialReviewNote ? undefined :
-    (article as { last_reviewed?: string }).last_reviewed || getBlogReviewMeta(slug)?.last_reviewed;
+    article.last_reviewed;
   const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote && Boolean(blogLastReviewedEarly);
   const selfReview = isDisclosedSelfReview(authorName, reviewerName);
   const citations = Array.isArray(article.citations)
@@ -320,13 +318,14 @@ const BlogPost = () => {
   const dateModifiedIso = updatedAtRaw || article.date;
   // Only an explicitly recorded date establishes when clinical review occurred.
   const blogLastReviewed = blogLastReviewedEarly;
+  const nextBlogReview = blogLastReviewed ? article.next_review || nextReviewDate(String(blogLastReviewed)) : null;
   // PDF/print stamp: "Last reviewed" only for a verified, recorded review.
   // Unrecorded posts get an honest status plus their update date, never a
   // modified date relabelled as a review date.
   const pdfDateLine = `${
     editorialReviewNote ||
     (hasVerifiedReviewer && blogLastReviewed
-      ? `Last reviewed: ${String(blogLastReviewed).slice(0, 10)}`
+      ? `Clinically reviewed by ${reviewerName}, ${reviewerCreds}${selfReview ? `. ${SELF_REVIEW_DISCLOSURE}` : ""} · Last reviewed: ${formatReviewDate(String(blogLastReviewed))}${nextBlogReview ? ` · Next review: ${formatReviewDate(nextBlogReview)}` : ""}`
       : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
   } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
@@ -560,23 +559,6 @@ const BlogPost = () => {
                     </div>
                 </div>
 
-                {hasVerifiedReviewer && (
-                  <>
-                    <div className="hidden sm:block w-px h-8 bg-border/40" />
-                    <div className="flex flex-col items-start gap-2 px-4 py-3 rounded-2xl bg-primary/5 border border-primary/10 w-fit max-w-full">
-                      <BookOpen aria-hidden="true" className="w-3.5 h-3.5 text-primary" />
-                      <Link to="/authors/maxwell" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
-                        {selfReview
-                          ? `Written and reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner). ${SELF_REVIEW_DISCLOSURE}`
-                          : `Clinically reviewed by ${reviewerName} (HCPC PH128483, Band 8 Advanced Physiotherapy Practitioner)`}
-                      </Link>
-                      {blogLastReviewed && (
-                        <span className="text-xs text-muted-foreground">Last reviewed {String(blogLastReviewed).slice(0, 10)} · Next review {nextReviewDate(String(blogLastReviewed))}</span>
-                      )}
-                    </div>
-                  </>
-                )}
-
                 {slug && (
                   <div className="hidden md:block sm:ml-auto no-print print:hidden">
                     <ArticleBookmarkButton slug={slug} title={article.title} prominent />
@@ -671,16 +653,6 @@ const BlogPost = () => {
           </div>
 
           {editorialReviewNote && <aside className="my-6 rounded-xl border border-amber-500/30 p-5 text-sm" aria-label="Editorial revision and clinical review">{editorialReviewNote}</aside>}
-          {hasVerifiedReviewer && (
-            <MedicalReviewBadge
-              reviewer={reviewerName}
-              title="Band 8 Advanced Physiotherapy Practitioner"
-              credential="HCPC PH128483"
-              authorSlug="maxwell"
-              date={updatedDate ?? publishDate}
-              selfReview={selfReview}
-            />
-          )}
 
           {slug && <ClusterCanonicalNotice path={`/blog/${slug}`} />}
           {slug === 'cauda-equina-warning-signs-uk' && <CaudaEquinaQuestions />}
@@ -871,6 +843,36 @@ const BlogPost = () => {
           </div>{/* end lg grid */}
 
           <footer className="mt-10 pt-6 border-t border-border/30 max-w-[760px]">
+            {hasVerifiedReviewer && blogLastReviewed && (
+              <aside
+                aria-label="Clinical review"
+                className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm sm:p-5"
+              >
+                <p className="font-semibold text-foreground">
+                  Clinically reviewed by{" "}
+                  <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                    {reviewerName}
+                  </Link>{", Band 8 Advanced Practice Physiotherapist"}
+                </p>
+                {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
+                <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">
+                  <div>
+                    <dt>Last reviewed</dt>
+                    <dd className="font-medium text-foreground">
+                      <time dateTime={String(blogLastReviewed).slice(0, 10)}>{formatReviewDate(String(blogLastReviewed))}</time>
+                    </dd>
+                  </div>
+                  {nextBlogReview && (
+                    <div>
+                      <dt>Next review</dt>
+                      <dd className="font-medium text-foreground">
+                        <time dateTime={nextBlogReview}>{formatReviewDate(nextBlogReview)}</time>
+                      </dd>
+                    </div>
+                  )}
+                </dl>
+              </aside>
+            )}
             {slug && (
               <div className="no-print print:hidden">
                 <SocialShareButtons title={article.title} slug={slug} excerpt={metaDesc} instance="footer" />
