@@ -30,7 +30,8 @@ export function installImageFallback(doc: Document = document): void {
 
 /** 800px sibling used on narrow screens. Production builds emit it; dev does not. */
 export function openverseSrcSet(src: string, enabled = import.meta.env.PROD): string | undefined {
-  if (!enabled || !src.includes("/openverse/") || src.includes("/openverse/w800/")) return undefined;
+  // The variant generator emits WebPs only. SVGs scale without a sibling.
+  if (!enabled || !src.includes("/openverse/") || src.includes("/openverse/w800/") || !src.endsWith(".webp")) return undefined;
   const small = src.replace("/openverse/", "/openverse/w800/");
   return `${small} 800w, ${src} 1280w`;
 }
