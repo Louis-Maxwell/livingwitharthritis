@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, OWNER_APPROVED_EXACT_TITLE } from "../technicalSeo.mjs";
+import { fitSeoDescription, fitSeoTitle, shortenTitle, SEO_DESCRIPTION_MAX, SEO_TITLE_MAX, OWNER_APPROVED_EXACT_TITLE, isOwnerApprovedExactTitle } from "../technicalSeo.mjs";
 // @ts-expect-error plain ESM build helper without types
 import { normalizeStaticMeta } from "../../../scripts/lib/meta-lengths.mjs";
 
@@ -63,7 +63,7 @@ describe("search title and description limits", () => {
       if (!data?.title) continue;
       const out = normalizeStaticMeta(data);
       // Sole exemption: the owner-approved exact diabetes title (74 chars).
-      if (out.title.length > SEO_TITLE_MAX && out.title !== OWNER_APPROVED_EXACT_TITLE) over.push(`${route}: title ${out.title.length}`);
+      if (out.title.length > SEO_TITLE_MAX && !isOwnerApprovedExactTitle(out.title)) over.push(`${route}: title ${out.title.length}`);
       if ((out.description || "").length > SEO_DESCRIPTION_MAX) over.push(`${route}: description ${out.description.length}`);
       if (/Living With Arthritis.*Living With Arthritis/.test(out.title)) over.push(`${route}: double brand`);
     }

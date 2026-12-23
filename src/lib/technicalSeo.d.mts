@@ -11,6 +11,7 @@ export const SEO_TITLE_MAX: number;
 export const SEO_DESCRIPTION_MAX: number;
 export const BRAND_SUFFIX: string;
 export const OWNER_APPROVED_EXACT_TITLE: string;
+export function isOwnerApprovedExactTitle(title: string): boolean;
 export function truncateOnWord(text: string, max: number): string;
 export function shortenTitle(value: string, max?: number): string;
 export function fitSeoTitle(value: string, options?: { brand?: boolean }): string;
