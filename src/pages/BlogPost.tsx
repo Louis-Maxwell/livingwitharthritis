@@ -674,7 +674,7 @@ const BlogPost = () => {
           <section
             aria-label="Article body"
             itemProp="articleBody"
-            className="blog-prose prose prose-lg max-w-[68ch] text-foreground/90
+            className={`blog-prose prose prose-lg max-w-[68ch] text-foreground/90
               prose-headings:font-display prose-headings:text-foreground prose-headings:font-bold prose-headings:scroll-mt-24
               prose-h2:text-[1.4rem] prose-h2:md:text-[1.6rem] prose-h2:mt-8 prose-h2:mb-3 prose-h2:pb-2 prose-h2:border-b prose-h2:border-border/15
               prose-h3:text-lg prose-h3:md:text-xl prose-h3:mt-6 prose-h3:mb-2
@@ -684,7 +684,7 @@ const BlogPost = () => {
               prose-a:text-primary prose-a:font-medium prose-a:underline prose-a:underline-offset-3 prose-a:decoration-primary/30 hover:prose-a:decoration-primary prose-a:transition-colors
               prose-blockquote:border-l-[3px] prose-blockquote:border-l-primary prose-blockquote:bg-primary/[0.03] prose-blockquote:rounded-r-lg prose-blockquote:py-4 prose-blockquote:px-6 prose-blockquote:not-italic prose-blockquote:text-foreground/85 prose-blockquote:font-medium prose-blockquote:my-8
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
-              prose-ul:my-4 prose-ol:my-4"
+              prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-44" : ""}`}
           >
             <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlBeforeStrip)) }} />
             {htmlAfterStrip && relatedImages[0] && (
