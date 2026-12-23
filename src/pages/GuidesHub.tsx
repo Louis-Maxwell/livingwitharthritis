@@ -93,6 +93,23 @@ const GuidesHub = () => {
         />
 
         <section className="container mx-auto px-6 sm:px-8 lg:px-16 max-w-6xl py-12 space-y-12">
+          <nav aria-labelledby="guides-start-heading" className="rounded-xl border border-border bg-card px-4 py-3 sm:px-6">
+            <h2 id="guides-start-heading" className="text-lg font-semibold">Choose where to start</h2>
+            <ul className="mt-1 flex flex-wrap gap-x-5 gap-y-0">
+              {[
+                { to: "/guides/newly-diagnosed", label: "Newly diagnosed" },
+                { to: "/conditions/arthritis", label: "Understand arthritis" },
+                { to: "/resource-centre", label: "Tools and downloads" },
+                { to: "/helpline", label: "Helpline and support" },
+              ].map(({ to, label }) => (
+                <li key={to}>
+                  <Link to={to} className="inline-flex min-h-11 items-center rounded-sm px-1 text-sm font-medium text-foreground underline underline-offset-4 hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <p className="text-muted-foreground max-w-3xl leading-relaxed">
             Living with arthritis is exhausting — and hunting for trustworthy answers should not
             be another job. This hub is for UK readers who want clear next steps: benefits and PIP,
