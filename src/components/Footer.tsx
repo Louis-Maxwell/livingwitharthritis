@@ -111,14 +111,14 @@ const columns = [
   // Removed - now using SocialLinks component
 ];
 
-const Footer = () => {
+const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
   const { pathname } = useLocation();
   const showBlogArticles = pathname !== "/";
   return (
     <>
     {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
     <HubSpotlight />
-    {/^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
+    {showPageShare && /^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
       <DeferredMount><Suspense fallback={null}>
         <PageShareButtons path={pathname} />
       </Suspense></DeferredMount>
