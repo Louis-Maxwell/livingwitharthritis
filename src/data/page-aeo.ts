@@ -397,13 +397,13 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/fall-prevention-older-adults": withDefaults({
     // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
     takeaways: [
-      "Strength and balance training (tai chi, Otago programme) cuts falls by around 30%.",
+      "Strength and balance exercises can help older adults reduce their risk of falling. The benefits vary by the type of programme.",
       "Also: home hazard checks, medication review, regular eye tests every 2 years.",
       "Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
     ],
     question: "How can older adults prevent falls?",
     answer:
-      "Strength and balance training (tai chi, Otago programme) cuts falls by around 30%. Also: home hazard checks, medication review, regular eye tests every 2 years and vitamin D 10 mcg/day. Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
+      "Strength and balance exercises can help older adults reduce their risk of falling. The benefits vary by the type of programme. Also: home hazard checks, medication review, regular eye tests every 2 years and vitamin D 10 mcg/day. Contact your GP or UK healthcare falls clinic if you've fallen twice in a year.",
   }),
   "/guides/sarcopenia-muscle-loss": withDefaults({
     // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.

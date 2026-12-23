@@ -88,7 +88,7 @@ export default function FallPreventionOlderAdults() {
 
       <section id="risk" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">1. Understanding fall risk in arthritis</h2>
-        <p className="leading-relaxed mb-4">One in three adults over 65 falls each year — more for those with arthritis. Risk factors cluster: muscle weakness, balance loss, slower reactions, joint pain altering gait, medications causing dizziness, vision changes and environmental hazards. Addressing several at once works best.</p>
+        <p className="leading-relaxed mb-4">NICE says around one in three people aged 65 and over falls at least once a year. Risk factors cluster: muscle weakness, balance loss, slower reactions, joint pain altering gait, medications causing dizziness, vision changes and environmental hazards. Addressing several at once works best.</p>
       </section>
 
       <section id="home" className="mb-12">
@@ -106,7 +106,7 @@ export default function FallPreventionOlderAdults() {
       <RecommendedNextStep path="/guides/fall-prevention-older-adults" placement="mid" />
       <section id="balance" className="mb-12">
         <h2 className="text-2xl font-bold mb-4">3. Balance and proprioception training</h2>
-        <p className="leading-relaxed mb-4">Balance is trainable at any age. Start with simple drills at a kitchen counter: stand on one leg 10 seconds (build to 30), heel-to-toe walking, weight shifts. Tai chi reduces falls by around 20% and is suitable for most older adults — see our <Link to="/exercises/tai-chi-for-balance" className="text-primary underline">tai chi for balance</Link> guide.</p>
+        <p className="leading-relaxed mb-4">Balance is trainable at any age. Start with simple drills at a kitchen counter: stand on one leg 10 seconds (build to 30), heel-to-toe walking, weight shifts. Tai chi can help some older adults reduce their risk of falls. See our <Link to="/exercises/tai-chi-for-balance" className="text-primary underline">tai chi for balance</Link> guide.</p>
       </section>
 
       <section id="strength" className="mb-12">
