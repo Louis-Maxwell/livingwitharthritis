@@ -29,10 +29,6 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
   );
   const layout = {
     sizes: sizes[context],
-    width: 256,
-    height: 115,
-    loading: context === 'footer' ? 'lazy' as const : 'eager' as const,
-    decoding: 'async' as const,
     className: cn('block h-auto max-w-full shrink-0 object-contain', {
       header: 'w-[152px] min-[375px]:w-44 xl:w-[200px]',
       footer: 'w-[184px]',
@@ -43,6 +39,10 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
     return (
       <img
         {...layout}
+        width={256}
+        height={115}
+        loading={context === 'footer' ? 'lazy' : 'eager'}
+        decoding="async"
         src={`${santaBadge}-300.webp`}
         srcSet={`${santaBadge}-300.webp 300w, ${santaBadge}-600.webp 600w`}
         alt="Living With Arthritis"
@@ -56,6 +56,10 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
         ? `${headerBadge}-200.webp 200w, ${headerBadge}-400.webp 400w, ${headerBadge}-600.webp 600w`
         : `${badge}-256.webp 256w, ${badge}-512.webp 512w`}
       {...layout}
+      width={256}
+      height={115}
+      loading={context === 'footer' ? 'lazy' : 'eager'}
+      decoding="async"
       alt="Living With Arthritis: Motion Is Lotion"
     />
   );
