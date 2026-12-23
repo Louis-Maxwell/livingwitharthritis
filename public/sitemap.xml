@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/library</loc>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/archive</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/about</loc>
@@ -5075,6 +5075,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livingwitharthritis.org.uk/blog/fatigue-and-sjogrens-disease</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/lwa-sjogrens-fatigue-quiet-morning.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livingwitharthritis.org.uk/blog/why-is-sugar-unhealthy</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -6735,7 +6742,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/mental-health-fatigue</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/category/surgery-recovery</loc>
