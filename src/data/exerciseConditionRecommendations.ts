@@ -220,3 +220,11 @@ export const conditions: ConditionEntry[] = [
 ];
 
 export const conditionBySlug = new Map(conditions.map((c) => [c.slug, c]));
+
+export function exerciseConditionIntro(joint: JointSlug, condition: ConditionEntry) {
+  // The reviewed replacement is specific to the knee exercises for knee arthritis page.
+  if (joint === "knee" && condition.slug === "knee-arthritis") {
+    return "Tailored therapeutic exercise is a core treatment for knee osteoarthritis. It can include strengthening the muscles around the affected joint and general aerobic exercise suited to the person.";
+  }
+  return condition.whyMovementHelps;
+}
