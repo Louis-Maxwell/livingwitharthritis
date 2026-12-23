@@ -10,7 +10,7 @@
  * violates the limits so authors see the issue in the console.
  */
 
-import { cleanBrand, shortenTitle, fitSeoDescription, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX, OWNER_APPROVED_EXACT_TITLE } from './technicalSeo.mjs';
+import { cleanBrand, shortenTitle, fitSeoDescription, SEO_TITLE_MAX, SEO_DESCRIPTION_MAX, isOwnerApprovedExactTitle } from './technicalSeo.mjs';
 const SITE_SUFFIX = " | Living With Arthritis";
 const SHORT_SITE_SUFFIX = " | LWA"; // legacy; no longer appended
 const MAX_TITLE = SEO_TITLE_MAX;
@@ -35,12 +35,9 @@ export function enforceTitle(
   const { includeSiteName = true, route } = opts;
   const title = cleanBrand(rawTitle).trim().replace(/\s+/g, " ");
 
-  // Owner-approved exact title (Louis, 21 Dec 2026): 74 chars, kept verbatim
-  // rather than shortened, so rendered and static titles match exactly.
-  // Matched on the title alone, not the route: SeoDefaults re-enforces
-  // document.title with includeSiteName:false and no route, and must not
-  // strip the suffix the static head shipped. Mirrors fitSeoTitle.
-  if (title === OWNER_APPROVED_EXACT_TITLE) {
+  // Match only the approved titles; SeoDefaults re-enforces without a route.
+  // Keep the suffix when the static head shipped it. Mirrors fitSeoTitle.
+  if (isOwnerApprovedExactTitle(title)) {
     return title;
   }
 
@@ -85,7 +82,7 @@ export function assertMetaLengths(
   description: string,
 ): void {
   if (!isDev) return;
-  if (title.length > MAX_TITLE && title.trim() !== OWNER_APPROVED_EXACT_TITLE) {
+  if (title.length > MAX_TITLE && !isOwnerApprovedExactTitle(title.trim())) {
     warnLength("title", title.length, MAX_TITLE, route, title);
   }
   if (description.length > MAX_DESC) {
