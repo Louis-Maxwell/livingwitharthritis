@@ -404,20 +404,20 @@ const HeaderContent = () => {
 
         {/* Nav Bar */}
         <div
-          className={`transition-all duration-300 ${
+          className={`transition-all duration-300 xl:border-t-2 xl:border-t-primary ${
             scrolled
-              ? "bg-background/95 backdrop-blur-xl shadow-md border-b border-border/30"
-              : "bg-background border-b border-border/20"
+              ? "bg-background/95 backdrop-blur-xl shadow-md border-b border-border/30 xl:bg-background xl:border-b-border"
+              : "bg-background border-b border-border/20 xl:border-b-border"
           }`}
         >
-          <div className="mx-auto px-6 md:px-10 max-w-[1400px]">
-            {/* Desktop-only row: on phones it held nothing but a spacer and
-                left a 46px blank band above every page's first section. */}
-            <div className="hidden xl:flex justify-between items-center h-[46px]">
+          <div className="mx-auto px-6 md:px-10 xl:px-4 max-w-[1400px]">
+            {/* Keep the usual horizontal row at desktop sizes, with room to
+                wrap if a visitor uses an unusually large or wide font. */}
+            <div className="hidden xl:flex justify-center items-center min-h-14 py-1">
 
               {/* Desktop nav */}
-              <nav className="hidden xl:flex items-center gap-0.5 mx-auto tracking-normal" aria-label="Main navigation">
-                {navLinks.map((link) => {
+              <nav className="hidden xl:flex flex-wrap justify-center items-center gap-0.5 2xl:gap-1 mx-auto tracking-normal" aria-label="Main navigation">
+                {navLinks.map((link, index) => {
                   const active = link.label === activeNavLabel;
                   const open = activeDropdown === link.label;
                   const isHash = link.href.startsWith("#");
@@ -445,12 +445,12 @@ const HeaderContent = () => {
                     "aria-expanded": link.subs ? open : undefined,
                     "aria-haspopup": link.subs ? ("true" as const) : undefined,
                     "aria-current": active ? ("page" as const) : undefined,
-                    className: `relative shrink-0 whitespace-nowrap px-1.5 2xl:px-3 py-1.5 text-[12px] 2xl:text-[13px] font-semibold rounded-lg transition-all duration-200 cursor-pointer flex items-center gap-1 ${
+                    className: `relative min-h-11 shrink-0 whitespace-nowrap px-1.5 2xl:px-2 text-[clamp(0.875rem,1.1vw,1rem)] font-bold rounded-lg transition-colors duration-200 cursor-pointer flex items-center gap-1 ${
                       open
                         ? "text-primary bg-primary/5"
                         : active
                           ? "text-primary"
-                          : "text-muted-foreground hover:text-foreground hover:bg-accent"
+                          : "text-foreground hover:bg-accent"
                     }`,
                   };
                   const topLevelContent = (
@@ -461,7 +461,7 @@ const HeaderContent = () => {
                       {/* Magazine-style active indicator */}
                       <span
                         aria-hidden="true"
-                        className={`pointer-events-none absolute left-3.5 right-3.5 -bottom-[7px] h-[2px] bg-primary rounded-full origin-center transition-transform duration-300 ease-out ${
+                        className={`pointer-events-none absolute left-3.5 right-3.5 bottom-0 h-[3px] bg-primary rounded-full origin-center transition-transform duration-300 ease-out ${
                           active ? "scale-x-100" : "scale-x-0"
                         }`}
                       />
@@ -491,16 +491,16 @@ const HeaderContent = () => {
                         hover/click. Visibility toggles via CSS, not JSX mount. */}
                     {link.subs && (
                       <div
-                        className={`absolute top-full left-1/2 -translate-x-1/2 pt-3 z-[90] transition-all duration-200 ${
-                          open ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1 pointer-events-none"
-                        }`}
+                        className={`absolute top-full pt-3 z-[90] transition-all duration-200 ${
+                          index === 0 ? "left-0" : "left-1/2 -translate-x-1/2"
+                        } ${open ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1 pointer-events-none"}`}
                         role="menu"
                         aria-label={`${link.label} submenu`}
                         aria-hidden={!open}
                       >
                         <div className="relative bg-background border border-border/30 rounded-xl shadow-2xl shadow-primary/8 p-1.5 w-[min(340px,calc(100vw-1.5rem))] max-w-[calc(100vw-1.5rem)] max-h-[min(70vh,32rem)] overflow-y-auto overscroll-contain scrollbar-thin">
                           {/* Top notch */}
-                          <div className="absolute -top-[6px] left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-background border-l border-t border-border/30" />
+                          <div className={`absolute -top-[6px] ${index === 0 ? "left-16" : "left-1/2"} -translate-x-1/2 w-3 h-3 rotate-45 bg-background border-l border-t border-border/30`} />
                           {link.subs.map((sub, idx) => {
                             const Icon = sub.icon;
                             const itemClass = `w-full text-left flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-accent/60 transition-all duration-150 cursor-pointer group/item ${idx > 0 ? "mt-0.5" : ""}`;
@@ -574,7 +574,7 @@ const HeaderContent = () => {
                   href={GOFUNDME_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[12px] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  className="ms-1 2xl:ms-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-primary px-3 2xl:px-4 text-[clamp(0.875rem,1.1vw,1rem)] font-bold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
                 >
                   <Heart className="h-3.5 w-3.5" aria-hidden="true" />
                   Donate Now
@@ -583,7 +583,7 @@ const HeaderContent = () => {
                 {/* Ways to Help */}
                 <Link
                   to="/ways-to-help"
-                  className="ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap text-[12px] font-semibold text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
+                  className="ms-1 2xl:ms-2 inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-1.5 2xl:px-2 text-[clamp(0.875rem,1.1vw,1rem)] font-bold text-foreground hover:text-primary underline-offset-4 hover:underline transition-colors duration-200"
                 >
                   Ways to Help
                 </Link>
@@ -719,4 +719,3 @@ export default function Header() {
   const insideSiteLayout = useContext(SiteHeaderContext);
   return insideSiteLayout ? null : <HeaderContent />;
 }
-
