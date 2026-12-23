@@ -228,9 +228,13 @@ export function buildStaticArticleInner(data) {
   const article = data?.article;
   const selfReview = article?.author && article?.reviewed_by && sameNamedPerson(article.author, article.reviewed_by);
   const creds = article?.reviewer_credentials || article?.author_credentials;
-  const author = !selfReview && article?.author && !/placeholder/i.test(article.author)
+  const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
+  const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
+  const reviewFooter = recordedReview
+    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Practice Physiotherapist.</p>${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}<p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>` : '';
+  const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
     ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
-  const reviewer = article?.editorial_review_note
+  const reviewer = recordedReview ? "" : article?.editorial_review_note
     ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
     : selfReview
     ? `<p class="article-byline">Written and reviewed by ${escText(article.reviewed_by)}${creds ? ` — ${escText(creds)}` : ""}. This is a disclosed self-review by the author, not an independent clinical review.</p>`
@@ -269,7 +273,7 @@ export function buildStaticArticleInner(data) {
     nextStep +
     references + related + supportLinks +
     conditionTopicLinks(data?.article) +
-    keywordRelatedLinks(data?.article) +
+    keywordRelatedLinks(data?.article) + reviewFooter +
     `</article>`
   );
 }
