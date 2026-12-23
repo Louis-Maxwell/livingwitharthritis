@@ -4,6 +4,7 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 // so non-JS crawlers (and Google's first pass) do not see an empty SPA
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
+import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
 import { resolveInternalHref } from "./lib/internal-href.mjs";
@@ -188,7 +189,9 @@ export function buildStaticArticleInner(data) {
   const heading = data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
   // Capture precedence must not reintroduce the retired warning.
-  let bodyHtml = withStaticImageDefaults(labelArticleSections(correctApprovedUrgentJointSymptoms(data?.article?.slug, composeArticleBody(data))));
+  const slug = data?.article?.slug;
+  const { opening: hipOpening, body: articleBody } = splitHipRecoveryOpening(slug, correctApprovedUrgentJointSymptoms(slug, composeArticleBody(data)));
+  let bodyHtml = withStaticImageDefaults(labelArticleSections(articleBody));
   // The direct answer belongs right after the H1. When the captured body
   // already holds it as its own paragraph, move it up instead of repeating it.
   if (data?.answer) {
@@ -199,7 +202,7 @@ export function buildStaticArticleInner(data) {
         .replace(/<section aria-labelledby="passage-[^"]*"><h2 id="[^"]*">[^<]*<\/h2>\s*<\/section>/, "");
     }
   }
-  const answer = data?.answer && !bodyHtml.includes(data.answer)
+  const answer = !hipOpening && data?.answer && !bodyHtml.includes(data.answer)
     ? `<aside role="region" aria-label="Quick Answer" class="direct-answer-capsule answer-box"><blockquote data-callout="note"><p><strong>Note</strong></p>${readableParagraphs(data.answer).map(paragraph => `<p><strong>${escText(paragraph)}</strong></p>`).join("")}</blockquote></aside>`
     : "";
   // Blog articles carry key_takeaways; guide/condition head data carries
@@ -266,7 +269,7 @@ export function buildStaticArticleInner(data) {
     `<h1>${escText(heading)}</h1>` +
     author + reviewer +
     (data?.illustratedStandfirst ? renderArticleHtml(data.illustratedStandfirst) : "") +
-    answer + (data?.internationalTerms?.length ? `<details><summary>UK terms explained for international readers</summary><dl>${data.internationalTerms.map(term => `<dt>${escText(term.term)}</dt><dd>${escText(term.explanation)} <a href="${escText(term.source)}">${escText(term.label)}</a></dd>`).join("")}</dl><p>UK care pathways and medicine advice remain UK-specific. Check local advice where you live.</p></details>` : "") + (data?.summaryReviewNote ? `<p class="editorial-review-note">${escText(data.summaryReviewNote)}</p>` : "") + takeaways +
+    answer + (hipOpening ? `<div class="static-article-body">${stripBodyBloat(hipOpening)}</div>` : "") + (data?.internationalTerms?.length ? `<details><summary>UK terms explained for international readers</summary><dl>${data.internationalTerms.map(term => `<dt>${escText(term.term)}</dt><dd>${escText(term.explanation)} <a href="${escText(term.source)}">${escText(term.label)}</a></dd>`).join("")}</dl><p>UK care pathways and medicine advice remain UK-specific. Check local advice where you live.</p></details>` : "") + (data?.summaryReviewNote ? `<p class="editorial-review-note">${escText(data.summaryReviewNote)}</p>` : "") + takeaways +
     (bodyHtml ? `<div class="static-article-body">${stripBodyBloat(bodyHtml)}</div>` : "") +
     `<p><em>${updated}This is general information, not a substitute for personalised medical advice.</em></p>` +
     faqHtml +
