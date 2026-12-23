@@ -8493,6 +8493,11 @@
       "statusCode": 301
     },
     {
+      "source": "/fatigue-and-sjogrens-disease",
+      "destination": "/blog/fatigue-and-sjogrens-disease",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
