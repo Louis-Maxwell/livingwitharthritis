@@ -1,0 +1,10 @@
+import type { BlogPost } from './schema';
+export const SITE_REVIEW_DATE: string;
+export const SITE_NEXT_REVIEW_DATE: string;
+export const SITE_REVIEWER: string;
+export const SITE_REVIEW_TITLE: string;
+export const SITE_REVIEW_CREDENTIALS: string;
+export function reviewEdition(article: BlogPost): string;
+export function isAttestedEdition(post: BlogPost, editions: Record<string, string>, digest: string): boolean;
+export function stripSupersededBodyReview(content: string): string;
+export function applyRecordedReview(post: BlogPost, editions: Record<string, string>, digest: string): BlogPost;

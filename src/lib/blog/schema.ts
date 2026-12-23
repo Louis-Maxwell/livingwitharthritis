@@ -41,6 +41,7 @@ export const blogPostSchema = z
     updated_at: z.string().regex(ISO_DATETIME_PATTERN, "updated_at must be ISO 8601"),
     /** Explicit clinical-review date. Never inferred from publication or updates. */
     last_reviewed: z.string().regex(ISO_DATE_PATTERN, "last_reviewed must be YYYY-MM-DD").optional(),
+    next_review: z.string().regex(ISO_DATE_PATTERN, "next_review must be YYYY-MM-DD").optional(),
     category: nonEmpty("category"),
     /** Unique cover file under public/openverse/ (1:1 per slug). */
     cover: z.string().regex(/^[\w.-]+\.(?:webp|jpe?g|png|avif)$/i, "cover must be a file name in public/openverse/"),
