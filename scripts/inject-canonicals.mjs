@@ -280,6 +280,7 @@ const UK_SERVICE_LABELS = Object.fromEntries(
   [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
 );
 
+const APPROVED_KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
 const EX_COND_SRC = readFileSync(resolve("src/data/exerciseConditionRecommendations.ts"), "utf8");
 const EX_COND_JOINT_LABELS = Object.fromEntries(
   [...(EX_COND_SRC.match(/export const jointLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/(\w+):\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
@@ -402,6 +403,20 @@ function baseHeadDataFor(route, override) {
     const exJoint = EX_COND_JOINT_LABELS[exCondMatch[1]];
     const exCond = EX_COND_CONDITIONS[exCondMatch[2]];
     if (!exJoint || !exCond) return NOT_FOUND_HEAD;
+    const relatedCopy = exCondMatch[2] === "knee-arthritis"
+      ? APPROVED_KNEE_EXERCISE_COPY.related?.[exCondMatch[1]]
+      : undefined;
+    if (relatedCopy) {
+      return {
+        title: relatedCopy.title,
+        description: relatedCopy.intro,
+        question: relatedCopy.title,
+        answer: relatedCopy.intro,
+        breadcrumb: relatedCopy.title,
+        breadcrumbParent: { name: "Exercises", item: "/exercises" },
+        noindex: false,
+      };
+    }
     return {
       // Brand only the egregiously short gout/lupus titles (<30 chars);
       // branding every matrix title would duplicate the knee OA guide.

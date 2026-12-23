@@ -15,6 +15,7 @@ import {
   type JointSlug,
   type ConditionEntry,
 } from "@/data/exerciseConditionRecommendations";
+import approvedKneeExerciseCopy from "@/data/approvedKneeExerciseCopy.json";
 import { exerciseJointPages } from "@/data/exerciseJointMatrix";
 import {
   Dumbbell,
@@ -28,6 +29,12 @@ const BASE = "https://livingwitharthritis.org.uk";
 
 const isJoint = (v: string | undefined): v is JointSlug =>
   !!v && (jointSlugs as readonly string[]).includes(v);
+
+function approvedRelatedCopy(joint: JointSlug, condition: ConditionEntry) {
+  return condition.slug === "knee-arthritis" && joint !== "knee"
+    ? approvedKneeExerciseCopy.related[joint]
+    : undefined;
+}
 
 function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
   const jn = jointName.toLowerCase();
@@ -43,7 +50,7 @@ function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
         ? "There is no set timetable. Gentle activity between gout attacks can help you stay active, but exercise does not treat the pain of an acute gout attack."
         : `Most people notice reduced stiffness within 2–3 weeks of consistent practice. Meaningful pain reduction usually appears at 6–8 weeks, with the full benefit of a structured programme seen at 12 weeks.`,
     },
-    {
+    cond.slug === "knee-arthritis" ? approvedKneeExerciseCopy.faq : {
       q: `Can exercise cure ${cond.name.toLowerCase()} in the ${jn}?`,
       a: isGout
         ? "No. Exercise does not cure gout or replace treatment. Use the treatment plan you agreed with your healthcare team."
@@ -75,8 +82,9 @@ const ExerciseConditionPage = () => {
 
     const jointName = jointLabel[joint];
     const path = `/exercises/${joint}/for/${cond.slug}`;
-    const title = `${jointName} Exercises for ${cond.name}`;
-    const description = `Safe, physiotherapist-aligned ${jointName.toLowerCase()} exercises for ${cond.name.toLowerCase()}. Step-by-step instructions, benefits and modifications.`;
+    const relatedCopy = approvedRelatedCopy(joint, cond);
+    const title = relatedCopy?.title ?? `${jointName} Exercises for ${cond.name}`;
+    const description = relatedCopy?.intro ?? `Safe, physiotherapist-aligned ${jointName.toLowerCase()} exercises for ${cond.name.toLowerCase()}. Step-by-step instructions, benefits and modifications.`;
     const url = `${BASE}${path}`;
 
     const medicalLd = {
@@ -112,8 +120,9 @@ const ExerciseConditionPage = () => {
 
   const jointName = jointLabel[joint];
   const path = `/exercises/${joint}/for/${cond.slug}`;
-  const title = `${jointName} Exercises for ${cond.name}`;
-  const description = `Safe, physiotherapist-aligned ${jointName.toLowerCase()} exercises for ${cond.name.toLowerCase()}. Step-by-step instructions, benefits and modifications.`;
+  const relatedCopy = approvedRelatedCopy(joint, cond);
+  const title = relatedCopy?.title ?? `${jointName} Exercises for ${cond.name}`;
+  const description = relatedCopy?.intro ?? `Safe, physiotherapist-aligned ${jointName.toLowerCase()} exercises for ${cond.name.toLowerCase()}. Step-by-step instructions, benefits and modifications.`;
 
   // Pick the safe exercises for this condition that have entries for this joint.
   const picks = cond.safeExercises
@@ -136,19 +145,42 @@ const ExerciseConditionPage = () => {
     .filter((c) => c.slug !== cond.slug)
     .slice(0, 6);
 
+  const exerciseNote = (
+    <section aria-labelledby="exerciseconditionpage-section-1" className="mb-10 bg-primary/5 rounded-xl p-6">
+      <h2 id="exerciseconditionpage-section-1" className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
+        <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" />
+        {relatedCopy ? approvedKneeExerciseCopy.relatedNoteHeading : `Why these ${jointName.toLowerCase()} exercises work for ${cond.name.toLowerCase()}`}
+      </h2>
+      {!relatedCopy && <>
+        <p className="text-foreground mb-3">
+          These five exercises were selected because they:
+        </p>
+        <ul className="space-y-2 text-foreground">
+          <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Avoid high-impact stress on the {jointName.toLowerCase()}</li>
+          <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Build strength and mobility without provoking inflammation</li>
+          <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Can be scaled to your current level and adapted during flares</li>
+          <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Align with UK physiotherapy guidance for {cond.name.toLowerCase()}</li>
+        </ul>
+      </>}
+      <p className="text-sm text-muted-foreground mt-4">
+        <strong>Modifications for {cond.shortName}:</strong> {cond.modifications}
+      </p>
+    </section>
+  );
+
   return (
     <>
       <SeoHead
         title={title}
         description={description}
         path={path}
-        keywords={`${jointName.toLowerCase()} exercises, ${cond.name.toLowerCase()}, arthritis exercises, physiotherapy, safe movement`}
+        keywords={relatedCopy?.title ?? `${jointName.toLowerCase()} exercises, ${cond.name.toLowerCase()}, arthritis exercises, physiotherapy, safe movement`}
       />
       <Header />
       <PageBreadcrumb
         segments={[
           { label: "Exercises", href: "/exercises" },
-          { label: `${jointName} Exercises for ${cond.name}` },
+          { label: title },
         ]}
       />
 
@@ -158,14 +190,16 @@ const ExerciseConditionPage = () => {
           <div className="flex items-center gap-2 text-primary mb-3">
             <Dumbbell aria-hidden="true" className="w-5 h-5" />
             <span className="text-sm font-medium">
-              {jointName} Exercises • {cond.shortName}
+              {relatedCopy ? approvedKneeExerciseCopy.relatedPageLabel : `${jointName} Exercises • ${cond.shortName}`}
             </span>
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            {jointName} Exercises for {cond.name}
+            {title}
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            {exerciseConditionIntro(joint, cond)}
+            {relatedCopy ? <>
+              {relatedCopy.intro}{" "}<Link to={approvedKneeExerciseCopy.kneeGuide.path} className="text-primary underline">{approvedKneeExerciseCopy.kneeGuide.label}</Link>
+            </> : exerciseConditionIntro(joint, cond)}
           </p>
         </header>
 
@@ -178,31 +212,13 @@ const ExerciseConditionPage = () => {
           </aside>
         )}
 
-        {/* Why these exercises work */}
-        <section aria-labelledby="exerciseconditionpage-section-1" className="mb-10 bg-primary/5 rounded-xl p-6">
-          <h2 id="exerciseconditionpage-section-1" className="section-header-left text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
-            <CheckCircle aria-hidden="true" className="w-5 h-5 text-primary" />
-            Why these {jointName.toLowerCase()} exercises work for {cond.name.toLowerCase()}
-          </h2>
-          <p className="text-foreground mb-3">
-            These five exercises were selected because they:
-          </p>
-          <ul className="space-y-2 text-foreground">
-            <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Avoid high-impact stress on the {jointName.toLowerCase()}</li>
-            <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Build strength and mobility without provoking inflammation</li>
-            <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Can be scaled to your current level and adapted during flares</li>
-            <li className="flex items-start gap-2"><span className="text-primary mt-1">•</span>Align with UK physiotherapy guidance for {cond.name.toLowerCase()}</li>
-          </ul>
-          <p className="text-sm text-muted-foreground mt-4">
-            <strong>Modifications for {cond.shortName}:</strong> {cond.modifications}
-          </p>
-        </section>
+        {!relatedCopy && exerciseNote}
 
         {/* Exercise picks */}
         <section aria-labelledby="exerciseconditionpage-section-2" className="mb-10">
           <h2 id="exerciseconditionpage-section-2" className="section-header-left text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
             <BookOpen aria-hidden="true" className="w-5 h-5 text-primary" />
-            Recommended {jointName.toLowerCase()} exercises
+            {relatedCopy?.cardsHeading ?? `Recommended ${jointName.toLowerCase()} exercises`}
           </h2>
           <div className="space-y-4">
             {picks.map((p, i) => (
@@ -231,6 +247,8 @@ const ExerciseConditionPage = () => {
             ))}
           </div>
         </section>
+
+        {relatedCopy && exerciseNote}
 
         {/* Warning */}
         {cond.warning && (
