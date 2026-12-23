@@ -1,0 +1,39 @@
+{
+  "faq": {
+    "q": "Can exercise cure knee osteoarthritis?",
+    "a": "No. There is no cure for knee osteoarthritis. Tailored therapeutic exercise can help reduce pain and improve how well the knee works. A physiotherapist can help you find exercises that suit your needs."
+  },
+  "kneeGuide": {
+    "path": "/exercises/knee/for/knee-arthritis",
+    "label": "See knee exercises for knee osteoarthritis."
+  },
+  "related": {
+    "hip": {
+      "title": "General hip exercises",
+      "intro": "This page shows general exercises for hip movement and strength. They are not a knee osteoarthritis programme. For knee osteoarthritis, choose an exercise plan suited to your knee and your needs.",
+      "cardsHeading": "General hip exercise examples"
+    },
+    "shoulder": {
+      "title": "General shoulder exercises",
+      "intro": "This page shows general exercises for shoulder movement and strength. These exercises are not a treatment programme for knee osteoarthritis. Choose a separate exercise plan for your knee.",
+      "cardsHeading": "General shoulder exercise examples"
+    },
+    "hand": {
+      "title": "General hand exercises",
+      "intro": "This page shows general exercises for hand and wrist movement. These exercises are not a treatment programme for knee osteoarthritis. Choose a separate exercise plan for your knee.",
+      "cardsHeading": "General hand exercise examples"
+    },
+    "back": {
+      "title": "General back exercises",
+      "intro": "This page shows general exercises for back movement. These exercises are not a treatment programme for knee osteoarthritis. Choose a separate exercise plan for your knee.",
+      "cardsHeading": "General back exercise examples"
+    },
+    "ankle": {
+      "title": "General ankle exercises",
+      "intro": "This page shows general exercises for ankle movement and strength. They are not a knee osteoarthritis programme. For knee osteoarthritis, choose an exercise plan suited to your knee and your needs.",
+      "cardsHeading": "General ankle exercise examples"
+    }
+  },
+  "relatedPageLabel": "General exercise",
+  "relatedNoteHeading": "Knee exercise note: separate from these examples"
+}
