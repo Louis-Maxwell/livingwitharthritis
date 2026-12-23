@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/paracetamol-for-arthritis-pain-what-the-evidence-says.json';
 import {blogPostSchema} from '@/lib/blog/schema';
@@ -22,10 +23,11 @@ describe('paracetamol evidence and UK safety',()=>{
   expect(post.content).toContain('GP out-of-hours service');expect(post.content).toContain('Call 999');expect(post.content).toContain('if you have no symptoms and appear well');expect(post.content).toContain('If you cannot get advice quickly');expect(post.content).toContain('vomiting, drowsiness, loss of consciousness or seizures');
   expect(post.content).toContain('not everyone has a fever');
  });
- it('injects source safety and pending-review copy into crawler HTML',()=>{
+ it('injects source safety and the recorded review into crawler HTML',()=>{
   const data=headDataFor('/blog/'+post.slug);expect(data.answer).toBe(post.direct_answer);
   const html=buildStaticArticleInner(data);expect(html).toContain('GP out-of-hours service');
-  expect(html).toContain('Awaiting separate clinical review');expect(html).toContain('proton pump inhibitor (PPI)');
-  expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by/);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toContain('Awaiting separate clinical review');expect(html).toContain('proton pump inhibitor (PPI)');
+  expect(html).not.toMatch(/Written and reviewed by/);
  });
 });

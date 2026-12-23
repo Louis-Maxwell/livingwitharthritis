@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/vaccines-on-dmards-and-biologics-uk-guide.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -36,13 +37,14 @@ describe('vaccines with arthritis medicines evidence and safety', () => {
   expect(post.content).toContain('very severely immunosuppressed person');
   expect(post.content).toContain('an injected non-live alternative');
  });
- it('uses source content and pending review in actual crawler article generation', () => {
+ it('uses source content and the recorded review in actual crawler article generation', () => {
   const data=headDataFor('/blog/'+post.slug);
   expect(data.answer).toBe(post.direct_answer);
   const html=buildStaticArticleInner(data);
   expect(html).toContain('Clinical suitability and eligibility');
-  expect(html).toContain('Awaiting separate clinical review');
-  expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by/);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toContain('Awaiting separate clinical review');
+  expect(html).not.toMatch(/Written and reviewed by/);
   expect(post.citations.some(c=>c.url.includes('green-book-chapter-7'))).toBe(true);
  });
 });

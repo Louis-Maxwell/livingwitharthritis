@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/best-plantar-fasciitis-shoes-women-uk.json';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
@@ -9,7 +10,7 @@ describe('approved NHS plantar footwear rewrite',()=>{
   expect(post.content).toContain('two weeks of self-care');
   expect(post.content).toContain('severe, limits normal activities');
  });
- it('uses independent NHS sources without brand superiority or review assertions',()=>{
+ it('uses independent NHS sources without brand superiority or an unsupported source byline',()=>{
   expect(post.content).toContain('There is no verified best brand');
   expect(post.content).toContain('gentle foot and heel stretches');
   expect(post.content).not.toContain('cks.nice.org.uk');
@@ -21,9 +22,9 @@ describe('approved NHS plantar footwear rewrite',()=>{
   expect(post.reviewed_by).toBeNull();
   expect(post.editorial_review_note).toContain('No independent clinical review');
   const data=headDataFor('/blog/'+post.slug);
-  expect((data.article as {content:string}).content).toBe(post.content);
+  expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>','/blog/'+post.slug);
   expect(html).toContain('When to seek help');
-  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toContain('"reviewedBy"');
  });
 });

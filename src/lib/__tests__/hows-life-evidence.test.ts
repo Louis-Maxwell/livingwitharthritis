@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/arthritis-hows-life-living-with-arthritis.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -34,8 +35,8 @@ describe('living with arthritis daily-life safety', () => {
   expect(data.answer).toBe(post.direct_answer);
   const html = buildStaticArticleInner(data);
   expect(html).toContain('even without a fever');
-  expect(html).toContain('not independent clinical review');
-  expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by/);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toMatch(/Written and reviewed by/);
   expect(post.citations.some(c => c.url.includes('/conditions/septic-arthritis/'))).toBe(true);
  });
 });
