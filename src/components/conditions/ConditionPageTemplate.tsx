@@ -3,7 +3,7 @@ import DirectAnswerCapsule from "@/components/seo/DirectAnswerCapsule";
 import { hasPriorityDirectAnswer } from "@/lib/priorityDirectAnswer";
 import { recordedRouteReview } from "@/lib/routeSchema";
 import ClusterGpAndLinks from "@/components/seo/ClusterGpAndLinks";
-import { Suspense, type ReactNode, type ElementType } from "react";
+import { Fragment, Suspense, type ReactNode, type ElementType } from "react";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Helmet } from "react-helmet-async";
@@ -160,6 +160,11 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
   const pageTitle = enforceTitle(distinctSeoTitle(data.metaTitle, data.name), { includeSiteName: true, route: `/conditions/${data.slug}` });
   const pageDescription = enforceDescription(data.metaDescription, `/conditions/${data.slug}`);
   const ogImage = resolveOgImage(data.slug, data.ogImage);
+  // Keep the Fibromyalgia heading and introduction in the skip-link landmark.
+  // Other condition routes retain their existing landmark and layout.
+  const heroInMain = data.slug === "fibromyalgia";
+  const HeroAndBody = heroInMain ? "main" : Fragment;
+  const Body = heroInMain ? "div" : "main";
 
   return (
     <>
@@ -211,6 +216,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           segments={[{ label: "Conditions", href: "/#conditions" }, { label: data.name }]}
         />
 
+        <HeroAndBody {...(heroInMain ? { id: "main-content", tabIndex: -1, className: "condition-hero-landmark" } : {})}>
         {/* Hero */}
         <div className="relative bg-gradient-to-br from-primary/8 via-background to-primary/5 border-b border-border/20 overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/6 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl pointer-events-none" />
@@ -235,7 +241,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           </div>
         </div>
 
-        <main id="main-content" className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl">
+        <Body id={heroInMain ? undefined : "main-content"} className={`container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl${heroInMain ? " condition-hero-landmark-body" : ""}`}>
           {data.slug === "juvenile-arthritis" && <ChildArthritisSafety />}
           {data.reviewStatus === "pending" ? null : hasPriorityDirectAnswer(`/conditions/${data.slug}`) ? <AeoEnhancement route={`/conditions/${data.slug}`} /> : data.aeoAnswer ? (
             <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed}>
@@ -456,11 +462,13 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           <UrgentHelpAndSources path={`/conditions/${data.slug}`} />
           <EducationalDisclaimerBox lastReviewed={reviewPending ? undefined : recordedReview} reviewStatus={reviewPending ? "pending" : "reviewed"} pendingText={recordedReview ? "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." : "Clinical review status: not yet recorded for this page."} />
           <TopicClusterNav path={`/conditions/${data.slug}`} />
-        </main>
+        </Body>
+        </HeroAndBody>
         <Suspense fallback={null}>
           <InternalLinks />
         </Suspense>
-        <Footer />
+        {/* This route previously had no main H1, so the generic footer share did not render. */}
+        <Footer showPageShare={!heroInMain} />
       </div>
     </>
   );
