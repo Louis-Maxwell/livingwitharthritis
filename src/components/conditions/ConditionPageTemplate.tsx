@@ -216,7 +216,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           segments={[{ label: "Conditions", href: "/#conditions" }, { label: data.name }]}
         />
 
-        <HeroAndBody {...(heroInMain ? { id: "main-content", tabIndex: -1 } : {})}>
+        <HeroAndBody {...(heroInMain ? { id: "main-content", tabIndex: -1, className: "condition-hero-landmark" } : {})}>
         {/* Hero */}
         <div className="relative bg-gradient-to-br from-primary/8 via-background to-primary/5 border-b border-border/20 overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/6 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl pointer-events-none" />
@@ -241,7 +241,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           </div>
         </div>
 
-        <Body id={heroInMain ? undefined : "main-content"} className="container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl">
+        <Body id={heroInMain ? undefined : "main-content"} className={`container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl${heroInMain ? " condition-hero-landmark-body" : ""}`}>
           {data.slug === "juvenile-arthritis" && <ChildArthritisSafety />}
           {data.reviewStatus === "pending" ? null : hasPriorityDirectAnswer(`/conditions/${data.slug}`) ? <AeoEnhancement route={`/conditions/${data.slug}`} /> : data.aeoAnswer ? (
             <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed}>
