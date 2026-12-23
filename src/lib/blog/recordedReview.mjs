@@ -29,6 +29,7 @@ export function stripSupersededBodyReview(content) {
     .replace(/The (new )?blank sheets are awaiting separate clinical review(?:; earlier review dates apply to the existing guide, not these sheets)?\./g, 'The linked blank sheets have not had a separate review.')
     .replace(/This is an editorial revision awaiting fresh qualified clinical review, not an individual assessment or a guarantee of a particular NHS pathway\./g, 'This is not an individual assessment or a guarantee of a particular NHS pathway.')
     .replace(/(?:No independent clinical review is claimed|An editorial revision does not imply an independent clinical review)\./g, '')
+    .replace(/The revised wording has not yet had a fresh clinical review\.\s*/g, '')
     .replace(legacyByline, '').replace(oldStatus, '')
     .replace(/<(p|aside)(?:\s[^>]*)?>\s*(?:<em>\s*<\/em>\s*)?<\/\1>/gi, '');
 }
