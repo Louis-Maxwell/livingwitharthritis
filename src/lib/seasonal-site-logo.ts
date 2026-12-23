@@ -4,7 +4,15 @@ const start = Date.UTC(2026, 11, 1);
 const end = Date.UTC(2027, 0, 1);
 const maxDelay = 2_147_483_647;
 
+// Match the two signals used by the site's Chromium prerenderer. Unlike
+// server rendering, it mounts the client before saving the resulting HTML.
+const isStaticPrerender = () =>
+  typeof window === 'undefined' ||
+  '__PRERENDER_INJECTED__' in window ||
+  (typeof navigator !== 'undefined' && /LWAPrerenderer/i.test(navigator.userAgent));
+
 export const showSeasonalSiteLogo = () => {
+  if (isStaticPrerender()) return false;
   const now = Date.now();
   return now >= start && now < end;
 };
@@ -12,6 +20,7 @@ export const showSeasonalSiteLogo = () => {
 export const showRegularSiteLogoOnServer = () => false;
 
 export function subscribeToSeasonalSiteLogo(check: () => void) {
+  if (isStaticPrerender()) return () => {};
   let timer: ReturnType<typeof setTimeout> | undefined;
   const update = () => {
     clearTimeout(timer);
