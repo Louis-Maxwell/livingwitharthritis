@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/pip-osteoarthritis-both-knees.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
@@ -19,9 +20,9 @@ describe('knee osteoarthritis PIP source scope',()=>{
   expect(splitHtmlAtMiddleH2(split.second).second).not.toBe('');
   expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
   const route='/blog/pip-osteoarthritis-both-knees';
-  expect((headDataFor(route).article as {content:string}).content).toBe(post.content);
+  expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('not PIP entitlement rules');
-  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toContain('"reviewedBy"');
  });
 });

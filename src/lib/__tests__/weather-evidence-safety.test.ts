@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/weather-and-arthritis-pain-explained.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
@@ -27,9 +28,9 @@ describe('weather evidence and safety correction',()=>{
   expect(split.second).not.toBe('');
   expect(splitHtmlAtMiddleH2(split.second).second).not.toBe('');
   const route='/blog/weather-and-arthritis-pain-explained';
-  expect((headDataFor(route).article as {content:string}).content).toBe(post.content);
+  expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('Heatstroke signs:');
-  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toContain('"reviewedBy"');
  });
 });

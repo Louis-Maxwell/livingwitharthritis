@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {describe,it,expect} from "vitest";
@@ -57,6 +58,6 @@ describe("contextual blank-record link expansion",()=>{
   expect(html).toContain('href="/resources/symptom-flare-tracker"');
   expect(html).toMatch(/href="\/resources\/(?:gp-appointment-symptom-medication-tracker|flare-up-daily-log)\.pdf"/);
   expect(html).not.toMatch(/<meta[^>]+name="robots"[^>]+content="noindex/);
-  expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(post.content);
+  expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
  });
 });
