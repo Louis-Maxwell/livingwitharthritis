@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import turmeric from '@/content/blog/posts/turmeric-for-arthritis.json';
 import uk from '@/content/blog/posts/best-supplements-arthritis-uk.json';
@@ -9,7 +10,7 @@ import { buildStaticArticleInner } from '../../../scripts/static-article-html.mj
 const cochrane = 'https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis';
 describe('current turmeric evidence', () => {
   for (const post of [turmeric, uk, joint]) {
-    it(`carries the November Cochrane finding without clinical sign-off: ${post.slug}`, () => {
+    it(`carries the November Cochrane finding and the recorded review: ${post.slug}`, () => {
       expect(blogPostSchema.safeParse(post).success).toBe(true);
       expect(post.is_published).toBe(true);
       expect(post.reviewed_by).toBeNull();
@@ -21,7 +22,8 @@ describe('current turmeric evidence', () => {
       expect(data.answer).toBe(post.direct_answer);
       const html = buildStaticArticleInner(data);
       expect(html).toContain('little or no');
-      expect(html).toContain('Awaiting separate clinical review');
+      expectRecordedReviewFooter(html);
+      expect(html).not.toContain('Awaiting separate clinical review');
       expect(html).not.toContain('Written and reviewed by');
     });
   }

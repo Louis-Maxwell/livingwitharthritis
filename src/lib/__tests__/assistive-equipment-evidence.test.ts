@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {describe,it,expect} from 'vitest';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
 import post from '@/content/blog/posts/assistive-devices-arthritis-uk.json';
@@ -36,9 +37,9 @@ describe('assistive devices evidence and access',()=>{
  it('preserves the corrected article in final static output',()=>{
   const route='/blog/assistive-devices-arthritis-uk';
   const data=headDataFor(route);
-  expect((data.article as {content:string}).content).toBe(post.content);
+  expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('Major home adaptations and grants');
-  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toContain('"reviewedBy"');
  });
 });

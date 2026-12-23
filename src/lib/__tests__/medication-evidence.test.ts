@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/arthritis-medication-guide.json';
 import {blogPostSchema} from '@/lib/blog/schema';
@@ -35,7 +36,8 @@ describe('medication evidence scope',()=>{
   expect(html).toContain('including taking weekly methotrexate daily by mistake');
   expect(html).toContain('GP out-of-hours service');
   expect(html).toContain('Call 999');
-  expect(html).toContain('Awaiting separate clinical review');
-  expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by/);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toContain('Awaiting separate clinical review');
+  expect(html).not.toMatch(/Written and reviewed by/);
  });
 });

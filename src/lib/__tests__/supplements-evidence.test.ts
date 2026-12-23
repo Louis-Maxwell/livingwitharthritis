@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/best-supplements-arthritis-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -50,8 +51,9 @@ describe('supplements evidence and safety boundaries', () => {
     expect(data.answer).toBe(post.direct_answer);
     expect(html).toContain('Rare liver injury');
     expect(html).toContain('Do not choose added piperine');
-    expect(html).toContain('Awaiting separate clinical review');
-    expect(html).not.toMatch(/Written and reviewed by|Clinically reviewed by|most research behind them/);
+    expectRecordedReviewFooter(html);
+    expect(html).not.toContain('Awaiting separate clinical review');
+    expect(html).not.toMatch(/Written and reviewed by|most research behind them/);
     expect(post.citations.length).toBeGreaterThanOrEqual(8);
   });
 });

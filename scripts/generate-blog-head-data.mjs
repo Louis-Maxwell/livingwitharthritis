@@ -237,6 +237,7 @@ export function buildEntry(row, extractFaqs, coverMap) {
       display_order: row.display_order ?? 0,
       updated_at: row.updated_at ?? null,
       ...(row.last_reviewed ? { last_reviewed: row.last_reviewed } : {}),
+      ...(row.next_review ? { next_review: row.next_review } : {}),
       direct_answer: row.direct_answer ?? null,
       ...(Array.isArray(row.key_takeaways) && row.key_takeaways.length ? { key_takeaways: row.key_takeaways } : {}),
       citations: row.citations ?? null,

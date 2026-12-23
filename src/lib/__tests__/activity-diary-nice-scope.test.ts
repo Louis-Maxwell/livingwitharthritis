@@ -1,3 +1,4 @@
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/activity-diary-arthritis-frailty-uk.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
@@ -25,9 +26,9 @@ describe('activity diary NICE scope and safe pacing',()=>{
   expect(split.second).not.toBe('');
   expect(splitHtmlAtMiddleH2(split.second).second).not.toBe('');
   const route='/blog/activity-diary-arthritis-frailty-uk';
-  expect((headDataFor(route).article as {content:string}).content).toBe(post.content);
+  expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('There is no automatic weekly increase');
-  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toContain('"reviewedBy"');
  });
 });

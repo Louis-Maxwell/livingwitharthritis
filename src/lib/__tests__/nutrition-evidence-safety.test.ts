@@ -1,9 +1,11 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
+import { stripSupersededBodyReview } from '../blog/recordedReview.mjs';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { headDataFor, rewriteHead } from '../../../scripts/inject-canonicals.mjs';
 const slugs = ['ginger-vs-turmeric-for-arthritis','anti-inflammatory-smoothie-recipes','best-supplements-joint-pain'];
 describe('source-backed nutrition safety revision', () => {
- it.each(slugs)('does not extend an old review claim to revised %s', slug => {
+ it.each(slugs)('keeps the source review history and renders the recorded review for %s', slug => {
   const post = JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, 'utf8'));
   expect(post.editorial_review_note).toMatch(/awaiting (?:a )?separate clinical review/i);
   expect(post.last_reviewed).toBeUndefined();
@@ -12,9 +14,10 @@ describe('source-backed nutrition safety revision', () => {
   expect(post.citations.length).toBeGreaterThanOrEqual(3);
   const data = headDataFor(`/blog/${slug}`);
   const html = rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>',`/blog/${slug}`);
-  expect(html).toMatch(/awaiting (?:a )?separate clinical review/i);
-  expect(html).not.toContain('"reviewedBy"');
-  expect((data.article as { content: string }).content).toBe(post.content);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toMatch(/awaiting (?:a )?separate clinical review/i);
+  expect(html).toContain('"reviewedBy"');
+  expect((data.article as { content: string }).content).toBe(stripSupersededBodyReview(post.content));
  });
  it('keeps five recipe ingredient lists but drops unsupported treatment and authorship claims', () => {
   const post=JSON.parse(readFileSync('src/content/blog/posts/anti-inflammatory-smoothie-recipes.json','utf8'));

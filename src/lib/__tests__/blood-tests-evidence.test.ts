@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/arthritis-blood-tests-explained-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -36,14 +37,15 @@ describe('blood test evidence and safety boundaries', () => {
     expect(post.content).toContain('contact your GP, rheumatology team or NHS 111 promptly');
     expect(post.content).toContain('Do not wait for the next blood test');
   });
-  it('carries the same corrections, sources and pending note into static output', () => {
+  it('carries the same corrections, sources and the recorded review into static output', () => {
     const data = headDataFor('/blog/' + post.slug);
     const html = buildStaticArticleInner(data);
     expect(data.answer).toBe(post.direct_answer);
     expect(html).toContain('ask what to do about your next dose');
     expect(html).toContain('tophi or chronic gouty arthritis');
-    expect(html).toContain('Awaiting separate clinical review');
-    expect(html).not.toMatch(/Written and reviewed by|Clinically reviewed by|Checked on 10 October|2026-10-23/);
+    expectRecordedReviewFooter(html);
+    expect(html).not.toContain('Awaiting separate clinical review');
+    expect(html).not.toMatch(/Written and reviewed by|Checked on 10 October|2026-10-23/);
     expect(post.citations).toHaveLength(21);
   });
 });

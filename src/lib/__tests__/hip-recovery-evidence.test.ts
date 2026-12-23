@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/hip-replacement-recovery-week-by-week.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -34,12 +35,13 @@ describe('hip replacement recovery evidence boundaries', () => {
     expect(post.content).toContain('Call 999 or go to A&amp;E');
     expect(post.content).toContain('difficulty breathing or chest pain');
   });
-  it('carries the same answer, pending note and sources into static article output', () => {
+  it('carries the same answer, recorded review and sources into static article output', () => {
     const entry = headDataFor('/blog/' + post.slug);
     expect(entry.answer).toBe(post.direct_answer);
     const html = buildStaticArticleInner(entry);
-    expect(html).toContain('Awaiting separate clinical review');
-    expect(html).not.toMatch(/Written and reviewed by|Clinically reviewed by|2026-10-23/);
+    expectRecordedReviewFooter(html);
+    expect(html).not.toContain('Awaiting separate clinical review');
+    expect(html).not.toMatch(/Written and reviewed by|2026-10-23/);
     expect(html).toContain('1.10.1 and 1.10.2');
     expect(post.citations).toHaveLength(7);
   });

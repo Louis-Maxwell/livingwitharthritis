@@ -9,6 +9,9 @@
  */
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
+import { createHash } from "node:crypto";
+import { applyRecordedReview, reviewEdition } from "../../src/lib/blog/recordedReview.mjs";
+import reviewEditions from "../../src/data/blogReviewEditions-2026-03-03.json" with { type: "json" };
 
 export const BLOG_POSTS_DIR = "src/content/blog/posts";
 export const BLOG_CATALOG_PATH = "src/content/blog/catalog.generated.json";
@@ -32,7 +35,8 @@ export function readAllBlogPosts(root = process.cwd()) {
     if (post?.slug !== expected) {
       throw new Error(`[blog] ${BLOG_POSTS_DIR}/${name}: slug "${post?.slug}" must match file name "${expected}"`);
     }
-    posts.push(post);
+    const edition = createHash("sha256").update(reviewEdition(post)).digest("hex");
+    posts.push(applyRecordedReview(post, reviewEditions, edition));
   }
   return posts;
 }
