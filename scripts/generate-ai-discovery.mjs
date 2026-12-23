@@ -179,6 +179,7 @@ export function buildCuratedLlms() {
     'Founded by David Williams. Operations Director: Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483. Contact: info@livingwitharthritis.org.uk. Website: https://livingwitharthritis.org.uk/.',
     '',
     'Helpline: 07760 512 084, Monday to Friday, 10am to 4pm (UK time).',
+    'Charity Commission register (England and Wales): https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0',
     '',
     'This is a discovery index, not a clinical-review certificate. Read the source page for its scope, references and review status. A page names a reviewer only when that review is recorded.',
     '',
