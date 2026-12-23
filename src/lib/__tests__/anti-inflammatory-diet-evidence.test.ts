@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/anti-inflammatory-diet.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -43,9 +44,9 @@ describe('anti-inflammatory diet evidence and safety', () => {
   const data = headDataFor('/blog/' + post.slug);
   expect(data.answer).toBe(post.direct_answer);
   const html = buildStaticArticleInner(data);
-  expect(html).toContain('Awaiting separate clinical review');
+  expectRecordedReviewFooter(html);
+  expect(html).not.toContain('Awaiting separate clinical review');
   expect(html).toContain('Fresh and canned tuna');
-  expect(html).not.toContain('Clinically reviewed by');
   expect(post.citations.length).toBeGreaterThanOrEqual(15);
  });
 });

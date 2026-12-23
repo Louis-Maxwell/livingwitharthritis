@@ -1,3 +1,4 @@
+import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe,it,expect } from 'vitest';
 import post from '@/content/blog/posts/inflammatory-arthritis-guide.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -27,11 +28,12 @@ describe('inflammatory arthritis evidence scope',()=>{
   expect(post.content).toContain('GP out-of-hours service');
   expect(post.content).toContain('giant cell arteritis');
  });
- it('renders source content and pending-review notice in crawler HTML',()=>{
+ it('renders source content and the recorded review in crawler HTML',()=>{
   const data=headDataFor('/blog/'+post.slug);expect(data.answer).toBe(post.direct_answer);
   const html=buildStaticArticleInner(data);
   expect(html).toContain('Investigations should not delay referral');
-  expect(html).toContain('Awaiting separate clinical review');
-  expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by/);
+  expectRecordedReviewFooter(html);
+  expect(html).not.toContain('Awaiting separate clinical review');
+  expect(html).not.toMatch(/Written and reviewed by/);
  });
 });
