@@ -64,6 +64,7 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import { getClusterForPath } from "@/data/topicClusters";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
+import { splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
@@ -259,12 +260,13 @@ const BlogPost = () => {
   const faqs = extractFaqs(htmlContent);
   const bodyForRender = renderCallouts(illustratedGout ? htmlContent : stripQuestionHeadings(htmlContent));
   const htmlWithIds = addHeadingIds(bodyForRender);
+  const { opening: hipOpening, body: articleBodyHtml } = splitHipRecoveryOpening(slug, htmlWithIds);
   // Do not separate a heading from its explanation or cut an authored wrapper.
-  const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(htmlWithIds);
+  const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(articleBodyHtml);
   const splitAt = htmlBeforeStrip.length;
   // Second split at the section boundary (<h2>) closest to the halfway point,
   // for the prerendered "Recommended next step" module.
-  const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, htmlWithIds.length / 2 - splitAt);
+  const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
   const cover = coverFromFile(article.cover);
@@ -601,7 +603,14 @@ const BlogPost = () => {
           <div className="mb-6 print:hidden"><MedicalDisclaimerStrip variant="short" /></div>
           <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-10 lg:items-start">
           <div className="min-w-0 max-w-[760px]">
-          {directAnswer && (
+          {hipOpening && (
+            <div
+              itemProp="articleBody"
+              className="blog-prose prose prose-lg mb-6 max-w-[68ch] text-foreground/90 prose-headings:font-display prose-headings:text-foreground prose-headings:font-bold prose-headings:scroll-mt-24 prose-h2:text-[1.4rem] prose-h3:text-lg prose-p:leading-[1.75] prose-a:text-primary prose-a:underline"
+              dangerouslySetInnerHTML={{ __html: sanitizeHtml(hipOpening) }}
+            />
+          )}
+          {!hipOpening && directAnswer && (
             <AnswerBox
               question={slug === "pip-for-arthritis-uk" ? PIP_ANSWER_HEADING : article.title.replace(/[?.!]+$/, "").trim() + "?"}
             >
