@@ -23,6 +23,12 @@ describe('recorded clinical review of published editions', () => {
     expect(result.content).toContain('Call 999 or go to A&amp;E if someone suddenly becomes confused.');
     expect(result.citations).toEqual(article.citations);
   });
+  it('removes the old pending-review sentence but keeps the adjoining advice', () => {
+    const post = JSON.parse(readFileSync('src/content/blog/posts/best-low-impact-exercises.json', 'utf8')) as BlogPost;
+    const result = reviewed(post);
+    expect(result.content).not.toContain('The revised wording has not yet had a fresh clinical review.');
+    expect(result.content).toContain('This information is general and does not replace personalised medical advice.');
+  });
   it('does not carry the site-wide attestation onto a rewritten or unpublished edition', () => {
     const replacement = { ...article, content: article.content + '<p>Different guide text.</p>' };
     expect(reviewed(replacement)).toBe(replacement);
