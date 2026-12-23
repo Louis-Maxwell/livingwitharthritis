@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Project monitoring: care infographic fix passed 10 image tests and both phone-screen checks; only generated WebP variants are requested. Finding resolved; not published.
+- [ ] Project monitoring: six December article replacements are absent, but a GitHub revert and newer urgent-symptom corrections require a reviewed restoration plan before changing medical content.
+
 - [x] Search snippets: owner rewrote all ten on 5-6 Dec; left as they are
 - [x] Direct answer blocks: PIP guide, hand arthritis and Mediterranean diet already open with an answer summary
 - [x] Event tracking: reading progress, social clicks and downloads already recorded in Google Analytics
