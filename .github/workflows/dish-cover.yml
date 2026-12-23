@@ -1,0 +1,65 @@
+name: DISH real-photo cover (one-shot)
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/dish-real-photo-cover]
+    paths: ['archives-dish/**']
+permissions:
+  contents: write
+jobs:
+  dish:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: feat/dish-real-photo-cover
+          fetch-depth: 0
+      - name: Place cover images and apply metadata edits
+        run: |
+          mkdir -p public/openverse/variants/640 public/openverse/variants/960
+          base64 -d archives-dish/cover-1200.b64 > public/openverse/cover-what-is-dish.webp
+          base64 -d archives-dish/cover-960.b64 > public/openverse/variants/960/cover-what-is-dish.webp
+          base64 -d archives-dish/cover-640.b64 > public/openverse/variants/640/cover-what-is-dish.webp
+          python3 - <<'PY'
+          import json, collections
+          p='src/content/blog/posts/what-is-dish.json'
+          s=open(p).read()
+          assert '"cover": "lwa-title-what-is-dish.webp"' in s
+          open(p,'w').write(s.replace('"cover": "lwa-title-what-is-dish.webp"','"cover": "cover-what-is-dish.webp"'))
+          p='public/openverse/ATTRIBUTION.json'
+          d=json.load(open(p), object_pairs_hook=collections.OrderedDict)
+          d['cover-what-is-dish.webp']={"creator":"Mikhail Nilov","license":"Pexels License","license_url":"https://www.pexels.com/license/","source":"https://www.pexels.com/photo/7500569/","title":"what-is-dish","credit":"Photo by Mikhail Nilov on Pexels"}
+          open(p,'w').write(json.dumps(d,indent=2,ensure_ascii=False)+"\n")
+          p='src/data/cover-alt-overrides.json'
+          d=json.load(open(p), object_pairs_hook=collections.OrderedDict)
+          d['cover-what-is-dish.webp']="An older man with a white beard gently arching his back during a seated stretch in a bright room"
+          open(p,'w').write(json.dumps(d,indent=2,ensure_ascii=False)+"\n")
+          p='src/content/blog/cover-variants.generated.json'
+          d=json.load(open(p))
+          d['cover-what-is-dish.webp']={"v640":True,"v960":True,"w":1200}
+          open(p,'w').write(json.dumps(d,sort_keys=True,separators=(',',':')))
+          PY
+          ls -la public/openverse/cover-what-is-dish.webp public/openverse/variants/960/cover-what-is-dish.webp public/openverse/variants/640/cover-what-is-dish.webp
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .nvmrc
+          cache: "npm"
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+      - name: Regenerate content surfaces and cover credits
+        run: |
+          npm run content:generate
+          node scripts/generate-cover-credits.mjs
+      - name: Remove one-shot files, commit and push
+        run: |
+          rm -rf archives-dish .github/workflows/dish-cover.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -50
+          git commit -m "feat(blog): real-photo landing cover for What is DISH?"
+          git push origin HEAD:feat/dish-real-photo-cover
