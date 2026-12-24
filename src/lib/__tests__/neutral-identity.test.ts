@@ -28,8 +28,7 @@ describe('exact LWA identity clauses', () => {
       expect(outside(result)).toEqual(outside(post));
       expect(JSON.stringify(result).match(/https?:[^\s"<>]+/g)).toEqual(JSON.stringify(post).match(/https?:[^\s"<>]+/g));
     }
-    // Three December replacements do not contain the retired identity clause.
-    expect(changed).toBe(272);
+    expect(changed).toBe(275);
   });
 
   it('keeps static HTML and embedded runtime payload aligned', () => {
