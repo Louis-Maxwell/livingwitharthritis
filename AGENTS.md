@@ -89,3 +89,34 @@ in this section remain unchanged.
 ## Chat safety detection
 
 - Match ordered emergency phrases with forward-only fragment scans, not chained wildcard regular expressions, so long messages cannot trigger catastrophic backtracking; preserve category priority and line boundaries.
+
+## Lovable changes go to main (permanent, owner instruction 24 Dec 2026)
+
+- Every Lovable change must end up merged to `main` in
+  `Louis-Maxwell/livingwitharthritis`, published, and live-checked. Work
+  left only in the Lovable editor, a `lovable-sync-*` branch, or saved/
+  replaced-work backup is not delivered.
+- Route: Lovable-origin branch -> pull request to `main` -> classify the
+  diff (ready / superseded / would regress / clinical-held) -> mechanical
+  fixes only (regenerate generated files with `npm run content:generate`,
+  strip removed-backend scaffolding) -> all required checks green on the
+  exact head -> merge -> publish in Lovable -> live-check -> confirm
+  Lovable's latest commit equals `main` head.
+- `.github/workflows/lovable-auto-merge.yml` enables auto-merge for
+  `lovable-sync-*` / `lovable/*` PRs carrying the opt-in `auto-merge`
+  label once required checks pass. It withholds auto-merge for drafts,
+  `clinical-hold` / `do-not-merge` labels or title markers, and any PR
+  touching workflows, dependency manifests/lockfiles, or security scripts.
+  Security changes stay human-reviewed PRs. Never weaken branch
+  protection or required checks to make a merge happen.
+- Never re-add Supabase, Drizzle, or other removed backends or their
+  dependencies. Main intentionally has no Supabase backend.
+- Clinical-held drafts stay held until the owner gives the go-ahead; a
+  blanket "merge everything" does not override a clinical hold.
+- Do not put the owner's name on clinical review he has not done, do not
+  name other arthritis charities in new content, and do not change
+  helpline hours or number without the owner confirming (hours are
+  unresolved: live site vs standing rule differ).
+- The 3-hourly Lovable-to-main sync guard checks for editor/sync-branch
+  divergence, saved/replaced work, and unmerged Lovable PRs, and ships
+  ready work through the route above, silently when already in sync.
