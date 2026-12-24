@@ -12,7 +12,7 @@ describe("search maintenance without synthetic eligibility", () => {
     expect(urls.length).toBeGreaterThan(500);
     expect(urls.every(url => slugs.has(new URL(url).pathname.replace("/blog/", "")))).toBe(true);
     expect(urls).not.toContain("https://livingwitharthritis.org.uk/blog/archive");
-    expect(readFileSync("public/sitemap.xml", "utf8")).toContain("https://livingwitharthritis.org.uk/blog/archive</loc>");
+    expect(readFileSync("public/sitemap.xml", "utf8")).not.toContain("https://livingwitharthritis.org.uk/blog/archive</loc>"); // GSC 24 Dec: archive pruned from sitemap
   });
   it("does not present a seated clip as a standing rooted demonstration", () => {
     const guide = readFileSync("src/pages/exercises/TaiChiForBalance.tsx", "utf8");
