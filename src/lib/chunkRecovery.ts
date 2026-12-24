@@ -13,8 +13,9 @@ import { lazy, type ComponentType, type LazyExoticComponent } from "react";
  * Recovery strategy:
  *  1. `lazyWithRetry` retries a failed dynamic import (transient network blip).
  *  2. If it still fails and the error looks like a missing chunk, reload the
- *     page ONCE (guarded in sessionStorage) with a cache-busting query so the
- *     browser and CDN hand back the fresh index.html.
+ *     page ONCE (guarded in sessionStorage) at its clean canonical URL.
+ *     No cache-busting query is added: ?_r= variants were indexed/blocked
+ *     in Search Console (24 Dec 2026) and polluted the URL inventory.
  *  3. If the reload already happened recently, stop and let the ErrorBoundary
  *     show a friendly "Reload" fallback instead of looping.
  */
@@ -22,7 +23,7 @@ import { lazy, type ComponentType, type LazyExoticComponent } from "react";
 const RELOAD_KEY = "lwa:stale-reload-at";
 /** Only one automatic reload per tab in this window. */
 export const RELOAD_WINDOW_MS = 5 * 60_000;
-/** Query param used to bust edge caches on the recovery reload. */
+/** Legacy cache-busting param, stripped on load; never generated again. */
 export const RELOAD_PARAM = "_r";
 
 const CHUNK_ERROR_PATTERNS = [
@@ -62,7 +63,7 @@ export function canAutoReload(now: number = Date.now()): boolean {
 }
 
 /**
- * Reload once with a cache-busting param. Returns false (and does nothing)
+ * Reload once at the clean URL (legacy ?_r= removed). Returns false
  * when a recovery reload already happened within RELOAD_WINDOW_MS, so callers
  * can fall back to showing an error UI.
  */
@@ -77,7 +78,7 @@ export function reloadOnce(): boolean {
     return false;
   }
   const url = new URL(window.location.href);
-  url.searchParams.set(RELOAD_PARAM, Date.now().toString(36));
+  url.searchParams.delete(RELOAD_PARAM);
   window.location.replace(url.toString());
   return true;
 }

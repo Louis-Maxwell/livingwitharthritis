@@ -783,20 +783,13 @@ async function main() {
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
-  // City×service and exercise×condition pages are real, indexable content
-  // (Maxwell, 16 Dec 2026: index all real pages). Listed with their hubs.
-  for (const city of cityServiceSlugs())
-    for (const service of cityServiceServices()) {
-      const path = `/uk/${city}/${service}`;
-      const lastmod = lastmodFor(path);
-      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
-    }
-  for (const joint of exerciseConditionJoints())
-    for (const cond of exerciseConditionSlugs()) {
-      const path = `/exercises/${joint}/for/${cond}`;
-      const lastmod = lastmodFor(path);
-      entries.push({ path, ...(lastmod ? { lastmod } : {}) });
-    }
+  // City×service and exercise×condition matrices stay live for visitors
+  // but are templated combinations; GSC 24 Dec 2026 showed city/discovered
+  // and crawled-not-indexed bloat, so they are no longer advertised in the
+  // sitemap. City hubs and exercise hubs remain listed and internally link
+  // onward. (Helpers retained for prerender/route inventories.)
+  void cityServiceSlugs; void cityServiceServices;
+  void exerciseConditionJoints; void exerciseConditionSlugs;
 
   // Condition sub-pages have unique written content (src/data/conditionSubpages.ts).
   // City×condition matrix URLs still 301 to their hub and stay out of the
@@ -851,14 +844,12 @@ async function main() {
   }
   // Category indexes change when a post in that category changes. Use the
   // newest real post date (or a head-data updatedAt), never "today".
-  for (const cat of cats) {
-    const path = `/blog/category/${cat}`;
-    const lastmod = lastmodFor(path, catLastmod.get(cat));
-    entries.push({ path, ...(lastmod ? { lastmod } : {}) });
-  }
+  // Category archives are deliberate noindex,follow (BlogCategory) —
+  // useful navigation, duplicate listing content. Not advertised.
+  void cats; void catLastmod;
   // Blog index and archive list those same posts.
   if (newestPost) {
-    for (const path of ["/blog", "/blog/archive"]) {
+    for (const path of ["/blog"]) {
       const entry = entries.find((e) => e.path === path);
       if (entry) entry.lastmod = maxIsoDate(entry.lastmod, newestPost);
     }
@@ -916,6 +907,11 @@ async function main() {
   const EXCLUDE_FROM_SITEMAP = [
     /^\/(es|fr|de|pt)(\/|$)/,
     /^\/arthritis-support\/[^/]+\/[^/]+/,
+    /^\/blog\/category\//,
+    /^\/blog\/archive$/,
+    /^\/uk\/[^/]+\/[^/]+$/,
+    /^\/exercises\/[^/]+\/for\/[^/]+$/,
+    /[?&]_r=/,
   ];
   const redirectSources = exactRedirectPathSet();
   // Thin, pending-review archive posts stay reachable but are noindex,follow.
@@ -996,7 +992,27 @@ async function main() {
   // out of the Chromium prerender list (faster CI; avoids duplicate work).
   // Noindexed route variants stay prerendered (noindex,follow static HTML)
   // even though they are no longer listed in the sitemap.
-  const prerenderable = [...cleaned, ...entries.filter((e) => routeNoindex.has(e.path))];
+  const prerenderable = [
+    ...cleaned,
+    ...entries.filter(
+      (e) =>
+        routeNoindex.has(e.path) ||
+        e.path.startsWith("/blog/category/") ||
+        e.path === "/blog/archive" ||
+        /^\/uk\/[^/]+\/[^/]+$/.test(e.path) ||
+        /^\/exercises\/[^/]+\/for\/[^/]+$/.test(e.path),
+    ),
+    // Category/matrix entries are no longer pushed above; synthesise their
+    // prerender paths so they still serve real HTML (noindex where set).
+    ...[...cats].map((cat) => ({ path: `/blog/category/${cat}` })),
+    { path: "/blog/archive" },
+    ...cityServiceSlugs().flatMap((city) =>
+      cityServiceServices().map((service) => ({ path: `/uk/${city}/${service}` })),
+    ),
+    ...exerciseConditionJoints().flatMap((joint) =>
+      exerciseConditionSlugs().map((cond) => ({ path: `/exercises/${joint}/for/${cond}` })),
+    ),
+  ];
   const otherPaths = [...new Set(prerenderable.map((e) => e.path))].filter(
     (p) =>
       !p.endsWith(".html") &&

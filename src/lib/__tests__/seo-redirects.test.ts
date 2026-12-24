@@ -6,6 +6,16 @@ import {
 } from "@/lib/seoRedirects";
 
 describe("resolveSeoRedirect", () => {
+  it("301s GSC 24 Dec hard 404s to nearest equivalents", () => {
+    expect(resolveSeoRedirect("/glossary/arthritis/")).toBe("/conditions/arthritis");
+    expect(resolveSeoRedirect("/library/managing-arthritis/")).toBe("/library");
+    expect(resolveSeoRedirect("/library/managing-arthritis/work/")).toBe("/guides/work-with-arthritis");
+    // Translated glossary stubs consolidate to English terms.
+    expect(resolveSeoRedirect("/fr/glossary/osteoarthritis")).toBe("/glossary/osteoarthritis");
+    expect(resolveSeoRedirect("/es/glossary/gout")).toBe("/glossary/gout");
+    expect(resolveSeoRedirect("/de/glossary/flare")).toBe("/glossary/flare");
+  });
+
   it("301s the GSC hard 404 blog slug to the live mindfulness guide", () => {
     expect(resolveSeoRedirect("/blog/mindfulness-meditation-chronic-pain")).toBe(
       "/blog/mindfulness-chronic-pain-arthritis-guide",
