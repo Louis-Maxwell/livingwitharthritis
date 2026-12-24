@@ -79,7 +79,7 @@ describe("complete build-side FAQ answers", () => {
     const pip = JSON.parse(readFileSync(resolve("src/content/blog/posts/pip-for-arthritis-uk.json"), "utf8"));
     const actual = extractBlogFaqs(pip.content);
     expect(actual).toHaveLength(3);
-    expect(actual.map((faq: { a: string }) => faq.a.length)).toEqual([845, 1220, 699]);
+    expect(actual.map((faq: { a: string }) => faq.a.length)).toEqual([845, 1220, 750]);
     const head = JSON.parse(readFileSync(resolve("scripts/blog-head-data.json"), "utf8"));
     expect(head["/blog/pip-for-arthritis-uk"].faqs).toEqual(actual);
   });

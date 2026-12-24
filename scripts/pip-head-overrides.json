@@ -1,7 +1,7 @@
 {
   "/guides/benefits-pip": {
     "question": "Can you claim PIP for arthritis?",
-    "answer": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
+    "answer": "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
     "keyTakeaways": [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
@@ -12,7 +12,7 @@
     "updatedAt": "2026-11-15",
     "howTo": {
       "name": "How to claim PIP for arthritis",
-      "description": "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.",
+      "description": "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
       "steps": [
         {
           "id": "step-1",

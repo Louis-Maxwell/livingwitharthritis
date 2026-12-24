@@ -7,14 +7,14 @@
 
 export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
 
-export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis | Living With Arthritis";
+export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis: Steps & Points (2026)";
 
-export const PIP_GUIDE_DESCRIPTION = "Claim PIP for arthritis step by step: daily living and mobility points, evidence, the assessment, decisions and appeals. Check GOV.UK for current rules.";
+export const PIP_GUIDE_DESCRIPTION = "How to claim PIP for arthritis step by step: the phone call, PIP2 form, points, evidence, assessment and appeals. Check GOV.UK for current rules and rates.";
 
 export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
 export const PIP_GUIDE_ANSWER =
-  "You can claim Personal Independence Payment (PIP) for arthritis if it affects your daily living or mobility and you meet the age and residence rules. Diagnosis alone does not decide it. Start by phone, then complete the ‘How your disability affects you’ form, adding supporting documents if you have them.";
+  "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.";
 export const PIP_GUIDE_CHECKED = ""; // No historical source-check record retained.
 
 /** Numbered claim steps: rendered as the visible <ol> and as HowTo JSON-LD. */

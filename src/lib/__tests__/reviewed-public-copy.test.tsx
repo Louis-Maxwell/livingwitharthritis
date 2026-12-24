@@ -60,7 +60,8 @@ describe("reviewed public wording", () => {
 
   it("preserves the PIP title, national scope, application cross-link and honest review limits", () => {
     const body = new DOMParser().parseFromString(pip.content, "text/html");
-    expect(body.querySelector("p")?.textContent).toBe(PIP_INTRODUCTION);
+    expect(body.querySelector("p.quick-answer")?.textContent).toBe(`Quick answer: ${pip.direct_answer}`);
+    expect(body.querySelectorAll("p")[1]?.textContent).toBe(PIP_INTRODUCTION);
     expect(body.querySelector('a[href="/guides/benefits-pip"]')).not.toBeNull();
     expect(pip.content).toContain("Adult Disability Payment");
     expect(pip.content).toContain("Northern Ireland");

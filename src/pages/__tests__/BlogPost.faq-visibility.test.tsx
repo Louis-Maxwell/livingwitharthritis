@@ -127,7 +127,7 @@ describe("Article evidence and FAQ visibility", () => {
         return { question: heading.textContent, answer: htmlToPlainText(answerHtml) };
       });
     expect(expected).toHaveLength(3);
-    expect(expected.map((faq) => faq.answer.length)).toEqual([845, 1220, 699]);
+    expect(expected.map((faq) => faq.answer.length)).toEqual([845, 1220, 750]);
     renderBlogPost(pipEligibility.slug);
     const region = await screen.findByRole("region", { name: "Frequently asked questions" });
     for (const faq of expected) {

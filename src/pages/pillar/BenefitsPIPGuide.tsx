@@ -148,7 +148,7 @@ export default function BenefitsPIPGuide() {
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
           <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
-          <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment if arthritis limits daily living or moving around and you meet the age and residence rules. The diagnosis alone does not decide the award. In Scotland, new claims are for Adult Disability Payment.</p>
+          <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.</p>
           <KeyFactsTable
             caption="PIP at a glance (2026/27 rates)"
             rows={[

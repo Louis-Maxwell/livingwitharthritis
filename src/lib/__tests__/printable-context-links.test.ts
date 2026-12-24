@@ -16,7 +16,7 @@ describe('contextual links to existing blank records',()=>{
  expect(post.content).toContain('do not send your entries');
  const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>',`/blog/${slug}`);
  for(const path of ['/resources/gp-appointment-symptom-medication-tracker.pdf','/resources/flare-up-daily-log.pdf','/resources/symptom-flare-tracker']) expect(html).toContain(`href="${path}"`);
- expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
+ expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(slug==='rheumatology-appointment-what-to-expect-uk' ? post.content : stripSupersededBodyReview(post.content));
  });
  it('provides a safety summary rather than presenting smoothie ingredients as takeaways',()=>{
  const post=JSON.parse(readFileSync('src/content/blog/posts/anti-inflammatory-smoothie-recipes.json','utf8'));

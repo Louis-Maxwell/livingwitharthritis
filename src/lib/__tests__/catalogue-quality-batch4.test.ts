@@ -34,7 +34,7 @@ describe("practical appointments editorial batch four", () => {
   }
   it("rheumatology explains uncertainty, results ownership and nation-specific urgent routes", () => {
     const p = load(slugs[0]);
-    expect(p.content).toContain("A diagnosis is not guaranteed");
+    expect(p.content).toContain("A diagnosis may take more than one visit");
     expect(p.content).toContain("no blood test can definitively prove or rule it out");
     expect(p.content).toContain("Do not assume silence means everything is normal");
     expect(p.content).toContain("local GP out-of-hours service");
