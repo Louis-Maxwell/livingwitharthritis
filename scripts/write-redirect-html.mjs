@@ -18,6 +18,33 @@ import { fileURLToPath } from "node:url";
 import { buildRedirectHtml, exactRedirects } from "./seo-redirect-map.mjs";
 
 const DIST = resolve("dist");
+const GREATER_MANCHESTER_ALIAS = {
+  from: "/regions/greater-manchester",
+  to: "/regions/north-west",
+};
+
+// Deliberately static: no request, route variable or generated data enters
+// the script. Keep this literal aligned with the existing RegionHub alias.
+const GREATER_MANCHESTER_HTML = `<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moved permanently to https://livingwitharthritis.org.uk/regions/north-west | Living With Arthritis</title>
+    <meta name="description" content="This URL (/regions/greater-manchester) has permanently moved to https://livingwitharthritis.org.uk/regions/north-west. Use the destination page on Living With Arthritis." />
+    <link rel="canonical" href="https://livingwitharthritis.org.uk/regions/north-west" />
+    <script>location.replace("/regions/north-west");</script>
+  </head>
+  <body>
+    <main>
+      <h1>This URL has permanently moved</h1>
+      <p>The page at <code>/regions/greater-manchester</code> is no longer published. Continue on the current page:</p>
+      <p><a href="/regions/north-west">https://livingwitharthritis.org.uk/regions/north-west</a></p>
+      <p>Living With Arthritis (charity 1218461). If you followed an old bookmark or search result, update it to the link above.</p>
+    </main>
+  </body>
+</html>
+`;
 
 function blogSocialMetadata() {
   const file = resolve("scripts/blog-head-data.json");
@@ -38,6 +65,16 @@ export function writeRedirectHtml(distDir = DIST) {
     const file = join(distDir, from.replace(/^\//, ""), "index.html");
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, buildRedirectHtml(from, to, socialByPath[to] || null));
+    written++;
+  }
+  // This old URL already navigates to North West in RegionHub. Materialise
+  // only its correct first-response canonical, without adding noindex.
+  const { from } = GREATER_MANCHESTER_ALIAS;
+  if (!pairs.some((pair) => pair.from === from)) {
+    const file = join(distDir, from.slice(1), "index.html");
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, GREATER_MANCHESTER_HTML);
+    pairs.push(GREATER_MANCHESTER_ALIAS);
     written++;
   }
   return { written, pairs };

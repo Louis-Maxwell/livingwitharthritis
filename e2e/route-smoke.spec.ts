@@ -86,3 +86,27 @@ for (const route of ["/faq", "/pets", "/pets/arthritis-in-dogs", "/pets/arthriti
     if (route.startsWith("/pets/")) expect(items[1]).toMatchObject({ name: "Pets", item: "https://livingwitharthritis.org.uk/pets" });
   });
 }
+
+test("the hydrated Maxwell author profile defines the charity only once", async ({ page }) => {
+  await page.goto("/authors/maxwell", { waitUntil: "domcontentloaded" });
+  await expect(page.getByRole("heading", { level: 1, name: "Louis Maxwell: author profile" })).toBeVisible();
+
+  // Wait for Helmet's client-rendered profile, not the initial HTML shell.
+  await page.waitForFunction(() => Array.from(document.querySelectorAll('script[type="application/ld+json"][data-rh="true"]'))
+    .some(script => script.textContent?.includes('"ProfilePage"')));
+
+  const schemas = await page.evaluate(() => Array.from(document.querySelectorAll('script[type="application/ld+json"]')).flatMap(script => {
+    const data = JSON.parse(script.textContent ?? "{}");
+    const graph = Array.isArray(data) ? data : data["@graph"] ?? [data];
+    return graph.map((node: Record<string, unknown>) => ({ ...node, scriptId: script.id }));
+  }));
+  const base = "https://livingwitharthritis.org.uk";
+  const charity = schemas.filter(node => node["@id"] === `${base}/#organization`);
+  expect(charity).toHaveLength(1);
+  expect(charity[0]).toMatchObject({ "@type": "NonprofitOrganization", scriptId: "root-organization-jsonld" });
+  expect(schemas).toEqual(expect.arrayContaining([
+    expect.objectContaining({ "@type": "ProfilePage", url: `${base}/authors/maxwell`, mainEntity: expect.objectContaining({ "@id": `${base}/authors/maxwell#person` }) }),
+    expect.objectContaining({ "@type": "Person", "@id": `${base}/authors/maxwell#person`, worksFor: { "@id": `${base}/#organization` } }),
+    expect.objectContaining({ "@type": "BreadcrumbList" }),
+  ]));
+});

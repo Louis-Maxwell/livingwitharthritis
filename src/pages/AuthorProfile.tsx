@@ -134,7 +134,8 @@ export default function AuthorProfile({ variant }: AuthorProfileProps) {
           inLanguage: "en-GB",
         })}</script>
         <script type="application/ld+json">{JSON.stringify(personLd)}</script>
-        {slug === "maxwell" && <script type="application/ld+json">{JSON.stringify(LIVING_WITH_ARTHRITIS_ORG)}</script>}
+        {/* The author page already has the root charity definition in index.html. */}
+        {variant === "reviewer" && slug === "maxwell" && <script type="application/ld+json">{JSON.stringify(LIVING_WITH_ARTHRITIS_ORG)}</script>}
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
