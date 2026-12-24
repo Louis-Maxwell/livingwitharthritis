@@ -12,55 +12,25 @@
  * never force a nutrition/fruit bucket onto non-diet posts.
  */
 
-import { LOCAL_COVER_FALLBACK } from "@/lib/coverFallback";
+import { buildArticleCover, buildArticleVisuals, buildReviewedGallery, type ArticleImage } from "@/lib/articleImagePresentation.mjs";
 import reviewedImages from "@/data/blog-reviewed-images.json";
 import coverAltOverrides from "@/data/cover-alt-overrides.json";
 import coverCredits from "@/data/cover-credits.generated.json";
 
-/** Hand-written alt text for covers whose content was checked by eye. */
-const ALT_OVERRIDES = coverAltOverrides as Record<string, string>;
-/** Creator + licence per file (CC BY / BY-SA require attribution). */
-const CREDITS = coverCredits as Record<string, string>;
-const REVIEWED_IMAGES = reviewedImages as Record<string, ArticleImage[]>;
-/** Filename-derived text that says nothing about the picture (camera codes, numbers, placeholders). */
-const JUNK_ALT_RE = /^(?:[\d\s]+|.*\b(?:img|dsc|dscf|p\d{5,}|ams|lsc|ilce|dxo|jpg|imported article)\b.*|.*\b\d{6,}\b.*|[a-z]+)$/i;
+const metadata = {
+  altOverrides: coverAltOverrides as Record<string, string>,
+  credits: coverCredits as Record<string, string>,
+  reviewed: reviewedImages as Record<string, ArticleImage[]>,
+};
 
-export const BROKEN_SRC_RE = /(?:^$|favicon\.(?:ico|png|svg)$|logo-mark)/i;
-
-
-
-function humanizeAlt(filename: string): string {
-  const override = ALT_OVERRIDES[filename];
-  if (override) return override;
-  const base = filename.replace(/\.webp$/, "");
-  const withoutPrefix = base
-    .replace(/^[a-z]+-\d+-/, "")
-    .replace(/^cover-\d+-/, "")
-    .replace(/^lwa-/, "")
-    // "18-lwa-pdf29-toe-arthritis-..." uploads: strip the numeric batch and
-    // lwa-pdfNN- prefix so the alt reads the subject, not a camera code.
-    .replace(/^\d+-lwa-(?:pdf\d+-)?/, "");
-  const words = withoutPrefix.replace(/-/g, " ").trim();
-  // Unknown picture content: mark decorative (alt="") rather than read out a camera code.
-  const cleaned = words.replace(/\s+[0-9a-f]{8}$/i, "").trim();
-  if (!cleaned || JUNK_ALT_RE.test(cleaned)) return "";
-  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+export type { ArticleImage };
+/** Existing image-alt helper. */
+export function toImg(file: string): ArticleImage {
+  return buildArticleCover(file, metadata.altOverrides, metadata.credits);
 }
 
-export function hashStr(s: string): number {
-  let h = 0;
-  for (let i = 0; i < s.length; i++) {
-    h = (h * 31 + s.charCodeAt(i)) | 0;
-  }
-  return Math.abs(h);
-}
-
-export function toImg(filename: string): ArticleImage {
-  return {
-    src: `/openverse/${filename}`,
-    alt: humanizeAlt(filename),
-    credit: CREDITS[filename] ?? "Openly licensed image via Openverse",
-  };
+export function visualsFromArticle(file: string | null | undefined, slug: string) {
+  return buildArticleVisuals(file, slug, metadata);
 }
 
 /** True when the post is actually about diet / food — not mere "supplement" on a meds page. */
@@ -75,12 +45,6 @@ export function isDietNutritionTopic(
   return /diet|nutrition|foods?(?:\b|$)|meals?|recipe|mediterranean|anti-?inflammatory\s+diet|\beat(?:s|ing|en)?\b|fruit|vegetables?|omega-?3|shopping\s+list|healthy\s+eating|anti-?inflammatory\s+foods?/.test(
     text,
   );
-}
-
-export interface ArticleImage {
-  src: string;
-  alt: string;
-  credit: string;
 }
 
 /**
@@ -105,10 +69,7 @@ export function pickArticleImages(
   void category;
   void title;
   void keywords;
-  const reviewed = REVIEWED_IMAGES[seedKey] ?? [];
-  return [cover, ...reviewed.filter((image) => image.src !== cover.src).map((image) => ({
-    ...image, credit: CREDITS[image.src.replace(/^\/openverse\//, "")] ?? image.credit,
-  }))];
+  return [cover, ...buildReviewedGallery(cover, metadata.reviewed[seedKey] ?? [], metadata.credits)];
 }
 
 /**
@@ -116,12 +77,7 @@ export function pickArticleImages(
  * it on the loaded guide), without the slug → file map.
  */
 export function coverFromFile(file: string | null | undefined): ArticleImage {
-  if (file && file.trim() && !BROKEN_SRC_RE.test(file)) return toImg(file);
-  return {
-    src: LOCAL_COVER_FALLBACK,
-    alt: "People walking together",
-    credit: "Living With Arthritis",
-  };
+  return buildArticleCover(file, metadata.altOverrides, metadata.credits);
 }
 
 /** Test helper: true if a path/filename is nutrition/fruit stock. */

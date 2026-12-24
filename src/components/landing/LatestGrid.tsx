@@ -1,10 +1,11 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useBlogArticlesList } from "@/hooks/useBlogArticles";
-import { coverImage, onCoverImgError, safeCoverSrc } from "@/lib/articleImages";
+import { articleCoverPath } from "@/lib/articleCoverPath";
+import { onCoverImgError, safeCoverSrc } from "@/lib/coverFallback";
 
 /**
- * MAP-style "Latest" 3-up grid. Covers always come from coverImage()
+ * MAP-style "Latest" 3-up grid. Covers always come from the curated cover map
  * (1:1 blog-cover-map) — never article.image_url or category buckets.
  */
 function formatDate(iso: string) {
@@ -63,7 +64,7 @@ export default function LatestGrid() {
               >
                 <div className="aspect-[4/3] overflow-hidden bg-muted flex items-center justify-center">
                   <img
-                    src={safeCoverSrc(coverImage(a.category, a.title, a.slug).src)}
+                    src={safeCoverSrc(articleCoverPath(a.title, a.slug))}
                     alt=""
                     aria-hidden="true"
                     width={400}

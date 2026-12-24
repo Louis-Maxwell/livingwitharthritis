@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { Suspense, useState } from "react";
+import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
@@ -9,8 +10,10 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Stethoscope, Flame, Dumbbell, Sparkles } from "lucide-react";
 import SymptomQuiz from "@/components/tools/SymptomQuiz";
-import InflammationCalculator from "@/components/tools/InflammationCalculator";
-import ExercisePlanGenerator from "@/components/tools/ExercisePlanGenerator";
+const InflammationCalculator = lazyWithRetry(() => import("@/components/tools/InflammationCalculator"));
+const ExercisePlanGenerator = lazyWithRetry(() => import("@/components/tools/ExercisePlanGenerator"));
+
+const toolLoading = <p role="status" className="text-sm text-muted-foreground">Loading tool...</p>;
 
 const tools = [
   { id: "quiz", label: "Symptom Quiz", icon: Stethoscope, desc: "Find related guides (not a diagnosis)" },
@@ -88,10 +91,10 @@ export default function HealthTools() {
                 <SymptomQuiz />
               </TabsContent>
               <TabsContent value="inflammation" className="mt-0">
-                <InflammationCalculator />
+                <Suspense fallback={toolLoading}><InflammationCalculator /></Suspense>
               </TabsContent>
               <TabsContent value="plan" className="mt-0">
-                <ExercisePlanGenerator />
+                <Suspense fallback={toolLoading}><ExercisePlanGenerator /></Suspense>
               </TabsContent>
             </div>
           </Tabs>

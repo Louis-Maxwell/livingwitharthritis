@@ -56,7 +56,7 @@ import ArticleVoiceover from "@/components/article/ArticleVoiceover";
 import { renderCallouts } from "@/components/article/Callouts";
 import { markVisited } from "@/lib/visitedArticles";
 import { setLastRead } from "@/lib/lastReadArticle";
-import { coverFromFile, pickArticleImages } from "@/lib/articleImagePicks";
+import { buildArticleCover } from "@/lib/articleImagePresentation.mjs";
 import { onCoverImgError, safeCoverSrc, DEFAULT_OG_PATH } from "@/lib/coverFallback";
 import NotFound from "@/pages/NotFound";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
@@ -303,10 +303,10 @@ const BlogPost = () => {
   const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
-  const cover = coverFromFile(article.cover);
+  const cover = article.visuals?.cover ?? buildArticleCover(article.cover);
   const showCoverBanner = !HIDDEN_ARTICLE_BANNERS.has(cover.src.replace(/^.*\//, ""));
   // Topic-matched body figures are independent of the visible cover banner.
-  const relatedImages = illustratedGout ? [] : pickArticleImages(cover, article.category, article.title, slug || article.title, article.keywords).slice(1);
+  const relatedImages = illustratedGout ? [] : article.visuals?.gallery ?? [];
   const coverAbsolute = cover?.src
     ? `https://livingwitharthritis.org.uk${cover.src}`
     : `https://livingwitharthritis.org.uk${DEFAULT_OG_PATH}`;
