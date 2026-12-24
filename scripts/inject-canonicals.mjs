@@ -1,3 +1,4 @@
+import { buildArticleVisuals } from "../src/lib/articleImagePresentation.mjs";
 import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
 // Post-build: emit per-route static HTML with the correct
 // <meta property="og:url">, titles, descriptions, FAQ JSON-LD and
@@ -69,6 +70,12 @@ const BLOG_COVER_MAP = JSON.parse(readFileSync(resolve("src/data/blog-cover-map.
 // Priority-page entity data (about codes / sameAs, reviewedBy, citations).
 const GEO_PAGE_SCHEMA_PATH = resolve("src/data/geo-page-schema.json");
 
+const articleImageMetadata = {
+  altOverrides: JSON.parse(readFileSync(resolve("src/data/cover-alt-overrides.json"), "utf8")),
+  credits: JSON.parse(readFileSync(resolve("src/data/cover-credits.generated.json"), "utf8")),
+  reviewed: JSON.parse(readFileSync(resolve("src/data/blog-reviewed-images.json"), "utf8")),
+};
+
 const template = existsSync(SRC) ? readFileSync(SRC, "utf8") : "";
 
 const readJson = (path) =>
@@ -87,9 +94,22 @@ const readJson = (path) =>
 // router imports the route.
 const VITE_MANIFEST = readJson(join(DIST, ".vite", "manifest.json"));
 const BLOG_POST_ENTRY = "src/pages/BlogPost.tsx";
+// One entry per high-traffic route template, not the transitive import graph.
 const CRITICAL_ROUTE_ENTRIES = {
+  "/arthritis": "src/pages/ApprovedArthritisHub.tsx",
   "/blog": "src/pages/BlogIndex.tsx",
+  "/blog-hub": "src/pages/BlogHub.tsx",
   "/conditions/osteoarthritis": "src/pages/conditions/Osteoarthritis.tsx",
+  "/exercises": "src/pages/ExerciseHub.tsx",
+  "/guides": "src/pages/GuidesHub.tsx",
+  "/guides/arthritis-pain-relief": "src/pages/guides/ArthritisPainRelief.tsx",
+  "/health-tools": "src/pages/HealthTools.tsx",
+  "/helpline": "src/pages/support/Helpline.tsx",
+  "/library": "src/pages/Library.tsx",
+  "/resource-centre": "src/pages/ResourceCentre.tsx",
+  "/search": "src/pages/SearchPage.tsx",
+  "/self-help": "src/pages/SelfHelpTool.tsx",
+  "/symptoms": "src/pages/ApprovedArthritisHub.tsx",
 };
 
 /** The route's own chunk as a /assets/... URL (critical preload only). */
@@ -1263,12 +1283,19 @@ function enrichHead(html, route, url, override) {
     visible: false,
   });
   if (d.article) {
+    // The clipped duplicate body can put every lazy image near the viewport.
+    // Let the visible React article discover its own images instead. Keep the
+    // static images, alt text and captions available when scripting is disabled.
+    out = out.replace(/<\/head>/i, `<style id="static-blog-image-scheduling">@media (scripting: enabled){#static-main-content .static-article img[loading="lazy"]{display:none!important}}</style>\n</head>`);
     // Lean first response for crawlers/LLMs: drop decorative SVG icons,
     // comments and stray JSON from <body>. JSON-LD lives in <head>, and the
     // #static-article-data hydration payload is kept (it avoids a second
     // network request before the article can paint).
     out = stripDocumentBodyBloat(out);
-    out = embedArticleJson(out, d.article);
+    out = embedArticleJson(out, {
+      ...d.article,
+      visuals: buildArticleVisuals(d.article.cover, d.article.slug, articleImageMetadata),
+    });
   }
 
   // Discover the requested route and its dependencies in the first response,

@@ -5,13 +5,10 @@
  * In-article gallery picking lives in articleImagePicks.ts (no map), which the
  * article page uses directly with the cover file from the loaded guide.
  */
-import blogCoverMap from "@/data/blog-cover-map.generated.json";
-import { LOCAL_COVER_FALLBACK } from "@/lib/coverFallback";
+import { articleCoverFile } from "@/lib/articleCoverPath";
 import {
-  BROKEN_SRC_RE,
-  hashStr,
+  coverFromFile,
   pickArticleImages,
-  toImg,
   type ArticleImage,
 } from "@/lib/articleImagePicks";
 
@@ -23,8 +20,6 @@ export {
   pickArticleImages,
   type ArticleImage,
 } from "@/lib/articleImagePicks";
-
-const COVER_MAP = blogCoverMap as Record<string, string>;
 
 /**
  * Topic-matched in-article images for a post. Index 0 is always the unique
@@ -55,19 +50,5 @@ export function coverImage(
   title: string,
   slug: string,
 ): ArticleImage {
-  const mapped = slug ? COVER_MAP[slug] : undefined;
-  if (mapped && mapped.trim() && !BROKEN_SRC_RE.test(mapped)) {
-    return toImg(mapped);
-  }
-  const corpus = Object.values(COVER_MAP).filter((file) => file && !BROKEN_SRC_RE.test(file));
-  if (corpus.length > 0) {
-    const file = corpus[hashStr(slug || title || "unmapped") % corpus.length];
-    return toImg(file);
-  }
-  // Last resort: branded hero that exists in public/openverse (never favicon, never 404).
-  return {
-    src: LOCAL_COVER_FALLBACK,
-    alt: "People walking together",
-    credit: "Living With Arthritis",
-  };
+  return coverFromFile(articleCoverFile(title, slug));
 }

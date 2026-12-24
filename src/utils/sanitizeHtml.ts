@@ -48,7 +48,7 @@ function installHooks() {
  * Tags and attributes are an allowlist. Embedded frames, inline event
  * handlers, and javascript: URLs are not permitted.
  */
-export function sanitizeHtml(rawHtml: string): string {
+export function sanitizeHtml(rawHtml: string, { tablesAlreadyWrapped = false } = {}): string {
   if (!rawHtml) return "";
   installHooks();
   const clean = DOMPurify.sanitize(rawHtml, {
@@ -69,7 +69,7 @@ export function sanitizeHtml(rawHtml: string): string {
     KEEP_CONTENT: true,
     RETURN_DOM: false,
   });
-  return wrapTablesForMobile(clean);
+  return tablesAlreadyWrapped ? clean : wrapTablesForMobile(clean);
 }
 
 /** JSON-LD must not be able to close a surrounding script tag. */

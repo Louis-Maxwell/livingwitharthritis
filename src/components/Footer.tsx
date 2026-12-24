@@ -7,11 +7,11 @@ import { Suspense } from "react";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import DeferredMount from "@/components/DeferredMount";
 import ViewportSection from "@/components/ViewportSection";
+const HubSpotlight = lazyWithRetry(() => import("@/components/HubSpotlight"));
 const RelatedGuidesBlock = lazyWithRetry(() => import("@/components/blog/RelatedGuidesBlock"));
 const PageShareButtons = lazyWithRetry(() => import('@/components/PageShareButtons'));
 import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
-import HubSpotlight from "@/components/HubSpotlight";
 import FooterConnect from "@/components/FooterConnect";
 import { CHARITY, hasCharityAddress } from "@/config/charity";
 
@@ -117,7 +117,9 @@ const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
   return (
     <>
     {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
-    <HubSpotlight />
+    <Suspense fallback={null}>
+      <HubSpotlight />
+    </Suspense>
     {showPageShare && /^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
       <DeferredMount><Suspense fallback={null}>
         <PageShareButtons path={pathname} />
