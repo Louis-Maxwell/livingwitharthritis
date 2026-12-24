@@ -13,7 +13,8 @@ import {
 } from "@/data/topicClusters";
 import { partitionByVisited } from "@/lib/visitedArticles";
 import { trackEvent } from "@/lib/analytics";
-import { coverImage, onCoverImgError, safeCoverSrc } from "@/lib/articleImages";
+import { articleCoverPath } from "@/lib/articleCoverPath";
+import { onCoverImgError, safeCoverSrc } from "@/lib/coverFallback";
 
 interface RelatedArticlesProps extends RelatedArticlesOptions {
   currentSlug: string;
@@ -167,7 +168,7 @@ const RelatedArticles = memo(
           >
             <div className="sm:w-48 md:w-56 aspect-[16/9] sm:aspect-auto overflow-hidden bg-muted/20 shrink-0">
               <img
-                src={safeCoverSrc(coverImage(featured.category, featured.title, featured.slug).src)}
+                src={safeCoverSrc(articleCoverPath(featured.title, featured.slug))}
                 alt={featured.title}
                 width={400}
                 height={250}
@@ -220,7 +221,7 @@ const RelatedArticles = memo(
               >
                 <div className="aspect-[16/9] overflow-hidden bg-muted/20">
                   <img
-                    src={safeCoverSrc(coverImage(post.category, post.title, post.slug).src)}
+                    src={safeCoverSrc(articleCoverPath(post.title, post.slug))}
                     alt={post.title}
                     width={400}
                     height={250}

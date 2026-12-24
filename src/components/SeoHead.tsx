@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
-import { DEFAULT_OG_PATH } from "@/lib/articleImages";
+import { DEFAULT_OG_PATH } from "@/lib/coverFallback";
 import { canonicalPath } from '@/lib/technicalSeo.mjs';
 
 const SITE_URL = "https://livingwitharthritis.org.uk";
