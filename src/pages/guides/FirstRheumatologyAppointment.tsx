@@ -4,6 +4,18 @@ import AnswerGuideShell from "./AnswerGuideShell";
 import { buildHowTo } from "@/lib/jsonLd";
 import { RHEUMATOLOGY_APPOINTMENT_PAGE as page, RHEUMATOLOGY_PREP_STEPS } from "@/data/round3Guides";
 
+const appointmentPage = {
+  ...page,
+  sources: [
+    ...page.sources,
+    { name: "NHS: Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
+    { name: "NHS: When to use 111", url: "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/" },
+    { name: "NHS 111 Wales", url: "https://www.111.wales.nhs.uk/what-service-do-i-need/" },
+    { name: "NHS 24: When to phone 111", url: "https://www.nhs24.scot/111/" },
+    { name: "nidirect: GP out of hours", url: "https://www.nidirect.gov.uk/articles/gp-out-hours-service" },
+  ],
+};
+
 const howTo = buildHowTo({
   name: page.h1,
   description: page.description,
@@ -16,7 +28,7 @@ export default function FirstRheumatologyAppointment() {
       <Helmet>
         <script type="application/ld+json">{JSON.stringify(howTo)}</script>
       </Helmet>
-      <AnswerGuideShell page={page} badge="Appointments">
+      <AnswerGuideShell page={appointmentPage} badge="Appointments">
         <p>
           A first rheumatology appointment is where your symptoms, examination and test results are put together, often leading to a diagnosis and a treatment plan.
           A little preparation helps the specialist see the full picture, especially because swelling and stiffness come and go. Work through this checklist in the weeks before you go.
@@ -63,8 +75,7 @@ export default function FirstRheumatologyAppointment() {
           support available, and our <Link to="/guides/self-management-arthritis">self-management guide</Link> covers what you can do day to day.
         </p>
         <p className="text-sm">
-          If your symptoms get much worse while you wait, or a joint becomes hot and swollen with a high temperature, do not wait for the appointment: contact your GP,
-          our <Link to="/helpline">helpline</Link>, or NHS 111 for urgent advice.
+          Do not wait for your rheumatology appointment if your symptoms get much worse, or if you have joint pain and the skin around the joint is swollen and feels hot, even without a fever. Also seek urgent advice if you have joint pain and feel generally unwell, have a high temperature, or feel hot, cold or shivery. Ask for an urgent GP appointment. If you cannot reach your GP or get urgent help, use NHS 111 in England or Wales. In Scotland, contact your GP during opening hours or phone NHS 24 on 111 if your GP is closed. In Northern Ireland, contact your GP during opening hours or phone your local GP out-of-hours service if your GP is closed.
         </p>
 
         <h2>Related guides</h2>
