@@ -244,7 +244,7 @@ export function normalizePath(pathname) {
   return collapsed || "/";
 }
 
-export function buildRedirectHtml(from, to, social = null, { canonicalOnly = false } = {}) {
+export function buildRedirectHtml(from, to, social = null) {
   const dest = normalizePath(to);
   const abs = `${SITE}${dest}`;
   const safeDest = dest.replace(/</g, "");
@@ -275,21 +275,16 @@ export function buildRedirectHtml(from, to, social = null, { canonicalOnly = fal
   // 3) send browsers to the destination immediately via location.replace.
   // No meta-refresh: Bing flags it ("MetaRefresh tag exists") and the
   // real 301 already lives in public/_redirects for hosts that honour it.
-  // The canonical-only alias is already a client redirect. Preserve its
-  // navigation without adding a robots restriction or forwarding parameters.
-  const robots = canonicalOnly ? "" : '\n    <meta name="robots" content="noindex, follow" />';
-  const navigate = canonicalOnly
-    ? `location.replace(${jsDest});`
-    : `var q=new URLSearchParams(location.search);['s','post_type','output','orderby','add-to-cart','product_cat','p','page_id','attachment_id','replytocom','_r'].forEach(function(k){q.delete(k)});var qs=q.toString();location.replace(${jsDest}+(qs?'?'+qs:'')+location.hash);`;
   return `<!DOCTYPE html>
 <html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${escapeHtml(title)}</title>
-    <meta name="description" content="${escapeHtml(description)}" />${socialTags}${robots}
+    <meta name="description" content="${escapeHtml(description)}" />${socialTags}
+    <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="${abs}" />
-    <script>${navigate}</script>
+    <script>var q=new URLSearchParams(location.search);['s','post_type','output','orderby','add-to-cart','product_cat','p','page_id','attachment_id','replytocom','_r'].forEach(function(k){q.delete(k)});var qs=q.toString();location.replace(${jsDest}+(qs?'?'+qs:'')+location.hash);</script>
   </head>
   <body>
     <main>
