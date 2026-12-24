@@ -197,10 +197,12 @@ const STATIC_EXCLUDE = new Set([
   "/buddy",
   // Draft StubPage routes are useful to visitors but are noindex until their
   // service claims and editorial content have been approved.
-  // Promoted to indexable 14 Dec 2026 (full website check item 6, approved
-  // by Louis): /guides/insurance-coverage, /events, /volunteer, /advocacy
-  // and /research now render index,follow via StubPage's `indexable` prop
-  // and are advertised here. The three below remain noindex drafts.
+  // /events and /volunteer returned to noindex 24 Dec 2026: no current
+  // events programme or open volunteer roles are published, so they must
+  // not be advertised. /guides/insurance-coverage, /advocacy and /research
+  // remain indexable. The routes below are noindex drafts.
+  "/events",
+  "/volunteer",
   "/tools/find-specialist",
   "/research/clinical-trials",
   "/research/grants",
