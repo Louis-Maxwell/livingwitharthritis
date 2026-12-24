@@ -103,8 +103,21 @@ if (!existsSync(file)) {
       }
     }
   }
+  // Query-string disallows block indexed parameterised variants from being
+  // recrawled to see their noindex/canonical (213 URLs flagged in GSC,
+  // Dec 2026). Public pages and assets must stay crawlable.
+  for (const group of groups) {
+    for (const rule of group.rules) {
+      if (rule.key === "disallow" && rule.value.includes("?")) {
+        errors.push(
+          group.agents.join(", ") + " blocks query-string URLs: Disallow: " + rule.value,
+        );
+      }
+    }
+  }
   for (const sitemap of [
     "Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml",
+    "Sitemap: https://livingwitharthritis.org.uk/sitemap.xml",
   ]) {
     if (!robots.includes(sitemap)) errors.push("missing " + sitemap);
   }
