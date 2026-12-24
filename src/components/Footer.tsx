@@ -117,9 +117,9 @@ const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
   return (
     <>
     {(/^\/exercises(?:\/|$)/).test(pathname) && <InstallBanner />}
-    <ViewportSection>
+    <Suspense fallback={null}>
       <HubSpotlight />
-    </ViewportSection>
+    </Suspense>
     {showPageShare && /^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
       <DeferredMount><Suspense fallback={null}>
         <PageShareButtons path={pathname} />
