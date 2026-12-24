@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Clock, Headphones } from "lucide-react";
-import { coverImage, onCoverImgError, safeCoverSrc } from "@/lib/articleImages";
+import { articleCoverPath } from "@/lib/articleCoverPath";
+import { onCoverImgError, safeCoverSrc } from "@/lib/coverFallback";
 import { displayTitle } from "@/lib/blogTitle";
 import { formatBlogDate, readTimeLabel } from "@/lib/blog/topics";
 import coverVariants from "@/content/blog/cover-variants.generated.json";
@@ -59,7 +60,7 @@ const BlogCard = ({
   className = "",
 }: BlogCardProps) => {
   const title = displayTitle(post);
-  const cover = coverImage(post.category, post.title, post.slug);
+  const cover = articleCoverPath(post.title, post.slug);
   const readTime = readTimeLabel(post);
   const dateLabel = formatBlogDate(post.date);
   const isLead = variant === "lead";
@@ -70,13 +71,13 @@ const BlogCard = ({
   // high-DPR viewports and let the browser pick the full-size original only
   // when the layout needs it. Covers added without variants keep the previous
   // single-src behaviour.
-  const coverFile = cover.src.split("/").pop() ?? "";
+  const coverFile = cover.split("/").pop() ?? "";
   const variantInfo = COVER_VARIANTS[coverFile];
   const coverSrcSet = variantInfo?.v640
     ? [
         `/openverse/variants/640/${coverFile} 640w`,
         ...(variantInfo.v960 ? [`/openverse/variants/960/${coverFile} 960w`] : []),
-        `${safeCoverSrc(cover.src)} ${variantInfo.w}w`,
+        `${safeCoverSrc(cover)} ${variantInfo.w}w`,
       ].join(", ")
     : undefined;
   const coverSizes = isLead
@@ -107,7 +108,7 @@ const BlogCard = ({
           }`}
         >
           <img
-            src={safeCoverSrc(cover.src)}
+            src={safeCoverSrc(cover)}
             {...(coverSrcSet ? { srcSet: coverSrcSet, sizes: coverSizes } : {})}
             alt={title}
             width={640}
