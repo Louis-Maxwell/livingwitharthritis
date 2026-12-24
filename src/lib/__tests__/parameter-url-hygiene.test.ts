@@ -6,8 +6,10 @@ import { describe, expect, it } from "vitest";
 // carried query strings (mostly ?_r= chunk-recovery reloads, 6 of them
 // /search variants) plus /blog?q={search_term_string}. Parameterised
 // variants must stay out of the index: /search is noindex in its head,
-// clean canonicals cover ?_r= variants, robots.txt stops crawlers wasting
-// budget on them, and sitemaps list clean URLs only.
+// clean canonicals cover ?_r= variants and sitemaps list clean URLs only.
+// robots.txt must NOT block parameterised variants: Dec 2026 GSC showed 213
+// indexed URLs flagged blocked by robots.txt because Google could not
+// recrawl them to see the noindex/canonical.
 
 const robots = readFileSync(resolve("public/robots.txt"), "utf8");
 const searchPage = readFileSync(resolve("src/pages/SearchPage.tsx"), "utf8");
@@ -26,14 +28,15 @@ function agentBlock(agent: string): string {
 
 describe("parameter/search URL hygiene", () => {
   it.each(["Googlebot", "Bingbot", "DuckDuckBot", "\\*"])(
-    "robots.txt blocks parameterised variants for %s without blocking clean URLs",
+    "robots.txt leaves parameterised variants crawlable for %s so noindex/canonical can be seen",
     (agent) => {
       const block = agentBlock(agent);
-      expect(block).toContain("Disallow: /search?");
-      expect(block).toContain("Disallow: /*?q=");
-      expect(block).toContain("Disallow: /*&q=");
-      expect(block).toContain("Disallow: /*?_r=");
-      expect(block).toContain("Disallow: /*&*_r=");
+      expect(block).not.toContain("Disallow: /search?");
+      expect(block).not.toContain("Disallow: /*?q=");
+      expect(block).not.toContain("Disallow: /*&q=");
+      expect(block).not.toContain("Disallow: /*?_r=");
+      expect(block).not.toContain("Disallow: /*&*_r=");
+      expect(block).toContain("Allow: /");
       // Clean URLs and assets stay crawlable: no blanket query or path block.
       expect(block).not.toMatch(/^Disallow:\s*\/\*\?\s*$/m);
       expect(block).not.toMatch(/^Disallow:\s*\/search\s*$/m);
