@@ -301,6 +301,9 @@ const BlogPost = () => {
   // Second split at the section boundary (<h2>) closest to the halfway point,
   // for the prerendered "Recommended next step" module.
   const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
+  // The first sanitisation names table regions across the whole article. Still
+  // sanitise the rendered pieces, but don't nest and renumber those regions.
+  const sanitizeArticleFragment = (html: string) => sanitizeHtml(html, { tablesAlreadyWrapped: true });
   // The loaded guide carries its own cover file (the same value the listing
   // cover map is generated from), so the article page never needs that map.
   const cover = article.visuals?.cover ?? buildArticleCover(article.cover);
@@ -641,7 +644,7 @@ const BlogPost = () => {
             <div
               itemProp="articleBody"
               className="blog-prose prose prose-lg mb-6 max-w-[68ch] text-foreground/90 prose-headings:font-display prose-headings:text-foreground prose-headings:font-bold prose-headings:scroll-mt-24 prose-h2:text-[1.4rem] prose-h3:text-lg prose-p:leading-[1.75] prose-a:text-primary prose-a:underline"
-              dangerouslySetInnerHTML={{ __html: sanitizeHtml(hipOpening) }}
+              dangerouslySetInnerHTML={{ __html: sanitizeArticleFragment(hipOpening) }}
             />
           )}
           {!hipOpening && directAnswer && (
@@ -720,7 +723,7 @@ const BlogPost = () => {
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
               prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-32 lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-60" : ""}`}
           >
-            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlBeforeStrip)) }} />
+            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
             {htmlAfterStrip && relatedImages[0] && (
               <figure className="not-prose my-8">
                 <img
@@ -750,13 +753,13 @@ const BlogPost = () => {
               </ViewportSection>
             )}
             {htmlAfterA && (
-              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlAfterA)) }} />
+              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlAfterA)) }} />
             )}
             {slug && htmlAfterB && (
               <RecommendedNextStep path={`/blog/${slug}`} context={`${article.title} ${article.keywords ?? ""}`} placement="mid" />
             )}
             {htmlAfterB && (
-              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeHtml(htmlAfterB)) }} />
+              <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlAfterB)) }} />
             )}
 
             {relatedImages[1] && (
