@@ -189,7 +189,7 @@ describe("public SEO / AEO identity", () => {
     expect(homepage).not.toMatch(/noindex/);
     expect(trustStrip).toMatch(/Living With Arthritis \(charity \{CHARITY\.number\}\)/);
     expect(indexHtml).toContain(BRAND_STRING);
-    expect(indexHtml).toMatch(/Living With Arthritis — evidence-based health guides/i);
+    expect(indexHtml).toMatch(/Arthritis support from a UK charity \(1218461\)/i);
   });
 
   it("keeps About brand-first, indexable, and address-free", () => {
