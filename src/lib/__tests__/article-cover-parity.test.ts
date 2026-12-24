@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import headData from "../../../scripts/blog-head-data.json";
 import { getBlogCatalog } from "@/lib/blog/catalog";
-import { coverFromFile, pickArticleImages } from "@/lib/articleImagePicks";
+import { coverFromFile, pickArticleImages, visualsFromArticle } from "@/lib/articleImagePicks";
+import { articleCoverPath } from "@/lib/articleCoverPath";
 import { coverImage, getArticleImages } from "@/lib/articleImages";
 
 type HeadEntry = { article?: { slug?: string; cover?: string | null } };
@@ -13,11 +14,22 @@ describe("article page cover parity", () => {
     expect(catalog.length).toBeGreaterThan(0);
     for (const row of catalog) {
       const fromFile = coverFromFile(row.cover);
+      expect(articleCoverPath(row.title, row.slug), row.slug).toBe(fromFile.src);
+      expect(visualsFromArticle(row.cover, row.slug), row.slug).toEqual({
+        cover: fromFile,
+        gallery: pickArticleImages(fromFile, row.category, row.title, row.slug, row.keywords).slice(1),
+      });
       expect(fromFile, row.slug).toEqual(coverImage(row.category, row.title, row.slug));
       expect(pickArticleImages(fromFile, row.category, row.title, row.slug, row.keywords), row.slug).toEqual(
         getArticleImages(row.category, row.title, row.slug, row.keywords),
       );
     }
+  });
+
+  it("keeps a deterministic local cover for an unmapped title or slug", () => {
+    expect(articleCoverPath("Unknown article", "unknown-slug")).toBe(coverImage("", "Unknown article", "unknown-slug").src);
+    expect(articleCoverPath("Unknown article", "")).toBe(coverImage("", "Unknown article", "").src);
+    expect(articleCoverPath("", "")).toBe(coverImage("", "", "").src);
   });
 
   it("the article embedded in static HTML carries its cover file", () => {
