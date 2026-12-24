@@ -7,7 +7,7 @@ describe('knee osteoarthritis PIP source scope',()=>{
  it('keeps benefit entitlement separate from clinical guidance',()=>{
   expect(post.content).toContain('not PIP entitlement rules');
   expect(post.content).toContain('NICE NG226, recommendations 1.1.2 and 1.2.2');
-  expect(post.content).toContain('does not automatically qualify you for PIP');
+  expect(post.content).toContain('does not automatically qualify you or rule you out');
   expect(post.content).toContain('Avoid unsafe walking tests');
   expect(post.content).toContain('Adult Disability Payment');
   expect(post.content).toContain('own PIP claim service');
@@ -23,6 +23,6 @@ describe('knee osteoarthritis PIP source scope',()=>{
   expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('not PIP entitlement rules');
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
  });
 });
