@@ -18,6 +18,10 @@ import { fileURLToPath } from "node:url";
 import { buildRedirectHtml, exactRedirects } from "./seo-redirect-map.mjs";
 
 const DIST = resolve("dist");
+const GREATER_MANCHESTER_ALIAS = {
+  from: "/regions/greater-manchester",
+  to: "/regions/north-west",
+};
 
 function blogSocialMetadata() {
   const file = resolve("scripts/blog-head-data.json");
@@ -38,6 +42,16 @@ export function writeRedirectHtml(distDir = DIST) {
     const file = join(distDir, from.replace(/^\//, ""), "index.html");
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, buildRedirectHtml(from, to, socialByPath[to] || null));
+    written++;
+  }
+  // This old URL already navigates to North West in RegionHub. Materialise
+  // only its correct first-response canonical, without adding noindex.
+  const { from, to } = GREATER_MANCHESTER_ALIAS;
+  if (!pairs.some((pair) => pair.from === from)) {
+    const file = join(distDir, from.slice(1), "index.html");
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, buildRedirectHtml(from, to, null, { canonicalOnly: true }));
+    pairs.push(GREATER_MANCHESTER_ALIAS);
     written++;
   }
   return { written, pairs };
