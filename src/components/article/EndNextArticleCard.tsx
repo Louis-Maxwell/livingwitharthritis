@@ -2,7 +2,7 @@ import { memo } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { useNextArticle } from "@/hooks/useBlogArticles";
-import { coverImage } from "@/lib/articleImages";
+import { articleCoverPath } from "@/lib/articleCoverPath";
 import { trackEvent } from "@/lib/analytics";
 
 interface EndNextArticleCardProps {
@@ -17,7 +17,7 @@ const EndNextArticleCard = memo(({ currentSlug }: EndNextArticleCardProps) => {
   const { data: next } = useNextArticle(currentSlug);
   if (!next?.slug || !next.title) return null;
 
-  const cover = coverImage("", next.title, next.slug);
+  const cover = articleCoverPath(next.title, next.slug);
 
   return (
     <aside
@@ -36,7 +36,7 @@ const EndNextArticleCard = memo(({ currentSlug }: EndNextArticleCardProps) => {
       >
         <div className="sm:w-44 md:w-52 aspect-[16/9] sm:aspect-auto sm:min-h-[120px] overflow-hidden bg-muted/30 shrink-0">
           <img
-            src={cover.src}
+            src={cover}
             alt=""
             aria-hidden="true"
             width={1200}
