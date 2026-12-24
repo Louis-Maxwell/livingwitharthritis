@@ -1283,6 +1283,10 @@ function enrichHead(html, route, url, override) {
     visible: false,
   });
   if (d.article) {
+    // The clipped duplicate body can put every lazy image near the viewport.
+    // Let the visible React article discover its own images instead. Keep the
+    // static images, alt text and captions available when scripting is disabled.
+    out = out.replace(/<\/head>/i, `<style id="static-blog-image-scheduling">@media (scripting: enabled){#static-main-content .static-article img[loading="lazy"]{display:none!important}}</style>\n</head>`);
     // Lean first response for crawlers/LLMs: drop decorative SVG icons,
     // comments and stray JSON from <body>. JSON-LD lives in <head>, and the
     // #static-article-data hydration payload is kept (it avoids a second
