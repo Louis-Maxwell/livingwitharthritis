@@ -115,6 +115,24 @@ if (!existsSync(file)) {
       }
     }
   }
+  // Homepage and key public pages must be crawlable by Googlebot and *.
+  const keyPages = ["/", "/blog", "/blog/pip-for-arthritis-uk", "/guides/benefits-pip", "/conditions/arthritis"];
+  for (const agent of ["googlebot", "*"]) {
+    const group = byAgent.get(agent);
+    if (!group) { errors.push("missing User-agent: " + agent); continue; }
+    if (!group.rules.some((r) => r.key === "allow" && (r.value === "/" || r.value === "/$"))) {
+      errors.push(agent + " does not explicitly allow the homepage");
+    }
+    for (const page of keyPages) {
+      for (const rule of group.rules) {
+        if (rule.key !== "disallow" || !rule.value) continue;
+        const pattern = rule.value.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*");
+        if (new RegExp("^" + pattern).test(page)) {
+          errors.push(agent + " blocks key page " + page + " via Disallow: " + rule.value);
+        }
+      }
+    }
+  }
   for (const sitemap of [
     "Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml",
     "Sitemap: https://livingwitharthritis.org.uk/sitemap.xml",

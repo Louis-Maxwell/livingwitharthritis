@@ -40,6 +40,7 @@ Disallow: /dashboard
 Disallow: /callback
 
 User-agent: Googlebot
+Allow: /$
 Allow: /
 Allow: /authors/
 Allow: /reviewers/
@@ -590,6 +591,7 @@ Disallow: /
 
 User-agent: *
 # AI-readable summaries are intentionally public; keep private utility routes below blocked.
+Allow: /$
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
