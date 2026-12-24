@@ -4,13 +4,12 @@
  * as the homepage hero can use them without pulling that map into the entry.
  */
 
-/** Local files that exist under public/. Never the red favicon or an empty src. */
-export const LOCAL_COVER_FALLBACK = "/openverse/hero-friends-800.webp";
+import { BROKEN_SRC_RE, LOCAL_COVER_FALLBACK } from "./articleImagePresentation.mjs";
+export { BROKEN_SRC_RE, LOCAL_COVER_FALLBACK };
 /** Branded card (logo + charity name) used when a guide image fails to load. */
 export const GUIDE_IMAGE_FALLBACK = "/images/guide-fallback.svg";
 export const DEFAULT_OG_PATH = "/og/landing-share.png";
 
-const BROKEN_SRC_RE = /(?:^$|favicon\.(?:ico|png|svg)$|logo-mark)/i;
 
 export function safeCoverSrc(src: string | null | undefined): string {
   const trimmed = (src ?? "").trim();
