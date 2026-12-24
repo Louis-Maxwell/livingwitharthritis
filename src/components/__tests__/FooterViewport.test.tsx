@@ -8,7 +8,7 @@ describe('Catalogue-backed footer recommendations', () => {
   it('uses the viewport gate instead of idle-only loading, retaining the related guide block', () => {
     const source = readFileSync('src/components/Footer.tsx', 'utf8');
     expect(source).toMatch(/<ViewportSection>\s*<RelatedGuidesBlock\s*\/>\s*<\/ViewportSection>/);
-    expect(source).toMatch(/<ViewportSection>\s*<HubSpotlight\s*\/>\s*<\/ViewportSection>/);
+    expect(source).toMatch(/<Suspense fallback=\{null\}>\s*<HubSpotlight\s*\/>\s*<\/Suspense>/);
     expect(source).toContain('<FooterMostRead />');
     expect(source).toContain('<PageDownloads />');
     expect(source).toContain('<HelplineWidget />');
