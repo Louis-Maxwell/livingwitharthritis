@@ -85,7 +85,7 @@ const WaitingListHelp = () => {
         <p className="speakable-intro text-lg text-muted-foreground leading-relaxed mb-6">
           <strong>Quick answer:</strong> {WAIT_LIST_QUICK_ANSWER}
         </p>
-        <AeoEnhancement route={PATH} />
+        <AeoEnhancement route={PATH} faqs={[]} injectSchema={false} />
         <EducationalDisclaimerBox lastReviewed="2026-09-16" />
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(WAIT_LIST_HTML) }} />
 
