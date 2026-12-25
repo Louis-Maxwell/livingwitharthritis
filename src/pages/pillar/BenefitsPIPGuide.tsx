@@ -75,7 +75,7 @@ export default function BenefitsPIPGuide() {
         url="/guides/benefits-pip"
         name={PIP_GUIDE_META_TITLE}
         description={PIP_GUIDE_DESCRIPTION}
-        medical={{ condition: "Arthritis" }}
+        medical={{ condition: "Arthritis", aspect: "overview" }}
         breadcrumbs={[
           { name: "Home", item: "/" },
           { name: "Guides", item: "/guides" },

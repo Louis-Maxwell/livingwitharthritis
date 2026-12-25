@@ -23,7 +23,7 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
-    expect(pip.meta_title).toBe("UK PIP for Arthritis: Eligibility & Points Guide 2026");
+    expect(pip.meta_title).toBe("UK PIP for Arthritis: Eligibility & Points Guide (2026)");
   });
 
   it("Quick Answers stay 40-55 words and benefits answer mirrors page-aeo", () => {

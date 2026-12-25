@@ -443,7 +443,7 @@ const BlogPost = () => {
           "publisher": GUIDE_PUBLISHER_SCHEMA,
           "inLanguage": "en-GB",
           "mainEntity": { "@id": `${pageUrl}#article` },
-          "about": { "@type": "MedicalCondition", "name": "Arthritis" },
+          "about": { "@type": "MedicalCondition", "name": "Arthritis", "aspect": slug === "rheumatology-appointment-what-to-expect-uk" ? "diagnosis" : "overview" },
           "audience": { "@type": "MedicalAudience", "audienceType": "Patient", "geographicArea": { "@type": "Country", "name": "United Kingdom" } },
           ...reviewSchemaFields,
           "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".speakable-intro", ".speakable-takeaways", ".speakable-faq"] },
