@@ -154,7 +154,7 @@ const CLUSTERS: HubCluster[] = [
     accent: "from-primary/10 to-primary/5",
     primary: { label: "Visit the Benefits & PIP hub", to: "/guides/benefits-pip" },
     questions: [
-      { label: "Can you claim PIP for arthritis?", to: "/blog/pip-for-arthritis-uk" },
+      { label: "Can you claim PIP for arthritis?", to: "/guides/benefits-pip" },
       { label: "Access to Work grants and support", to: "/blog/access-to-work-scheme-arthritis-guide" },
       { label: "Reasonable adjustments at work", to: "/guides/work-with-arthritis" },
       { label: "Fit notes, sick pay and time off", to: "/blog/sick-pay-fit-notes-time-off-work-arthritis" },

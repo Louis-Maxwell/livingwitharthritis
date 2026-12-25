@@ -242,6 +242,35 @@ export function breadcrumbListItems(items) {
   return out;
 }
 
+function schemaPersonKey(value) {
+  if (!value) return '';
+  if (typeof value === 'string') return value.trim().toLowerCase();
+  if (Array.isArray(value)) return schemaPersonKey(value[0]);
+  if (typeof value === 'object') {
+    return String(value['@id'] || value.url || value.name || '').trim().toLowerCase();
+  }
+  return '';
+}
+
+function schemaPersonIsMaxwell(value) {
+  const key = schemaPersonKey(value);
+  return Boolean(key) && (key.includes('maxwell') || key.includes('louis maxwell'));
+}
+
+/** Author self-review is not independent peer review. */
+export function isIndependentReviewer(author, reviewer) {
+  if (!reviewer) return false;
+  if (author && (schemaPersonKey(author) === schemaPersonKey(reviewer)
+    || (schemaPersonIsMaxwell(author) && schemaPersonIsMaxwell(reviewer)))) {
+    return false;
+  }
+  // Site pages are written by Louis Maxwell unless a distinct author is named.
+  // Repeating him as reviewedBy is self-review, so omit it.
+  if (!author && schemaPersonIsMaxwell(reviewer)) return false;
+  if (author && schemaPersonIsMaxwell(author) && schemaPersonIsMaxwell(reviewer)) return false;
+  return true;
+}
+
 /** Remove invalid/retired sitewide properties, never infer review evidence. */
 export function cleanJsonLd(value) {
   if (typeof value === 'string') return cleanBrand(value);
@@ -253,6 +282,7 @@ export function cleanJsonLd(value) {
     if (key === 'speakable' || key === 'medicalAudience') continue;
     if (key === 'reviewedBy' && types.some((t) =>
       ['Article', 'BlogPosting', 'NewsArticle'].includes(t))) continue;
+    if (key === 'reviewedBy' && !isIndependentReviewer(value.author, item)) continue;
     if (key === 'geographicArea' && types.includes('MedicalAudience')) continue;
     // schema.org expects MedicalSpecialty enumeration URLs, not invented enums.
     if (key === 'medicalSpecialty' && [item].flat().some((x) =>

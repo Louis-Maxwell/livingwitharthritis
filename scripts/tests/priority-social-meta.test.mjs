@@ -44,7 +44,7 @@ describe("priority prerender social metadata", () => {
   it("covers exactly the seven agreed canonical URLs", () => {
     expect(PRIORITY_SOCIAL_ROUTES).toEqual([
       "/blog/medication-supplement-interactions-arthritis",
-      "/blog/pip-for-arthritis-uk",
+      "/guides/benefits-pip",
       "/blog/best-plantar-fasciitis-shoes-women-uk",
       "/faq/is-arthritis-a-disability",
       "/faq",

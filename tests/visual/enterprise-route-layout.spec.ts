@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 // Representative templates, not a claim that every content page is certified.
 // The same guards run at every requested enterprise-audit viewport.
 const widths = [320, 375, 768, 1024, 1440] as const;
-const routes = ["/", "/guides", "/blog/archive", "/blog/pip-for-arthritis-uk", "/conditions/osteoarthritis", "/search", "/contact"] as const;
+const routes = ["/", "/guides", "/blog/archive", "/guides/benefits-pip", "/conditions/osteoarthritis", "/search", "/contact"] as const;
 
 for (const width of widths) {
   test.describe(`core route layout at ${width}px`, () => {

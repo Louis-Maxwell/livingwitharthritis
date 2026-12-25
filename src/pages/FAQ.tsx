@@ -134,7 +134,7 @@ const FAQ = () => {
                 },
                 {
                   title: "PIP for arthritis in the UK",
-                  href: "/blog/pip-for-arthritis-uk",
+                  href: "/guides/benefits-pip",
                   description: "How PIP is assessed for arthritis, evidence and next steps.",
                 },
                 {

@@ -31,6 +31,17 @@ const csvRedirects = new Map(
   ]),
 );
 
+const exact = new Map(exactRedirects().map((row) => [row.from, row.to]));
+function finalDestination(path) {
+  const seen = new Set();
+  let current = path;
+  while (exact.has(current) && !seen.has(current)) {
+    seen.add(current);
+    current = exact.get(current);
+  }
+  return current;
+}
+
 const failures = [];
 for (const [from, to] of redirects) {
   if (from === to) failures.push(`${from}: self-redirect`);
@@ -39,12 +50,13 @@ for (const [from, to] of redirects) {
   }
 
   const fromUrl = `${SITE}/blog/${from}`;
-  const toUrl = `${SITE}/blog/${to}`;
+  const toPath = finalDestination(`/blog/${to}`);
+  const toUrl = `${SITE}${toPath}`;
   if (sitemapUrls.has(fromUrl)) {
     failures.push(`${from}: redirect source is present in sitemap`);
   }
   if (!sitemapUrls.has(toUrl)) {
-    failures.push(`${from}: destination is missing from sitemap (${to})`);
+    failures.push(`${from}: destination is missing from sitemap (${toPath})`);
   }
   if (csvRedirects.get(from) !== to) {
     failures.push(`${from}: missing or inconsistent docs/seo/redirect-map.csv row`);

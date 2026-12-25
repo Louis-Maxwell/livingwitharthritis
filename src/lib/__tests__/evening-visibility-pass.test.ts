@@ -100,7 +100,7 @@ describe("evening visibility pass — unique heads", () => {
       // /benefits-pip merged into /guides/benefits-pip on 2026-10-31 (guide reviewed 2026-10-23).
       // /guides/benefits-pip claim steps + HowTo rechecked against GOV.UK on 2026-11-11.
       // Louis's round-4 title/meta/capsule copy applied 2026-11-15.
-      expect(["2026-09-20", "2026-09-29", "2026-10-10", "2026-10-23", "2026-11-04", "2026-11-11", "2026-11-15", "2026-11-29"]).toContain(head!.updatedAt);
+      expect(["2026-09-20", "2026-09-29", "2026-10-10", "2026-10-23", "2026-11-04", "2026-11-11", "2026-11-15", "2026-11-29", "2026-12-25"]).toContain(head!.updatedAt);
     });
   }
 

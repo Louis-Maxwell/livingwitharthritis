@@ -239,6 +239,9 @@ export function buildCuratedLlms() {
     ['Anti-inflammatory diet', '/blog/anti-inflammatory-diet'],
     ['Best supplements article', '/blog/best-supplements-arthritis-uk'],
     ['PIP for arthritis', '/blog/pip-for-arthritis-uk'],
+    ['Hip pain', '/library/hip-pain'],
+    ['Methotrexate', '/library/methotrexate'],
+    ['Mediterranean vs anti-inflammatory diet', '/guides/mediterranean-diet-vs-anti-inflammatory-diet'],
   ];
   for (const [label, path] of guides) lines.push(`- [${label}](https://livingwitharthritis.org.uk${path})`);
   lines.push('');

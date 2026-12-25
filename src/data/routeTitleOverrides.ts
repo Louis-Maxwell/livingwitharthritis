@@ -47,7 +47,7 @@ export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
   "/library/ibuprofen": "Ibuprofen for Arthritis: Uses, Risks & Safety Advice",
   "/library/arthritis": "What Is Arthritis? Types, Symptoms & Treatment (UK)",
   "/library/bursitis": "Bursitis: Symptoms, Causes, Treatment & When to Get Help",
-  "/library/methotrexate": "Methotrexate for Arthritis: Uses, Monitoring & Safety",
+  "/library/methotrexate": "Methotrexate for Arthritis: Blood Tests and Monitoring",
   "/library/acupuncture": "Acupuncture for Arthritis: Evidence, Treatment & Safety",
   "/library/allopurinol": "Allopurinol for Gout: Treatment, Monitoring & Safety",
   "/library/psoriatic-arthritis": "Psoriatic Arthritis: Symptoms, Treatment & Self-Care",

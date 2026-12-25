@@ -290,9 +290,8 @@ We cannot assess your entitlement or predict points — rules change and every c
     ],
     related: [
       { type: "guide", title: "Benefits & PIP guide", url: "/guides/benefits-pip", description: "UK PIP orientation for arthritis" },
-      { type: "guide", title: "Benefits hub", url: "/guides/benefits-pip" },
       { type: "article", title: "Arthritis disability benefits FAQ", url: "/faq/arthritis-disability-benefits-uk", description: "PIP, ESA, Blue Badge orientation" },
-      { type: "article", title: "PIP for arthritis (UK blog)", url: "/blog/pip-for-arthritis-uk" },
+      { type: "article", title: "PIP for osteoarthritis in both knees", url: "/blog/pip-osteoarthritis-both-knees" },
       { type: "guide", title: "Access to Work", url: "/library/access-to-work" },
       { type: "article", title: "Access to Work scheme guide", url: "/blog/access-to-work-scheme-arthritis-guide" },
       { type: "article", title: "Sick pay & fit notes", url: "/blog/sick-pay-fit-notes-time-off-work-arthritis" },

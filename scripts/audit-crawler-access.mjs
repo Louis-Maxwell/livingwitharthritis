@@ -116,7 +116,7 @@ if (!existsSync(file)) {
     }
   }
   // Homepage and key public pages must be crawlable by Googlebot and *.
-  const keyPages = ["/", "/blog", "/blog/pip-for-arthritis-uk", "/guides/benefits-pip", "/conditions/arthritis"];
+  const keyPages = ["/", "/blog", "/guides/benefits-pip", "/guides/benefits-pip", "/conditions/arthritis"];
   for (const agent of ["googlebot", "*"]) {
     const group = byAgent.get(agent);
     if (!group) { errors.push("missing User-agent: " + agent); continue; }

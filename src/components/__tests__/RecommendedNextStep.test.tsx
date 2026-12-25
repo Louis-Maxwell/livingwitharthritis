@@ -20,11 +20,11 @@ describe("evidence-led reading journeys", () => {
   });
   it("emits one navigation signal with no query or fragment, not a conversion", () => {
     vi.mocked(trackEvent).mockClear();
-    render(<MemoryRouter><RecommendedNextStep path="/blog/pip-for-arthritis-uk?email=private#details" placement="end" /></MemoryRouter>);
+    render(<MemoryRouter><RecommendedNextStep path="/guides/benefits-pip?email=private#details" placement="end" /></MemoryRouter>);
     fireEvent.click(screen.getByRole("link", { name: "Printable PIP evidence diary" }));
     expect(trackEvent).toHaveBeenCalledTimes(1);
     expect(trackEvent).toHaveBeenCalledWith("recommended_next_step_click", {
-      source_path: "/blog/pip-for-arthritis-uk", target_path: "/resources/pip-evidence-diary", placement: "end",
+      source_path: "/guides/benefits-pip", target_path: "/resources/pip-evidence-diary", placement: "end",
     });
   });
 });

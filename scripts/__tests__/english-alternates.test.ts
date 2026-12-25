@@ -20,7 +20,7 @@ describe("hreflang cluster classification", () => {
   });
 
   it("keeps benefits blog posts en-GB and clinical blog posts universal", () => {
-    expect(hreflangLangsFor("/blog/pip-for-arthritis-uk")).toEqual(["en-GB", "x-default"]);
+    expect(hreflangLangsFor("/guides/benefits-pip")).toEqual(["en-GB", "x-default"]);
     expect(hreflangLangsFor("/blog/swimming-exercises-hip-osteoarthritis")).toEqual(["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"]);
   });
 

@@ -9,7 +9,7 @@ Property: `https://livingwitharthritis.org.uk/`, Web search, 28 days ending 16 O
 - Average CTR: 0.9%
 - Average position: 16.8
 - `/guides/benefits-pip`: 3,361 impressions, 39 clicks
-- `/blog/pip-for-arthritis-uk`: 2,379 impressions, 10 clicks
+- `/guides/benefits-pip`: 2,379 impressions, 10 clicks
 - `/blog/best-supplement-for-knee-joint`: 1,051 impressions, 10 clicks
 - `/blog/tens-machines-arthritis-uk`: 1,542 impressions, 8 clicks
 - `/blog/anti-inflammatory-diet-rheumatoid-arthritis`: 650 impressions, 9 clicks

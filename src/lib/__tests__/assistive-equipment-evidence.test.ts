@@ -40,6 +40,6 @@ describe('assistive devices evidence and access',()=>{
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('Major home adaptations and grants');
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
  });
 });

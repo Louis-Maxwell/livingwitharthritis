@@ -924,7 +924,7 @@
     },
     {
       "source": "/best-exercises-osteoarthritis-knee-pain-home",
-      "destination": "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -1139,7 +1139,7 @@
     },
     {
       "source": "/knee-exercises-for-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -3794,7 +3794,7 @@
     },
     {
       "source": "/lwa-archive-best-exercises-for-osteoarthritis",
-      "destination": "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -3904,7 +3904,7 @@
     },
     {
       "source": "/lwa-archive-knee-exercises-for-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -4409,7 +4409,7 @@
     },
     {
       "source": "/blog/lwa-archive-best-exercises-for-osteoarthritis",
-      "destination": "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -4419,7 +4419,7 @@
     },
     {
       "source": "/blog/lwa-archive-knee-exercises-for-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -4949,7 +4949,7 @@
     },
     {
       "source": "/articles/045-knee-exercises-for-arthritis.pdf",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -6354,7 +6354,7 @@
     },
     {
       "source": "/blog/good-exercises-for-knee-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -8029,7 +8029,7 @@
     },
     {
       "source": "/knee-arthritis-exercises-what-to-do-and-avoid",
-      "destination": "/blog/knee-arthritis-exercises-what-to-do-and-avoid",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -8279,7 +8279,7 @@
     },
     {
       "source": "/good-exercises-for-knee-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -8505,6 +8505,26 @@
     {
       "source": "/fatigue-and-sjogrens-disease",
       "destination": "/blog/fatigue-and-sjogrens-disease",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/knee-exercises-for-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/knee-arthritis-exercises-what-to-do-and-avoid",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/conditions/knee-arthritis/exercises",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
       "statusCode": 301
     },
     {

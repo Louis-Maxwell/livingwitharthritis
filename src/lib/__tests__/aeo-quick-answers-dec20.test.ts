@@ -92,7 +92,7 @@ describe("AEO Quick Answers (20 Dec 2026 workstream B)", () => {
 
   it("audited pages already in range keep their Quick Answers", () => {
     for (const route of [
-      "/blog/pip-for-arthritis-uk",
+      "/guides/benefits-pip",
       "/guides/benefits-pip",
       "/conditions/arthritis",
       "/conditions/rheumatoid-arthritis",

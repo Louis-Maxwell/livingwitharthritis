@@ -42,12 +42,11 @@ const EXACT = {
   "/blog/rheumatology-waiting-times-uk": [L.symptomRecord, L.flarePlan],
   "/blog/swimming-exercises-hip-osteoarthritis": [L.hipExercises, L.exerciseGuide],
   "/blog/hip-replacement-recovery-week-by-week": [L.hipExercises, L.painkillers],
-  "/blog/pip-for-arthritis-uk": [L.pipDiary, L.pipGuide],
+  "/guides/benefits-pip": [L.pipDiary, L.disability],
   "/exercises": [L.kneeExercises, L.hipExercises],
   "/guides/knee-exercises-for-osteoarthritis": [L.hipExercises, L.exerciseHub],
   "/guides/hip-exercises-for-osteoarthritis": [L.kneeExercises, L.exerciseHub],
   "/blog/best-supplements-arthritis-uk": [L.supplements, L.diet],
-  "/guides/benefits-pip": [L.pipDiary, L.disability],
   "/guides/frailty-management-hub": [L.fallPrevention, L.sarcopenia],
   "/guides/sarcopenia-muscle-loss": [L.frailty, L.exerciseGuide],
   "/guides/fall-prevention-older-adults": [L.frailty, L.boneDensity],
@@ -96,7 +95,7 @@ function norm(path) {
 
 /**
  * Up to two onward links for a page. Never links a page to itself.
- * @param {string} path current route, e.g. "/blog/pip-for-arthritis-uk"
+ * @param {string} path current route, e.g. "/guides/benefits-pip"
  * @param {string} [context] optional title/keywords used for defaults
  * @returns {NextStepLink[]}
  */

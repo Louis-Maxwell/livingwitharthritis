@@ -10,7 +10,7 @@ const SICK_LINKS = [
   "/blog/access-to-work-scheme-arthritis-guide",
   "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/carers-allowance-help-if-you-care-for-someone",
   "/guides/newly-diagnosed",
   "/guides/arthritis-pain-relief",
@@ -20,7 +20,7 @@ const SICK_LINKS = [
 const CARERS_LINKS = [
   "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/carers-assessment-arthritis-frailty-uk",
   "/blog/sick-pay-fit-notes-time-off-work-arthritis",
   "/blog/access-to-work-scheme-arthritis-guide",

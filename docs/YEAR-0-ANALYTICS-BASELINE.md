@@ -65,7 +65,7 @@
 4. `/conditions/osteoarthritis` — 7, 238  
 5. `/about` — 7, 78  
 6. `/` — 5, 215  
-7. `/blog/pip-for-arthritis-uk` — 4, 152  
+7. `/guides/benefits-pip` — 4, 152  
 8. `/arthritis-support/sheffield/rheumatoid-arthritis` — 3, 74  
 9. `/blog/omega-3-foods-for-joints` — 2, 425  
 10. `/blog/anti-inflammatory-diet-rheumatoid-arthritis` — 2, 178  

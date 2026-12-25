@@ -26,7 +26,7 @@ describe('source-backed nutrition safety revision', () => {
   } else {
     expectRecordedReviewFooter(html);
     expect(html).not.toMatch(/awaiting (?:a )?separate clinical review/i);
-    expect(html).toContain('"reviewedBy"');
+    expect(html).not.toContain('"reviewedBy"');
     expect((data.article as { content: string }).content).toBe(stripSupersededBodyReview(post.content));
   }
  });

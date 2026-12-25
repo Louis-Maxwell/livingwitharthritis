@@ -26,7 +26,8 @@ describe("live schema parity", () => {
     ];
     const first = normaliseRouteSchemaEntries(input, "/conditions/osteoarthritis");
     expect(first.filter(Boolean)).toHaveLength(2);
-    expect(first[0]).toMatchObject({ lastReviewed: "2026-11-05", reviewedBy: { name: "Louis Maxwell" }, about: { "@id": expect.stringContaining("#medical-entity"), sameAs: ["https://www.nhs.uk/conditions/osteoarthritis/"] } });
+    expect(first[0]).toMatchObject({ lastReviewed: "2026-11-05", about: { "@id": expect.stringContaining("#medical-entity"), sameAs: ["https://www.nhs.uk/conditions/osteoarthritis/"] } });
+    expect(first[0]).not.toHaveProperty("reviewedBy");
     expect(normaliseRouteSchemaEntries(first, "/conditions/osteoarthritis")).toEqual(first);
   });
   it("retains app-owned page nodes when Helmet later removes the static fallback", () => {

@@ -43,9 +43,9 @@ describe("Recommended next step content loops", () => {
       "/guides/hip-exercises-for-osteoarthritis",
       "/guides/painkillers-and-nsaids",
     ]);
-    expect(hrefs("/blog/pip-for-arthritis-uk")).toEqual([
+    expect(hrefs("/guides/benefits-pip")).toEqual([
       "/resources/pip-evidence-diary",
-      "/guides/benefits-pip",
+      "/guides/disability-support",
     ]);
     expect(hrefs("/exercises")[0]).toBe("/guides/knee-exercises-for-osteoarthritis");
   });
@@ -63,7 +63,7 @@ describe("Recommended next step content loops", () => {
   });
 
   it("prerenders as plain HTML", () => {
-    const html = recommendedNextStepsHtml("/blog/pip-for-arthritis-uk");
+    const html = recommendedNextStepsHtml("/guides/benefits-pip");
     expect(html).toContain('aria-label="Recommended next step"');
     expect(html).toContain('href="/resources/pip-evidence-diary"');
     expect(html).not.toMatch(/utm_/);
@@ -166,8 +166,7 @@ describe("schema and crawler HTML", () => {
     const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
     const page = graphs.find((g) => g["@type"] === "MedicalWebPage");
     const article = graphs.find((g) => g["@type"] === "Article");
-    expect(page.reviewedBy).toMatchObject({ "@type": "Person", name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner" });
-    expect(page.reviewedBy.identifier.value).toBe("PH128483");
+    expect(page.reviewedBy).toBeUndefined();
     expect(article.citation.some((c: { url: string }) => c.url === "https://www.nice.org.uk/guidance/ng157/chapter/Recommendations")).toBe(true);
     expect(out).not.toMatch(/speakable|medicalAudience/);
   });

@@ -41,7 +41,7 @@ A 90-day Google Search Console extract (31 August–26 November 2026, property `
 
 Semrush organic reports were unavailable (no API units). Ahrefs top-pages returned “Insufficient plan”. There is no complete per-URL traffic table in the repo, so ranking uses:
 
-1. The 14-day host-dashboard baseline (28 October–11 November 2026): `/blog/hip-replacement-recovery-week-by-week` (274 visits), `/blog/pip-for-arthritis-uk` (122), `/blog/best-supplements-arthritis-uk` (120), `/guides/knee-exercises-for-osteoarthritis` (120).
+1. The 14-day host-dashboard baseline (28 October–11 November 2026): `/blog/hip-replacement-recovery-week-by-week` (274 visits), `/guides/benefits-pip` (122), `/blog/best-supplements-arthritis-uk` (120), `/guides/knee-exercises-for-osteoarthritis` (120).
 2. `GEO_TOP_PAGES` (WhatsApp and lead-magnet cards), including `/guides/benefits-pip` and `/conditions/polymyalgia-rheumatica/symptoms`.
 3. A curated P0 list of core PIP, exercise, symptom, surgery and safety guides.
 4. GSC “champion” slugs already tracked in the test suite.

@@ -1231,7 +1231,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## How to Claim PIP for Arthritis: Step-by-Step UK Guide
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
-Last updated: 2026-11-15
+Last updated: 2026-12-25
 Clinical review: check the status displayed on the source page.
 Q: How to claim PIP for arthritis: step by step
 A: To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 "How your disability affects you" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.
@@ -2685,8 +2685,8 @@ Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food
 URL: https://livingwitharthritis.org.uk/blog/access-to-work-scheme-arthritis-guide
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Access to Work and Arthritis: A Complete UK Guide to Grants for Equipment, Travel and Support
 A: Access to Work is a government grant that can help you get or stay in work if arthritis affects your job. It may pay for specialist equipment, adaptations, a support worker or taxis if you cannot use public transport. It does not replace your employer's duty to make reasonable adjustments, and you do not pay it back.
 > [!NOTE]
@@ -3964,8 +3964,8 @@ Reference: nidirect: Disabled Facilities Grants, NI-specific amounts and approva
 URL: https://livingwitharthritis.org.uk/blog/attendance-allowance-arthritis-frailty-uk
 Last updated: 2026-12-16
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Attendance Allowance for Arthritis: Care Needs After State Pension Age
 A: Attendance Allowance is a tax-free UK benefit for people who have reached State Pension age and need help with personal care, or supervision for safety, because of a disability or long-term condition such as arthritis. It is not means-tested. Check GOV.UK for current rates and rules before you claim.
 Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
@@ -4153,7 +4153,7 @@ Q: Best Diet for Joint Pain in the UK
 A: The Mediterranean diet is recommended for joint pain, focusing on anti-inflammatory foods. These include oily fish, extra virgin olive oil, colourful vegetables, berries, nuts, seeds, whole grains, and spices like turmeric. Foods to limit or avoid are processed meats, refined sugars, excessive alcohol, trans fats, and refined carbohydrates. Consistency is key, as improvements typically occur over several months.
 
 ## Best Exercises for Osteoarthritis Knee Pain at Home
-URL: https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home
+URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
@@ -4520,8 +4520,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/blue-badge-arthritis-scotland
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: How to Get a Blue Badge for Arthritis in Scotland
 A: In Scotland, apply for a Blue Badge through GOV.UK or your council. Automatic qualification can include ADP or PIP with 8 or more moving-around points, 12 journey points, or higher-rate DLA mobility. You can still apply if you cannot walk or find walking very difficult. Badges usually last 3 years and can be used elsewhere in the UK.
 > [!NOTE]
@@ -4768,8 +4768,8 @@ Reference: Carers UK: State of Caring 2025 (press release, 21 October 2025) — 
 URL: https://livingwitharthritis.org.uk/blog/carers-allowance-help-if-you-care-for-someone
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Carer's Allowance Explained: Help If You Care for Someone With Arthritis (UK)
 A: If you spend at least 35 hours a week caring for someone who gets a qualifying disability benefit, such as the daily living part of PIP or Attendance Allowance, you may be able to get Carer's Allowance. You must be 16 or over, not in full-time education, and earning no more than the weekly limit. In Scotland, you apply for Carer Support Payment instead.
 Reference: GOV.UK: Carer's Allowance — https://www.gov.uk/carers-allowance
@@ -4784,8 +4784,8 @@ Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
 URL: https://livingwitharthritis.org.uk/blog/carers-assessment-arthritis-frailty-uk
 Last updated: 2026-10-01
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Carer's Assessments When You Care for Someone With Arthritis (UK)
 A: If you look after someone with arthritis, you can ask your local council (or Health and Social Care Trust in Northern Ireland) for a free carer's assessment. It looks at how caring affects your health, work and daily life, and what support could help — regardless of your income or how many hours you care. The person you care for can also have a needs assessment.
 Reference: NHS: Carer's assessments — https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-assessments/
@@ -5835,8 +5835,8 @@ Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiothera
 URL: https://livingwitharthritis.org.uk/blog/exercise-for-hip-arthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Best Exercises for Hip Arthritis: A Physiotherapist-Approved Guide
 A: Exercise is one of the main treatments for hip osteoarthritis. NICE and NHS guidance support muscle strengthening, general fitness and low-impact activity such as walking, cycling or swimming, built up gradually. Stay within a comfortable range, and stop if pain is sharp or unusual. A physiotherapist can help you choose suitable exercises.
 > [!NOTE]
@@ -7670,7 +7670,7 @@ Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiothera
 Reference: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 
 ## Knee Arthritis Exercises: What to Do and What to Avoid
-URL: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-what-to-do-and-avoid
+URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
@@ -7693,7 +7693,7 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
 ## Best Knee Exercises for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis
+URL: https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
@@ -7733,8 +7733,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/knee-osteoarthritis-frailty-staying-steady-home-uk
 Last updated: 2026-11-01
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Knee osteoarthritis: staying steady at home and avoiding falls (UK guide)
 A: Painful knee osteoarthritis can make you less steady at home. Strength and balance exercise, treating the knee, and simple changes such as better lighting or a walking aid all help. If you fall and cannot get up, or may be seriously injured, call 999. Tell your GP after any fall, because you may be offered a falls assessment.
 > [!NOTE]
@@ -8018,8 +8018,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-clicking-joints
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Clicking Joints
 A: Clicking, cracking or popping joints are very common and are usually harmless if there is no pain or swelling. The noise often comes from gas bubbles in joint fluid or tendons moving over bone. Grinding or crunching with pain, called crepitus, can be a sign of osteoarthritis. See your GP or physiotherapist if clicking comes with pain, swelling, locking or the joint giving way.
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
@@ -8049,8 +8049,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-disability-living-allowance-and-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Disability Living Allowance and Arthritis
 A: Disability Living Allowance (DLA) is now mainly for children under 16 in England, Wales and Northern Ireland, including children with juvenile arthritis. Most adults cannot make a new claim for DLA. Adults of working age claim Personal Independence Payment (PIP), or Adult Disability Payment in Scotland. People over State Pension age claim Attendance Allowance, or Pension Age Disability Payment in Scotland.
 Reference: GOV.UK: Disability Living Allowance for children — https://www.gov.uk/disability-living-allowance-children
@@ -9575,8 +9575,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-denied-reapply
 Last updated: 2026-11-17
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 17 November 2026 after an editorial source check. The revision has not had a fresh independent benefits or legal review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: PIP Refused for Fibromyalgia? Reconsideration and Appeal
 A: If you disagree with a PIP refusal for fibromyalgia, check the date and reasons on your decision letter. In England and Wales you can usually ask for mandatory reconsideration within one month, by phone, letter or the official form. If you still disagree after reconsideration, you can appeal to an independent tribunal. No diagnosis or wording guarantees an award.
 Reference: GOV.UK: PIP eligibility — https://www.gov.uk/pip/eligibility
@@ -9593,8 +9593,8 @@ Reference: Citizens Advice: challenging a PIP decision and award risk — https:
 URL: https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-uk-apply
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: How to Apply for PIP With Fibromyalgia UK
 A: Fibromyalgia qualifies for PIP based on functional impact, not diagnosis. Call 0800 917 2222 to start a claim. Describe your worst typical days in detail. Get help from Citizens Advice — supported applications have higher success rates. If you are refused, you can ask for a mandatory reconsideration and then appeal. The result depends on the evidence, not on the diagnosis alone.
 Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
@@ -9603,8 +9603,8 @@ Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
 URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-how-to-build-a-strong-application
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: PIP for Arthritis: How to Build a Strong Application
 A: This page is about building evidence for an application, not about whether you qualify. Describe how arthritis affects daily living and mobility on better and worse days, including what you can do safely, how long tasks take, and whether you need help or equipment. Difficulties should affect you on more than half of days. A diary keeps those examples specific.
 > [!NOTE]
@@ -10687,8 +10687,8 @@ Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.u
 URL: https://livingwitharthritis.org.uk/blog/sick-pay-fit-notes-time-off-work-arthritis
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Arthritis Sick Notes Explained: Fit Notes, Sick Pay and Time Off Work (UK)
 A: A fit note (the old 'sick note') is advice from a doctor, nurse, occupational therapist, pharmacist or physiotherapist about how your health affects your work. You only need one if you are off sick for more than 7 days in a row. It can say you are not fit for work, or that you may be fit for work with changes such as a phased return, altered hours, amended duties or workplace adaptations.
 Reference: GOV.UK: The fit note – guidance for patients and employees — https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees/the-fit-note-guidance-for-patients-and-employees
@@ -12286,8 +12286,8 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/blog/working-with-arthritis-uk-rights
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Working with Arthritis – Your UK Employment Rights
 A: Under the Equality Act 2010, you may be disabled if a physical or mental impairment has a substantial and long-term adverse effect on normal day-to-day activities. Long-term usually means 12 months or more, and arthritis can be treated as a fluctuating condition. Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged. Access to Work can fund support.
 > [!NOTE]
@@ -12404,8 +12404,8 @@ Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylos
 URL: https://livingwitharthritis.org.uk/blog/yoga-for-arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Yoga for Arthritis: Gentle Poses That Help
 A: Gentle yoga can be one way to stay active with arthritis if it is comfortable and adapted to your joints. Official UK guidance emphasises therapeutic exercise, including strengthening and general fitness, rather than a promised percentage of pain relief. Start slowly, use support, stop if pain is sharp or unusual, and ask a physiotherapist if you are unsure.
 > [!NOTE]

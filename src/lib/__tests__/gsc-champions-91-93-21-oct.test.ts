@@ -42,7 +42,7 @@ const cases: Array<{
       "/guides/knee-exercises-for-osteoarthritis",
       "/blog/sit-to-stand-practice-frail-arthritis-uk",
       "/blog/confidence-after-fall-arthritis-frailty-uk",
-      "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "/guides/knee-exercises-for-osteoarthritis",
       "/blog/balance-training-arthritis",
       "/blog/walking-aids-arthritis-uk",
       "/guides/fall-prevention-older-adults",
