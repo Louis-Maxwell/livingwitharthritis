@@ -329,7 +329,7 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
     ],
   },
   "hip-pain": {
-    title: "Hip Pain: Causes, Treatment and When to Get Help",
+    title: "Hip Pain: Common Causes, Treatment and When to Get Help",
     description:
       "Hip pain can come from the joint, bursitis, tendons or the lower back. See common causes, treatments, and when hip pain needs urgent help.",
     h1: "What causes hip pain, and how is it treated?",
