@@ -163,7 +163,6 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/lwa-archive-what-is-arthritis": "/conditions/arthritis",
   // /arthritis is already a client-side Navigate in App.tsx; listed here
   // so the shared map (and public/_redirects) is the single registry.
-  "/arthritis": "/conditions/arthritis",
   // Arthritis treatment consolidation (Dec 2026, clinically reviewed by
   // Louis): the blog treatment hub retires into the dedicated
   // /conditions/arthritis-treatment page. Source post stays published in

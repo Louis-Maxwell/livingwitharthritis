@@ -6173,11 +6173,6 @@
       "statusCode": 301
     },
     {
-      "source": "/arthritis",
-      "destination": "/conditions/arthritis",
-      "statusCode": 301
-    },
-    {
       "source": "/pip",
       "destination": "/guides/benefits-pip",
       "statusCode": 301
