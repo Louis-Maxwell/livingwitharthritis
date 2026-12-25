@@ -499,7 +499,7 @@ const BlogPost = () => {
         <div className="no-print print:hidden"><Header /></div>
 
         <main id="main-content" tabIndex={-1} className="outline-none">
-        <article itemScope itemType="https://schema.org/MedicalWebPage">
+        <article itemScope itemType="https://schema.org/MedicalWebPage" data-mobile-card-tables={slug === "pip-for-arthritis-uk" ? "true" : undefined}>
 
 
         <header className="border-b border-border/30">
@@ -577,7 +577,7 @@ const BlogPost = () => {
               </div>
 
 
-              <h1 itemProp="headline" className="font-display text-[1.75rem] md:text-[2.25rem] lg:text-[2.5rem] font-extrabold text-foreground leading-[1.15] tracking-tight mb-4 break-words text-balance">
+              <h1 itemProp="headline" className="font-display text-[clamp(1.75rem,5vw,2.5rem)] md:text-[2.25rem] lg:text-[2.5rem] font-extrabold text-foreground leading-[1.15] tracking-tight mb-4 break-words text-balance">
                 {article.title}
               </h1>
 
@@ -653,6 +653,26 @@ const BlogPost = () => {
             >
               {readableParagraphs(directAnswer).map((paragraph, index) => <p key={index} className="mb-4 last:mb-0">{paragraph}</p>)}
             </AnswerBox>
+          )}
+          {slug === "pip-for-arthritis-uk" && (
+            <div className="my-3 flex flex-col gap-3 sm:flex-row">
+              <Link to="/guides/benefits-pip" className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-5 text-base font-semibold text-white">How to claim PIP, step by step</Link>
+              <Link to="/resources/pip-evidence-diary" className="inline-flex min-h-12 items-center justify-center rounded-full border border-primary px-5 text-base font-semibold text-primary">Printable PIP evidence diary</Link>
+            </div>
+          )}
+          {slug === "rheumatology-appointment-what-to-expect-uk" && (
+            <>
+              <nav aria-label="Rheumatology appointment sections" className="sticky top-2 z-20 my-3 flex gap-2 overflow-x-auto rounded-full border border-border bg-background/95 p-1.5 print:hidden">
+                {[["Preparation", "#preparation"], ["Joint Exam", "#joint-exam"], ["Questions", "#questions"]].map(([label, href]) => (
+                  <a key={href} href={href} className="inline-flex min-h-11 shrink-0 items-center rounded-full px-4 text-base font-semibold text-foreground hover:bg-muted">{label}</a>
+                ))}
+              </nav>
+              <section aria-label="Appointment checklist" className="my-4 grid gap-3 sm:grid-cols-2">
+                {["Clinic letter and appointment details", "Medicines list, including doses", "Short symptom summary with dates", "Your main questions, in priority order"].map((item) => (
+                  <div key={item} className="rounded-xl border border-border bg-card p-4 text-base leading-[1.6]">{item}</div>
+                ))}
+              </section>
+            </>
           )}
           <aside className="my-6 rounded-xl border border-border bg-muted/40 p-4 text-sm" aria-label="Follow Living With Arthritis">
             <p className="font-medium text-foreground">Follow Living With Arthritis for free, NHS-based tips on joints, strength and healthy ageing.</p>

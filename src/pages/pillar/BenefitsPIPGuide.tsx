@@ -149,6 +149,17 @@ export default function BenefitsPIPGuide() {
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
           <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
           <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.</p>
+          <nav aria-label="PIP claim stages" className="my-6">
+            <ol className="space-y-0">
+              {[["Check you can claim", "#eligibility"], ["Phone DWP to start", "#claim"], ["Complete the PIP2 form", "#form"], ["Assessment, if invited", "#assessment"], ["Decision and appeals", "#challenge"]].map(([label, href], i) => (
+                <li key={href} className="relative flex gap-3 pb-4 last:pb-0">
+                  {i < 4 && <span aria-hidden="true" className="absolute left-[17px] top-10 h-[calc(100%-2rem)] w-0.5 bg-border" />}
+                  <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-lg font-bold text-white">{i + 1}</span>
+                  <a href={href} className="inline-flex min-h-12 items-center text-base font-semibold text-foreground underline-offset-4 hover:underline">{label}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
           <KeyFactsTable
             caption="PIP at a glance (2026/27 rates)"
             rows={[
@@ -193,7 +204,7 @@ export default function BenefitsPIPGuide() {
             </p>
             <Link
               to="/resources/pip-evidence-diary"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90"
+              className="inline-flex min-h-12 items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90"
             >
               Printable PIP evidence diary
             </Link>
