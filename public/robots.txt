@@ -8,9 +8,11 @@
 # AI assistants: https://livingwitharthritis.org.uk/llms.txt
 #
 # Public HTML directory /site-index remains crawlable for link discovery.
-# Parameterised variants are not crawlable: /search?... (results are noindex
-# in the page head), ?q= search variants, and ?_r= chunk-recovery reloads.
-# Clean URLs and assets (no query string) are unaffected.
+# Parameterised variants (/search?..., ?q=, ?_r=) are deliberately crawlable:
+# search results are noindex in the page head and variants canonicalise to the
+# clean URL. Blocking them in robots.txt left 213 indexed URLs flagged
+# "indexed, though blocked by robots.txt" because Google could not recrawl
+# them to see the noindex/canonical. Do not re-add query-string disallows.
 # Crawling permission does not guarantee indexing or AI citation.
 
 User-agent: ia_archiver
@@ -24,11 +26,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: archive.org_bot
 Allow: /
@@ -41,13 +38,9 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Googlebot
+Allow: /$
 Allow: /
 Allow: /authors/
 Allow: /reviewers/
@@ -60,11 +53,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Bingbot
 Allow: /
@@ -79,11 +67,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: DuckDuckBot
 Allow: /
@@ -98,11 +81,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Applebot
 Allow: /
@@ -115,11 +93,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Twitterbot
 Allow: /
@@ -132,11 +105,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: facebookexternalhit
 Allow: /
@@ -149,11 +117,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: LinkedInBot
 Allow: /
@@ -166,11 +129,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Slackbot
 Allow: /
@@ -183,11 +141,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: GPTBot
 Allow: /
@@ -200,11 +153,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: ChatGPT-User
 Allow: /
@@ -217,11 +165,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -234,11 +177,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: CCBot
 Allow: /
@@ -251,11 +189,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: anthropic-ai
 Allow: /
@@ -268,11 +201,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Claude-Web
 Allow: /
@@ -285,11 +213,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Claude-SearchBot
 User-agent: Claude-User
@@ -298,11 +221,6 @@ Disallow: /admin
 Disallow: /auth
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 Disallow: /donation-result
 Disallow: /unsubscribe
 Disallow: /newsletter/confirm
@@ -319,11 +237,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Google-Extended
 Allow: /
@@ -336,11 +249,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: PerplexityBot
 Allow: /
@@ -353,11 +261,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Perplexity-User
 Allow: /
@@ -370,11 +273,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 
 User-agent: FacebookBot
@@ -388,11 +286,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 # Additional AI / answer-engine crawlers explicitly allowed.
 User-agent: Amazonbot
@@ -406,11 +299,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Applebot-Extended
 Allow: /
@@ -423,11 +311,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Google-CloudVertexBot
 Allow: /
@@ -440,11 +323,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: meta-externalagent
 Allow: /
@@ -457,11 +335,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Meta-ExternalFetcher
 Allow: /
@@ -474,11 +347,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: DuckAssistBot
 Allow: /
@@ -491,11 +359,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: MistralAI-User
 Allow: /
@@ -508,11 +371,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: YouBot
 Allow: /
@@ -525,11 +383,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: cohere-ai
 Allow: /
@@ -542,11 +395,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 # SEO tooling crawlers are allowed so the site can be audited.
 User-agent: SemrushBot
@@ -560,11 +408,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: SemrushBot-SA
 Allow: /
@@ -577,11 +420,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: SemrushBot-BA
 Allow: /
@@ -594,11 +432,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: AhrefsBot
 Allow: /
@@ -611,11 +444,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: AhrefsSiteAudit
 Allow: /
@@ -628,11 +456,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: MJ12bot
 Allow: /
@@ -645,11 +468,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: DotBot
 Allow: /
@@ -662,11 +480,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: DataForSeoBot
 Allow: /
@@ -679,11 +492,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: serpstatbot
 Allow: /
@@ -696,11 +504,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: rogerbot
 Allow: /
@@ -713,11 +516,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: SiteAuditBot
 Allow: /
@@ -730,11 +528,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: YandexBot
 Allow: /
@@ -747,11 +540,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Baiduspider
 Allow: /
@@ -764,11 +552,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 User-agent: Bytespider
 Disallow: /
@@ -808,6 +591,7 @@ Disallow: /
 
 User-agent: *
 # AI-readable summaries are intentionally public; keep private utility routes below blocked.
+Allow: /$
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
@@ -826,11 +610,6 @@ Disallow: /newsletter/confirm
 Disallow: /debug/
 Disallow: /dashboard
 Disallow: /callback
-Disallow: /search?
-Disallow: /*?q=
-Disallow: /*&q=
-Disallow: /*?_r=
-Disallow: /*&*_r=
 
 Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml
 
