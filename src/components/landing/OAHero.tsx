@@ -34,17 +34,17 @@ const OAHero = memo(() => (
         <div className="min-w-0">
           <h1 id="oa-hero" className="text-balance break-words leading-[1.12]">
             <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">
-              Living With Arthritis - evidence-based health guides
+              Arthritis support from a UK charity (1218461)
             </span>
             <span className="mt-2 sm:mt-3 block text-[clamp(1.5rem,3.1vw,2.5rem)] font-bold">
-              Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.
+              Practical advice and support for people living with arthritis.
             </span>
           </h1>
 
           <p className="mt-4 text-base lg:text-lg max-w-xl leading-relaxed">
             Stiff mornings, cancelled plans, the feeling that nobody quite gets it. Find
             practical help with pain, exercise, benefits and everyday life — written for UK
-            readers.
+            readers, including guidance where arthritis overlaps with frailty.
           </p>
 
           <div className="mt-5 sm:mt-6 flex flex-col sm:flex-row gap-3 min-w-0">

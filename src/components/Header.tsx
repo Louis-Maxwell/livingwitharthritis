@@ -149,7 +149,7 @@ const HeaderContent = () => {
       subs: [
         { label: "Connect Groups", desc: "Free peer-support communities", icon: HandHeart, href: "/community/connect-groups", action: () => navigate("/community/connect-groups"), color: "text-primary bg-primary/10" },
         { label: "Helpline & Support", desc: "Talk to a real person", icon: MessageCircle, href: "/helpline", action: () => navigate("/helpline"), color: "text-primary bg-primary/10" },
-        { label: "Events & Webinars", desc: "Free monthly online events", icon: Globe, href: "/events", action: () => navigate("/events"), color: "text-primary bg-primary/10" },
+        { label: "Events", desc: "Current support and how to hear about events", icon: Globe, href: "/events", action: () => navigate("/events"), color: "text-primary bg-primary/10" },
         { label: "Patient Stories", desc: "Lived experience from real people", icon: Heart, href: "/stories", action: () => navigate("/stories"), color: "text-primary bg-primary/10" },
         { label: "Guides Hub", desc: "PIP, exercise, diet & pain relief", icon: BookOpen, href: "/guides", action: () => navigate("/guides"), color: "text-primary bg-primary/10" },
         { label: "All guides A–Z", desc: "Browse the full archive", icon: BookOpen, href: "/blog/archive", action: () => navigate("/blog/archive"), color: "text-primary bg-primary/10" },
@@ -174,7 +174,7 @@ const HeaderContent = () => {
       action: () => navigate("/ways-to-help"),
       subs: [
         { label: "Donate", desc: "Power free arthritis support", icon: Heart, href: GOFUNDME_URL, color: "text-primary bg-primary/10" },
-        { label: "Volunteer", desc: "Flexible UK roles around lived experience", icon: HandHeart, href: "/volunteer", action: () => navigate("/volunteer"), color: "text-primary bg-primary/10" },
+        { label: "Volunteer", desc: "Express interest in helping the charity", icon: HandHeart, href: "/volunteer", action: () => navigate("/volunteer"), color: "text-primary bg-primary/10" },
         { label: "Advocacy", desc: "Share your story, shape research", icon: ShieldCheck, href: "/advocacy", action: () => navigate("/advocacy"), color: "text-primary bg-primary/10" },
         { label: "Corporate Giving", desc: "Partner with us as an organisation", icon: Globe, href: "/corporate-giving", action: () => navigate("/corporate-giving"), color: "text-primary bg-primary/10" },
         { label: "Corporate Partnerships", desc: "Formal partnership programme", icon: Globe, href: "/corporate-partnerships", action: () => navigate("/corporate-partnerships"), color: "text-primary bg-primary/10" },

@@ -4,7 +4,7 @@
  * URL remains useful to visitors while editorial work is in progress.
  * StubPage enforces noindex by default; do not add a stub URL to any
  * sitemap unless it is promoted with the `indexable` prop (14 Dec 2026:
- * insurance-coverage, events, volunteer, advocacy, research).
+ * insurance-coverage, advocacy, research; events and volunteer are noindex until a real programme/roles exist).
  */
 import StubPage, { type StubPageFAQ } from "@/components/StubPage";
 import HubGuidePage from "@/components/HubGuidePage";
@@ -102,21 +102,17 @@ export const FindSpecialistStub = () => (
 // â”€â”€â”€â”€â”€ Community & Support â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 const EVENTS_FAQS: StubPageFAQ[] = [
-  { q: "What kinds of events do you run?", a: "Monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise demonstrations, family workshops, and occasional in-person community days across the UK." },
-  { q: "Are events free?", a: "Yes — all our educational events are free. Some specialist workshops invite a voluntary donation to cover speaker costs, but this is never a condition of attendance." },
-  { q: "Can I watch recordings?", a: "Yes. All webinars are recorded and added to our on-demand library within a week, so you can catch up at any time." },
-  { q: "How do I find an event near me?", a: "Use the filter at the top of the events page to see online-only, in-person, or both. In-person events list the city, accessibility details and travel notes." },
-  { q: "Will events be accessible?", a: "We provide live captions on all online events and select wheelchair-accessible venues for in-person events. Email us in advance if you need British Sign Language interpretation or other adjustments." },
-  { q: "Can my carer attend with me?", a: "Yes — carers, partners and family are welcome at all our community events at no extra cost." },
+  { q: "Are there any events I can book now?", a: "We do not currently publish a bookable events programme, so there are no event dates, venues or tickets to list here. This page will be updated if events are arranged." },
+  { q: "What support is available now?", a: "Online arthritis information and support, plus telephone advice and educational advice Monday to Friday, 9am to 4pm. We also provide Attendance Allowance advice and assistance online." },
+  { q: "How will I hear about future events?", a: "Contact us at info@livingwitharthritis.org.uk and tell us you are interested in events. We will only contact you about events if a programme is arranged." },
 ];
 
 export const EventsStub = () => (
   <StubPage
     slug="events"
-    indexable
-    title="Events & Webinars"
-    description="Monthly online webinars, condition Q&As, exercise demos and UK community days — all free, captioned, and led by clinicians and people living with arthritis."
-    answer="We run monthly online webinars with clinicians and researchers, condition-specific Q&As, exercise classes and UK community days. Events are free, recorded, captioned, and open to everyone — including carers and family."
+    title="Events"
+    description="Living With Arthritis does not currently publish a bookable events programme. See the online and telephone arthritis support available now."
+    answer="Living With Arthritis (UK registered charity 1218461) does not currently publish a bookable events programme, so no dates or venues are listed. Support available now is online information, telephone advice and educational advice Monday to Friday 9am to 4pm, and Attendance Allowance advice and assistance."
     breadcrumbs={[home, communityCrumb, { label: "Events", href: "/events" }]}
     faqs={EVENTS_FAQS}
     relatedLinks={[
@@ -130,21 +126,17 @@ export const EventsStub = () => (
 // â”€â”€â”€â”€â”€ Get Involved â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 const VOLUNTEER_FAQS: StubPageFAQ[] = [
-  { q: "What volunteer roles are available?", a: "Connect-group facilitators, helpline responders, content reviewers (lived-experience), event hosts, social media volunteers, and translation/accessibility reviewers. Most roles can be done remotely from anywhere in the UK." },
-  { q: "Do I need experience?", a: "No prior experience is needed — only lived experience of arthritis (your own or a loved one's) and a few hours a month. We provide training, supervision and a peer-volunteer community." },
-  { q: "How much time does it take?", a: "Most roles are 2–4 hours per month, with full flexibility around flares, treatment days and life events. We never expect a fixed schedule." },
-  { q: "Will I be reimbursed for expenses?", a: "Yes — reasonable out-of-pocket expenses (travel, equipment, accessibility costs) are reimbursed. Volunteering should never cost you money." },
-  { q: "Will it affect my benefits?", a: "Volunteering doesn't affect most UK disability or sickness benefits provided you continue to meet the eligibility criteria. If you're unsure, ask the DWP or your Job Centre before starting." },
-  { q: "How do I apply?", a: "Express interest through our contact form. We'll send an information pack and arrange an informal chat to find the role that fits you best." },
+  { q: "Are volunteer roles open now?", a: "We are not currently advertising specific volunteer roles, training, expenses or time commitments. This page will be updated if roles open." },
+  { q: "Can I express interest?", a: "Yes. Email info@livingwitharthritis.org.uk with your skills, availability and any lived experience of arthritis you wish to share. Expressing interest does not guarantee a role." },
+  { q: "What support does the charity provide now?", a: "Online arthritis information and support, telephone advice and educational advice Monday to Friday 9am to 4pm, and Attendance Allowance advice and assistance online." },
 ];
 
 export const VolunteerStub = () => (
   <StubPage
     slug="volunteer"
-    indexable
     title="Volunteer With Living With Arthritis"
-    description="Flexible UK volunteer roles for people living with arthritis — facilitate groups, support our helpline, review content. Training provided, expenses paid, no fixed hours."
-    answer="We offer flexible UK volunteer roles around lived experience: connect-group facilitators, helpline support, content reviewers, event hosts and social media volunteers. Most roles take 2–4 hours a month, can be done remotely, and don't affect most benefits."
+    description="Express interest in volunteering with Living With Arthritis, UK registered charity 1218461. No specific roles are currently advertised."
+    answer="Living With Arthritis (UK registered charity 1218461) is not currently advertising specific volunteer roles. You can express interest by emailing info@livingwitharthritis.org.uk with your skills and availability; this does not guarantee a role, training or expenses."
     breadcrumbs={[home, involvedCrumb, { label: "Volunteer", href: "/volunteer" }]}
     faqs={VOLUNTEER_FAQS}
     relatedLinks={[

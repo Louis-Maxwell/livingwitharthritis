@@ -16,7 +16,7 @@ const compact = (value: string) => value.replace(/\s+/g, " ");
 // If the visible sentence drifts, the boot shell and the real hero disagree
 // and the handoff shifts.
 const LCP_SENTENCE =
-  "Stiff mornings, cancelled plans, the feeling that nobody quite gets it. Find practical help with pain, exercise, benefits and everyday life — written for UK readers.";
+  "Stiff mornings, cancelled plans, the feeling that nobody quite gets it. Find practical help with pain, exercise, benefits and everyday life — written for UK readers, including guidance where arthritis overlaps with frailty.";
 
 describe("homepage boot hero", () => {
   it("keeps the LCP sentence in both the HTML shell and OAHero", () => {
@@ -26,7 +26,7 @@ describe("homepage boot hero", () => {
 
   it("keeps the current headline and accessible help actions in both shells", () => {
     for (const source of [compact(hero), compact(html)]) {
-      expect(source).toContain("Living With Arthritis — practical advice, support and evidence-based guidance for people living with arthritis and frailty.");
+      expect(source).toContain("Practical advice and support for people living with arthritis.");
       expect(source).toContain("home-practical-hero");
       expect(source).toContain("/guides/arthritis-pain-relief");
       expect(source).toContain("Find help for my situation");
