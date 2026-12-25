@@ -36,13 +36,18 @@ test.describe("Route smoke (must fail CI)", () => {
 test("recovers from a missing lazy route chunk after a deploy", async ({ page }) => {
   // Fail the first document's attempts (initial import + in-page retries) so
   // the one-time recovery reload is exercised, then serve normally.
+  // Recovery may reload the clean URL (chunkRecovery) or add a legacy ?_r=
+  // cache-buster (stale-deploy-guard). Count /faq navigations so either path
+  // is treated as a successful recovery reload.
   let failures = 0;
-  let reloaded = false;
+  let faqNavigations = 0;
   page.on("request", (request) => {
-    if (request.isNavigationRequest() && new URL(request.url()).searchParams.has("_r")) reloaded = true;
+    if (!request.isNavigationRequest()) return;
+    const path = new URL(request.url()).pathname.replace(/\/$/, "") || "/";
+    if (path === "/faq") faqNavigations += 1;
   });
   await page.route(/\/assets\/FAQ-[\w-]+\.js$/, async (route) => {
-    if (!reloaded) {
+    if (faqNavigations < 2) {
       failures += 1;
       await route.fulfill({ status: 404, contentType: "text/html", body: "<!doctype html><title>404</title>" });
       return;
@@ -51,10 +56,10 @@ test("recovers from a missing lazy route chunk after a deploy", async ({ page })
   });
 
   await page.goto("/faq", { waitUntil: "domcontentloaded" });
+  await expect.poll(() => faqNavigations, { timeout: 20000 }).toBeGreaterThanOrEqual(2);
   await expect(page.locator("h1").first()).toBeVisible({ timeout: 20000 });
   expect(failures).toBeGreaterThan(0);
-  expect(reloaded).toBe(true);
-  // Cache-busting param from the recovery reload is stripped again.
+  // Cache-busting param from a guard reload is stripped again.
   await expect.poll(() => new URL(page.url()).searchParams.has("_r")).toBe(false);
 });
 
