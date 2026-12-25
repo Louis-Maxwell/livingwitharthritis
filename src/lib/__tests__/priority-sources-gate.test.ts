@@ -5,15 +5,15 @@ import { PRIORITY_SOURCES, RED_FLAGS, VERIFIED_SOURCE_URLS } from "@/data/priori
 import { EXACT_SEO_REDIRECTS } from "@/lib/seoRedirects";
 
 const PRIORITY_BLOGS = [
-  "pip-for-arthritis-uk", "anti-inflammatory-diet-rheumatoid-arthritis", "best-supplement-for-knee-joint",
-  "anti-inflammatory-diet", "best-supplements-joint-pain", "knee-exercises-for-arthritis", "vitamin-d-arthritis-uk",
+  "anti-inflammatory-diet-rheumatoid-arthritis", "best-supplement-for-knee-joint",
+  "anti-inflammatory-diet", "best-supplements-joint-pain", "vitamin-d-arthritis-uk",
   "osteoarthritis-symptoms-uk", "building-strength-resilience-exercise-frailty-prevention",
 ];
 const HUBS = ["arthritis", "osteoarthritis", "rheumatoid-arthritis", "psoriatic-arthritis", "gout",
   "ankylosing-spondylitis", "knee-arthritis", "hip-arthritis", "hand-arthritis"];
 
 describe("priority pages: NHS + NICE sources and urgent-help red flags", () => {
-  const paths = [...PRIORITY_BLOGS.map((s) => `/blog/${s}`), ...HUBS.map((h) => `/conditions/${h}`)];
+  const paths = [...PRIORITY_BLOGS.map((s) => `/blog/${s}`), "/guides/benefits-pip", "/guides/knee-exercises-for-osteoarthritis", ...HUBS.map((h) => `/conditions/${h}`)];
 
   it.each(paths)("%s has a verified NHS and NICE source", (p) => {
     const e = PRIORITY_SOURCES[p];
@@ -23,7 +23,7 @@ describe("priority pages: NHS + NICE sources and urgent-help red flags", () => {
     for (const s of e.sources) expect(VERIFIED_SOURCE_URLS.has(s.url)).toBe(true);
   });
 
-  it.each(paths.filter((p) => p !== "/blog/pip-for-arthritis-uk"))("%s shows red flags", (p) => {
+  it.each(paths.filter((p) => p !== "/guides/benefits-pip"))("%s shows red flags", (p) => {
     expect(PRIORITY_SOURCES[p].redFlags?.length).toBeGreaterThan(0);
   });
 

@@ -485,7 +485,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/benefits-pip": withDefaults({
     question: "Can you claim PIP for arthritis?",
     answer:
-      "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
+      "Yes. You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around, not from the diagnosis alone. PIP is non-means-tested, and you can claim whether or not you work. 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",

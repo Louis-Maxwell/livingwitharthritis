@@ -16,7 +16,7 @@ describe('source-backed nutrition safety revision', () => {
   const html = rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>',`/blog/${slug}`);
   expectRecordedReviewFooter(html);
   expect(html).not.toMatch(/awaiting (?:a )?separate clinical review/i);
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
   expect((data.article as { content: string }).content).toBe(stripSupersededBodyReview(post.content));
  });
  it('keeps five recipe ingredient lists but drops unsupported treatment and authorship claims', () => {

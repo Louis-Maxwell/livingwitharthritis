@@ -39,7 +39,7 @@ const EXERCISE_LINKS = [
 
 const PIP_LINKS = [
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/access-to-work-scheme-arthritis-guide",
   "/blog/sick-pay-fit-notes-time-off-work-arthritis",
   "/blog/carers-allowance-help-if-you-care-for-someone",
@@ -121,7 +121,7 @@ describe("GSC Champions 47–48 (28 Sep): early M3 pillar deepen (pain / OA / ex
     expect(pipCluster.supportingPaths).toEqual(
       expect.arrayContaining([
         "/faq/arthritis-disability-benefits-uk",
-        "/blog/pip-for-arthritis-uk",
+        "/guides/benefits-pip",
         "/blog/sick-pay-fit-notes-time-off-work-arthritis",
         "/blog/carers-allowance-help-if-you-care-for-someone",
         "/blog/access-to-work-scheme-arthritis-guide",

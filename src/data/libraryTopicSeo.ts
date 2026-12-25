@@ -14,6 +14,7 @@ export interface ExtraSection {
   heading: string;
   body: string;
   bullets?: string[];
+  table?: { caption?: string; headers: string[]; rows: string[][] };
 }
 
 export interface LibraryTopicSeo {
@@ -325,6 +326,30 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       { label: "Understanding pain", href: "/guides/understanding-pain" },
       { label: "Osteoarthritis guide", href: "/conditions/osteoarthritis" },
       { label: "Diet pillar", href: "/guides/diet" },
+    ],
+  },
+  "hip-pain": {
+    title: "Hip Pain: Causes, Treatment and When to Get Help",
+    description:
+      "Hip pain can come from the joint, bursitis, tendons or the lower back. See common causes, treatments, and when hip pain needs urgent help.",
+    h1: "What causes hip pain, and how is it treated?",
+    related: [
+      { label: "Hip arthritis", href: "/conditions/hip-arthritis" },
+      { label: "Hip arthritis treatment", href: "/conditions/hip-arthritis/treatment" },
+      { label: "Hip exercises for osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis" },
+      { label: "Swimming for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },
+    ],
+  },
+  methotrexate: {
+    title: "Methotrexate for Arthritis: Blood Tests and Monitoring",
+    description:
+      "How methotrexate is monitored in the UK: blood tests for blood count, liver and kidneys, plus side effects and questions for your rheumatology team.",
+    h1: "Methotrexate for arthritis: blood tests and monitoring",
+    related: [
+      { label: "DMARDs and methotrexate", href: "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis" },
+      { label: "Turmeric and methotrexate", href: "/blog/turmeric-and-methotrexate-interaction" },
+      { label: "Arthritis blood tests UK", href: "/blog/arthritis-blood-tests-explained-uk" },
+      { label: "Managing methotrexate side effects", href: "/blog/managing-methotrexate-side-effects-practical-tips" },
     ],
   },
   ibuprofen: {

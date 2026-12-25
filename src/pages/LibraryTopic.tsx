@@ -157,6 +157,31 @@ const LibraryTopic = () => {
                       {para}
                     </p>
                   ))}
+                {section.table && (
+                  <div className="overflow-x-auto mb-4">
+                    <table className="w-full text-sm border border-border">
+                      {section.table.caption && <caption className="text-left font-semibold mb-2">{section.table.caption}</caption>}
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="text-left p-2 border-b border-border">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, ci) => (
+                              ci === 0
+                                ? <th key={ci} scope="row" className="text-left p-2 border-b border-border align-top">{cell}</th>
+                                : <td key={ci} className="p-2 border-b border-border align-top">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets && section.bullets.length > 0 && (
                   <TopicList heading={section.heading}>
                   <ul className="list-disc ps-6 space-y-2">
@@ -181,6 +206,31 @@ const LibraryTopic = () => {
                       {para}
                     </p>
                   ))}
+                {section.table && (
+                  <div className="overflow-x-auto mb-4">
+                    <table className="w-full text-sm border border-border">
+                      {section.table.caption && <caption className="text-left font-semibold mb-2">{section.table.caption}</caption>}
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="text-left p-2 border-b border-border">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, ci) => (
+                              ci === 0
+                                ? <th key={ci} scope="row" className="text-left p-2 border-b border-border align-top">{cell}</th>
+                                : <td key={ci} className="p-2 border-b border-border align-top">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets && section.bullets.length > 0 && (
                   <TopicList heading={section.heading}>
                   <ul className="list-disc ps-6 space-y-2">

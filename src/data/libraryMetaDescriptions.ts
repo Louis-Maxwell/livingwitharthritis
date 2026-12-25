@@ -11,7 +11,7 @@ export const LIBRARY_META_DESCRIPTIONS: Record<string, string> = {
   "bursitis":
     "Bursitis explained: why the fluid-filled sacs around your joints get inflamed, common signs in the hip, knee and shoulder, and how to ease the pain.",
   "methotrexate":
-    "Methotrexate for arthritis: how this disease-modifying drug works, how it is taken, common side effects, blood tests and questions to ask your team.",
+    "How methotrexate is monitored in the UK: blood tests for blood count, liver and kidneys, plus side effects and questions for your rheumatology team.",
   "acupuncture":
     "Acupuncture for arthritis pain: what a session involves, what the evidence says for knee and back pain, safety points and how to find a practitioner.",
   "allopurinol":
@@ -43,7 +43,7 @@ export const LIBRARY_META_DESCRIPTIONS: Record<string, string> = {
   "colchicine":
     "Colchicine for gout: how this fast-acting medicine eases an acute attack, when to take it, usual doses, side effects and medicines it can interact with.",
   "hip-pain":
-    "Hip pain explained: common causes including arthritis and bursitis, how it is assessed, and treatments, exercises and self-care that can ease it.",
+    "Hip pain can come from the joint, bursitis, tendons or the lower back. See common causes, treatments, and when hip pain needs urgent help.",
   "pins-needles":
     "Pins and needles in your hands: common causes such as carpal tunnel syndrome, when the tingling is linked to arthritis, and when to see a doctor.",
   "scleroderma":

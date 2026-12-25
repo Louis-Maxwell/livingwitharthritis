@@ -29,7 +29,6 @@ export const CANONICAL_CLUSTERS: CanonicalCluster[] = [
     id: "pip",
     primary: { href: "/guides/benefits-pip", label: "PIP and benefits for arthritis" },
     secondaries: [
-      { href: "/blog/pip-for-arthritis-uk", label: "Can you get PIP for arthritis?" },
       { href: "/blog/pip-for-arthritis-how-to-build-a-strong-application", label: "How to build a strong PIP application" },
       { href: "/guides/pip-assessment-arthritis", label: "How the PIP assessment works" },
       { href: "/blog/pip-osteoarthritis-both-knees", label: "PIP when osteoarthritis affects both knees" },

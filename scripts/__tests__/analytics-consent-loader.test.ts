@@ -152,7 +152,7 @@ describe("shipped consent loader", () => {
     ["/contact/test%40example.invalid", "/"],
     ["/contact/%E0%A4%A", "/"],
     ["/@LivingWithArthritis", "/@LivingWithArthritis"],
-    ["/blog/pip-for-arthritis-uk", "/blog/pip-for-arthritis-uk"],
+    ["/guides/benefits-pip", "/guides/benefits-pip"],
   ])("keeps bootstrap contact identifiers out of page_location: %s", (path, safePath) => {
     const app = boot({ lwa_cv3: JSON.stringify({ a: true }) }, false, `https://livingwitharthritis.org.uk${path}?q=private#private`);
     const config = commands(app).find((command) => command[0] === "config")!;

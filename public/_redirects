@@ -358,7 +358,7 @@
 /spinal-arthritis-back-pain-uk /blog/spinal-arthritis-back-pain-uk 301
 /staying-active-arthritis-winter-uk /blog/staying-active-arthritis-winter-uk 301
 /strength-training-arthritis-beginners /blog/strength-training-arthritis-beginners 301
-/pip-for-arthritis-uk /blog/pip-for-arthritis-uk 301
+/pip-for-arthritis-uk /guides/benefits-pip 301
 /tens-machines-arthritis-uk /blog/tens-machines-arthritis-uk 301
 /sleep-quality-arthritis-pain /blog/sleep-quality-arthritis-pain 301
 /gout-flare-up-diet-foods-avoid /blog/gout-flare-up-diet-foods-avoid 301
@@ -369,7 +369,7 @@
 /arthritis-and-pets-uk /blog/arthritis-and-pets-uk 301
 /pip-fibromyalgia-uk-apply /blog/pip-fibromyalgia-uk-apply 301
 /anti-inflammatory-diet-rheumatoid-arthritis /blog/anti-inflammatory-diet-rheumatoid-arthritis 301
-/best-exercises-osteoarthritis-knee-pain-home /blog/best-exercises-osteoarthritis-knee-pain-home 301
+/best-exercises-osteoarthritis-knee-pain-home /guides/knee-exercises-for-osteoarthritis 301
 /free-arthritis-exercise-classes-england /blog/free-arthritis-exercise-classes-england 301
 /talk-employer-rheumatoid-arthritis-work /blog/talk-employer-rheumatoid-arthritis-work 301
 /mediterranean-diet-shopping-list-arthritis /blog/mediterranean-diet-shopping-list-arthritis 301
@@ -412,7 +412,7 @@
 /jak-inhibitors-the-next-wave-of-ra-treatment /blog/jak-inhibitors-the-next-wave-of-ra-treatment 301
 /anti-inflammatory-herbs-spices-arthritis /blog/anti-inflammatory-herbs-spices-arthritis 301
 /arthritis-in-young-adults /blog/arthritis-in-young-adults 301
-/knee-exercises-for-arthritis /blog/knee-exercises-for-arthritis 301
+/knee-exercises-for-arthritis /guides/knee-exercises-for-osteoarthritis 301
 /berries-antioxidants-inflammation /blog/berries-antioxidants-inflammation 301
 /expert-brief-frozen-shoulder-vs-ra /blog/expert-brief-frozen-shoulder-vs-ra 301
 /longevity-habits-arthritis-patients /blog/longevity-habits-arthritis-patients 301
@@ -661,7 +661,7 @@
 /disabled-facilities-grant-arthritis-frailty-uk /blog/disabled-facilities-grant-arthritis-frailty-uk 301
 /care-home-life-arthritis-pain-frailty-uk /blog/care-home-life-arthritis-pain-frailty-uk 301
 /sheltered-housing-arthritis-frailty-uk /blog/sheltered-housing-arthritis-frailty-uk 301
-/pip-arthritis-frailty-honest-uk /blog/pip-for-arthritis-uk 301
+/pip-arthritis-frailty-honest-uk /guides/benefits-pip 301
 /attendance-allowance-arthritis-frailty-uk /blog/attendance-allowance-arthritis-frailty-uk 301
 /carers-assessment-arthritis-frailty-uk /blog/carers-assessment-arthritis-frailty-uk 301
 /blue-badge-frailty-arthritis-uk /blog/blue-badge-frailty-arthritis-uk 301
@@ -1039,7 +1039,7 @@
 /lwa-archive-neck-arthritis /blog/lwa-archive-neck-arthritis 301
 /lwa-archive-spinal-arthritis /blog/spinal-arthritis-back-pain-uk 301
 /lwa-archive-foot-osteoarthritis /blog/foot-and-ankle-arthritis-uk 301
-/lwa-archive-best-exercises-for-osteoarthritis /blog/best-exercises-osteoarthritis-knee-pain-home 301
+/lwa-archive-best-exercises-for-osteoarthritis /guides/knee-exercises-for-osteoarthritis 301
 /lwa-archive-when-is-surgery-needed-for-osteoarthritis /blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me 301
 /lwa-archive-joint-pain-and-arthritis /blog/lwa-archive-joint-pain-and-arthritis 301
 /lwa-archive-joint-swelling /blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help 301
@@ -1061,7 +1061,7 @@
 /lwa-archive-biologic-drugs-for-arthritis /blog/biologic-side-effects-infections-injections-and-monitoring 301
 /lwa-archive-new-treatments-for-arthritis /blog/lwa-archive-new-treatments-for-arthritis 301
 /lwa-archive-best-exercises-for-arthritis /blog/how-to-choose-the-right-exercise-for-arthritis 301
-/lwa-archive-knee-exercises-for-arthritis /blog/knee-exercises-for-arthritis 301
+/lwa-archive-knee-exercises-for-arthritis /guides/knee-exercises-for-osteoarthritis 301
 /lwa-archive-hip-exercises-for-arthritis /blog/exercise-for-hip-arthritis 301
 /lwa-archive-hand-exercises-for-arthritis /blog/hand-exercises-for-arthritis 301
 /lwa-archive-shoulder-exercises-for-arthritis /blog/shoulder-arthritis-exercises-uk 301
@@ -1090,8 +1090,8 @@
 /lwa-archive-weight-loss-and-arthritis /blog/arthritis-and-weight-loss-uk 301
 /lwa-archive-foods-to-avoid-with-arthritis /blog/foods-to-avoid-with-arthritis 301
 /lwa-archive-supplements-for-arthritis /blog/best-supplements-arthritis-uk 301
-/lwa-archive-pip-and-arthritis /blog/pip-for-arthritis-uk 301
-/lwa-archive-how-to-apply-for-pip-with-arthritis /blog/pip-for-arthritis-uk 301
+/lwa-archive-pip-and-arthritis /guides/benefits-pip 301
+/lwa-archive-how-to-apply-for-pip-with-arthritis /guides/benefits-pip 301
 /lwa-archive-disability-living-allowance-and-arthritis /blog/lwa-archive-disability-living-allowance-and-arthritis 301
 /lwa-archive-universal-credit-and-arthritis /blog/universal-credit-and-arthritis-limited-capability-for-work 301
 /lwa-archive-blue-badge-scheme-and-arthritis /blog/blue-badge-frailty-arthritis-uk 301
@@ -1147,7 +1147,7 @@
 /blog/category/frailty /blog/category/exercise 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
-/blog/lwa-archive-pip-and-arthritis /blog/pip-for-arthritis-uk 301
+/blog/lwa-archive-pip-and-arthritis /guides/benefits-pip 301
 /blog/lwa-archive-sleep-and-arthritis /blog/how-to-sleep-with-arthritis-uk 301
 /blog/lwa-archive-shoulder-exercises-for-arthritis /blog/shoulder-arthritis-exercises-uk 301
 /blog/lwa-archive-improving-sleep-with-arthritis /blog/how-to-sleep-with-arthritis-uk 301
@@ -1164,15 +1164,15 @@
 /blog/lwa-archive-hip-osteoarthritis /blog/hip-arthritis-symptoms-uk 301
 /blog/lwa-archive-fatigue-and-arthritis /blog/arthritis-fatigue-explained 301
 /blog/lwa-archive-access-to-work-and-arthritis /blog/access-to-work-scheme-arthritis-guide 301
-/blog/lwa-archive-how-to-apply-for-pip-with-arthritis /blog/pip-for-arthritis-uk 301
+/blog/lwa-archive-how-to-apply-for-pip-with-arthritis /guides/benefits-pip 301
 /blog/lwa-archive-hydrotherapy-for-arthritis /blog/hydrotherapy-arthritis-uk 301
 /blog/lwa-archive-diet-for-rheumatoid-arthritis /blog/rheumatoid-arthritis-diet-uk 301
 /blog/lwa-archive-supplements-for-arthritis /blog/best-supplements-arthritis-uk 301
 /blog/lwa-archive-travelling-with-arthritis /blog/travelling-with-arthritis-uk 301
 /blog/lwa-archive-what-is-osteoarthritis /blog/osteoarthritis-symptoms-uk 301
-/blog/lwa-archive-best-exercises-for-osteoarthritis /blog/best-exercises-osteoarthritis-knee-pain-home 301
+/blog/lwa-archive-best-exercises-for-osteoarthritis /guides/knee-exercises-for-osteoarthritis 301
 /blog/lwa-archive-physiotherapy-for-arthritis /blog/physiotherapy-arthritis 301
-/blog/lwa-archive-knee-exercises-for-arthritis /blog/knee-exercises-for-arthritis 301
+/blog/lwa-archive-knee-exercises-for-arthritis /guides/knee-exercises-for-osteoarthritis 301
 /blog/lwa-archive-vitamin-d-and-arthritis /blog/vitamin-d-arthritis-uk 301
 /blog/lwa-archive-tens-machines-for-arthritis /blog/tens-machines-arthritis-uk 301
 /blog/lwa-archive-strength-training-for-arthritis /blog/strength-training-arthritis-beginners 301
@@ -1288,7 +1288,7 @@
 /articles/042-gadgets-aids-arthritis-uk.pdf /blog/gadgets-aids-arthritis-uk 301
 /articles/043-glucosamine-vs-collagen.pdf /blog/glucosamine-vs-collagen 301
 /articles/044-hand-exercises-for-arthritis.pdf /blog/hand-exercises-for-arthritis 301
-/articles/045-knee-exercises-for-arthritis.pdf /blog/knee-exercises-for-arthritis 301
+/articles/045-knee-exercises-for-arthritis.pdf /guides/knee-exercises-for-osteoarthritis 301
 /articles/046-managing-arthritis-at-work.pdf /blog/managing-arthritis-at-work 301
 /articles/048-omega-3-foods-for-joints.pdf /blog/omega-3-foods-for-joints 301
 /articles/049-seasonal-arthritis-guide-uk.pdf /blog/seasonal-arthritis-guide-uk 301
@@ -1299,7 +1299,7 @@
 /articles/054-yoga-for-arthritis.pdf /blog/yoga-for-arthritis 301
 /articles/056-arthritis-relationships-honest-conversations.pdf /blog/arthritis-relationships-honest-conversations 301
 /articles/057-best-walking-shoes-arthritis-uk.pdf /blog/best-walking-shoes-arthritis-uk 301
-/articles/058-pip-for-arthritis-uk.pdf /blog/pip-for-arthritis-uk 301
+/articles/058-pip-for-arthritis-uk.pdf /guides/benefits-pip 301
 /articles/059-arthritis-and-diet-myths-uk.pdf /blog/arthritis-and-diet-myths-uk 301
 /articles/060-hydrotherapy-pools-uk.pdf /blog/hydrotherapy-pools-uk 301
 /articles/062-arthritis-and-alcohol-uk.pdf /blog/arthritis-and-alcohol-uk 301
@@ -1537,7 +1537,7 @@
 /blog/weekend-plan-arthritis-frailty-uk /blog/pacing-housework-arthritis-frailty-uk 301
 /blog/dnacpr-conversations-arthritis-frailty-uk /blog/advance-care-planning-arthritis-frailty-uk 301
 /blog/family-meetings-arthritis-frailty-uk /blog/advance-care-planning-arthritis-frailty-uk 301
-/blog/pip-arthritis-frailty-honest-uk /blog/pip-for-arthritis-uk 301
+/blog/pip-arthritis-frailty-honest-uk /guides/benefits-pip 301
 /blog/geriatric-clinic-plus-arthritis-uk /blog/comprehensive-geriatric-assessment-arthritis-uk 301
 /blog/prefrailty-osteoarthritis-early-action-uk /blog/fried-frailty-phenotype-painful-joints-uk 301
 /blog/rockwood-clinical-frailty-scale-arthritis-uk /blog/fried-frailty-phenotype-painful-joints-uk 301
@@ -1592,7 +1592,7 @@
 /blog/enthesitis-and-arthritis-why-tendon-attachments-hurt /blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment 301
 /blog/fibro-fog-what-helps-concentration-problems /blog/arthritis-fatigue-explained 301
 /blog/ginger-root-for-arthritis-pain-evidence-and-precautions /blog/ginger-root-natural-anti-inflammatory 301
-/blog/good-exercises-for-knee-arthritis /blog/knee-exercises-for-arthritis 301
+/blog/good-exercises-for-knee-arthritis /guides/knee-exercises-for-osteoarthritis 301
 /blog/hand-exercises-for-arthritis-imported-batch8 /blog/hand-exercises-for-arthritis 301
 /blog/how-is-fibromyalgia-diagnosed /blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment 301
 /blog/how-to-claim-pip-for-arthritis /blog/pip-for-arthritis-how-to-build-a-strong-application 301
@@ -1601,7 +1601,7 @@
 /blog/living-with-gout /blog/gout-symptoms-treatment-self-management 301
 /blog/living-with-osteoarthritis-everyday-ways-to-stay-active /blog/walking-with-arthritis-start-build-up-keep-going 301
 /blog/medical-management-of-arthritis /blog/arthritis-medication-guide 301
-/blog/pip-for-arthritis-eligibility /blog/pip-for-arthritis-uk 301
+/blog/pip-for-arthritis-eligibility /guides/benefits-pip 301
 /blog/polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment 301
 /blog/pregnancy-and-arthritis /blog/pregnancy-and-arthritis-what-uk-guidelines-recommend 301
 /blog/protein-and-joint-pain-what-you-need-to-know /blog/protein-requirements-arthritis-uk 301
@@ -1949,7 +1949,7 @@
 /library/arthritis /conditions/arthritis 301
 /blog/what-is-arthritis /conditions/arthritis 301
 /blog/lwa-archive-what-is-arthritis /conditions/arthritis 301
-/can-you-claim-pip-for-osteoarthritis /blog/can-you-claim-pip-for-osteoarthritis 301
+/can-you-claim-pip-for-osteoarthritis /guides/benefits-pip 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/arthritis-treatment-hub /conditions/arthritis-treatment 301
@@ -1977,7 +1977,7 @@
 /best-anti-inflammatory-foods-for-arthritis /blog/best-anti-inflammatory-foods-for-arthritis 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
-/knee-arthritis-exercises-what-to-do-and-avoid /blog/knee-arthritis-exercises-what-to-do-and-avoid 301
+/knee-arthritis-exercises-what-to-do-and-avoid /guides/knee-exercises-for-osteoarthritis 301
 /foods-to-avoid-with-arthritis-practical-guide /blog/foods-to-avoid-with-arthritis-practical-guide 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
@@ -2041,7 +2041,7 @@
 /enthesitis-and-arthritis-why-tendon-attachments-hurt /blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment 301
 /fibro-fog-what-helps-concentration-problems /blog/arthritis-fatigue-explained 301
 /ginger-root-for-arthritis-pain-evidence-and-precautions /blog/ginger-root-natural-anti-inflammatory 301
-/good-exercises-for-knee-arthritis /blog/knee-exercises-for-arthritis 301
+/good-exercises-for-knee-arthritis /guides/knee-exercises-for-osteoarthritis 301
 /hand-exercises-for-arthritis-imported-batch8 /blog/hand-exercises-for-arthritis 301
 /how-is-fibromyalgia-diagnosed /blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment 301
 /how-to-claim-pip-for-arthritis /blog/pip-for-arthritis-how-to-build-a-strong-application 301
@@ -2050,7 +2050,7 @@
 /living-with-gout /blog/gout-symptoms-treatment-self-management 301
 /living-with-osteoarthritis-everyday-ways-to-stay-active /blog/walking-with-arthritis-start-build-up-keep-going 301
 /medical-management-of-arthritis /blog/arthritis-medication-guide 301
-/pip-for-arthritis-eligibility /blog/pip-for-arthritis-uk 301
+/pip-for-arthritis-eligibility /guides/benefits-pip 301
 /polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment 301
 /pregnancy-and-arthritis /blog/pregnancy-and-arthritis-what-uk-guidelines-recommend 301
 /protein-and-joint-pain-what-you-need-to-know /blog/protein-requirements-arthritis-uk 301
@@ -2112,3 +2112,11 @@
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /fatigue-and-sjogrens-disease /blog/fatigue-and-sjogrens-disease 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/pip-for-arthritis-uk /guides/benefits-pip 301
+/blog/can-you-claim-pip-for-osteoarthritis /guides/benefits-pip 301
+/blog/best-exercises-osteoarthritis-knee-pain-home /guides/knee-exercises-for-osteoarthritis 301
+/blog/knee-exercises-for-arthritis /guides/knee-exercises-for-osteoarthritis 301
+/blog/knee-arthritis-exercises-what-to-do-and-avoid /guides/knee-exercises-for-osteoarthritis 301
+/conditions/knee-arthritis/exercises /guides/knee-exercises-for-osteoarthritis 301

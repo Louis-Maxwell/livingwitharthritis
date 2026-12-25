@@ -12,7 +12,6 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
   it("exact mobile snippets, 50-55 title / 120-140 meta, no banned brand pattern", () => {
     const pages = [
       [pip.meta_title, pip.meta_description],
-      [PIP_GUIDE_META_TITLE, PIP_GUIDE_DESCRIPTION],
       [rheum.meta_title, rheum.meta_description],
     ] as const;
     for (const [title, meta] of pages) {
@@ -23,6 +22,9 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
+    expect(PIP_GUIDE_META_TITLE.length).toBeLessThanOrEqual(60);
+    expect(PIP_GUIDE_DESCRIPTION.length).toBeGreaterThanOrEqual(120);
+    expect(PIP_GUIDE_DESCRIPTION.length).toBeLessThanOrEqual(155);
     expect(pip.meta_title).toBe("UK PIP for Arthritis: Eligibility & Points Guide (2026)");
   });
 

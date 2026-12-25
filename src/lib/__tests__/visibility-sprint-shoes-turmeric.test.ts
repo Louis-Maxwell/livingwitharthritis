@@ -129,7 +129,7 @@ describe("visibility sprint: customer-job hub polish", () => {
     expect(pip).not.toContain('"lastReviewed":');
     expect(pip).toContain("/guides/benefits-pip");
     // /benefits-pip merged into the pillar guide (2026-10-31); canonical comes from PageSchema.
-    expect(pip).toContain("How to claim PIP for arthritis: complete UK guide");
+    expect(pip).toContain("Can you claim PIP for arthritis?");
     expect(pip).toContain("PageSchema");
   });
 });

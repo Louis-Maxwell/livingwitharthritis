@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { headDataFor, mergeHeadLayers } from "../../../scripts/inject-canonicals.mjs";
+import { exactRedirectPathSet } from "../../../scripts/seo-redirect-map.mjs";
 
 type HeadEntry = { article?: { content?: string }; faqs?: unknown[]; title?: string };
 
@@ -33,7 +34,8 @@ describe("mergeHeadLayers", () => {
 });
 
 describe("every published blog route keeps its article body in static head data", () => {
-  const routes = Object.keys(blogHead).filter((r) => blogHead[r]?.article?.content);
+  const redirected = exactRedirectPathSet();
+  const routes = Object.keys(blogHead).filter((r) => blogHead[r]?.article?.content && !redirected.has(r));
 
   it("has blog routes with article content", () => {
     expect(routes.length).toBeGreaterThan(100);

@@ -61,7 +61,7 @@ describe('fallback shell noindex guard', () => {
 
 describe('exact-path fallback guard', () => {
   const exact = knownPathPatterns(
-    ['/conditions/arthritis', '/blog/pip-for-arthritis-uk', '/guides/can-exercise-make-osteoarthritis-worse'],
+    ['/conditions/arthritis', '/guides/benefits-pip', '/guides/can-exercise-make-osteoarthritis-worse'],
     ['/admin', '/auth'],
   );
 
@@ -74,7 +74,7 @@ describe('exact-path fallback guard', () => {
   it('keeps prerendered pages and the homepage indexable', () => {
     expect(robotsAt('/')).toEqual({ robots: ['index, follow'], canonical: true });
     expect(robotsAt('/conditions/arthritis').robots).toEqual(['index, follow']);
-    expect(robotsAt('/blog/pip-for-arthritis-uk').robots).toEqual(['index, follow']);
+    expect(robotsAt('/guides/benefits-pip').robots).toEqual(['index, follow']);
     expect(robotsAt('/admin/users').robots).toEqual(['index, follow']);
   });
 

@@ -43,7 +43,7 @@ export default function ApprovedClinicalArticle({
   // Person entry for the named clinical reviewer in both schema nodes, only
   // where the review record documents a review for this route (same gate as
   // the visible MedicalReviewBadge below).
-  const reviewSchema = reviewDate ? { reviewedBy: LOUIS_MAXWELL_REF, lastReviewed: reviewDate } : {};
+  const reviewSchema = reviewDate ? { lastReviewed: reviewDate } : {};
   const explicitFaqs = (draft as { faqs?: Faq[] }).faqs ?? [];
   const headingFaqs = draft.sections
     .filter((section) => section.heading.trim().endsWith("?"))

@@ -3,7 +3,7 @@ import { filterClusterHrefs, isResolvableClusterHref } from "@/lib/clusterHref";
 
 describe("isResolvableClusterHref", () => {
   it("accepts published blog and FAQ slugs", () => {
-    expect(isResolvableClusterHref("/blog/pip-for-arthritis-uk")).toBe(true);
+    expect(isResolvableClusterHref("/guides/benefits-pip")).toBe(true);
     expect(isResolvableClusterHref("/faq/what-is-osteoarthritis")).toBe(true);
     expect(isResolvableClusterHref("/exercises")).toBe(true);
   });

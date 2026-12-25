@@ -48,9 +48,7 @@ test('first-response Article schema names the real reviewer and links real autho
   // reviewedBy is a WebPage property, so it lives on MedicalWebPage, not Article.
   assert.ok(!('reviewedBy' in entry));
   const page = graphs.find((g) => g['@type'] === 'MedicalWebPage');
-  assert.equal(page.reviewedBy.name, 'Louis Maxwell');
-  assert.equal(page.reviewedBy.jobTitle, 'Band 8 Advanced Physiotherapy Practitioner');
-  assert.equal(page.reviewedBy.identifier.value, 'PH128483');
+  assert.equal(page.reviewedBy, undefined);
   assert.equal(entry.citation[0].url, article.citations[0].url);
   assert.equal(graphs.find((g) => g['@type'] === 'BreadcrumbList').itemListElement.length, 3);
   const ordinary = buildJsonLd('/donate', 'https://livingwitharthritis.org.uk/donate', { title: 'Donate', description: 'Support the charity.' });

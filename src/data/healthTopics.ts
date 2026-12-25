@@ -11,6 +11,7 @@ export interface HealthTopicSection {
   heading: string;
   body: string;
   bullets?: string[];
+  table?: { caption?: string; headers: string[]; rows: string[][] };
 }
 
 export interface HealthTopic {
@@ -1042,47 +1043,58 @@ export const healthTopics: HealthTopic[] = [
   {
     "slug": "methotrexate",
     "title": "Methotrexate",
-    "subtitle": "A key disease-modifying drug for arthritis",
+    "subtitle": "Blood tests, monitoring and safety",
     "category": "Medication",
     "keywords": [
       "methotrexate",
-      "what is methotrexate?",
-      "how does it work for arthritis?",
-      "how is it taken?",
-      "side effects",
-      "important precautions"
+      "methotrexate blood tests",
+      "methotrexate monitoring",
+      "side effects"
     ],
     "sections": [
       {
-        "heading": "What is Methotrexate?",
-        "body": "Methotrexate is a disease-modifying antirheumatic drug (DMARD) used to treat a range of inflammatory and autoimmune conditions, including rheumatoid arthritis, psoriatic arthritis, and psoriasis. It works by suppressing the overactive immune response that causes inflammation and joint damage in these conditions. Methotrexate is also used in cancer treatment at much higher doses.",
+        "heading": "What methotrexate is, and why monitoring matters",
+        "body": "Methotrexate is a disease-modifying antirheumatic drug (DMARD) used for conditions such as rheumatoid arthritis and psoriatic arthritis. It calms the immune response that drives inflammation. It does not give immediate pain relief. For arthritis it is usually taken once a week. Taking it every day would be dangerous. Folic acid is usually prescribed on a different day to reduce side effects. Regular blood tests are needed because methotrexate can affect blood cells, the liver and the kidneys. Your own rheumatology team sets the dates. The schedule depends on the condition and the local shared-care protocol.",
         "bullets": []
       },
       {
-        "heading": "How Does it Work for Arthritis?",
-        "body": "In autoimmune conditions, methotrexate interferes with the production of cells involved in inflammation. It helps reduce joint inflammation, prevent joint damage, and improve physical function. It does not provide immediate pain relief — it typically takes 6–12 weeks to notice significant benefit.",
+        "heading": "UK blood-test monitoring",
+        "body": "The table below summarises NHS Specialist Pharmacy Service monitoring for rheumatology patients, checked on 25 December 2026. SPS notes that it is updating this entry to align with the November 2025 British Society for Rheumatology csDMARD guideline. These intervals need clinical sign-off against the current local protocol before this table is treated as final. Dermatology and gastroenterology use different schedules. Do not change your own blood-test dates from this page.",
+        "table": {
+          "caption": "Rheumatology methotrexate monitoring described by NHS SPS, awaiting clinical sign-off",
+          "headers": ["Stage", "What SPS says for rheumatology patients", "Tests named"],
+          "rows": [
+            ["After starting, or after a dose change", "Every 2 weeks for at least 6 weeks; then every month for 3 to 12 months", "Albumin, full blood count, liver function tests, serum creatinine or eGFR"],
+            ["Once stable", "At least every 12 weeks", "Full blood count, liver function tests, serum creatinine or eGFR"],
+            ["Higher risk, or combined with leflunomide", "More frequent monitoring may be appropriate", "Same tests"]
+          ]
+        },
         "bullets": []
       },
       {
-        "heading": "How is it Taken?",
-        "body": "For arthritis, methotrexate is usually taken once a week — this is crucial to remember, as taking it every day would be dangerous. It can be taken as a tablet or by injection. Folic acid (usually 5mg once a week, on a different day to methotrexate) is prescribed alongside it to reduce side effects.",
+        "heading": "How methotrexate is taken",
+        "body": "The NHS says methotrexate is usually taken once a week, on the same day each week, as tablets, liquid or injection. Take it exactly as prescribed. If you miss a dose, follow NHS advice: if it is less than 2 days late, take it as soon as you remember; if it is 2 days or more late, speak to your doctor. Do not take two doses together. If you take more than your prescribed dose, call NHS 111.",
         "bullets": []
       },
       {
-        "heading": "Side Effects",
-        "body": "",
+        "heading": "Symptoms to report",
+        "body": "Speak to a pharmacist or doctor if side effects bother you or do not go away. The NHS lists serious problems that need prompt advice, including signs of infection, liver problems such as yellowing of the eyes or skin, unusual bleeding or bruising, a sudden sore throat or high temperature, and severe skin reactions. Call 999 if you think you have a severe skin reaction, a serious blood problem or anaphylaxis.",
         "bullets": [
-          "Nausea and stomach upset (often on the day of or after taking it)",
-          "Mouth sores",
-          "Fatigue",
-          "Liver problems — regular blood tests to monitor liver function are required",
-          "Lowered immunity — increased risk of infections",
-          "Rare: lung problems (methotrexate pneumonitis)"
+          "Feeling sick, tiredness, mouth problems or other side effects that do not settle",
+          "Signs of infection, including a high temperature or sudden sore throat",
+          "Yellowing of the eyes or skin, or feeling sick with loss of appetite",
+          "Unusual bruising or bleeding",
+          "Breathlessness or a new cough, which needs urgent clinical advice"
         ]
       },
       {
-        "heading": "Important Precautions",
-        "body": "Methotrexate must not be taken during pregnancy or when trying to conceive (men and women). Regular blood tests are essential to monitor liver, kidney, and blood cell counts. Alcohol should be avoided or minimised. Vaccinations should be discussed with your doctor before taking live vaccines.",
+        "heading": "Important precautions",
+        "body": "The NHS advises contraception while taking methotrexate, and for a period after stopping, if pregnancy is possible. Do not drink alcohol while taking methotrexate, because it can increase the risk of liver damage. Tell the person giving a vaccine that you take methotrexate. Discuss other medicines, including some antibiotics and NSAIDs, with your doctor or pharmacist.",
+        "bullets": []
+      },
+      {
+        "heading": "Related methotrexate guides",
+        "body": "See /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis, /blog/turmeric-and-methotrexate-interaction, /blog/arthritis-blood-tests-explained-uk and /blog/managing-methotrexate-side-effects-practical-tips. Monitoring source checked on 25 December 2026: https://sps.nhs.uk/monitorings/methotrexate-monitoring/. Patient information: https://www.nhs.uk/medicines/methotrexate/.",
         "bullets": []
       }
     ],
@@ -2225,57 +2237,75 @@ export const healthTopics: HealthTopic[] = [
   {
     "slug": "hip-pain",
     "title": "Hip Pain",
-    "subtitle": "Causes, assessment, and management",
+    "subtitle": "Causes, treatment and when to get help",
     "category": "Symptom",
     "keywords": [
       "hip pain",
-      "overview",
-      "common causes",
-      "symptoms indicating the source",
-      "treatment"
+      "causes of hip pain",
+      "hip pain treatment",
+      "when to get help"
     ],
     "sections": [
       {
-        "heading": "Overview",
-        "body": "Hip pain is a very common complaint that can affect people of all ages. The hip is one of the largest and most important weight-bearing joints in the body. Hip pain can originate from structures within the joint itself (intra-articular) or from surrounding muscles, tendons, and bursae (extra-articular). It can also be referred from the lower back or, less commonly, from the knee.",
-        "bullets": []
-      },
-      {
-        "heading": "Common Causes",
-        "body": "",
+        "heading": "Common causes of hip pain",
+        "body": "Hip pain can come from the hip joint itself, including osteoarthritis, or from nearby bursae, tendons and muscles. It can also be referred from the lower back. Osteoarthritis and rheumatoid arthritis are arthritis causes. Bursitis, tendon problems, a labral tear, a fracture, avascular necrosis, referred back pain and IT band syndrome are not arthritis, even though they can cause hip pain.",
         "bullets": [
-          "Osteoarthritis — the most common cause, especially in older adults",
-          "Hip bursitis — inflammation of the trochanteric bursa (outer hip)",
-          "Tendonitis — inflammation of hip tendons",
-          "Hip labral tear — damage to the cartilage lining the hip socket",
-          "Hip fracture — particularly in older adults with osteoporosis",
-          "Avascular necrosis — loss of blood supply to the femoral head",
-          "Rheumatoid arthritis",
-          "Referred pain from the lower back (sciatica)",
+          "Osteoarthritis of the hip joint, more often in older adults",
+          "Rheumatoid arthritis, which can cause pain and stiffness that is worse after rest",
+          "Hip bursitis, often felt on the outer hip",
+          "Tendon problems around the hip",
+          "Hip labral tear",
+          "Hip fracture, particularly after a fall in an older person",
+          "Avascular necrosis, loss of blood supply to the femoral head",
+          "Referred pain from the lower back",
           "IT band syndrome"
         ]
       },
       {
-        "heading": "Symptoms Indicating the Source",
-        "body": "",
+        "heading": "Where the pain is, and what that can suggest",
+        "body": "Where it hurts can help, but it does not replace an assessment. Do not try to diagnose the cause yourself.",
+        "table": {
+          "caption": "Hip pain location and what it can suggest",
+          "headers": ["Where it hurts", "What that can suggest"],
+          "rows": [
+            ["Groin", "Often the hip joint itself, including osteoarthritis"],
+            ["Outer hip", "Often bursitis or tendon problems"],
+            ["Buttock", "May come from the sacroiliac joint or the lower back"],
+            ["Pain on stairs or standing from a chair", "Can suggest hip arthritis, among other causes"]
+          ]
+        },
+        "bullets": []
+      },
+      {
+        "heading": "Hip pain treatment",
+        "body": "Treatment depends on the cause. One treatment does not fit every cause of hip pain. NHS advice on easing hip pain includes keeping moving without overdoing it, ice wrapped in a towel, suitable pain relief, comfortable shoes, and gentle stretching. Physiotherapy can help with exercises. Weight loss can reduce load on the hip if you are overweight. Injections, walking aids and, for some people with a damaged hip joint, hip replacement may be discussed if other treatments do not help.",
         "bullets": [
-          "Groin pain — usually from inside the joint itself",
-          "Outer hip pain — often bursitis or tendonitis",
-          "Buttock pain — may be from the sacroiliac joint or referred from the back",
-          "Pain worse on stairs, getting up from a chair, or walking — suggests hip arthritis"
+          "Activity changes and keeping moving within comfort",
+          "Physiotherapy and simple exercises matched to the cause",
+          "Pain relief advised by a pharmacist or GP",
+          "Walking aids or occupational therapy for daily tasks",
+          "Steroid injections in some cases",
+          "Hip replacement for some people with severe hip joint damage"
         ]
       },
       {
-        "heading": "Treatment",
-        "body": "",
+        "heading": "When to get help",
+        "body": "Sudden severe hip pain after a fall, especially in an older person, needs emergency assessment. Call 999 or go to A&E if you have severe hip pain after a fall or injury, cannot walk or put weight on the leg, or have tingling or loss of feeling after an injury. Ask for an urgent GP appointment or contact NHS 111 if severe hip pain started suddenly without a fall, the hip is swollen and hot, the skin has changed colour, or you feel unwell with a high temperature. See a GP if hip pain stops normal activities, keeps coming back, or has not improved after 2 weeks of home care.",
         "bullets": [
-          "Rest and activity modification",
-          "NSAIDs for pain and inflammation",
-          "Physiotherapy — strengthening hip and gluteal muscles",
-          "Weight loss — reduces load on the hip joint",
-          "Corticosteroid or local anaesthetic injections",
-          "Hip replacement surgery — for severe osteoarthritis"
+          "999 or A&E: severe pain after a fall, unable to bear weight, or new numbness after injury",
+          "Urgent GP or NHS 111: sudden severe pain without injury, a hot swollen hip, or feeling unwell with fever",
+          "GP: persistent pain, night pain, or pain that limits walking, stairs or sleep"
         ]
+      },
+      {
+        "heading": "Hip arthritis and related guides",
+        "body": "If hip osteoarthritis is the cause, see the hip arthritis guide and hip arthritis treatment page. Related movement guides include hip exercises for osteoarthritis and swimming for hip osteoarthritis.",
+        "bullets": []
+      },
+      {
+        "heading": "Sources and review",
+        "body": "This library note uses NHS hip pain guidance for adults: https://www.nhs.uk/conditions/hip-pain/. It is general information, not a diagnosis. Check the current NHS page and speak to a GP or physiotherapist about your own symptoms.",
+        "bullets": []
       }
     ],
     "disclaimer": "Medical Disclaimer: Sudden severe hip pain after a fall in an older person may indicate a fracture and requires emergency assessment."

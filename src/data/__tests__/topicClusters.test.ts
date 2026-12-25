@@ -61,7 +61,7 @@ describe("topicClusters", () => {
     );
     expect(getClusterForPath("/blog/best-supplement-for-knee-joint")?.id).toBe("diet");
     expect(getClusterForPath("/faq/arthritis-disability-benefits-uk")?.id).toBe("pip");
-    expect(getClusterForPath("/blog/pip-for-arthritis-uk")?.id).toBe("pip");
+    expect(getClusterForPath("/guides/benefits-pip")?.id).toBe("pip");
     expect(getClusterForPath("/guides/benefits-pip")?.id).toBe("pip");
     expect(getClusterForPath("/supplements")?.id).toBe("diet");
     expect(getClusterForPath("/supplements/glucosamine")?.id).toBe("diet");
@@ -86,7 +86,7 @@ describe("topicClusters", () => {
     const pip = TOPIC_CLUSTERS.find((c) => c.id === "pip");
     expect(pip?.supportingPaths.slice(0, 6)).toEqual(
       expect.arrayContaining([
-        "/blog/pip-for-arthritis-uk",
+        "/guides/benefits-pip",
         "/resources/pip-evidence-diary",
         "/blog/appeal-rejected-pip-arthritis",
         "/faq/arthritis-disability-benefits-uk",

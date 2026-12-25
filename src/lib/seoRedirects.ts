@@ -233,6 +233,23 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/blog/knee-osteoarthritis-exercises": "/guides/knee-exercises-for-osteoarthritis",
   "/blog/knee-exercises-arthritis": "/guides/knee-exercises-for-osteoarthritis",
   "/knee-arthritis-exercises-uk": "/guides/knee-exercises-for-osteoarthritis",
+  // PIP and benefits cluster consolidation (25 Dec 2026): eligibility
+  // articles fold into the canonical hub. Both-knees and strong-application
+  // supporting pages stay live.
+  "/blog/pip-for-arthritis-uk": "/guides/benefits-pip",
+  "/pip-for-arthritis-uk": "/guides/benefits-pip",
+  "/blog/can-you-claim-pip-for-osteoarthritis": "/guides/benefits-pip",
+  "/can-you-claim-pip-for-osteoarthritis": "/guides/benefits-pip",
+  // Knee osteoarthritis exercise consolidation (25 Dec 2026).
+  "/blog/best-exercises-osteoarthritis-knee-pain-home": "/guides/knee-exercises-for-osteoarthritis",
+  "/best-exercises-osteoarthritis-knee-pain-home": "/guides/knee-exercises-for-osteoarthritis",
+  "/blog/knee-exercises-for-arthritis": "/guides/knee-exercises-for-osteoarthritis",
+  "/knee-exercises-for-arthritis": "/guides/knee-exercises-for-osteoarthritis",
+  "/blog/knee-arthritis-exercises-what-to-do-and-avoid": "/guides/knee-exercises-for-osteoarthritis",
+  "/knee-arthritis-exercises-what-to-do-and-avoid": "/guides/knee-exercises-for-osteoarthritis",
+  "/conditions/knee-arthritis/exercises": "/guides/knee-exercises-for-osteoarthritis",
+  "/articles/045-knee-exercises-for-arthritis.pdf": "/guides/knee-exercises-for-osteoarthritis",
+  "/articles/058-pip-for-arthritis-uk.pdf": "/guides/benefits-pip",
   // Flare-up consolidation (31 Oct 2026): duplicate flare guides 301 to the pillar.
   "/blog/arthritis-flare-management": "/arthritis-flare-ups",
   "/faq/arthritis-flare-management": "/arthritis-flare-ups",
@@ -304,7 +321,9 @@ function resolveOnce(path: string): string | null {
   const legacyPdf = path.match(/^\/articles\/(?:\d{3}-)?([a-z0-9-]+)\.pdf$/);
   if (legacyPdf) {
     const slug = BLOG_SLUG_REDIRECTS[legacyPdf[1]] ?? legacyPdf[1];
-    return PUBLISHED_BLOG_SLUGS.has(slug) ? `/blog/${slug}` : "/blog";
+    const blogPath = `/blog/${slug}`;
+    if (EXACT_SEO_REDIRECTS[blogPath]) return EXACT_SEO_REDIRECTS[blogPath];
+    return PUBLISHED_BLOG_SLUGS.has(slug) ? blogPath : "/blog";
   }
   if (path === "/articles" || path === "/downloads/arthritis-starter-guide-preview.pdf") {
     return path === "/articles" ? "/blog" : "/arthritis-starter-guide";

@@ -57,18 +57,7 @@ export const GEO_TOP_PAGES: Record<string, GeoTopPage> = {
   },
   "/guides/benefits-pip": {
     share:
-      "Step-by-step help to claim PIP with arthritis: the phone line, the form, the evidence that helps and how to challenge a decision.",
-    resource: {
-      title: "Free printable PIP evidence diary",
-      description:
-        "Record a typical week of daily living and mobility before you fill in the form. Print it from your browser, and get our free PIP and benefits tips by email.",
-      sequence: "pip-diary",
-      link: { href: "/resources/pip-evidence-diary", label: "Open the PIP evidence diary" },
-    },
-  },
-  "/blog/pip-for-arthritis-uk": {
-    share:
-      "Can you get PIP for arthritis? It depends on how it affects daily living and mobility, not the diagnosis. Points, rates and evidence explained.",
+      "Can you claim PIP for arthritis? Eligibility depends on daily living and mobility, not the diagnosis alone. Points, rates, evidence and how to claim.",
     resource: {
       title: "Free printable PIP evidence diary",
       description:

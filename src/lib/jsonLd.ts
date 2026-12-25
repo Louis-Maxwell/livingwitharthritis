@@ -144,9 +144,11 @@ export const buildMedicalWebPage = (input: MedicalWebPageInput) => {
     publisher: { '@id': `${SITE_URL}/#organization` },
     medicalAudience: { '@type': 'MedicalAudience', audienceType: 'Patient' },
     specialty,
-    ...(input.lastReviewed && input.reviewedBy
+    ...(input.lastReviewed
+      ? { lastReviewed: input.lastReviewed }
+      : {}),
+    ...(input.lastReviewed && input.reviewedBy && !/maxwell/i.test(input.reviewedBy.name)
       ? {
-          lastReviewed: input.lastReviewed,
           reviewedBy: {
             '@type': 'Person',
             name: input.reviewedBy.name,

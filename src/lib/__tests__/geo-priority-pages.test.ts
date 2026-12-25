@@ -24,7 +24,6 @@ const PRIORITY = [
   "/blog/best-supplements-arthritis-uk",
   "/guides/knee-exercises-for-osteoarthritis",
   "/guides/benefits-pip",
-  "/blog/pip-for-arthritis-uk",
   "/conditions/polymyalgia-rheumatica/symptoms",
 ];
 
@@ -83,7 +82,7 @@ describe("GEO priority pages", () => {
     const route = "/guides/knee-exercises-for-osteoarthritis";
     const html = buildJsonLd(route, `${BASE}${route}`, aiHead[route]);
     expect(html).toContain('"@type":"MedicalWebPage"');
-    expect(html).toContain('"reviewedBy"');
+    expect(html).not.toContain('"reviewedBy"');
     expect(html).toContain('"citation"');
   });
 });
