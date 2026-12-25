@@ -52,6 +52,8 @@ import { isRedirectedPath, rewriteRedirectedHrefs } from "./lib/internal-href.mj
 import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.mjs";
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
+import { PET_ARTICLES } from "../src/data/pets-arthritis.generated.ts";
+const PET_ARTICLE_TITLES = new Map(PET_ARTICLES.map(({ slug, title }) => [`/pets/${slug}`, title]));
 const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
 const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
 const BASE = "https://livingwitharthritis.org.uk";
@@ -1285,7 +1287,9 @@ function enrichHead(html, route, url, override) {
   // treat the URL as an empty SPA shell or a homepage duplicate.
   // Keep unique article HTML for crawlers, but clip it so JS visitors never
   // see a wall of unstyled text before React paints the designed page.
-  out = replaceSeoFallback(out, `${buildStaticArticleInner(d)}`, {
+  // PetArticle uses the registered guide title; keep its lead question in
+  // the existing FAQ instead of using it as the static article's title.
+  out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: false,
   });
   if (d.article) {
