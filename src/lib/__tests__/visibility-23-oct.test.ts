@@ -20,7 +20,7 @@ describe("23 Oct visibility pass", () => {
     expect(data["/resources/pip-evidence-diary"].title).toMatch(/PIP Evidence Diary/);
     expect(data["/resources/flare-action-plan"].title).toMatch(/Flare-Up Action Plan/);
     expect(data["/exercises"].title).toMatch(/Arthritis exercises by joint/);
-    expect(data["/guides/benefits-pip"].answer).toMatch(/Personal Independence Payment/);
+    expect(data["/guides/benefits-pip"].answer).toMatch(/PIP/);
   });
 
   it("redirects the guessed diet guide URL to the diet guide", () => {

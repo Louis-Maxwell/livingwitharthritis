@@ -112,6 +112,9 @@ const GUIDES_DESTINATIONS = [
 test("landing-page desktop row matches the approved order and retains Guides access", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 600 });
   await page.goto(`${BASE_URL}/`, { waitUntil: "domcontentloaded" });
+  const cookie = page.getByRole("button", { name: "Essential Only" });
+  await cookie.waitFor({ state: "visible", timeout: 5000 }).catch(() => undefined);
+  if (await cookie.isVisible()) await cookie.click();
   const nav = page.getByRole("navigation", { name: "Main navigation", exact: true });
   await expect(nav).toBeVisible();
   const controls = nav.locator(":scope > a, :scope > div > a, :scope > div > button");
@@ -126,7 +129,29 @@ test("landing-page desktop row matches the approved order and retains Guides acc
     await expect(menu.locator(`a[href="${href}"]`)).toHaveCount(1);
   }
   const tracker = menu.locator('a[href="/resources/symptom-flare-tracker"]');
-  await tracker.click();
+  // The header closes any open dropdown on window scroll. Bring the tracker
+  // link into view by scrolling the menu itself, then click only once it is
+  // inside the viewport so Playwright does not scroll the page.
+  await tracker.evaluate((el) => {
+    const scroller = el.closest(".overflow-y-auto");
+    if (!(scroller instanceof HTMLElement)) return;
+    const margin = 8;
+    const nudge = (top: number, bottom: number) => {
+      const linkRect = el.getBoundingClientRect();
+      if (linkRect.bottom > bottom - margin) scroller.scrollTop += linkRect.bottom - (bottom - margin);
+      else if (linkRect.top < top + margin) scroller.scrollTop -= top + margin - linkRect.top;
+    };
+    const scrollerRect = scroller.getBoundingClientRect();
+    nudge(scrollerRect.top, scrollerRect.bottom);
+    nudge(0, window.innerHeight);
+  });
+  await expect.poll(async () => tracker.evaluate((el) => {
+    const rect = el.getBoundingClientRect();
+    const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+    return rect.top >= 0 && rect.bottom <= window.innerHeight && !!hit && (el === hit || el.contains(hit));
+  })).toBe(true);
+  // A DOM click avoids Playwright scrolling the window, which closes the menu.
+  await tracker.evaluate((el) => (el as HTMLAnchorElement).click());
   await expect(page).toHaveURL(/\/resources\/symptom-flare-tracker$/);
   await expect(menu).toBeHidden();
   await expect(page.getByRole("contentinfo").getByRole("link", { name: "Our Mission", exact: true })).toHaveAttribute("href", "/about");

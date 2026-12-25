@@ -36,10 +36,17 @@ test.describe("Route smoke (must fail CI)", () => {
 test("recovers from a missing lazy route chunk after a deploy", async ({ page }) => {
   // Fail the first document's attempts (initial import + in-page retries) so
   // the one-time recovery reload is exercised, then serve normally.
+  // Recovery may reload the clean URL or, from the static stale-deploy guard,
+  // a legacy ?_r= URL. Either second navigation counts; the address bar must
+  // finish without ?_r=.
   let failures = 0;
+  let faqNavigations = 0;
   let reloaded = false;
   page.on("request", (request) => {
-    if (request.isNavigationRequest() && new URL(request.url()).searchParams.has("_r")) reloaded = true;
+    if (!request.isNavigationRequest()) return;
+    if (new URL(request.url()).pathname !== "/faq") return;
+    faqNavigations += 1;
+    if (faqNavigations > 1) reloaded = true;
   });
   await page.route(/\/assets\/FAQ-[\w-]+\.js$/, async (route) => {
     if (!reloaded) {
@@ -54,7 +61,9 @@ test("recovers from a missing lazy route chunk after a deploy", async ({ page })
   await expect(page.locator("h1").first()).toBeVisible({ timeout: 20000 });
   expect(failures).toBeGreaterThan(0);
   expect(reloaded).toBe(true);
-  // Cache-busting param from the recovery reload is stripped again.
+  // The lazy FAQ chunk must load after recovery, not just the prerendered h1.
+  await expect(page.getByRole("heading", { name: /Questions you may be wondering about/i })).toBeVisible({ timeout: 20000 });
+  // Cache-busting param from a legacy recovery reload is stripped again.
   await expect.poll(() => new URL(page.url()).searchParams.has("_r")).toBe(false);
 });
 

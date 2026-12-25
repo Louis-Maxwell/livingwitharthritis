@@ -7,14 +7,14 @@
 
 export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
 
-export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis: Steps & Points (2026)";
+export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis: Step-by-Step UK Guide";
 
-export const PIP_GUIDE_DESCRIPTION = "Step-by-step guide to claiming PIP for arthritis: phone call, PIP2 'How your disability affects you' form, points, and DWP appeals.";
+export const PIP_GUIDE_DESCRIPTION = "How to claim PIP for arthritis, step by step: the phone call, the PIP2 'How your disability affects you' form, points, the assessment and appeals.";
 
 export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
 export const PIP_GUIDE_ANSWER =
-  "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.";
+  "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.";
 export const PIP_GUIDE_CHECKED = ""; // No historical source-check record retained.
 
 /** Numbered claim steps: rendered as the visible <ol> and as HowTo JSON-LD. */
@@ -93,7 +93,7 @@ ${PIP_ACTIVITY_ROWS.map((r) => `<tr><th scope="row">${escHtml(r.activity)}</th><
 
 export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:</strong> <a href="https://www.gov.uk/pip" rel="noopener">GOV.UK: Personal Independence Payment</a>, <a href="https://www.gov.uk/pip/how-to-claim" rel="noopener">GOV.UK: How to claim PIP</a>, the <a href="https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process" rel="noopener">DWP PIP assessment guide</a> and the DWP <a href="https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027" rel="noopener">benefit and pension rates 2026 to 2027</a>. Benefit rules can change, so always check the official pages before you claim.</p>
 
-<p><strong>Before you apply:</strong> if you are still deciding whether arthritis may qualify, read <a href="/blog/pip-for-arthritis-uk">PIP eligibility, points and evidence for arthritis</a> That page is about eligibility, including rates checked against GOV.UK. This page is the claim itself. Use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form.</p>
+<p><strong>Before you apply:</strong> if you are still deciding whether arthritis may qualify, read <a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a>. That page is about eligibility, including rates checked against GOV.UK. This page is the claim itself. Use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form.</p>
 
 <p>Arthritis can make ordinary tasks harder, slower or more painful: getting dressed, cooking a meal, washing, managing tablets or walking to the shops. Personal Independence Payment (PIP) exists to help with the extra costs that come with this. Many people with arthritis are eligible but never claim, or are turned down because their form did not show the real impact. This guide covers the whole process, from checking whether you qualify to challenging a decision, so you know what to expect at each stage.</p>
 
@@ -236,7 +236,7 @@ ${PIP_HOWTO_HTML}
 </ul>
 
 <p>If this guide helped you, you can help keep free arthritis information available: <a href="/ways-to-help">volunteer, fundraise or partner with us</a>, or <a href="/donate">support our charity with a donation</a>.</p>
-<p>If you are not sure whether to apply, <a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis?</a> covers eligibility. Stay on this page for the application itself, and use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> while you fill in the form.</p>
+<p>If you are not sure whether to apply, <a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a> covers eligibility. Stay on this page for the application itself, and use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> while you fill in the form.</p>
 <h2 id="sources">Sources and further reading</h2>
 <ul>
 <li><a href="https://www.gov.uk/pip" rel="noopener">GOV.UK: Personal Independence Payment (full guide)</a></li>

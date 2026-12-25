@@ -23,6 +23,8 @@ export interface ComparisonArticle {
   path: string;
   /** Human title override (else derived from slug). */
   title: string;
+  /** Visible H1 when it should differ from the document title. */
+  h1?: string;
   /** Meta description for <head>. */
   metaDescription: string;
   /** Opening paragraph. */
@@ -439,9 +441,10 @@ export const COMPARISON_CONTENT: Record<string, ComparisonArticle> = {
 
   "/guides/mediterranean-diet-vs-anti-inflammatory-diet": {
     "path": "/guides/mediterranean-diet-vs-anti-inflammatory-diet",
-    "title": "Mediterranean vs Anti-Inflammatory Diet: Compared",
-    "metaDescription": "Mediterranean vs anti-inflammatory vs AIP diet for arthritis: how they differ, where they overlap and what NICE says about food and arthritis.",
-    "intro": "Mediterranean-style eating and diets labelled 'anti-inflammatory' often include similar foods, but the labels do not prove that a diet will reduce arthritis pain. This guide explains the overlap, what NICE says about rheumatoid arthritis and osteoarthritis, and how to make balanced food choices without unnecessary restrictions or supplement promises.",
+    "title": "Mediterranean vs Anti-Inflammatory vs AIP Diet Compared",
+    "h1": "Mediterranean vs anti-inflammatory diet: are they the same?",
+    "metaDescription": "Mediterranean vs anti-inflammatory diet, plus AIP: how they differ, where they overlap and what NICE says about diet and arthritis. No diet is a cure.",
+    "intro": "Mediterranean-style eating and diets labelled 'anti-inflammatory' often include similar foods, but the labels do not prove that a diet will reduce arthritis pain. This guide explains the overlap, what NICE says about rheumatoid arthritis and osteoarthritis, and how to make balanced food choices without unnecessary restrictions or supplement promises. For a practical eating plan, see our Mediterranean diet for arthritis guide.",
     "optionA": {
       "name": "Mediterranean diet",
       "howItWorks": "An eating pattern based on vegetables, fruit, wholegrains, beans, nuts, unsaturated oils and fish, with less red and processed meat.",
@@ -540,8 +543,8 @@ export const COMPARISON_CONTENT: Record<string, ComparisonArticle> = {
       "Ask for advice tailored to your medicines, nutritional needs and circumstances."
     ],
     "editorialUpdatedAt": "2026-11-25",
-    "question": "Is the Mediterranean diet the same as an anti-inflammatory diet?",
-    "answer": "No. A Mediterranean-style diet is an eating pattern based on vegetables, fruit, wholegrains, beans, nuts and unsaturated oils. 'Anti-inflammatory diet' is a broad label without one agreed definition. NICE says there is no strong evidence that changing diet will benefit rheumatoid arthritis, although Mediterranean principles can be encouraged. Food changes do not replace arthritis treatment.",
+    "question": "Mediterranean vs anti-inflammatory diet: are they the same?",
+    "answer": "No. A Mediterranean-style diet is an eating pattern based on vegetables, fruit, wholegrains, beans, nuts and unsaturated oils, while \"anti-inflammatory diet\" is a broad label with no single agreed definition, and AIP (the autoimmune protocol) is a strict elimination diet. NICE says there is no strong evidence that changing diet will benefit rheumatoid arthritis, although Mediterranean principles can be encouraged, and food changes do not replace arthritis treatment.",
     "faqs": [
       {
         "q": "Which eating pattern should I choose?",

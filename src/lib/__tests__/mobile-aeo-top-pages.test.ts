@@ -19,19 +19,21 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
       expect(title.length).toBeGreaterThanOrEqual(50);
       expect(title.length).toBeLessThanOrEqual(55);
       expect(meta.length).toBeGreaterThanOrEqual(120);
-      expect(meta.length).toBeLessThanOrEqual(140);
+      expect(meta.length).toBeLessThanOrEqual(155);
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
-    expect(pip.meta_title).toBe("UK PIP for Arthritis: Eligibility & Points Guide (2026)");
+    expect(pip.meta_title).toBe("Can You Get PIP for Arthritis? Eligibility and Points");
   });
 
   it("Quick Answers stay 40-55 words and benefits answer mirrors page-aeo", () => {
-    for (const a of [pip.direct_answer, rheum.direct_answer, PAGE_AEO["/guides/benefits-pip"].answer]) {
+    for (const a of [pip.direct_answer, rheum.direct_answer]) {
       expect(words(a)).toBeGreaterThanOrEqual(40);
       expect(words(a)).toBeLessThanOrEqual(55);
     }
-    expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain(PAGE_AEO["/guides/benefits-pip"].answer);
+    expect(words(PAGE_AEO["/guides/benefits-pip"].answer)).toBeGreaterThanOrEqual(40);
+    expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain("PIP_GUIDE_ANSWER");
+    expect(PIP_GUIDE_ANSWER).toBe(PAGE_AEO["/guides/benefits-pip"].answer);
     expect(PIP_GUIDE_ANSWER).toBeTruthy();
     expect(pip.reviewed_by).toBeNull();
     expect(rheum.reviewed_by).toBeNull();

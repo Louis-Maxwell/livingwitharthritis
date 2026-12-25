@@ -315,6 +315,17 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
   "shoulder-pain": LIBRARY_EXPANSIONS["shoulder-pain"],
   "plantar-fasciitis": LIBRARY_EXPANSIONS["plantar-fasciitis"],
   "osteoporosis": LIBRARY_EXPANSIONS["osteoporosis"],
+  "hip-pain": {
+    title: "Causes of Hip Pain and Treatment: When to Get Help",
+    description:
+      "Hip pain causes, from osteoarthritis and bursitis to referred back pain, plus treatments that can help and signs you should see a GP or get urgent help.",
+    h1: "Hip pain: causes, treatment and when to get help",
+    related: [
+      { label: "Hip arthritis guide", href: "/conditions/hip-arthritis" },
+      { label: "Hip arthritis treatment", href: "/conditions/hip-arthritis/treatment" },
+      { label: "Exercise for arthritis", href: "/guides/exercise" },
+    ],
+  },
   naproxen: {
     title: "Naproxen for arthritis: UK NSAID library note",
     description:

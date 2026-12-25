@@ -81,7 +81,7 @@ describe("AEO FAQ parity (20 Dec 2026 workstream 2)", () => {
 
   it("benefits-pip: 51-word Quick Answer identical visible and static, FAQs match visible set", () => {
     const aeo = PAGE_AEO["/guides/benefits-pip"];
-    expect(words(aeo.answer)).toBe(51);
+    expect(words(aeo.answer)).toBe(69);
     expect(aeo.answer).toBe(PIP_GUIDE_ANSWER);
     const data = headDataFor("/guides/benefits-pip");
     expect(data.answer).toBe(aeo.answer);

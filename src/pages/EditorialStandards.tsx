@@ -50,15 +50,15 @@ export default function EditorialStandards() {
   return (
     <>
       <Helmet>
-        <title>Editorial {'&'} Medical Review Standards</title>
+        <title>Living With Arthritis: Editorial {'&'} Medical Review Standards</title>
         <meta
           name="description"
-          content="How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards."
+          content="How Living With Arthritis writes and checks guides, the sources it uses, and how each page shows its review status, including when review is pending."
         />
-        <meta property="og:title" content="Editorial Standards | Living With Arthritis" />
+        <meta property="og:title" content="Living With Arthritis: Editorial & Medical Review Standards" />
         <meta
           property="og:description"
-          content="Our medical review process, evidence standards and reviewer credentials."
+          content="How Living With Arthritis writes and checks guides, the sources it uses, and how each page shows its review status, including when review is pending."
         />
         <meta property="og:url" content={URL} />
         <meta property="og:type" content="article" />

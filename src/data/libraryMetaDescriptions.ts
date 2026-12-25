@@ -43,7 +43,7 @@ export const LIBRARY_META_DESCRIPTIONS: Record<string, string> = {
   "colchicine":
     "Colchicine for gout: how this fast-acting medicine eases an acute attack, when to take it, usual doses, side effects and medicines it can interact with.",
   "hip-pain":
-    "Hip pain explained: common causes including arthritis and bursitis, how it is assessed, and treatments, exercises and self-care that can ease it.",
+    "Hip pain causes, from osteoarthritis and bursitis to referred back pain, plus treatments that can help and signs you should see a GP or get urgent help.",
   "pins-needles":
     "Pins and needles in your hands: common causes such as carpal tunnel syndrome, when the tingling is linked to arthritis, and when to see a doctor.",
   "scleroderma":

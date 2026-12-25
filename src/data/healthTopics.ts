@@ -2224,7 +2224,7 @@ export const healthTopics: HealthTopic[] = [
   },
   {
     "slug": "hip-pain",
-    "title": "Hip Pain",
+    "title": "Hip pain: causes, treatment and when to get help",
     "subtitle": "Causes, assessment, and management",
     "category": "Symptom",
     "keywords": [

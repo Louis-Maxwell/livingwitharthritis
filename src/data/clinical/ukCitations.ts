@@ -348,6 +348,31 @@ export const CITATIONS_WAITING_LIST: Citation[] = [
   NHS_FIND_SERVICES,
   NICE_OA_NG226,
   VERSUS_ARTHRITIS_OA,
+  {
+    label: "NHS: Guide to NHS waiting times in England",
+    url: "https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/",
+    publisher: "NHS",
+  },
+  {
+    label: "NHS: Book an appointment using the NHS e-Referral Service",
+    url: "https://www.nhs.uk/nhs-services/hospitals/book-an-appointment/",
+    publisher: "NHS",
+  },
+  {
+    label: "NHS inform: NHS Scotland waiting times",
+    url: "https://www.nhsinform.scot/care-support-and-rights/health-rights/access/nhs-scotland-waiting-times",
+    publisher: "NHS inform",
+  },
+  {
+    label: "NHS: Physiotherapy",
+    url: "https://www.nhs.uk/tests-and-treatments/physiotherapy/",
+    publisher: "NHS",
+  },
+  {
+    label: "NICE NG226: Osteoarthritis recommendations",
+    url: "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
+    publisher: "NICE",
+  },
 ];
 
 /** Exercise hub + exercise pillar */

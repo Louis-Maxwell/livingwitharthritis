@@ -137,7 +137,7 @@ function StandardComparisonPage() {
               Compared, side-by-side
             </span>
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">{title}</h1>
+          <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">{article?.h1 ?? title}</h1>
           <AeoEnhancement
             route={path}
             question={aeoQuestion}
@@ -156,6 +156,11 @@ function StandardComparisonPage() {
             {article?.intro ??
               `A plain-English comparison of ${a} and ${b}${context ? ` for ${context}` : ""}, written for UK arthritis patients. We cover what each option actually is, how effective it tends to be, common side-effects, UK healthcare availability and typical cost.`}
           </p>
+          {path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet" && (
+            <p className="mb-10">
+              Read our <Link to="/diet/mediterranean-diet-for-arthritis">Mediterranean diet for arthritis</Link> guide for a practical UK eating pattern.
+            </p>
+          )}
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             {(article ? [article.optionA, article.optionB] : [

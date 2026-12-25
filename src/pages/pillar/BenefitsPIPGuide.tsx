@@ -43,7 +43,7 @@ const DIRECTORY_HTML = FIN_DIR_HTML.replace(/id="([^"]+)"/g, 'id="dir-$1"').repl
 const RELATED_GUIDES_HTML = `<h2 id="benefits-and-work-guides">More benefits and work guides</h2>
 <ul>
 <li><a href="/faq/arthritis-disability-benefits-uk">FAQ: arthritis disability benefits UK</a>: Short answers on PIP, DLA and when arthritis may count as a disability.</li>
-<li><a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis?</a>: Eligibility, points and evidence. This claim guide stays separate from that page.</li>
+<li><a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a>: This claim guide stays separate from that page.</li>
 <li><a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a>: A one-week activity diary to support a PIP discussion with an adviser.</li>
 <li><a href="/guides/disability-support">Disability support</a>: Aids, adaptations and rights when arthritis limits day-to-day life.</li>
 <li><a href="/arthritis-waiting-list-help">Waiting-list help</a>: What to do while waiting for rheumatology, physio or surgery.</li>
@@ -142,13 +142,13 @@ export default function BenefitsPIPGuide() {
       <PageBreadcrumb segments={[{ label: "Guides", href: "/guides" }, { label: "PIP and benefits" }]} />
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
-          title="How to claim PIP for arthritis: complete UK guide"
+          title="How to claim PIP for arthritis: step by step"
           subtitle="The phone call, the PIP2 form, the assessment, the decision and how to challenge it, with information about rates and how the points work. Check the linked GOV.UK sources for current rules and amounts."
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
           <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
-          <p className="answer-first text-base leading-relaxed mb-4">You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.</p>
+          <p className="answer-first text-base leading-relaxed mb-4">{PIP_GUIDE_ANSWER}</p>
           <nav aria-label="PIP claim stages" className="my-6">
             <ol className="space-y-0">
               {[["Check you can claim", "#eligibility"], ["Phone DWP to start", "#claim"], ["Complete the PIP2 form", "#form"], ["Assessment, if invited", "#assessment"], ["Decision and appeals", "#challenge"]].map(([label, href], i) => (

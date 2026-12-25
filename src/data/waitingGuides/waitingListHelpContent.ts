@@ -4,13 +4,13 @@
  * Facts checked against NHS, NICE, GOV.UK and other official sources on 10 October 2026. Clinically reviewed by Louis Maxwell (HCPC PH128483).
  */
 
-export const WAIT_LIST_TITLE = "Surviving NHS Waiting Lists With Arthritis: Your Rights and What to Do While You Wait";
+export const WAIT_LIST_TITLE = "What can I do while waiting for a rheumatology appointment?";
 
-export const WAIT_LIST_META_TITLE = "Arthritis Waiting List Help: Your Rights & Next Steps";
+export const WAIT_LIST_META_TITLE = "Waiting for an NHS Rheumatology Appointment? What to Do";
 
-export const WAIT_LIST_DESCRIPTION = "Waiting for rheumatology, physio or joint surgery? Your NHS waiting time rights in each UK nation, what to do while you wait and when to see your GP again.";
+export const WAIT_LIST_DESCRIPTION = "Waiting for an NHS rheumatology appointment? Check your referral, keep a symptom record, stay active, and know your waiting time rights in each UK nation.";
 
-export const WAIT_LIST_QUICK_ANSWER = "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland have different rules. Contact your GP if symptoms get worse so the referral can be reviewed.";
+export const WAIT_LIST_QUICK_ANSWER = "While you wait for an NHS rheumatology appointment, check your referral has been received, keep a weekly symptom record, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start non-urgent consultant-led treatment within 18 weeks, with exceptions, while Scotland, Wales and Northern Ireland have different rules; contact your GP if symptoms worsen.";
 
 export const WAIT_LIST_CHECKED = "10 October 2026";
 
@@ -166,4 +166,7 @@ export const WAIT_LIST_FAQS: { question: string; answer: string }[] = [
   { question: "Can I refer myself to physiotherapy?", answer: "In many areas you can refer yourself to NHS community musculoskeletal (MSK) physiotherapy without seeing your GP. Check your GP surgery or local NHS website." },
   { question: "Can I change hospital to be seen sooner?", answer: "In England, you usually have the right to choose your hospital at referral, and to ask for a different provider if you are likely to wait more than 18 weeks. Ask before switching, as moving can sometimes mean repeating tests." },
   { question: "Who can help if my referral seems to be lost?", answer: "Start with your GP surgery and the hospital booking team. If you still cannot get answers, contact PALS in England, PASS in Scotland, Llais in Wales or the Patient and Client Council in Northern Ireland." },
+  { question: "What can I do while waiting for an NHS rheumatology appointment?", answer: "Check that your referral has been made and which service it went to, confirm the appointment, and check the expected wait on the official site for your nation. Keep a weekly symptom record, keep moving, and ask whether you can refer yourself to NHS community musculoskeletal physiotherapy. Contact your GP if symptoms get worse." },
+  { question: "Can I start treatment while I wait to see a rheumatologist?", answer: "You can start some things without a hospital appointment. NICE says the core treatments for osteoarthritis are therapeutic exercise and, where appropriate, weight management, along with information and support. Ask a community pharmacist which over-the-counter pain relief suits you, especially if you take other medicines." },
+  { question: "What should I do if my symptoms get worse while I am on the waiting list?", answer: "Contact your GP surgery if pain, stiffness or swelling are clearly getting worse, new joints are affected, or you are struggling to work, look after yourself or sleep. Take your symptom record. If you are already under a rheumatology team, use their advice line. For urgent symptoms, follow the urgent-help section on this page." },
 ];
