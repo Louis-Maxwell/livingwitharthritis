@@ -654,8 +654,8 @@
       {
         "heading": "When to get medical help",
         "paragraphs": [
-          "Most joint pain can be talked through with a GP in a routine appointment. A few patterns need faster help. Ask for an urgent GP appointment or call NHS 111 if you have severe pain and swelling in one joint that started suddenly, pain that does not ease with painkillers such as paracetamol, or skin over the joint that is red or hot (redness can be harder to see on brown and black skin).",
-          "Get urgent advice too if sore joints come with a high or low temperature or you feel hot, cold or shivery, if you have sore joints with red, sore eyes or problems with your vision, or if joint pain comes with pain when you pee, discharge, or a rash or sores on your genitals. A hot, swollen joint with a fever can be a sign of infection in the joint, which needs prompt treatment.",
+          "Most joint pain can be talked through with a GP in a routine appointment. Ask for an urgent GP appointment or contact NHS 111 if you have joint pain and the skin over the joint is hot and swollen, or you suddenly develop severe pain or swelling in one joint. Do not wait for a fever. A joint infection needs prompt treatment. Redness or a change in skin colour can be harder to see on brown or black skin.",
+          "Get urgent advice too if you have joint pain and feel generally unwell, have a high temperature, or feel hot, cold or shivery. Seek urgent advice if sore joints come with a red, sore eye or problems with your vision, or with pain when you pee, discharge, or a rash or sores on your genitals.",
           "Go to A&E or call 999 for very bad joint pain after an injury, if you cannot walk or put weight on the leg, if a joint looks out of place, or if there is tingling or loss of feeling around the joint after an injury.",
           "If your joint pain has lasted more than a few days without a clear reason, see a GP. Do not wait for it to become unbearable. In rheumatoid arthritis in particular, early diagnosis and treatment can reduce the risk of joint damage.",
           "If you are unsure which route applies where you live, your GP surgery can tell you what to do, including out of hours."
@@ -668,6 +668,10 @@
           {
             "name": "NHS: joint pain",
             "url": "https://www.nhs.uk/symptoms/joint-pain/"
+          },
+          {
+            "name": "NHS: septic arthritis",
+            "url": "https://www.nhs.uk/conditions/septic-arthritis/"
           },
           {
             "name": "NHS: rheumatoid arthritis",
@@ -711,10 +715,6 @@
           {
             "label": "Arthritis overview (conditions)",
             "href": "/conditions/arthritis"
-          },
-          {
-            "label": "What is arthritis? (library)",
-            "href": "/library/arthritis"
           },
           {
             "label": "Glossary of arthritis terms",
@@ -995,7 +995,7 @@
           "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you. Always read the leaflet, and ask before starting any new medicine, including ones you can buy.",
           "For osteoarthritis, NICE says that if medicines are needed they should be used alongside non-medicine treatments and to support exercise, at the lowest effective dose for the shortest possible time. It recommends a topical NSAID (an anti-inflammatory gel or cream applied to the skin) for knee osteoarthritis, and suggests considering one for other joints. If topical medicines do not work or are not suitable, an NSAID tablet may be considered, with a stomach-protecting medicine, taking account of your other health conditions.",
           "NICE does not routinely recommend paracetamol or weak opioids for osteoarthritis, and explains there is no strong evidence that paracetamol helps. It does not recommend glucosamine, strong opioids or hyaluronic acid injections. It says a steroid injection into a joint may be considered when other medicines do not work or are not suitable, and that the relief is short term, around 2 to 10 weeks. Some NHS pages still describe paracetamol and other options for osteoarthritis, so you may see different advice. Where NICE and an older page differ, this page follows NICE.",
-          "For rheumatoid arthritis, treatment usually includes disease-modifying anti-rheumatic drugs, known as DMARDs. Methotrexate is usually the first medicine given, often with another DMARD and a short course of steroids to ease pain while the DMARD takes effect. They can take a few months to work, so keep taking them even if you do not notice a difference at first, and attend your regular blood tests. If DMARDs alone are not enough, biological medicines, given by injection, or JAK inhibitors may be used. NICE also says short-term steroids can be used to manage flares.",
+          "For newly diagnosed rheumatoid arthritis, NICE recommends starting with one conventional disease-modifying anti-rheumatic drug (DMARD), such as oral methotrexate, leflunomide or sulfasalazine. Hydroxychloroquine may be an option for mild disease or short, recurring attacks (palindromic disease). Short-term steroids may be considered while the DMARD starts to work and to manage flares. If increasing the dose does not bring the disease under control, your team may add a second conventional DMARD. Other medicines, such as biological medicines or JAK inhibitors, may be considered if needed. Take medicines as prescribed and attend any blood tests your team arranges.",
           "For gout, NICE says a flare can be treated with an NSAID, colchicine or a short course of steroid tablets, chosen to suit your health and preferences. To prevent attacks, urate-lowering medicine such as allopurinol or febuxostat may be offered, usually starting a few weeks after a flare has settled, with the dose increased gradually. NICE explains that this is typically a lifelong treatment and should be taken regularly even when you have no symptoms.",
           "For psoriatic arthritis, NSAIDs can help mild symptoms, steroid injections can ease a painful joint, and DMARDs or biological treatments are used for moderate to severe symptoms. For axial spondyloarthritis, NICE says an NSAID at the lowest effective dose is the first option for pain, with biological treatment considered when needed.",
           "Steroids are powerful and are usually used for short periods, because long-term use can cause side effects such as weight gain, weaker bones, easy bruising, muscle weakness and thinner skin. If you take them, ask your team about bone protection.",
@@ -1145,7 +1145,7 @@
           },
           {
             "name": "NHS: physical activity guidelines for adults aged 19 to 64",
-            "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+            "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
           },
           {
             "name": "NHS: arthritis",
@@ -1322,7 +1322,7 @@
           "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours. The NHS says a flare can last several days, and in rheumatoid arthritis it can be hard to predict.",
           "Flares can happen with every type of arthritis. In gout, an attack usually lasts 1 to 2 weeks if left untreated, and starting your prescribed medicine as soon as an attack begins matters. In rheumatoid arthritis, good treatment can reduce the number of flares. NICE says adults with rheumatoid arthritis should have rapid access to specialist care for flares and clear information about when and how to get it. For spondyloarthritis, NICE says to consider developing a flare management plan tailored to you.",
           "A flare plan written down in advance helps when you are in pain and tired. It can list what helps you (pacing, rest, a pack, taking your usual medicine on time), who to contact and how, and which signs mean urgent help is needed. Share the plan with someone close to you.",
-          "Keep gently moving through a flare if you can, and reduce the amount rather than stopping completely. Tell your team if flares are becoming more frequent, last longer, or are not settling, as your treatment may need a review. Seek urgent advice if a single joint becomes suddenly hot, red and very painful, or if you feel unwell or feverish.",
+          "During a familiar flare, keep gently moving if you can, but do less if needed. Tell your team if flares are becoming more frequent, lasting longer or not settling. Do not assume a new hot, swollen, painful joint is a flare. Stop exercising and ask for an urgent GP appointment or contact NHS 111, even if you do not have a fever. Also get urgent advice for sudden severe pain or swelling in one joint, or joint pain with fever or feeling unwell.",
           "Some people find tracking symptoms useful to spot patterns, such as links with activity, stress, or missed medicines. A simple diary is enough. You can print our flare tools and take them to appointments."
         ],
         "sources": [
@@ -1353,6 +1353,10 @@
           {
             "name": "NHS: gout",
             "url": "https://www.nhs.uk/conditions/gout/"
+          },
+          {
+            "name": "NHS: septic arthritis",
+            "url": "https://www.nhs.uk/conditions/septic-arthritis/"
           }
         ],
         "links": [
@@ -1425,7 +1429,7 @@
         "paragraphs": [
           "Many people with arthritis keep working, and treatment that controls symptoms helps. The NHS notes that early diagnosis and appropriate treatment in rheumatoid arthritis lets many people have long gaps between flares and continue regular employment. Depending on pain, stiffness or joint damage, tasks may take longer or need to be done differently.",
           "An occupational therapist can advise on protecting your joints at home and at work, including equipment and changes to how you do tasks.",
-          "Access to Work is a government scheme that can help you get or stay in work if you have a physical or mental health condition or disability. It can pay a grant towards practical support such as specialist equipment, support workers, travel to work if you cannot use public transport, and changes to your workplace, including your home if you work from there. A grant does not affect other benefits and does not have to be repaid. It does not pay for reasonable adjustments, which are changes your employer must legally make to support you to do your job.",
+          "Access to Work in England, Scotland and Wales can help you get or stay in work if you have a physical or mental health condition or disability. It can pay towards practical support such as specialist equipment, support workers or travel to work if you cannot use public transport. It does not replace the reasonable adjustments your employer must make. Northern Ireland has a separate Access to Work scheme with its own rules.",
           "If you are not sure of your rights, or you are worried about telling your employer, get advice before you decide. Our page on employment rights sets out the basics for the UK, and Citizens Advice offers free guidance.",
           "Daily life can also be easier with small changes: using tap turners and jar openers, choosing lighter pans, sitting for jobs you would normally stand for, and planning rests. If driving is becoming difficult, ask your occupational therapist about adaptations."
         ],
@@ -1441,6 +1445,10 @@
           {
             "name": "GOV.UK: Access to Work",
             "url": "https://www.gov.uk/access-to-work"
+          },
+          {
+            "name": "nidirect: Access to Work in Northern Ireland",
+            "url": "https://www.nidirect.gov.uk/articles/access-work-ni-practical-help-work"
           }
         ],
         "links": [
@@ -1474,15 +1482,19 @@
         "heading": "Benefits, money and practical help",
         "paragraphs": [
           "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
-          "Personal Independence Payment, or PIP, can help with extra living costs if you have a long-term physical or mental health condition and difficulty with certain everyday tasks or with getting around. You can get it even if you are working or have savings. It has a daily living part and a mobility part. The assessment looks at whether you can do an activity safely, how long it takes, and whether you need help or equipment, and you must expect difficulty on more than half of the days over a 12-month period. PIP is for people of working age in England, Wales and Northern Ireland. In Scotland you apply for Adult Disability Payment instead.",
+          "Personal Independence Payment, or PIP, can help with extra living costs if a long-term condition makes certain everyday tasks or getting around difficult. You can get it even if you work or have savings. It has a daily living part and a mobility part. The assessment considers whether you can do an activity safely, how long it takes and whether you need help or equipment. In England, Wales and Northern Ireland you normally need to be at least 16 and under State Pension age to make a new claim. There are exceptions and getting older does not automatically end an existing award. In Scotland, apply for Adult Disability Payment instead. Check eligibility where you live before applying.",
           "Attendance Allowance helps with extra costs if you have a disability or health condition severe enough that you need someone to help look after you and you are State Pension age or older. You do not have to have a carer to claim. It does not cover mobility needs. In Scotland, Pension Age Disability Payment replaces it.",
           "If someone cares for you, they may be able to claim Carer's Allowance. Citizens Advice and local advice services can help with forms. Our PIP evidence diary helps you keep a record of how arthritis affects you to use when you fill in a claim.",
           "Other practical help includes equipment from an occupational therapist, a Blue Badge if you meet the criteria, and local services. Ask your GP, practice or council what is available in your area."
         ],
         "sources": [
           {
-            "name": "GOV.UK: Personal Independence Payment (PIP)",
-            "url": "https://www.gov.uk/pip"
+            "name": "GOV.UK: PIP eligibility",
+            "url": "https://www.gov.uk/pip/eligibility"
+          },
+          {
+            "name": "nidirect: PIP eligibility",
+            "url": "https://www.nidirect.gov.uk/articles/personal-independence-payment-pip"
           },
           {
             "name": "GOV.UK: Attendance Allowance",
@@ -1664,7 +1676,7 @@
       },
       {
         "q": "Should I exercise when my joints hurt?",
-        "a": "Usually yes, in a way that suits you. NICE says regular exercise is beneficial for osteoarthritis even though pain may increase at first. Start gently, build up gradually, and reduce the amount rather than stopping if you flare. If pain is severe or much worse the next day, do less and ask a physiotherapist or GP for advice."
+        "a": "Usually yes, for familiar arthritis symptoms. NICE recommends tailored exercise for osteoarthritis, even if joints hurt a little more at first. Start gently and build up gradually. If a joint is painful with hot, swollen skin over it, or sudden severe pain or swelling develops in one joint, stop and ask for an urgent GP appointment or contact NHS 111. Do not wait for a fever."
       },
       {
         "q": "Can diet help arthritis?",
