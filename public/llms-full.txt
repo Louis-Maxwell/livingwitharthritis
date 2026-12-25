@@ -1178,9 +1178,9 @@ Clinical review: check the status displayed on the source page.
 Q: Can you claim PIP for arthritis?
 A: You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.
 Q: Can I get PIP for arthritis?
-A: Yes, if arthritis makes everyday tasks or getting around difficult on most days and you expect this to last at least 12 months from when it started. PIP is based on how your condition affects you, not the diagnosis itself. Check the current rules on GOV.UK.
+A: Yes, if arthritis makes everyday tasks or getting around difficult on most days, expected to last at least 12 months from when it started. PIP is based on effects, not diagnosis. Check GOV.UK rules.
 Q: What is the PIP new claims phone number?
-A: In England and Wales, call the DWP PIP new claims line on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm. You can also start a claim by writing to Freepost DWP PIP 1. Checked on GOV.UK on 11 November 2026.
+A: In England and Wales, call DWP on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm, or write to Freepost DWP PIP 1. Checked on GOV.UK, 11 November 2026.
 Q: What is the PIP2 form?
 A: PIP2 is the "How your disability affects you" form. DWP sends it after you start your claim, as an online link or by post (usually within 2 weeks). You should return it within 1 month; contact the PIP enquiry line if you need more time.
 Q: How many points do I need for PIP?
