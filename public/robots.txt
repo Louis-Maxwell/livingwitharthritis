@@ -1,4 +1,7 @@
 # Living With Arthritis — robots.txt
+# Revision: 2026-12-25 — public pages crawlable; query variants crawlable.
+# Googlebot/Bingbot variant groups below are explicit so a variant-specific
+# group can never silently override the permissive * rules.
 # Reference: https://www.robotstxt.org/robotstxt.html
 # /chat (Help & Support) is public and indexable. /auth and /admin*
 # are private and noindex'd via SeoHead as belt-and-braces.
@@ -58,6 +61,38 @@ User-agent: Bingbot
 Allow: /
 Allow: /authors/
 Allow: /reviewers/
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+
+User-agent: Googlebot-Image
+User-agent: Googlebot-News
+User-agent: Googlebot-Video
+User-agent: AdsBot-Google
+User-agent: Mediapartners-Google
+Allow: /$
+Allow: /
+Disallow: /admin/
+Disallow: /admin$
+Disallow: /auth$
+Disallow: /donation-result
+Disallow: /unsubscribe
+Disallow: /newsletter/confirm
+Disallow: /debug/
+Disallow: /dashboard
+Disallow: /callback
+
+User-agent: BingPreview
+User-agent: msnbot
+User-agent: adidxbot
+Allow: /$
+Allow: /
 Disallow: /admin/
 Disallow: /admin$
 Disallow: /auth$
