@@ -194,8 +194,8 @@
     "breadcrumb": "Medical Disclaimer"
   },
   "/editorial-standards": {
-    "title": "Editorial & Medical Review Standards",
-    "description": "How Living With Arthritis reviews health content: an HCPC-registered physiotherapist, NICE-aligned sourcing and clear editorial standards.",
+    "title": "Living With Arthritis: Editorial & Medical Review Standards",
+    "description": "How Living With Arthritis writes and checks guides, the sources it uses, and how each page shows its review status, including when review is pending.",
     "question": "Editorial & Medical Review Standards",
     "answer": "Clinical review is carried out by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483). A page only shows a reviewer and review date when that review has been completed and recorded, and pages are revisited when NHS or NICE guidance changes.",
     "breadcrumb": "Editorial & Medical Review Standards"
@@ -789,11 +789,26 @@
     "breadcrumb": "Living With Arthritis — free patient resources"
   },
   "/resources/symptom-flare-tracker": {
+    "pageType": "MedicalWebPage",
     "title": "Symptom and flare tracker PDF | Living With Arthritis",
     "description": "Free printable 7-day arthritis symptom and flare tracker: pain, stiffness, fatigue, sleep, activity and medicines to take to your GP or physio.",
     "question": "Arthritis symptom and flare tracker (free printable)",
     "answer": "Write down your symptoms each day for a week or two. Patterns are easier to spot, and you will have clear notes to share with your GP, physiotherapist or rheumatology team.",
-    "breadcrumb": "Arthritis symptom and flare tracker (free printable)"
+    "breadcrumb": "Arthritis symptom and flare tracker (free printable)",
+    "faqs": [
+      {
+        "q": "What is the arthritis symptom and flare tracker?",
+        "a": "It is a free printable sheet from Living With Arthritis. You write down your symptoms each day for a week or two, so patterns are easier to spot and you have clear notes to share with your GP, physiotherapist or rheumatology team."
+      },
+      {
+        "q": "Do I need to sign in or upload anything?",
+        "a": "No. You fill in the sheet by hand and share only what you want with your healthcare team. You do not need to sign in or upload anything. The QR code and short link reopen the toolkit, not your completed notes."
+      },
+      {
+        "q": "When should I get urgent help instead of filling in the tracker?",
+        "a": "Ask for an urgent GP appointment or contact NHS 111 if a joint is swollen and feels hot, or joint pain comes with feeling unwell, a high temperature, or feeling hot, cold or shivery. Go to A&E or call 999 if you cannot walk or put weight on a joint, or have very bad joint pain after a fall or injury. Do not wait to complete a tracker before seeking help."
+      }
+    ]
   },
   "/safeguarding": {
     "title": "Safeguarding Policy | Living With Arthritis",
@@ -887,9 +902,9 @@
     "breadcrumb": "My Flare Plan"
   },
   "/trust": {
-    "title": "Trust & Credibility | Living With Arthritis Charity",
-    "description": "Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims.",
-    "question": "Why You Can Trust Us",
+    "title": "Is Living With Arthritis Trustworthy? Sources & Review",
+    "description": "Is Living With Arthritis trustworthy? We are UK charity 1218461. See our registration, evidence sources and how each guide records its own review status.",
+    "question": "Is Living With Arthritis trustworthy?",
     "answer": "Registered with the Charity Commission for England and Wales. Our public policies explain how the charity is governed and how claims are checked.",
     "breadcrumb": "Why You Can Trust Us"
   },
@@ -908,10 +923,10 @@
     "breadcrumb": "Donate, volunteer or fundraise to support people with arthritis a fuller life"
   },
   "/guides/benefits-pip": {
-    "title": "How to Claim PIP for Arthritis: Steps & Points (2026)",
-    "description": "Step-by-step guide to claiming PIP for arthritis: phone call, PIP2 'How your disability affects you' form, points, and DWP appeals.",
-    "question": "Can you claim PIP for arthritis?",
-    "answer": "You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around. PIP is non-means-tested and paid tax-free whether you work or not. Awards score daily living and mobility separately: 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
+    "title": "How to Claim PIP for Arthritis: Step-by-Step UK Guide",
+    "description": "How to claim PIP for arthritis, step by step: the phone call, the PIP2 'How your disability affects you' form, points, the assessment and appeals.",
+    "question": "How to claim PIP for arthritis: step by step",
+    "answer": "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.",
     "breadcrumb": "Benefits and PIP guide"
   }
 }

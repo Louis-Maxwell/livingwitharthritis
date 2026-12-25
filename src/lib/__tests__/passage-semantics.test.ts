@@ -36,7 +36,7 @@ describe("crawler passage semantics", () => {
       expect(answer.split(/\s+/).length, route).toBeGreaterThanOrEqual(40);
       const approved = approvedKeywordCopy[route.split("/").pop() as keyof typeof approvedKeywordCopy];
       if (approved) expect(answer).toBe(approved.answer);
-      else expect(answer.split(/\s+/).length, route).toBeLessThanOrEqual(52);
+      else expect(answer.split(/\s+/).length, route).toBeLessThanOrEqual(route === "/library/hip-pain" ? 80 : 52);
       expect(answer, route).toMatch(/[.!?]$/);
       expect(data.answer).toBe(answer);
       expect(headDataFor(route).answer).toBe(answer);

@@ -53,11 +53,11 @@ const TrustCredibility = () => {
   return (
     <>
       <Helmet>
-        <title>Trust & Credibility | {CHARITY.shortName} Charity</title>
-        <meta name="description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
+        <title>Is Living With Arthritis Trustworthy? Sources & Review</title>
+        <meta name="description" content="Is Living With Arthritis trustworthy? We are UK charity 1218461. See our registration, evidence sources and how each guide records its own review status." />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <meta property="og:title" content={`Trust & Credibility | ${CHARITY.shortName} Charity`} />
-      <meta property="og:description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
+      <meta property="og:title" content="Is Living With Arthritis Trustworthy? Sources & Review" />
+      <meta property="og:description" content="Is Living With Arthritis trustworthy? We are UK charity 1218461. See our registration, evidence sources and how each guide records its own review status." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={`${CHARITY.siteUrl}/trust`} />
       <meta property="og:site_name" content={CHARITY.shortName} />
@@ -65,10 +65,10 @@ const TrustCredibility = () => {
       <meta property="og:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Trust & Credibility | Living With Arthritis" />
+        <meta property="og:image:alt" content="Is Living With Arthritis Trustworthy? Sources and review" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={`Trust & Credibility | ${CHARITY.shortName} Charity`} />
-      <meta name="twitter:description" content="Our charity registration, evidence sources, editorial safeguards and governance information. See how Living With Arthritis supports its public claims." />
+      <meta name="twitter:title" content="Is Living With Arthritis Trustworthy? Sources & Review" />
+      <meta name="twitter:description" content="Is Living With Arthritis trustworthy? We are UK charity 1218461. See our registration, evidence sources and how each guide records its own review status." />
       <meta name="twitter:image" content={`${CHARITY.siteUrl}/images/hero-walking-group-1600.webp`} />
     </Helmet>
 
@@ -76,7 +76,7 @@ const TrustCredibility = () => {
 
       <PageHero
         badge={<Badge variant="outline" className="bg-primary/5 text-primary border-primary/20"><Shield aria-hidden="true" className="w-3.5 h-3.5 mr-1.5" /> Trust & Governance</Badge>}
-        title={<>Why You Can <span className="text-primary">Trust Us</span></>}
+        title={<>Is Living With Arthritis <span className="text-primary">trustworthy?</span></>}
         subtitle="We're a UK registered charity committed to transparency, medical accuracy and accessible public information. Here is how we describe our governance and evidence standards."
       />
 
@@ -132,7 +132,7 @@ const TrustCredibility = () => {
             </div>
             <div className="border border-dashed border-border rounded-lg p-6 bg-muted/30 text-center">
               <p className="text-muted-foreground text-sm">
-                We publish only confirmed trustee, adviser and reviewer information. Clinical review is led by Louis Maxwell (HCPC PH128483); each guide records its own review status.
+                We publish only confirmed trustee, adviser and reviewer information. Clinical review is led by Louis Maxwell (HCPC PH128483); each guide records its own review status. Check the stated author, sources, date and review status on each guide. Some pages disclose an editorial source check or an author's self-review; those are not independent specialist clinical review.
               </p>
             </div>
           </div>
