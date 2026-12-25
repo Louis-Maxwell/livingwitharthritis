@@ -92,6 +92,10 @@ function canonicalPathForKnownSlug(slug: string): string | null {
 }
 
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
+  // GSC hard 404s (24 Dec 2026) → nearest live equivalents.
+  "/glossary/arthritis": "/conditions/arthritis",
+  "/library/managing-arthritis": "/library",
+  "/library/managing-arthritis/work": "/guides/work-with-arthritis",
   "/tracker": "/resources/symptom-flare-tracker",
   "/pip": "/guides/benefits-pip",
   "/authors/louis-maxwell": "/authors/maxwell",

@@ -51,7 +51,7 @@ describe("chunkRecovery", () => {
       expect(canAutoReload()).toBe(true);
       expect(reloadOnce()).toBe(true);
       expect(replace).toHaveBeenCalledTimes(1);
-      expect(String(replace.mock.calls[0][0])).toMatch(/\/blog\/x\?_r=/);
+      expect(String(replace.mock.calls[0][0])).toBe("http://localhost/blog/x");
       expect(reloadOnce()).toBe(false);
       expect(replace).toHaveBeenCalledTimes(1);
       expect(canAutoReload(Date.now() + RELOAD_WINDOW_MS + 1)).toBe(true);

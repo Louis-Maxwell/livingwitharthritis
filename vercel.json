@@ -278,6 +278,21 @@
       "statusCode": 301
     },
     {
+      "source": "/glossary/arthritis",
+      "destination": "/conditions/arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/library/managing-arthritis",
+      "destination": "/library",
+      "statusCode": 301
+    },
+    {
+      "source": "/library/managing-arthritis/work",
+      "destination": "/guides/work-with-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/es/404",
       "destination": "/",
       "statusCode": 301

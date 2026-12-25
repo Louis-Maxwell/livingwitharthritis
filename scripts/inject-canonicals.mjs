@@ -462,6 +462,12 @@ function baseHeadDataFor(route, override) {
 const SITEMAP_PATHS = existsSync(resolve('public/sitemap.xml'))
   ? [...readFileSync(resolve('public/sitemap.xml'), 'utf8').matchAll(/<url>[\s\S]*?<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)]
       .map((m) => new URL(m[1]).pathname) : [];
+// GSC 24 Dec 2026: templated matrices/category archives were pruned from
+// the sitemap but stay live + prerendered; hub related-links must still
+// discover them via the prerender inventory, not the sitemap alone.
+const PRERENDER_PATHS = existsSync(resolve('src/data/prerender-routes.generated.json'))
+  ? JSON.parse(readFileSync(resolve('src/data/prerender-routes.generated.json'), 'utf8')) : [];
+const LINKABLE_PATHS = [...new Set([...SITEMAP_PATHS, ...PRERENDER_PATHS])];
 // Rendered-body snapshots (scripts/snapshot-rendered-bodies.mjs): each page's
 // own rendered content, used when its static data body is thin (soft-404 fix).
 // Cross-market terminology blocks (src/data/page-aeo.ts synonyms, exported by
@@ -780,7 +786,7 @@ function headDataForInner(route, override) {
 function augmentRelatedLinks(route, data) {
   if (!data || data.noindex) return data;
   const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
-  const children = SITEMAP_PATHS.filter((path) =>
+  const children = LINKABLE_PATHS.filter((path) =>
     (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
     (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
