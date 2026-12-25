@@ -53,7 +53,7 @@ const TrustCredibility = () => {
   return (
     <>
       <Helmet>
-        <title>Is Living With Arthritis Trustworthy? Sources & Review</title>
+        <title>Is Living With Arthritis Trustworthy? Sources {'&'} Review</title>
         <meta name="description" content="Is Living With Arthritis trustworthy? We are UK charity 1218461. See our registration, evidence sources and how each guide records its own review status." />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <meta property="og:title" content="Is Living With Arthritis Trustworthy? Sources & Review" />

@@ -50,7 +50,7 @@ export default function EditorialStandards() {
   return (
     <>
       <Helmet>
-        <title>Living With Arthritis: Editorial & Medical Review Standards</title>
+        <title>Living With Arthritis: Editorial {'&'} Medical Review Standards</title>
         <meta
           name="description"
           content="How Living With Arthritis writes and checks guides, the sources it uses, and how each page shows its review status, including when review is pending."
