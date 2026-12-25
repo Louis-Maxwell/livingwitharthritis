@@ -2003,3 +2003,16 @@ details[open] > :not(summary) {
     }
   }
 }
+
+/* Mobile/AEO top pages (Dec 2026): descriptor tables become single-column
+   cards below 640px; other article tables keep the scroll wrapper above. */
+@media (max-width: 639px) {
+  [data-mobile-card-tables="true"] .blog-prose table { display: block; overflow-x: visible; }
+  [data-mobile-card-tables="true"] .blog-prose thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  [data-mobile-card-tables="true"] .blog-prose tbody,
+  [data-mobile-card-tables="true"] .blog-prose tr,
+  [data-mobile-card-tables="true"] .blog-prose td { display: block; width: 100%; }
+  [data-mobile-card-tables="true"] .blog-prose tr { margin-bottom: 12px; border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 12px; }
+  [data-mobile-card-tables="true"] .blog-prose td { border: 0; padding: 4px 0; font-size: 1rem; line-height: 1.6; }
+  body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+}

@@ -87,7 +87,7 @@ export default function FaqAccordion({
           >
             <AccordionTrigger
               id={triggerId}
-              className="text-left font-display text-base md:text-lg font-semibold text-foreground hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-md"
+              className="min-h-12 text-left font-display text-base md:text-lg font-semibold text-foreground hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-md"
             >
               <span className="pr-2">{item.question}</span>
             </AccordionTrigger>
@@ -98,7 +98,7 @@ export default function FaqAccordion({
               <a
                 href={`#${anchorId}`}
                 aria-label={`Direct link to: ${item.question}`}
-                className="mt-3 flex w-fit min-h-6 items-center gap-1.5 rounded text-sm text-muted-foreground underline-offset-2 hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="mt-3 flex w-fit min-h-11 items-center gap-1.5 rounded text-sm text-muted-foreground underline-offset-2 hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <Link2 className="h-4 w-4" aria-hidden="true" />
                 Link to this answer

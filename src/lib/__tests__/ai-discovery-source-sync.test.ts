@@ -48,7 +48,9 @@ describe('source-aligned AI discovery', () => {
       const post = JSON.parse(read(`src/content/blog/posts/${slug}.json`));
       expect(text).toContain(post.direct_answer);
       expect(text).toContain(`https://livingwitharthritis.org.uk/blog/${slug}`);
-      if (post.editorial_review_note) expect(text).toContain(post.editorial_review_note);
+      // Attested editions supersede the editorial note (recordedReview.mjs strips it).
+      const head = JSON.parse(read('scripts/blog-head-data.json'))[`/blog/${slug}`]?.article;
+      if (head?.editorial_review_note) expect(text).toContain(head.editorial_review_note);
     }
   });
 
