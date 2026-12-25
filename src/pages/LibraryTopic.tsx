@@ -195,6 +195,31 @@ const LibraryTopic = () => {
                 )}
               </section>
             ))}
+            {topic.slug === "hip-pain" && (
+              <section aria-labelledby="hip-pain-sources">
+                <h2 id="hip-pain-sources" className="font-serif text-2xl font-semibold text-primary mb-4">
+                  Sources and references
+                </h2>
+                <ul className="list-disc ps-6 space-y-3">
+                  <li>
+                    <a href="https://www.nhs.uk/symptoms/hip-pain/" className="text-primary underline" rel="noopener noreferrer">NHS: Hip pain in adults</a>
+                    {". \"There are lots of possible causes of hip pain. It might be caused by a sudden injury or a longer-lasting problem such as arthritis.\" The NHS advises seeing a GP if \"hip pain is stopping you doing normal activities or affecting your sleep\". Page last reviewed 20 November 2025."}
+                  </li>
+                  <li>
+                    <a href="https://www.nhs.uk/conditions/bursitis/" className="text-primary underline" rel="noopener noreferrer">NHS: Bursitis</a>
+                    {". \"Bursitis can affect any joint, but it's most common in the shoulders, hips, elbows or knees.\""}
+                  </li>
+                  <li>
+                    <a href="https://www.nhs.uk/conditions/osteoarthritis/" className="text-primary underline" rel="noopener noreferrer">NHS: Osteoarthritis</a>
+                    {". \"Almost any joint can be affected by osteoarthritis, but the condition most often causes problems in the knees, hips and small joints of the hands.\""}
+                  </li>
+                  <li>
+                    <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations" className="text-primary underline" rel="noopener noreferrer">NICE NG226: Osteoarthritis in over 16s</a>
+                    {". \"the core treatments for the condition are therapeutic exercise and weight management (if appropriate), along with information and support.\""}
+                  </li>
+                </ul>
+              </section>
+            )}
             {seo?.extraSections?.map((section, i) => (
               <section key={`seo-extra-${i}`} aria-labelledby={`library-extra-${i}`}>
                 <h2 id={`library-extra-${i}`} className="font-serif text-2xl font-semibold text-primary mb-4">

@@ -3,17 +3,24 @@
     { "href": "/guides/arthritis-diagnosis-guide", "title": "How arthritis is diagnosed" },
     { "href": "/guides/first-rheumatology-appointment", "title": "How to prepare for your first rheumatology appointment" }
   ],
-  "/guides/benefits-pip": [
+  "/blog/pip-for-arthritis-uk": [
+    { "href": "/guides/benefits-pip", "title": "How to claim PIP for arthritis: step by step" },
     { "href": "/resources/pip-evidence-diary", "title": "Printable PIP evidence diary" },
-    { "href": "/guides/pip-assessment-arthritis", "title": "PIP assessment for arthritis" },
     { "href": "/blog/appeal-rejected-pip-arthritis", "title": "PIP Appeal Guide for Arthritis: Mandatory Reconsideration, Tribunal and How to Build a Strong Case" }
   ],
   "/blog/pip-for-arthritis-how-to-build-a-strong-application": [
-    { "href": "/guides/benefits-pip", "title": "Can you claim PIP for arthritis?" },
+    { "href": "/blog/pip-for-arthritis-uk", "title": "Can you get PIP for arthritis? Eligibility, points and evidence" },
+    { "href": "/guides/benefits-pip", "title": "How to claim PIP for arthritis: step by step" },
     { "href": "/resources/pip-evidence-diary", "title": "Printable PIP evidence diary" }
   ],
+  "/guides/benefits-pip": [
+    { "href": "/blog/pip-for-arthritis-uk", "title": "Can you get PIP for arthritis? Eligibility, points and evidence" },
+    { "href": "/resources/pip-evidence-diary", "title": "Printable PIP evidence diary" },
+    { "href": "/blog/appeal-rejected-pip-arthritis", "title": "PIP Appeal Guide for Arthritis: Mandatory Reconsideration, Tribunal and How to Build a Strong Case" }
+  ],
   "/resources/pip-evidence-diary": [
-    { "href": "/guides/benefits-pip", "title": "Can you claim PIP for arthritis?" },
+    { "href": "/blog/pip-for-arthritis-uk", "title": "Can you get PIP for arthritis? Eligibility, points and evidence" },
+    { "href": "/guides/benefits-pip", "title": "How to claim PIP for arthritis: step by step" },
     { "href": "/blog/appeal-rejected-pip-arthritis", "title": "PIP Appeal Guide for Arthritis: Mandatory Reconsideration, Tribunal and How to Build a Strong Case" }
   ],
   "/blog/hip-replacement-recovery-week-by-week": [

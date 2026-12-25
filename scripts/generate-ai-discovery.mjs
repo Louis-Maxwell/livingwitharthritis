@@ -238,7 +238,7 @@ export function buildCuratedLlms() {
     ['Questions and answers', '/faq'],
     ['Anti-inflammatory diet', '/blog/anti-inflammatory-diet'],
     ['Best supplements article', '/blog/best-supplements-arthritis-uk'],
-    ['PIP for arthritis', '/guides/benefits-pip'],
+    ['PIP for arthritis', '/blog/pip-for-arthritis-uk'],
     ['Hip pain', '/library/hip-pain'],
     ['Methotrexate', '/library/methotrexate'],
     ['Mediterranean vs anti-inflammatory diet', '/guides/mediterranean-diet-vs-anti-inflammatory-diet'],

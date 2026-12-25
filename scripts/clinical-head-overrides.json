@@ -59,11 +59,11 @@
     "summaryReviewNote": "Educational resource. This editorial safety update is not independent clinical review."
   },
   "/guides/mediterranean-diet-vs-anti-inflammatory-diet": {
-    "title": "Mediterranean Diet vs Anti-Inflammatory Diet: Differences",
-    "description": "Is the Mediterranean diet the same as an anti-inflammatory diet? Compare the foods, the overlap with AIP, and what NICE says for arthritis.",
+    "title": "Mediterranean vs Anti-Inflammatory vs AIP Diet Compared",
+    "description": "Mediterranean vs anti-inflammatory diet, plus AIP: how they differ, where they overlap and what NICE says about diet and arthritis. No diet is a cure.",
     "breadcrumb": "Mediterranean Diet vs Anti-Inflammatory Diet",
-    "question": "Is the Mediterranean diet the same as an anti-inflammatory diet?",
-    "answer": "No. A Mediterranean-style diet is a recognisable eating pattern based on vegetables, fruit, wholegrains, beans, nuts and unsaturated oils. \"Anti-inflammatory diet\" is a broad label with no single agreed definition, so two plans using that label can differ. They often share similar foods, but the label does not prove that a diet will reduce arthritis pain. NICE says there is no strong evidence that changing diet will benefit rheumatoid arthritis, although Mediterranean principles can be encouraged. The autoimmune protocol, or AIP, diet is a stricter elimination approach and is not the same as Mediterranean eating.",
+    "question": "Mediterranean vs anti-inflammatory diet: are they the same?",
+    "answer": "No. A Mediterranean-style diet is an eating pattern based on vegetables, fruit, wholegrains, beans, nuts and unsaturated oils, while \"anti-inflammatory diet\" is a broad label with no single agreed definition, and AIP (the autoimmune protocol) is a strict elimination diet. NICE says there is no strong evidence that changing diet will benefit rheumatoid arthritis, although Mediterranean principles can be encouraged, and food changes do not replace arthritis treatment.",
     "updatedAt": "2026-11-25",
     "faqs": [
       {

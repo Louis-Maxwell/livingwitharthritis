@@ -61,7 +61,7 @@ export const ROUTE_TITLE_OVERRIDES: Record<string, string> = {
   "/library/selenium": "Selenium for Arthritis: Supplement Evidence & Safety",
   "/library/adalimumab": "Adalimumab for Arthritis: Biologic Treatment & Safety",
   "/library/colchicine": "Colchicine for Gout: Uses, Side Effects & Safety (UK)",
-  "/library/hip-pain": "Hip Pain: Common Causes, Treatment and When to Get Help",
+  "/library/hip-pain": "Causes of Hip Pain and Treatment: When to Get Help",
   "/library/pins-needles": "Pins and Needles in Hands: Causes & When to Get Help",
   "/library/scleroderma": "Scleroderma: Symptoms, Diagnosis & Treatment Explained",
   "/library/shoulder-exercises": "Shoulder Exercises: Mobility, Strength & Safety Guide",

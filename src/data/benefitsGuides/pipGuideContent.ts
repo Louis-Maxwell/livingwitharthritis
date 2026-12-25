@@ -5,17 +5,17 @@
  * 8/12 point thresholds from the DWP PIP assessment guide part 1). Clinically reviewed by Louis Maxwell (HCPC PH128483).
  */
 
-export const PIP_GUIDE_TITLE = "Can you claim PIP for arthritis?";
+export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
 
-export const PIP_GUIDE_META_TITLE = "Can You Claim PIP for Arthritis? UK Points and Steps";
+export const PIP_GUIDE_META_TITLE = "How to Claim PIP for Arthritis: Step-by-Step UK Guide";
 
-export const PIP_GUIDE_DESCRIPTION = "Can you claim PIP with arthritis? Eligibility depends on daily living and mobility, not the diagnosis alone. Points, rates, evidence and how to claim.";
+export const PIP_GUIDE_DESCRIPTION = "How to claim PIP for arthritis, step by step: the phone call, the PIP2 'How your disability affects you' form, points, the assessment and appeals.";
 
-export const PIP_GUIDE_QUICK_ANSWER = "Yes. You can claim PIP if arthritis affects daily living or moving around. The diagnosis alone does not decide it, PIP is not means-tested, and you can claim whether or not you work. Daily living and mobility are scored separately: 8 points is the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.";
+export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
 export const PIP_GUIDE_ANSWER =
-  "Yes. You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around, not from the diagnosis alone. PIP is non-means-tested, and you can claim whether or not you work. 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.";
-export const PIP_GUIDE_CHECKED = "Rates, claim steps and the PIP new claims phone line checked on GOV.UK on 25 December 2026.";
+  "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.";
+export const PIP_GUIDE_CHECKED = ""; // No historical source-check record retained.
 
 /** Numbered claim steps: rendered as the visible <ol> and as HowTo JSON-LD. */
 export const PIP_HOWTO_STEPS: { id: string; name: string; text: string }[] = [
@@ -93,20 +93,9 @@ ${PIP_ACTIVITY_ROWS.map((r) => `<tr><th scope="row">${escHtml(r.activity)}</th><
 
 export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:</strong> <a href="https://www.gov.uk/pip" rel="noopener">GOV.UK: Personal Independence Payment</a>, <a href="https://www.gov.uk/pip/how-to-claim" rel="noopener">GOV.UK: How to claim PIP</a>, the <a href="https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process" rel="noopener">DWP PIP assessment guide</a> and the DWP <a href="https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027" rel="noopener">benefit and pension rates 2026 to 2027</a>. Benefit rules can change, so always check the official pages before you claim.</p>
 
-<p class="answer-first"><strong>Can you claim PIP for arthritis?</strong> Yes. You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around, not from the diagnosis alone. PIP is non-means-tested, and you can claim whether or not you work. 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.</p>
+<p><strong>Before you apply:</strong> if you are still deciding whether arthritis may qualify, read <a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a>. That page is about eligibility, including rates checked against GOV.UK. This page is the claim itself. Use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form.</p>
 
-<p>Use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> to record daily living and mobility for two to four weeks before you fill in the form. For knee-specific osteoarthritis examples, see <a href="/blog/pip-osteoarthritis-both-knees">PIP for osteoarthritis in both knees</a>.</p>
-
-<h2 id="key-points">Key points</h2>
-<ul>
-<li>PIP is not means-tested. Income and savings are not the test.</li>
-<li>Daily living and mobility are scored separately.</li>
-<li>8 points is the standard rate of that part; 12 points is the enhanced rate.</li>
-<li>New claims in Scotland use Adult Disability Payment.</li>
-</ul>
-
-<p>Arthritis can make ordinary tasks harder, slower or more painful: getting dressed, cooking a meal, washing, managing tablets or walking to the shops. Personal Independence Payment (PIP) exists to help with the extra costs that come with this. Many people with arthritis are eligible but never claim, or are turned down because their form did not show the real impact. This guide covers eligibility and the claim itself, from checking whether you qualify to challenging a decision.</p>
-<p>This hub has not had a separate specialist welfare-rights review. For a decision about your own claim, get advice from Citizens Advice or a local welfare rights service. Clinical comments on this page are general arthritis context only.</p>
+<p>Arthritis can make ordinary tasks harder, slower or more painful: getting dressed, cooking a meal, washing, managing tablets or walking to the shops. Personal Independence Payment (PIP) exists to help with the extra costs that come with this. Many people with arthritis are eligible but never claim, or are turned down because their form did not show the real impact. This guide covers the whole process, from checking whether you qualify to challenging a decision, so you know what to expect at each stage.</p>
 
 <h2 id="what-pip-is">What is PIP, and what is it not?</h2>
 <ul>
@@ -154,9 +143,6 @@ export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:
 </table>
 <p>If you move between Scotland and England or Wales, GOV.UK says you must tell the relevant agency and make a new claim for the other benefit. For example, if you move from England or Wales to Scotland, your PIP stops 13 weeks after you move, so apply for ADP as soon as possible.</p>
 
-<h2 id="still-working">Can you claim PIP if you still work?</h2>
-<p>Yes. PIP can be claimed if you work. GOV.UK says the amount you get is not affected by your income or savings, and PIP is not an out-of-work benefit. What matters is how arthritis affects everyday tasks or getting around, including whether you can do those tasks safely, repeatedly, to an acceptable standard and in a reasonable time.</p>
-
 <h2 id="points">How does the PIP points system work?</h2>
 <p>PIP is assessed against 12 activities: 10 daily living activities and 2 mobility activities. Each activity has a list of statements (called descriptors) worth different points. The PIP regulations set the thresholds, and the DWP assessment guide confirms them: 8 points for the standard rate and 12 points for the enhanced rate of each part.</p>
 <ul>
@@ -179,7 +165,7 @@ export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:
 <li><strong>repeatedly</strong>, as often as is reasonably needed</li>
 <li><strong>in a reasonable time</strong>, which means no more than twice as long as someone without your condition would normally take</li>
 </ul>
-<p>So if you can get dressed, but it takes you 40 minutes and leaves you exhausted and in pain, or you can walk 50 metres once but not again that day, you should explain that. Arthritis examples of the reliably test include grip that fails after a few minutes, morning stiffness that delays washing and dressing, flares that make a task unsafe on some days, and needing to rest after walking.</p>
+<p>So if you can get dressed, but it takes you 40 minutes and leaves you exhausted and in pain, or you can walk 50 metres once but not again that day, you should explain that.</p>
 
 <h3 id="fluctuating">Flares and fluctuating arthritis</h3>
 <p>The regulations look at which descriptor applies on <strong>more than 50% of days</strong> over the relevant period. If different descriptors apply on different days and none reaches 50% on its own, but scoring descriptors together cover more than half the days, the descriptor that applies for the highest proportion of days is used. In practice, describe what a typical week and month look like: how many bad days, what you can and cannot do on them, and how long flares last. A diary is the best way to show this; use our <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a>.</p>
@@ -190,19 +176,10 @@ export const PIP_GUIDE_HTML = `<p class="checked-note"><strong>Official sources:
 <h2 id="arthritis-examples">How can arthritis affect each PIP activity?</h2>
 <p>PIP scores 12 activities. This table lists each one, as named in the DWP assessment guide, with examples of what people with arthritis often need to describe. Only include what is true for you.</p>
 ${PIP_ACTIVITY_TABLE_HTML}
-<p>Aids can count. Describe the aid you use or need, even if you have not been given one yet. Do not treat these examples as a promised points score.</p>
-
-<h3 id="hands">Hands</h3>
-<p>Arthritis in the hands can affect preparing food, dressing, washing, and managing tablets or packaging. Say whether you can open blister packs, grip pans, do up buttons or lift a cup reliably, and how long those tasks take.</p>
-
-<h3 id="knees-hips">Knees and hips</h3>
-<p>Arthritis in the knees or hips can affect moving around, stairs, washing, dressing, and getting on and off the toilet. For knee-specific osteoarthritis detail, read <a href="/blog/pip-osteoarthritis-both-knees">PIP for osteoarthritis in both knees</a>.</p>
 
 <h2 id="claim">How do I claim PIP for arthritis, step by step?</h2>
 ${PIP_HOWTO_HTML}
 <p>You can ask for someone to join your call or to call on your behalf (you need to be with them). You may also be able to get a home visit from a DWP officer to help with your claim; ask when you call.</p>
-<h3 id="before-the-call">What to have ready before the call</h3>
-<p>GOV.UK lists: your contact details, date of birth, National Insurance number if you have one, bank or building society details, your doctor or health worker's name, address and telephone number, and dates for time spent in a care home, hospital, or abroad for more than 4 weeks.</p>
 
 <h2 id="form">Filling in the form: practical tips</h2>
 <ul>
@@ -235,17 +212,7 @@ ${PIP_HOWTO_HTML}
 <li><strong>Mandatory reconsideration.</strong> Ask DWP to look at the decision again, usually within one month of the date on your decision letter. It is free.</li>
 <li><strong>Appeal to a tribunal.</strong> If you are still unhappy, appeal to the Social Security and Child Support Tribunal within one month of your mandatory reconsideration notice. It is free and independent of DWP.</li>
 </ol>
-<p>Our step-by-step <a href="/blog/appeal-rejected-pip-arthritis">PIP appeal guide</a> explains how to build a strong challenge. In Scotland, ADP decisions are challenged through Social Security Scotland; in Northern Ireland, through the Department for Communities and The Appeals Service. Get welfare-rights advice if you can. This charity does not decide benefit claims.</p>
-
-<h2 id="other-benefits">What other benefits might apply?</h2>
-<p>This hub is about PIP. Other support depends on age, nation and circumstances:</p>
-<ul>
-<li>Attendance Allowance, if you are over State Pension age and need help with personal care. See <a href="/guides/pip-vs-attendance-allowance">PIP vs Attendance Allowance</a>.</li>
-<li>Adult Disability Payment for new claims in Scotland.</li>
-<li>Disability Living Allowance for children.</li>
-<li>Work-related benefits, which have separate rules.</li>
-</ul>
-<p>For a wider overview, read the <a href="/faq/arthritis-disability-benefits-uk">arthritis disability benefits FAQ</a> and <a href="/faq/what-benefits-can-you-get-for-arthritis">what benefits you can get for arthritis</a>.</p>
+<p>Our step-by-step <a href="/blog/appeal-rejected-pip-arthritis">PIP appeal guide</a> explains how to build a strong challenge. In Scotland, ADP decisions are challenged through Social Security Scotland; in Northern Ireland, through the Department for Communities and The Appeals Service.</p>
 
 <h2 id="what-pip-unlocks">What else can a PIP award help you get?</h2>
 <p>GOV.UK lists extra help linked to PIP. Depending on your award, this can include:</p>
@@ -269,7 +236,7 @@ ${PIP_HOWTO_HTML}
 </ul>
 
 <p>If this guide helped you, you can help keep free arthritis information available: <a href="/ways-to-help">volunteer, fundraise or partner with us</a>, or <a href="/donate">support our charity with a donation</a>.</p>
-<p>Stay on this page for eligibility and the application, and use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> while you fill in the form. Related pages: <a href="/guides/pip-assessment-arthritis">PIP assessment</a>, <a href="/blog/pip-for-arthritis-how-to-build-a-strong-application">building a strong PIP application</a>, and <a href="/blog/expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild">whether to apply if arthritis is mild</a>.</p>
+<p>If you are not sure whether to apply, <a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a> covers eligibility. Stay on this page for the application itself, and use the <a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a> while you fill in the form.</p>
 <h2 id="sources">Sources and further reading</h2>
 <ul>
 <li><a href="https://www.gov.uk/pip" rel="noopener">GOV.UK: Personal Independence Payment (full guide)</a></li>
@@ -288,11 +255,7 @@ ${PIP_HOWTO_HTML}
 
 export const PIP_GUIDE_FAQS: { question: string; answer: string }[] = [
   { question: "Can I get PIP for arthritis?", answer: "Yes, if arthritis makes everyday tasks or getting around difficult on most days, expected to last at least 12 months from when it started. PIP is based on effects, not diagnosis. Check GOV.UK rules." },
-  { question: "Can you claim PIP for osteoarthritis?", answer: "Yes, if osteoarthritis affects daily living or moving around. The diagnosis alone does not decide the claim. Describe how joints such as knees, hips or hands affect named PIP activities on typical days and flare days." },
-  { question: "Can I claim PIP for osteoarthritis and still work?", answer: "Yes. PIP can be claimed if you work. GOV.UK says you can get PIP even if you are working, have savings, or get most other benefits. What matters is how osteoarthritis affects everyday tasks or getting around, including whether you can do those tasks reliably." },
-  { question: "Can I claim PIP for arthritis in my hands or knees?", answer: "You can claim if arthritis in your hands, knees or other joints affects daily living or mobility. Hands often affect cooking, dressing, washing and managing tablets. Knees and hips often affect walking, stairs, washing and using the toilet. Aids can count. No diagnosis promises a points score." },
-  { question: "How do I claim PIP for osteoarthritis?", answer: "In England and Wales, start a PIP claim with the Department for Work and Pensions, usually by phone, then complete the How your disability affects you form. Describe each affected activity, the help or aids you need, and how symptoms change on typical days and flare days. In Scotland, new claims use Adult Disability Payment." },
-  { question: "What is the PIP new claims phone number?", answer: "In England and Wales, call DWP on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm, or write to Freepost DWP PIP 1. Checked on GOV.UK, 25 December 2026." },
+  { question: "What is the PIP new claims phone number?", answer: "In England and Wales, call DWP on 0800 917 2222 (Relay UK: 18001 then 0800 917 2222), Monday to Friday, 8am to 5pm, or write to Freepost DWP PIP 1. Checked on GOV.UK, 11 November 2026." },
   { question: "What is the PIP2 form?", answer: "PIP2 is the \"How your disability affects you\" form. DWP sends it after you start your claim, as an online link or by post (usually within 2 weeks). You should return it within 1 month; contact the PIP enquiry line if you need more time." },
   { question: "How many points do I need for PIP?", answer: "Daily living and mobility are scored separately. In each part, 8 to 11 points gives the standard rate and 12 or more gives the enhanced rate, according to the DWP PIP assessment guide." },
   { question: "How much PIP could I get in 2026/27?", answer: "The daily living part is £76.70 a week (standard) or £114.60 (enhanced). The mobility part is £30.30 (standard) or £80 (enhanced). Check the linked GOV.UK sources for current figures." },

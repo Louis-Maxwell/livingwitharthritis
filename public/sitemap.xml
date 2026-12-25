@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/resources/symptom-flare-tracker</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/resources/flare-action-plan</loc>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/editorial-standards</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/disclaimer</loc>
@@ -438,7 +438,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/exercises/tai-chi-for-balance</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/exercises/tai-chi-for-arthritis</loc>
@@ -474,7 +474,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/trust</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/community</loc>
@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/guides/diet</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/guides/exercise</loc>
@@ -742,7 +742,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/arthritis-waiting-list-help</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/tools/waiting-time</loc>
@@ -1986,6 +1986,13 @@
     <lastmod>2026-12-18</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-arthritis-diet-plan-7-day-anti-inflammatory-meal-guide.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/cover-can-you-claim-pip-for-osteoarthritis.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3753,6 +3760,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/cover-pip-for-arthritis-uk.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livingwitharthritis.org.uk/blog/arthritis-and-diet-myths-uk</loc>
     <lastmod>2026-12-18</lastmod>
     <image:image>
@@ -3817,7 +3831,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/rheumatology-waiting-times-uk</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-rheumatology-waiting-times-uk.webp</image:loc>
     </image:image>
@@ -5217,7 +5231,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-best-supplements-joint-pain.webp</image:loc>
     </image:image>

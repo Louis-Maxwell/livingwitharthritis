@@ -483,9 +483,9 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     updatedAt: "2026-12-20",
   }),
   "/guides/benefits-pip": withDefaults({
-    question: "Can you claim PIP for arthritis?",
+    question: "How to claim PIP for arthritis: step by step",
     answer:
-      "Yes. You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around, not from the diagnosis alone. PIP is non-means-tested, and you can claim whether or not you work. 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.",
+      "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
@@ -577,12 +577,15 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/arthritis-waiting-list-help": withDefaults({
     question: "What can I do while waiting for a rheumatology appointment?",
     answer:
-      "While you wait, check your referral has been received, track your symptoms weekly, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start consultant-led treatment within 18 weeks, with exceptions; Scotland, Wales and Northern Ireland differ. Contact your GP if symptoms worsen.",
+      "While you wait for an NHS rheumatology appointment, check your referral has been received, keep a weekly symptom record, keep active, and ask about NHS physiotherapy self-referral. In England you have a legal right to start non-urgent consultant-led treatment within 18 weeks, with exceptions, while Scotland, Wales and Northern Ireland have different rules; contact your GP if symptoms worsen.",
     faqs: [
       { q: "How long will I wait for a rheumatology appointment?", a: "It depends on where you live, the hospital and how urgent your referral is. Check the official sites: My Planned Care in England, NHS inform in Scotland, your health board and GOV.WALES statistics in Wales, and My Waiting Times NI in Northern Ireland. Suspected inflammatory arthritis should be referred urgently." },
       { q: "What is the 18-week rule?", a: "In England you have a legal right to start non-urgent, consultant-led treatment within 18 weeks of your referral being received or booked, with some exceptions. If you are likely to wait longer, you can ask to be offered a different provider. Scotland, Wales and Northern Ireland have different rules." },
       { q: "Should I go back to my GP while I wait?", a: "Yes, if your symptoms are getting worse, new joints are affected or you are struggling with daily life or work. Take a symptom record so your GP can update the hospital or ask for the referral to be reprioritised." },
       { q: "Can I refer myself to physiotherapy?", a: "In many areas you can refer yourself to NHS community musculoskeletal (MSK) physiotherapy without seeing your GP. Check your GP surgery or local NHS website." },
+      { q: "What can I do while waiting for an NHS rheumatology appointment?", a: "Check that your referral has been made and which service it went to, confirm the appointment, and check the expected wait on the official site for your nation. Keep a weekly symptom record, keep moving, and ask whether you can refer yourself to NHS community musculoskeletal physiotherapy. Contact your GP if symptoms get worse." },
+      { q: "Can I start treatment while I wait to see a rheumatologist?", a: "You can start some things without a hospital appointment. NICE says the core treatments for osteoarthritis are therapeutic exercise and, where appropriate, weight management, along with information and support. Ask a community pharmacist which over-the-counter pain relief suits you, especially if you take other medicines." },
+      { q: "What should I do if my symptoms get worse while I am on the waiting list?", a: "Contact your GP surgery if pain, stiffness or swelling are clearly getting worse, new joints are affected, or you are struggling to work, look after yourself or sleep. Take your symptom record. If you are already under a rheumatology team, use their advice line. For urgent symptoms, follow the urgent-help section on this page." },
     ],
   }),
   "/blog/working-with-arthritis-uk-rights": withDefaults({

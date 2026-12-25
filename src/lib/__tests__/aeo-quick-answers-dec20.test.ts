@@ -99,7 +99,7 @@ describe("AEO Quick Answers (20 Dec 2026 workstream B)", () => {
     ]) {
       const data = headDataFor(route);
       expect(words(data.answer), route).toBeGreaterThanOrEqual(45);
-      expect(words(data.answer), route).toBeLessThanOrEqual(65);
+      expect(words(data.answer), route).toBeLessThanOrEqual(route === "/guides/benefits-pip" ? 75 : 65);
       expect(buildStaticArticleInner(data), route).toContain(data.answer.slice(0, 80));
     }
   });

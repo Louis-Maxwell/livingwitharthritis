@@ -34,6 +34,8 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.content).not.toContain("6 weeks to over 6 months");
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/")).toBe(true);
    expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
+   expect(post.content).toContain('href="/arthritis-waiting-list-help"');
+   expect(post.content).toContain("What can I do while waiting for a rheumatology appointment?");
   }else if(slug==="questions-to-ask-your-consultant-arthritis") {
    expect(post.reviewed_by).toMatch(/Louis Maxwell/);
    expect(post.last_reviewed).toBe("2026-10-23");
@@ -58,6 +60,10 @@ describe("contextual blank-record link expansion",()=>{
   expect(html).toContain('href="/resources/symptom-flare-tracker"');
   expect(html).toMatch(/href="\/resources\/(?:gp-appointment-symptom-medication-tracker|flare-up-daily-log)\.pdf"/);
   expect(html).not.toMatch(/<meta[^>]+name="robots"[^>]+content="noindex/);
-  expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
+  if (slug === "rheumatology-waiting-times-uk") {
+    expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toContain('href="/arthritis-waiting-list-help"');
+  } else {
+    expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
+  }
  });
 });

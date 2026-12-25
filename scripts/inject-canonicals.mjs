@@ -1106,7 +1106,9 @@ export function buildJsonLd(route, url, d) {
     url,
     name: d.title,
     headline: article?.title || d.question || d.title,
-    description: d.description,
+    description: route === "/blog/pip-for-arthritis-uk"
+      ? "Revised on 18 November 2026 after an editorial source check. Not a fresh specialist welfare-rights or qualified clinical review."
+      : d.description,
     inLanguage: "en-GB",
     isPartOf: { "@id": `${BASE}/#website` },
     about: geo.about ? geo.about
@@ -1138,7 +1140,9 @@ export function buildJsonLd(route, url, d) {
   });
   if (article) graphs.push({
     "@context": "https://schema.org", "@type": "Article", "@id": `${url}#article`,
-    headline: article.title, description: d.description, image: d.ogImage,
+    headline: article.title, description: route === "/blog/pip-for-arthritis-uk"
+      ? "Revised on 18 November 2026 after an editorial source check. Not a fresh specialist welfare-rights or qualified clinical review."
+      : d.description, image: d.ogImage,
     datePublished: article.date, dateModified: article.updated_at || article.date,
     author, reviewedBy: reviewer, publisher: { "@id": `${BASE}/#organization` },
     mainEntityOfPage: { "@id": `${url}#webpage` }, inLanguage: "en-GB",

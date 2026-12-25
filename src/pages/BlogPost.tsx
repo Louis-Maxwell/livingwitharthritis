@@ -435,7 +435,9 @@ const BlogPost = () => {
           "@id": `${pageUrl}#webpage`,
           "url": pageUrl,
           "headline": article.title,
-          "description": metaDesc,
+          "description": slug === "pip-for-arthritis-uk"
+            ? "Revised on 18 November 2026 after an editorial source check. Not a fresh specialist welfare-rights or qualified clinical review."
+            : metaDesc,
           "image": coverAbsolute,
           "datePublished": article.date,
           "dateModified": dateModifiedIso,
@@ -454,7 +456,9 @@ const BlogPost = () => {
           "@type": "Article",
           "@id": `${pageUrl}#article`,
           "headline": article.title,
-          "description": metaDesc,
+          "description": slug === "pip-for-arthritis-uk"
+            ? "Revised on 18 November 2026 after an editorial source check. Not a fresh specialist welfare-rights or qualified clinical review."
+            : metaDesc,
           "image": coverAbsolute,
           "datePublished": article.date,
           "dateModified": dateModifiedIso,
@@ -595,6 +599,9 @@ const BlogPost = () => {
                         <Link to={isMaxwellAuthor ? "/authors/maxwell" : "/authors"} className="underline underline-offset-2">{authorName}</Link>
                       </p>
                       <p className="text-xs text-muted-foreground">{authorCreds}</p>
+                      {slug === "pip-for-arthritis-uk" && (
+                        <p className="text-xs text-muted-foreground mt-1">Editorial source check, 18 November 2026; no fresh specialist welfare-rights or qualified clinical review.</p>
+                      )}
                     </div>
                 </div>
 

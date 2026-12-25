@@ -22,9 +22,14 @@ describe('current turmeric evidence', () => {
       expect(data.answer).toBe(post.direct_answer);
       const html = buildStaticArticleInner(data);
       expect(html).toContain('little or no');
-      expectRecordedReviewFooter(html);
-      expect(html).not.toContain('Awaiting separate clinical review');
-      expect(html).not.toContain('Written and reviewed by');
+      if (post.slug === 'best-supplements-joint-pain') {
+        expect(html).toContain('Author self-review by Louis Maxwell');
+        expect(html).not.toContain('Clinically reviewed by');
+      } else {
+        expectRecordedReviewFooter(html);
+        expect(html).not.toContain('Awaiting separate clinical review');
+        expect(html).not.toContain('Written and reviewed by');
+      }
     });
   }
   it('limits the new review to knee OA and describes uncertainty', () => {

@@ -170,6 +170,14 @@ export default function TaiChiForBalance() {
         </div>
       </PageHero>
 
+      <aside className="callout container mx-auto px-6 md:px-12 max-w-[1200px] py-6">
+        <p>
+          <strong>Prefer to stay seated?</strong> If standing for long is painful or you feel unsteady, try our{" "}
+          <Link to="/exercises/seated-tai-chi-for-arthritis" className="text-primary underline">seated tai chi routine for arthritis</Link>
+          , a 13-minute chair-based routine that needs no equipment.
+        </p>
+      </aside>
+
       {/* Hero image */}
       <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
@@ -226,6 +234,12 @@ export default function TaiChiForBalance() {
                       <div className="min-w-0">
                         <h3 className="font-display text-xl md:text-2xl font-semibold mb-3">{m.name}</h3>
                         <p className="text-foreground/90 leading-relaxed mb-3"><span className="font-medium text-foreground">How:</span> {m.how}</p>
+                        {m.anim === "brush-knee" && (
+                          <p className="text-foreground/90 leading-relaxed mb-3">
+                            For a full routine you can do sitting down, follow our{" "}
+                            <Link to="/exercises/seated-tai-chi-for-arthritis" className="text-primary underline">seated tai chi for arthritis</Link>.
+                          </p>
+                        )}
                         <p className="text-sm text-muted-foreground leading-relaxed"><span className="font-medium text-foreground">Why it helps:</span> {m.why}</p>
                       </div>
                       <div className="md:sticky md:top-4">
@@ -324,6 +338,12 @@ export default function TaiChiForBalance() {
               <Card key={f.q} className="p-6 border border-border/40">
                 <h3 className="font-display text-lg font-semibold mb-2">{f.q}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{f.a}</p>
+                {f.q === "Is tai chi safe if I have severe arthritis?" && (
+                  <p className="text-sm text-muted-foreground leading-relaxed mt-2">
+                    You can also follow the full{" "}
+                    <Link to="/exercises/seated-tai-chi-for-arthritis" className="text-primary underline">seated tai chi routine for knee and hip arthritis</Link>.
+                  </p>
+                )}
               </Card>
             ))}
           </div>

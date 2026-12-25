@@ -248,9 +248,9 @@ describe("resolveSeoRedirect", () => {
     );
   });
 
-  it("301s consolidated PIP eligibility articles onto the benefits hub", () => {
-    expect(resolveSeoRedirect("/blog/pip-for-arthritis-uk")).toBe("/guides/benefits-pip");
-    expect(resolveSeoRedirect("/blog/can-you-claim-pip-for-osteoarthritis")).toBe("/guides/benefits-pip");
+  it("keeps the PIP eligibility articles live beside the claim hub", () => {
+    expect(resolveSeoRedirect("/blog/pip-for-arthritis-uk")).toBeNull();
+    expect(resolveSeoRedirect("/blog/can-you-claim-pip-for-osteoarthritis")).toBeNull();
     expect(resolveSeoRedirect("/benefits-pip")).toBe("/guides/benefits-pip");
   });
 

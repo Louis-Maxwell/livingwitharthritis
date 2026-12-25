@@ -329,12 +329,12 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
     ],
   },
   "hip-pain": {
-    title: "Hip Pain: Common Causes, Treatment and When to Get Help",
+    title: "Causes of Hip Pain and Treatment: When to Get Help",
     description:
-      "Hip pain can come from the joint, bursitis, tendons or the lower back. See common causes, treatments, and when hip pain needs urgent help.",
-    h1: "What causes hip pain, and how is it treated?",
+      "Hip pain causes, from osteoarthritis and bursitis to referred back pain, plus treatments that can help and signs you should see a GP or get urgent help.",
+    h1: "Hip pain: causes, treatment and when to get help",
     related: [
-      { label: "Hip arthritis", href: "/conditions/hip-arthritis" },
+      { label: "Hip arthritis guide", href: "/conditions/hip-arthritis" },
       { label: "Hip arthritis treatment", href: "/conditions/hip-arthritis/treatment" },
       { label: "Hip exercises for osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis" },
       { label: "Swimming for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },

@@ -90,8 +90,12 @@ export function buildLibraryHeadData() {
             .map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
             .join("")}`
         : "";
+    const hipPainSources =
+      topic.slug === "hip-pain"
+        ? `<h2>Sources and references</h2><ul><li><a href="https://www.nhs.uk/symptoms/hip-pain/">NHS: Hip pain in adults</a>. "There are lots of possible causes of hip pain. It might be caused by a sudden injury or a longer-lasting problem such as arthritis." The NHS advises seeing a GP if "hip pain is stopping you doing normal activities or affecting your sleep". Page last reviewed 20 November 2025.</li><li><a href="https://www.nhs.uk/conditions/bursitis/">NHS: Bursitis</a>. "Bursitis can affect any joint, but it's most common in the shoulders, hips, elbows or knees."</li><li><a href="https://www.nhs.uk/conditions/osteoarthritis/">NHS: Osteoarthritis</a>. "Almost any joint can be affected by osteoarthritis, but the condition most often causes problems in the knees, hips and small joints of the hands."</li><li><a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226: Osteoarthritis in over 16s</a>. "the core treatments for the condition are therapeutic exercise and weight management (if appropriate), along with information and support."</li></ul>`
+        : "";
     const bodyHtml =
-      [...topic.sections, ...extra].map(sectionHtml).join("") + faqHtml;
+      [...topic.sections, ...extra].map(sectionHtml).join("") + hipPainSources + faqHtml;
 
     data[route] = {
       title,

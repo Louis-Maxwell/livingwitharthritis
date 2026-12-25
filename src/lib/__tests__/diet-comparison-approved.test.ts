@@ -15,6 +15,8 @@ describe('approved diet comparison correction', () => {
     expect(article.faqs).toEqual(head.faqs);
     expect(article.answer).toBe(head.answer);
     expect(article.metaDescription).toBe(head.description);
+    expect(article.title).toBe("Mediterranean vs Anti-Inflammatory vs AIP Diet Compared");
+    expect(article.h1).toBe("Mediterranean vs anti-inflammatory diet: are they the same?");
     expect(body).toContain('Earlier review dates do not attest to this revision');
     expect(body).not.toContain('Last reviewed 11 July 2026');
   });

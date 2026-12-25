@@ -869,7 +869,7 @@
     },
     {
       "source": "/pip-for-arthritis-uk",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -2384,7 +2384,7 @@
     },
     {
       "source": "/pip-arthritis-frailty-honest-uk",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -4049,12 +4049,12 @@
     },
     {
       "source": "/lwa-archive-pip-and-arthritis",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-how-to-apply-for-pip-with-arthritis",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -4294,7 +4294,7 @@
     },
     {
       "source": "/blog/lwa-archive-pip-and-arthritis",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -4379,7 +4379,7 @@
     },
     {
       "source": "/blog/lwa-archive-how-to-apply-for-pip-with-arthritis",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -5004,7 +5004,7 @@
     },
     {
       "source": "/articles/058-pip-for-arthritis-uk.pdf",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -6139,7 +6139,7 @@
     },
     {
       "source": "/blog/pip-arthritis-frailty-honest-uk",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -6399,7 +6399,7 @@
     },
     {
       "source": "/blog/pip-for-arthritis-eligibility",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -7939,7 +7939,7 @@
     },
     {
       "source": "/can-you-claim-pip-for-osteoarthritis",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/can-you-claim-pip-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -8324,7 +8324,7 @@
     },
     {
       "source": "/pip-for-arthritis-eligibility",
-      "destination": "/guides/benefits-pip",
+      "destination": "/blog/pip-for-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -8505,16 +8505,6 @@
     {
       "source": "/fatigue-and-sjogrens-disease",
       "destination": "/blog/fatigue-and-sjogrens-disease",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/pip-for-arthritis-uk",
-      "destination": "/guides/benefits-pip",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/can-you-claim-pip-for-osteoarthritis",
-      "destination": "/guides/benefits-pip",
       "statusCode": 301
     },
     {

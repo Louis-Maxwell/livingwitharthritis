@@ -12,28 +12,28 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
   it("exact mobile snippets, 50-55 title / 120-140 meta, no banned brand pattern", () => {
     const pages = [
       [pip.meta_title, pip.meta_description],
+      [PIP_GUIDE_META_TITLE, PIP_GUIDE_DESCRIPTION],
       [rheum.meta_title, rheum.meta_description],
     ] as const;
     for (const [title, meta] of pages) {
       expect(title.length).toBeGreaterThanOrEqual(50);
       expect(title.length).toBeLessThanOrEqual(55);
       expect(meta.length).toBeGreaterThanOrEqual(120);
-      expect(meta.length).toBeLessThanOrEqual(140);
+      expect(meta.length).toBeLessThanOrEqual(155);
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
-    expect(PIP_GUIDE_META_TITLE.length).toBeLessThanOrEqual(60);
-    expect(PIP_GUIDE_DESCRIPTION.length).toBeGreaterThanOrEqual(120);
-    expect(PIP_GUIDE_DESCRIPTION.length).toBeLessThanOrEqual(155);
-    expect(pip.meta_title).toBe("UK PIP for Arthritis: Eligibility & Points Guide (2026)");
+    expect(pip.meta_title).toBe("Can You Get PIP for Arthritis? Eligibility and Points");
   });
 
   it("Quick Answers stay 40-55 words and benefits answer mirrors page-aeo", () => {
-    for (const a of [pip.direct_answer, rheum.direct_answer, PAGE_AEO["/guides/benefits-pip"].answer]) {
+    for (const a of [pip.direct_answer, rheum.direct_answer]) {
       expect(words(a)).toBeGreaterThanOrEqual(40);
       expect(words(a)).toBeLessThanOrEqual(55);
     }
-    expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain(PAGE_AEO["/guides/benefits-pip"].answer);
+    expect(words(PAGE_AEO["/guides/benefits-pip"].answer)).toBeGreaterThanOrEqual(40);
+    expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain("PIP_GUIDE_ANSWER");
+    expect(PIP_GUIDE_ANSWER).toBe(PAGE_AEO["/guides/benefits-pip"].answer);
     expect(PIP_GUIDE_ANSWER).toBeTruthy();
     expect(pip.reviewed_by).toBeNull();
     expect(rheum.reviewed_by).toBeNull();

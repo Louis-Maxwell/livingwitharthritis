@@ -43,11 +43,7 @@ const DIRECTORY_HTML = FIN_DIR_HTML.replace(/id="([^"]+)"/g, 'id="dir-$1"').repl
 const RELATED_GUIDES_HTML = `<h2 id="benefits-and-work-guides">More benefits and work guides</h2>
 <ul>
 <li><a href="/faq/arthritis-disability-benefits-uk">FAQ: arthritis disability benefits UK</a>: Short answers on PIP, DLA and when arthritis may count as a disability.</li>
-<li><a href="/blog/pip-osteoarthritis-both-knees">PIP for osteoarthritis in both knees</a>: Knee-specific examples that stay on a supporting page.</li>
-<li><a href="/blog/pip-for-arthritis-how-to-build-a-strong-application">Building a strong PIP application</a>: Practical form tips after you have checked eligibility.</li>
-<li><a href="/guides/pip-assessment-arthritis">PIP assessment for arthritis</a>: What happens if you are invited to an assessment.</li>
-<li><a href="/blog/appeal-rejected-pip-arthritis">PIP appeal guide</a>: Mandatory reconsideration and tribunal steps.</li>
-<li><a href="/guides/pip-vs-attendance-allowance">PIP vs Attendance Allowance</a>: Which disability benefit usually applies at State Pension age.</li>
+<li><a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a>: This claim guide stays separate from that page.</li>
 <li><a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a>: A one-week activity diary to support a PIP discussion with an adviser.</li>
 <li><a href="/guides/disability-support">Disability support</a>: Aids, adaptations and rights when arthritis limits day-to-day life.</li>
 <li><a href="/arthritis-waiting-list-help">Waiting-list help</a>: What to do while waiting for rheumatology, physio or surgery.</li>
@@ -117,7 +113,7 @@ export default function BenefitsPIPGuide() {
         "audience": { "@type": "MedicalAudience", "audienceType": "Patient", "geographicArea": { "@type": "Country", "name": "United Kingdom" } },
         "about": { "@type": "MedicalCondition", "name": "Arthritis" },
         "publisher": { "@type": "Organization", "name": "Living With Arthritis", "url": "https://livingwitharthritis.org.uk" },
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-11-11",
         "author": LOUIS_MAXWELL_REF,
         "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".speakable-intro"] }
       })}</script>
@@ -146,13 +142,13 @@ export default function BenefitsPIPGuide() {
       <PageBreadcrumb segments={[{ label: "Guides", href: "/guides" }, { label: "PIP and benefits" }]} />
       <main id="main-content" className="min-h-dvh bg-background">
         <PageHero
-          title="Can you claim PIP for arthritis?"
-          subtitle="Eligibility, points, 2026/27 rates and how to claim in the UK. The diagnosis alone does not decide PIP. You can claim whether or not you work. Check the linked GOV.UK sources for current rules and amounts."
+          title="How to claim PIP for arthritis: step by step"
+          subtitle="The phone call, the PIP2 form, the assessment, the decision and how to challenge it, with information about rates and how the points work. Check the linked GOV.UK sources for current rules and amounts."
           badge="Pillar Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-12-25" />
-          <p className="answer-first text-base leading-relaxed mb-4">Yes. You can claim Personal Independence Payment (PIP) if arthritis affects daily living or moving around, not from the diagnosis alone. PIP is non-means-tested, and you can claim whether or not you work. 8 points gives the standard rate and 12 the enhanced rate. New Scottish claims use Adult Disability Payment.</p>
+          <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
+          <p className="answer-first text-base leading-relaxed mb-4">{PIP_GUIDE_ANSWER}</p>
           <nav aria-label="PIP claim stages" className="my-6">
             <ol className="space-y-0">
               {[["Check you can claim", "#eligibility"], ["Phone DWP to start", "#claim"], ["Complete the PIP2 form", "#form"], ["Assessment, if invited", "#assessment"], ["Decision and appeals", "#challenge"]].map(([label, href], i) => (

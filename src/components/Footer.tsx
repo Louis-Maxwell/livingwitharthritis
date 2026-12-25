@@ -73,11 +73,11 @@ const columns = [
     title: "Organisation",
     links: [
       { label: "Our Mission", href: "/about" },
-      { label: "Trust & Credibility", href: "/trust" },
+      { label: "Is Living With Arthritis trustworthy?", href: "/trust" },
       { label: "AI Transparency", href: "/about/ai-transparency" },
       { label: "AI Answers & Tools", href: "/ai" },
       { label: "Clinical Sources", href: "/sources" },
-      { label: "Editorial Standards", href: "/editorial-standards" },
+      { label: "Editorial and medical review standards", href: "/editorial-standards" },
       { label: "Claims Policy", href: "/about/editorial-claims-policy" },
       { label: "Clinical Governance", href: "/clinical-governance" },
       { label: "Evidence Register", href: "/evidence-register" },

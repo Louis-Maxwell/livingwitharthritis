@@ -36,18 +36,20 @@ test.describe("Route smoke (must fail CI)", () => {
 test("recovers from a missing lazy route chunk after a deploy", async ({ page }) => {
   // Fail the first document's attempts (initial import + in-page retries) so
   // the one-time recovery reload is exercised, then serve normally.
-  // Recovery may reload the clean URL (chunkRecovery) or add a legacy ?_r=
-  // cache-buster (stale-deploy-guard). Count /faq navigations so either path
-  // is treated as a successful recovery reload.
+  // Recovery may reload the clean URL or, from the static stale-deploy guard,
+  // a legacy ?_r= URL. Either second navigation counts; the address bar must
+  // finish without ?_r=.
   let failures = 0;
   let faqNavigations = 0;
+  let reloaded = false;
   page.on("request", (request) => {
     if (!request.isNavigationRequest()) return;
-    const path = new URL(request.url()).pathname.replace(/\/$/, "") || "/";
-    if (path === "/faq") faqNavigations += 1;
+    if (new URL(request.url()).pathname !== "/faq") return;
+    faqNavigations += 1;
+    if (faqNavigations > 1) reloaded = true;
   });
   await page.route(/\/assets\/FAQ-[\w-]+\.js$/, async (route) => {
-    if (faqNavigations < 2) {
+    if (!reloaded) {
       failures += 1;
       await route.fulfill({ status: 404, contentType: "text/html", body: "<!doctype html><title>404</title>" });
       return;
@@ -56,10 +58,12 @@ test("recovers from a missing lazy route chunk after a deploy", async ({ page })
   });
 
   await page.goto("/faq", { waitUntil: "domcontentloaded" });
-  await expect.poll(() => faqNavigations, { timeout: 20000 }).toBeGreaterThanOrEqual(2);
   await expect(page.locator("h1").first()).toBeVisible({ timeout: 20000 });
   expect(failures).toBeGreaterThan(0);
-  // Cache-busting param from a guard reload is stripped again.
+  expect(reloaded).toBe(true);
+  // The lazy FAQ chunk must load after recovery, not just the prerendered h1.
+  await expect(page.getByRole("heading", { name: /Questions you may be wondering about/i })).toBeVisible({ timeout: 20000 });
+  // Cache-busting param from a legacy recovery reload is stripped again.
   await expect.poll(() => new URL(page.url()).searchParams.has("_r")).toBe(false);
 });
 
