@@ -59,6 +59,7 @@ const BlogCategory = () => {
           title={meta.title}
           description={meta.description}
           path={`/blog/category/${key}`}
+          noindex
         />
       )}
       {meta && (

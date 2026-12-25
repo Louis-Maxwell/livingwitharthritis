@@ -63,6 +63,10 @@
 
 /resources/ankle-exercise-programme.pdf /resources/ankle-exercise-programme.html 301
 
+/glossary/arthritis /conditions/arthritis 301
+/library/managing-arthritis /library 301
+/library/managing-arthritis/work /guides/work-with-arthritis 301
+
 # --- Locale 404s (must sit above the /{lang}/* splats) ---
 /es/404 / 301
 /fr/404 / 301

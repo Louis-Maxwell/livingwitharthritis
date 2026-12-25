@@ -139,7 +139,7 @@ describe("SEO build safety", () => {
     expect(source).not.toContain("navigate(buildLangUrl(browser, basePath)");
   });
 
-  it("emits city×service and exercise×condition URLs but not thin city×condition URLs", () => {
+  it("prerenders but does not advertise city×service and exercise×condition URLs (GSC 24 Dec)", () => {
     const sitemapSource = readFileSync(
       resolve(process.cwd(), "scripts/generate-sitemap.ts"),
       "utf8",
@@ -148,6 +148,7 @@ describe("SEO build safety", () => {
     expect(sitemapSource).not.toContain("`/arthritis-support/${c}/${cond}`");
     expect(sitemapSource).toContain("`/uk/${city}/${service}`");
     expect(sitemapSource).toContain("`/exercises/${joint}/for/${cond}`");
+    expect(sitemapSource).toContain("/^\\/uk\\/[^/]+\\/[^/]+$/");
     expect(sitemapSource).toContain("`/conditions/${c}/${s}`");
     expect(sitemapSource).toContain("src/data/conditionSubpages.ts");
     expect(sitemapSource).toContain("src/data/faqArticles.ts");
@@ -186,12 +187,12 @@ describe("SEO build safety", () => {
     expect(xml).toContain("/library/fibromyalgia");
     expect(xml).toContain("/conditions/gout/symptoms");
     expect(xml).toContain("/faq/arthritis-and-cold-weather");
-    // City×service and exercise×condition pages are indexable and listed
-    // since 16 Dec 2026 (Maxwell: index all real pages).
-    expect(xml).toContain("/uk/london/physiotherapy</loc>");
-    expect(xml).toContain("/uk/bristol/waiting-list-help</loc>");
-    expect(xml).toContain("/exercises/knee/for/osteoarthritis</loc>");
-    expect(xml).toContain("/exercises/ankle/for/fibromyalgia</loc>");
+    // GSC 24 Dec 2026: templated matrices + category/archive listings are
+    // pruned from the sitemap (pages stay live/prerendered).
+    expect(xml).not.toContain("/uk/london/physiotherapy</loc>");
+    expect(xml).not.toContain("/exercises/knee/for/osteoarthritis</loc>");
+    expect(xml).not.toMatch(/\/blog\/category\/[^/<]+<\/loc>/);
+    expect(xml).not.toContain("/blog/archive</loc>");
     expect(xml).not.toMatch(/https:\/\/livingwitharthritis\.org\.uk\/(es|fr|de|pt)(\/|<)/);
     expect(xml).toContain("/donate");
     expect(xml).toContain("/community");
