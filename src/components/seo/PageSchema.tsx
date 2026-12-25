@@ -58,6 +58,7 @@ export interface PageSchemaProps {
   medical?: {
     /** Primary MedicalCondition name (e.g. "Arthritis"). */
     condition?: string;
+    aspect?: "diagnosis" | "treatment" | "overview";
   };
   howTo?: SchemaHowTo;
   /** CSS selector for SpeakableSpecification (e.g. ".speakable-intro"). */
@@ -142,6 +143,7 @@ export default function PageSchema({
         medicalPage.about = {
           "@type": "MedicalCondition",
           name: medical.condition,
+          ...(medical.aspect ? { aspect: medical.aspect } : {}),
         };
       }
       if (lastReviewed && reviewedBy) {
