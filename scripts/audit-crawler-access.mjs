@@ -17,7 +17,15 @@ const root = resolve(import.meta.dirname, "..");
 const file = resolve(root, "public/robots.txt");
 const requiredAgents = [
   "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-News",
+  "Googlebot-Video",
+  "AdsBot-Google",
+  "Mediapartners-Google",
   "Bingbot",
+  "BingPreview",
+  "msnbot",
+  "adidxbot",
   "GPTBot",
   "ChatGPT-User",
   "OAI-SearchBot",
@@ -137,6 +145,22 @@ if (!existsSync(file)) {
     "Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml",
   ]) {
     if (!robots.includes(sitemap)) errors.push("missing " + sitemap);
+  }
+}
+
+// robots.txt must revalidate quickly: a 24h cache kept Google reporting
+// BLOCKED_ROBOTS_TXT after rules were relaxed (25 Dec 2026).
+const headersFile = resolve(root, "public/_headers");
+if (!existsSync(headersFile)) {
+  errors.push("public/_headers is missing");
+} else {
+  const headers = readFileSync(headersFile, "utf8");
+  const robotsBlock = headers.match(/^\/robots\.txt\n((?:[ \t]+.*\n?)+)/m)?.[1] ?? "";
+  if (!/Cache-Control: public, max-age=300, must-revalidate/.test(robotsBlock)) {
+    errors.push("public/_headers /robots.txt must use max-age=300, must-revalidate");
+  }
+  if (/max-age=(?:[4-9]\d{2}|\d{4,})/.test(robotsBlock)) {
+    errors.push("public/_headers /robots.txt cache lifetime is too long");
   }
 }
 
