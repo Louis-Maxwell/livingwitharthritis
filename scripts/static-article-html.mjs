@@ -184,9 +184,9 @@ export function withStaticImageDefaults(html) {
   });
 }
 
-export function buildStaticArticleInner(data) {
+export function buildStaticArticleInner(data, headingOverride) {
   data = { ...data, article: neutralBlogIdentity(data?.article), answer: neutralIdentityText(data?.answer), bodyHtml: neutralIdentityText(data?.bodyHtml) };
-  const heading = data?.article?.title || data?.question || data?.title || "";
+  const heading = headingOverride || data?.article?.title || data?.question || data?.title || "";
   // The template owns H1. Keep all existing heading words as subordinate H2s.
   // Capture precedence must not reintroduce the retired warning.
   const slug = data?.article?.slug;
