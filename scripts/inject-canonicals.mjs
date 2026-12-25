@@ -770,6 +770,11 @@ const STRIKING_LINKS = {
     { path: '/faq/arthritis-and-cold-weather', title: 'Why arthritis can feel worse in cold weather' },
   ],
 };
+const SITE_INDEX_LINKS = [
+  { path: '/regions/north-west', title: 'North West Region' },
+  { path: '/arthritis-support/liverpool', title: 'Arthritis Support in Liverpool' },
+  { path: '/conditions/rheumatoid-arthritis/symptoms', title: 'Rheumatoid Arthritis – Symptoms' },
+];
 const SINGLETON_LINKS = [
   { path: '/ai', title: 'AI Systems Hub' },
   { path: '/trusted-local-services', title: 'Trusted local services' },
@@ -802,6 +807,7 @@ function augmentRelatedLinks(route, data) {
   const extra = [
     ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
     ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
+    ...(route === '/site-index' ? SITE_INDEX_LINKS : []),
     ...(STRIKING_LINKS[route] || []),
   ].filter((link) => link.path !== route && SITEMAP_PATHS.includes(link.path));
   // Approved-hub heads use {href,label}; the static renderer expects
