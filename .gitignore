@@ -52,3 +52,6 @@ public/openverse/w800/
 # Playwright output
 test-results/
 playwright-report/
+
+# People photos materialized at build from scripts/data/people-photos.json
+public/images/people/

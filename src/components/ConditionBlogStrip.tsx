@@ -3,6 +3,7 @@ import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { useFeaturedArticles, useConditionArticles } from "@/hooks/useBlogArticles";
 import { articleCoverPath } from "@/lib/articleCoverPath";
 import { onCoverImgError, safeCoverSrc } from "@/lib/coverFallback";
+import { coverSrcSet } from "@/lib/coverSrcSet";
 
 interface ConditionBlogStripProps {
   /** Friendly condition name, e.g. "Osteoarthritis" — shown in copy */
@@ -35,6 +36,8 @@ const FeatureCard = ({ a }: { a: CardArticle }) => (
     <div className="aspect-[16/10] overflow-hidden bg-muted">
       <img
         src={safeCoverSrc(articleCoverPath(a.title, a.slug))}
+        srcSet={coverSrcSet(safeCoverSrc(articleCoverPath(a.title, a.slug)))}
+        sizes="(min-width: 768px) 33vw, 100vw"
         alt={a.title}
         width={400}
         height={250}

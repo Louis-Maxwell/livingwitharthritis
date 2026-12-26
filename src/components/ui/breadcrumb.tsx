@@ -70,7 +70,7 @@ const BreadcrumbEllipsis = ({ className, ...props }: React.ComponentProps<"span"
   <span
     role="presentation"
     aria-hidden="true"
-    className={cn("flex h-9 w-9 items-center justify-center", className)}
+    className={cn("flex h-11 w-11 min-h-11 min-w-11 items-center justify-center", className)}
     {...props}
   >
     <MoreHorizontal aria-hidden="true" className="h-4 w-4" />

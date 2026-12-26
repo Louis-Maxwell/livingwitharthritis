@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { useNextArticle } from "@/hooks/useBlogArticles";
 import { articleCoverPath } from "@/lib/articleCoverPath";
+import { onCoverImgError, safeCoverSrc } from "@/lib/coverFallback";
+import { coverSrcSet } from "@/lib/coverSrcSet";
 import { trackEvent } from "@/lib/analytics";
 
 interface EndNextArticleCardProps {
@@ -36,7 +38,10 @@ const EndNextArticleCard = memo(({ currentSlug }: EndNextArticleCardProps) => {
       >
         <div className="sm:w-44 md:w-52 aspect-[16/9] sm:aspect-auto sm:min-h-[120px] overflow-hidden bg-muted/30 shrink-0">
           <img
-            src={cover}
+            src={safeCoverSrc(cover)}
+            srcSet={coverSrcSet(safeCoverSrc(cover))}
+            sizes="(min-width: 768px) 208px, (min-width: 640px) 176px, 100vw"
+            onError={onCoverImgError}
             alt=""
             aria-hidden="true"
             width={1200}
