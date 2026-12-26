@@ -1,4 +1,10 @@
 {
+  "/blog/guides-arthritis-benefits-financial-support": [
+    {
+      "href": "/blog/what-is-attendance-allowance",
+      "title": "Attendance Allowance: eligibility, rates and how to claim"
+    }
+  ],
   "/guides/arthritis-vs-fibromyalgia": [
     {
       "href": "/guides/bursitis-vs-arthritis",
@@ -364,6 +370,10 @@
     }
   ],
   "/guides/pip-vs-attendance-allowance": [
+    {
+      "href": "/blog/what-is-attendance-allowance",
+      "title": "Attendance Allowance: eligibility, rates and how to claim"
+    },
     {
       "href": "/guides/blue-badge-vs-disability-parking",
       "title": "Blue Badge vs Disability Parking Concessions"
