@@ -1336,6 +1336,7 @@ function enrichHead(html, route, url, override) {
   // the existing FAQ instead of using it as the static article's title.
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: false,
+    route,
   });
   if (d.article) {
     // The clipped duplicate body can put every lazy image near the viewport.
