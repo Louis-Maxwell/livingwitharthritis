@@ -27,7 +27,7 @@ const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   ],
   'arthritis-disability-benefits-uk': [
     { label: 'Benefits & PIP hub', href: '/guides/benefits-pip' },
-    { label: 'PIP for arthritis in the UK (blog)', href: '/blog/pip-for-arthritis-uk' },
+    { label: 'PIP for osteoarthritis in both knees', href: '/blog/pip-osteoarthritis-both-knees' },
     { label: 'Disability support guide', href: '/guides/disability-support' },
     { label: 'Access to Work', href: '/library/access-to-work' },
     { label: 'Waiting-list help', href: '/arthritis-waiting-list-help' },

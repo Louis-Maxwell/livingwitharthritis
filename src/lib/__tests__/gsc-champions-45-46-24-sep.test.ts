@@ -75,7 +75,7 @@ describe("GSC Champions 45–46 (24 Sep): disability benefits FAQ + RA anti-infl
     expect(getClusterForPath(`/faq/${FAQ_SLUG}`)?.id).toBe("pip");
     expect(faqPage).toContain("href: '/library/access-to-work'");
     expect(faqPage).toContain("href: '/guides/benefits-pip'");
-    expect(faqPage).toContain("href: '/blog/pip-for-arthritis-uk'");
+    expect(faqPage).toContain("href: '/blog/pip-osteoarthritis-both-knees'");
     expect(faqPage).toContain("href: '/guides/disability-support'");
     expect(faqPage).toContain("article.lastReviewed");
     expect(faqPage).toContain("article.seoTitle");

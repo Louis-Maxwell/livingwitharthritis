@@ -377,7 +377,7 @@ const BlogPost = () => {
   const authorSchema = isNamedPersonAuthor
     ? { ...LOUIS_MAXWELL_REF }
     : { "@type": "Organization", "name": authorName };
-  const reviewedBySchema = hasVerifiedReviewer
+  const reviewedBySchema = hasVerifiedReviewer && !selfReview
     ? { ...LOUIS_MAXWELL_REF }
     : null;
   const reviewSchemaFields = blogReviewSchemaFields({ reviewedBy: reviewedBySchema, lastReviewed: blogLastReviewed });

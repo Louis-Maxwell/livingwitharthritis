@@ -33,7 +33,7 @@ const NEWLY_LINKS = [
 const ACCESS_LINKS = [
   "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/sick-pay-fit-notes-time-off-work-arthritis",
   "/blog/carers-allowance-help-if-you-care-for-someone",
   "/guides/newly-diagnosed",

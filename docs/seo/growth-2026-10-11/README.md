@@ -79,7 +79,7 @@ The earlier user-provided GSC window of 9 September–6 October 2026 recorded th
 
 | Page | Impressions | Clicks | CTR | Average position |
 |---|---:|---:|---:|---:|
-| `/blog/pip-for-arthritis-uk` | 2,140 | 12 | 0.6% | 9.6 |
+| `/guides/benefits-pip` | 2,140 | 12 | 0.6% | 9.6 |
 | `/guides/benefits-pip` | 2,043 | 27 | 1.3% | 6.5 |
 | `/blog/anti-inflammatory-diet-rheumatoid-arthritis` | 1,316 | 12 | 0.9% | 9.5 |
 | `/blog/best-supplement-for-knee-joint` | 1,109 | 14 | 1.3% | 9.5 |

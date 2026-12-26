@@ -818,7 +818,7 @@ export const conditionSubpages: Record<string, ConditionSubpages> = {
           heading: "Knee diet alongside strengthening activity",
           body: "Discuss sustainable weight support where appropriate and combine eating changes with an exercise plan suited to your abilities. For the general eating pattern behind this page, see our diet hub rather than repeating it here.",
           links: [
-            { label: "Knee arthritis exercises", to: "/conditions/knee-arthritis/exercises" },
+            { label: "Knee arthritis exercises", to: "/guides/knee-exercises-for-osteoarthritis" },
             { label: "Anti-inflammatory diet hub", to: "/guides/diet" },
             { label: "Full knee arthritis guide", to: "/conditions/knee-arthritis" },
           ],

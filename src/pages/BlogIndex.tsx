@@ -57,7 +57,7 @@ const POSTS_PER_PAGE = 24;
  * These are useful starting points, not a live popularity ranking.
  */
 const PRIORITY_SLUGS = [
-  "pip-for-arthritis-uk",
+  "pip-osteoarthritis-both-knees",
   "knee-arthritis-exercises-uk",
   "anti-inflammatory-diet-rheumatoid-arthritis",
   "omega-3-foods-for-joints",

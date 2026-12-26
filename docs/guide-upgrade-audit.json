@@ -945,7 +945,7 @@
     "/conditions/lupus/diet",
     "/conditions/knee-arthritis/symptoms",
     "/conditions/knee-arthritis/treatment",
-    "/conditions/knee-arthritis/exercises",
+    "/guides/knee-exercises-for-osteoarthritis",
     "/conditions/knee-arthritis/diet",
     "/conditions/hand-arthritis/symptoms",
     "/conditions/hand-arthritis/treatment",
@@ -1037,7 +1037,7 @@
     },
     {
       "slug": "pip-for-arthritis-uk",
-      "path": "/blog/pip-for-arthritis-uk",
+      "path": "/guides/benefits-pip",
       "title": "Can You Get PIP for Arthritis? UK Points & Evidence",
       "category": "Benefits, PIP & work",
       "word_count": 1333,
@@ -1334,7 +1334,7 @@
     },
     {
       "slug": "knee-exercises-for-arthritis",
-      "path": "/blog/knee-exercises-for-arthritis",
+      "path": "/guides/knee-exercises-for-osteoarthritis",
       "title": "Best Knee Exercises for Arthritis",
       "category": "Exercise & movement",
       "word_count": 1118,
@@ -3772,7 +3772,7 @@
     },
     {
       "slug": "best-exercises-osteoarthritis-knee-pain-home",
-      "path": "/blog/best-exercises-osteoarthritis-knee-pain-home",
+      "path": "/guides/knee-exercises-for-osteoarthritis",
       "title": "Best Exercises for Osteoarthritis Knee Pain at Home",
       "category": "Exercise & movement",
       "word_count": 1491,

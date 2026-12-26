@@ -1,6 +1,6 @@
 # Catalogue batch 6: PIP for arthritis eligibility
 
-18 November 2026. Existing /blog/pip-for-arthritis-uk selected from saved20October-16NovemberSearchConsole baseline45clicks/5573impressions andunassessed substantiveledger. Earlier15November rate/intentchanges are not counted as a full substantive revision. Preserve publication/path/access; no programme facts, deadlines for individuals or benefit decisions invented.
+18 November 2026. Existing /guides/benefits-pip selected from saved20October-16NovemberSearchConsole baseline45clicks/5573impressions andunassessed substantiveledger. Earlier15November rate/intentchanges are not counted as a full substantive revision. Preserve publication/path/access; no programme facts, deadlines for individuals or benefit decisions invented.
 
 ## Source checks and tensions
 - GOV.UK PIP/eligibility/amounts/how-to-claim, fetched18November2026: diagnosis alone insufficient, working/savings allowed, national routes, public eligibility12monthsfromonset summary, weekly76.70/114.60and30.30/80.00. Amounts corroborated DWP2026/27rates table. Does not forecast2027orclaimnewaward.

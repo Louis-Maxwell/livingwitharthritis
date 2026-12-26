@@ -105,7 +105,8 @@ export function normaliseRouteSchemaEntries(entries: unknown[], route: string, p
       delete node.reviewedBy;
       delete node.lastReviewed;
       if (review) {
-        node.reviewedBy = { "@type": "Person", "@id": `${BASE}/authors/maxwell#person`, name: "Louis Maxwell", jobTitle: "Band 8 Advanced Physiotherapy Practitioner", identifier: "HCPC PH128483" };
+        // Keep the recorded review date. Omit reviewedBy when the reviewer is
+        // the same person as the author: self-review is not independent review.
         node.lastReviewed = review;
       }
     }

@@ -21,8 +21,6 @@ import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
 import GeoPageActions from "@/components/geo/GeoPageActions";
 
-import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
-
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
 // HowTo mirrors the 8 visible exercise steps (#ex-1 to #ex-8) on this page.
@@ -271,6 +269,31 @@ const CONTENT = `
 <h2 id="group-programmes">Group programmes and NHS physiotherapy</h2>
 <p>In many areas you can refer yourself to NHS musculoskeletal (MSK) physiotherapy without seeing a GP. Ask your GP practice or check your local NHS website. Some areas also offer group exercise and education programmes for knee and hip pain, such as ESCAPE-pain, through NHS services or leisure centres. For other activities that suit knees, see our <a href="/exercises">exercise hub</a>. For whole-body routines, see our <a href="/guides/home-exercises-for-arthritis">home exercises for arthritis</a> and our <a href="/guides/osteoarthritis-exercise-older-adults">gentle exercise for older adults with osteoarthritis</a>.</p>
 
+<h2 id="what-to-avoid">What to avoid with knee osteoarthritis exercises</h2>
+<ul>
+<li>Pushing through sharp or severe pain. Pain is not proof that an exercise is working.</li>
+<li>Suddenly increasing activity. Build up gradually.</li>
+<li>Forcing the knee through its range. Stay within what is comfortable.</li>
+<li>Repeating an activity that significantly worsens symptoms. It may need modifying.</li>
+<li>Assuming high-impact exercise is essential. Whether it is suitable depends on your circumstances.</li>
+</ul>
+<p>Related low-impact options include <a href="/exercises/walking-for-knee-arthritis">walking for knee arthritis</a>, <a href="/exercises/cycling-for-knee-arthritis">cycling for knee arthritis</a> and <a href="/exercises/swimming-for-knee-arthritis">swimming for knee arthritis</a>. For hip osteoarthritis, see <a href="/guides/hip-exercises-for-osteoarthritis">hip exercises for osteoarthritis</a>. For the condition overview, see <a href="/conditions/osteoarthritis">osteoarthritis</a>.</p>
+
+<h2 id="exercise-table">Exercise, what it does, and when to stop</h2>
+<table>
+<thead><tr><th>Exercise</th><th>What it does</th><th>When to stop</th></tr></thead>
+<tbody>
+<tr><td>Quad sets</td><td>Wakes up the front thigh muscle</td><td>Sharp pain, or the knee locking</td></tr>
+<tr><td>Straight-leg raise</td><td>Strengthens the thigh without bending the knee</td><td>Pain that stays higher the next day</td></tr>
+<tr><td>Sit-to-stand</td><td>Builds strength for chairs and stairs</td><td>The knee giving way</td></tr>
+<tr><td>Mini squat</td><td>Strengthens thighs and hips in a small range</td><td>Sharp pain or increasing swelling</td></tr>
+<tr><td>Step-ups</td><td>Practises stair strength with support</td><td>Loss of balance or the knee giving way</td></tr>
+<tr><td>Hamstring curl</td><td>Strengthens the back of the thigh</td><td>Catching or locking</td></tr>
+<tr><td>Calf raise</td><td>Supports the lower leg for walking</td><td>Calf pain, swelling and warmth</td></tr>
+<tr><td>Knee bend and straighten</td><td>Keeps comfortable knee movement</td><td>Forcing the joint through pain</td></tr>
+</tbody>
+</table>
+
 <h2 id="progression-and-red-flags">When should you stop and get medical help?</h2>
 <p><strong>Stop the session and rest if you get:</strong> sharp or stabbing pain, the knee locking or giving way, sudden new swelling, or pain that keeps increasing as you go.</p>
 <ul>
@@ -284,7 +307,7 @@ const CONTENT = `
 <p>Pick your level from the table above and do two of the exercises today. Add the rest over the next fortnight. Note how your knee feels the morning after each session. Most people need 6 to 12 weeks of regular exercise to notice a real difference in strength and pain, so keep going even if progress feels slow at first.</p>
 
 <h2 id="sources">Sources and disclaimer</h2>
-<p>Based on NICE guideline NG226 (Osteoarthritis in over 16s: diagnosis and management, 2022), NHS osteoarthritis guidance, the UK Chief Medical Officers' Physical Activity Guidelines (2019) and Arthritis UK (formerly Versus Arthritis) exercise information. This page is free from Living With Arthritis (registered charity 1218461). It is educational information, not a diagnosis or personal treatment plan. Clinically reviewed by Louis Maxwell (HCPC PH128483).</p>
+<p>Based on NICE guideline NG226 (Osteoarthritis in over 16s: diagnosis and management, 2022), NHS osteoarthritis guidance and the UK Chief Medical Officers' Physical Activity Guidelines (2019). This page is free from Living With Arthritis (registered charity 1218461). It is educational information, not a diagnosis or personal treatment plan. The original 8-move routine retains its prior review record. Later editorial changes, including the consolidation of overlapping knee-exercise pages, have not had a fresh clinical review.</p>
 `;
 
 export default function KneeExercisesForOsteoarthritis() {
@@ -293,9 +316,9 @@ export default function KneeExercisesForOsteoarthritis() {
   const midAt = html.search(/<h2[^>]*id="three-levels"/);
   const htmlFirstHalf = midAt > 0 ? html.slice(0, midAt) : html;
   const htmlSecondHalf = midAt > 0 ? html.slice(midAt) : "";
-  const title = "Knee Exercises for Osteoarthritis | Living With Arthritis";
+  const title = "Knee Exercises for Osteoarthritis: A UK Home Routine";
   const description =
-    "Evidence-based knee exercises for osteoarthritis. Strengthen quadriceps, ease morning stiffness, and protect joints with gentle, physiotherapist-guided moves.";
+    "Knee exercises for osteoarthritis: a gentle UK home routine to strengthen the thigh and hip, with advice on pain, progression and when to get help.";
   const url = "https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis";
 
   return (
@@ -363,12 +386,7 @@ export default function KneeExercisesForOsteoarthritis() {
             <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(htmlSecondHalf) }} />
           </article>
 
-          <section id="knee-editorial-supplement" className="prose prose-lg dark:prose-invert max-w-none mt-12 pt-8 border-t border-border/30" aria-label="Enhanced knee arthritis exercise article">
-            <h2>{kneeEditorialEnhancement.title}</h2>
-            <p className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-5 text-sm">{kneeEditorialEnhancement.note}</p>
-            <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(kneeEditorialEnhancement.html) }} />
-          </section>
-          <GeoPageActions path="/guides/knee-exercises-for-osteoarthritis" title="Free knee exercises for osteoarthritis" />
+          <GeoPageActions path="/guides/knee-exercises-for-osteoarthritis" title="Knee exercises for osteoarthritis" />
 
           <div className="mt-12 pt-8 border-t border-border/30">
             <h3 className="font-display font-bold text-lg mb-4">

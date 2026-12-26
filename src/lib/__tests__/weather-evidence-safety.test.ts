@@ -31,6 +31,6 @@ describe('weather evidence and safety correction',()=>{
   expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
   expect(html).toContain('Heatstroke signs:');
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
  });
 });

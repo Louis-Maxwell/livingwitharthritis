@@ -56,12 +56,12 @@ export const VERIFIED_SOURCE_URLS: ReadonlySet<string> = new Set(Object.values(S
 
 export const PRIORITY_SOURCES: Record<string, PrioritySourceEntry> = {
   // 10 priority pages (GSC)
-  "/blog/pip-for-arthritis-uk": { sources: [S.nhsBenefits, S.nhsArthritis, S.niceMultimorbidity] },
+  "/guides/benefits-pip": { sources: [S.nhsBenefits, S.nhsArthritis, S.niceMultimorbidity] },
   "/blog/anti-inflammatory-diet-rheumatoid-arthritis": { sources: [S.nhsRA, S.nhsEatWell, S.niceRA], redFlags: ["joint"] },
   "/blog/best-supplement-for-knee-joint": { sources: [S.nhsVitamins, S.nhsKneePain, S.niceOA], redFlags: ["joint"] },
   "/blog/anti-inflammatory-diet": { sources: [S.nhsEatWell, S.nhsArthritis, S.niceOA, S.niceRA], redFlags: ["joint"] },
   "/blog/best-supplements-joint-pain": { sources: [S.nhsVitamins, S.nhsJointPain, S.niceOA], redFlags: ["joint"] },
-  "/blog/knee-exercises-for-arthritis": { sources: [S.nhsKneePain, S.nhsOATreatment, S.nhsExercise, S.niceOA], redFlags: ["joint"] },
+  "/guides/knee-exercises-for-osteoarthritis": { sources: [S.nhsKneePain, S.nhsOATreatment, S.nhsExercise, S.niceOA], redFlags: ["joint"] },
   "/blog/vitamin-d-arthritis-uk": { sources: [S.nhsVitaminD, S.niceVitD], redFlags: ["joint"] },
   "/blog/osteoarthritis-symptoms-uk": { sources: [S.nhsOASymptoms, S.nhsOA, S.niceOA], redFlags: ["joint"] },
   "/blog/building-strength-resilience-exercise-frailty-prevention": { sources: [S.nhsOlderAdults, S.nhsFalls, S.niceFalls], redFlags: ["joint"] },

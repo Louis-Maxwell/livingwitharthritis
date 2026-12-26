@@ -107,7 +107,7 @@ test('head repair works on missing or duplicate tags and preserves the body', ()
 });
 test('reported crawl failures have real static content, not not-found shells', () => {
   for (const path of ['/arthritis-mental-health','/arthritis-support/coventry',
-    '/blog/arthritis-treatment-hub','/blog/best-exercises-osteoarthritis-knee-pain-home']) {
+    '/blog/arthritis-treatment-hub','/guides/knee-exercises-for-osteoarthritis']) {
     const data = headDataFor(path);
     assert.ok(data && !data.noindex && !data.title.includes('Page not found'), path);
     assert.ok(data.article?.content || data.bodyHtml || data.answer, path);

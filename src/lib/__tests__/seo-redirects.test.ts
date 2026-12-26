@@ -234,6 +234,24 @@ describe("resolveSeoRedirect", () => {
     expect(resolveSeoRedirect("/knee-arthritis-exercises-uk")).toBe(
       "/guides/knee-exercises-for-osteoarthritis",
     );
+    expect(resolveSeoRedirect("/blog/best-exercises-osteoarthritis-knee-pain-home")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/blog/knee-exercises-for-arthritis")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/blog/knee-arthritis-exercises-what-to-do-and-avoid")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/conditions/knee-arthritis/exercises")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
+  });
+
+  it("keeps the PIP eligibility articles live beside the claim hub", () => {
+    expect(resolveSeoRedirect("/blog/pip-for-arthritis-uk")).toBeNull();
+    expect(resolveSeoRedirect("/blog/can-you-claim-pip-for-osteoarthritis")).toBeNull();
+    expect(resolveSeoRedirect("/benefits-pip")).toBe("/guides/benefits-pip");
   });
 
 describe("isIndexableCityHubPath", () => {

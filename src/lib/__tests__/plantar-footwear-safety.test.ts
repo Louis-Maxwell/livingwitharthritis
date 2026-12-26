@@ -25,6 +25,6 @@ describe('approved NHS plantar footwear rewrite',()=>{
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>','/blog/'+post.slug);
   expect(html).toContain('When to seek help');
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
  });
 });

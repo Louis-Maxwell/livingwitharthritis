@@ -1202,7 +1202,7 @@ No fresh GSC/GA4 export has been recorded in this repo since B₁, so **no traff
 
 ### Shipped
 - **Sitemap crawl-budget (#78 merged):** visitor-job URLs kept; thin utility/SKU shells de-advertised; real `<lastmod>` only; JSON-LD audit no longer forces missing `/product/comp-1` prerender HTML
-- **Evening polish PR (this branch):** gold-pass next B₁ thin blogs `/blog/pip-for-arthritis-uk` + `/blog/omega-3-foods-for-joints` — unique meta, Louis Maxwell HCPC review **2026-09-23**, GOV.UK/NHS/NICE/Versus Arthritis citations, customer-job links (pain / newly diagnosed / PIP / diet + Access to Work on PIP; supplements hubs + food-first limits on omega-3); Vitest gate; homepage AEO `updatedAt`; mobile nav focus/`aria-controls`; Listen control ring contrast
+- **Evening polish PR (this branch):** gold-pass next B₁ thin blogs `/guides/benefits-pip` + `/blog/omega-3-foods-for-joints` — unique meta, Louis Maxwell HCPC review **2026-09-23**, GOV.UK/NHS/NICE/Versus Arthritis citations, customer-job links (pain / newly diagnosed / PIP / diet + Access to Work on PIP; supplements hubs + food-first limits on omega-3); Vitest gate; homepage AEO `updatedAt`; mobile nav focus/`aria-controls`; Listen control ring contrast
 - Honest note: **rankings will not jump overnight** — GSC inspect + Semrush recrawl + Lovable publish still needed after merge
 
 ### Still open / Louis
@@ -1238,7 +1238,7 @@ No fresh GSC/GA4 export has been recorded in this repo since B₁, so **no traff
 
 ### Next 3 digital actions (GTM)
 1. Merge soft-404 PR #76 when CI green; Louis: Lovable publish + GSC inspect swimming/knee-supplement + social posts with real links
-2. Gold-pass next B₁ GSC blogs still thin: `/blog/pip-for-arthritis-uk`, `/blog/omega-3-foods-for-joints` (and anti-inflammatory RA diet if impressions hold)
+2. Gold-pass next B₁ GSC blogs still thin: `/guides/benefits-pip`, `/blog/omega-3-foods-for-joints` (and anti-inflammatory RA diet if impressions hold)
 3. Early M3 pillar deepen (pain / OA / exercise / PIP cross-links + FAQ density) once publish confirms live HTML — still no Louis-only outreach/Ad Grants/Regulator
 
 ---

@@ -26,6 +26,16 @@ describe('technical SEO rules', () => {
       itemListElement: [{ '@type': 'ListItem', position: 1, item: 'https://livingwitharthritis.org.uk/blog' }],
     }).itemListElement[0]).toMatchObject({ name: 'Blog', item: 'https://livingwitharthritis.org.uk/blog' });
   });
+  it('omits reviewedBy when the reviewer is the same person as the author', () => {
+    expect(cleanJsonLd({
+      '@type': 'MedicalWebPage',
+      author: { '@type': 'Person', name: 'Louis Maxwell' },
+      reviewedBy: { '@type': 'Person', name: 'Louis Maxwell' },
+    })).toEqual({
+      '@type': 'MedicalWebPage',
+      author: { '@type': 'Person', name: 'Louis Maxwell' },
+    });
+  });
   it('removes speakable from the site and search-action graph', () => {
     expect(cleanJsonLd({ '@type': 'WebSite', speakable: {},
       potentialAction: { '@type': 'SearchAction', speakable: {} } }))

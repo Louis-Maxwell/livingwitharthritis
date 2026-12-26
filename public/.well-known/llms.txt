@@ -63,3 +63,6 @@ Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwith
 - [Anti-inflammatory diet](https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet)
 - [Best supplements article](https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk)
 - [PIP for arthritis](https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk)
+- [Hip pain](https://livingwitharthritis.org.uk/library/hip-pain)
+- [Methotrexate](https://livingwitharthritis.org.uk/library/methotrexate)
+- [Mediterranean vs anti-inflammatory diet](https://livingwitharthritis.org.uk/guides/mediterranean-diet-vs-anti-inflammatory-diet)

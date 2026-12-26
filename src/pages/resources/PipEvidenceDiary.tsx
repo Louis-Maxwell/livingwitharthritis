@@ -145,7 +145,7 @@ export default function PipEvidenceDiary() {
           <p className="font-semibold text-foreground m-0 mb-2">Next steps</p>
           <ul className="m-0 list-disc space-y-1 pl-5">
             <li>
-              <Link to="/blog/pip-for-arthritis-uk" className="text-primary underline underline-offset-2">
+              <Link to="/guides/benefits-pip" className="text-primary underline underline-offset-2">
                 Can you get PIP for arthritis?
               </Link>
               {" — "}eligibility, points and rates. Separate from the claim steps.

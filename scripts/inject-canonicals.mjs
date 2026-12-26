@@ -530,10 +530,6 @@ function withRenderedBody(route, data) {
     const article = readJson(resolve("src/content/blog/posts/vitamin-d-arthritis-uk.json"));
     out = { ...out, title: article.meta_title || article.title, description: article.meta_description, answer: article.direct_answer, bodyHtml: article.content, dateModified: article.updated_at };
   }
-  if (route === "/guides/knee-exercises-for-osteoarthritis") {
-    const supplement = readJson(resolve("src/data/kneeEditorialEnhancement.json"));
-    out = { ...out, bodyHtml: `${out.bodyHtml || ""}<section id="knee-editorial-supplement"><h2>${escText(supplement.title)}</h2><p>${escText(supplement.note)}</p>${supplement.html || ""}</section>` };
-  }
   return withSynonyms(route, withHubSpotlight(route, withLinkedSummaries(route, withIntentLinks(route, out))));
 }
 // Strong hubs link to related guides Google had discovered but never crawled
@@ -1077,7 +1073,10 @@ export function buildJsonLd(route, url, d) {
       : { "@type": "Organization", name }
     : undefined;
   const author = person(article?.author);
-  const reviewer = article?.editorial_review_note ? undefined : person(article?.reviewed_by);
+  const reviewerCandidate = article?.editorial_review_note ? undefined : person(article?.reviewed_by);
+  const reviewer = reviewerCandidate && author && (reviewerCandidate.name === author.name || reviewerCandidate["@id"] === author["@id"])
+    ? undefined
+    : reviewerCandidate;
   const citations = (article?.citations || []).filter((c) => /^https?:\/\//i.test(c.url) && c.label)
     .map((c) => ({ "@type": "CreativeWork", name: c.label, url: c.url }));
   // Non-article guides: reviewer only when the page itself states the review.
@@ -1125,7 +1124,9 @@ export function buildJsonLd(route, url, d) {
     ...(medical ? { audience: { "@type": "MedicalAudience", audienceType: "Patient" } } : {}),
     ...(article ? { mainEntity: { "@id": `${url}#article` }, author, reviewedBy: reviewer,
       ...(reviewer && article.last_reviewed ? { lastReviewed: article.last_reviewed } : {}) } : {}),
-    ...(pageReviewer ? { reviewedBy: pageReviewer, ...((geo.lastReviewed || d.lastReviewed) ? { lastReviewed: geo.lastReviewed || d.lastReviewed } : {}) } : {}),
+    ...(pageReviewer && !(author && (pageReviewer.name === author.name || pageReviewer["@id"] === author["@id"])) && pageReviewer.name !== "Louis Maxwell"
+      ? { reviewedBy: pageReviewer, ...((geo.lastReviewed || d.lastReviewed) ? { lastReviewed: geo.lastReviewed || d.lastReviewed } : {}) }
+      : ((geo.lastReviewed || d.lastReviewed) ? { lastReviewed: geo.lastReviewed || d.lastReviewed } : {})),
     ...(pageCitations.length ? { citation: pageCitations } : {}),
     ...(d.organization ? { mainEntity: { "@id": d.organization["@id"] } } : {}),
     ...((d.pageType === "AboutPage" || canonicalPath(route) === "/about") ? (() => {

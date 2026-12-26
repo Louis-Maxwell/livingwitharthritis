@@ -10,7 +10,7 @@ const CARERS_LINKS = [
   "/blog/carers-allowance-help-if-you-care-for-someone",
   "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/sick-pay-fit-notes-time-off-work-arthritis",
   "/blog/access-to-work-scheme-arthritis-guide",
   "/guides/newly-diagnosed",

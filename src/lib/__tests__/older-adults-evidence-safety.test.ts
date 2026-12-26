@@ -12,7 +12,7 @@ describe('older adults source checked safety',()=>{
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>','/blog/arthritis-in-older-adults');
   expect(html).toContain('same-day hospital eye assessment');
-  expect(html).toContain('"reviewedBy"');
+  expect(html).not.toContain('"reviewedBy"');
  });
  it('covers targeted OA, falls, PMR and gout guidance without age assumptions',()=>{
   for(const phrase of ['proton pump inhibitor (PPI)','not automatically a complete falls-prevention programme','NICE NG249','NICE NG219','same-day hospital eye assessment','suddenly cannot see','cannot get up','not to exclude someone from referral','Do not suddenly stop or change steroids'])expect(post.content).toContain(phrase);

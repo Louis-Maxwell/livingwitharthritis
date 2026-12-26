@@ -74,7 +74,7 @@ console.log(`OK: all pages emit OG/Twitter meta via SeoHead/ConditionPageTemplat
  */
 export const PRIORITY_SOCIAL_ROUTES = Object.freeze([
   "/blog/medication-supplement-interactions-arthritis",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/best-plantar-fasciitis-shoes-women-uk",
   "/faq/is-arthritis-a-disability",
   "/faq",

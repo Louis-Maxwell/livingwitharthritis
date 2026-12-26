@@ -32,11 +32,18 @@ function sectionHtml(section: HealthTopicSection | ExtraSection): string {
         .map((p) => `<p>${esc(correctLibraryCopy(p))}</p>`)
         .join("")
     : "";
+  const table = section.table
+    ? `<table>${section.table.caption ? `<caption>${esc(section.table.caption)}</caption>` : ""}<thead><tr>${section.table.headers
+        .map((h) => `<th>${esc(h)}</th>`)
+        .join("")}</tr></thead><tbody>${section.table.rows
+        .map((row) => `<tr>${row.map((cell, i) => (i === 0 ? `<th>${esc(cell)}</th>` : `<td>${esc(cell)}</td>`)).join("")}</tr>`)
+        .join("")}</tbody></table>`
+    : "";
   const bullets =
     section.bullets && section.bullets.length > 0
       ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
       : "";
-  return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
+  return `<h2>${esc(section.heading)}</h2>${paras}${table}${bullets}`;
 }
 
 export function buildLibraryHeadData() {

@@ -9,7 +9,7 @@ const REVIEW = "2026-10-02";
 const AA_LINKS = [
   "/guides/benefits-pip",
   "/faq/arthritis-disability-benefits-uk",
-  "/blog/pip-for-arthritis-uk",
+  "/guides/benefits-pip",
   "/blog/carers-allowance-help-if-you-care-for-someone",
   "/blog/carers-assessment-arthritis-frailty-uk",
   "/resources/pip-evidence-diary",

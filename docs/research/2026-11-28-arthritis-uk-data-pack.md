@@ -695,7 +695,7 @@ Checked 28 November 2026.
 
 - **Main competing pages (per prior LWA site audit; not re-fetched in this
   run):** https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis
-  and https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis.
+  and https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis.
   LWA's guide is osteoarthritis-specific.
 - **LWA Search Console position:** unknown (not verified).
 
@@ -1223,7 +1223,7 @@ in a live logged-in browser.
   https://livingwitharthritis.org.uk/blog/shoulder-arthritis-exercises-uk,
   https://livingwitharthritis.org.uk/blog/back-arthritis-exercises-uk,
   https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis,
-  https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis —
+  https://livingwitharthritis.org.uk/guides/knee-exercises-for-osteoarthritis —
   per prior LWA site audit; not re-fetched in this run
 
 ## Background (prior research, 25–26 Nov 2026)
