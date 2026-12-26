@@ -1296,22 +1296,21 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Improving Bone Density & Osteoporosis | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis
-Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: How do I improve bone density?
-A: Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.
+A: Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. Calcium-rich foods and enough vitamin D also support bone health. If you are worried about your risk of breaking a bone, ask your healthcare team whether you need a fracture-risk assessment. Your clinician considers your overall risk of breaking a bone when discussing whether medicine could help.
 Q: What is the difference between osteoporosis and osteoarthritis?
 A: Osteoporosis weakens bones, raising fracture risk. Osteoarthritis wears the cartilage in joints, causing pain and stiffness. Both can co-exist but have different causes and treatments.
 Q: Can I have both at the same time?
 A: Yes — and many post-menopausal women do. Hormonal change, reduced activity from joint pain, and shared risk factors mean dual diagnosis is common.
 Q: How much calcium do I need?
-A: UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans.
+A: The NHS recommends 700 mg of calcium a day for adults. Good food sources include dairy, calcium-fortified plant drinks and sardines with edible bones. If you struggle to get enough calcium from food or are being treated for osteoporosis, ask your healthcare team whether you need a supplement.
 Q: Is weight-bearing exercise safe with arthritis?
-A: Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints.
+A: Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. If you have had a spine fracture or several fractures, or you often feel unsteady, ask a physiotherapist or your healthcare team how to start safely.
 Q: When should I get a bone density scan?
-A: NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65.
+A: Age alone does not mean you need a scan. Ask your healthcare team whether you need a fracture-risk assessment, especially if you have broken a bone after a minor fall or take steroid tablets regularly. They can advise whether a DXA scan would help.
 Q: Do I need bone medication?
-A: Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX.
+A: It depends on your overall risk of breaking a bone. Your GP or specialist can discuss the benefits and risks of treatment with you, using your medical history and a scan result if it is available.
 Q: What are the symptoms of osteoporosis?
 A: Osteoporosis is often called a "silent" condition because it typically has no symptoms until a fracture occurs — most commonly in the wrist, hip or spine. Loss of height over time, a stooped posture, or back pain from a spinal compression fracture can be later warning signs.
 Q: What are the main risk factors for osteoporosis?
@@ -1321,9 +1320,18 @@ A: Osteoporosis itself does not cause falls, but it turns a minor fall into a se
 Q: Can osteoporosis be reversed?
 A: Bone density loss can be slowed, partially rebuilt, and fracture risk substantially reduced with the right combination of nutrition, weight-bearing exercise and, where indicated, medication — but full reversal to youthful bone density is not generally realistic. Early action gives the best results.
 Q: Do steroid medicines affect my bones?
-A: Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment.
+A: Taking steroid tablets regularly or having repeated courses can increase your risk of breaking a bone. Ask the person who prescribes your steroids if you need a fracture-risk assessment and whether a scan or bone-protection treatment would help. Do not stop or change your steroid tablets without advice from your prescriber.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG259 · fracture-risk assessment and DXA (1.1, 1.4) — https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment
+Reference: NICE NG259 · deciding whether treatment is appropriate (1.7) — https://www.nice.org.uk/guidance/ng259/chapter/deciding-whether-pharmacological-treatment-is-appropriate
+Reference: NICE NG243 · safe glucocorticoid tapering (1.9) — https://www.nice.org.uk/guidance/ng243/chapter/recommendations
+Reference: NHS · Calcium — https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/
+Reference: NHS · Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+Reference: NHS · Vitamin D deficiency treatment — https://www.nhs.uk/medicines/colecalciferol/how-and-when-to-take-colecalciferol/
+Reference: NOGG · Non-drug management, including calcium and vitamin D — https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis
+Reference: NICE NG226 · tailored therapeutic exercise (1.3) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+Reference: UK consensus · exercise and osteoporosis (BJSM) — https://bjsm.bmj.com/content/56/15/837
 
 ## Bursitis vs Arthritis | UK Comparison Guide
 URL: https://livingwitharthritis.org.uk/guides/bursitis-vs-arthritis
