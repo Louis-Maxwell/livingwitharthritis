@@ -502,7 +502,7 @@ const BlogPost = () => {
       <div className="min-h-dvh bg-background">
         <div className="no-print print:hidden"><Header /></div>
 
-        <main id="main-content" tabIndex={-1} className="outline-none">
+        <main id="main-content" tabIndex={-1} className="outline-none bg-white dark:bg-transparent">
         <article itemScope itemType="https://schema.org/MedicalWebPage" data-mobile-card-tables={slug === "pip-for-arthritis-uk" ? "true" : undefined}>
 
 
