@@ -1185,7 +1185,7 @@
     "title": "Improving Bone Density & Osteoporosis | UK Guide",
     "description": "How to improve bone density in the UK: weight-bearing exercise, resistance training, calcium and vitamin D, FRAX scores and treatment.",
     "question": "How do I improve bone density?",
-    "answer": "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. If your FRAX score is high, your GP may prescribe bisphosphonates.",
+    "answer": "Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. Calcium-rich foods and enough vitamin D also support bone health. If you are worried about your risk of breaking a bone, ask your healthcare team whether you need a fracture-risk assessment. Your clinician considers your overall risk of breaking a bone when discussing whether medicine could help.",
     "updatedAt": "2026-12-02",
     "sources": [
       {
@@ -1195,6 +1195,42 @@
       {
         "name": "NICE NG226: Osteoarthritis in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng226"
+      },
+      {
+        "name": "NICE NG259 · fracture-risk assessment and DXA (1.1, 1.4)",
+        "url": "https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment"
+      },
+      {
+        "name": "NICE NG259 · deciding whether treatment is appropriate (1.7)",
+        "url": "https://www.nice.org.uk/guidance/ng259/chapter/deciding-whether-pharmacological-treatment-is-appropriate"
+      },
+      {
+        "name": "NICE NG243 · safe glucocorticoid tapering (1.9)",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+      },
+      {
+        "name": "NHS · Calcium",
+        "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+      },
+      {
+        "name": "NHS · Vitamin D",
+        "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+      },
+      {
+        "name": "NHS · Vitamin D deficiency treatment",
+        "url": "https://www.nhs.uk/medicines/colecalciferol/how-and-when-to-take-colecalciferol/"
+      },
+      {
+        "name": "NOGG · Non-drug management, including calcium and vitamin D",
+        "url": "https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis"
+      },
+      {
+        "name": "NICE NG226 · tailored therapeutic exercise (1.3)",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+      },
+      {
+        "name": "UK consensus · exercise and osteoporosis (BJSM)",
+        "url": "https://bjsm.bmj.com/content/56/15/837"
       }
     ],
     "faqs": [
@@ -1208,19 +1244,19 @@
       },
       {
         "q": "How much calcium do I need?",
-        "a": "UK adults need 700 mg/day, rising to 1,200 mg/day for post-menopausal women and adults with osteoporosis. Sources include dairy, fortified plant milks, sardines, leafy greens and beans."
+        "a": "The NHS recommends 700 mg of calcium a day for adults. Good food sources include dairy, calcium-fortified plant drinks and sardines with edible bones. If you struggle to get enough calcium from food or are being treated for osteoporosis, ask your healthcare team whether you need a supplement."
       },
       {
         "q": "Is weight-bearing exercise safe with arthritis?",
-        "a": "Yes, when prescribed correctly. Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints. Avoid high-impact loading on already-painful joints."
+        "a": "Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. If you have had a spine fracture or several fractures, or you often feel unsteady, ask a physiotherapist or your healthcare team how to start safely."
       },
       {
         "q": "When should I get a bone density scan?",
-        "a": "NICE recommends DEXA scans for post-menopausal women under 65 with risk factors (low BMI, family history, fragility fracture, long-term steroids), and all women over 65."
+        "a": "Age alone does not mean you need a scan. Ask your healthcare team whether you need a fracture-risk assessment, especially if you have broken a bone after a minor fall or take steroid tablets regularly. They can advise whether a DXA scan would help."
       },
       {
         "q": "Do I need bone medication?",
-        "a": "Bisphosphonates and other treatments are recommended when DEXA T-score is below -2.5, or with a prior fragility fracture. Your GP or specialist will assess fracture risk using FRAX."
+        "a": "It depends on your overall risk of breaking a bone. Your GP or specialist can discuss the benefits and risks of treatment with you, using your medical history and a scan result if it is available."
       },
       {
         "q": "What are the symptoms of osteoporosis?",
@@ -1240,7 +1276,7 @@
       },
       {
         "q": "Do steroid medicines affect my bones?",
-        "a": "Yes. Long-term oral steroid treatment directly reduces bone density, which is why people on long-term steroids are one of the groups NICE recommends for a DEXA scan. If you take steroids for inflammatory arthritis, ask your GP or specialist whether you need a scan, a FRAX fracture-risk assessment or bone-protection medication alongside your arthritis treatment."
+        "a": "Taking steroid tablets regularly or having repeated courses can increase your risk of breaking a bone. Ask the person who prescribes your steroids if you need a fracture-risk assessment and whether a scan or bone-protection treatment would help. Do not stop or change your steroid tablets without advice from your prescriber."
       }
     ]
   },
