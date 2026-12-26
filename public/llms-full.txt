@@ -3312,8 +3312,8 @@ Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng2
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-for-beginners
 Last updated: 2026-11-20
 Author: Louis Maxwell
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS exercise and urgent-joint guidance and NICE osteoarthritis recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: Arthritis Exercise for Beginners: Safe First Steps
 A: Start with a manageable activity that suits your joints, balance and energy. Build gradually and use a stable setup for seated exercise. Some osteoarthritis discomfort can occur at first, but severe pain or new joint heat and swelling needs assessment. Ask a physiotherapist for an individual plan and adaptations.
 Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
@@ -3327,8 +3327,8 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-programme
 Last updated: 2026-10-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-29
 Q: Arthritis Exercise Programme: A Gentle 4-Week Plan
 A: Exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness. NICE recommends therapeutic exercise tailored to you, such as muscle strengthening and general aerobic activity. Start with a short, comfortable session, build gradually, and ask a GP or physiotherapist if you are unsure or a joint is hot and swollen.
 > [!NOTE]
@@ -3867,6 +3867,12 @@ Author self-review date: 2026-03-03
 Q: Free Arthritis Support Groups Near Me Manchester
 A: Free arthritis support groups Manchester: ask GP for community link worker referral, or check Manchester Leisure for health referral gym access. Most NHS and charity groups are free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE NG219: recommendations 1.1.3–1.1.4 — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
+Reference: NHS: Shortness of breath — https://www.nhs.uk/symptoms/shortness-of-breath/
+Reference: NHS: When to call 999 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
 
 ## Arthritis Support Groups Near Me Scotland
 URL: https://livingwitharthritis.org.uk/blog/arthritis-support-groups-scotland
@@ -4041,8 +4047,8 @@ Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — ht
 URL: https://livingwitharthritis.org.uk/blog/bed-exercises-for-arthritis-pain-and-limited-mobility
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Bed Exercises for Arthritis Pain and Limited Mobility
 A: Arthritis pain, stiffness or reduced mobility can make getting out of bed difficult. Gentle exercises performed while lying down or sitting on the edge of the bed may provide a manageable way to start moving.
 Reference: NICE — https://www.nice.org.uk/guidance/ng226
@@ -4164,8 +4170,8 @@ A: The Mediterranean diet is recommended for joint pain, focusing on anti-inflam
 URL: https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Exercise and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
+Clinical review: no named reviewer recorded.
 Q: Best Exercises for Osteoarthritis Knee Pain at Home
 A: For knee osteoarthritis, NICE recommends exercise tailored to your needs, including muscle strengthening and aerobic activity. Home options include seated knee straightening, heel slides, supported calf raises and shallow squats. Start with an amount you can manage and build up gradually. Ask a physiotherapist for help if pain, balance or other conditions make exercise difficult.
 > [!NOTE]
@@ -4204,8 +4210,8 @@ Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng22
 URL: https://livingwitharthritis.org.uk/blog/best-low-impact-exercises-for-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
 Q: Best Low-Impact Exercises for Arthritis
 A: Low-impact exercises for arthritis can include walking, swimming, water-based exercise, cycling, gentle strengthening, mobility exercises and adapted tai chi or yoga. The best choice depends on your joints, fitness and health. Start gently, stay within a comfortable range and increase activity gradually rather than pushing through severe pain.
 > [!NOTE]
@@ -4430,8 +4436,8 @@ Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Editorial evidence and wording update: 26 November 2026. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 A: Choose footwear that fits the length, width and depth of your feet and holds them securely without squeezing painful joints. Sole stiffness, cushioning and space for insoles depend on your needs. NICE does not rank retail shoe brands. Ask for podiatry advice if arthritis makes comfortable footwear difficult to find.
 > [!NOTE]
@@ -7380,8 +7386,8 @@ Reference: NHS 111 Wales — https://111.wales.nhs.uk
 URL: https://livingwitharthritis.org.uk/blog/hydrotherapy-pools-uk
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Access and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
+Clinical review: no named reviewer recorded.
 Q: Hydrotherapy Pools Near You – UK Guide
 A: Ask your physiotherapist or local NHS musculoskeletal service whether aquatic physiotherapy is suitable and available. Some areas allow self-referral to physiotherapy, but hydrotherapy may need a separate clinical referral. Community pool sessions are not necessarily physiotherapy. Check water temperature, supervision, access, cost and medical screening with each provider before attending.
 > [!NOTE]
@@ -7681,8 +7687,8 @@ Reference: Physical activity guidelines for adults aged 19 to 64 — https://www
 URL: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-what-to-do-and-avoid
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
 Q: Knee Arthritis Exercises: What to Do and What to Avoid
 A: Knee arthritis exercises can include gentle knee movement, muscle strengthening, walking, cycling and suitable water-based activity. Start gently, stay within a comfortable range and build up gradually. Avoid forcing painful movements or pushing through sharp, severe or unusual pain.
 Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
@@ -7995,8 +8001,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-best-exercise-for-rheumatoid-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Best Exercise for Rheumatoid Arthritis
 A: The best exercise for rheumatoid arthritis is a mix: regular low-impact aerobic activity such as walking, swimming or cycling, strengthening exercises two or more days a week, and daily gentle stretches for stiff joints. Exercise does not make RA worse. It reduces pain, stiffness and fatigue and protects your heart. During a flare, scale it back rather than stopping completely.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -8314,8 +8320,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-pilates-for-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Pilates for Arthritis
 A: Pilates can be a good choice for many people with arthritis. It builds core and muscle strength, improves posture, flexibility and balance, and is low impact. It counts as the kind of therapeutic exercise NICE recommends for osteoarthritis and low back pain. Choose a beginners' or clinical class, tell the instructor about your joints, and adapt moves that cause pain.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -8746,13 +8752,13 @@ Reference: NHS breathlessness — https://www.nhs.uk/symptoms/shortness-of-breat
 Reference: NHS confusion — https://www.nhs.uk/symptoms/confusion/
 Reference: NHS back pain — https://www.nhs.uk/conditions/back-pain/
 
-## Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+## Mediterranean Diet & Arthritis: Does It Help Pain?
 URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
+Q: Mediterranean Diet & Arthritis: Does It Help Pain?
 A: Possibly for some people, but it should not be promised as a pain treatment. Mediterranean-style eating is a nutritious overall pattern and research suggests possible benefits in some arthritis settings, while findings for joint pain remain mixed. It does not cure arthritis, reverse joint damage or replace appropriate treatment.
 > [!NOTE]
 > The Mediterranean diet for arthritis is a healthy eating pattern, not a medical treatment.
@@ -9151,13 +9157,13 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/nsaid-stomach-protection-when-you-need-a-ppi
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
-## NSAIDs and Arthritis: Benefits, Risks and Safer Use
+## NSAIDs for Arthritis: Benefits, Risks and Safer Use
 URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks-and-safer-use
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: NSAIDs and Arthritis: Benefits, Risks and Safer Use
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
+Q: NSAIDs for Arthritis: Benefits, Risks and Safer Use
 A: NSAIDs effectively reduce arthritis pain and stiffness, with benefits often appearing within hours to days, though responses vary. Use the lowest effective dose for the shortest duration, as side effects on the digestive system and kidneys become more likely with higher doses and longer-term use. Topical NSAIDs may offer localised relief with fewer systemic side effects.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
@@ -10382,8 +10388,8 @@ Reference: Community Transport Association — https://ctauk.org/
 URL: https://livingwitharthritis.org.uk/blog/safe-arthritis-exercises-at-home
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: How Can I Learn Safe Arthritis Exercises at Home? A Careful, Step-by-Step Start
 A: You can learn safe arthritis exercises at home by starting with trusted sources, such as the NHS exercise pages, checking with a GP or physiotherapist first if you are unsure, and building up slowly. The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level. A good home routine mixes strength, flexibility, balance and gentle aerobic activity, uses comfortable movements and stops if pain is sharp, severe, unusual or does not settle.
 > [!NOTE]
@@ -11020,8 +11026,8 @@ Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions
 URL: https://livingwitharthritis.org.uk/blog/static-bike-frail-osteoarthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Static exercise bikes for frailty and osteoarthritis (UK)
 A: A static bike or pedal exerciser can be a low-impact way to keep knees and hips moving with osteoarthritis. Start gently, set the seat at the right height and make getting on and off safe. Ask a physiotherapist if you are unsure.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11390,8 +11396,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Physiotherapist, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NICE, NHS, NIH, Cochrane and research sources. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: Tai Chi for Arthritis: Evidence and Getting Started
 A: Tai chi may help some people with knee osteoarthritis, but rheumatoid arthritis evidence is uncertain. Choose an adapted class, ask about the teacher's experience and follow your own exercise restrictions. It is not a cure or a replacement for medicines, physiotherapy or assessment of new joint symptoms.
 Reference: NICE NG226: Osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/
@@ -11825,8 +11831,8 @@ Reference: NICE NG100: Information and shared decisions in RA — https://www.ni
 URL: https://livingwitharthritis.org.uk/blog/virtual-physiotherapy-for-arthritis-how-it-works
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
 Q: Virtual Physiotherapy for Arthritis: How It Works
 A: Virtual physiotherapy for arthritis usually involves a video appointment where a physiotherapist discusses your symptoms, observes suitable movements and provides exercise or self-management advice. It can be convenient for some people, but face-to-face assessment may be recommended when physical examination or other in-person care is needed.
 > [!NOTE]
@@ -11998,8 +12004,8 @@ Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — ht
 URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
 Q: Walking With Arthritis: Is It Good or Bad for Joint Pain?
 A: Walking is generally a useful low-impact activity for many people with arthritis. It can help maintain mobility, fitness and muscle strength, but distance, pace and terrain should be adapted to your symptoms. Start gently, build gradually and stop or reduce activity if pain becomes severe, sharp or unusual, or is accompanied by significant swelling.
 > [!NOTE]
@@ -12157,13 +12163,13 @@ Reference: BMJ Best Practice: diffuse idiopathic skeletal hyperostosis — https
 Reference: healthdirect: DISH — https://www.healthdirect.gov.au/conditions/joint-and-muscle-diseases/diffuse-idiopathic-skeletal-hyperostosis-dish
 Reference: Rigid spine injuries: clinical review — https://pmc.ncbi.nlm.nih.gov/articles/PMC11052905/
 
-## What Causes Arthritis Pain to Get Worse?
+## What Makes Arthritis Worse? Triggers and What Helps
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: What Causes Arthritis Pain to Get Worse?
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
+Q: What Makes Arthritis Worse? Triggers and What Helps
 A: Arthritis pain can get worse for several reasons, including a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and sometimes weather. New, severe, persistent or unusual pain should be medically assessed.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
@@ -12185,8 +12191,8 @@ A: Sustained remission in rheumatoid arthritis means stable minimal or no diseas
 URL: https://livingwitharthritis.org.uk/blog/what-to-do-after-exercise-arthritis-pain-flares
 Last updated: 2026-12-02
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: What to Do After Exercise if Arthritis Pain Flares
 A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Stop if the pain is significant, check the joint for swelling or warmth, and rest it briefly. Use a wrapped cold pack if the joint is swollen, or gentle warmth if it is stiff without swelling. Gentle movement usually helps more than complete rest. Ask for an urgent GP appointment or get help from NHS 111 if a swollen joint also feels hot, or if you feel generally unwell or have a high temperature.
 > [!NOTE]
