@@ -96,7 +96,6 @@ const BlogArchive = () => {
         title={TITLE}
         description={DESCRIPTION}
         path={ARCHIVE_PATH}
-        noindex
         includeSiteName={false}
         keywords="arthritis blog archive UK, arthritis articles by date, arthritis guides by topic, joint pain archive"
       />

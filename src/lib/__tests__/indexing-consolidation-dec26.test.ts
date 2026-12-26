@@ -28,12 +28,15 @@ const unwrittenGlossary = GLOSSARY_ROUTES.filter(
 );
 
 describe("indexing consolidation: duplicate listings", () => {
-  it("noindexes the blog archive and daily-tips intro variants, not the overview", () => {
-    expect(routeNoindex).toContain("/blog/archive");
+  it("noindexes daily-tips intro variants, not the overview or archive", () => {
+    // The archive is a deliberately indexable collection
+    // (scripts/tests/technical-seo.test.mjs), sitemap-pruned like the
+    // matrices; category archives are the noindex listings.
+    expect(routeNoindex).not.toContain("/blog/archive");
     expect(routeNoindex).toContain("/daily-tips/daily-living");
     expect(routeNoindex).toContain("/daily-tips/health-tips");
     expect(routeNoindex).not.toContain("/daily-tips/overview");
-    expect(isNoindexRoute("/blog/archive")).toBe(true);
+    expect(isNoindexRoute("/blog/archive")).toBe(false);
     expect(isNoindexRoute("/blog/category/exercise")).toBe(true);
     expect(isNoindexRoute("/daily-tips/daily-living")).toBe(true);
     expect(isNoindexRoute("/daily-tips/health-tips")).toBe(true);
@@ -52,15 +55,13 @@ describe("indexing consolidation: duplicate listings", () => {
   });
 
   it("serves noindex in the static first response for listings, matching React", () => {
-    for (const route of ["/blog/archive", "/blog/category/exercise", "/daily-tips/health-tips"]) {
+    for (const route of ["/blog/category/exercise", "/daily-tips/health-tips"]) {
       const html = rewriteHead(TEMPLATE, route);
       expect(html, route).toContain('name="robots" content="noindex, follow"');
       expect(html, route).toContain(
         `rel="canonical" href="https://livingwitharthritis.org.uk${route}"`,
       );
     }
-    const archive = fs.readFileSync("src/pages/BlogArchive.tsx", "utf8");
-    expect(archive).toMatch(/<SeoHead[\s\S]*?\bnoindex\b/);
     const daily = fs.readFileSync("src/pages/DailyTipDetail.tsx", "utf8");
     expect(daily).toContain("slug === 'daily-living' || slug === 'health-tips'");
     expect(daily).toContain('content="noindex, follow"');

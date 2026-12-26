@@ -300,9 +300,9 @@ function blogArchiveHeadData() {
     bodyHtml: `<p><a href="/blog">Explore guides by topic</a></p><ul>${guides.map((post) =>
       `<li><a href="/blog/${escAttr(post.slug)}">${escText(post.title)}</a>${post.date ? ` — ${escText(String(post.date).slice(0, 10))}` : ""}</li>`
     ).join("")}</ul>`,
-    // Duplicate listing of /blog: crawlable for discovery, not indexable.
-    // Matches BlogArchive (SeoHead noindex) and the 24 Dec sitemap prune.
-    noindex: true,
+    // Indexable collection (deliberate; see technical-seo.test.mjs), pruned
+    // from the sitemap 24 Dec like the matrices: crawlable, not advertised.
+    noindex: false,
   };
 }
 
