@@ -5,6 +5,7 @@
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   // Search Console CTR clean-up (26 Dec 2026): these GSC-indexed slugs 404
   // with no redirect; send them to the live articles in one hop.
+  // Bare slugs are synced by scripts/seo-redirect-map.mjs.
   "mediterranean-diet-arthritis": "mediterranean-diet-for-arthritis-does-it-help-joint-pain",
   "nsaid-safety-arthritis": "nsaids-and-arthritis-benefits-risks-and-safer-use",
   "what-makes-arthritis-worse": "what-makes-arthritis-pain-worse",
