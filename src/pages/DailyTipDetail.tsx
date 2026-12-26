@@ -106,6 +106,9 @@ const DailyTipDetail = () => {
       <Helmet>
         <title>{enforceTitle(isTipsIndex ? metaTitle : `${metaTitle} — Daily Living Tips`, { includeSiteName: true })}</title>
         <link rel="canonical" href={tipCanonical} />
+        {(slug === 'daily-living' || slug === 'health-tips') && (
+          <meta name="robots" content="noindex, follow" />
+        )}
         <meta name="description" content={description} />
         <meta property="og:title" content={`${metaTitle} — Daily Living Tips`} />
         <meta property="og:description" content={description} />
