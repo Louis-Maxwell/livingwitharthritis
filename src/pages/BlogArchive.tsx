@@ -109,7 +109,7 @@ const BlogArchive = () => {
       />
 
       <Header />
-      <main id="main-content" role="main" tabIndex={-1} className="outline-none flex-1 bg-white dark:bg-transparent">
+      <main id="main-content" role="main" tabIndex={-1} className="outline-none flex-1 bg-white dark:bg-transparent [.high-contrast_&]:!bg-background">
         <PageHero
           whiteSurface
           compact
