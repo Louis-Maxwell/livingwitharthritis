@@ -60,10 +60,13 @@ describe("crawler passage semantics", () => {
     expect(count).toBe(61);
   });
   it("uses the same specific editorial title in the build data", () => {
-    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(120);
+    expect(Object.keys(ROUTE_TITLE_OVERRIDES)).toHaveLength(121);
     for (const [route, title] of Object.entries(ROUTE_TITLE_OVERRIDES)) {
       const approved = approvedKeywordCopy[route.split("/").pop() as keyof typeof approvedKeywordCopy];
-      if (approved) expect(title).toBe(approved.title);
+      if (route === "/blog/what-is-attendance-allowance") {
+        // Preserve the exact SEO title requested by the site owner.
+        expect(title).toBe("Attendance Allowance | Living With Arthritis");
+      } else if (approved) expect(title).toBe(approved.title);
       else expect(title.length).toBeGreaterThanOrEqual(50);
       expect(title.length).toBeLessThanOrEqual(60);
       expect(title).not.toMatch(/Living With Arthritis UK|\| Guide.*\| Guide/);
