@@ -50,7 +50,7 @@ export default function BoneDensityOsteoporosis() {
   return (
     <article className="max-w-4xl mx-auto py-12 px-4">
       <SeoHead
-        title="Bone Density & Osteoarthritis"
+        title="Bone density"
         description="Bone density & osteoarthritis: Manage both conditions together. Symptoms, risk factors, calcium, vitamin D, exercise & screening guidance from HCPC."
         path="/guides/bone-density-osteoporosis"
         type="article"
@@ -62,6 +62,9 @@ export default function BoneDensityOsteoporosis() {
       </nav>
 
       <h1 className="text-4xl md:text-5xl font-bold mb-6">Bone Density &amp; Osteoarthritis: Managing Both Conditions</h1>
+      <a href="#share-bone-density-guide" className="mb-4 inline-flex min-h-11 items-center text-sm font-semibold text-primary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring print:hidden">
+        Share or copy this guide's link
+      </a>
             <AeoEnhancement route="/guides/bone-density-osteoporosis" hideReviewBadge />
 
             <GpPrepSheet />
