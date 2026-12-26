@@ -25,6 +25,7 @@ import { ChevronRight, Download, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
 import { openverseSrcSet, withImageDefaults } from "@/lib/imageFallback";
+import { coverSrcSet } from "@/lib/coverSrcSet";
 import { htmlToPlainText } from "@/lib/sanitize";
 
 import { useBlogArticle } from "@/hooks/useBlogArticle";
@@ -623,7 +624,7 @@ const BlogPost = () => {
               {showCoverBanner && <figure data-article-cover-banner className="mt-4 mb-0">
                 <img
                   src={safeCoverSrc(cover.src)}
-                  srcSet={openverseSrcSet(safeCoverSrc(cover.src))}
+                  srcSet={coverSrcSet(safeCoverSrc(cover.src)) ?? openverseSrcSet(safeCoverSrc(cover.src))}
                   alt={cover.alt}
                   onError={onCoverImgError}
                   width={illustratedGout ? 1672 : 1600}
@@ -755,7 +756,8 @@ const BlogPost = () => {
               <figure className="not-prose my-8">
                 <img
                   src={safeCoverSrc(relatedImages[0].src)}
-                  srcSet={openverseSrcSet(safeCoverSrc(relatedImages[0].src))}
+                  srcSet={coverSrcSet(safeCoverSrc(relatedImages[0].src)) ?? openverseSrcSet(safeCoverSrc(relatedImages[0].src))}
+                  sizes="(min-width: 800px) 760px, 100vw"
                   alt={relatedImages[0].alt}
                   onError={onCoverImgError}
                   width={1200}
@@ -793,7 +795,8 @@ const BlogPost = () => {
               <figure className="not-prose my-8">
                 <img
                   src={safeCoverSrc(relatedImages[1].src)}
-                  srcSet={openverseSrcSet(safeCoverSrc(relatedImages[1].src))}
+                  srcSet={coverSrcSet(safeCoverSrc(relatedImages[1].src)) ?? openverseSrcSet(safeCoverSrc(relatedImages[1].src))}
+                  sizes="(min-width: 800px) 760px, 100vw"
                   alt={relatedImages[1].alt}
                   onError={onCoverImgError}
                   width={1200}

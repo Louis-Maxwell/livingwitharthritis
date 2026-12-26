@@ -45,6 +45,7 @@ const CONTENT = `
 <h2 id="mediterranean-diet">The Mediterranean Diet: The Gold Standard</h2>
 <p>The Mediterranean diet is the most extensively studied dietary pattern for arthritis and chronic inflammation. It consistently outperforms other diets in clinical trials for reducing inflammatory markers, joint pain and cardiovascular risk — which is elevated in people with inflammatory arthritis.</p>
 <p><strong>Want a plan to follow this week?</strong> See the focused <a href="/diet/mediterranean-diet-for-arthritis">Mediterranean diet for arthritis</a> guide — UK shopping list, recipes and what to eat freely, weekly and rarely.</p>
+<p>For the evidence behind the pattern, read <a href="/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain">Mediterranean diet and arthritis: does it help pain?</a></p>
 <h3>Core Principles</h3>
 <ul>
 <li><strong>Abundant vegetables and fruits</strong> — aim for 7+ portions daily, focusing on colourful varieties rich in antioxidants (berries, leafy greens, tomatoes, peppers, beetroot)</li>
@@ -187,6 +188,7 @@ const CONTENT = `
 
 <h2 id="eat-more-eat-less">Eat more, eat less: a quick swap guide</h2>
 <p>This is a practical summary of everyday swaps, not a strict list. No single food causes or cures arthritis.</p>
+<p>Food is only one trigger. See <a href="/blog/what-makes-arthritis-pain-worse">what makes arthritis worse</a> for flares, overdoing it, inactivity, stress and poor sleep.</p>
 <table>
 <thead><tr><th>Food group</th><th>Eat more</th><th>Eat less</th></tr></thead>
 <tbody>
