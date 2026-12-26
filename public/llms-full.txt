@@ -1296,7 +1296,6 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Improving Bone Density & Osteoporosis | UK Guide
 URL: https://livingwitharthritis.org.uk/guides/bone-density-osteoporosis
-Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
 Q: How do I improve bone density?
 A: Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. Calcium-rich foods and enough vitamin D also support bone health. If you are worried about your risk of breaking a bone, ask your healthcare team whether you need a fracture-risk assessment. Your clinician considers your overall risk of breaking a bone when discussing whether medicine could help.
