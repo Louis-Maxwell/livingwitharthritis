@@ -15,7 +15,7 @@ export default function HomePeopleBand() {
         <ul className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
           {PEOPLE_PHOTOS.map((p, i) => (
             <li key={p.src} className="overflow-hidden rounded-xl border-b-4 border-primary bg-card shadow-sm">
-              <img src={p.src} alt={p.alt} loading="lazy" decoding="async" width={800} height={533}
+              <img src={p.src} alt={p.alt} loading="lazy" decoding="async" width={560} height={373} sizes="(min-width: 768px) 20vw, 50vw"
                 className="aspect-[3/2] h-full w-full object-cover" data-index={i} />
             </li>
           ))}
