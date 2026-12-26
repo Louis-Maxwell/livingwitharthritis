@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { readBlogCatalog } from "./lib/blog-posts.mjs";
+import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
 
 function mapTopic(category) {
   const c = String(category ?? "").trim().toLowerCase();
@@ -52,7 +53,11 @@ const guides = [...guideTs.matchAll(guideRe)].map((m) => ({
   cluster: m[4],
 }));
 
-const blogItems = readBlogCatalog().map((a) => {
+// As with RSS/sitemap: never surface a redirected slug as a search result.
+const redirectSources = exactRedirectPathSet();
+const blogItems = readBlogCatalog()
+  .filter((a) => !redirectSources.has(`/blog/${a.slug}`))
+  .map((a) => {
   const keywords = [a.category || ""];
   if (typeof a.keywords === "string") {
     keywords.push(...a.keywords.split(/[,;]/).map((k) => k.trim()).filter(Boolean));

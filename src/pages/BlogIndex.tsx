@@ -360,7 +360,7 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
       <div className="min-h-dvh bg-background">
         <Header />
 
-        <main id="main-content" role="main" tabIndex={-1} className="outline-none bg-white dark:bg-transparent">
+        <main id="main-content" role="main" tabIndex={-1} className="outline-none bg-white dark:bg-transparent [.high-contrast_&]:!bg-background">
         <PageHero
           whiteSurface
           compact

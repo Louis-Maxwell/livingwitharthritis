@@ -1,8 +1,14 @@
 // Generates public/rss.xml from the published blog catalog (runs in prebuild).
 import { readFileSync, writeFileSync } from "node:fs";
+import { exactRedirectPathSet } from "./seo-redirect-map.mjs";
 const BASE = "https://livingwitharthritis.org.uk";
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Redirected slugs (e.g. /blog/what-is-arthritis -> /conditions/arthritis)
+// stay in the catalog as published records but must not be advertised as
+// canonical articles in the feed; the sitemap already excludes them.
+const redirectSources = exactRedirectPathSet();
 const posts = JSON.parse(readFileSync("src/content/blog/catalog.generated.json", "utf8"))
+  .filter((post) => !redirectSources.has(`/blog/${post.slug}`))
   .slice()
   .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || a.slug.localeCompare(b.slug));
 const items = posts.map((p) => {
