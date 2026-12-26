@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] SEO findings (26 Dec): corrected /ai heading verified on a direct preview visit; stale homepage robots warning resolved using Google’s successful 26 Dec crawl. Both recorded fixed pending rescan; nothing published.
+
 - [x] Search snippets: owner rewrote all ten on 5-6 Dec; left as they are
 - [x] Direct answer blocks: PIP guide, hand arthritis and Mediterranean diet already open with an answer summary
 - [x] Event tracking: reading progress, social clicks and downloads already recorded in Google Analytics
