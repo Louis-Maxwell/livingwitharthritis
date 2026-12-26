@@ -109,8 +109,9 @@ const BlogArchive = () => {
       />
 
       <Header />
-      <main id="main-content" role="main" tabIndex={-1} className="outline-none flex-1">
+      <main id="main-content" role="main" tabIndex={-1} className="outline-none flex-1 bg-white dark:bg-transparent">
         <PageHero
+          whiteSurface
           compact
           gradient="from-primary/8 via-background to-primary/5"
           pattern="dots"
