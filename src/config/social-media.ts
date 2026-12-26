@@ -30,9 +30,9 @@ export interface SocialLink {
   enabled: boolean;
 }
 
-/** Canonical Facebook Page. The older profile.php id redirects here. */
-export const FACEBOOK_PAGE_ID = '61583723925315';
-export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315/';
+/** Canonical Facebook Page (Zoho-connected official page). */
+export const FACEBOOK_PAGE_ID = '862105853655104';
+export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/862105853655104/';
 
 /** Free Facebook support group run by the charity. A group, not a profile, so it
  * is linked from the footer but kept out of the schema sameAs list. */
@@ -48,13 +48,13 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   // do not prove ownership — enable others only after verifying the account.
   twitter: {
     platform: 'twitter',
-    url: 'https://x.com/ArthritisOrgHQ',
+    url: 'https://x.com/ArthritisOrg',
     label: 'X',
     displayName: 'X',
     icon: 'Twitter',
     color: 'hover:text-blue-400',
     description: 'Follow us on X for daily arthritis tips and updates',
-    enabled: true, // charity-owned X account (@ArthritisOrgHQ) - the authorised posting target
+    enabled: true, // Zoho-connected official X account (@ArthritisOrg)
   },
   facebook: {
     platform: 'facebook',
