@@ -121,9 +121,15 @@ const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
       <HubSpotlight />
     </Suspense>
     {showPageShare && /^\/(guides|conditions|exercises|diet|supplements|daily-tips|resources)\//.test(pathname) && (
-      <DeferredMount><Suspense fallback={null}>
-        <PageShareButtons path={pathname} />
-      </Suspense></DeferredMount>
+      pathname === '/guides/bone-density-osteoporosis' ? (
+        <div id="share-bone-density-guide" className="scroll-mt-32" tabIndex={-1}>
+          <Suspense fallback={null}><PageShareButtons path={pathname} /></Suspense>
+        </div>
+      ) : (
+        <DeferredMount><Suspense fallback={null}>
+          <PageShareButtons path={pathname} />
+        </Suspense></DeferredMount>
+      )
     )}
     <footer className="bg-muted/30 border-t border-border/20 pb-20 lg:pb-0" role="contentinfo" aria-label="Site footer">
       {/* Helpline strip — sits above the footer on every page */}
