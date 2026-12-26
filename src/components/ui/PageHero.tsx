@@ -13,6 +13,8 @@ interface PageHeroProps {
   children?: ReactNode;
   /** Tighter padding and type — used by /blog. */
   compact?: boolean;
+  /** Keep the blog masthead on the same white surface as the page in light mode. */
+  whiteSurface?: boolean;
 }
 
 export default function PageHero({
@@ -22,10 +24,11 @@ export default function PageHero({
   lead,
   children,
   compact = false,
+  whiteSurface = false,
 }: PageHeroProps) {
   return (
-    <section className={`relative bg-background overflow-x-hidden border-b border-border/15 ${compact ? "pt-6 pb-6 lg:pt-8 lg:pb-8" : "pt-10 pb-10 lg:pt-14 lg:pb-14"}`}>
-      <div className="absolute inset-0 bg-gradient-to-b from-primary/[0.015] via-transparent to-transparent pointer-events-none" />
+    <section className={`relative ${whiteSurface ? "bg-white dark:bg-background [.high-contrast_&]:!bg-background" : "bg-background"} overflow-x-hidden border-b border-border/15 ${compact ? "pt-6 pb-6 lg:pt-8 lg:pb-8" : "pt-10 pb-10 lg:pt-14 lg:pb-14"}`}>
+      <div className={`absolute inset-0 bg-gradient-to-b from-primary/[0.015] via-transparent to-transparent pointer-events-none ${whiteSurface ? "hidden dark:block" : ""}`} />
 
       <div className="container mx-auto px-6 md:px-12 max-w-[1200px] relative z-10">
         {/* Above-fold: always visible (no opacity-0 / reveal hide — protects LCP text). */}
