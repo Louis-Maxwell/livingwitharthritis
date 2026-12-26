@@ -417,15 +417,17 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
       "Sarcopenia is age-related muscle loss that accelerates after 60 and worsens arthritis symptoms. Struggling to open jars or carry shopping is often an early sign. Resistance training (2-3 sessions per week) plus 1.0-1.2 g protein/kg body weight/day reverses much of it, even in your 80s.",
   }),
   "/guides/bone-density-osteoporosis": withDefaults({
-    // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
+    // The existing coexistence takeaway is retained; the other two repeat the approved quick answer.
+    reviewer: undefined,
+    updatedAt: undefined,
     takeaways: [
-      "Walking, dancing, stair climbing and graded resistance training stimulate bone without damaging joints.",
+      "Choose activities that suit your joints, balance and fracture risk.",
       "Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women.",
-      "If your FRAX score is high, your GP may prescribe bisphosphonates.",
+      "Your clinician considers your overall risk of breaking a bone when discussing whether medicine could help.",
     ],
     question: "How do I improve bone density?",
     answer:
-      "Weight-bearing exercise (walking, jogging, dancing), resistance training, calcium 700 mg/day and vitamin D 10 mcg/day support bone density. Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women. If your FRAX score is high, your GP may prescribe bisphosphonates.",
+      "Weight-bearing activity and strength exercises can help maintain bone and muscle strength. Choose activities that suit your joints, balance and fracture risk. Calcium-rich foods and enough vitamin D also support bone health. If you are worried about your risk of breaking a bone, ask your healthcare team whether you need a fracture-risk assessment. Your clinician considers your overall risk of breaking a bone when discussing whether medicine could help.",
   }),
   "/guides/disability-support": withDefaults({
     // Key takeaways repeat sentences from this entry's own Quick Answer/FAQs above/below; no new claims.
