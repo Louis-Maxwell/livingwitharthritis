@@ -57,6 +57,19 @@ const PET_ARTICLE_TITLES = new Map(PET_ARTICLES.map(({ slug, title }) => [`/pets
 const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
 const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
 const BASE = "https://livingwitharthritis.org.uk";
+// Glossary routes with no written definition yet (66 at 26 Dec 2026) render
+// a noindex placeholder in React, but had no static document, so a non-JS
+// crawler saw the homepage shell (duplicate/soft-404). They get their own
+// noindex static head below; no definition is invented for them.
+const GLOSSARY_WRITTEN = new Set(
+  [...readFileSync(resolve("src/data/glossary-content.ts"), "utf8")
+    .matchAll(/^\s{2}"([a-z0-9-]+)":\s*\{/gm)].map((m) => m[1]),
+);
+const GLOSSARY_UNWRITTEN_ROUTES = [
+  ...readFileSync(resolve("src/data/glossary-routes.generated.ts"), "utf8")
+    .matchAll(/"(\/glossary\/[^"]+)"/g),
+].map((m) => m[1]).filter((route) => !GLOSSARY_WRITTEN.has(route.replace("/glossary/", "")));
+const GLOSSARY_UNWRITTEN = new Set(GLOSSARY_UNWRITTEN_ROUTES);
 const DIST = resolve("dist");
 const SRC = join(DIST, "index.html");
 const AI_DATA_PATH = resolve("scripts/ai-head-data.json");
@@ -287,7 +300,9 @@ function blogArchiveHeadData() {
     bodyHtml: `<p><a href="/blog">Explore guides by topic</a></p><ul>${guides.map((post) =>
       `<li><a href="/blog/${escAttr(post.slug)}">${escText(post.title)}</a>${post.date ? ` — ${escText(String(post.date).slice(0, 10))}` : ""}</li>`
     ).join("")}</ul>`,
-    noindex: false,
+    // Duplicate listing of /blog: crawlable for discovery, not indexable.
+    // Matches BlogArchive (SeoHead noindex) and the 24 Dec sitemap prune.
+    noindex: true,
   };
 }
 
@@ -357,7 +372,10 @@ function blogCategoryHeadData(key) {
     bodyHtml: `<p>${escText(meta.description)}</p><ul>${guides.map((post) =>
       `<li><a href="/blog/${escAttr(post.slug)}">${escText(post.title)}</a></li>`
     ).join("")}</ul><p>More topics: ${others.map(([l, k]) => `<a href="/blog/category/${k}">${escText(l)}</a>`).join(" · ")}</p>`,
-    noindex: false,
+    // Category archives are noindex,follow in React (BlogCategory) and were
+    // pruned from the sitemap 24 Dec; the static head must agree or Google
+    // sees an indexable first response for a duplicate listing.
+    noindex: true,
   };
 }
 
@@ -453,6 +471,20 @@ function baseHeadDataFor(route, override) {
   }
   if (/^\/uk\//.test(route)) {
     return NOT_FOUND_HEAD;
+  }
+  if (GLOSSARY_UNWRITTEN.has(route)) {
+    const label = route.replace("/glossary/", "").split("-")
+      .map((w) => (w.length <= 3 ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))).join(" ");
+    return {
+      title: `${label} — Arthritis Glossary`,
+      description: `${label}: this glossary term does not have a published definition yet. Browse the Living With Arthritis glossary for plain-English definitions.`,
+      question: label,
+      answer: "A plain-English definition for this term has not been published yet. Browse the glossary for published definitions, or ask your GP, rheumatology nurse or pharmacist to explain it for your situation.",
+      breadcrumb: label,
+      breadcrumbParent: { name: "Glossary", item: "/glossary" },
+      bodyHtml: `<p>A plain-English definition for this term has not been published yet.</p><p><a href="/glossary">Browse the published glossary definitions</a></p>`,
+      noindex: true,
+    };
   }
   if (AI_DATA[route]) return AI_DATA[route];
   return deriveHeadData(route);
@@ -870,6 +902,8 @@ const ROUTE_NOINDEX = new Set(
 
 export function isNoindexRoute(route) {
   if (ROUTE_NOINDEX.has(route)) return true;
+  if (/^\/blog\/category\/[^/]+$/.test(route)) return true;
+  if (GLOSSARY_UNWRITTEN.has(route)) return true;
   const blog = /^\/blog\/([^/]+)$/.exec(route);
   if (blog && BLOG_NOINDEX.has(blog[1])) return true;
   return NOINDEX_PREFIXES.some((p) => route === p || route.startsWith(`${p}/`));
@@ -900,6 +934,7 @@ export function collectRoutes() {
     }
   }
   for (const p of appRoutes()) set.add(p);
+  for (const p of GLOSSARY_UNWRITTEN_ROUTES) set.add(p);
   // Prefix landing screens that the router mounts via nested/wildcard routes.
   for (const p of NOINDEX_PREFIXES) if (p !== "/.lovable") set.add(p);
   set.delete("/");
