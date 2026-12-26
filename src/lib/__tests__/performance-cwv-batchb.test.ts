@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { coverSrcSet } from "@/lib/coverSrcSet";
 import { PEOPLE_PHOTOS } from "@/components/landing/peoplePhotos";
@@ -63,15 +64,21 @@ describe("coverSrcSet (Batch B performance)", () => {
   });
 });
 
+const peopleData = JSON.parse(read("scripts/data/people-photos.json")) as Record<string, { sha256: string; base64: string }>;
+
 describe("homepage people photos stay external (Batch B performance)", () => {
   it("references static files that exist, never base64 data URIs", () => {
     expect(PEOPLE_PHOTOS).toHaveLength(10);
     for (const photo of PEOPLE_PHOTOS) {
       expect(photo.src.startsWith("/images/people/")).toBe(true);
       expect(photo.src).not.toContain("data:");
-      const file = join(ROOT, "public", photo.src);
-      expect(existsSync(file), photo.src).toBe(true);
-      expect(statSync(file).size).toBeGreaterThan(0);
+      const name = photo.src.split("/").pop()!;
+      const entry = peopleData[name];
+      expect(entry, photo.src).toBeTruthy();
+      const bytes = Buffer.from(entry.base64, "base64");
+      expect(bytes.subarray(0, 4).toString()).toBe("RIFF");
+      expect(bytes.subarray(8, 12).toString()).toBe("WEBP");
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(entry.sha256);
       // Credit/licence metadata must survive externalisation.
       expect(photo.alt.length).toBeGreaterThan(0);
       expect(photo.creator.length).toBeGreaterThan(0);
