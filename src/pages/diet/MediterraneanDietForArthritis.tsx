@@ -58,6 +58,7 @@ const keepGoing = [
   { title: "Benefits & PIP", desc: "Help when pain or stiffness limits daily living or mobility.", to: "/guides/benefits-pip" },
   { title: "Turmeric / curcumin", desc: "Evidence and safety for curcumin supplements.", to: "/supplements/turmeric" },
   { title: "Foods supported by research", desc: "Which foods have real evidence behind them.", to: "/blog/best-foods-to-eat-for-arthritis" },
+  { title: "Does it help pain?", desc: "What the evidence says about Mediterranean eating and joint pain.", to: "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain" },
   { title: "Diet Hub", desc: "All our eating guides in one place.", to: "/guides/diet" },
 ];
 
