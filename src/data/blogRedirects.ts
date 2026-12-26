@@ -3,6 +3,11 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // Search Console CTR clean-up (26 Dec 2026): these GSC-indexed slugs 404
+  // with no redirect; send them to the live articles in one hop.
+  "mediterranean-diet-arthritis": "mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+  "nsaid-safety-arthritis": "nsaids-and-arthritis-benefits-risks-and-safer-use",
+  "what-makes-arthritis-worse": "what-makes-arthritis-pain-worse",
   // Shopping-list intent lives on one URL. The shorter slug 301s there.
   "anti-inflammatory-shopping-list-uk": "anti-inflammatory-shopping-list-for-arthritis-uk",
   "nhs-arthritis-exercises": "arthritis-exercises-uk-clinical",
