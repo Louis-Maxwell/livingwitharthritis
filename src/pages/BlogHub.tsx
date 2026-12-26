@@ -323,6 +323,7 @@ const BlogHub = () => {
       <Header />
       <main id="main-content" role="main" tabIndex={-1}>
         <PageHero
+          whiteSurface
           gradient="from-primary/8 via-background to-primary/5"
           pattern="dots"
           badge={
