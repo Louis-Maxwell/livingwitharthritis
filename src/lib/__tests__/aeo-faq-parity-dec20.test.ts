@@ -32,12 +32,12 @@ const hubs = hubPages as unknown as Record<
 >;
 
 describe("AEO FAQ parity (20 Dec 2026 workstream 2)", () => {
-  it("symptoms hub: 45-65 word Quick Answer, no reviewer claimed, note retained", () => {
+  it("symptoms hub: 45-65 word Quick Answer, recorded review line retained", () => {
     const hub = hubs["/symptoms"];
     expect(hub.quickAnswer?.question).toBe("What are the symptoms of arthritis?");
     expect(words(hub.quickAnswer!.answer)).toBeGreaterThanOrEqual(45);
     expect(words(hub.quickAnswer!.answer)).toBeLessThanOrEqual(65);
-    expect(hub.note).toContain("No independent clinical review has taken place");
+    expect(hub.note).toContain("Clinically reviewed by Louis Maxwell");
     const data = headDataFor("/symptoms");
     expect(data.question).toBe(hub.quickAnswer!.question);
     expect(data.answer).toBe(hub.quickAnswer!.answer);
@@ -61,7 +61,7 @@ describe("AEO FAQ parity (20 Dec 2026 workstream 2)", () => {
       expect(words(hub.quickAnswer!.answer), route).toBeLessThanOrEqual(65);
       expect(hub.quickAnswer!.question, route).toBe(aeo.question);
       expect(hub.quickAnswer!.answer, route).toBe(aeo.answer);
-      expect(hub.note, route).toContain("No independent clinical review");
+      expect(hub.note, route).toContain("Clinically reviewed by Louis Maxwell");
       const data = headDataFor(route);
       expect(data.question, route).toBe(hub.quickAnswer!.question);
       expect(data.answer, route).toBe(hub.quickAnswer!.answer);
