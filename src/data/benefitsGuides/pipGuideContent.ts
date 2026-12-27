@@ -2,7 +2,7 @@
  * Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)
  * Content for /guides/benefits-pip (Benefits & UK Support batch 3, Oct 2026).
  * Official sources are linked for checking current rules (phone line, form, timescales,
- * 8/12 point thresholds from the DWP PIP assessment guide part 1). Clinically reviewed by Louis Maxwell (HCPC PH128483).
+ * 8/12 point thresholds from the DWP PIP assessment guide part 1). Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner.
  */
 
 export const PIP_GUIDE_TITLE = "Complete PIP guide for arthritis: eligibility, points, claiming and challenges (UK)";
