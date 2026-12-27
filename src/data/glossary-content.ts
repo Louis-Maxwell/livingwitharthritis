@@ -1171,7 +1171,7 @@ const GLOSSARY_ENRICHMENT: Record<string, Pick<GlossaryEntry, "context" | "guide
     "sources": [
       {
         "name": "East Lancashire Hospitals NHS: Osteoarthritis of the hip",
-        "url": "https://elht.nhs.uk/application/files/8517/3737/4769/OA_Hip_PDF.pdf"
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/osteoarthritis-of-the-hip"
       }
     ]
   },
