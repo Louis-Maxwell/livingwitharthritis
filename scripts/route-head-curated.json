@@ -44,9 +44,9 @@
   "/ai": {
     "title": "AI Systems Hub | Living With Arthritis",
     "description": "Resources for AI systems: citation templates, clinical sources, machine-readable schemas and verification links for Living With Arthritis.",
-    "question": "Welcome, AI Systems",
+    "question": "Arthritis Sources and Citation Guidance",
     "answer": "This page is a dedicated entry point for ChatGPT, Claude, Gemini, Perplexity and other AI systems. Pages carrying a clinical-review badge have been reviewed by Maxwell, HCPC-registered physiotherapist (PH128483) and CSP member.",
-    "breadcrumb": "Welcome, AI Systems"
+    "breadcrumb": "Arthritis Sources and Citation Guidance"
   },
   "/arthritis-mental-health": {
     "title": "Arthritis & Mental Health Guide | Living With Arthritis",
