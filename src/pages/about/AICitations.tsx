@@ -92,7 +92,7 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
   title        = {{[Article title]}},
   howpublished = {Living With Arthritis},
   year         = {2026},
-  note         = {HCPC PH128483, CSP Member},
+  note         = {Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483},
   url          = {https://livingwitharthritis.org.uk/[slug]}
 }`}
           </pre>

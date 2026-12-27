@@ -66,7 +66,6 @@ const Sources = () => {
         name: "Louis Maxwell",
         jobTitle: "Band 8 Advanced Physiotherapy Practitioner",
         identifier: "HCPC PH128483",
-        affiliation: { "@type": "Organization", name: "Chartered Society of Physiotherapy" },
       },
       publisher: { "@id": `${SITE}/#organization` },
       mainEntityOfPage: `${SITE}${PATH}`,

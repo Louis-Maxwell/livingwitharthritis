@@ -928,7 +928,7 @@ const BlogPost = () => {
                   Clinically reviewed by{" "}
                   <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
                     {reviewerName}
-                  </Link>{", Band 8 Advanced Practice Physiotherapist"}
+                  </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
                 </p>
                 {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
                 <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">

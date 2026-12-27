@@ -90,7 +90,7 @@ const ABOUT_FAQS = [
   {
     question: "Who reviews your medical content?",
     answer:
-      "Clinical review is led by Louis Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483) and a member of the Chartered Society of Physiotherapy.",
+      "Clinical review is led by Louis Maxwell, a Band 8 Advanced Physiotherapy Practitioner registered with the HCPC (PH128483).",
   },
   {
     question: "What is free, and what might cost money?",
@@ -138,7 +138,7 @@ const teamMembers = [
   {
     name: "Louis Maxwell",
     role: "Operations Director · Band 8 Advanced Physiotherapy Practitioner",
-    credentials: "HCPC PH128483 · Chartered Society of Physiotherapy",
+    credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
     bio: "After his own diagnosis at 28 left him with a photocopied exercise sheet and little else, he now serves as Operations Director. He reviews our clinical content and replies to many of the messages that come in — we are building this with you.",
   },
 ];
@@ -674,7 +674,7 @@ const AboutUs = () => {
               <div className="border border-border rounded-lg p-6 bg-background">
                 <h3 className="text-xl font-bold mb-1">Louis Maxwell</h3>
                 <p className="text-primary font-semibold mb-3 text-sm">
-                  Operations Director · Band 8 Advanced Physiotherapy Practitioner · HCPC PH128483 · CSP Member
+                  Operations Director · Band 8 Advanced Physiotherapy Practitioner · HCPC PH128483
                 </p>
                 <p className="text-sm text-muted-foreground mb-4">
                   Clinical review &amp; a human reply when you write in
@@ -688,7 +688,6 @@ const AboutUs = () => {
                 <p className="text-xs font-semibold mb-2">Credentials:</p>
                 <ul className="text-xs text-muted-foreground list-disc list-inside space-y-1">
                   <li>HCPC Registration: PH128483</li>
-                  <li>CSP Member (Chartered Society of Physiotherapy)</li>
                   <li>Band 8 Advanced Physiotherapy Practitioner</li>
                 </ul>
               </div>
@@ -713,8 +712,7 @@ const AboutUs = () => {
               Clinical review is led by one named, registered clinician rather than
               an anonymous board. <strong className="text-foreground">Louis Maxwell</strong> —
               Operations Director, Band 8 Advanced Physiotherapy Practitioner and an
-              HCPC-registered physiotherapist (PH128483), and a member of the
-              Chartered Society of Physiotherapy — reviews our clinical guides
+              HCPC-registered physiotherapist (PH128483) — reviews our clinical guides
               page by page.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-4">

@@ -110,9 +110,6 @@ export default function SelfHelpTool() {
             <Badge className="bg-primary/10 text-primary border-primary border text-xs">
               HCPC Registered
             </Badge>
-            <Badge className="bg-primary/10 text-primary border-primary/20 border text-xs">
-              CSP Accredited
-            </Badge>
           </div>
         </PageHero>
 
