@@ -66,7 +66,7 @@ describe("Bing H1 / alt drilldown guards", () => {
       const html = rewriteHead(template, route);
       const body = html.split(/<body[^>]*>/i)[1] ?? html;
       const h1s = [...body.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].map((m) =>
-        m[1].replace(/<[^>]+>/g, "").trim(),
+        m[1].split(/<[^>]*>/).join("").trim(),
       );
       expect(h1s, route).toHaveLength(1);
       expect(h1s[0].length, route).toBeGreaterThan(0);
