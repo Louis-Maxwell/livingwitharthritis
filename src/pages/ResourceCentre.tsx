@@ -15,7 +15,7 @@ const GROUPS = [
       { title: "Guides hub", href: "/guides" },
       { title: "Newly diagnosed", href: "/guides/newly-diagnosed" },
       { title: "Pain relief guide", href: "/guides/arthritis-pain-relief" },
-      { title: "Benefits & PIP hub", href: "/guides/benefits-pip" },
+      { title: "Can you get PIP for arthritis?", href: "/blog/pip-for-arthritis-uk" },
       { title: "Benefits & PIP guide", href: "/guides/benefits-pip" },
     ],
   },
