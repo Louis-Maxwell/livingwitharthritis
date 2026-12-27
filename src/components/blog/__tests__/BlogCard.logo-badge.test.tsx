@@ -24,7 +24,7 @@ describe("BlogCard logo badge", () => {
       expect(badge.getAttribute("src")).toBe(
         "/brand/lwa-blog-rectangular-logo.svg",
       );
-      expect(badge.getAttribute("alt")).toBe("");
+      expect(badge.getAttribute("alt")).toBe("Living With Arthritis");
       expect(badge.getAttribute("aria-hidden")).toBe("true");
       if (variant === "compact") {
         expect(badge.className).toContain("w-[56px]");

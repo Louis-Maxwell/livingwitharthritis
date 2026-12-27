@@ -6,6 +6,7 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
 import { reviewBlockHtml } from "./lib/review-records.mjs";
+import { altFromSrc } from "../src/lib/articleImagePresentation.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
 import { resolveInternalHref } from "./lib/internal-href.mjs";
@@ -177,7 +178,10 @@ export function labelArticleSections(html) {
 export function withStaticImageDefaults(html) {
   return String(html ?? '').replace(/<img\b([^>]*?)\s*\/?>/gi, (_m, attrs) => {
     let a = attrs;
-    if (!/\salt=/i.test(a)) a += ' alt=""';
+    if (!/\salt=/i.test(a)) {
+      const src = /\ssrc="([^"]+)"/i.exec(a)?.[1] || "";
+      a += ` alt="${altFromSrc(src).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}"`;
+    }
     if (!/\sloading=/i.test(a)) a += ' loading="lazy"';
     if (!/\sdecoding=/i.test(a)) a += ' decoding="async"';
     if (!/\swidth=/i.test(a) && !/\sheight=/i.test(a)) a += ' width="1200" height="800"';

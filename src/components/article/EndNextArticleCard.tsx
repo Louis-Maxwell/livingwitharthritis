@@ -42,7 +42,7 @@ const EndNextArticleCard = memo(({ currentSlug }: EndNextArticleCardProps) => {
             srcSet={coverSrcSet(safeCoverSrc(cover))}
             sizes="(min-width: 768px) 208px, (min-width: 640px) 176px, 100vw"
             onError={onCoverImgError}
-            alt=""
+            alt={next.title}
             aria-hidden="true"
             width={1200}
             height={675}
