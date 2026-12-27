@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -114,6 +115,8 @@ export default function SymptomChecker() {
         />
 
         <main id="main-content" className="container mx-auto px-5 md:px-10 pb-16 md:pb-24 max-w-3xl">
+
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           <aside
             className="speakable-intro my-8 pl-5 border-l-4 border-primary bg-card/50 py-3 pr-3 rounded-r-lg"
             aria-label="Summary"
