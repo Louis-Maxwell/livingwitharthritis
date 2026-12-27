@@ -39,7 +39,7 @@
     ]
   },
   "/daily-tips/walk-20-minutes": {
-    "title": "20-Minute Daily Walk for Arthritis",
+    "title": "20-Minute Daily Walk for Arthritis: Simple Pain Relief Routine",
     "description": "A steady 20-minute walk can ease stiffness, lift mood and support joint health — start gently. Keep the pace comfortable enough to talk as you walk.",
     "question": "Walk 20 Minutes",
     "bodyHtml": "<p>A daily 20-minute walk is one of the simplest ways to keep joints moving, support heart health and lift mood. NHS and Arthritis UK (formerly Versus Arthritis) guidance both encourage regular, low-impact activity for arthritis.</p><p>Keep the pace comfortable — you should still be able to talk. Choose flat routes when joints are sore; parks and quiet streets often feel easier than busy pavements.</p><p>Build up gradually:<br>• Start with shorter walks if 20 minutes is too much<br>• Use supportive shoes<br>• On wet or cold days, try a shopping centre, treadmill or marching on the spot at home<br>• Walking poles can steady balance and share load through the arms</p><p>Consistency matters more than speed. If pain spikes sharply during or after walking (beyond normal muscle ache), shorten the next session and check with a physiotherapist or your clinical team.</p>",
@@ -482,7 +482,7 @@
     ]
   },
   "/faq/arthritis-and-sleep": {
-    "title": "Why does arthritis cause sleep problems?",
+    "title": "Why does arthritis cause sleep problems? | Living With Arthritis",
     "description": "Pain and inflammation keep you awake and reduce sleep quality. Poor sleep worsens arthritis. Breaking this cycle is important.",
     "question": "Why does arthritis cause sleep problems?",
     "answer": "Pain and inflammation keep you awake and reduce sleep quality. Poor sleep worsens arthritis. Breaking this cycle is important.",
@@ -582,7 +582,7 @@
     ]
   },
   "/faq/arthritis-and-mental-health": {
-    "title": "How does arthritis affect mental health?",
+    "title": "How does arthritis affect mental health? | Living With Arthritis",
     "description": "Chronic pain, fatigue, and lifestyle changes often lead to depression and anxiety. These are common, treatable, and important to address.",
     "question": "How does arthritis affect mental health?",
     "answer": "Chronic pain, fatigue, and lifestyle changes often lead to depression and anxiety. These are common, treatable, and important to address.",
@@ -1188,7 +1188,7 @@
     ]
   },
   "/faq/what-medicines-are-used-for-arthritis": {
-    "title": "What medicines are used for arthritis?",
+    "title": "What medicines are used for arthritis? | Living With Arthritis",
     "description": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves.",
     "question": "What medicines are used for arthritis?",
     "answer": "Medicines for arthritis fall into two broad groups: those that relieve symptoms, and those that change how the condition behaves. Your GP, pharmacist or specialist will advise on which are suitable for you.",
@@ -1400,7 +1400,7 @@
     ]
   },
   "/faq/what-benefits-can-you-get-for-arthritis": {
-    "title": "What benefits can you get for arthritis?",
+    "title": "What benefits can you get for arthritis? | Living With Arthritis",
     "description": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends",
     "question": "What benefits can you get for arthritis?",
     "answer": "Arthritis can bring extra costs, and some people are entitled to financial support. This is general information, and entitlement depends on your circumstances, so check the current rules before you apply.",
@@ -1484,7 +1484,7 @@
     ]
   },
   "/faq/what-conditions-go-with-arthritis": {
-    "title": "What other conditions go with arthritis?",
+    "title": "What other conditions go with arthritis? | Living With Arthritis",
     "description": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation",
     "question": "What other conditions go with arthritis?",
     "answer": "Arthritis often sits alongside other health issues. Rheumatoid arthritis can lead to other problems, including carpal tunnel syndrome, inflammation in other parts of the body such as the lungs, heart and eyes, and a higher risk of heart attack and stroke.",
@@ -1694,7 +1694,7 @@
     ]
   },
   "/faq/how-do-i-plan-for-an-arthritis-flare": {
-    "title": "How do I plan for an arthritis flare?",
+    "title": "How do I plan for an arthritis flare? | Living With Arthritis",
     "description": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal",
     "question": "How do I plan for an arthritis flare?",
     "answer": "A flare, sometimes called a flare-up, is a temporary worsening of symptoms. NICE describes it as pain, swelling and stiffness that are worse than normal, may affect sleep, activity, function and wellbeing, and may lead to a change in treatment for at least 24 hours.",
@@ -1910,7 +1910,7 @@
     ]
   },
   "/glossary/etanercept": {
-    "title": "Etanercept: meaning and arthritis care",
+    "title": "Etanercept: meaning and arthritis care | Living With Arthritis",
     "description": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis. It is given by injection.",
     "question": "Etanercept",
     "answer": "A biological medicine used by specialists to treat inflammatory conditions including rheumatoid arthritis. It is given by injection.",
@@ -1956,7 +1956,7 @@
     ]
   },
   "/glossary/adalimumab": {
-    "title": "Adalimumab: meaning and arthritis care",
+    "title": "Adalimumab: meaning and arthritis care | Living With Arthritis",
     "description": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis. It is given by injection under the skin.",
     "question": "Adalimumab",
     "answer": "A biological medicine that reduces inflammation in conditions such as rheumatoid and psoriatic arthritis. It is given by injection under the skin.",
@@ -2044,7 +2044,7 @@
     ]
   },
   "/glossary/methotrexate": {
-    "title": "Methotrexate: meaning and arthritis care",
+    "title": "Methotrexate: meaning and arthritis care | Living With Arthritis",
     "description": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
     "question": "Methotrexate",
     "answer": "A prescription medicine that reduces immune-system activity and inflammation in conditions such as rheumatoid arthritis.",
@@ -2086,7 +2086,7 @@
     ]
   },
   "/glossary/pain-scale": {
-    "title": "Pain scale: meaning and arthritis care",
+    "title": "Pain scale: meaning and arthritis care | Living With Arthritis",
     "description": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain. Also note where pain is and its effect on sleep.",
     "question": "Pain scale",
     "answer": "A way to describe how much pain you feel, often using a score from 0 for no pain to 10 for the worst pain. Also note where pain is and its effect on sleep.",
@@ -2128,7 +2128,7 @@
     ]
   },
   "/glossary/self-referral": {
-    "title": "Self-referral: meaning and arthritis care",
+    "title": "Self-referral: meaning and arthritis care | Living With Arthritis",
     "description": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
     "question": "Self-referral",
     "answer": "Contacting a healthcare service directly to ask for an assessment, without first needing another professional to refer you.",
@@ -2166,7 +2166,7 @@
     ]
   },
   "/glossary/bone-density": {
-    "title": "Bone density: meaning and arthritis care",
+    "title": "Bone density: meaning and arthritis care | Living With Arthritis",
     "description": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones. A DEXA scan measures it at the hip and lower spine.",
     "question": "Bone density",
     "answer": "A measure used to assess bone strength and help estimate the risk of osteoporosis and broken bones. A DEXA scan measures it at the hip and lower spine.",
@@ -2410,7 +2410,7 @@
     ]
   },
   "/glossary/cfs": {
-    "title": "Chronic fatigue syndrome (ME/CFS) | Living With Arthritis",
+    "title": "Chronic fatigue syndrome (ME/CFS): meaning and arthritis care",
     "description": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
     "question": "Chronic fatigue syndrome (ME/CFS)",
     "answer": "ME/CFS is a long-term condition involving severe fatigue and other symptoms, including symptoms worsening after physical or mental activity.",
@@ -2520,7 +2520,7 @@
     ]
   },
   "/glossary/sulfasalazine": {
-    "title": "Sulfasalazine: meaning and arthritis care",
+    "title": "Sulfasalazine: meaning and arthritis care | Living With Arthritis",
     "description": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
     "question": "Sulfasalazine",
     "answer": "A prescription medicine that reduces inflammation and is used to treat rheumatoid arthritis and inflammatory bowel disease.",
@@ -2858,7 +2858,7 @@
     ]
   },
   "/glossary/cartilage": {
-    "title": "Cartilage: meaning and arthritis care",
+    "title": "Cartilage: meaning and arthritis care | Living With Arthritis",
     "description": "The smooth, rubbery cushion that caps the ends of bones inside a joint. Plain-English glossary from Living With Arthritis.",
     "question": "Cartilage",
     "answer": "The smooth, rubbery cushion that caps the ends of bones inside a joint.",
@@ -3292,7 +3292,7 @@
     ]
   },
   "/glossary/remission": {
-    "title": "Remission: meaning and arthritis care",
+    "title": "Remission: meaning and arthritis care | Living With Arthritis",
     "description": "When inflammatory arthritis is calm enough that symptoms and lab tests are near-normal. Plain-English glossary from Living With Arthritis.",
     "question": "Remission",
     "answer": "When inflammatory arthritis is calm enough that symptoms and lab tests are near-normal.",
@@ -3338,7 +3338,7 @@
     ]
   },
   "/glossary/seronegative": {
-    "title": "Seronegative: meaning and arthritis care",
+    "title": "Seronegative: meaning and arthritis care | Living With Arthritis",
     "description": "Inflammatory arthritis where the usual rheumatoid blood-test antibodies are absent. Plain-English glossary from Living With Arthritis.",
     "question": "Seronegative",
     "answer": "Inflammatory arthritis where the usual rheumatoid blood-test antibodies are absent.",
@@ -3388,7 +3388,7 @@
     ]
   },
   "/glossary/enthesitis": {
-    "title": "Enthesitis: meaning and arthritis care",
+    "title": "Enthesitis: meaning and arthritis care | Living With Arthritis",
     "description": "Inflammation where a tendon or ligament joins onto bone — a hallmark of spondyloarthritis. Plain-English glossary from Living With Arthritis.",
     "question": "Enthesitis",
     "answer": "Inflammation where a tendon or ligament joins onto bone — a hallmark of spondyloarthritis.",
@@ -3434,7 +3434,7 @@
     ]
   },
   "/glossary/dactylitis": {
-    "title": "Dactylitis: meaning and arthritis care",
+    "title": "Dactylitis: meaning and arthritis care | Living With Arthritis",
     "description": "'Sausage' swelling of a whole finger or toe — very typical of psoriatic and reactive arthritis. Plain-English glossary from Living With Arthritis.",
     "question": "Dactylitis",
     "answer": "'Sausage' swelling of a whole finger or toe — very typical of psoriatic and reactive arthritis.",
@@ -3530,7 +3530,7 @@
     ]
   },
   "/glossary/osteophyte": {
-    "title": "Osteophyte: meaning and arthritis care",
+    "title": "Osteophyte: meaning and arthritis care | Living With Arthritis",
     "description": "A bony spur that grows around a worn joint — a classic osteoarthritis finding on X-ray. Plain-English glossary from Living With Arthritis.",
     "question": "Osteophyte",
     "answer": "A bony spur that grows around a worn joint — a classic osteoarthritis finding on X-ray.",
@@ -3591,7 +3591,7 @@
     "sources": [
       {
         "name": "East Lancashire Hospitals NHS: Osteoarthritis of the hip",
-        "url": "https://elht.nhs.uk/application/files/8517/3737/4769/OA_Hip_PDF.pdf"
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/osteoarthritis-of-the-hip"
       }
     ],
     "relatedLinks": [
@@ -3668,7 +3668,7 @@
     ]
   },
   "/glossary/ankylosis": {
-    "title": "Ankylosis: meaning and arthritis care",
+    "title": "Ankylosis: meaning and arthritis care | Living With Arthritis",
     "description": "Complete stiffening of a joint as it fuses — the end-stage picture in advanced ankylosing spondylitis. Plain-English glossary from Living With Arthritis.",
     "question": "Ankylosis",
     "answer": "Complete stiffening of a joint as it fuses — the end-stage picture in advanced ankylosing spondylitis.",
@@ -3714,7 +3714,7 @@
     ]
   },
   "/glossary/uric-acid": {
-    "title": "Uric acid: meaning and arthritis care",
+    "title": "Uric acid: meaning and arthritis care | Living With Arthritis",
     "description": "A waste chemical whose crystals cause gout when levels stay too high. Plain-English glossary from Living With Arthritis.",
     "question": "Uric acid",
     "answer": "A waste chemical whose crystals cause gout when levels stay too high.",
