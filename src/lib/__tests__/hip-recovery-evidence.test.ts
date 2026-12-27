@@ -40,7 +40,9 @@ describe('hip replacement recovery evidence boundaries', () => {
     const html = buildStaticArticleInner(entry);
     expect(entry.title).toBe(post.meta_title);
     expect(entry.description).toBe(post.meta_description);
-    expect(html).toContain(post.editorial_review_note);
+    // The recorded review block now replaces the editorial note in the static HTML.
+    expect(html).toContain('Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner');
+    expect(html).not.toContain(post.editorial_review_note);
     expect(html).not.toMatch(/Clinically reviewed by|Written and reviewed by|2026-10-23/);
     expect(html.split(post.direct_answer)).toHaveLength(2);
     expect(html.indexOf('Hip replacement recovery timeline')).toBeLessThan(html.indexOf('Key takeaways'));

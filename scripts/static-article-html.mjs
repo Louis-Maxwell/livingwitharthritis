@@ -230,7 +230,8 @@ export function buildStaticArticleInner(data, headingOverride) {
     : "";
   const updated = data?.updatedAt ? `Last updated ${escText(data.updatedAt)}. ` : "";
   const article = data?.article;
-  const selfReview = article?.author && article?.reviewed_by && sameNamedPerson(article.author, article.reviewed_by);
+  const noteSelfReview = /self[-\s]?review by\s+[A-Za-z]/i.test(article?.editorial_review_note || "");
+  const selfReview = (article?.author && article?.reviewed_by && sameNamedPerson(article.author, article.reviewed_by)) || noteSelfReview;
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
@@ -244,7 +245,7 @@ export function buildStaticArticleInner(data, headingOverride) {
   const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
     ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
   const staticBlock = !article ? reviewBlockHtml(data?.reviewBlock) : "";
-  const reviewer = staticBlock ? staticBlock : recordedReview ? "" : article?.editorial_review_note
+  const reviewer = blogBlock ? "" : staticBlock ? staticBlock : recordedReview ? "" : article?.editorial_review_note
     ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
     : selfReview
     ? `<p class="article-byline">Written and reviewed by ${escText(article.reviewed_by)}${creds ? ` — ${escText(creds)}` : ""}. This is a disclosed self-review by the author, not an independent clinical review.</p>`

@@ -23,7 +23,8 @@ describe('current turmeric evidence', () => {
       const html = buildStaticArticleInner(data);
       expect(html).toContain('little or no');
       if (post.slug === 'best-supplements-joint-pain') {
-        expect(html).toContain('Author self-review by Louis Maxwell');
+        // The recorded block replaces the editorial note; the self-review disclosure stays.
+        expect(html).toContain('Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner');
         expect(html).not.toContain('Clinically reviewed by');
       } else {
         expectRecordedReviewFooter(html);

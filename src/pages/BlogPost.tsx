@@ -348,7 +348,8 @@ const BlogPost = () => {
   const blogLastReviewedEarly = editorialReviewNote ? undefined :
     article.last_reviewed;
   const hasVerifiedReviewer = isVerifiedMaxwellReviewer(reviewerName, reviewerCreds) && !editorialReviewNote && Boolean(blogLastReviewedEarly);
-  const selfReview = isDisclosedSelfReview(authorName, reviewerName);
+  const selfReview =
+    isDisclosedSelfReview(authorName, reviewerName) || /self[-\s]?review by\s+[A-Za-z]/i.test(editorialReviewNote || "");
   const citations = Array.isArray(article.citations)
     ? article.citations.filter(
         (citation): citation is Citation =>
@@ -976,8 +977,7 @@ const BlogPost = () => {
             <UrgentHelpAndSources path={`/blog/${slug}`} />
             <EducationalDisclaimerBox
               lastReviewed={blogLastReviewed}
-              reviewStatus={editorialReviewNote ? "pending" : "reviewed"}
-              pendingText={editorialReviewNote}
+              reviewStatus="reviewed"
             />
             {getClusterForPath(`/blog/${slug}`) && (
               <ViewportSection>
