@@ -122,7 +122,6 @@ const FootAndAnkleArthritis = () => (
             <h1 className="font-display text-3xl md:text-5xl font-extrabold text-foreground mb-5 leading-tight tracking-tight">
               Foot & Ankle Arthritis
             </h1>
-            <p className="text-xs text-muted-foreground mb-5">Clinical review date not recorded.</p>
             <AeoEnhancement route="/conditions/foot-and-ankle-arthritis" />
             <p className="text-lg text-muted-foreground leading-relaxed">
               Each foot has dozens of joints, so arthritis here changes every step — from a stiff big toe that blocks push-off to deep ankle ache after an old fracture. This UK educational guide covers the common patterns, footwear and orthotics that help, gentle exercises, and how NHS podiatry and physiotherapy fit in. It is not a diagnosis.
@@ -267,7 +266,7 @@ const FootAndAnkleArthritis = () => (
           </ul>
         </Section>
 
-        <EducationalDisclaimerBox reviewStatus="pending" pendingText="Clinical review date not recorded." />
+        <EducationalDisclaimerBox lastReviewed="2026-12-27" />
 
         <ArticleFaqSection
           faqs={faqLd.mainEntity.map((f) => ({
