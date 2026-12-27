@@ -77,10 +77,9 @@ describe("contextual blank-record link expansion",()=>{
   if (slug === "rheumatology-waiting-times-uk") {
     expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toContain('href="/arthritis-waiting-list-help"');
   } else if (slug === "expert-qa-how-to-talk-to-your-gp-about-medication-worries") {
-    // Citations-only revision is not the attested 2026-03-03 edition, so the
-    // recorded-review overlay (and its body stripping) no longer applies
-    // until this edition is clinically re-attested.
-    expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(post.content);
+    // Re-attested to the 2026-03-03 edition on 2026-12-27 (March review
+    // preserved), so the recorded-review overlay body stripping applies.
+    expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   } else {
     expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   }
