@@ -34,10 +34,10 @@ const OAHero = memo(() => (
         <div className="min-w-0">
           <h1 id="oa-hero" className="text-balance break-words leading-[1.12]">
             <span className="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">
-              Arthritis support from a UK charity (1218461)
+              Registered Charity 1218461
             </span>
             <span className="mt-2 sm:mt-3 block text-[clamp(1.5rem,3.1vw,2.5rem)] font-bold">
-              Practical advice and support for people living with arthritis.
+              Living With Arthritis — practical advice, pain relief and support.
             </span>
           </h1>
 
