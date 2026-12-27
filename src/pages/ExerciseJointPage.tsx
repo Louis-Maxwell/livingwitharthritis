@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -107,6 +108,7 @@ const ExerciseJointPage = () => {
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               {page.exercise} for {page.joint} Arthritis
             </h1>
+            <ReviewBlock className="text-sm text-muted-foreground mb-4" />
             <p className="text-lg text-muted-foreground leading-relaxed">{page.intro}</p>
           </div>
 
