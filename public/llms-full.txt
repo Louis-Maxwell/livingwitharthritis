@@ -2408,14 +2408,14 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm
 URL: https://livingwitharthritis.org.uk/helpline
-Last updated: 2026-11-29
+Last updated: 2026-12-27
 Clinical review: check the status displayed on the source page.
 Q: Arthritis helpline
 A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.
 Q: How do I contact the helpline?
-A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time). If you would rather write, email info@livingwitharthritis.org.uk.
+A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time). Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen.
 Q: What are the helpline opening hours?
-A: Monday to Friday, 10am to 4pm (UK time).
+A: Monday to Friday, 10am to 4pm (UK time). Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen.
 Q: Who can call the helpline?
 A: Anyone in the UK living with arthritis or joint pain, whether you are newly diagnosed, waiting for a diagnosis or have lived with it for years. Family members, friends and carers can call too. You do not need a referral.
 Q: What can the helpline help with?
@@ -3569,15 +3569,15 @@ Reference: Northern Ireland: GP out-of-hours — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/arthritis-in-both-knees-daily-movement
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Arthritis in Both Knees: How to Manage Daily Movement
 A: Living with pain in both knees can make walking, standing, climbing stairs and getting up from a chair more difficult. The aim is not to stop moving, but to find a manageable balance of activity, rest and support.
 Reference: NHS — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS — https://www.nhs.uk/conditions/knee-pain/
 Reference: NICE — https://www.nice.org.uk/guidance/ng226
-Reference: Further information — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/conditions/osteoarthritis-of-the-knee/
+Reference: Further information — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/osteoarthritis-of-the-knee/
 
 ## Arthritis in Multiple Joints: What It Could Mean
 URL: https://livingwitharthritis.org.uk/blog/arthritis-in-multiple-joints-what-it-could-mean
@@ -3867,6 +3867,12 @@ Author self-review date: 2026-03-03
 Q: Free Arthritis Support Groups Near Me Manchester
 A: Free arthritis support groups Manchester: ask GP for community link worker referral, or check Manchester Leisure for health referral gym access. Most NHS and charity groups are free.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NICE NG219: recommendations 1.1.3–1.1.4 — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NHS: Chest pain — https://www.nhs.uk/symptoms/chest-pain/
+Reference: NHS: Shortness of breath — https://www.nhs.uk/symptoms/shortness-of-breath/
+Reference: NHS: When to call 999 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
 
 ## Arthritis Support Groups Near Me Scotland
 URL: https://livingwitharthritis.org.uk/blog/arthritis-support-groups-scotland
@@ -5439,6 +5445,20 @@ Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Definition of disability under the Equality Act 2010 — https://www.gov.uk/definition-of-disability-under-equality-act-2010
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 
+## What does my bone density scan mean? DEXA results and T-scores explained
+URL: https://livingwitharthritis.org.uk/blog/dexa-scan-results-t-scores-explained
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: What does my bone density scan mean? DEXA results and T-scores explained
+A: A DEXA scan measures bone mineral density, often at the hip and spine. A T-score compares it with a young-adult reference; a Z-score uses a comparison for people of a similar age. Your healthcare professional interprets the result alongside your other fracture risks.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NHS: Bone density scan (DEXA scan) — https://www.nhs.uk/tests-and-treatments/dexa-scan/
+Reference: ISCD: Official adult positions on bone density reporting — https://iscd.org/official-positions-2023/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/conditions/broken-hip/
+
 ## Diabetes: Symptoms, Causes, Treatment & Prevention | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/diabetes-arthritis-frailty-feet-uk
 Last updated: 2026-11-20
@@ -6754,8 +6774,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/grants-for-adapting-your-home-with-arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
 Q: Grants for Adapting Your Home With Arthritis
 A: A Disabled Facilities Grant can help pay for home adaptations such as ramps, stairlifts or an accessible bathroom, with different rules across the UK. You usually need a needs assessment, and work started before approval may not be funded. Landlord permission is needed if you rent. Check official GOV.UK, mygov.scot or nidirect pages for current eligibility.
 > [!NOTE]
@@ -6769,7 +6789,7 @@ A: A Disabled Facilities Grant can help pay for home adaptations such as ramps, 
 Reference: Disabled Facilities Grant — https://www.gov.uk/disabled-facilities-grants
 Reference: Disabled Facilities Grant: what you'll get — https://www.gov.uk/disabled-facilities-grants/what-youll-get
 Reference: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
-Reference: Care equipment and adapting your home — https://www.mygov.scot/care-equipment-adapt-home-what-you-can-get
+Reference: Care equipment and adapting your home — https://www.mygov.scot/care-equipment-adapt-home/what-you-can-get
 Reference: Disabled Facilities Grants — https://www.nidirect.gov.uk/articles/disabled-facilities-grants
 Reference: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
 
@@ -7053,12 +7073,12 @@ Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guida
 URL: https://livingwitharthritis.org.uk/blog/hip-mobility-exercises-for-arthritis
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Hip Mobility Exercises for Arthritis
 A: Hip arthritis can make everyday movements such as walking, getting dressed, climbing stairs, getting into a car or standing up from a chair uncomfortable. Stiffness around the hips may also make it difficult to bend, turn your legs or move comfortably after sitting for a long time.
 Reference: NICE NG226: Osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: NHS Inform: Exercises for osteoarthritis of the hip — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/exercises/exercises-for-osteoarthritis-of-the-hip/
+Reference: NHS Inform: Exercises for osteoarthritis of the hip — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-osteoarthritis-of-the-hip
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: Hip pain — https://www.nhs.uk/conditions/hip-pain/
 
@@ -7887,6 +7907,20 @@ Reference: Age UK: Falls prevention — https://www.ageuk.org.uk/information-adv
 Reference: Age UK: Adapting your home — https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/
 Reference: NHS: Hypothermia — https://www.nhs.uk/conditions/hypothermia/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## Living with osteopenia: Getting started with strength and balance exercises
+URL: https://livingwitharthritis.org.uk/blog/living-with-osteopenia-strength-balance-exercises
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: Living with osteopenia: Getting started with strength and balance exercises
+A: Most people with osteopenia can stay active. Start with strength and balance exercises that suit your ability. If you have a previous fracture or feel unsteady, ask a physiotherapist how to begin safely.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/
+Reference: UK consensus on exercise and osteoporosis — https://bjsm.bmj.com/content/56/15/837
+Reference: NOGG: Non-medicine approaches to osteoporosis — https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
 
 ## Loneliness and arthritis: rebuilding social contact when pain keeps you at home (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/loneliness-arthritis-frailty-social-contact-uk
@@ -8746,13 +8780,13 @@ Reference: NHS breathlessness — https://www.nhs.uk/symptoms/shortness-of-breat
 Reference: NHS confusion — https://www.nhs.uk/symptoms/confusion/
 Reference: NHS back pain — https://www.nhs.uk/conditions/back-pain/
 
-## Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+## Mediterranean Diet & Arthritis: Does It Help Pain?
 URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Mediterranean Diet for Arthritis: Does It Help Joint Pain?
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
+Q: Mediterranean Diet & Arthritis: Does It Help Pain?
 A: Possibly for some people, but it should not be promised as a pain treatment. Mediterranean-style eating is a nutritious overall pattern and research suggests possible benefits in some arthritis settings, while findings for joint pain remain mixed. It does not cure arthritis, reverse joint damage or replace appropriate treatment.
 > [!NOTE]
 > The Mediterranean diet for arthritis is a healthy eating pattern, not a medical treatment.
@@ -9151,13 +9185,13 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/nsaid-stomach-protection-when-you-need-a-ppi
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
-## NSAIDs and Arthritis: Benefits, Risks and Safer Use
+## NSAIDs for Arthritis: Benefits, Risks and Safer Use
 URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks-and-safer-use
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: NSAIDs and Arthritis: Benefits, Risks and Safer Use
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-10-23
+Q: NSAIDs for Arthritis: Benefits, Risks and Safer Use
 A: NSAIDs effectively reduce arthritis pain and stiffness, with benefits often appearing within hours to days, though responses vary. Use the lowest effective dose for the shortest duration, as side effects on the digestive system and kidneys become more likely with higher doses and longer-term use. Topical NSAIDs may offer localised relief with fewer systemic side effects.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
@@ -9302,6 +9336,65 @@ Q: Osteoarthritis Symptoms & When to See Your GP
 A: Osteoarthritis is the most common form of arthritis, affecting millions. It occurs when cartilage cushioning bone ends wears down. Symptoms develop slowly and include joint pain, stiffness, swelling, and reduced movement. Common affected joints are the knees, hips, hands, lower back, and neck. See a GP if symptoms persist for weeks, worsen, or affect daily activities.
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+
+## Osteopenia and food: Getting enough calcium and vitamin D
+URL: https://livingwitharthritis.org.uk/blog/osteopenia-food-calcium-vitamin-d
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: Osteopenia and food: Getting enough calcium and vitamin D
+A: Calcium-rich foods and enough vitamin D help you look after your bones. Most UK adults need about 700 mg of calcium daily. The NHS advises adults to consider a 10 microgram vitamin D supplement each day in autumn and winter. Some people need it all year.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NHS: Food for healthy bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
+Reference: NHS: Calcium — https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/
+Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+
+## Osteopenia or osteoporosis? What the difference means for you
+URL: https://livingwitharthritis.org.uk/blog/osteopenia-or-osteoporosis-difference
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: Osteopenia or osteoporosis? What the difference means for you
+A: Osteopenia is bone density below the usual young-adult range, but not low enough to meet the bone-density definition of osteoporosis. Osteoporosis is a more marked reduction. Your overall fracture risk depends on more than the scan result, so the T-score should be interpreted alongside other health and lifestyle factors.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NHS: Bone density scan (DEXA scan) — https://www.nhs.uk/tests-and-treatments/dexa-scan/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: ISCD: Official adult positions on bone density reporting — https://iscd.org/official-positions-2023/
+Reference: NHS: Food for healthy bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
+Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/conditions/broken-hip/
+
+## Just told you have osteopenia? Questions to ask at your next appointment
+URL: https://livingwitharthritis.org.uk/blog/osteopenia-questions-to-ask-at-appointment
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: Just told you have osteopenia? Questions to ask at your next appointment
+A: At your next appointment, ask your healthcare professional to explain your DEXA scan results, review your fracture risk, check for possible causes of reduced bone density and discuss whether treatment or lifestyle changes are appropriate.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NHS: Bone density scan (DEXA scan) — https://www.nhs.uk/tests-and-treatments/dexa-scan/
+Reference: ISCD: Official adult positions on bone density reporting — https://iscd.org/official-positions-2023/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NHS: Food for healthy bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
+Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/
+
+## Osteoporosis after a broken bone: What happens at a fracture liaison service?
+URL: https://livingwitharthritis.org.uk/blog/osteoporosis-after-broken-bone-fracture-liaison-service
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: Osteoporosis after a broken bone: What happens at a fracture liaison service?
+A: A fracture liaison service (FLS) checks bone health after a fragility fracture. A coordinator or specialist nurse may ask about your fracture, medical history, medicines and falls. The team may arrange a fracture-risk assessment, blood tests and a DXA bone-density scan, then discuss osteoporosis treatment and ways to reduce falls. The exact pathway varies between hospitals.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NOGG: Fracture liaison services — https://www.nogg.org.uk/full-guideline/section-9-models-care-fracture-prevention
+Reference: NHS: Bone density scan (DEXA scan) — https://www.nhs.uk/tests-and-treatments/dexa-scan/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/
+Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/conditions/broken-hip/
 
 ## Osteoporosis and arthritis together: bone scans, falls, exercise and medicines (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/osteoporosis-arthritis-frailty-bone-joint-uk
@@ -12157,13 +12250,29 @@ Reference: BMJ Best Practice: diffuse idiopathic skeletal hyperostosis — https
 Reference: healthdirect: DISH — https://www.healthdirect.gov.au/conditions/joint-and-muscle-diseases/diffuse-idiopathic-skeletal-hyperostosis-dish
 Reference: Rigid spine injuries: clinical review — https://pmc.ncbi.nlm.nih.gov/articles/PMC11052905/
 
-## What Causes Arthritis Pain to Get Worse?
+## What is osteopenia? A plain-English guide to low bone density
+URL: https://livingwitharthritis.org.uk/blog/what-is-osteopenia
+Last updated: 2026-12-27
+Author: Living With Arthritis Editorial Team
+Review note: This article has not yet had a fresh clinical review.
+Clinical review: no named reviewer recorded.
+Q: What is osteopenia? A plain-English guide to low bone density
+A: Osteopenia is a term used when a bone density scan shows that bone mineral density is below the reference range for a young healthy adult, but not low enough to be classified in the osteoporosis range. It is usually identified through a DEXA or DXA scan. Osteopenia does not automatically mean that you need medication. Your age, medical history, previous fractures and other risk factors are also considered when assessing your chance of breaking a bone.
+Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NHS: Bone density scan (DEXA scan) — https://www.nhs.uk/tests-and-treatments/dexa-scan/
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: ISCD: Official adult positions on bone density reporting — https://iscd.org/official-positions-2023/
+Reference: NHS: Food for healthy bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
+Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/
+Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/conditions/broken-hip/
+
+## What Makes Arthritis Worse? Triggers and What Helps
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Practice Physiotherapist, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: What Causes Arthritis Pain to Get Worse?
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-12
+Q: What Makes Arthritis Worse? Triggers and What Helps
 A: Arthritis pain can get worse for several reasons, including a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and sometimes weather. New, severe, persistent or unusual pain should be medically assessed.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
