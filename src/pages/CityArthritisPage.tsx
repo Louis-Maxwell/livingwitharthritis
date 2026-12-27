@@ -25,6 +25,17 @@ const pilotLabel = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateStr
 const CityArthritisPage = () => {
   const { city } = useParams<{ city: string }>();
   const cityData = ukCities.find((c) => c.slug === city);
+
+  // Rotate rather than always showing the same twelve: a fixed slice meant the
+  // same pilot cities collected every cross-link while the rest of the fifty
+  // were linked only from the index (25 city pages sat at one incoming link).
+  const otherCities = (() => {
+    const start = ukCities.findIndex((c) => c.slug === cityData?.slug);
+    if (start < 0) return ukCities.filter((c) => c.slug !== cityData?.slug).slice(0, 12);
+    return Array.from({ length: ukCities.length - 1 }, (_, offset) => ukCities[(start + 1 + offset) % ukCities.length])
+      .filter((c) => c.slug !== cityData?.slug)
+      .slice(0, 12);
+  })();
   const pilot = city ? CITY_PILOT[city] : undefined;
 
   // Unknown city: real not-found (noindex) — do not soft-land on the index.
@@ -301,10 +312,7 @@ const CityArthritisPage = () => {
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4">Arthritis Support in Other UK Cities</h2>
             <div className="flex flex-wrap gap-2">
-              {[...ukCities]
-                .sort((a, b) => Number(CITY_PILOT_SLUGS.includes(b.slug)) - Number(CITY_PILOT_SLUGS.includes(a.slug)))
-                .filter((c) => c.slug !== cityData.slug)
-                .slice(0, 12)
+              {otherCities
                 .map((c) => (
                   <Link
                     key={c.slug}
