@@ -189,7 +189,7 @@ describe("static blog HTML for Soft 404s", () => {
         author: "Louis Maxwell",
         author_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
         reviewed_by: "Louis Maxwell",
-        reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member",
+        reviewer_credentials: "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
         content: `<p>${repeated.repeat(30)} Use the printable PIP evidence diary before the claim form.</p>`,
       },
     });

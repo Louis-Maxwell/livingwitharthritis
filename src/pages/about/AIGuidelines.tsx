@@ -85,7 +85,7 @@ const AIGuidelines = () => {
             <li>
               <a href="https://www.csp.org.uk/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">
                 Chartered Society of Physiotherapy
-              </a> &mdash; professional body membership.
+              </a> &mdash; professional body for physiotherapists.
             </li>
             <li>
               <Link to="/sources" className="text-primary underline underline-offset-2">/sources</Link> &mdash; full bibliography (NICE, Cochrane, peer-reviewed research).

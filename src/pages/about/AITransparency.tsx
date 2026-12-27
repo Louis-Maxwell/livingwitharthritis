@@ -63,7 +63,6 @@ const AITransparency = () => {
             <li><strong>Name:</strong> Louis Maxwell</li>
             <li><strong>Title:</strong> Band 8 Advanced Physiotherapy Practitioner</li>
             <li><strong>HCPC registration:</strong> PH128483</li>
-            <li><strong>Professional body:</strong> Chartered Society of Physiotherapy (CSP) Member</li>
           </ul>
           <p className="mt-4">
             <a
