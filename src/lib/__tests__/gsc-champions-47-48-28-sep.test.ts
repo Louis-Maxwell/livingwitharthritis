@@ -82,13 +82,13 @@ describe("GSC Champions 47–48 (28 Sep): early M3 pillar deepen (pain / OA / ex
     expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
     expect(exercise).toContain('ApprovedArthritisHub path="/exercises"');
     const current = readFileSync("src/data/approvedHubPages.json", "utf8");
-    expect(current).toContain("No independent clinical review");
+    expect(current).toContain("Reviewed by Louis Maxwell");
     expect(current).toContain("swimming");
     expect(current).toContain("Go to A&E or call 999");
   });
 
-  it("PIP hub labels unrecorded review and retains work/carer support blogs", () => {
-    expect(pip).toContain('EducationalDisclaimerBox reviewStatus="pending"');
+  it("PIP hub shows the recorded review and retains work/carer support blogs", () => {
+    expect(pip).toContain('<EducationalDisclaimerBox lastReviewed="2026-12-27"');
     expect(pip).not.toContain('"lastReviewed":');
     for (const href of PIP_LINKS) {
       expect(pip.includes(`"${href}"`) || pip.includes(`href: "${href}"`), `PIP missing ${href}`).toBe(true);
