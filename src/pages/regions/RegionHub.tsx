@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Helmet } from "react-helmet-async";
 import { useEffect } from "react";
 import Header from "@/components/Header";
@@ -167,6 +168,7 @@ const RegionHub = () => {
         <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-5">
           Arthritis Support in {r.name}
         </h1>
+        <ReviewBlock className="text-sm text-muted-foreground mb-4" />
         <p className="text-lg text-muted-foreground leading-relaxed mb-10 max-w-3xl">{r.intro}</p>
 
         <section className="bg-card border border-border rounded-2xl p-6 mb-10">
