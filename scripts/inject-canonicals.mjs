@@ -53,6 +53,7 @@ import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
 import { PET_ARTICLES } from "../src/data/pets-arthritis.generated.ts";
+import { familyStaticContent } from "../src/data/familyStaticBodies.ts";
 const PET_ARTICLE_TITLES = new Map(PET_ARTICLES.map(({ slug, title }) => [`/pets/${slug}`, title]));
 const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
 const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
@@ -756,12 +757,39 @@ function headDataForRaw(route, override) {
   }
   return withBlogPeers(route, data);
 }
+const KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
+const CITY_PILOT_DATA = readJson(resolve("src/data/city-pilot.json"));
+/**
+ * Programmatic families (/exercises/:joint/for/:condition, /uk/:city/:service,
+ * /glossary/:term) shipped only an answer capsule plus a link list in their
+ * first response, so crawlers saw a thin shell while readers saw a full page.
+ * Add the same data-driven body the React page renders. Idempotent: the block
+ * is only added when the route's own body does not already carry it.
+ */
+function withFamilyStaticBody(route, data) {
+  if (!data || data.noindex) return data;
+  const family = familyStaticContent(route, { kneeCopy: KNEE_EXERCISE_COPY, cityPilot: CITY_PILOT_DATA });
+  if (!family) return data;
+  const body = String(data.bodyHtml || "");
+  const marker = family.bodyHtml.slice(0, 60);
+  const sources = [...(data.sources || [])];
+  for (const source of family.sources || []) {
+    if (!sources.some((existing) => existing.url === source.url)) sources.push(source);
+  }
+  const relatedLinks = [...(data.relatedLinks || []), ...(family.relatedLinks || [])];
+  return {
+    ...data,
+    bodyHtml: body.includes(marker) ? body : `${body}${family.bodyHtml}`,
+    ...(sources.length ? { sources } : {}),
+    ...(relatedLinks.length ? { relatedLinks } : {}),
+  };
+}
 function headDataFor(route, override) {
   const data = headDataForRaw(route, override);
   const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
     ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
     : data;
-  return withRouteOgImage(route, withFaqs);
+  return withRouteOgImage(route, withFamilyStaticBody(route, withFaqs));
 }
 // Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
 // site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
