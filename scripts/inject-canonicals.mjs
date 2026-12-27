@@ -1340,6 +1340,7 @@ function enrichHead(html, route, url, override) {
   // Preserve a token boundary rather than joining surrounding HTML fragments.
   let out = route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n");
   const d = normalizeStaticMeta(headDataFor(route, override));
+  if (d && !d.path) d.path = route;
   if (!d) return out;
 
   if (d.title) {
