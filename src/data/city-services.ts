@@ -3,7 +3,7 @@
 // Content is templated from ukCities.ts metadata to keep things
 // consistent, locally-flavoured, and easy to maintain.
 
-import { ukCities, type UKCity } from "./ukCities";
+import { ukCities, type UKCity } from "./ukCities.ts";
 
 export const services = [
   "physiotherapy",

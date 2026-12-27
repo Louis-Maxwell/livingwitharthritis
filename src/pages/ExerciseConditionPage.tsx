@@ -16,6 +16,7 @@ import {
   type ConditionEntry,
 } from "@/data/exerciseConditionRecommendations";
 import approvedKneeExerciseCopy from "@/data/approvedKneeExerciseCopy.json";
+import { buildExerciseConditionFaqs } from "@/data/exerciseConditionFaqs";
 import { exerciseJointPages } from "@/data/exerciseJointMatrix";
 import {
   Dumbbell,
@@ -34,35 +35,6 @@ function approvedRelatedCopy(joint: JointSlug, condition: ConditionEntry) {
   return condition.slug === "knee-arthritis" && joint !== "knee"
     ? approvedKneeExerciseCopy.related[joint]
     : undefined;
-}
-
-function buildExerciseConditionFaqs(jointName: string, cond: ConditionEntry) {
-  const jn = jointName.toLowerCase();
-  const isGout = cond.slug === "gout";
-  return [
-    {
-      q: `What are the best ${jn} exercises for ${cond.name.toLowerCase()}?`,
-      a: `The best ${jn} exercises for ${cond.name.toLowerCase()} are low-impact, physiotherapist-aligned movements that build strength and mobility without provoking inflammation — typically a combination of gentle range-of-motion, isometric holds and graded strengthening, performed 3–4 times per week.`,
-    },
-    {
-      q: `How long until ${jn} exercises reduce ${cond.shortName} pain?`,
-      a: isGout
-        ? "There is no set timetable. Gentle activity between gout attacks can help you stay active, but exercise does not treat the pain of an acute gout attack."
-        : `Most people notice reduced stiffness within 2–3 weeks of consistent practice. Meaningful pain reduction usually appears at 6–8 weeks, with the full benefit of a structured programme seen at 12 weeks.`,
-    },
-    cond.slug === "knee-arthritis" ? approvedKneeExerciseCopy.faq : {
-      q: `Can exercise cure ${cond.name.toLowerCase()} in the ${jn}?`,
-      a: isGout
-        ? "No. Exercise does not cure gout or replace treatment. Use the treatment plan you agreed with your healthcare team."
-        : `No — exercise cannot reverse the underlying disease process, but it is the most effective non-surgical management for ${cond.name.toLowerCase()} and can significantly reduce pain, improve function and delay the need for stronger medical interventions.`,
-    },
-    {
-      q: `Should I modify these ${jn} exercises during a flare?`,
-      a: isGout
-        ? "Do not exercise the affected joint during a gout attack. Rest and raise the limb and follow the flare treatment plan you agreed with your healthcare team. If you develop sudden severe pain in one joint, especially if it is hot, swollen, has changed colour or is hard to move, ask for an urgent GP appointment or get help from NHS 111. Do not wait for a fever."
-        : `Yes. During an active flare, reduce intensity to pain-free range-of-motion only. ${cond.modifications}`,
-    },
-  ];
 }
 
 /**
@@ -135,7 +107,7 @@ const ExerciseConditionPage = () => {
     .slice(0, 5) as typeof exerciseJointPages;
 
   // FAQs rendered on-page (same content as JSON-LD).
-  const faqs = buildExerciseConditionFaqs(jointName, cond);
+  const faqs = buildExerciseConditionFaqs(jointName, cond, approvedKneeExerciseCopy);
 
   // Sibling links
   const otherJointsForCondition = jointSlugs
