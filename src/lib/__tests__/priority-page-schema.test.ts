@@ -13,7 +13,7 @@ describe('three priority pages schema truth',()=>{
  });
  for(const route of ['/guides/exercise','/resources/pip-evidence-diary','/arthritis-flare-ups'])it(route+' keeps one page and FAQ with technical update only',()=>{
   const result=normaliseRouteSchemaEntries([{'@type':'MedicalWebPage',datePublished:'2099-01-01',lastReviewed:'2099-01-01',reviewedBy:{name:'Unsupported'}},{'@type':'WebPage'},{'@type':'FAQPage',mainEntity:[]},{'@type':'FAQPage',mainEntity:[]}],route);
-  expect(result.filter(Boolean)).toHaveLength(2);expect(result[0]).toMatchObject({dateModified:'2026-11-28'});expect(result[0]).not.toHaveProperty('datePublished');expect(result[0]).not.toHaveProperty('lastReviewed');expect(normaliseRouteSchemaEntries(result,route)).toEqual(result);
+  expect(result.filter(Boolean)).toHaveLength(2);expect(result[0]).toMatchObject({dateModified:'2026-11-28'});expect(result[0]).not.toHaveProperty('datePublished');expect(result[0]).toMatchObject({lastReviewed:'2026-12-27'});expect(normaliseRouteSchemaEntries(result,route)).toEqual(result);
  });
  it('uses the full main FAQ and non-conflicting supplemental questions without duplicate question keys',()=>{expect(faqs['/guides/exercise']).toHaveLength(6);expect(faqs['/arthritis-flare-ups']).toHaveLength(9)});
 });
