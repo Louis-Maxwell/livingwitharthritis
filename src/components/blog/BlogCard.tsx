@@ -107,7 +107,7 @@ const BlogCard = ({
           />
           <img
             src="/brand/lwa-blog-rectangular-logo.svg"
-            alt=""
+            alt="Living With Arthritis"
             aria-hidden="true"
             width={80}
             height={29}

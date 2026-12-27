@@ -531,7 +531,8 @@ const BlogPost = () => {
                 src="/brand/lwa-blog-rectangular-logo.svg"
                 width={1440}
                 height={520}
-                alt=""
+                alt="Living With Arthritis"
+                aria-hidden="true"
                 loading="lazy"
                 decoding="async"
                 {...({ fetchpriority: "low" } as Record<string, string>)}

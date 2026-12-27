@@ -4,6 +4,7 @@
  * React never wires an onError to, and swaps in a branded card on disk.
  */
 import { GUIDE_IMAGE_FALLBACK } from "@/lib/coverFallback";
+import { altFromSrc } from "@/lib/articleImagePresentation.mjs";
 
 export function swapToFallback(img: HTMLImageElement): boolean {
   if (img.dataset.coverFallback === "1") return false;
@@ -13,7 +14,7 @@ export function swapToFallback(img: HTMLImageElement): boolean {
   img.dataset.coverFallback = "1";
   img.removeAttribute("srcset");
   img.src = GUIDE_IMAGE_FALLBACK;
-  if (!img.getAttribute("alt")) img.setAttribute("alt", "");
+  if (!img.getAttribute("alt")) img.setAttribute("alt", "People walking together");
   return true;
 }
 
@@ -40,7 +41,10 @@ export function openverseSrcSet(src: string, enabled = import.meta.env.PROD): st
 export function withImageDefaults(html: string): string {
   return html.replace(/<img\b([^>]*?)\s*\/?>/gi, (_m, attrs: string) => {
     let a = attrs;
-    if (!/\salt=/i.test(a)) a += ' alt=""';
+    if (!/\salt=/i.test(a)) {
+      const src = /\ssrc="([^"]+)"/i.exec(a)?.[1] || "";
+      a += ` alt="${altFromSrc(src).replace(/"/g, "&quot;")}"`;
+    }
     if (!/\sloading=/i.test(a)) {
       a += ' loading="lazy"';
       if (!/\sfetchpriority=/i.test(a)) a += ' fetchpriority="low"';

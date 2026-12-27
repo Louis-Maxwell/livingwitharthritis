@@ -8,3 +8,4 @@ export declare function stripBodyBloat(html: string): string;
 export declare function stripDocumentBodyBloat(html: string): string;
 
 export declare function labelArticleSections(html: string): string;
+export declare function withStaticImageDefaults(html: string): string;
