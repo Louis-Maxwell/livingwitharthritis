@@ -248,7 +248,9 @@ function StandardComparisonPage() {
             </p>
           </section>
 
-          <h2 className="text-xl font-bold mb-4">Other comparisons</h2>
+          <h2 className="text-xl font-bold mb-4">
+            {path === "/guides/pip-vs-attendance-allowance" ? "Related guides" : "Other comparisons"}
+          </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {others.map(({ href: r, title: label }) => {
               return (
