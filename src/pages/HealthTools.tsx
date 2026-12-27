@@ -1,4 +1,5 @@
 import { Suspense, useState } from "react";
+import ReviewBlock from "@/components/ReviewBlock";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -68,6 +69,8 @@ export default function HealthTools() {
         />
 
         <main id="main-content" className="container mx-auto px-5 md:px-8 py-8 md:py-12 max-w-3xl">
+
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
             <TabsList className="w-full h-auto p-1.5 bg-muted/30 rounded-xl grid grid-cols-3 gap-1">
               {tools.map((tool) => {

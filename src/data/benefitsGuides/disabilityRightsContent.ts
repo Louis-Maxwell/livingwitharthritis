@@ -1,7 +1,7 @@
 /**
  * Your disability rights in the UK: the Equality Act 2010 and arthritis
  * Content for /guides/disability-support (Benefits & UK Support batch 3, Oct 2026).
- * Facts checked on GOV.UK / official sources on 10 October 2026. Clinically reviewed by Louis Maxwell (HCPC PH128483).
+ * Facts checked on GOV.UK / official sources on 10 October 2026. Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner.
  */
 
 export const DIS_RIGHTS_TITLE = "Your disability rights in the UK: the Equality Act 2010 and arthritis";

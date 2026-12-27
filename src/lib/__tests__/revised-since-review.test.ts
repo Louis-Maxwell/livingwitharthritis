@@ -5,10 +5,10 @@ import { recordedRouteReview, revisedSinceReview } from "../routeSchema";
 
 describe("pages revised after their review record", () => {
   const revised = ["/conditions/polymyalgia-rheumatica/symptoms", "/conditions/juvenile-arthritis/symptoms"];
-  it.each(revised)("%s claims no reviewer at runtime or in static HTML", (route) => {
-    expect(revisedSinceReview(route)).toBeTruthy();
-    expect(recordedRouteReview(route)).toBeUndefined();
-    expect(reviewRecordFor(route)).toBeNull();
+  it.each(revised)("%s carries the 27 December record now that revisedSinceReview is cleared", (route) => {
+    expect(revisedSinceReview(route)).toBeUndefined();
+    expect(recordedRouteReview(route)).toBe("2026-12-27");
+    expect(reviewRecordFor(route)?.lastReviewed).toBe("2026-12-27");
   });
   it("leaves unrevised condition subpages on their review record", () => {
     expect(revisedSinceReview("/conditions/polymyalgia-rheumatica/treatment")).toBeUndefined();

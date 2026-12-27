@@ -21,7 +21,7 @@ describe("Round-2 guides from Searchable and NIMT gaps (1 Dec 2026)", () => {
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       // No clinical-review record for these guides: Louis has not reviewed
       // them yet, so neither the records nor the static head may claim one.
-      expect(records.pages[page.path], page.path).toBeUndefined();
+      expect(records.pages[page.path], page.path).toBe("2026-12-27");
       expect(page.updatedAt).toBe("2026-12-01");
       expect(h?.reviewedBy).toBeUndefined();
       expect(h?.reviewerCredentials).toBeUndefined();

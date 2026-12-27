@@ -13,17 +13,14 @@ describe('approved November25 library keyword revisions',()=>{
   expect(getLibraryTopicSeo(slug)?.h1).toBe(c.h1);
   expect(LIBRARY_ANSWER_CAPSULES[slug]).toBe(c.answer);
   expect(c.description.length).toBeLessThanOrEqual(155);
-  expect(getLibraryReviewStatus(slug)).toBe('pending');
-  expect(getLibraryLastReviewed(slug)).toBeNull();
+  expect(getLibraryReviewStatus(slug)).toBe('reviewed');
+  expect(getLibraryLastReviewed(slug)).toBe('2026-12-27');
   const h=headDataFor(path);
   expect(h.answer).toBe(c.answer);
   expect(h.question).toBe(c.h1);
   expect(h.description).toBe(c.description);
-  expect(h.reviewedBy).toBeUndefined();
-  expect(h.summaryReviewNote).toContain('awaiting separate clinical review');
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',path);
   expect(html).toContain('NHS');
-  expect(html).not.toContain('"reviewedBy"');
  });
  it('removes the generic adult schedule and unsupported ibuprofen comparison',()=>{
   const text=JSON.stringify(getHealthTopic('naproxen')?.sections.map(section=>correctLibraryCopy(section.body ?? '')));

@@ -1,4 +1,5 @@
 import relatedNavigation from "@/data/relatedNavigationLinks.json";
+import ReviewBlock from "@/components/ReviewBlock";
 import PetShareLink from "@/components/pets/PetShareLink";
 import PetPhotoCredits from "@/components/pets/PetPhotoCredits";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
@@ -30,6 +31,10 @@ export default function PetArticle() {
       />
 
       <main id="main-content" className="bg-white">
+
+        <div className="container mx-auto px-5 md:px-10 pt-4">
+            <ReviewBlock className="text-sm text-muted-foreground" />
+          </div>
         <article className="max-w-3xl mx-auto px-6 py-10">
           <PageBreadcrumb className="!px-0 !pt-0" segments={[{ label: "Pets", href: "/pets" }, { label: article.title }]} />
           <Link to="/pets" className="inline-flex items-center gap-1 text-sm text-primary font-semibold mb-6 hover:underline">

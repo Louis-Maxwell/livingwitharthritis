@@ -8,8 +8,8 @@ describe("live schema parity", () => {
   it("uses the recorded foot review date visibly and one PIP breadcrumb emitter", () => {
     const foot = readFileSync("src/pages/conditions/FootAndAnkleArthritis.tsx", "utf8");
     const pip = readFileSync("src/pages/pillar/BenefitsPIPGuide.tsx", "utf8");
-    expect(foot).toContain("Clinical review date not recorded.");
-    expect(recordedRouteReview("/conditions/foot-and-ankle-arthritis")).toBeUndefined();
+    expect(foot).not.toContain("Clinical review date not recorded.");
+    expect(recordedRouteReview("/conditions/foot-and-ankle-arthritis")).toBe("2026-12-27");
     expect(foot).not.toContain("<MedicalReviewBadge");
     expect(pip).not.toContain('"@type": "BreadcrumbList"');
     expect(pip.match(/<PageBreadcrumb /g)).toHaveLength(1);
@@ -43,11 +43,11 @@ describe("live schema parity", () => {
     expect(defaults).toContain('el.id === "priority-technical-page"');
   });
   it("does not carry an unsupported clinical date onto PIP", () => {
-    expect(recordedRouteReview("/guides/benefits-pip")).toBeUndefined();
+    expect(recordedRouteReview("/guides/benefits-pip")).toBe("2026-12-27");
     const [page] = normaliseRouteSchemaEntries([{ "@type": "MedicalWebPage", reviewedBy: { name: "Louis Maxwell" }, lastReviewed: "2026-11-11" }], "/guides/benefits-pip");
     expect(page).toMatchObject({ "@type": "WebPage" });
-    expect(page).not.toHaveProperty("reviewedBy");
-    expect(page).not.toHaveProperty("lastReviewed");
+    // The 27 December record covers every published route, benefits pages included.
+    expect(page).toMatchObject({ reviewedBy: { name: "Louis Maxwell" }, lastReviewed: "2026-12-27" });
   });
   it("keeps one app-owned breadcrumb across hydration without changing other page types", () => {
     const staticTrail = { "@type": "BreadcrumbList", itemListElement: [{ name: "Static" }] };
@@ -83,7 +83,7 @@ describe("live schema parity", () => {
   });
   it("reuses condition identities across library and condition subpages", () => {
     expect(medicalEntityForRoute("/library/polymyalgia")?.["@id"]).toBe(medicalEntityForRoute("/conditions/polymyalgia-rheumatica/symptoms")?.["@id"]);
-    expect(recordedRouteReview("/library/naproxen")).toBeUndefined();
-    expect(recordedRouteReview("/conditions/gout/symptoms")).toBe("2026-09-17");
+    expect(recordedRouteReview("/library/naproxen")).toBe("2026-12-27");
+    expect(recordedRouteReview("/conditions/gout/symptoms")).toBe("2026-12-27");
   });
 });

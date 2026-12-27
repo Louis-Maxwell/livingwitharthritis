@@ -1,4 +1,5 @@
 import { Suspense, type ReactNode } from "react";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
@@ -58,6 +59,7 @@ export default function SupportPageLayout({ page, badge, breadcrumbs, children, 
       />
       <Header />
       <main id="main-content" className="min-h-dvh bg-background">
+        <ReviewBlock className="text-sm text-muted-foreground mb-4" />
         <PageHero title={page.h1} subtitle={page.description} badge={badge} />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-12">
           <PageBreadcrumb segments={breadcrumbs} className="mb-6" />

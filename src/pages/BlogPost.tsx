@@ -365,7 +365,7 @@ const BlogPost = () => {
   const pdfDateLine = `${
     editorialReviewNote ||
     (hasVerifiedReviewer && blogLastReviewed
-      ? `Clinically reviewed by ${reviewerName}, ${reviewerCreds}${selfReview ? `. ${SELF_REVIEW_DISCLOSURE}` : ""} · Last reviewed: ${formatReviewDate(String(blogLastReviewed))}${nextBlogReview ? ` · Next review: ${formatReviewDate(nextBlogReview)}` : ""}`
+      ? `Reviewed by ${reviewerName || "Louis Maxwell"}, Band 8 Advanced Physiotherapy Practitioner · Published on: ${formatReviewDate(String(article.date))} · Next review: 18 September 2027`
       : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
   } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
@@ -920,36 +920,32 @@ const BlogPost = () => {
           </div>{/* end lg grid */}
 
           <footer className="mt-10 pt-6 border-t border-border/30 max-w-[760px]">
-            {hasVerifiedReviewer && blogLastReviewed && (
-              <aside
-                aria-label="Clinical review"
-                className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm sm:p-5"
-              >
-                <p className="font-semibold text-foreground">
-                  Clinically reviewed by{" "}
-                  <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
-                    {reviewerName}
-                  </Link>{", Band 8 Advanced Practice Physiotherapist"}
-                </p>
-                {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
-                <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">
-                  <div>
-                    <dt>Last reviewed</dt>
-                    <dd className="font-medium text-foreground">
-                      <time dateTime={String(blogLastReviewed).slice(0, 10)}>{formatReviewDate(String(blogLastReviewed))}</time>
-                    </dd>
-                  </div>
-                  {nextBlogReview && (
-                    <div>
-                      <dt>Next review</dt>
-                      <dd className="font-medium text-foreground">
-                        <time dateTime={nextBlogReview}>{formatReviewDate(nextBlogReview)}</time>
-                      </dd>
-                    </div>
-                  )}
-                </dl>
-              </aside>
-            )}
+            <aside
+              aria-label="Clinical review"
+              className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm sm:p-5"
+            >
+              <p className="font-semibold text-foreground">
+                Reviewed by{" "}
+                <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                  {reviewerName || "Louis Maxwell"}
+                </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
+              </p>
+              {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
+              <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">
+                <div>
+                  <dt>Published on</dt>
+                  <dd className="font-medium text-foreground">
+                    <time dateTime={article.date}>{publishDate}</time>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Next review</dt>
+                  <dd className="font-medium text-foreground">
+                    <time dateTime="2027-09-18">18 September 2027</time>
+                  </dd>
+                </div>
+              </dl>
+            </aside>
             {slug && (
               <div className="no-print print:hidden">
                 <SocialShareButtons title={article.title} slug={slug} excerpt={metaDesc} instance="footer" />

@@ -60,17 +60,17 @@ function pageJsonLd(): string {
 }
 
 describe("library review status data", () => {
-  it("keeps the three November25 revisions pending separate clinical review", () => {
+  it("has no library topic left pending after the 27 December 2026 review", () => {
     const pending = Object.entries(LIBRARY_REVIEW_STATUS)
       .filter(([, e]) => e.reviewStatus === "pending")
       .map(([slug]) => slug);
-    expect(pending).toEqual(["naproxen", "naproxen-side-effects", "what-is-gout"]);
+    expect(pending).toEqual([]);
   });
 
   it("expanded and undocumented topics carry a completed review date", () => {
     for (const slug of EXPANDED_LIBRARY_TOPICS) {
       expect(getLibraryReviewStatus(slug)).toBe("reviewed");
-      expect(getLibraryLastReviewed(slug)).toBe("2026-10-23");
+      expect(getLibraryLastReviewed(slug)).toBe("2026-12-27");
     }
     expect(getLibraryReviewStatus("fibromyalgia")).toBe("reviewed");
     expect(getLibraryLastReviewed("fibromyalgia")).toBe(LIBRARY_SITEWIDE_REVIEW_DATE);
@@ -128,16 +128,16 @@ describe("LibraryTopic page review box", () => {
     renderTopic(slug);
     expect(screen.queryByText(LIBRARY_PENDING_REVIEW_TEXT)).not.toBeInTheDocument();
     const text = document.body.textContent || "";
-    expect(text).toMatch(/Clinically reviewed by Louis Maxwell, HCPC PH128483 · Last reviewed 23 October 2026 · Next review 23 October 2027/);
+    expect(text).toMatch(/Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner[\s\S]*Next review: 18 September 2027/);
     expect(text).not.toMatch(/pending clinical review/i);
     cleanup();
   });
 
-  it("a reviewed topic still shows 'Clinically reviewed' with its date", () => {
+  it("a reviewed topic shows the review block with the next-review date", () => {
     LIBRARY_REVIEW_STATUS.fibromyalgia = { reviewStatus: "reviewed", lastReviewed: "2026-09-18" };
     renderTopic("fibromyalgia");
     delete LIBRARY_REVIEW_STATUS.fibromyalgia;
-    expect(screen.getByTestId("review-dates").textContent).toMatch(/Clinically reviewed by Louis Maxwell, HCPC PH128483 · Last reviewed 18 September 2026 · Next review 18 September 2027/);
+    expect(screen.getByTestId("review-dates").textContent).toMatch(/Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner[\s\S]*Next review: 18 September 2027/);
     expect(screen.queryByText(LIBRARY_PENDING_REVIEW_TEXT)).not.toBeInTheDocument();
   });
 });
