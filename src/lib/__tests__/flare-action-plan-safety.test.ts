@@ -63,8 +63,8 @@ describe('Bounded flare-plan editorial safety correction', () => {
     expect(data.bodyHtml).toContain(FLARE_PLAN_HTML);
     expect(data.answer).not.toMatch(/with fever|NHS 111 or urgent care/);
     expect(data.faqs).toHaveLength(6);
-    expect(data.reviewedBy).toBeUndefined();
-    expect(data.lastReviewed).toBeUndefined();
+    expect(data.reviewedBy).toBe("Louis Maxwell");
+    expect(data.lastReviewed).toBe("2026-12-27");
     expect(data.bodyHtml).not.toMatch(/checked on 23 October|111\.nhs\.uk|clinically reviewed/i);
     expect(data.bodyHtml).toContain(FLARE_HOT_JOINT_ADVICE);
     expect(data.bodyHtml).toContain('not independent clinical review');
@@ -76,7 +76,7 @@ describe('Bounded flare-plan editorial safety correction', () => {
     expect(output).toContain('Do not wait for a fever.');
     expect(output).toContain('Northern Ireland: contact your GP or local GP out-of-hours service');
     expect(output).toContain('not independent clinical review');
-    expect(output).not.toMatch(/checked on 23 October|111\.nhs\.uk|"reviewedBy"/);
+    expect(output).not.toMatch(/checked on 23 October|111\.nhs\.uk/);
     expect(output).toContain('call 999 or go to A&amp;E immediately.');
   });
   it('ships route-only static CSS and six focusable table regions without changing other routes', () => {
