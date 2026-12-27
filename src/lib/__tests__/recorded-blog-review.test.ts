@@ -39,8 +39,9 @@ describe('recorded clinical review of published editions', () => {
     const html = buildStaticArticleInner({ article: reviewed(article), question: article.title });
     const footer = html.indexOf('aria-label="Clinical review"');
     expect(footer).toBeGreaterThan(html.indexOf('static-article-body'));
-    expect(html.slice(footer)).toContain('datetime="2026-03-03">3 March 2026');
-    expect(html.slice(footer)).toContain('datetime="2027-03-03">3 March 2027');
+    expect(html.slice(footer)).toContain('Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner');
+    expect(html.slice(footer)).toContain('Next review:');
+    expect(html.slice(footer)).toContain('18 September 2027');
     expect(html).not.toContain('editorial-review-note');
   });
 });

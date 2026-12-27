@@ -17,6 +17,7 @@ const SUBPAGE_CONDITIONS = new Set([...read("src/data/conditionSubpages.ts")
   .matchAll(/^ {2}"?([a-z-]+)"?: \{/gm)].map((m) => m[1]));
 const SUBPAGES = new Set(["symptoms", "treatment", "exercises", "diet"]);
 const REVISED_SINCE = JSON.parse(read("src/data/revisedSinceReview.json"));
+const BLOCK = JSON.parse(read("src/data/reviewBlock.json"));
 
 /** Date of an unreviewed revision made after the page's review record, if any. */
 export function revisedSinceReview(route) {
@@ -62,6 +63,25 @@ export function reviewRecordFor(route) {
   return date && ISO.test(date) ? { reviewer: RECORDS.reviewer, lastReviewed: date } : null;
 }
 
+/** Visible review block for a route: reviewer, publication date, next review. */
+export function reviewBlockFor(route) {
+  const path = String(route || "").replace(/\/$/, "") || "/";
+  if (revisedSinceReview(path)) return null;
+  if (!reviewRecordFor(path)) return null;
+  const family = "/" + path.split("/").filter(Boolean)[0];
+  const published = BLOCK.published[path] || (BLOCK.familyPublished || {})[family] || null;
+  return { reviewer: BLOCK.reviewer, published, nextReview: BLOCK.nextReview };
+}
+
+export function reviewBlockHtml(block) {
+  if (!block) return "";
+  const published = block.published && ISO.test(block.published)
+    ? `<p>Published on: <time datetime="${block.published}">${formatReviewDate(block.published)}</time></p>`
+    : "";
+  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}`
+    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;
+}
+
 export function reviewLineHtml({ reviewer, lastReviewed }) {
   const next = nextReviewDate(lastReviewed);
   return `Clinically reviewed by ${reviewer} · Last reviewed <time datetime="${lastReviewed}">${formatReviewDate(lastReviewed)}</time>`
@@ -85,6 +105,7 @@ export function withReviewRecord(route, data) {
   const inBody = hasCurrent || OLD_LINE.test(body);
   return {
     ...data,
+    reviewBlock: reviewBlockFor(route),
     reviewedBy: "Louis Maxwell",
     reviewerCredentials: "HCPC PH128483",
     lastReviewed: rec.lastReviewed,
