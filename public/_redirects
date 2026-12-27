@@ -2124,3 +2124,12 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/methotrexate-rheumatoid-arthritis /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis 301
 /methotrexate-rheumatoid-arthritis /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/dexa-scan-results-t-scores-explained /blog/dexa-scan-results-t-scores-explained 301
+/living-with-osteopenia-strength-balance-exercises /blog/living-with-osteopenia-strength-balance-exercises 301
+/osteopenia-food-calcium-vitamin-d /blog/osteopenia-food-calcium-vitamin-d 301
+/osteopenia-or-osteoporosis-difference /blog/osteopenia-or-osteoporosis-difference 301
+/osteopenia-questions-to-ask-at-appointment /blog/osteopenia-questions-to-ask-at-appointment 301
+/osteoporosis-after-broken-bone-fracture-liaison-service /blog/osteoporosis-after-broken-bone-fracture-liaison-service 301
+/what-is-osteopenia /blog/what-is-osteopenia 301
