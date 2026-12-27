@@ -1,7 +1,7 @@
 /**
  * Long-form content for /exercises/ankle-arthritis-exercises (foot and ankle
  * arthritis exercises). Exercise & Physiotherapy batch 2, article 24.
- * Clinically reviewed by Louis Maxwell (HCPC PH128483).
+ * Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner.
  */
 export const FOOT_ANKLE_TITLE = "Ankle Exercise PDF: 10 Foot and Ankle Strengthening Exercises";
 export const FOOT_ANKLE_DESCRIPTION = "Free ankle exercise PDF with 10 gentle foot and ankle strengthening exercises for arthritis, ankle stiffness and joint pain. Download the printable plan with clear instructions, repetitions and safety guidance.";

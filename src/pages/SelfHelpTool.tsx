@@ -1,4 +1,5 @@
 import { lazyWithRetry } from "@/lib/chunkRecovery";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Suspense } from "react";
 import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
@@ -117,6 +118,8 @@ export default function SelfHelpTool() {
         </PageHero>
 
         <main id="main-content" className="container mx-auto px-5 md:px-8 py-10 space-y-10 md:space-y-14">
+
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           <div className="max-w-3xl mx-auto">
             <AnswerBox
               question="How can I self-manage arthritis pain at home?"

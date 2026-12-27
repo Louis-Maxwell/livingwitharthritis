@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ReviewBlock from "@/components/ReviewBlock";
 import SeoHead from "@/components/SeoHead";
 import { Link, useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
@@ -77,6 +78,7 @@ const SelfAssessment = () => {
           title="Personal arthritis self-assessment"
           subtitle="Five minutes. Personal recommendations for exercise, diet and care — based on your symptoms and goals."
         />
+        <ReviewBlock className="text-sm text-muted-foreground mb-4" />
 
         <section className="container mx-auto px-4 py-16 max-w-3xl">
           {result ? (

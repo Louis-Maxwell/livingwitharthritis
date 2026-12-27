@@ -155,9 +155,8 @@ describe("AEO/FAQ parity (22 Dec 2026)", () => {
 
   it("guide review line uses Louis Maxwell's chosen title", () => {
     const shell = read("src/pages/guides/AnswerGuideShell.tsx");
-    expect(shell).toContain(
-      "Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), on",
-    );
+    expect(shell).toContain('import ReviewBlock from "@/components/ReviewBlock"');
+    expect(shell).toContain("<ReviewBlock");
     expect(shell).not.toContain("Operations Director (HCPC PH128483)");
   });
 });

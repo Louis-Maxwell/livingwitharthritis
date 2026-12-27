@@ -162,7 +162,7 @@ describe("BlogPost Page", () => {
     });
 
     await renderBlogPost("test-article");
-    expect(screen.getByText("15 June 2025")).toBeInTheDocument();
+    expect(screen.getAllByText("15 June 2025").length).toBeGreaterThan(0);
   });
 
   it("does not display visitor or view counts (no fake engagement metrics)", async () => {

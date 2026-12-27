@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -133,6 +134,8 @@ const CityServicePage = () => {
       />
 
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-10 max-w-4xl">
+
+        <ReviewBlock className="text-sm text-muted-foreground mb-4" />
         {/* Hero */}
         <header className="mb-10">
           <div className="flex items-center gap-2 text-primary mb-3">

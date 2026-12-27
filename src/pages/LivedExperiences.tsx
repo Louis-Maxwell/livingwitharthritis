@@ -15,7 +15,7 @@ import { CONTACT_EMAILS } from "@/config/contact";
  * Consent-based submission page. No stories are published yet and none are
  * invented: the "Stories coming soon" section stays until a real, consented
  * account has been edited, approved by its author and reviewed.
- * Clinically reviewed by Louis Maxwell (HCPC PH128483).
+ * Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner.
  */
 
 const PAGE_URL = "https://livingwitharthritis.org.uk/stories";

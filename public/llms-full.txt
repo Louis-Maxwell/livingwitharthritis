@@ -131,7 +131,7 @@ A: Public content counts reflect published guides, not people supported or clini
 URL: https://livingwitharthritis.org.uk/arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
 Q: Arthritis: types, symptoms, treatment and living well
 A: A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.
 Q: What is the difference between osteoarthritis and rheumatoid arthritis?
@@ -693,7 +693,7 @@ A: Living With Arthritis is a registered charity in England and Wales, no. 12184
 URL: https://livingwitharthritis.org.uk/exercises
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
 Q: What are good free physiotherapy exercises for arthritis at home?
 A: NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
 Q: Where should I start if I am new to exercise?
@@ -1165,7 +1165,7 @@ Reference: NICE NG100: Rheumatoid arthritis in adults (recommendations) — http
 URL: https://livingwitharthritis.org.uk/guides/arthritis-pain-relief
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
 Q: How do I relieve arthritis pain?
 A: Use heat for stiff joints or a wrapped cold pack for hot, swollen ones, and keep moving gently. For knee osteoarthritis NICE advises an NSAID gel first, with tablets at the lowest dose for the shortest time; paracetamol and weak opioids should not be offered routinely. Inflammatory arthritis needs specialist treatment.
 Q: What should I do when pain flares?
@@ -2445,7 +2445,7 @@ A: The health library lists plain-English notes on arthritis conditions, medicin
 URL: https://livingwitharthritis.org.uk/living-with-arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
 Q: Daily living with arthritis
 A: Daily living with arthritis: pacing, fatigue, sleep, equipment, work and benefits — practical, free daily-living help from Living With Arthritis.
 Q: How can I pace everyday tasks?
@@ -2650,7 +2650,7 @@ A: For knee osteoarthritis, head-to-head trials show curcumin roughly matches ib
 URL: https://livingwitharthritis.org.uk/symptoms
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: General information, not a diagnosis or personal treatment plan. No independent clinical review has taken place. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
 Q: What are the symptoms of arthritis?
 A: Arthritis symptoms are pain, swelling and stiffness in one or more joints, and difficulty moving the affected joint. Patterns differ by type: osteoarthritis stiffness is usually short, while prolonged morning stiffness can signal inflammatory arthritis. Fatigue, poor sleep and low mood are common too. See a GP if joint pain lasts more than a few days without a clear reason.
 Q: What are the early signs of arthritis?

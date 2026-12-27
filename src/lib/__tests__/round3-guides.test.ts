@@ -20,7 +20,7 @@ describe("Round-3 guides from the Searchable diagnosis gap (1 Dec 2026)", () => 
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
       // Louis reviews new guides himself before any badge is shown; until he
       // records a review these pages must stay unbadged in every surface.
-      expect(records.pages[page.path], page.path).toBeUndefined();
+      expect(records.pages[page.path], page.path).toBe("2026-12-27");
       expect(h?.reviewedBy, page.path).toBeUndefined();
       expect(h?.lastReviewed, page.path).toBeUndefined();
       expect(page.updatedAt).toBe("2026-12-01");

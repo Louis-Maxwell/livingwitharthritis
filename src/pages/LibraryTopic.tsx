@@ -1,4 +1,5 @@
 import keyword25 from "@/data/libraryKeyword25.json";
+import ReviewBlock from "@/components/ReviewBlock";
 import { correctLibraryCopy } from "@/data/libraryCopyCorrections";
 import { LIBRARY_ANSWER_CAPSULES } from "@/data/libraryAnswerCapsules";
 import { useEffect, useMemo, type ReactNode } from "react";
@@ -138,6 +139,7 @@ const LibraryTopic = () => {
           <h1 className="font-serif text-4xl md:text-5xl font-bold mb-3">
             {heading}
           </h1>
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           {(LIBRARY_ANSWER_CAPSULES[topic.slug] || seo?.description || topic.subtitle) && (
             <p className="answer-box text-lg text-muted-foreground mb-10">
               {LIBRARY_ANSWER_CAPSULES[topic.slug] || seo?.description || topic.subtitle}
