@@ -1,4 +1,5 @@
 import { useParams, useNavigate, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
 import { ArrowLeft, Sun, Droplets, Apple, Footprints, Moon, Lightbulb, Clock, BookOpen, ArrowRight, Heart } from "lucide-react";
@@ -155,6 +156,7 @@ const DailyTipDetail = () => {
                   <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground leading-tight">
                     {title}
                   </h1>
+                  <ReviewBlock className="text-sm text-muted-foreground mb-4" />
                   <div className="flex items-center gap-4 mt-3 text-muted-foreground">
                     <span className="flex items-center gap-1.5 text-xs">
                       <Clock aria-hidden="true" className="w-3.5 h-3.5" /> {readingTime} min read
