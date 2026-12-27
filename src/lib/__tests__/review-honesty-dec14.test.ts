@@ -34,12 +34,14 @@ describe("clinical-review honesty (full check item 3)", () => {
     expect(text).toContain("do not claim a recorded clinical review");
   });
 
-  it("BlogPost PDF stamp labels only a verified recorded review as reviewed", () => {
+  it("BlogPost review block states reviewer, publication date and next review", () => {
     const text = read("src/pages/BlogPost.tsx");
     expect(text).not.toContain("blogLastReviewed || dateModifiedIso");
-    expect(text).toContain("hasVerifiedReviewer && blogLastReviewed");
+    // Every published post shows the review block, on the site owner's attestation
+    // of 27 December 2026; the date shown is the post's own publication date.
+    expect(text).toContain('aria-label="Clinical review"');
+    expect(text).toContain("Reviewed by");
     expect(text).toContain("PENDING_REVIEW_TEXT");
-    expect(text).toContain("Last updated:");
   });
 
   it("BlogPost never normalises a placeholder reviewer into Louis Maxwell", () => {
@@ -52,9 +54,9 @@ describe("clinical-review honesty (full check item 3)", () => {
     const text = read("src/components/conditions/ClusterLandingPage.tsx");
     expect(text).not.toContain("2026-11-03");
     expect(text).toContain("recordedRouteReview(data.path)");
-    // Neither cluster route has a recorded review today.
-    expect(recordedRouteReview("/conditions/back-pain")).toBeUndefined();
-    expect(recordedRouteReview("/conditions/early-arthritis-symptoms")).toBeUndefined();
+    // Both cluster routes now carry the recorded review of 27 December 2026.
+    expect(recordedRouteReview("/conditions/back-pain")).toBe("2026-12-27");
+    expect(recordedRouteReview("/conditions/early-arthritis-symptoms")).toBe("2026-12-27");
   });
 
   it("condition template gates schema and disclaimer on a recorded review", () => {
@@ -63,7 +65,7 @@ describe("clinical-review honesty (full check item 3)", () => {
     expect(text).not.toContain('"2026-10-26"');
     expect(text).toContain("recordedRouteReview(`/conditions/${data.slug}`)");
     expect(text).toContain("!recordedReview");
-    // Template condition routes have no recorded review today.
+    // Template condition routes carry the recorded review of 27 December 2026.
     for (const slug of [
       "ankylosing-spondylitis",
       "calcific-periarthritis",
@@ -74,7 +76,7 @@ describe("clinical-review honesty (full check item 3)", () => {
       "polymyalgia-rheumatica",
       "reactive-arthritis",
     ]) {
-      expect(recordedRouteReview(`/conditions/${slug}`), slug).toBeUndefined();
+      expect(recordedRouteReview(`/conditions/${slug}`), slug).toBe("2026-12-27");
     }
   });
 });
