@@ -26,7 +26,7 @@ describe("homepage boot hero", () => {
 
   it("keeps the current headline and accessible help actions in both shells", () => {
     for (const source of [compact(hero), compact(html)]) {
-      expect(source).toContain("Practical advice and support for people living with arthritis.");
+      expect(source).toContain("Living With Arthritis — practical advice, pain relief and support.");
       expect(source).toContain("home-practical-hero");
       expect(source).toContain("/guides/arthritis-pain-relief");
       expect(source).toContain("Find help for my situation");
