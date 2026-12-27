@@ -45,7 +45,7 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
         decoding="async"
         src={`${santaBadge}-300.webp`}
         srcSet={`${santaBadge}-300.webp 300w, ${santaBadge}-600.webp 600w`}
-        alt="Living With Arthritis"
+        alt={isHeader ? "Living With Arthritis — Homepage" : "Living With Arthritis"}
       />
     );
   }
@@ -60,7 +60,7 @@ export default function SiteLogo({ className, context }: SiteLogoProps) {
       height={115}
       loading={context === 'footer' ? 'lazy' : 'eager'}
       decoding="async"
-      alt="Living With Arthritis: Motion Is Lotion"
+      alt={isHeader ? "Living With Arthritis — Homepage" : "Living With Arthritis: Motion Is Lotion"}
     />
   );
 }
