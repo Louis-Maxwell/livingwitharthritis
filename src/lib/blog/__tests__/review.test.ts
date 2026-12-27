@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { blogReviewSchemaFields, isDisclosedSelfReview, isVerifiedMaxwellReviewer } from "@/lib/blog/review";
 
-const CREDS = "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483, CSP member";
+const CREDS = "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483";
 
 describe("isVerifiedMaxwellReviewer", () => {
   it("matches the full name stored on posts (regression: exact 'Maxwell' never matched)", () => {

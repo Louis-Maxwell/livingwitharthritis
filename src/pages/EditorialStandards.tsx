@@ -31,10 +31,6 @@ export default function EditorialStandards() {
         name: maxwell.name,
         jobTitle: maxwell.title,
         hasCredential: maxwell.credential,
-        memberOf: {
-          "@type": "Organization",
-          name: "Chartered Society of Physiotherapy",
-        },
         knowsAbout: maxwell.specialties,
       },
     };

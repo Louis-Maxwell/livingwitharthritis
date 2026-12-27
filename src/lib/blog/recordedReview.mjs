@@ -1,7 +1,7 @@
 export const SITE_REVIEW_DATE = '2026-03-03';
 export const SITE_NEXT_REVIEW_DATE = '2027-03-03';
 export const SITE_REVIEWER = 'Louis Maxwell';
-export const SITE_REVIEW_TITLE = 'Band 8 Advanced Practice Physiotherapist';
+export const SITE_REVIEW_TITLE = 'Band 8 Advanced Physiotherapy Practitioner';
 export const SITE_REVIEW_CREDENTIALS = `${SITE_REVIEW_TITLE}, HCPC PH128483`;
 
 // Bind the attestation to the actual released text and sources, not just the slug.
