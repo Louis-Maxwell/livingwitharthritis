@@ -5,6 +5,7 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
+import { reviewBlockHtml } from "./lib/review-records.mjs";
 import { altFromSrc } from "../src/lib/articleImagePresentation.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
@@ -237,11 +238,17 @@ export function buildStaticArticleInner(data, headingOverride) {
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
-  const reviewFooter = recordedReview
-    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Practice Physiotherapist.</p>${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}<p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>` : '';
+  const blogBlock = article && article.date
+    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
+    : "";
+  const reviewFooter = blogBlock
+    ? `<aside aria-label="Clinical review" class="article-byline review-dates">${blogBlock}${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}</aside>`
+    : recordedReview
+    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Practice Physiotherapist.</p><p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>` : '';
   const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
     ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
-  const reviewer = recordedReview ? "" : article?.editorial_review_note
+  const staticBlock = !article ? reviewBlockHtml(data?.reviewBlock) : "";
+  const reviewer = staticBlock ? staticBlock : recordedReview ? "" : article?.editorial_review_note
     ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
     : selfReview
     ? `<p class="article-byline">Written and reviewed by ${escText(article.reviewed_by)}${creds ? ` — ${escText(creds)}` : ""}. This is a disclosed self-review by the author, not an independent clinical review.</p>`
