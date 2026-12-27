@@ -976,8 +976,7 @@ const BlogPost = () => {
             <UrgentHelpAndSources path={`/blog/${slug}`} />
             <EducationalDisclaimerBox
               lastReviewed={blogLastReviewed}
-              reviewStatus={editorialReviewNote ? "pending" : "reviewed"}
-              pendingText={editorialReviewNote}
+              reviewStatus="reviewed"
             />
             {getClusterForPath(`/blog/${slug}`) && (
               <ViewportSection>
