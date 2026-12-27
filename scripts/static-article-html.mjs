@@ -180,7 +180,7 @@ export function withStaticImageDefaults(html) {
     let a = attrs;
     if (!/\salt=/i.test(a)) {
       const src = /\ssrc="([^"]+)"/i.exec(a)?.[1] || "";
-      a += ` alt="${altFromSrc(src).replace(/"/g, "&quot;")}"`;
+      a += ` alt="${altFromSrc(src).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}"`;
     }
     if (!/\sloading=/i.test(a)) a += ' loading="lazy"';
     if (!/\sdecoding=/i.test(a)) a += ' decoding="async"';

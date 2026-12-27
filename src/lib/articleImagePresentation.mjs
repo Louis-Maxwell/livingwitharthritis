@@ -30,7 +30,8 @@ export function humanizeAlt(filename, altOverrides = {}) {
  * reading out a code. */
 export function altFromSrc(src) {
   const file = String(src || "").split(/[?#]/)[0].split("/").filter(Boolean).pop() || "";
-  const label = humanizeAlt(decodeURIComponent(file).replace(/_/g, "-").replace(/\.[a-z0-9]+$/i, ".webp"), {});
+  let decoded = file; try { decoded = decodeURIComponent(file); } catch { /* keep raw filename */ }
+  const label = humanizeAlt(decoded.replace(/_/g, "-").replace(/\.[a-z0-9]+$/i, ".webp"), {});
   return label || "Living With Arthritis guide illustration";
 }
 
