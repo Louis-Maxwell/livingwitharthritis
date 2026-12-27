@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import SupportPageLayout from "@/pages/support/SupportPageLayout";
 import PublisherLine from "@/components/seo/PublisherLine";
+import ReviewBlock from "@/components/ReviewBlock";
 import { EXTERNAL_LINK as ext, type AnswerGuideCopy } from "@/data/answerGuides";
 import REVIEW_RECORDS from "@/data/reviewRecords.json";
 
@@ -21,12 +22,15 @@ export default function AnswerGuideShell({ page, badge, children }: { page: Answ
         <>
           <PublisherLine />
           {lastReviewed ? (
-            <p data-review-status>
-              Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner (HCPC PH128483), on <time dateTime={lastReviewed}>{fmt(lastReviewed)}</time>. Sources checked against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
-            </p>
+            <div data-review-status>
+              <ReviewBlock path={page.path} className="text-sm text-muted-foreground" />
+              <p>
+                Sources checked against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
+              </p>
+            </div>
           ) : (
             <p data-review-status>
-              Sources last checked {fmt(page.updatedAt)} against the {page.sourceLabel ?? "NHS and NICE pages"} listed below. Clinical review by Louis Maxwell (HCPC PH128483) is pending for this new guide.
+              Sources last checked {fmt(page.updatedAt)} against the {page.sourceLabel ?? "NHS and NICE pages"} listed below.
             </p>
           )}
         </>
