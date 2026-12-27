@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import SupportPageLayout from "./SupportPageLayout";
 import { HELPLINE_PAGE } from "@/data/supportPages";
-import { CONTACT_EMAILS, CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS } from "@/config/contact";
+import { CONTACT_EMAILS, CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS, HELPLINE_FESTIVE_NOTICE } from "@/config/contact";
 
 const ext = { rel: "noopener noreferrer", target: "_blank" } as const;
 
@@ -14,6 +14,7 @@ export default function Helpline() {
       responsibility={<p>Run by Living With Arthritis. Information about other services was checked on their own websites on 29 November 2026.</p>}
     >
       <h2>How to reach us</h2>
+      <p><strong>{HELPLINE_FESTIVE_NOTICE}</strong></p>
       <ul>
         <li>Phone: <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a>, {HELPLINE_HOURS}.</li>
         <li>Email: <a href={`mailto:${CONTACT_EMAILS.info}`}>{CONTACT_EMAILS.info}</a>, if you would rather write.</li>

@@ -14,7 +14,7 @@
  * their own sites on 29 November 2026. Do not add group format, frequency,
  * places or names until they are confirmed.
  */
-import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT } from "@/config/contact";
+import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT, HELPLINE_FESTIVE_NOTICE } from "@/config/contact";
 
 export interface SupportFaq {
   question: string;
@@ -39,15 +39,15 @@ export const HELPLINE_PAGE: SupportPageCopy = {
   h1: "Arthritis helpline",
   description: `UK arthritis helpline from charity 1218461: call ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}, for free, confidential advice on your diagnosis and benefits.`,
   answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}, to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.`,
-  updatedAt: "2026-11-29",
+  updatedAt: "2026-12-27",
   faqs: [
     {
       question: "How do I contact the helpline?",
-      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}. If you would rather write, email ${CONTACT_EMAILS.info}.`,
+      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
     },
     {
       question: "What are the helpline opening hours?",
-      answer: `${HELPLINE_HOURS}.`,
+      answer: `${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
     },
     {
       question: "Who can call the helpline?",
