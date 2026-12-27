@@ -32,7 +32,9 @@ export function altFromSrc(src) {
   const file = String(src || "").split(/[?#]/)[0].split("/").filter(Boolean).pop() || "";
   let decoded = file; try { decoded = decodeURIComponent(file); } catch { /* keep raw filename */ }
   const label = humanizeAlt(decoded.replace(/_/g, "-").replace(/\.[a-z0-9]+$/i, ".webp"), {});
-  return label || "Living With Arthritis guide illustration";
+  // Safe-charset only: this label is interpolated into HTML attributes.
+  const safe = label.replace(/[^a-zA-Z0-9 ,.'\u2019-]/g, "").replace(/\s+/g, " ").trim();
+  return safe || "Living With Arthritis guide illustration";
 }
 
 export function buildArticleCover(file, altOverrides = {}, credits = {}) {
