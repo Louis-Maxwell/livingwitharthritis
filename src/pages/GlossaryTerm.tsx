@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import ReviewBlock from "@/components/ReviewBlock";
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { Suspense } from "react";
@@ -106,6 +107,7 @@ export default function GlossaryTerm() {
             </span>
           </div>
           <h1 className="text-3xl md:text-4xl font-bold mb-4">{label}</h1>
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           <AeoEnhancement
             route={href}
             question={`What is ${label}?`}

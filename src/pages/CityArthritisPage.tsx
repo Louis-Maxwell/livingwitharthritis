@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import NotFound from "@/pages/NotFound";
 import { Helmet } from "react-helmet-async";
 import routeNoindex from "@/data/route-noindex.json";
@@ -121,6 +122,8 @@ const CityArthritisPage = () => {
       ]} />
 
       <main id="main-content" className="container mx-auto px-6 md:px-10 py-10 max-w-4xl">
+
+        <ReviewBlock className="text-sm text-muted-foreground mb-4" />
         <div>
           {/* Hero */}
           <div className="mb-10">

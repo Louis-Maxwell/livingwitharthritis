@@ -10,6 +10,7 @@
  */
 
 import { lazyWithRetry } from "@/lib/chunkRecovery";
+import ReviewBlock from "@/components/ReviewBlock";
 import { Suspense } from "react";
 import { Link } from "react-router-dom";
 
@@ -52,6 +53,10 @@ function HomePage() {
         <ScrollProgress />
 
         <main id="main-content" role="main" tabIndex={-1}>
+
+          <div className="container mx-auto px-5 md:px-10 pt-4">
+            <ReviewBlock className="text-sm text-muted-foreground" />
+          </div>
           {/* 01 — Hero (eager LCP): one H1, one primary + one secondary action */}
           <OAHero />
           <MotivationMarquee />

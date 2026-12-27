@@ -5,11 +5,11 @@ import { resolve } from "path";
 const page = readFileSync(resolve(__dirname, "../../pages/pillar/BenefitsPIPGuide.tsx"), "utf8");
 
 describe("Month 3 PIP pillar (11 Nov)", () => {
-  it("does not invent a clinical review date when the record has none", () => {
+  it("shows the recorded 27 December review without a clinical schema claim", () => {
     expect(page).toContain('"@type": "WebPage"');
     expect(page).not.toContain('"reviewedBy": LOUIS_MAXWELL_REF');
     expect(page).not.toContain('"lastReviewed":');
-    expect(page).toContain("Clinical review date not recorded.");
+    expect(page).toContain('<EducationalDisclaimerBox lastReviewed="2026-12-27"');
   });
   it("routes each visitor to their next job", () => {
     expect(page).toContain("Start here: where are you with PIP?");
