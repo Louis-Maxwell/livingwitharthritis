@@ -8538,6 +8538,16 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/methotrexate-rheumatoid-arthritis",
+      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/methotrexate-rheumatoid-arthritis",
+      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
