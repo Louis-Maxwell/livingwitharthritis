@@ -31,8 +31,8 @@ export interface SocialLink {
 }
 
 /** Canonical Facebook Page (Zoho-connected official page). */
-export const FACEBOOK_PAGE_ID = '862105853655104';
-export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/862105853655104/';
+export const FACEBOOK_PAGE_ID = '61583723925315';
+export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315/';
 
 /** Free Facebook support group run by the charity. A group, not a profile, so it
  * is linked from the footer but kept out of the schema sameAs list. */
