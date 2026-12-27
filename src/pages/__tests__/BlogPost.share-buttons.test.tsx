@@ -109,7 +109,7 @@ describe("BlogPost SocialShareButtons regression", () => {
     const title = masthead?.querySelector("h1");
     expect(document.querySelectorAll("[data-blog-brand-badge]")).toHaveLength(1);
     expect(badge).toHaveAttribute("src", "/brand/lwa-blog-rectangular-logo.svg");
-    expect(badge).toHaveAttribute("alt", "");
+    expect(badge).toHaveAttribute("alt", "Living With Arthritis");
     expect(badge?.compareDocumentPosition(title!)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
   });
 
