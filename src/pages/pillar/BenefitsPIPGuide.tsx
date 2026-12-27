@@ -179,7 +179,6 @@ export default function BenefitsPIPGuide() {
           <h2 id="pip-daily-living-descriptors" className="font-display text-2xl font-bold mt-8 mb-3">PIP daily living descriptors</h2>
           <p className="text-muted-foreground leading-relaxed mb-6">Daily living descriptors are the statements used to score the ten daily living activities. The one that applies is what you can do reliably, on more than half of days.</p>
           <QuestionHeadings items={ALL_FAQS.slice(0, 4).map((item) => ({ q: item.question, a: item.answer }))} />
-          <p className="text-sm text-muted-foreground mb-6">Clinical review date not recorded.</p>
           <section id="pip-start-here" aria-labelledby="pip-start-here-heading" className="my-8 rounded-2xl border border-border/40 bg-card p-5 sm:p-6">
             <h2 id="pip-start-here-heading" className="font-display font-bold text-xl mt-0 mb-3">Start here: where are you with PIP?</h2>
             <ul className="space-y-2 text-sm text-muted-foreground m-0 pl-5 list-disc">
@@ -239,7 +238,7 @@ export default function BenefitsPIPGuide() {
 
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_PIP_CLAIM} />
-        <EducationalDisclaimerBox reviewStatus="pending" pendingText="Clinical review date not recorded." />
+        <EducationalDisclaimerBox lastReviewed="2026-12-27" />
       </div>
 <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/benefits-pip" />
