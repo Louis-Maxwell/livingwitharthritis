@@ -211,25 +211,11 @@ function cityServiceContent(
 function glossaryContent(slug: string): StaticFamilyContent | null {
   const entry = GLOSSARY_CONTENT[slug];
   if (!entry) return null;
-  const related = (entry.related ?? [])
-    .filter((term) => term !== slug && GLOSSARY_CONTENT[term])
-    .map((term) => ({ path: `/glossary/${term}`, title: GLOSSARY_CONTENT[term].label }));
-  const guides = (entry.guideLinks ?? []).map((link) => ({ path: link.path, title: link.label }));
-  if (!related.length && !guides.length) return null;
-  const bodyHtml = [
-    related.length
-      ? `<h2>Related terms</h2><ul>${related.map((link) => `<li><a href="${esc(link.path)}">${esc(link.title)}</a></li>`).join("")}</ul>`
-      : "",
-    guides.length
-      ? `<h2>Where to read more</h2><ul>${guides.map((link) => `<li><a href="${esc(link.path)}">${esc(link.title)}</a></li>`).join("")}</ul>`
-      : "",
-    `<p><a href="/glossary">All arthritis terms, A to Z</a></p>`,
-    processBlock(),
-    FEEDBACK_BLOCK,
-  ]
-    .filter(Boolean)
-    .join("");
-  return { bodyHtml };
+  // The glossary first response is already built from the term's own captured
+  // body: definition, context, related terms, sources and review note. Adding
+  // related-term links here duplicated them, so this route only gains the
+  // process signpost and the feedback route.
+  return { bodyHtml: processBlock() + FEEDBACK_BLOCK };
 }
 
 /** Returns the extra static body for a programmatic family route, or null. */
