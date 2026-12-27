@@ -8548,6 +8548,41 @@
       "statusCode": 301
     },
     {
+      "source": "/dexa-scan-results-t-scores-explained",
+      "destination": "/blog/dexa-scan-results-t-scores-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/living-with-osteopenia-strength-balance-exercises",
+      "destination": "/blog/living-with-osteopenia-strength-balance-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-food-calcium-vitamin-d",
+      "destination": "/blog/osteopenia-food-calcium-vitamin-d",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-or-osteoporosis-difference",
+      "destination": "/blog/osteopenia-or-osteoporosis-difference",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-questions-to-ask-at-appointment",
+      "destination": "/blog/osteopenia-questions-to-ask-at-appointment",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteoporosis-after-broken-bone-fracture-liaison-service",
+      "destination": "/blog/osteoporosis-after-broken-bone-fracture-liaison-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-is-osteopenia",
+      "destination": "/blog/what-is-osteopenia",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
