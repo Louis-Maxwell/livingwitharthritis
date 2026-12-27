@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import ReviewBlock from "@/components/ReviewBlock";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeoHead from "@/components/SeoHead";
@@ -168,6 +169,7 @@ const ExerciseConditionPage = () => {
           <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             {title}
           </h1>
+          <ReviewBlock className="text-sm text-muted-foreground mb-4" />
           <p className="text-lg text-muted-foreground leading-relaxed">
             {relatedCopy ? <>
               {relatedCopy.intro}{" "}<Link to={approvedKneeExerciseCopy.kneeGuide.path} className="text-primary underline">{approvedKneeExerciseCopy.kneeGuide.label}</Link>
