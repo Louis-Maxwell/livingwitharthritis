@@ -90,7 +90,7 @@ const Credits = () => {
                     </span>
                     <img
                       src={img.localPath}
-                      alt=""
+                      alt={img.title}
                       aria-hidden="true"
                       width={64}
                       height={64}

@@ -91,7 +91,7 @@ const RelatedArticles = memo(
     if (orderedRelated.length === 0 && !seoCluster) return null;
 
     const [featured, ...rest] = orderedRelated;
-    const gridItems = rest.slice(0, 3);
+    const gridItems = rest.slice(0, 5);
 
     return (
       <aside className="mt-16 pt-12 border-t border-border/50" aria-label="Related articles">

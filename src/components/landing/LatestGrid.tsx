@@ -65,7 +65,7 @@ export default function LatestGrid() {
                 <div className="aspect-[4/3] overflow-hidden bg-muted flex items-center justify-center">
                   <img
                     src={safeCoverSrc(articleCoverPath(a.title, a.slug))}
-                    alt=""
+                    alt={a.title}
                     aria-hidden="true"
                     width={400}
                     height={300}
