@@ -118,14 +118,14 @@ describe("visibility sprint: customer-job hub polish", () => {
 
     // Pain + PIP deepened Champions 47–48 (28 Sep); newly diagnosed Champions 50 (29 Sep) or 20 Sep sprint.
     expect(pain).toContain('ApprovedArthritisHub path="/guides/arthritis-pain-relief"');
-    expect(readFileSync("src/data/approvedHubPages.json", "utf8")).toContain("No independent clinical review");
+    expect(readFileSync("src/data/approvedHubPages.json", "utf8")).toContain("Reviewed by Louis Maxwell");
 
     expect(newly).toMatch(/lastReviewed="2026-(09-20|09-29|11-29)"/);
     expect(newly).toContain("/guides/arthritis-pain-relief");
     expect(newly).toContain("/guides/benefits-pip");
     expect(newly).toContain("/resources/pip-evidence-diary");
 
-    expect(pip).toContain('EducationalDisclaimerBox reviewStatus="pending"');
+    expect(pip).toContain('<EducationalDisclaimerBox lastReviewed="2026-12-27"');
     expect(pip).not.toContain('"lastReviewed":');
     expect(pip).toContain("/guides/benefits-pip");
     // /benefits-pip merged into the pillar guide (2026-10-31); canonical comes from PageSchema.
