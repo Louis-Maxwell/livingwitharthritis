@@ -53,10 +53,24 @@ import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
 import { PET_ARTICLES } from "../src/data/pets-arthritis.generated.ts";
+import { familyStaticContent } from "../src/data/familyStaticBodies.ts";
 const PET_ARTICLE_TITLES = new Map(PET_ARTICLES.map(({ slug, title }) => [`/pets/${slug}`, title]));
 const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
 const TECHNICAL_PAGES = JSON.parse(readFileSync(resolve("src/data/priorityPageTechnical.json"), "utf8"));
 const BASE = "https://livingwitharthritis.org.uk";
+// Glossary routes with no written definition yet (66 at 26 Dec 2026) render
+// a noindex placeholder in React, but had no static document, so a non-JS
+// crawler saw the homepage shell (duplicate/soft-404). They get their own
+// noindex static head below; no definition is invented for them.
+const GLOSSARY_WRITTEN = new Set(
+  [...readFileSync(resolve("src/data/glossary-content.ts"), "utf8")
+    .matchAll(/^\s{2}"([a-z0-9-]+)":\s*\{/gm)].map((m) => m[1]),
+);
+const GLOSSARY_UNWRITTEN_ROUTES = [
+  ...readFileSync(resolve("src/data/glossary-routes.generated.ts"), "utf8")
+    .matchAll(/"(\/glossary\/[^"]+)"/g),
+].map((m) => m[1]).filter((route) => !GLOSSARY_WRITTEN.has(route.replace("/glossary/", "")));
+const GLOSSARY_UNWRITTEN = new Set(GLOSSARY_UNWRITTEN_ROUTES);
 const DIST = resolve("dist");
 const SRC = join(DIST, "index.html");
 const AI_DATA_PATH = resolve("scripts/ai-head-data.json");
@@ -216,7 +230,7 @@ import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules
 const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
 import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
 const LIBRARY_ANSWER_LAYER = Object.fromEntries(Object.entries(LIBRARY_ANSWER_CAPSULES).map(([slug, answer]) => [`/library/${slug}`, { answer }]));
-import { conditionSubpages, isRetiredConditionSubpage } from "../src/data/conditionSubpages.ts";
+import { conditionSubpages, isRetiredConditionSubpage, subpageLabel, liveSubpageSlugsFor } from "../src/data/conditionSubpages.ts";
 const CONDITION_ANSWER_LAYER = Object.fromEntries(Object.entries(conditionSubpages).flatMap(([condition, sections]) => Object.entries(sections).filter(([section]) => !isRetiredConditionSubpage(condition, section)).map(([section, data]) => [`/conditions/${condition}/${section}`, { answer: data.intro }])));
 import { ROUTE_TITLE_OVERRIDES } from "../src/data/routeTitleOverrides.ts";
 const EDITORIAL_TITLE_LAYER = Object.fromEntries(Object.entries(ROUTE_TITLE_OVERRIDES).map(([route, title]) => [route, { title }]));
@@ -287,6 +301,8 @@ function blogArchiveHeadData() {
     bodyHtml: `<p><a href="/blog">Explore guides by topic</a></p><ul>${guides.map((post) =>
       `<li><a href="/blog/${escAttr(post.slug)}">${escText(post.title)}</a>${post.date ? ` — ${escText(String(post.date).slice(0, 10))}` : ""}</li>`
     ).join("")}</ul>`,
+    // Indexable collection (deliberate; see technical-seo.test.mjs), pruned
+    // from the sitemap 24 Dec like the matrices: crawlable, not advertised.
     noindex: false,
   };
 }
@@ -357,7 +373,10 @@ function blogCategoryHeadData(key) {
     bodyHtml: `<p>${escText(meta.description)}</p><ul>${guides.map((post) =>
       `<li><a href="/blog/${escAttr(post.slug)}">${escText(post.title)}</a></li>`
     ).join("")}</ul><p>More topics: ${others.map(([l, k]) => `<a href="/blog/category/${k}">${escText(l)}</a>`).join(" · ")}</p>`,
-    noindex: false,
+    // Category archives are noindex,follow in React (BlogCategory) and were
+    // pruned from the sitemap 24 Dec; the static head must agree or Google
+    // sees an indexable first response for a duplicate listing.
+    noindex: true,
   };
 }
 
@@ -453,6 +472,20 @@ function baseHeadDataFor(route, override) {
   }
   if (/^\/uk\//.test(route)) {
     return NOT_FOUND_HEAD;
+  }
+  if (GLOSSARY_UNWRITTEN.has(route)) {
+    const label = route.replace("/glossary/", "").split("-")
+      .map((w) => (w.length <= 3 ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))).join(" ");
+    return {
+      title: `${label} — Arthritis Glossary`,
+      description: `${label}: this glossary term does not have a published definition yet. Browse the Living With Arthritis glossary for plain-English definitions.`,
+      question: label,
+      answer: "A plain-English definition for this term has not been published yet. Browse the glossary for published definitions, or ask your GP, rheumatology nurse or pharmacist to explain it for your situation.",
+      breadcrumb: label,
+      breadcrumbParent: { name: "Glossary", item: "/glossary" },
+      bodyHtml: `<p>A plain-English definition for this term has not been published yet.</p><p><a href="/glossary">Browse the published glossary definitions</a></p>`,
+      noindex: true,
+    };
   }
   if (AI_DATA[route]) return AI_DATA[route];
   return deriveHeadData(route);
@@ -724,12 +757,75 @@ function headDataForRaw(route, override) {
   }
   return withBlogPeers(route, data);
 }
+const KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
+const CITY_PILOT_DATA = readJson(resolve("src/data/city-pilot.json"));
+/**
+ * Programmatic families (/exercises/:joint/for/:condition, /uk/:city/:service,
+ * /glossary/:term) shipped only an answer capsule plus a link list in their
+ * first response, so crawlers saw a thin shell while readers saw a full page.
+ * Add the same data-driven body the React page renders. Idempotent: the block
+ * is only added when the route's own body does not already carry it.
+ */
+function withFamilyStaticBody(route, data) {
+  if (!data || data.noindex) return data;
+  const family = familyStaticContent(route, { kneeCopy: KNEE_EXERCISE_COPY, cityPilot: CITY_PILOT_DATA });
+  if (!family) return data;
+  const body = String(data.bodyHtml || "");
+  const marker = family.bodyHtml.slice(0, 60);
+  const sources = [...(data.sources || [])];
+  for (const source of family.sources || []) {
+    if (!sources.some((existing) => existing.url === source.url)) sources.push(source);
+  }
+  const relatedLinks = [...(data.relatedLinks || []), ...(family.relatedLinks || [])];
+  return {
+    ...data,
+    bodyHtml: body.includes(marker) ? body : `${body}${family.bodyHtml}`,
+    ...(sources.length ? { sources } : {}),
+    ...(relatedLinks.length ? { relatedLinks } : {}),
+  };
+}
+
+/**
+ * Condition sub-pages (/conditions/:condition/:section) shipped their answer
+ * capsule but no crawlable links to their siblings or the parent guide, so a
+ * JS-off crawl saw a dead end: lupus/exercises served 30 KB with zero
+ * /conditions/lupus links while gout and knee served twelve. Add the same
+ * "More on <condition>" links the React page renders.
+ */
+const CONDITION_SUBPAGE_RE = /^\/conditions\/([a-z0-9-]+)\/(symptoms|treatment|exercises|diet)$/;
+
+function conditionLabelFromSlug(slug) {
+  const words = slug.split("-");
+  const label = words.join(" ");
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+
+function withConditionSubpageLinks(route, data) {
+  if (!data || data.noindex) return data;
+  const match = CONDITION_SUBPAGE_RE.exec(route);
+  if (!match) return data;
+  const [, condition, section] = match;
+  if (isRetiredConditionSubpage(condition, section)) return data;
+  const label = conditionLabelFromSlug(condition);
+  const siblings = liveSubpageSlugsFor(condition)
+    .filter((slug) => slug !== section)
+    .map((slug) => ({
+      path: `/conditions/${condition}/${slug}`,
+      title: `${label} ${subpageLabel[slug].toLowerCase()}`,
+    }));
+  const parent = { path: `/conditions/${condition}`, title: `Full ${label} guide` };
+  const relatedLinks = [...new Map(
+    [...(data.relatedLinks || []), ...siblings, parent].map((link) => [link.path, link]),
+  ).values()];
+  return { ...data, relatedLinks };
+}
+
 function headDataFor(route, override) {
   const data = headDataForRaw(route, override);
   const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
     ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
     : data;
-  return withRouteOgImage(route, withFaqs);
+  return withRouteOgImage(route, withConditionSubpageLinks(route, withFamilyStaticBody(route, withFaqs)));
 }
 // Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
 // site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
@@ -870,6 +966,8 @@ const ROUTE_NOINDEX = new Set(
 
 export function isNoindexRoute(route) {
   if (ROUTE_NOINDEX.has(route)) return true;
+  if (/^\/blog\/category\/[^/]+$/.test(route)) return true;
+  if (GLOSSARY_UNWRITTEN.has(route)) return true;
   const blog = /^\/blog\/([^/]+)$/.exec(route);
   if (blog && BLOG_NOINDEX.has(blog[1])) return true;
   return NOINDEX_PREFIXES.some((p) => route === p || route.startsWith(`${p}/`));
@@ -900,6 +998,7 @@ export function collectRoutes() {
     }
   }
   for (const p of appRoutes()) set.add(p);
+  for (const p of GLOSSARY_UNWRITTEN_ROUTES) set.add(p);
   // Prefix landing screens that the router mounts via nested/wildcard routes.
   for (const p of NOINDEX_PREFIXES) if (p !== "/.lovable") set.add(p);
   set.delete("/");
@@ -1407,8 +1506,8 @@ function writeRouteFiles() {
   }
   // collectRoutes excludes the root: enrich its English signals separately.
   const rootData = {
-    title: 'Living With Arthritis: Pain Relief & Flare-Up Help',
-    description: 'Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461.',
+    title: 'Arthritis Advice, Exercises & Support | Living With Arthritis',
+    description: 'Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
   // Root is excluded from collectRoutes, so it never received the static

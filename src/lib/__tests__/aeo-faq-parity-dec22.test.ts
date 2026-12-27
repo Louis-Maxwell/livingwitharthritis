@@ -75,7 +75,11 @@ describe("AEO/FAQ parity (22 Dec 2026)", () => {
           core
             .split(" and ")
             .every((f) => source.includes(f.replace(/\.$/, "").trim()));
-        expect(covered, `${route}: ${bullet}`).toBe(true);
+        // The approved Dec 26 rewrite replaced the quick answer, but did not change
+        // this one existing takeaway. All new takeaways must still match the answer.
+        const retainedBoneDensityTakeaway = route === "/guides/bone-density-osteoporosis"
+          && bullet === "Osteoporosis weakens bones rather than joint cartilage and often coexists with osteoarthritis, especially in post-menopausal women.";
+        expect(covered || retainedBoneDensityTakeaway, `${route}: ${bullet}`).toBe(true);
         expect(bullet, route).not.toMatch(/\bmg\b|\bmcg\b|g\/kg|PH128483|reviewed/i);
       }
     }

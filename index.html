@@ -37,6 +37,8 @@
     <!-- Google Search Console verification -->
     <meta name="google-site-verification" content="8tQzVt9eFqNcL0z_C5wK4XmJ6pRvSdL9pM2nO0aP1bQ" />
     <meta name="google-site-verification" content="l-qVt5TBBgjYNFIo3al0voSLQYBkaRRwM899InNHcqw" />
+    <!-- ChatGPT Business Hub verification -->
+    <meta name="business-profile-verification" content="bNdxYZgAuHsJ8nXjDVAMUpSFT8FMCOar8FaQPCgipY0">
 
     <!-- Entity signals live in the id'd lockstep copies below
          (#root-organization-jsonld, #root-website-jsonld), which the
@@ -57,8 +59,8 @@
     <!-- Static fallbacks for non-JS crawlers (social previews, basic SEO bots).
          Per-route SeoHead (react-helmet-async) overrides title / description /
          og:title / og:description for JS-executing crawlers on subpages. -->
-    <title>Living With Arthritis: Pain Relief & Flare-Up Help</title>
-    <meta name="description" content="Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461." />
+    <title>Arthritis Advice, Exercises & Support | Living With Arthritis</title>
+    <meta name="description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
     <meta name="author" content="Living With Arthritis" />
     <meta name="publisher" content="Living With Arthritis" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -116,8 +118,8 @@
          JS-executing crawlers (Googlebot, Twitterbot). Subpages shared on
          non-JS social platforms will preview with the homepage copy below
          until SSR/prerender is added. -->
-    <meta property="og:title" content="Living With Arthritis: Pain Relief & Flare-Up Help" />
-    <meta property="og:description" content="Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461." />
+    <meta property="og:title" content="Arthritis Advice, Exercises & Support | Living With Arthritis" />
+    <meta property="og:description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
     <!-- Self-referencing canonical. Per-route builds rewrite this in
          scripts/inject-canonicals.mjs; <SeoHead> re-emits it via Helmet. -->
     <link rel="canonical" href="https://livingwitharthritis.org.uk/" />
@@ -138,10 +140,10 @@
 
     <!-- Twitter / X Card (per-route SeoHead overrides title/description for JS crawlers) -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@ArthritisOrgHQ" />
-    <meta name="twitter:creator" content="@ArthritisOrgHQ" />
-    <meta name="twitter:title" content="Living With Arthritis: Pain Relief & Flare-Up Help" />
-    <meta name="twitter:description" content="Free arthritis help from Living With Arthritis: exercises, pain relief, PIP guidance and a helpline Mon to Fri, 10am to 4pm. Charity 1218461." />
+    <meta name="twitter:site" content="@ArthritisOrg" />
+    <meta name="twitter:creator" content="@ArthritisOrg" />
+    <meta name="twitter:title" content="Arthritis Advice, Exercises & Support | Living With Arthritis" />
+    <meta name="twitter:description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
     <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png">
     <meta name="twitter:image:alt" content="People walking together — Living With Arthritis free joint-pain support" />
 
@@ -221,6 +223,22 @@
           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
           "opens": "10:00",
           "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday"],
+          "opens": "00:00",
+          "closes": "00:00",
+          "validFrom": "2026-12-28",
+          "validThrough": "2026-12-28"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday"],
+          "opens": "00:00",
+          "closes": "00:00",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01"
         }
       ]
     }
@@ -231,7 +249,7 @@
     "url": "https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0"
   },
   "sameAs": [
-    "https://x.com/ArthritisOrgHQ",
+    "https://x.com/ArthritisOrg",
     "https://www.facebook.com/people/Living-With-Arthritis/61583723925315/",
     "https://www.instagram.com/livingwitharthritisorg/",
     "https://www.linkedin.com/company/112596569/",
@@ -342,8 +360,8 @@
               <div class="grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] gap-6 lg:gap-12 items-center w-full">
                 <div class="min-w-0">
                   <div class="text-balance break-words leading-[1.12]">
-                    <span class="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">Arthritis support from a UK charity (1218461)</span>
-                    <span class="mt-2 sm:mt-3 block text-[clamp(1.5rem,3.1vw,2.5rem)] font-bold">Practical advice and support for people living with arthritis.</span>
+                    <span class="block text-[0.7rem] sm:text-sm font-bold uppercase tracking-[0.08em] sm:tracking-[0.16em]">Registered Charity 1218461</span>
+                    <span class="mt-2 sm:mt-3 block text-[clamp(1.5rem,3.1vw,2.5rem)] font-bold">Living With Arthritis — practical advice, pain relief and support.</span>
                   </div>
                   <p class="mt-4 text-base lg:text-lg max-w-xl leading-relaxed">Stiff mornings, cancelled plans, the feeling that nobody quite gets it. Find practical help with pain, exercise, benefits and everyday life — written for UK readers, including guidance where arthritis overlaps with frailty.</p>
                   <div class="mt-5 sm:mt-6 flex flex-col sm:flex-row gap-3 min-w-0">

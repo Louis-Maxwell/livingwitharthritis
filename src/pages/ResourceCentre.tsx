@@ -15,7 +15,7 @@ const GROUPS = [
       { title: "Guides hub", href: "/guides" },
       { title: "Newly diagnosed", href: "/guides/newly-diagnosed" },
       { title: "Pain relief guide", href: "/guides/arthritis-pain-relief" },
-      { title: "Benefits & PIP hub", href: "/guides/benefits-pip" },
+      { title: "Can you get PIP for arthritis?", href: "/blog/pip-for-arthritis-uk" },
       { title: "Benefits & PIP guide", href: "/guides/benefits-pip" },
     ],
   },
@@ -99,6 +99,7 @@ export default function ResourceCentre() {
             <h2 id="pdf-guides-title" className="font-display text-xl md:text-2xl font-bold text-foreground">Longer PDF guides</h2>
             <p className="mt-3 text-muted-foreground">Free guides to read, print or keep on your phone. General information, not personal medical advice.</p>
             <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              <li><a href="/downloads/gentle-hand-exercises.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Gentle hand exercises booklet (PDF, 12 pages)</a><p className="mt-2 text-sm text-muted-foreground">An illustrated booklet for adults with hand osteoarthritis.</p></li>
               <li><Link to="/resources/cardiac-friendly-exercise-booklet" className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Cardiac rehab booklet (PDF, 16 pages)</Link><p className="mt-2 text-sm text-muted-foreground">An illustrated exercise booklet for people living with arthritis and a heart condition.</p></li>
               <li><a href="/downloads/arthritis-health-guides-where-to-start.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Arthritis health guides: where to start (PDF, 6 pages)</a><p className="mt-2 text-sm text-muted-foreground">A beginner-friendly overview of arthritis types, symptoms, diagnosis, treatment options, exercise and everyday support.</p></li>
               <li><a href="/downloads/blood-pressure-tablets-dizziness-falls-arthritis.pdf" download className="block rounded-lg border border-border/40 px-4 py-4 font-semibold underline underline-offset-4 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Blood pressure tablets, dizziness and falls with arthritis (PDF, 6 pages)</a><p className="mt-2 text-sm text-muted-foreground">General information on possible medicine effects, balance and fall prevention. Never stop prescribed tablets without speaking to your GP or pharmacist.</p></li>

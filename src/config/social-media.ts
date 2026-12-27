@@ -30,7 +30,7 @@ export interface SocialLink {
   enabled: boolean;
 }
 
-/** Canonical Facebook Page. The older profile.php id redirects here. */
+/** Canonical Facebook Page (Zoho-connected official page). */
 export const FACEBOOK_PAGE_ID = '61583723925315';
 export const FACEBOOK_PAGE_URL = 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315/';
 
@@ -48,13 +48,13 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   // do not prove ownership — enable others only after verifying the account.
   twitter: {
     platform: 'twitter',
-    url: 'https://x.com/ArthritisOrgHQ',
+    url: 'https://x.com/ArthritisOrg',
     label: 'X',
     displayName: 'X',
     icon: 'Twitter',
     color: 'hover:text-blue-400',
     description: 'Follow us on X for daily arthritis tips and updates',
-    enabled: true, // charity-owned X account (@ArthritisOrgHQ) - the authorised posting target
+    enabled: true, // Zoho-connected official X account (@ArthritisOrg)
   },
   facebook: {
     platform: 'facebook',

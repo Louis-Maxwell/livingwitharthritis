@@ -8508,6 +8508,81 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/mediterranean-diet-arthritis",
+      "destination": "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nsaid-safety-arthritis",
+      "destination": "/blog/nsaids-and-arthritis-benefits-risks-and-safer-use",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-makes-arthritis-worse",
+      "destination": "/blog/what-makes-arthritis-pain-worse",
+      "statusCode": 301
+    },
+    {
+      "source": "/mediterranean-diet-arthritis",
+      "destination": "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+      "statusCode": 301
+    },
+    {
+      "source": "/nsaid-safety-arthritis",
+      "destination": "/blog/nsaids-and-arthritis-benefits-risks-and-safer-use",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-makes-arthritis-worse",
+      "destination": "/blog/what-makes-arthritis-pain-worse",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/methotrexate-rheumatoid-arthritis",
+      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/methotrexate-rheumatoid-arthritis",
+      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/dexa-scan-results-t-scores-explained",
+      "destination": "/blog/dexa-scan-results-t-scores-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/living-with-osteopenia-strength-balance-exercises",
+      "destination": "/blog/living-with-osteopenia-strength-balance-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-food-calcium-vitamin-d",
+      "destination": "/blog/osteopenia-food-calcium-vitamin-d",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-or-osteoporosis-difference",
+      "destination": "/blog/osteopenia-or-osteoporosis-difference",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteopenia-questions-to-ask-at-appointment",
+      "destination": "/blog/osteopenia-questions-to-ask-at-appointment",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteoporosis-after-broken-bone-fracture-liaison-service",
+      "destination": "/blog/osteoporosis-after-broken-bone-fracture-liaison-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-is-osteopenia",
+      "destination": "/blog/what-is-osteopenia",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

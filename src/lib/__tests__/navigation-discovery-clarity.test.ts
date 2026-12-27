@@ -14,7 +14,7 @@ describe('navigation discovery clarity', () => {
     // The badge image carries the visible name and motto; its alt text keeps
     // the link's accessible name matching the visible words (WCAG 2.5.3).
     const logo = read('src/components/SiteLogo.tsx');
-    expect(logo).toContain('alt="Living With Arthritis: Motion Is Lotion"');
+    expect(logo).toContain('alt={isHeader ? "Living With Arthritis — Homepage"');
   });
   it('keeps each footer column destination once without losing hub links', () => {
     const footer = read('src/components/Footer.tsx');

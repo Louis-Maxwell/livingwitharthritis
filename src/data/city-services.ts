@@ -3,7 +3,7 @@
 // Content is templated from ukCities.ts metadata to keep things
 // consistent, locally-flavoured, and easy to maintain.
 
-import { ukCities, type UKCity } from "./ukCities";
+import { ukCities, type UKCity } from "./ukCities.ts";
 
 export const services = [
   "physiotherapy",
@@ -97,7 +97,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
       `Ask your GP for a musculoskeletal (MSK) referral — in many parts of ${city.region} you can self-refer directly to physio without seeing a GP first.`,
       `Bring a list of your most painful movements and your goals (e.g. "I want to walk the dog without stopping") — physios plan around function, not just pain.`,
       `Stick with the home exercises between sessions — 80% of the benefit comes from what you do daily, not in the clinic.`,
-      `If Public Healthcare Services waits are long, a single private assessment (£50–£90) can give you a home programme to start straight away.`,
+      `If Public Healthcare Services waits are long, a private assessment can give you a home programme to start straight away, though prices vary by clinic and none are quoted here.`,
       `Check that any private physio is registered with the Health & Care Professions Council (HCPC) and a member of the Chartered Society of Physiotherapy (CSP).`,
     ],
     localStats: `Physiotherapy and exercise support for arthritis in ${city.name} can be arranged through your GP or a local musculoskeletal service; check which route covers your address.`,
@@ -164,7 +164,7 @@ function dietSupport(city: UKCity): CityServiceContent {
       {
         name: `${city.name} registered dietitians (private)`,
         type: "Self-pay 1:1 nutrition support",
-        description: `One-off assessments (£80–£140) and follow-up plans. Look for dietitians registered with the HCPC, not just "nutritionists".`,
+        description: `One-off assessments and follow-up plans, with prices set by each clinic. Look for dietitians registered with the HCPC, not just "nutritionists".`,
       },
       {
         name: `${city.name} community cooking groups`,
@@ -211,7 +211,7 @@ function waitingListHelp(city: UKCity): CityServiceContent {
       {
         name: `${city.name} private rheumatology (one-off consult)`,
         type: "Self-pay bridge appointment",
-        description: `A single private consultation (£200–£300) for a diagnosis, scan request, or medication plan — then continue care via Public Healthcare Services.`,
+        description: `A single private consultation for a diagnosis, scan request, or medication plan, with prices set by each clinic — then continue care via Public Healthcare Services.`,
       },
       {
         name: `${city.region} pain self-management programmes`,

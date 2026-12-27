@@ -7,3 +7,4 @@ export declare function mergeHeadLayers(
 ): Record<string, Record<string, unknown>>;
 export declare function headDataFor(route: string, override?: unknown): Record<string, unknown>;
 export declare const NOT_FOUND_HEAD: Record<string, unknown>;
+export declare function isNoindexRoute(route: string): boolean;

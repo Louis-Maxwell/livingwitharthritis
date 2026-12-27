@@ -6,7 +6,7 @@ export function cleanBrand(value) {
 }
 
 /** Search-result limits. Every <title> and meta description is held to these. */
-export const SEO_TITLE_MAX = 60;
+export const SEO_TITLE_MAX = 65;
 export const SEO_DESCRIPTION_MAX = 155;
 export const BRAND_SUFFIX = ' | Living With Arthritis';
 
@@ -78,7 +78,7 @@ export function shortenTitle(value, max = SEO_TITLE_MAX) {
 }
 
 /**
- * Final <title>: "Headline | Living With Arthritis" when it fits in 60
+ * Final <title>: "Headline | Living With Arthritis" when it fits in 65
  * characters, otherwise the headline alone (never a second or clipped brand),
  * shortened at a clause break if it is still too long.
  */

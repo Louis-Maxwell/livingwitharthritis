@@ -3,6 +3,17 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // Search Console CTR clean-up (26 Dec 2026): these GSC-indexed slugs 404
+  // with no redirect; send them to the live articles in one hop.
+  // Bare slugs are synced by scripts/seo-redirect-map.mjs into
+  // public/_redirects, vercel.json and the Cloudflare worker map.
+  // GSC 27 Dec 2026: /blog/methotrexate-rheumatoid-arthritis was never a
+  // published article (blueprint-planned slug only), so Google saw the
+  // noindex 404. Send it to the live methotrexate/DMARD guide in one hop.
+  "methotrexate-rheumatoid-arthritis": "dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
+  "mediterranean-diet-arthritis": "mediterranean-diet-for-arthritis-does-it-help-joint-pain",
+  "nsaid-safety-arthritis": "nsaids-and-arthritis-benefits-risks-and-safer-use",
+  "what-makes-arthritis-worse": "what-makes-arthritis-pain-worse",
   // Shopping-list intent lives on one URL. The shorter slug 301s there.
   "anti-inflammatory-shopping-list-uk": "anti-inflammatory-shopping-list-for-arthritis-uk",
   "nhs-arthritis-exercises": "arthritis-exercises-uk-clinical",

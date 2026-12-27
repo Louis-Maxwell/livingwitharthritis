@@ -10,7 +10,7 @@ const entries = HEAD_FILES.flatMap((name) => Object.entries(JSON.parse(readFileS
   .map(([route, data]) => ({ route, data })));
 
 describe("search title and description limits", () => {
-  it("fitSeoTitle keeps the brand only when it fits and never exceeds 60", () => {
+  it("fitSeoTitle keeps the brand only when it fits and never exceeds 65", () => {
     expect(fitSeoTitle("Knee Pain")).toBe("Knee Pain | Living With Arthritis");
     expect(fitSeoTitle("Tai Chi for Arthritis: Safe UK Beginner's Guide | Living With Arthritis")).toBe("Tai Chi for Arthritis: Safe UK Beginner's Guide");
     expect(fitSeoTitle("Living With Arthritis UK guide")).not.toMatch(/Living With Arthritis UK/);
@@ -32,7 +32,7 @@ describe("search title and description limits", () => {
 
   it("shortens at a clause break before falling back to an ellipsis", () => {
     expect(shortenTitle("Supporting a Partner With Arthritis: Practical and Emotional Strategies")).toBe("Supporting a Partner With Arthritis");
-    expect(shortenTitle("Cycling for Arthritis: Benefits, Tips and Getting Started Again (UK)")).toBe("Cycling for Arthritis: Benefits");
+    expect(shortenTitle("Cycling for Arthritis: Benefits, Tips and Getting Started Again (UK)")).toBe("Cycling for Arthritis: Benefits, Tips and Getting Started Again");
     expect(shortenTitle("Morning stiffness and frailty: a slower start that still starts in the morning")).toBe("Morning stiffness and frailty");
   });
 
@@ -102,4 +102,3 @@ describe("search title and description limits", () => {
     }
     expect(mid).toEqual([]);
   });
-

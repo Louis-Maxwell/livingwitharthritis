@@ -30,7 +30,9 @@ const cityPage = readFileSync(resolve("src/pages/CityArthritisPage.tsx"), "utf8"
 const schemaTs = readFileSync(resolve("src/lib/rootOrganizationSchema.ts"), "utf8");
 
 const BRAND_STRING = "Living With Arthritis (charity 1218461)";
-const HOME_TITLE = "Living With Arthritis: Pain Relief & Flare-Up Help";
+const HOME_TITLE = "Arthritis Advice, Exercises & Support | Living With Arthritis";
+const HOME_DESCRIPTION =
+  "Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.";
 const OFFICIAL_SAME_AS = [
   ...getSchemaOrgSameAs(),
   "https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0",
@@ -180,16 +182,23 @@ describe("public SEO / AEO identity", () => {
     );
   });
 
-  it("uses brand-first homepage titles and a crawlable brand string", () => {
+  it("leads homepage titles with practical help and keeps a crawlable brand string", () => {
+    expect(HOME_TITLE.length).toBeLessThanOrEqual(65);
+    expect(HOME_DESCRIPTION.length).toBeGreaterThanOrEqual(120);
+    expect(HOME_DESCRIPTION.length).toBeLessThanOrEqual(160);
+    expect(HOME_DESCRIPTION.endsWith("Registered charity 1218461.")).toBe(true);
     expect(indexHtml).toContain(`<title>${HOME_TITLE}</title>`);
     expect(indexHtml).toContain(`content="${HOME_TITLE}"`);
+    expect(indexHtml).toContain(`content="${HOME_DESCRIPTION}"`);
+    expect(indexHtml).not.toContain("Official website of Living With Arthritis");
     expect(homepage).toContain(`<title>${HOME_TITLE}</title>`);
     expect(homepage).toContain(HOME_TITLE);
+    expect(homepage).toContain(HOME_DESCRIPTION);
     expect(homepage).toMatch(/index,\s*follow/);
     expect(homepage).not.toMatch(/noindex/);
     expect(trustStrip).toMatch(/Living With Arthritis \(charity \{CHARITY\.number\}\)/);
     expect(indexHtml).toContain(BRAND_STRING);
-    expect(indexHtml).toMatch(/Arthritis support from a UK charity \(1218461\)/i);
+    expect(indexHtml).toMatch(/Registered Charity 1218461/i);
   });
 
   it("keeps About brand-first, indexable, and address-free", () => {
