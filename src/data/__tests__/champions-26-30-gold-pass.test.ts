@@ -24,7 +24,7 @@ describe("Champions 26–30 gold pass", () => {
       // Louis Maxwell confirmed clinical review on 12 December 2026.
       expect(source).toContain('lastReviewed="2026-12-12"');
       expect(source).toContain("Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483");
-      expect(copy.sourceNote).toContain("Clinically reviewed by Louis Maxwell");
+      expect(copy.sourceNote).toContain("Reviewed by Louis Maxwell");
       expect(source).toContain("guide.sources.map");
       expect(copy.sources.some((item: { url: string }) => item.url.includes("nice.org.uk/guidance/ng226"))).toBe(true);
       return;
