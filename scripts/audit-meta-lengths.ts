@@ -7,7 +7,7 @@
  *   - <title>literal</title>
  *   - <meta name="description" content="literal" />
  *
- * Reports any composed title > 60 chars or description outside 120–160.
+ * Reports any composed title > 65 chars or description outside 120–160.
  * Dynamic (`${…}`) values are skipped — those are covered by render-time
  * enforcement in src/lib/seoMeta.ts.
  *
@@ -17,7 +17,7 @@ import { readFileSync } from "node:fs";
 import { globSync } from "node:fs";
 
 const SITE_SUFFIX = " | Living With Arthritis";
-const MAX_TITLE = 60;
+const MAX_TITLE = 65;
 const MAX_DESC = 160;
 const MIN_DESC = 120;
 

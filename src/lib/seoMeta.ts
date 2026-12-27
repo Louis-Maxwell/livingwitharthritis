@@ -2,7 +2,7 @@
  * Meta title & description length enforcement.
  *
  * Rules:
- *  - Composed <title> (including any " | Site Name" suffix) ≤ 60 chars.
+ *  - Composed <title> (including any " | Site Name" suffix) ≤ 65 chars.
  *  - <meta name="description"> between 120–155 chars.
  *
  * Enforcement is applied at render time by SeoHead and by direct Helmet
@@ -27,7 +27,7 @@ export interface EnforceTitleOptions {
   route?: string;
 }
 
-/** Returns a title guaranteed to be ≤ 60 chars once the suffix is applied. */
+/** Returns a title guaranteed to be ≤ 65 chars once the suffix is applied. */
 export function enforceTitle(
   rawTitle: string,
   opts: EnforceTitleOptions = {},
