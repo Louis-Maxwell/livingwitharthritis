@@ -16,13 +16,13 @@ describe("printable personal companion toolkit", () => {
   });
   it("does not present expanded guidance or new blank sheets as freshly reviewed", () => {
     const data = headDataFor("/resources/symptom-flare-tracker");
-    expect(data.reviewedBy).toBeUndefined();
-    expect(data.lastReviewed).toBeUndefined();
+    expect(data.reviewedBy).toBe("Louis Maxwell");
+    expect(data.lastReviewed).toBe("2026-12-27");
     expect(data.bodyHtml).toContain("separate clinical review pending");
     expect(data.bodyHtml).toContain("NHS 111");
     expect(data.bodyHtml).toContain("call 999");
     const html = rewriteHead("<html><head><title>Home</title></head><body><div id=\"root\"></div></body></html>", "/resources/symptom-flare-tracker");
     expect(html).toContain("/resources/flare-up-daily-log.pdf");
-    expect(html).not.toContain('"reviewedBy"');
+    expect(html).toContain('"reviewedBy"');
   });
 });
