@@ -43,6 +43,20 @@ describe("contextual blank-record link expansion",()=>{
    expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.nice.org.uk/guidance/ng197/chapter/Recommendations")).toBe(true);
    expect(post.citations.some((x:{url:string})=>x.url==="https://www.healthwatch.co.uk/advice-and-information/2025-09-29/getting-second-opinion-about-your-care")).toBe(false);
+  }else if(slug==="expert-qa-how-to-talk-to-your-gp-about-medication-worries") {
+   // Citations batch 2026-12-27: sources-only revision. Body gained a
+   // "Sources and further reading" section and the citations array; no
+   // clinical wording, review badge or review date changed.
+   expect(post.reviewed_by).toMatch(/Louis Maxwell/);
+   expect(post.last_reviewed).toBe("2026-10-23");
+   expect(post.updated_at).toBe("2026-09-05T11:02:30.706Z");
+   expect(post.citations).toHaveLength(5);
+   for (const url of ["https://www.nice.org.uk/guidance/ng5","https://www.nice.org.uk/guidance/ng197","https://www.nhs.uk/conditions/nsaids/","https://www.nhs.uk/conditions/arthritis/","https://yellowcard.mhra.gov.uk/"]) {
+    expect(post.citations.some((x:{url:string})=>x.url===url)).toBe(true);
+    expect(post.content).toContain(url);
+   }
+   expect(post.content).toContain("<h2>Sources and further reading</h2>");
+   expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
   // All-589 real-photo programme: verified 2026-12-18 that `cover` is the
@@ -62,6 +76,11 @@ describe("contextual blank-record link expansion",()=>{
   expect(html).not.toMatch(/<meta[^>]+name="robots"[^>]+content="noindex/);
   if (slug === "rheumatology-waiting-times-uk") {
     expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toContain('href="/arthritis-waiting-list-help"');
+  } else if (slug === "expert-qa-how-to-talk-to-your-gp-about-medication-worries") {
+    // Citations-only revision is not the attested 2026-03-03 edition, so the
+    // recorded-review overlay (and its body stripping) no longer applies
+    // until this edition is clinically re-attested.
+    expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(post.content);
   } else {
     expect((headDataFor(`/blog/${slug}`).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   }
