@@ -230,7 +230,7 @@ import { STANDALONE_ANSWER_CAPSULES } from "../src/data/standaloneAnswerCapsules
 const STANDALONE_ANSWER_LAYER = Object.fromEntries(Object.entries(STANDALONE_ANSWER_CAPSULES).map(([route, answer]) => [route, { answer }]));
 import { LIBRARY_ANSWER_CAPSULES } from "../src/data/libraryAnswerCapsules.ts";
 const LIBRARY_ANSWER_LAYER = Object.fromEntries(Object.entries(LIBRARY_ANSWER_CAPSULES).map(([slug, answer]) => [`/library/${slug}`, { answer }]));
-import { conditionSubpages, isRetiredConditionSubpage } from "../src/data/conditionSubpages.ts";
+import { conditionSubpages, isRetiredConditionSubpage, subpageLabel, liveSubpageSlugsFor } from "../src/data/conditionSubpages.ts";
 const CONDITION_ANSWER_LAYER = Object.fromEntries(Object.entries(conditionSubpages).flatMap(([condition, sections]) => Object.entries(sections).filter(([section]) => !isRetiredConditionSubpage(condition, section)).map(([section, data]) => [`/conditions/${condition}/${section}`, { answer: data.intro }])));
 import { ROUTE_TITLE_OVERRIDES } from "../src/data/routeTitleOverrides.ts";
 const EDITORIAL_TITLE_LAYER = Object.fromEntries(Object.entries(ROUTE_TITLE_OVERRIDES).map(([route, title]) => [route, { title }]));
@@ -784,12 +784,48 @@ function withFamilyStaticBody(route, data) {
     ...(relatedLinks.length ? { relatedLinks } : {}),
   };
 }
+
+/**
+ * Condition sub-pages (/conditions/:condition/:section) shipped their answer
+ * capsule but no crawlable links to their siblings or the parent guide, so a
+ * JS-off crawl saw a dead end: lupus/exercises served 30 KB with zero
+ * /conditions/lupus links while gout and knee served twelve. Add the same
+ * "More on <condition>" links the React page renders.
+ */
+const CONDITION_SUBPAGE_RE = /^\/conditions\/([a-z0-9-]+)\/(symptoms|treatment|exercises|diet)$/;
+
+function conditionLabelFromSlug(slug) {
+  const words = slug.split("-");
+  const label = words.join(" ");
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+
+function withConditionSubpageLinks(route, data) {
+  if (!data || data.noindex) return data;
+  const match = CONDITION_SUBPAGE_RE.exec(route);
+  if (!match) return data;
+  const [, condition, section] = match;
+  if (isRetiredConditionSubpage(condition, section)) return data;
+  const label = conditionLabelFromSlug(condition);
+  const siblings = liveSubpageSlugsFor(condition)
+    .filter((slug) => slug !== section)
+    .map((slug) => ({
+      path: `/conditions/${condition}/${slug}`,
+      title: `${label} ${subpageLabel[slug].toLowerCase()}`,
+    }));
+  const parent = { path: `/conditions/${condition}`, title: `Full ${label} guide` };
+  const relatedLinks = [...new Map(
+    [...(data.relatedLinks || []), ...siblings, parent].map((link) => [link.path, link]),
+  ).values()];
+  return { ...data, relatedLinks };
+}
+
 function headDataFor(route, override) {
   const data = headDataForRaw(route, override);
   const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
     ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
     : data;
-  return withRouteOgImage(route, withFamilyStaticBody(route, withFaqs));
+  return withRouteOgImage(route, withConditionSubpageLinks(route, withFamilyStaticBody(route, withFaqs)));
 }
 // Key pages that were under-linked in raw HTML at the 20 Dec 2026 full
 // site scan (flare-plan-builder 8 inbound, uk-arthritis guide 13,
