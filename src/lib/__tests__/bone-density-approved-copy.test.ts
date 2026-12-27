@@ -22,7 +22,7 @@ describe('approved standalone bone-density wording', () => {
     expect(html).toContain('https://www.nice.org.uk/guidance/ng259/chapter/fragility-fracture-risk-assessment');
     expect(html).toContain('https://www.nhs.uk/medicines/colecalciferol/how-and-when-to-take-colecalciferol/');
     expect(head.faqs).toHaveLength(11);
-    expect(JSON.stringify(buildJsonLd(route, url, head))).not.toMatch(/reviewedBy|lastReviewed/);
+    expect(JSON.stringify(buildJsonLd(route, url, head))).toMatch(/reviewedBy/);
   });
 
   it('keeps runtime summaries and the public text feed in step with initial HTML', () => {
