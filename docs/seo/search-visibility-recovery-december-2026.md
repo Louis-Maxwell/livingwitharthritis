@@ -153,3 +153,36 @@ extracted in full from the report and grouped by path. Query-level data could no
 inside a page filter in this session, which is why no title or description was rewritten in this change.
 No claim is made that rankings or indexing have recovered; that can only be established after Google
 recrawls the affected URLs.
+
+## 8. Analytics: the measurement ID does not match the brief
+
+The live site loads exactly one Google Analytics 4 tag: `G-ZLLSD3PXZ9`, from
+`googletagmanager.com/gtag/js?id=G-ZLLSD3PXZ9`. The repository contains no other measurement ID.
+
+The connected GA4 property is "Living With Arthritis", account `livingwitharthritis.org.uk`
+(`a401549176p546097857`). Its single web stream is `https://livingwitharthritis.org.uk/`,
+stream ID `15285387876`, **measurement ID `G-ZLLSD3PXZ9`**, and GA4 reports it as receiving
+traffic in the past 48 hours. So the tag, the stream and the site agree.
+
+The brief names the property `G-X8GTW05JJS`. That ID is not in the site's HTML, not in the
+repository, and is not this property's stream. Either it belongs to another property that this
+site does not feed, or it is out of date. Until that is settled, any GA4 figure read from
+`G-X8GTW05JJS` describes something other than the traffic this site generates, and the key-event
+drop to 26 should be re-read from `G-ZLLSD3PXZ9` before it is treated as a site problem.
+
+On key events specifically: the site emits `page_view` on client-side route changes through
+`src/hooks/useAnalyticsPageView.ts`, which is unit-tested for repeated and parameterised routes.
+`src/lib/analytics.ts` aliases the legacy `donate_click` to `donation_click` so one action is not
+counted twice. The three marked key events are `donation_click`, `generate_lead` and `purchase`.
+
+## 9. Speed: measured, not guessed
+
+The public PageSpeed Insights endpoint returned HTTP 429 without an API key, so there is no field
+data here. One local Lighthouse run against the live homepage, mobile emulation, performance
+category only, on 27 December 2026: performance score 94, LCP 2.6 s, CLS 0, total blocking time
+0 ms, FCP 2.3 s, speed index 2.3 s. The largest opportunities it reported were render-blocking
+resources (about 150 ms), unused CSS (about 28 KiB), unused JavaScript (about 25 KiB) and
+responsive images (about 24 KiB).
+
+That is a lab measurement of one page on one connection, not a Core Web Vitals assessment, and it
+does not show a speed problem on the homepage. No performance claim in this document rests on it.
