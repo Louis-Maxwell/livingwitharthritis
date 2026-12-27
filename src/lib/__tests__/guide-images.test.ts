@@ -66,7 +66,12 @@ describe("guide images", () => {
       "/openverse/w800/fruit.webp 800w, /openverse/fruit.webp 1280w",
     );
     expect(openverseSrcSet("/openverse/fruit.webp", false)).toBeUndefined();
-    expect(out).toContain('alt=""');
+    // No alt in source: derive a label from the filename instead of alt=""
+    // (Bing counts empty alt as missing alt).
+    expect(out).toContain('alt="Living With Arthritis guide illustration"');
+    expect(withImageDefaults('<img src="/openverse/gentle-hand-exercises.webp">')).toContain(
+      'alt="Gentle hand exercises"',
+    );
     expect(out).toContain('width="1200"');
     expect(withImageDefaults('<img src="/a.webp" alt="A" loading="eager" width="10" height="5" />')).toBe(
       '<img src="/a.webp" alt="A" loading="eager" width="10" height="5" decoding="async" />',

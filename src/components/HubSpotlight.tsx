@@ -34,7 +34,7 @@ const HubSpotlight = () => {
                   className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-5 text-card-foreground shadow-sm transition-shadow hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-6"
                 >
                   {link.image ? (
-                    <img src={link.image} alt="" width={1200} height={675} loading="lazy" decoding="async" fetchPriority="low" className="mb-5 aspect-video w-full rounded-xl object-cover" />
+                    <img src={link.image} alt={link.title} width={1200} height={675} loading="lazy" decoding="async" fetchPriority="low" className="mb-5 aspect-video w-full rounded-xl object-cover" />
                   ) : (
                   <div aria-hidden="true" className="relative mb-5 flex h-24 items-center overflow-hidden rounded-xl bg-primary/5 px-5 dark:bg-primary/10">
                     <span className="absolute -right-3 -top-8 h-36 w-36 rounded-full border border-primary/10" />
