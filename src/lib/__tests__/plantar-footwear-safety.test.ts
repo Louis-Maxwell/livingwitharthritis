@@ -25,6 +25,9 @@ describe('approved NHS plantar footwear rewrite',()=>{
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head><title>Home</title></head><body><div id="root"></div></body></html>','/blog/'+post.slug);
   expect(html).toContain('When to seek help');
-  expect(html).toContain('"reviewedBy"');
+  // Batch 2 changes this body, which supersedes the recorded clinical edition, so the
+  // JSON-LD reviewer is legitimately dropped; the visible disclosure must still render.
+  expect(html).not.toContain('"reviewedBy"');
+  expect(html).toMatch(/clinical review/i);
  });
 });
