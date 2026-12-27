@@ -2120,3 +2120,7 @@
 /mediterranean-diet-arthritis /blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain 301
 /nsaid-safety-arthritis /blog/nsaids-and-arthritis-benefits-risks-and-safer-use 301
 /what-makes-arthritis-worse /blog/what-makes-arthritis-pain-worse 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/methotrexate-rheumatoid-arthritis /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis 301
+/methotrexate-rheumatoid-arthritis /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis 301
