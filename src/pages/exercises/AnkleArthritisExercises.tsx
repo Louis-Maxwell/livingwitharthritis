@@ -147,7 +147,7 @@ export default function AnkleArthritisExercises() {
           <p className="text-xs text-muted-foreground bg-muted/40 rounded-xl p-4 mb-12">
             <strong>Medical disclaimer:</strong> Educational information for
             people in the UK, not a diagnosis or personal treatment plan.
-            Clinically reviewed by Louis Maxwell (HCPC PH128483). Sources: NICE NG226 and NG100, NHS foot
+            Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Sources: NICE NG226 and NG100, NHS foot
             pain and osteoarthritis guidance, Arthritis UK exercise information.
           </p>
 
