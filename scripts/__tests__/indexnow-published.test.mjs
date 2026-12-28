@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { buildRevision, publicationMarker } from '../publication-marker.mjs';
-import { changedPaths, changedSitemapPaths, pageIsPublished, verifyPublication } from '../indexnow-published.mjs';
+import { changedPaths, changedSitemapPaths, pageIsPublished, skipIndexNowRequested, verifyPublication } from '../indexnow-published.mjs';
 import { ORIGIN } from '../indexnow-ping.mjs';
 
 const revision = 'a'.repeat(40);
@@ -77,5 +77,11 @@ describe('production-gated IndexNow', () => {
     request.mockClear();
     expect(await verifyPublication(revision, [url + '-missing'], request)).toBe(false);
     expect(request).toHaveBeenCalledTimes(2);
+  });
+  it('honours an explicit [skip-indexnow] marker in the commit message only', () => {
+    expect(skipIndexNowRequested('Merge pull request #1\n\nSearch bar [skip-indexnow]')).toBe(true);
+    expect(skipIndexNowRequested('Merge pull request #1\n\nSearch bar')).toBe(false);
+    expect(skipIndexNowRequested('')).toBe(false);
+    expect(skipIndexNowRequested(undefined)).toBe(false);
   });
 });

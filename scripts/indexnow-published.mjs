@@ -82,6 +82,11 @@ export function pageIsPublished(html, url, revision) {
   return href === url && !blocked && revisions.length > 0 && revisions.every(value => value === revision);
 }
 
+/** Explicit opt-out: a commit message carrying [skip-indexnow] still verifies publication but never submits. */
+export function skipIndexNowRequested(message) {
+  return /\[skip-indexnow\]/i.test(message || '');
+}
+
 export async function verifyPublication(revision, urls, request = fetch) {
   if (!/^[a-f0-9]{40}$/.test(revision)) throw new Error('Expected revision must be a full Git SHA');
   const marker = await request(`${ORIGIN}/?revision=${revision}`, { redirect: 'error', cache: 'no-store', signal: AbortSignal.timeout(15000) });
@@ -111,6 +116,7 @@ async function main() {
   if (paths.length > 50) throw new Error('More than 50 changed URLs: review the batch before submitting (IndexNow batch cap)');
   const urls = paths.map(path => ORIGIN + path);
   if (process.env.INDEXNOW !== '1') return summary(`## IndexNow dry run: ${urls.length} changed URLs. No submission.\n${urls.join('\n')}`);
+  const skip = skipIndexNowRequested(git('log', '-1', '--format=%B', revision));
   const maxWait = Number(process.env.PUBLICATION_WAIT_SECONDS || 1200);
   if (!Number.isFinite(maxWait) || maxWait < 0 || maxWait > 1200) throw new Error('Publication wait must be 0 to 1200 seconds');
   const deadline = Date.now() + maxWait * 1000;
@@ -119,6 +125,9 @@ async function main() {
     try {
       published = await verifyPublication(revision, urls);
     } catch (error) { console.log(`[publication check] ${error.message}`); }
+    if (published && skip) {
+      return summary(`## IndexNow SKIPPED by [skip-indexnow] marker: publication of ${revision} verified, ${urls.length} candidate URL(s) NOT submitted.\n${urls.join('\n')}`);
+    }
     if (published) {
       // Submit only once. An uncertain network response must not cause automatic retries.
       const statuses = await submitUrls(urls);
@@ -127,6 +136,6 @@ async function main() {
     if (Date.now() >= deadline) break;
     await new Promise(done => setTimeout(done, Math.min(60000, deadline - Date.now())));
   } while (Date.now() <= deadline);
-  summary(`## IndexNow NOT SENT: production publication of ${revision} was not verified within the bounded wait.\nRe-run Publish readiness after publication. No unpublished URLs were announced.`);
+  summary(`## IndexNow NOT SENT${skip ? ' (skip marker set)' : ''}: production publication of ${revision} was not verified within the bounded wait.\nRe-run Publish readiness after publication. No unpublished URLs were announced.`);
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) main().catch(error => { console.error(error.message); process.exitCode = 1; });
