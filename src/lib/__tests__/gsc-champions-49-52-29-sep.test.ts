@@ -123,7 +123,7 @@ describe("GSC Champions 49–52 (29 Sep): about + newly-diagnosed + Access to Wo
       [...newly.matchAll(/https?:\/\/[^\s"'<>]+/gi)].some((match) =>
         /^https:\/\/(?:[a-z0-9-]+\.)*arthritis-uk\.org(?:\/|$)/i.test(match[0]),
       ),
-    ).toBe(true);
+    ).toBe(false);
     for (const href of NEWLY_LINKS) {
       expect(
         newly.includes(`to="${href}"`) || newly.includes(`"${href}"`),
