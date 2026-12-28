@@ -27,7 +27,15 @@ const ai = read("public/ai.txt");
 const wellKnownAi = read("public/.well-known/ai.txt");
 const answerEngineText = read("public/answer-engine.json");
 
-const canonicalSitemaps = [SITE_ORIGIN + "/sitemap-index.xml"];
+// Advertise every canonical sitemap in robots.txt (2026-12-28): the index
+// plus its children, so crawlers that do not follow the index still find
+// the article and image sitemaps directly. No extras, no duplicates.
+const canonicalSitemaps = [
+  SITE_ORIGIN + "/sitemap-index.xml",
+  SITE_ORIGIN + "/sitemap.xml",
+  SITE_ORIGIN + "/sitemap-articles.xml",
+  SITE_ORIGIN + "/sitemap-images.xml",
+];
 const advertisedSitemaps = [...robots.matchAll(/^Sitemap:\s*(\S+)\s*$/gim)].map(
   (match) => match[1],
 );
@@ -36,8 +44,13 @@ for (const expected of canonicalSitemaps) {
     failures.push("robots.txt must advertise canonical sitemap: " + expected);
   }
 }
-if (advertisedSitemaps.length !== 1) {
-  failures.push("robots.txt must advertise only sitemap-index.xml");
+if (
+  advertisedSitemaps.length !== canonicalSitemaps.length ||
+  new Set(advertisedSitemaps).size !== advertisedSitemaps.length
+) {
+  failures.push(
+    "robots.txt must advertise exactly the four canonical sitemaps (index, sitemap.xml, articles, images)",
+  );
 }
 
 const extractLocs = (xml, label) => {
