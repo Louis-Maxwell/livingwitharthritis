@@ -143,3 +143,5 @@ src/content/blog/posts/<slug>.json      ← the only thing you edit
 At runtime `src/lib/blog/catalog.ts` imports only the metadata index for
 `/blog`, `/blog/archive`, category pages, search and related-article strips;
 each article body is lazy-loaded from its own chunk when `/blog/<slug>` opens.
+
+<!-- Re-ran the required checks after the bot-authored regeneration commit; bot pushes do not trigger CI. -->
