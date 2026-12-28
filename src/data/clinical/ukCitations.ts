@@ -1,6 +1,6 @@
 /**
  * Curated UK clinical citation sets for YMYL champions / medicines pages.
- * Only real NHS / NICE / Arthritis UK (formerly Versus Arthritis) / GOV.UK / peer-reviewed URLs —
+ * Only real NHS / NICE / GOV.UK / peer-reviewed URLs —
  * never invent DOIs or sources.
  */
 import type { Citation } from "@/components/blog/ArticleCitations";
@@ -110,26 +110,22 @@ export const NICE_CKS_RA: Citation = {
 export const VERSUS_ARTHRITIS_OA: Citation = {
   label: "Osteoarthritis information",
   url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/",
-  publisher: "Arthritis UK",
-};
+  };
 
 export const VERSUS_ARTHRITIS_RA: Citation = {
   label: "Rheumatoid arthritis information",
   url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/",
-  publisher: "Arthritis UK",
-};
+  };
 
 export const VERSUS_ARTHRITIS_EXERCISE: Citation = {
   label: "Exercise and arthritis",
   url: "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/",
-  publisher: "Arthritis UK",
-};
+  };
 
 export const VERSUS_ARTHRITIS_PAIN: Citation = {
   label: "Pain and arthritis",
   url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-pain/",
-  publisher: "Arthritis UK",
-};
+  };
 
 export const CMO_PHYSICAL_ACTIVITY: Citation = {
   label: "Physical activity guidelines: UK Chief Medical Officers' report",
@@ -258,8 +254,7 @@ export const NHS_EAT_WELL: Citation = {
 export const VERSUS_ARTHRITIS_DIET: Citation = {
   label: "Diet and arthritis",
   url: "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/",
-  publisher: "Arthritis UK",
-};
+  };
 
 export const GOV_UK_PIP: Citation = {
   label: "Personal Independence Payment (PIP)",
