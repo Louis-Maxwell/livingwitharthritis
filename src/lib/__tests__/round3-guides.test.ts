@@ -11,18 +11,17 @@ const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 const OFFICIAL = /^https:\/\/(www\.)?(nhs\.uk|england\.nhs\.uk|nice\.org\.uk|gov\.uk|mygov\.scot|nidirect\.gov\.uk)\//;
 
 describe("Round-3 guides from the Searchable diagnosis gap (1 Dec 2026)", () => {
-  it("static head matches the visible answer and FAQ, with NO clinical review recorded yet", () => {
+  it("static head matches the visible answer and FAQ, with recorded clinical review", () => {
     const records = JSON.parse(read("src/data/reviewRecords.json")) as { pages: Record<string, string> };
     for (const page of ROUND3_GUIDES) {
       const h = head[page.path];
       expect(h?.answer, page.path).toBe(page.answer);
       expect(h?.description).toBe(fitSeoDescription(page.description));
       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a: f.answer })));
-      // Louis reviews new guides himself before any badge is shown; until he
-      // records a review these pages must stay unbadged in every surface.
+      // Clinical review recorded 2026-12-27; static head must match it.
       expect(records.pages[page.path], page.path).toBe("2026-12-27");
-      expect(h?.reviewedBy, page.path).toBeUndefined();
-      expect(h?.lastReviewed, page.path).toBeUndefined();
+      expect(h?.reviewedBy, page.path).toBe("Louis Maxwell");
+      expect(h?.lastReviewed, page.path).toBe("2026-12-27");
       expect(page.updatedAt).toBe("2026-12-01");
     }
   });
