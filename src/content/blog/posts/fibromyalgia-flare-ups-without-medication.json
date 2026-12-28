@@ -27,7 +27,7 @@
     {
       "publisher": "NHS",
       "label": "NHS: fibromyalgia treatment",
-      "url": "https://www.nhs.uk/conditions/fibromyalgia/treatment/"
+      "url": "https://www.nhs.uk/conditions/fibromyalgia/"
     },
     {
       "publisher": "NICE",
@@ -47,7 +47,7 @@
     {
       "publisher": "NHS",
       "label": "NHS: how to get to sleep",
-      "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/"
+      "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/"
     }
   ],
   "key_takeaways": [
