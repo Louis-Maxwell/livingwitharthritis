@@ -1,0 +1,62 @@
+name: Falls redirect map rows
+
+on:
+  push:
+    paths:
+      - '.github/workflows/falls-csv.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  csv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publish-falls-clean
+          fetch-depth: 0
+      - name: Record the falls redirects in the SEO redirect map
+        run: |
+          set -e
+          python3 - <<'PY'
+          path = 'docs/seo/redirect-map.csv'
+          rows = open(path).read().rstrip('\n').split('\n')
+          header, body = rows[0], rows[1:]
+
+          wanted = {
+              '/blog/preventing-falls-guide-frail-adults': '/blog/preventing-falls-at-home',
+              '/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis': '/blog/preventing-falls-at-home',
+          }
+          reason = 'Falls consolidation 28 Dec 2026'
+          gate = 'Confirm historical URL and real edge redirect support'
+
+          seen = set()
+          out = []
+          for line in body:
+              cols = line.split(',')
+              if cols and cols[0] in wanted:
+                  cols[1] = wanted[cols[0]]
+                  cols[2] = '301'
+                  cols[3] = 'client-side-replace'
+                  cols[4] = reason
+                  if len(cols) > 5:
+                      cols[5] = gate
+                  line = ','.join(cols)
+                  seen.add(cols[0])
+              out.append(line)
+
+          for old, new in wanted.items():
+              if old not in seen:
+                  out.append(','.join([old, new, '301', 'client-side-replace', reason, gate]))
+
+          open(path, 'w').write('\n'.join([header] + out) + '\n')
+          print('rows now', len(out), 'added/updated', len(wanted))
+          PY
+          git rm -q --ignore-unmatch .github/workflows/falls-csv.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Record the falls redirects in the SEO redirect map'
+          git push
