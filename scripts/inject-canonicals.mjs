@@ -53,6 +53,8 @@ import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
 import { PET_ARTICLES } from "../src/data/pets-arthritis.generated.ts";
+import { getComparisonArticle } from "../src/data/comparison-content.ts";
+import { OARA_COMPARISON_ROUTE, OARA_COMPARISON_SOURCES } from "../src/data/oaraComparisonSources.ts";
 import { familyStaticContent } from "../src/data/familyStaticBodies.ts";
 const PET_ARTICLE_TITLES = new Map(PET_ARTICLES.map(({ slug, title }) => [`/pets/${slug}`, title]));
 const PRIORITY_PAGE_FAQS = JSON.parse(readFileSync(resolve("src/data/priorityPageFaqs.json"), "utf8"));
@@ -821,7 +823,20 @@ function withConditionSubpageLinks(route, data) {
 }
 
 function headDataFor(route, override) {
-  const data = headDataForRaw(route, override);
+  let data = headDataForRaw(route, override);
+  if (route === OARA_COMPARISON_ROUTE && data && !data.noindex) {
+    // The captured comparison contains the shared review/update labels and two
+    // identical openings. Keep the first introduction and remove the repeat.
+    const { updatedAt: _unverifiedUpdate, ...article } = data;
+    const opening = `<p>${escText(getComparisonArticle(route).intro)}</p>`;
+    let bodyHtml = String(data.bodyHtml || "")
+      .replace("<p>Last reviewed 11 July 2026</p>", "")
+      .replace(/(<\/p>) Updated 11 July 2026 (?=<h2>Frequently asked questions<\/h2>)/, "$1 ");
+    const first = bodyHtml.indexOf(opening);
+    const second = first < 0 ? -1 : bodyHtml.indexOf(opening, first + opening.length);
+    if (second >= 0) bodyHtml = bodyHtml.slice(0, second) + bodyHtml.slice(second + opening.length);
+    data = { ...article, bodyHtml, sources: OARA_COMPARISON_SOURCES, sourcesHeading: "Sources and guidance" };
+  }
   const withFaqs = route === "/conditions/osteoarthritis" && data && !data.faqs?.length
     ? { ...data, faqs: OSTEOARTHRITIS_FAQS }
     : data;
