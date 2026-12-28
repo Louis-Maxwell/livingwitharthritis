@@ -2933,7 +2933,7 @@ URL: https://livingwitharthritis.org.uk/blog/anxiety-arthritis-uk-guide
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Managing Anxiety When You Have Arthritis: A UK Guide
 A: Anxiety often travels with chronic pain. Here's how UK patients can use CBT, breathwork and…
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -2987,7 +2987,7 @@ URL: https://livingwitharthritis.org.uk/blog/apprenticeships-and-arthritis-a-rea
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Apprenticeships and Arthritis: A Realistic Look
 A: Apprenticeships with arthritis are achievable, often requiring a combined approach of medical treatment and practical workplace strategies. Open communication between you, your employer, and healthcare providers is vital. Workplace adjustments like ergonomic equipment, flexible working, and regular breaks can significantly improve job retention. Regular medical reviews and self-management strategies are important to your success.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -3023,7 +3023,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-and-alcohol-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis and Alcohol – What You Need to Know
 A: The NHS advises adults not to drink more than 14 units a week, spread over 3 or more days. Do not drink alcohol while taking methotrexate, as this can increase the risk of liver damage. Drinking a lot of alcohol with NSAIDs may irritate your stomach. For gout, NHS advice includes alcohol-free days and the 14-unit limit.
 > [!NOTE]
@@ -3141,7 +3141,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-and-pets-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis and Pet Ownership – UK Guide
 A: Pet ownership can benefit people with arthritis by providing motivation to move, reducing loneliness, distracting from pain, and encouraging routine. Challenges like dog walking, feeding, and grooming can be managed by using adapted equipment, choosing appropriate pets, and utilising services like dog walkers or professional groomers. Organisations such as Cinnamon Trust offer support.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -3155,7 +3155,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-and-pregnancy-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis and Pregnancy in the UK
 A: Managing arthritis during pregnancy requires careful planning with your rheumatologist. Some medications like methotrexate must be stopped months before conception, while others like hydroxychloroquine are considered safe. Folic acid (400 micrograms daily) should be started at least three months prior. Regular monitoring throughout pregnancy and planning for potential postpartum flares are crucial for a healthy outcome.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -3185,7 +3185,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-and-travel-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Travelling with Arthritis – UK & Abroad Guide
 A: Before you travel, take out travel insurance and declare medical conditions as the policy requires. Carry medicines in original packaging and check GOV.UK rules on taking medicine in or out of the UK. NHS pages cover healthcare abroad. Plan rest, keep medicines in your hand luggage when flying, and ask your clinician if unsure.
 > [!NOTE]
@@ -3502,7 +3502,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-friendly-recipes-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Anti-Inflammatory Recipes: Easy UK Meals for Joint Health
 A: Recipes following a Mediterranean-style or Eatwell pattern — vegetables, pulses, oily fish, wholegrains and olive oil — can support a balanced diet if you have arthritis. NICE says there is no strong evidence that dietary changes benefit rheumatoid arthritis. Use recipes as a way to eat well, not as a treatment that replaces prescribed medicines.
 > [!NOTE]
@@ -3727,7 +3727,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-pain-management
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis Pain Management — A Kind, Practical Guide
 A: Arthritis pain is influenced by physical factors, muscle tension, nervous system sensitisation, emotions, and sleep. Effective management takes a whole-person approach: exercise, sensible medication use, heat and cold therapy, and mindfulness. Prioritising sleep, setting realistic daily goals, and having a plan for flare-ups reduces pain and improves well-being. If pain affects your mood, speak to your GP.
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
@@ -3811,7 +3811,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-physiotherapy-nhs-waiting
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Get Arthritis Physiotherapy on the NHS Waiting List
 A: Many NHS areas offer direct physiotherapy self-referral for arthritis — no GP needed. Search "physiotherapy self-referral" plus your area on NHS.uk. Waiting times are typically 4-16 weeks for routine cases.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -3883,7 +3883,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-support-groups-glasgow
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis Support Groups Near Me Glasgow
 A: Arthritis support groups Glasgow: ask GP for NHS GGC community link worker referral, or contact Glasgow Disability Alliance (gdalliance.org.uk) for broader disability support services.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -3913,7 +3913,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-support-groups-scotland
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis Support Groups Near Me Scotland
 A: Arthritis support groups in Scotland: ask your GP about NHS community link workers, or contact NRAS Scotland (0800 298 7650). Most groups are free and no referral is needed.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -3927,7 +3927,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-support-groups-wales
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis Support Groups Near Me Wales
 A: Arthritis support groups Wales: ask GP for NHS community connector referral. Welsh-language support signposted by NHS 111 Wales (call 111). NRAS Wales: 0800 298 7650.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -4042,7 +4042,7 @@ URL: https://livingwitharthritis.org.uk/blog/back-arthritis-exercises-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Exercises for Back Arthritis: A Complete UK Physiotherapy Guide
 A: Exercise is a core treatment for back arthritis, offering significant pain reduction comparable to medication. Recommended exercises include deep-core strengthening (pelvic tilts, bird-dog, glute bridges), spinal mobility (cat-cow, knee-to-chest), and low-impact aerobic activities like walking, cycling, or swimming. These help nourish discs, strengthen stabilising muscles, and improve posture without accelerating spinal degeneration.
 Reference: NICE NG59: Low back pain and sciatica in over 16s: assessment and management — https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
@@ -4114,7 +4114,7 @@ URL: https://livingwitharthritis.org.uk/blog/bedtime-routine-arthritis-relief
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: A Bedtime Routine Designed for Arthritis Sufferers
 A: A 45-minute wind-down protocol combining heat, gentle stretching and sleep hygiene that improves morning…
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -4224,7 +4224,7 @@ URL: https://livingwitharthritis.org.uk/blog/best-diet-for-joint-pain-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Diet for Joint Pain in the UK
 A: The Mediterranean diet is recommended for joint pain, focusing on anti-inflammatory foods. These include oily fish, extra virgin olive oil, colourful vegetables, berries, nuts, seeds, whole grains, and spices like turmeric. Foods to limit or avoid are processed meats, refined sugars, excessive alcohol, trans fats, and refined carbohydrates. Consistency is key, as improvements typically occur over several months.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -4563,7 +4563,7 @@ URL: https://livingwitharthritis.org.uk/blog/biologics-for-ra-a-realistic-year-o
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Biologics for RA: A Realistic Year-One Roadmap
 A: When taking biologics for rheumatoid arthritis, avoid stopping medication without discussing it with your rheumatology team, as well as missing scheduled blood tests which are crucial for monitoring. Do not ignore injection site reactions and report all symptoms to your care team, even if they seem unrelated. Also, pace yourself with activity to prevent flare-ups, even when feeling well.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -4609,7 +4609,7 @@ URL: https://livingwitharthritis.org.uk/blog/blue-badge-arthritis-scotland
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Get a Blue Badge for Arthritis in Scotland
 A: In Scotland, apply for a Blue Badge through GOV.UK or your council. Automatic qualification can include ADP or PIP with 8 or more moving-around points, 12 journey points, or higher-rate DLA mobility. You can still apply if you cannot walk or find walking very difficult. Badges usually last 3 years and can be used elsewhere in the UK.
 > [!NOTE]
@@ -4680,7 +4680,7 @@ URL: https://livingwitharthritis.org.uk/blog/building-strength-resilience-exerci
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Building Strength and Resilience: Exercise for Frailty Prevention
 A: Regular physical activity helps prevent and reverse frailty by maintaining muscle, improving balance, and supporting bone density. An effective programme combines strength, balance, flexibility, and aerobic exercises. Start slowly and build gradually — a physiotherapist can guide you. Consistency matters; small improvements make a difference. Consult a doctor before starting if you have medical conditions.
 Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
@@ -4825,7 +4825,7 @@ URL: https://livingwitharthritis.org.uk/blog/caregiver-burnout-in-arthritis-fami
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Caregiver Burnout in Arthritis Families: Spot It Early
 A: Caregiver burnout in families supporting those with arthritis is marked by resentment, exhaustion, and isolation. Large-scale reviews show caregivers typically face higher psychological distress, mainly due to managing daily tasks and the emotional toll of a loved one's pain. Early signs of stress, neglecting your own health, or trying to manage everything alone are common mistakes that exacerbate burnout.
 Reference: NICE NG150: Supporting adult carers — https://www.nice.org.uk/guidance/ng150
@@ -4951,7 +4951,7 @@ URL: https://livingwitharthritis.org.uk/blog/cbt-chronic-pain-arthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain
 A: CBT changes the brain's response to pain signals. Evidence from NICE and the Royal College of Physicians…
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -5051,7 +5051,7 @@ URL: https://livingwitharthritis.org.uk/blog/circadian-rhythm-arthritis-inflamma
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Your Circadian Rhythm and Arthritis Inflammation
 A: Some people with inflammatory arthritis notice worse stiffness after rest or overnight. NHS pages describe rheumatoid arthritis stiffness after inactivity, and give advice on sleep and tiredness. Official UK guidance does not say that changing meal or light timing will reduce flares. Protect your sleep, and ask a clinician if morning symptoms or sleep problems are hard to manage.
 > [!NOTE]
@@ -5074,7 +5074,7 @@ URL: https://livingwitharthritis.org.uk/blog/clinical-trials-for-arthritis-how-t
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Clinical Trials for Arthritis: How to Find and Join One
 A: Clinical trials for arthritis offer access to innovative treatments and close medical monitoring. While some participants might receive a placebo, the comprehensive care and regular assessments provide significant benefits. Trials adhere to ethical frameworks ensuring informed consent, patient safety, and data privacy. The data gathered helps advance understanding of arthritis, leading to improved diagnostics and therapies.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -5368,7 +5368,7 @@ URL: https://livingwitharthritis.org.uk/blog/core-strengthening-spinal-arthritis
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Core Strengthening: Deep Stabilisers for Spinal Arthritis
 A: This guide says spinal arthritis pain can involve joints, ligaments, muscles and the nervous system, with inflammatory and degenerative patterns needing different management. It recommends graded movement, Mediterranean-style eating, weight management, heat or cold, sleep hygiene and simple progress tracking. Seek GP or physiotherapy advice for hot swollen joints, weight loss, prolonged morning stiffness, numbness or weakness.
 Reference: NICE NG59: Low back pain and sciatica in over 16s: assessment and management — https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
@@ -5536,7 +5536,7 @@ URL: https://livingwitharthritis.org.uk/blog/desk-setup-arthritis-uk-workers
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: The Perfect Desk Setup for UK Workers with Arthritis
 A: If you use a computer for long periods, your employer should assess your workstation, posture and breaks. They must make reasonable adjustments if arthritis substantially disadvantages you. Access to Work may fund equipment. A desk setup cannot guarantee you will avoid flares, so change position often and ask for help if pain is building.
 > [!NOTE]
@@ -5610,7 +5610,7 @@ URL: https://livingwitharthritis.org.uk/blog/disability-rights-workplace-arthrit
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Arthritis at Work: Your UK Disability Rights Explained
 A: The Equality Act 2010 protects employees with arthritis. What 'reasonable adjustments' you can request…
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
@@ -5674,7 +5674,7 @@ URL: https://livingwitharthritis.org.uk/blog/dmards-explained-how-methotrexate-s
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: DMARDs Explained: How Methotrexate Slows Rheumatoid Arthritis
 A: Methotrexate is usually the first disease-modifying medicine given for rheumatoid arthritis, often with another DMARD. The NHS says it can take a few months to notice a DMARD working, so it is important to keep taking it as prescribed. Folic acid is often given to reduce side effects. Regular blood tests are needed.
 > [!NOTE]
@@ -5767,7 +5767,7 @@ URL: https://livingwitharthritis.org.uk/blog/early-arthritis-intervention-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Why Early Intervention Beats Late Treatment in Arthritis
 A: Catching arthritis in the first 12 weeks dramatically changes long-term outcomes. UK pathways to fast…
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -5781,7 +5781,7 @@ URL: https://livingwitharthritis.org.uk/blog/early-signs-gout-big-toe
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Early Signs of Gout in the Big Toe UK
 A: Early gout in the big toe: intense pain developing over 6-12 hours, joint becomes exquisitely tender (even sheet weight intolerable), swells, turns red and hot. See GP urgently — prescription NSAIDs or colchicine reduce severity. Apply ice, rest, elevate, drink plenty of water.
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
@@ -5954,7 +5954,7 @@ URL: https://livingwitharthritis.org.uk/blog/exam-adjustments-for-students-with-
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Exam Adjustments for Students With Arthritis
 A: Exam adjustments for students with arthritis, such as extra time or rest breaks, help create a level playing field. Clinical trials show these adjustments improve academic performance, reduce stress, and enhance overall well-being. Guidelines recommend early identification of needs, individualised assessment, and regular review to ensure support remains effective as a student’s condition may fluctuate.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
@@ -5991,7 +5991,7 @@ URL: https://livingwitharthritis.org.uk/blog/exercise-for-hip-arthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Exercises for Hip Arthritis: A Physiotherapist-Approved Guide
 A: Exercise is one of the main treatments for hip osteoarthritis. NICE and NHS guidance support muscle strengthening, general fitness and low-impact activity such as walking, cycling or swimming, built up gradually. Stay within a comfortable range, and stop if pain is sharp or unusual. A physiotherapist can help you choose suitable exercises.
 > [!NOTE]
@@ -6028,7 +6028,7 @@ URL: https://livingwitharthritis.org.uk/blog/exercises-rheumatoid-arthritis-hand
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Exercises for Rheumatoid Arthritis in Hands and Wrists
 A: Best exercises for RA hands and wrists: tendon gliding, wrist flexion/extension, radial/ulnar deviation, soft foam grip squeezes, finger spreading. Do after morning stiffness eases, soak hands in warm water first. During flares: range-of-motion only, no resistance. Expect reduced stiffness in 2-3 weeks.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -6042,7 +6042,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-brief-12-week-hip-exercise-p
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Brief: The 12-Week Hip Exercise Protocol
 A: The 12-week hip exercise protocol is a structured approach combining movement, healthy eating, and weight management to improve hip pain. It begins with small, manageable steps like five minutes of daily movement and aims for 150 minutes of moderate activity weekly. Most people notice meaningful improvement within 6–12 weeks, with earlier benefits often appearing in 2–3 weeks.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -6056,7 +6056,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-brief-activity-safety-knee-a
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Brief: How Much Activity Is Safe With Knee Arthritis?
 A: With knee arthritis, aim for 150 minutes of moderate activity per week, split into 20–30 minute sessions. Movement often helps, especially with inflammatory arthritis, while degenerative arthritis may worsen with prolonged use. Other helpful strategies include an anti-inflammatory diet, weight management, heat or cold application, and good sleep hygiene. Start with small, manageable inputs and track your progress.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -6070,7 +6070,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-brief-exercise-order-pain-re
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Brief: Exercise Order for Maximum Pain Relief
 A: The best exercise order for pain relief depends on the type of arthritis. Inflammatory arthritis improves with gentle movement, while degenerative arthritis may worsen with prolonged use. Structured exercise, specifically 150 minutes of moderate activity per week, is recommended. Start slowly, aiming for 20-30 minute sessions.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6084,7 +6084,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-brief-frozen-shoulder-vs-ra
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Brief: Frozen Shoulder vs Rheumatoid Shoulder
 A: Frozen shoulder causes pain and stiffness that can last months or years, and often makes movement difficult, including at night. Rheumatoid arthritis can also affect the shoulder, usually with swelling and stiffness in other joints as well, often worse after rest. A GP or physiotherapist can assess the difference. Seek urgent help for a hot, swollen joint or sudden weakness.
 > [!NOTE]
@@ -6132,7 +6132,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-choosing-a-career-friendl
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Choosing a Career-Friendly to Arthritis
 A: Choosing a career with arthritis means considering energy demands, posture and adaptability rather than seeking one ideal job. The article recommends personalised clinical advice, symptom tracking, gentle regular movement, ergonomic changes, flexible working and regular breaks. It warns against ignoring symptoms or delaying adjustments, and advises prompt review for new swelling, fever, worsening function or work-related pain.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
@@ -6169,7 +6169,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-do-i-know-if-surgery-
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: How Do I Know If Surgery Is Right for Me?
 A: Non-surgical treatments are the first line of defence for most people with arthritis, aiming to reduce pain and improve joint function. These often include specific exercises, pain management strategies, and medication, which can significantly improve quality of life. Doctors usually recommend trying various non-surgical options for several months before discussing surgery. Surgery often manages symptoms rather than providing a complete cure.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6183,7 +6183,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-to-ask-for-help-witho
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: How to Ask for Help Without Feeling Guilty
 A: Asking for help with arthritis is framed as a strength and part of self-management, not a personal failing. The post advises personalised clinical input, symptom tracking, gentle regular movement, accepting practical support and making specific requests. It warns against minimising symptoms or waiting for crisis, and recommends prompt review for swelling, fever, rapid functional loss, side effects or emotional distress.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -6197,7 +6197,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-to-evaluate-a-clinica
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: How to Evaluate a Clinical Trial Invitation
 A: Before joining a clinical trial, ask about its purpose, the treatments involved, and its duration. Inquire about expectations, potential risks and benefits, and what happens once the trial concludes. Ensure you understand how participation might affect your regular medical care and clarify who to contact with questions. You can withdraw from a trial at any time.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -6211,7 +6211,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-how-to-talk-to-your-gp-ab
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: How to Talk to Your GP About Medication Worries
 A: Open communication with your GP about medication is vital for long-term conditions like arthritis. Patients who feel heard about their concerns are more likely to follow their treatment plans, leading to better health outcomes. Decision-making about medication should be collaborative, considering your individual circumstances. Always discuss changes to your medication with your doctor – never stop treatment abruptly.
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
@@ -6225,7 +6225,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-is-it-too-soon-for-joint-
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Is It Too Soon for Joint Replacement?
 A: Determining if it's too soon for joint replacement depends on several factors, including pain levels, function, and overall health, rather than age alone. While activity and pain are important, contemporary evidence highlights that a person's overall health and functional needs are often more critical. Waiting too long can lead to increased pain, loss of function, and muscle weakening.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6239,7 +6239,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-is-it-worth-paying-for-a-
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Is It Worth Paying for a Second Opinion?
 A: A second opinion can be valuable, especially if a diagnosis is uncertain, treatment options are complex, or you feel unheard. While systematic reviews suggest it increases patient confidence and satisfaction, even if the diagnosis is confirmed, randomised trials haven't definitively proven it alters treatment outcomes for common arthritis. It's an important step for patient empowerment and ensuring all avenues are explored.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -6253,7 +6253,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-occupational-therapy-hand
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Occupational Therapy for Daily Hand Pain
 A: Occupational therapy for daily hand pain involves targeted approaches based on the type of arthritis. Key strategies include structured exercise for 150 minutes weekly, adopting an anti-inflammatory diet similar to a Mediterranean pattern, and managing weight. Applying heat helps stiffness, while cold can reduce acute swelling. Prioritising at least six hours of sleep can also significantly reduce pain perception.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -6267,7 +6267,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-returning-to-work-after-a
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Returning to Work After a Bad Flare
 A: Returning to work after an arthritis flare requires a personalised, phased approach. Studies show that a gradual return, tailored to individual needs and job demands, significantly improves long-term work retention. Involving occupational health for workplace assessments and adjustments can reduce re-flare rates and improve employee well-being. Combining medical management, rehabilitation, and supportive workplace practices is key to success.
 Reference: NHS: Rheumatoid arthritis: Living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
@@ -6281,7 +6281,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-should-i-apply-for-pip-if
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Should I Apply for PIP If My Arthritis Is Mild?
 A: PIP is awarded on how a long-term condition affects everyday tasks and getting around, not on the diagnosis or whether arthritis is called mild. Difficulties usually need to last at least 12 months. In Scotland, new claims are for Adult Disability Payment instead of PIP. Use official GOV.UK or mygov.scot guidance, and get help with the form if needed.
 > [!NOTE]
@@ -6303,7 +6303,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-should-you-start-dmards-a
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Should You Start DMARDs at Diagnosis?
 A: Starting disease-modifying anti-rheumatic drugs (DMARDs) early in inflammatory arthritis can slow disease progression, reduce joint damage, and improve long-term physical function. This is because there is a critical 'window of opportunity' in the early stages where DMARDs are most effective. Prompt treatment within this window can prevent irreversible damage and lead to a better quality of life.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -6317,7 +6317,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-spinal-injections-vs-exer
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: When to Consider Spinal Injections vs Exercise
 A: The post says arthritis-related spinal or joint pain should be managed by identifying inflammatory or degenerative patterns. It presents structured movement and graded exercise as first-line, supported by diet, weight management, heat or cold, sleep routines and small weekly goals. It advises GP or physiotherapy review for hot swollen joints, weight loss, prolonged morning stiffness, numbness or weakness.
 Reference: NICE NG59: Low back pain and sciatica in over 16s: assessment and management — https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
@@ -6331,7 +6331,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-track-progress-without-me
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: How to Track Progress Without Constant Measuring
 A: Progress with arthritis can be tracked simply by checking three weekly markers: pain on waking, the longest pain-free interval and one functional win. The guide recommends small, consistent steps: graded movement, anti-inflammatory eating, weight management, heat or cold and better sleep. Seek GP or physiotherapist advice for hot swollen joints, weight loss, prolonged morning stiffness, numbness or weakness.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6345,7 +6345,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-why-did-my-arthritis-come
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Why Did My Arthritis Come Back?
 A: Inflammatory arthritis can flare, and symptoms may return if treatment is reduced or stopped without advice. NHS rheumatoid arthritis guidance stresses early treatment and ongoing medicines, lifestyle support and follow-up to limit joint damage. Do not stop a prescribed medicine yourself. Contact your team if symptoms return or you want to discuss a change.
 > [!NOTE]
@@ -6368,7 +6368,7 @@ URL: https://livingwitharthritis.org.uk/blog/expert-qa-will-my-children-inherit-
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Expert Q&A: Will My Children Inherit My Arthritis?
 A: Children do not usually inherit arthritis in a simple, direct way. Some types, including rheumatoid and psoriatic arthritis, have a genetic component, so a close relative can slightly raise susceptibility, but most children will not develop it. Genes interact with triggers such as lifestyle, infections and environment. Seek medical advice for persistent joint symptoms.
 Reference: NICE NG150: Supporting adult carers — https://www.nice.org.uk/guidance/ng150
@@ -6382,7 +6382,7 @@ URL: https://livingwitharthritis.org.uk/blog/explain-juvenile-arthritis-school-t
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Explain Juvenile Arthritis to School Teachers UK
 A: When explaining JIA to school teachers: provide a one-page briefing covering what JIA is, what a bad day looks like, which adjustments help (seating, laptop, extra time, flexible PE) and what to do in a flare. Involve the SENCo for formal adjustments. Equality Act 2010 requires schools to make reasonable adjustments.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -6448,7 +6448,7 @@ URL: https://livingwitharthritis.org.uk/blog/fatty-fish-omega-3-arthritis-eviden
 Last updated: 2026-11-01
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Fatty Fish and Omega-3s: The Evidence for Arthritis Pain
 A: The article says arthritis pain can come from several joint and nervous system factors, so matching inflammatory or degenerative patterns matters. It presents structured exercise as first-line, with Mediterranean-style eating including oily fish, weight management, heat or cold, and sleep hygiene as helpful. It advises small weekly tracking and GP or physiotherapist review for red flags.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6462,7 +6462,7 @@ URL: https://livingwitharthritis.org.uk/blog/fibromyalgia-flare-ups-without-medi
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Manage Fibromyalgia Flare Ups Without Medication
 A: NHS treatment for fibromyalgia usually combines exercise, talking therapies and, when needed, medicines. During a flare, pace activity rather than stopping altogether, and look after sleep. A symptom diary may help you spot personal triggers. Speak to your GP if symptoms are hard to manage, and do not stop prescribed treatment without advice.
 > [!NOTE]
@@ -6519,7 +6519,7 @@ URL: https://livingwitharthritis.org.uk/blog/flexible-working-arthritis-pacing
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Pitch Flexible Working Because of Arthritis
 A: A step-by-step template for requesting flexible hours from your employer — plus what to do if they refuse.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -6617,7 +6617,7 @@ URL: https://livingwitharthritis.org.uk/blog/foot-and-ankle-arthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Foot and Ankle Arthritis: Symptoms, Exercises and Footwear (UK)
 A: Foot and ankle arthritis symptoms vary by type but commonly include pain, stiffness, and swelling. For big toe arthritis, you might notice difficulty walking and a bony bump. Ankle arthritis often causes deep pain, stiffness in the morning, and swelling. Rheumatoid arthritis in the feet can lead to pain under the ball of the foot and toe deformities, Foot problems are common in rheumatoid arthritis.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6667,7 +6667,7 @@ URL: https://livingwitharthritis.org.uk/blog/free-arthritis-exercise-classes-eng
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Free Arthritis Exercise Classes Near Me England
 A: Free arthritis exercise classes in England: ask your GP about social prescribing, try Arthritis Action self-management groups, check your local leisure centre for concessionary memberships, or use NHS Fitness Studio online for free.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -6881,7 +6881,7 @@ URL: https://livingwitharthritis.org.uk/blog/glute-bridges-hip-osteoarthritis-gu
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Glute Bridges for Hip Osteoarthritis: Complete Guide
 A: This guide explains that hip osteoarthritis pain can involve cartilage, fluid, ligaments, muscles and the nervous system, so patterns matter. It presents structured, graded exercise as first-line, alongside Mediterranean-style eating, weight management, heat or cold, sleep hygiene and small weekly tracking. It advises seeing a GP or physiotherapist for swollen joints, weight loss, prolonged stiffness, numbness or weakness.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7008,7 +7008,7 @@ URL: https://livingwitharthritis.org.uk/blog/grants-for-adapting-your-home-with-
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Grants for Adapting Your Home With Arthritis
 A: A Disabled Facilities Grant can help pay for home adaptations such as ramps, stairlifts or an accessible bathroom, with different rules across the UK. You usually need a needs assessment, and work started before approval may not be funded. Landlord permission is needed if you rent. Check GOV.UK, mygov.scot or nidirect pages for current eligibility.
 > [!NOTE]
@@ -7045,7 +7045,7 @@ URL: https://livingwitharthritis.org.uk/blog/grip-strength-exercises-hand-oa
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Grip Strength Exercises: A Gentle Progression for Hand OA
 A: Movement and graded exercise are considered a first-line treatment for hand osteoarthritis. Aim for 150 minutes of moderate activity weekly, in 20–30 minute sessions. Other helpful approaches include an anti-inflammatory diet, maintaining a healthy weight, and using heat or cold for pain relief. Most individuals experience meaningful improvement within 6–12 weeks of consistent practice.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7104,7 +7104,7 @@ URL: https://livingwitharthritis.org.uk/blog/gut-joint-connection-microbiome-art
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: The Gut-Joint Connection: How Your Microbiome Affects Arthritis
 A: The gut-joint connection suggests that gut microbiome imbalances can influence arthritis. People with inflammatory arthritis often have less diverse gut bacteria and higher levels of inflammatory strains like *Prevotella copri*. Leaky gut can trigger immune responses. Supporting your microbiome with fermented foods, prebiotic fibre, and polyphenol-rich foods, while avoiding ultra-processed items, may help. Probiotic strains like *Lactobacillus* and *Bifidobacterium* show promise in early research.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -7388,7 +7388,7 @@ URL: https://livingwitharthritis.org.uk/blog/hip-pain-climbing-stairs-causes-rel
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Hip Pain When Climbing Stairs: Causes and Relief
 A: Hip pain when climbing stairs can stem from various factors, including arthritis, where both inflammatory and degenerative forms behave differently. Relief strategies focus on movement and graded exercise, aiming for 150 minutes weekly. Anti-inflammatory eating, weight management if you are overweight. NICE NG226 says any weight loss is likely to help, and losing 10% of body weight is likely to be better than 5% (https://www.nice.org.uk/guidance/ng226/chapter/Recommendations), heat or cold applications, and good sleep hygiene also contribute to pain reduction and overall well-being.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7450,7 +7450,7 @@ URL: https://livingwitharthritis.org.uk/blog/hobbies-arthritis-friendly-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: 10 Arthritis-Friendly Hobbies UK Patients Love
 A: From gardening with adapted tools to digital photography, hobbies that bring joy without aggravating joints.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -7545,7 +7545,7 @@ URL: https://livingwitharthritis.org.uk/blog/hotel-rooms-accessibility-arthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Booking Accessible Hotel Rooms with Arthritis
 A: Walk-in showers, grab rails, lift access: what to ask before booking and how to vet listings on major UK…
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -7643,7 +7643,7 @@ URL: https://livingwitharthritis.org.uk/blog/hydrotherapy-arthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Hydrotherapy for Arthritis: Benefits, Access and What to Expect (UK)
 A: Hydrotherapy is exercising in warm water, typically 33–36°C, helping arthritis by reducing body weight, allowing easier movement. The warmth relaxes muscles and lessens pain, while water resistance builds strength. NHS sessions, usually 30–45 minutes, are led by a physiotherapist, with courses often lasting 6–12 weeks. Access is usually via GP or rheumatologist referral.
 Reference: NHS – Exercise — https://www.nhs.uk/live-well/exercise/
@@ -7832,7 +7832,7 @@ URL: https://livingwitharthritis.org.uk/blog/joint-fusion-vs-replacement-how-sur
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Joint Fusion vs Replacement: How Surgeons Choose
 A: Joint replacement is often preferred for large, weight-bearing joints like the hip and knee, aiming for improved function. Conversely, joint fusion is frequently considered for smaller joints such as those in the wrist or foot, and particularly the ankle, offering pain relief and stability. Both surgeries are typically considered when non-surgical treatments are no longer effective and quality of life is severely impacted.
 Reference: NICE NG157: Joint replacement (primary): hip, knee and shoulder — https://www.nice.org.uk/guidance/ng157
@@ -7889,7 +7889,7 @@ URL: https://livingwitharthritis.org.uk/blog/joint-replacement-surgery
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Joint Replacement Surgery for Arthritis — A Complete UK Guide
 A: Joint replacement surgery is considered when severe, persistent pain affects daily activities and sleep, other treatments have failed, X-rays show significant joint damage, and quality of life is impacted. Hip and knee replacement are common operations in the UK. Many people report less pain and easier movement afterwards, but results vary.
 Reference: NICE NG157: Joint replacement (primary): hip, knee and shoulder — https://www.nice.org.uk/guidance/ng157
@@ -7903,7 +7903,7 @@ URL: https://livingwitharthritis.org.uk/blog/juvenile-arthritis-school-support-p
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Juvenile Arthritis School Support Guide for Parents UK
 A: For juvenile arthritis school support: request an Individual Health Care Plan (IHCP) with the SENCo, apply for exam access arrangements (extra time, rest breaks), ensure adjustments are in writing. Under the Equality Act 2010 schools must make reasonable adjustments for JIA. Arthritis UK (formerly Versus Arthritis) provides free school guides.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -7994,7 +7994,7 @@ URL: https://livingwitharthritis.org.uk/blog/knee-arthroscopy-for-osteoarthritis
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Knee Arthroscopy for Osteoarthritis: Helpful or Hype?
 A: Knee arthroscopy for osteoarthritis is now rarely recommended. Evidence shows it offers little benefit over non-surgical treatments for most people with general osteoarthritis pain. It may be considered for specific mechanical issues, such as a locked knee caused by a meniscal tear. Risks include infection, blood clots, and nerve damage. Effective alternatives include exercise, medication, and lifestyle adjustments.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -8008,7 +8008,7 @@ URL: https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Knee Exercises for Arthritis
 A: Knee exercises are beneficial for arthritis by strengthening muscles, particularly the quadriceps, which can act as shock absorbers and reduce cartilage load. Key exercises include straight leg raises, wall sits, step-ups, hamstring curls, calf raises, and seated knee extensions, performed consistently three times a week. These help reduce pain and improve physical function.
 > [!NOTE]
@@ -8071,7 +8071,7 @@ URL: https://livingwitharthritis.org.uk/blog/knee-replacement-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Knee Replacement for Arthritis – UK Guide
 A: Knee replacement can be considered when osteoarthritis pain and limited movement persist despite other treatments. Recovery usually takes several months and follows your surgical team's plan. Physiotherapy and prescribed exercises help you get moving again. Ask your team about driving, work and when to seek urgent help.
 > [!NOTE]
@@ -8247,7 +8247,7 @@ URL: https://livingwitharthritis.org.uk/blog/lower-back-stiffness-worse-after-si
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Lower Back Stiffness: Why It Is Worse After Sitting
 A: Back stiffness after sitting often eases with gentle movement, not long periods in bed. NHS guidance includes exercises and stretches, and seeing a GP if pain does not improve or stops daily activities. Call 999 or go to A&E for numbness in both legs, loss of feeling around the genitals, or bladder or bowel changes.
 > [!NOTE]
@@ -8909,7 +8909,7 @@ URL: https://livingwitharthritis.org.uk/blog/managing-arthritis-at-work
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Managing Arthritis at Work: Practical Tips
 A: Managing arthritis at work involves practical adjustments and communication. This includes using ergonomic equipment like adjustable chairs and split keyboards, taking regular breaks to move, and having a plan for flare-ups. Under the Equality Act 2010, employers must make reasonable adjustments if arthritis substantially affects daily activities. Discussing needs with your employer, focusing on solutions, and suggesting specific adjustments is key.
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
@@ -9012,7 +9012,7 @@ URL: https://livingwitharthritis.org.uk/blog/medication-management-travel-arthri
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Travelling Abroad With Arthritis Medication: A UK Checklist
 A: Prescription rules, controlled medication paperwork and time-zone dosing for biologics and DMARDs.
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
@@ -9109,7 +9109,7 @@ URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-shopping-list-ar
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Mediterranean Diet Shopping List for Arthritis (UK)
 A: A Mediterranean-style shopping list follows NHS Eatwell principles: vegetables, fruit, beans, wholegrains, unsweetened dairy or alternatives, extra virgin olive oil, nuts, and two fish portions a week including one oily fish. Frozen and tinned options count. NICE says this pattern can be encouraged, but diet is not a proven treatment for rheumatoid arthritis itself.
 > [!NOTE]
@@ -9183,7 +9183,7 @@ URL: https://livingwitharthritis.org.uk/blog/mindfulness-arthritis-beginners
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Mindfulness for Arthritis: A 10-Minute Daily Practice
 A: Mindfulness-based stress reduction (MBSR) is a structured way to practise paying attention to the present moment. A simple starter…
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -9197,7 +9197,7 @@ URL: https://livingwitharthritis.org.uk/blog/mindfulness-chronic-pain-arthritis-
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Mindfulness and Chronic Pain: A Practical Guide for Arthritis
 A: Mindfulness for arthritis pain involves changing your relationship with pain rather than ignoring it. Evidence, including a 2024 trial, suggests mindfulness-based stress reduction (MBSR) can reduce pain, improve function, and decrease fatigue. Daily practices like the 'Body Scan' and 'Breathing Space' help cultivate awareness. It's a complementary therapy, not a substitute for medical treatment.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -9240,7 +9240,7 @@ URL: https://livingwitharthritis.org.uk/blog/morning-knee-stiffness-30-minutes
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Why Morning Knee Stiffness Lasts 30+ Minutes
 A: Morning knee stiffness lasting over 30 minutes is often due to arthritis, affecting either inflammatory or degenerative forms differently. Movement, anti-inflammatory eating, weight management, and heat/cold applications can help. Aim for 150 minutes of moderate activity weekly and prioritise consistent sleep. Seek medical advice if stiffness lasts over an hour for more than two weeks, or if you have sudden hot, swollen joints.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -9443,7 +9443,7 @@ URL: https://livingwitharthritis.org.uk/blog/nhs-rheumatologist-northern-ireland
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Find an NHS Rheumatologist Near Me Northern Ireland
 A: NHS rheumatology in Northern Ireland: ask your GP to refer you to your nearest HSC Trust rheumatology department. Current waiting times are 12-24+ months for routine; urgent (new inflammatory arthritis) should be within weeks. Patient Client Council: 0800 917 0222 for waiting list rights.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -9523,7 +9523,7 @@ URL: https://livingwitharthritis.org.uk/blog/nutrition-strategies-reduce-frailty
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Nutrition Strategies to Reduce Frailty Risk
 A: Frailty is linked to unintentional weight loss and inadequate nutrient intake. Optimising nutrition — particularly protein intake of 1.0–1.2 grams per kilogram of body weight daily, plus Vitamin D, calcium, B vitamins and adequate fluid — helps manage it. Addressing barriers like reduced appetite or dental issues, and seeking guidance from a registered dietitian, improves outcomes.
 Reference: NICE CG32: Nutrition support for adults — https://www.nice.org.uk/guidance/cg32
@@ -9551,7 +9551,7 @@ URL: https://livingwitharthritis.org.uk/blog/occupational-therapy-arthritis-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Occupational Therapy for Arthritis in the UK
 A: Occupational therapy helps you find another way to do everyday tasks you find difficult at home, at work or when you go out. You can ask a GP about an NHS referral, or contact your local council about occupational therapy through social services. An OT may suggest techniques, equipment or home adaptations after seeing how you manage.
 > [!NOTE]
@@ -9576,7 +9576,7 @@ URL: https://livingwitharthritis.org.uk/blog/olive-oil-polyphenols-pain-manageme
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Olive Oil and Arthritis: What Official UK Guidance Says
 A: Olive oil, especially extra virgin, can form part of a Mediterranean-style pattern that NICE says can be encouraged. Official UK guidance does not treat olive oil or polyphenols as a pain medicine or a substitute for prescribed treatment. Use it as a healthy fat in an Eatwell-style diet, and see a GP if pain is new or severe.
 > [!NOTE]
@@ -9659,7 +9659,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteoarthritis-symptoms-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Osteoarthritis Symptoms & When to See Your GP
 A: Osteoarthritis is the most common form of arthritis, affecting millions. It occurs when cartilage cushioning bone ends wears down. Symptoms develop slowly and include joint pain, stiffness, swelling, and reduced movement. Common affected joints are the knees, hips, hands, lower back, and neck. See a GP if symptoms persist for weeks, worsen, or affect daily activities.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -9802,7 +9802,7 @@ URL: https://livingwitharthritis.org.uk/blog/packing-list-arthritis-traveller
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: The Ultimate Packing List for an Arthritis Traveller
 A: Heat patches, compression gloves, walking poles, TENS units: what experienced patients always pack.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -9892,7 +9892,7 @@ URL: https://livingwitharthritis.org.uk/blog/parenting-with-arthritis-hacks-for-
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Parenting With Arthritis: Hacks for Babies and Toddlers
 A: Parenting with arthritis is often easier with a mix of prescribed treatment, pacing, and practical help rather than pushing through pain. An occupational therapist can advise on everyday tasks such as lifting, dressing and using equipment. Rest when you can, and ask your clinician if symptoms are new or getting worse.
 > [!NOTE]
@@ -9929,7 +9929,7 @@ URL: https://livingwitharthritis.org.uk/blog/pendulum-swings-wall-slides-shoulde
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Pendulum Swings and Wall Slides for Shoulder Mobility
 A: For shoulder mobility, structured exercise is a primary treatment. Aim for 150 minutes of moderate activity per week, divided into 20–30 minute sessions. Begin with small, manageable efforts, like five minutes of movement daily. Most people experience meaningful improvement within 6–12 weeks of consistent practice. Consult a GP or physiotherapist if you have hot, swollen joints or prolonged morning stiffness.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -10037,7 +10037,7 @@ URL: https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-uk-apply
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Apply for PIP With Fibromyalgia UK
 A: Fibromyalgia qualifies for PIP based on functional impact, not diagnosis. Call 0800 917 2222 to start a claim. Describe your worst typical days in detail. Get help from Citizens Advice — supported applications have higher success rates. If you are refused, you can ask for a mandatory reconsideration and then appeal. The result depends on the evidence, not on the diagnosis alone.
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
@@ -10228,7 +10228,7 @@ URL: https://livingwitharthritis.org.uk/blog/pregnancy-and-arthritis-what-uk-gui
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Pregnancy and Arthritis: What UK Guidelines Recommend
 A: Managing arthritis during pregnancy requires careful pre-conception planning due to many disease-modifying anti-rheumatic drugs (DMARDs) being unsafe. UK guidelines recommend a multidisciplinary approach involving rheumatologists, obstetricians, and specialist nurses to safely adjust medication. Non-pharmacological strategies like gentle exercise, nutrition, and stress management are also important for well-being.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -10258,7 +10258,7 @@ URL: https://livingwitharthritis.org.uk/blog/prehabilitation-how-pre-op-exercise
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Prehabilitation: How Pre-Op Exercise Speeds Recovery
 A: Prehabilitation involves exercising before surgery to improve recovery. Studies show that patients who engage in structured exercise programmes pre-operation often have shorter hospital stays and fewer complications. This can lead to improved physical function and a quicker return to normal activities. Gentle, regular activity like walking, cycling, or swimming is often recommended to strengthen muscles and prepare the body for surgery.
 Reference: NICE NG180: Perioperative care in adults — https://www.nice.org.uk/guidance/ng180
@@ -10291,7 +10291,7 @@ URL: https://livingwitharthritis.org.uk/blog/prescription-costs-and-arthritis-nh
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Prescription Costs and Arthritis: NHS Prepayment Certificate
 A: A Prescription Prepayment Certificate (PPC) acts like a season ticket for your prescriptions, allowing you to pay a set upfront fee for three or twelve months, during which all your prescriptions become free. This often saves money for individuals needing three or more prescriptions monthly, particularly those with long-term conditions. You can apply online, by phone, or at a pharmacy for a PPC.
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
@@ -10318,7 +10318,7 @@ URL: https://livingwitharthritis.org.uk/blog/preventing-falls-guide-frail-adults
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Preventing Falls: A Guide for Frail and At-Risk Adults
 A: Falls are a health risk for older adults, but most are preventable. Modifiable risk factors include muscle weakness, balance problems, medications, poor vision, and home hazards like loose rugs. Addressing these through exercise, home safety improvements such as grab bars and better lighting, vision checks, and medication reviews with a doctor can reduce fall risk.
 Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
@@ -10332,7 +10332,7 @@ URL: https://livingwitharthritis.org.uk/blog/preventing-knee-osteoarthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Can You Prevent Knee Osteoarthritis? UK Evidence Review
 A: Weight, activity, prior injury and genetics: what you can and can't change to keep your knees healthy for…
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -10346,7 +10346,7 @@ URL: https://livingwitharthritis.org.uk/blog/private-rheumatology-in-the-uk-when
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Private Rheumatology in the UK: When It's Worth Considering
 A: The article says private rheumatology may offer faster specialist appointments and scans, but diagnosis can still require several visits and tests, and costs are usually ongoing. It stresses evidence-based arthritis care: early diagnosis, appropriate medication, gentle movement, lifestyle and psychological support, symptom tracking, and prompt clinical advice for new swelling, fever, severe pain or worsening function.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -10566,7 +10566,7 @@ URL: https://livingwitharthritis.org.uk/blog/reasonable-adjustments-that-actuall
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Reasonable Adjustments That Actually Help
 A: Reasonable adjustments for arthritis work best when tailored to your symptoms and job, combining ergonomic equipment, task changes, flexible hours or home working, and a supportive workplace. The article advises early, open communication with employers, regular review as needs change, symptom tracking, and clinician input, especially for new swelling, worsening pain, reduced function, poor sleep, mood changes or stress.
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
@@ -10594,7 +10594,7 @@ URL: https://livingwitharthritis.org.uk/blog/relationships-chronic-pain-arthriti
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How Arthritis Changes Relationships (And How to Adapt)
 A: Chronic pain affects partners, friends and family. Communication frameworks that protect relationships…
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -10675,7 +10675,7 @@ URL: https://livingwitharthritis.org.uk/blog/resistance-training-arthritis-longe
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Resistance Training: The Best-Kept Secret for Arthritis Longevity
 A: Strength training protects joints, builds bone density and slows arthritis progression. How to start…
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -10748,7 +10748,7 @@ URL: https://livingwitharthritis.org.uk/blog/rheumatoid-arthritis-diet-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Diet for Rheumatoid Arthritis: Evidence-Based UK Guide
 A: The Mediterranean diet is recommended for managing Rheumatoid Arthritis (RA) and involves daily staples like extra-virgin olive oil, 5–7 portions of vegetables, 2–3 portions of fruit, whole grains, legumes, and nuts and seeds. Weekly priorities include oily fish 2–3 times and poultry and eggs. Foods to limit or avoid include processed items, added sugars, red meat, refined carbohydrates, and potentially alcohol and excess salt.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -10933,7 +10933,7 @@ URL: https://livingwitharthritis.org.uk/blog/sarcopenia-muscle-loss-how-to-comba
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Sarcopenia: Muscle Loss and How to Combat It
 A: Loss of muscle strength with age can make everyday tasks harder, especially if you are less active. Official UK advice for older adults includes strength exercises on at least 2 days a week, plus regular activity. Eat a balanced diet and see a GP if you are losing weight without trying, or finding walking, lifts or stairs much harder.
 > [!NOTE]
@@ -10971,7 +10971,7 @@ URL: https://livingwitharthritis.org.uk/blog/seasonal-affective-disorder-arthrit
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: SAD and Arthritis: A Hidden UK Connection
 A: Seasonal Affective Disorder can worsen arthritis pain perception. UK-specific light therapy and lifestyle…
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -10985,7 +10985,7 @@ URL: https://livingwitharthritis.org.uk/blog/seasonal-arthritis-guide-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Seasonal Arthritis Guide: Managing Symptoms Through the UK Year
 A: Managing arthritis symptoms year-round involves adapting to seasonal changes. In spring and autumn, layer clothing to combat fluctuating temperatures. Stay hydrated in summer, aiming for 2 litres daily, and protect sun-sensitive skin. To ease winter stiffness, use heated blankets and warm showers. Consistent medication and tracking symptoms are important year-round to pre-empt flare-ups.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -11116,7 +11116,7 @@ URL: https://livingwitharthritis.org.uk/blog/should-you-tell-your-employer-about
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Should You Tell Your Employer About Your Arthritis?
 A: There is no single official rule that everyone with arthritis must tell their employer. If your condition meets the Equality Act definition, employers must make reasonable adjustments so you are not substantially disadvantaged, and Access to Work can help fund support. Whether to disclose is a personal decision; you may need to share enough information for adjustments to be considered.
 > [!NOTE]
@@ -11161,7 +11161,7 @@ URL: https://livingwitharthritis.org.uk/blog/shoulder-arthroscopy-and-arthritis-
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Shoulder Arthroscopy and Arthritis: What It Can and Can't Fix
 A: Shoulder arthroscopy will not cure arthritis or reverse joint damage. Evidence shows short-term benefits for some impingement, but it is not significantly better than non-surgical approaches long-term. For moderate to severe arthritis, arthroscopy offers little lasting benefit. It is typically reserved for specific situations when conservative methods like physical therapy, medication, and injections have failed.
 Reference: NICE NG157: Joint replacement (primary): hip, knee and shoulder — https://www.nice.org.uk/guidance/ng157
@@ -11203,7 +11203,7 @@ URL: https://livingwitharthritis.org.uk/blog/shoulder-pain-reaching-ra-vs-oa
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Shoulder Pain When Reaching: RA vs OA Differences
 A: Inflammatory arthritis typically worsens with rest and improves with gentle movement. Degenerative arthritis, such as osteoarthritis, generally worsens with prolonged use. Recommended approaches include 150 minutes of moderate activity weekly, anti-inflammatory eating, weight management, heat or cold applications, and good sleep hygiene. Seek medical advice for sudden hot, red, swollen joints, unexplained weight loss, morning stiffness over an hour for two weeks, or new numbness or weakness.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -11463,7 +11463,7 @@ URL: https://livingwitharthritis.org.uk/blog/spinal-arthritis-back-pain-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Spinal Arthritis and Back Pain UK: Symptoms, Treatment and Self-Help
 A: Spinal arthritis, also known as spondylosis, affects the facet joints, discs, and vertebrae of the spine, causing chronic back and neck pain. Symptoms include stiffness, reduced flexibility, and pain that improves with gentle movement. Management involves exercises such as pelvic tilts and chin tucks, maintaining good posture, and sometimes physiotherapy or pain medication. Seek urgent medical attention for loss of bladder/bowel control or sudden weakness.
 Reference: NICE NG59: Low back pain and sciatica in over 16s: assessment and management — https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
@@ -11518,7 +11518,7 @@ URL: https://livingwitharthritis.org.uk/blog/standing-desk-arthritis-pros-cons
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Standing Desks and Arthritis: Pros, Cons and How to Use One 
 A: Standing desks can help — or hurt. The conditions where they work best and the right ratio of sitting to…
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -11653,7 +11653,7 @@ URL: https://livingwitharthritis.org.uk/blog/stopping-arthritis-medication-safel
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Stopping Arthritis Medication Safely: A Step-By-Step Guide
 A: Do not stop or change an arthritis medicine on your own, even if you feel well. Any change should be agreed with your GP or rheumatology team, because a flare or withdrawal problem can follow a sudden stop. If symptoms return after a planned change, contact your team promptly.
 > [!NOTE]
@@ -11677,7 +11677,7 @@ URL: https://livingwitharthritis.org.uk/blog/straight-leg-raises-knee-osteoarthr
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Straight Leg Raises: The Foundation Exercise for Knee Osteoarthritis
 A: The guide explains that knee osteoarthritis pain can involve cartilage, fluid, ligaments, muscle and the nervous system, and that management depends on symptom patterns. It recommends graded movement, anti-inflammatory eating, weight management, heat or cold, sleep hygiene, and small weekly tracking goals. It advises seeking GP or physiotherapy help for hot swollen joints, weight loss, prolonged stiffness, numbness or weakness.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11714,7 +11714,7 @@ URL: https://livingwitharthritis.org.uk/blog/strength-training-on-biologics-is-i
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Strength Training on Biologics: Is It Safe?
 A: Strength training is generally safe and recommended for people with arthritis, even those on biologics. Research shows it can improve muscle strength, reduce pain, and boost physical function. It's crucial to start slowly, focus on proper form, and listen to your body, stopping if you experience new or lasting joint pain. Always discuss your exercise plan with your clinician.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -11781,7 +11781,7 @@ URL: https://livingwitharthritis.org.uk/blog/support-friend-diagnosed-lupus
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Support a Friend Newly Diagnosed With Lupus
 A: Lupus is a long-term condition that can cause joint pain, rashes and extreme tiredness, and symptoms often flare and settle. To support a friend, offer specific practical help, be flexible when plans change, and avoid assuming they are well because they look well. NHS pages explain lupus and how to get medical and emotional support.
 > [!NOTE]
@@ -11804,7 +11804,7 @@ URL: https://livingwitharthritis.org.uk/blog/supporting-a-partner-with-arthritis
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Supporting a Partner With Arthritis: A Practical Handbook
 A: The post says partners can support someone with arthritis through small daily acts, open communication and practical help with joint-straining tasks. It stresses clinician-led, personalised care combining medication, regular comfortable movement, symptom tracking and lifestyle support. It advises pacing, not stopping prescribed treatment, avoiding quick fixes, and seeking prompt review for swelling, fever, severe pain or rapid loss of function.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11890,7 +11890,7 @@ URL: https://livingwitharthritis.org.uk/blog/swimming-full-body-arthritis
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Full-Body Low-Impact Workout: Swimming for Arthritis
 A: Arthritis pain can arise from joints, surrounding tissues and the nervous system, with inflammatory and degenerative types behaving differently. The guide says structured movement, anti-inflammatory eating, weight management, heat or cold, and good sleep can help. Start small, track pain and function weekly, and seek GP or physiotherapist advice for swollen red joints, weight loss, prolonged stiffness, numbness or weakness.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -11920,7 +11920,7 @@ URL: https://livingwitharthritis.org.uk/blog/tai-chi-arthritis-joint-pain
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Tai Chi for Arthritis Joint Pain: Benefits and Evidence
 A: Tai chi reduces arthritis pain, improves balance and function based on multiple systematic reviews. The Arthritis Foundation Tai Chi programme is specifically adapted for arthritis. Benefits appear within 8-12 weeks of twice-weekly practice.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -11967,7 +11967,7 @@ URL: https://livingwitharthritis.org.uk/blog/talk-employer-rheumatoid-arthritis-
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Talk to Your Employer About Rheumatoid Arthritis at Work
 A: When talking to your employer about RA: focus on functional impact not diagnosis, propose specific adjustments (flexible hours, ergonomic equipment, WFH on flare days), follow up in writing. Under the Equality Act 2010, reasonable adjustments are a legal requirement. ACAS (0300 123 1100) provides free advice.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -11998,7 +11998,7 @@ URL: https://livingwitharthritis.org.uk/blog/talking-to-children-about-your-arth
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Talking to Children About Your Arthritis
 A: The article advises honest, age-appropriate conversations with children about arthritis, giving simple reassurance to younger children and more detail to older ones. It says clear communication can reduce worry and support family coping. Avoid hiding the condition, overwhelming medical detail, blame or false promises; invite questions and seek clinical advice for worsening symptoms, new concerns or overwhelm.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -12078,7 +12078,7 @@ URL: https://livingwitharthritis.org.uk/blog/thumb-base-pain-early-hand-arthriti
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Thumb Base Pain: Early Signs of Hand Arthritis
 A: Thumb base pain can indicate early hand arthritis, which may be inflammatory or degenerative. Inflammatory arthritis often improves with movement, while degenerative arthritis can worsen with prolonged use. Effective management includes 150 minutes of weekly moderate exercise, anti-inflammatory eating, weight management, and heat or cold applications. Seek medical advice for sudden joint swelling, unexplained weight loss, prolonged morning stiffness, or new numbness.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -12139,7 +12139,7 @@ URL: https://livingwitharthritis.org.uk/blog/topical-nsaids-often-overlooked-oft
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Topical NSAIDs: Often Overlooked, Often Effective
 A: Topical anti-inflammatory gels and creams can be effective for joint pain, particularly in hands and knees. They deliver pain relief locally with fewer systemic side effects than oral medications. Use them regularly, 2-3 times daily, applying enough product as advised in the leaflet. Avoid use on broken skin, and consult a doctor if pain worsens or new symptoms appear.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -12153,7 +12153,7 @@ URL: https://livingwitharthritis.org.uk/blog/total-knee-replacement-a-uk-patient
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Total Knee Replacement: A UK Patient's Guide for 2026
 A: For many, non-surgical methods effectively manage knee pain. Tailored exercise, weight management, and pain relief consistently delay or avoid surgery. A 'stepped care' approach recommends starting with less invasive treatments, progressing only if needed. Patient satisfaction after knee replacement is highest when non-surgical options are explored and individuals are prepared.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -12317,7 +12317,7 @@ URL: https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Understanding Frailty in Older Adults
 A: Frailty is a medical syndrome characterised by reduced strength, endurance, and physiological reserve, making individuals vulnerable to illness or injury. It is different from normal ageing, as many older people remain robust. Clinically, frailty is identified by unintentional weight loss, exhaustion, weakness, slow walking speed, and low physical activity. Early identification is crucial for effective intervention and improved outcomes.
 Reference: NICE NG56: Multimorbidity: clinical assessment and management — https://www.nice.org.uk/guidance/ng56
@@ -12520,7 +12520,7 @@ URL: https://livingwitharthritis.org.uk/blog/walking-30-minutes-a-day-while-on-d
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Walking 30 Minutes a Day While on DMARDs: A Practical Plan
 A: Walking daily with arthritis is generally safe and recommended, especially when gentle and progressive. Regular, moderate intensity exercise, including walking, improves joint function, reduces pain, and boosts overall quality of life. Tailored activity, alongside medication, helps keep muscles strong and supports heart health. Listen to your body and adjust if experiencing pain; consistency is more important than intensity.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -12668,7 +12668,7 @@ URL: https://livingwitharthritis.org.uk/blog/weight-management-arthritis-evidenc
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Weight Management and Arthritis: The Evidence
 A: Weight management is an effective strategy for managing arthritis symptoms. NICE NG226 says that if you have osteoarthritis and are living with overweight or obesity, any amount of weight loss is likely to be beneficial, but losing 10% of body weight is likely to be better than 5% (https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). It does not say that weight loss matches a medicine. This is achieved through consistent, small changes, tracking outcomes like pain on waking, longest pain-free intervals, and functional improvements.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
@@ -12786,7 +12786,7 @@ URL: https://livingwitharthritis.org.uk/blog/what-sustained-remission-means-in-r
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: What Sustained Remission Means in RA
 A: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. The article says it is a key treatment goal, often maintained through ongoing medication, monitoring, gentle regular movement and lifestyle support. It advises personalised clinician guidance, symptom tracking, pacing activity, and prompt review for swelling, fever, rapid function loss or medication side effects.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -12865,7 +12865,7 @@ URL: https://livingwitharthritis.org.uk/blog/why-exercise-makes-your-arthritis-m
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Why Exercise Makes Your Arthritis Medication Work Better
 A: Regular physical activity, including strength training, can make arthritis medication more effective by reducing pain, improving physical function, and enhancing quality of life. This integrated approach, which combines medication with movement, is recommended in clinical guidelines. Exercise is thought to lower widespread inflammation, maintain healthy weight, strengthen muscles, and improve mood, all of which support treatment response.
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
@@ -12913,7 +12913,7 @@ URL: https://livingwitharthritis.org.uk/blog/working-with-arthritis-uk-rights
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Working with Arthritis – Your UK Employment Rights
 A: Under the Equality Act 2010, you may be disabled if a physical or mental impairment has a substantial and long-term adverse effect on normal day-to-day activities. Long-term usually means 12 months or more, and arthritis can be treated as a fluctuating condition. Employers must make reasonable adjustments so disabled workers are not substantially disadvantaged. Access to Work can fund support.
 > [!NOTE]
@@ -13026,7 +13026,7 @@ URL: https://livingwitharthritis.org.uk/blog/yoga-ankylosing-spondylitis-stiffne
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Yoga Poses for Ankylosing Spondylitis Stiffness
 A: Best yoga poses for AS stiffness: cat-cow for spinal mobility, sphinx pose for gentle extension, supine spinal twist for rotation, child's pose for thoracic stretch, standing chest opener for rib cage. Avoid deep forward folds. Practice 1-2 hours after morning medication when stiffness has eased.
 Reference: NICE NG65: Spondyloarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng65
@@ -13040,7 +13040,7 @@ URL: https://livingwitharthritis.org.uk/blog/yoga-for-arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Yoga for Arthritis: Gentle Poses That Help
 A: Gentle yoga can be one way to stay active with arthritis if it is comfortable and adapted to your joints. Official UK guidance emphasises therapeutic exercise, including strengthening and general fitness, rather than a promised percentage of pain relief. Start slowly, use support, stop if pain is sharp or unusual, and ask a physiotherapist if you are unsure.
 > [!NOTE]
@@ -13087,7 +13087,7 @@ URL: https://livingwitharthritis.org.uk/blog/your-workplace-rights-with-arthriti
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Your Workplace Rights With Arthritis: The Equality Act 2010
 A: The Equality Act 2010 can protect you at work if a physical or mental impairment has a substantial and long-term adverse effect on normal day-to-day activities. Long-term usually means 12 months or more, and there are special rules for fluctuating conditions such as arthritis. Employers must make reasonable adjustments so you are not substantially disadvantaged.
 > [!NOTE]
