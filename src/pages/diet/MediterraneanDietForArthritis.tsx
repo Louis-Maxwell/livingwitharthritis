@@ -129,6 +129,7 @@ export default function MediterraneanDietForArthritis() {
               alt="Olive oil, salad and vegetables, typical foods in a Mediterranean-style diet"
               className="w-full h-auto object-cover"
               loading="eager"
+              fetchPriority="high"
               decoding="async"
               width={1600}
               height={900}
