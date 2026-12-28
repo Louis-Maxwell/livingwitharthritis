@@ -1,0 +1,24 @@
+name: Cleanup scaffolding
+on:
+  push:
+    paths:
+      - '.github/workflows/cleanup.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/review-214-dec28
+      - name: Remove build scaffolding
+        run: |
+          set -e
+          git rm -r --ignore-unmatch .fix
+          git rm --ignore-unmatch .github/workflows/assertsweep.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Remove the one-off assertion-sweep scaffolding from the branch' || true
+          git push
