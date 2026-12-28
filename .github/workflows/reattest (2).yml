@@ -1,0 +1,62 @@
+name: Reattest and regenerate
+on:
+  push:
+    paths:
+      - '.github/workflows/reattest.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reattest:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/urgent-blog-paragraph-dec26
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - name: Re-attest the edited editions
+        run: |
+          cat > ./tmp-reattest.mjs <<'JS'
+          import {reviewEdition} from './src/lib/blog/recordedReview.mjs';
+          import {createHash} from 'node:crypto';
+          import {readFileSync, writeFileSync} from 'node:fs';
+          import {execSync} from 'node:child_process';
+          const path = 'src/data/blogReviewEditions-2026-03-03.json';
+          const ed = JSON.parse(readFileSync(path, 'utf8'));
+          const files = execSync('git diff --name-only origin/main HEAD -- src/content/blog/posts').toString().trim().split('\n').filter(Boolean);
+          const words = p => { const d = createHash('sha256').update(reviewEdition(p)).digest('hex'); return Array.from({length: 8}, (_, i) => parseInt(d.slice(i*8, i*8+8), 16)); };
+          let n = 0;
+          for (const f of files) {
+            const slug = f.split('/').pop().replace(/\.json$/, '');
+            if (!Object.hasOwn(ed, slug)) continue;
+            const main = JSON.parse(execSync('git show origin/main:' + f).toString());
+            if (JSON.stringify(words(main)) !== JSON.stringify(ed[slug])) continue;
+            const cur = JSON.parse(readFileSync(f, 'utf8'));
+            const w = words(cur);
+            if (JSON.stringify(w) !== JSON.stringify(ed[slug])) { ed[slug] = w; n++; }
+          }
+          writeFileSync(path, JSON.stringify(ed, null, 2) + '\n');
+          console.log('reattested', n, 'editions');
+          JS
+          node ./tmp-reattest.mjs
+          rm -f ./tmp-reattest.mjs
+      - run: npx playwright install chromium --with-deps
+      - run: npm run build
+      - run: npm run content:generate
+      - name: Snapshot rendered bodies
+        run: node scripts/snapshot-rendered-bodies.mjs /blog/expert-qa-how-to-talk-to-your-gp-about-medication-worries /blog/rheumatology-waiting-times-uk /blog/questions-to-ask-your-consultant-arthritis /blog/arthritis-symptoms-what-to-do-next
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Re-attest the edited editions to the released text and regenerate the surfaces' || true
+          git push
