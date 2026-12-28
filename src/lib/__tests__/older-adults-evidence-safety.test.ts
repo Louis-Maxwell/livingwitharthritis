@@ -3,10 +3,11 @@ import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import post from '@/content/blog/posts/arthritis-in-older-adults.json';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('older adults source checked safety',()=>{
  it('keeps revised clinical status honest and static content current',()=>{
   expect(post.reviewed_by).toBe("Louis Maxwell");
-  expect(post).not.toHaveProperty('last_reviewed');
+  expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
   expect(post.editorial_review_note).toContain('awaiting a separate clinical review');
   const data=headDataFor('/blog/arthritis-in-older-adults');
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));

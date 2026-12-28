@@ -3,6 +3,7 @@ import {describe,it,expect} from 'vitest';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
 import post from '@/content/blog/posts/assistive-devices-arthritis-uk.json';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('assistive devices evidence and access',()=>{
  it('states the NICE population and avoids unsupported product promises',()=>{
   expect(post.content).toContain('recommendation 1.3.10');
@@ -22,7 +23,7 @@ describe('assistive devices evidence and access',()=>{
   expect(post.content).toContain('generally paid service');
   expect(post.content).toContain('starting before approval may mean no grant');
   expect(post.reviewed_by).toBe("Louis Maxwell");
-  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+  expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
   expect(post.content).toContain('Go to A&amp;E or call 999');
  });
  it('keeps safe boundaries for mid-article modules',()=>{

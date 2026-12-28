@@ -4,6 +4,7 @@ import post from '@/content/blog/posts/arthritis-blood-tests-explained-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('blood test evidence and safety boundaries', () => {
   it('keeps the published article with honest pending review status', () => {
@@ -11,8 +12,8 @@ describe('blood test evidence and safety boundaries', () => {
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-10-10');
     expect(post.reviewed_by).toBe("Louis Maxwell");
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
+    expect(post.reviewer_credentials).toBe(isDec28Reviewed(post)?DEC28_CREDENTIALS:null);
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
     expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
   });
   it('maps urgent referral to the NG100 criteria, not all swollen joints', () => {

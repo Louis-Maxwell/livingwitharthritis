@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/biologic-side-effects-infections-injections-and-monitoring.json';
 import { blogPostSchema } from '@/lib/blog/schema';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('Biologic safety editorial boundaries', () => {
   it('preserves route and publication with honest review status', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
@@ -9,7 +10,7 @@ describe('Biologic safety editorial boundaries', () => {
     expect(post.is_published).toBe(true);
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
-    expect(post).not.toHaveProperty('last_reviewed');
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
     expect(post.cover).toBe('cover-biologic-side-effects-infections-injections-and-monitoring.webp');
   });

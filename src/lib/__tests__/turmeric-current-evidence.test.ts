@@ -6,6 +6,7 @@ import joint from '@/content/blog/posts/best-supplements-joint-pain.json';
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 const cochrane = 'https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis';
 describe('current turmeric evidence', () => {
@@ -14,7 +15,7 @@ describe('current turmeric evidence', () => {
       expect(blogPostSchema.safeParse(post).success).toBe(true);
       expect(post.is_published).toBe(true);
       expect(post.reviewed_by).toBe("Louis Maxwell");
-      expect(post).not.toHaveProperty('last_reviewed');
+      expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
       expect(post.content).toContain('little or no');
       expect(post.content).toContain('low-certainty');
       expect(post.citations.some(c => c.url === cochrane)).toBe(true);

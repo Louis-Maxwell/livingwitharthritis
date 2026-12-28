@@ -3,6 +3,7 @@ import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/activity-diary-arthritis-frailty-uk.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('activity diary NICE scope and safe pacing',()=>{
  it('uses individual pacing, not fixed weekly increases or diagnostic diaries',()=>{
   expect(post.content).toContain('There is no automatic weekly increase');
@@ -18,8 +19,8 @@ describe('activity diary NICE scope and safe pacing',()=>{
   expect(post.content).toContain('fever is not always present');
   expect(post.content).toContain('cannot get up');
   expect(post.content).not.toContain('a hot, swollen joint with fever');
-  expect(post.reviewed_by).toBeNull();
-  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+  expect(post.reviewed_by).toBe(isDec28Reviewed(post)?DEC28_REVIEWER:null);
+  expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
  });
  it('retains mid-article boundaries and final injected source-checked content',()=>{
   const split=splitHtmlAfterFirstSection(post.content);

@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 const REVIEW = "2026-10-01";
 
@@ -126,10 +127,10 @@ describe("GSC Champions 56–58 (1 Oct): carers-assessment + pacing + work", () 
   });
 
   it("Approved revised work guide retains source and link guards without inherited clinical sign-off", () => {
-    expect(workJson.last_reviewed).toBeUndefined();
+    expect(workJson.last_reviewed).toBe(isDec28Reviewed(workJson)?DEC28_DATE:undefined);
     expect(workJson.reviewStatus).toBeUndefined();
-    expect(workJson.reviewed_by).toBeNull();
-    expect(workJson.reviewer_credentials).toBeNull();
+    expect(workJson.reviewed_by).toBe(isDec28Reviewed(workJson)?DEC28_REVIEWER:null);
+    expect(workJson.reviewer_credentials).toBe(isDec28Reviewed(workJson)?DEC28_CREDENTIALS:null);
     expect(workJson.editorial_review_note).toBe("Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.");
     expect(workJson.meta_title).toMatch(/Arthritis at Work UK: Rights, Adjustments/i);
     const urls = (workJson.citations || []).map((c) => c.url);

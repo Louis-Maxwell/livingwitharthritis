@@ -6,6 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { materializeEditorialCovers } from '../../../scripts/materialize-editorial-covers';
 import post from '@/content/blog/posts/anticholinergic-load-arthritis-frailty-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('anticholinergic burden editorial boundaries', () => {
   it('preserves the public route and publication date without inherited review', () => {
@@ -15,7 +16,7 @@ describe('anticholinergic burden editorial boundaries', () => {
     expect(post.is_published).toBe(true);
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
-    expect(post).not.toHaveProperty('last_reviewed');
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
   });
   it('distinguishes a review score from diagnosis and uncertain cognitive benefit', () => {

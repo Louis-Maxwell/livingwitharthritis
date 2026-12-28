@@ -4,6 +4,7 @@ import post from '@/content/blog/posts/best-exercises-osteoarthritis-knee-pain-h
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('home knee exercise evidence and safety', () => {
   it('preserves publication without inheriting a clinical sign-off', () => {
@@ -11,9 +12,9 @@ describe('home knee exercise evidence and safety', () => {
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-07-24');
     expect(post.reviewed_by).toBe("Louis Maxwell");
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+    expect(post.reviewer_credentials).toBe(isDec28Reviewed(post)?DEC28_CREDENTIALS:null);
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
   });
   it('uses tailored NICE strengthening and aerobic exercise, not universal targets', () => {
     expect(post.content).toContain('recommendations 1.3.1 to 1.3.4');

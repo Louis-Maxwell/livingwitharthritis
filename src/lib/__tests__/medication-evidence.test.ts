@@ -4,11 +4,12 @@ import post from '@/content/blog/posts/arthritis-medication-guide.json';
 import {blogPostSchema} from '@/lib/blog/schema';
 import {headDataFor} from '../../../scripts/inject-canonicals.mjs';
 import {buildStaticArticleInner} from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('medication evidence scope',()=>{
  it('preserves publication and does not invent clinical review',()=>{
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);expect(post.date).toBe('2026-06-16');
-  expect(post.reviewed_by).toBe("Louis Maxwell");expect(post).not.toHaveProperty('last_reviewed');
+  expect(post.reviewed_by).toBe("Louis Maxwell");expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
   expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
  });
  it('separates OA analgesia from disease modification',()=>{

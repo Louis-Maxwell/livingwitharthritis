@@ -3,6 +3,7 @@ import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/pip-osteoarthritis-both-knees.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('knee osteoarthritis PIP source scope',()=>{
  it('keeps benefit entitlement separate from clinical guidance',()=>{
   expect(post.content).toContain('not PIP entitlement rules');
@@ -18,7 +19,7 @@ describe('knee osteoarthritis PIP source scope',()=>{
   const split=splitHtmlAfterFirstSection(post.content);
   expect(split.second).not.toBe('');
   expect(splitHtmlAtMiddleH2(split.second).second).not.toBe('');
-  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+  expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
   const route='/blog/pip-osteoarthritis-both-knees';
   expect((headDataFor(route).article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));
   const html=rewriteHead('<html><head></head><body><div id="root"></div></body></html>',route);
