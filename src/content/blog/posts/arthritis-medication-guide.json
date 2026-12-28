@@ -30,7 +30,7 @@
     },
     {
       "label": "NHS: NSAIDs",
-      "url": "https://www.nhs.uk/conditions/nsaids/",
+      "url": "https://www.nhs.uk/medicines/nsaids/",
       "publisher": "NHS"
     },
     {
@@ -45,12 +45,12 @@
     },
     {
       "label": "NHS: Methotrexate dosing",
-      "url": "https://www.nhs.uk/medicines/methotrexate/how-and-when-to-take-methotrexate/",
+      "url": "https://www.nhs.uk/medicines/methotrexate/",
       "publisher": "NHS"
     },
     {
       "label": "NHS: Methotrexate side effects",
-      "url": "https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/",
+      "url": "https://www.nhs.uk/medicines/methotrexate/",
       "publisher": "NHS"
     },
     {
@@ -60,12 +60,12 @@
     },
     {
       "label": "NHS: Steroids",
-      "url": "https://www.nhs.uk/conditions/steroids/",
+      "url": "https://www.nhs.uk/medicines/steroids/",
       "publisher": "NHS"
     },
     {
       "label": "NHS: Hydrocortisone injection timing",
-      "url": "https://www.nhs.uk/medicines/hydrocortisone-injections/how-and-when-to-have-hydrocortisone-injections/",
+      "url": "https://www.nhs.uk/medicines/hydrocortisone-injections/",
       "publisher": "NHS"
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "label": "NHS: Prednisolone and steroid cards",
-      "url": "https://www.nhs.uk/medicines/prednisolone/",
+      "url": "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/",
       "publisher": "NHS"
     },
     {
