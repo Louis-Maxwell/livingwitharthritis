@@ -131,7 +131,7 @@ A: Public content counts reflect published guides, not people supported or clini
 URL: https://livingwitharthritis.org.uk/arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 3 November 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
 Q: Arthritis: types, symptoms, treatment and living well
 A: A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.
 Q: What is the difference between osteoarthritis and rheumatoid arthritis?
@@ -2445,7 +2445,7 @@ A: The health library lists plain-English notes on arthritis conditions, medicin
 URL: https://livingwitharthritis.org.uk/living-with-arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 18 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
 Q: Daily living with arthritis
 A: Daily living with arthritis: pacing, fatigue, sleep, equipment, work and benefits — practical, free daily-living help from Living With Arthritis.
 Q: How can I pace everyday tasks?
@@ -2650,7 +2650,7 @@ A: For knee osteoarthritis, head-to-head trials show curcumin roughly matches ib
 URL: https://livingwitharthritis.org.uk/symptoms
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
+Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 4 December 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NHS and NICE pages. Information was checked in December 2026 and can change.
 Q: What are the symptoms of arthritis?
 A: Arthritis symptoms are pain, swelling and stiffness in one or more joints, and difficulty moving the affected joint. Patterns differ by type: osteoarthritis stiffness is usually short, while prolonged morning stiffness can signal inflammatory arthritis. Fatigue, poor sleep and low mood are common too. See a GP if joint pain lasts more than a few days without a clear reason.
 Q: What are the early signs of arthritis?
@@ -3713,7 +3713,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-medications-and-sexual-fu
 Last updated: 2026-09-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How Arthritis Medications Affect Sexual Function: DMARDs, Biologics and NSAIDs
 A: Arthritis treatments manage pain and inflammation but can sometimes impact your intimate life. While physical dysfunction is rare, indirect methotrexate sexual side effects can include lowered libido due to severe fatigue or nausea. Other drugs, like steroids or opioids, might reduce desire or alter hormone levels. Always discuss rheumatoid arthritis sexual dysfunction with your rheumatology team.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -4402,8 +4402,8 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint
 Last updated: 2026-11-17
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 17 November 2026 after a source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Best Supplement for Knee Joints? Evidence and Safety
 A: There is no established best supplement for knee joints. NICE says not to offer glucosamine for osteoarthritis. There is no reliable evidence that supplements restore damaged cartilage and should not replace an agreed care plan. Discuss any product with a pharmacist or clinician, especially if you take other medicines.
 > [!NOTE]
@@ -5824,8 +5824,8 @@ Reference: NICE rheumatoid arthritis guidance — https://www.nice.org.uk/guidan
 URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Easy Meals for Arthritis When Your Hands Hurt
 A: Easy meals for arthritis when your hands hurt: quick meal ideas, five simple recipes, convenient ingredients, a seven-day plan and kitchen aids that reduce strain on sore hands.
 Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
@@ -7194,8 +7194,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/healthy-habits-living-well-arthritis-ageing-uk
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Healthy Habits for Living Well With Arthritis as You Age
 A: Healthy habits that may support people ageing with arthritis include regular, suitable movement, muscle-strengthening activity, a balanced diet, good sleep routines, medication reviews and practical ways to protect joints. The right approach depends on the type of arthritis, other health conditions, mobility and personal goals. These habits complement, rather than replace, medical care.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7312,7 +7312,7 @@ URL: https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips
 A: Arthritis in the hips can cause pain, stiffness and reduced movement, often affecting walking, stairs, getting out of a chair and putting on shoes or socks. Management may include exercise, physiotherapy, pacing, weight management where appropriate, pain management and medical treatment. Gentle strengthening and regular comfortable movement can support mobility when adapted to the individual.
 > [!NOTE]
@@ -8470,7 +8470,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Hands: Symptoms, Exercises and Daily Tips
 A: Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical adaptations may make everyday tasks easier. Persistent, worsening or unusual symptoms should be assessed by an appropriate healthcare professional.
 > [!NOTE]
@@ -8539,7 +8539,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Knees: Symptoms, Treatment and Self-Care
 A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can also support day-to-day function.
 > [!NOTE]
@@ -8887,8 +8887,8 @@ Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/bala
 URL: https://livingwitharthritis.org.uk/blog/magnesium-for-arthritis
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
 A: Magnesium is an essential mineral that supports normal muscle and nerve function, energy production and bone health. Although magnesium deficiency can contribute to muscle cramps and weakness, there is insufficient evidence that magnesium supplements treat arthritis or joint pain.
 Reference: NHS: Magnesium and other vitamins and minerals — https://www.nhs.uk/conditions/vitamins-and-minerals/others/
@@ -9304,7 +9304,7 @@ URL: https://livingwitharthritis.org.uk/blog/morning-stiffness-with-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Morning Stiffness With Arthritis: Why It Happens and What Helps
 A: Morning stiffness with arthritis can happen because joints have been relatively still overnight, while inflammation can also contribute in inflammatory types of arthritis. Gentle movement, warmth, pacing your morning and gradually increasing activity may help. Persistent, prolonged or worsening stiffness should be discussed with a healthcare professional.
 > [!NOTE]
@@ -10466,7 +10466,7 @@ URL: https://livingwitharthritis.org.uk/blog/psoriatic-arthritis-vs-rheumatoid-a
 Last updated: 2026-09-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Psoriatic Arthritis vs Rheumatoid Arthritis: Tests, Treatments and Prognosis
 A: When comparing psoriatic arthritis vs rheumatoid arthritis, the main differences lie in which joints are affected and the presence of other bodily symptoms. Rheumatoid arthritis typically affects joints symmetrically and produces specific antibodies. Psoriatic arthritis often involves asymmetrical joint pain, swollen fingers or toes, and is closely linked to psoriasis skin flare-ups. Both require specialist diagnosis.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -11505,8 +11505,8 @@ Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 URL: https://livingwitharthritis.org.uk/blog/splints-night-hand-oa-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Night splints for hand osteoarthritis and frailty (UK)
 A: Night splints may help some people with hand osteoarthritis by supporting painful joints during rest and reducing discomfort overnight. They are not suitable for everyone, and the correct design depends on the affected joint. A well-fitted splint, professional advice and regular hand movement are important, particularly for older adults living with frailty.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
