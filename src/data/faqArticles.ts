@@ -329,7 +329,7 @@ export const faqArticles: FaqArticle[] = [
       'Local hospital rheumatology services also run groups.',
     sections: [
       
-      { heading: 'Online Communities', content: "Facebook groups (search 'arthritis UK' for moderated groups), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA)." },
+      { heading: 'Online Communities', content: "Facebook groups (search for arthritis support groups and check the group is moderated), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA)." },
       { heading: 'UK healthcare & Hospital Services', content: 'Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.' },
       { heading: 'Benefits of Support Groups', content: 'Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.' },
     ],
