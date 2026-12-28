@@ -29,11 +29,10 @@ const TOPIC_CLUSTERS = [
   { cluster: "Access to care", themes: "MSK self-referral; waiting lists; joint replacement" },
 ] as const;
 
-const COMPETITORS = [
+const COMPETITORS: { name: string; note: string; href?: string }[] = [
   {
     name: "Largest UK arthritis charity",
     note: "Strong UK charity authority — managing arthritis pain / symptoms hubs.",
-    href: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-pain/",
   },
   {
     name: "NHS.uk",
@@ -260,15 +259,8 @@ export default function UkArthritisSearchInsights() {
                 <strong>74,000</strong>), <code className="text-xs">naproxen</code>{" "}
                 (position 4, volume <strong>165,000</strong>), and{" "}
                 <code className="text-xs">glucosamine</code> (position 1, volume{" "}
-                <strong>27,100</strong>). Source:{" "}
-                <a
-                  href="https://www.semrush.com/website/arthritis-uk.org/overview/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary underline underline-offset-2"
-                >
-                  Semrush arthritis-uk.org overview
-                </a>.
+                <strong>27,100</strong>). Source: Semrush organic keyword data, UK
+                database, July 2026.
               </p>
               <p>
                 NHS pathway language people are steered toward includes physiotherapy,
@@ -317,15 +309,21 @@ export default function UkArthritisSearchInsights() {
                   key={c.name}
                   className="rounded-lg border border-border/40 p-4 flex flex-col gap-1"
                 >
-                  <a
-                    href={c.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline"
-                  >
-                    {c.name}
-                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                  </a>
+                  {c.href ? (
+                    <a
+                      href={c.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline"
+                    >
+                      {c.name}
+                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <span className="inline-flex items-center gap-1.5 font-semibold">
+                      {c.name}
+                    </span>
+                  )}
                   <span className="text-sm text-muted-foreground">{c.note}</span>
                 </li>
               ))}
@@ -357,9 +355,6 @@ export default function UkArthritisSearchInsights() {
           <section id="sources" className="mb-8">
             <h2 className="font-display text-xl font-bold mb-3">Key sources</h2>
             <ul className="text-sm text-foreground/80 space-y-2 list-disc pl-5">
-              <li>
-                <a href="https://www.semrush.com/website/arthritis-uk.org/overview/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Semrush arthritis-uk.org overview</a>
-              </li>
               <li>
                 <a href="https://fingertips.phe.org.uk/static-reports/health-trends-in-england/North_East/musculoskeletal_health.html" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">OHID Fingertips — North East MSK</a>
               </li>
