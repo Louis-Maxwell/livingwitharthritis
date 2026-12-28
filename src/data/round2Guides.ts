@@ -21,7 +21,6 @@ export const CITIZENS_ADVICE_PIP = {
   name: "Citizens Advice: Personal Independence Payment (PIP)",
   url: "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/",
 };
-export const ARTHRITIS_UK_HELP = { name: "Arthritis UK: Get help", url: "https://www.arthritis-uk.org/get-help/" };
 export const TURN2US = { name: "Turn2us: Benefits calculator and grants search", url: "https://www.turn2us.org.uk/" };
 export const DISABILITY_RIGHTS_UK = { name: "Disability Rights UK: PIP guidance", url: "https://www.disabilityrightsuk.org/" };
 
@@ -30,11 +29,11 @@ export const PIP_RESOURCES_PAGE: AnswerGuideCopy = {
   title: "PIP Help Compared: Where to Get PIP Guidance in the UK",
   h1: "PIP help compared: where to get guidance",
   breadcrumb: "PIP help compared",
-  description: "Compare free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, and what each covers.",
-  answer: "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
+  description: "Compare free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Turn2us and Disability Rights UK, and what each covers.",
+  answer: "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis-specific guides, including ours, explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
   updatedAt: CHECKED,
   sourceLabel: "GOV.UK and charity pages",
-  sources: [GOV_PIP, CITIZENS_ADVICE_PIP, ARTHRITIS_UK_HELP, TURN2US, DISABILITY_RIGHTS_UK],
+  sources: [GOV_PIP, CITIZENS_ADVICE_PIP, TURN2US, DISABILITY_RIGHTS_UK],
   faqs: [
     {
       question: "Where can I get free help with a PIP claim?",
@@ -42,7 +41,7 @@ export const PIP_RESOURCES_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Which PIP guidance is best for arthritis?",
-      answer: "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, such as ours and Arthritis UK's, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities.",
+      answer: "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, including ours, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities.",
     },
     {
       question: "How does the PIP assessment process work?",
