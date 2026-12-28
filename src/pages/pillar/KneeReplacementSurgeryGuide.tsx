@@ -147,7 +147,7 @@ const CONTENT = `
 <li><strong>Walking aids:</strong> may help lower-limb osteoarthritis. Ask about a suitable aid and how to use it.</li>
 </ul>
 <p>NICE advises against offering glucosamine or intra-articular hyaluronan for osteoarthritis. Referral for joint replacement should be considered when symptoms substantially affect quality of life and non-surgical management is ineffective or unsuitable. Do not delay asking for a referral because you have not completed an arbitrary exercise period.</p>
-<p>Sources: <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226 recommendations</a>; <a href="https://www.arthritis-uk.org/our-research/our-research-impact/research-achievements/escape-pain-exercise-to-reduce-the-pain-of-osteoarthritis/">Arthritis UK: ESCAPE-pain</a>.</p>
+<p>Sources: <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226 recommendations</a>.</p>
 
 <h2 id="emotional-side">The Emotional Side of Surgery</h2>
 <p>Major surgery can be daunting. Anxiety, low mood and sleep disturbance are common before and after the operation. Patients often describe a "<strong>third-week dip</strong>" when the initial momentum fades and progress feels slow. This is normal. Recovery is rarely linear. Things that help:</p>
