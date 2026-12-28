@@ -121,10 +121,11 @@ describe("AEO on priority pages", () => {
     expect(blogPostSchema.safeParse(p).success).toBe(true);
     expect(words(p.direct_answer)).toBeGreaterThanOrEqual(45);
     if (slug === "hip-replacement-recovery-week-by-week") {
-      // This approved opening includes the NHS driving and walking-aid caveats.
-      // Keep the generic word budget for the other articles.
-      expect(words(p.direct_answer)).toBe(72);
-      expect(p.content).toContain(`<p>${p.direct_answer}</p>`);
+      // AEO completion (28 Dec 2026): 48-word answer keeping the NHS
+      // driving and walking-aid caveats verbatim.
+      expect(words(p.direct_answer)).toBe(48);
+      expect(p.direct_answer).toContain("waiting at least 6 weeks before driving");
+      expect(p.direct_answer).toContain("no fixed week to stop using walking aids");
     } else {
       expect(words(p.direct_answer)).toBeLessThanOrEqual(58);
     }
