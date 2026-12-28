@@ -3175,7 +3175,7 @@ export const healthTopics: HealthTopic[] = [
     "sections": [
       {
         "heading": "Exercise as Medicine",
-        "body": "For most people with arthritis, regular physical activity is one of the most beneficial things they can do. Exercise strengthens the muscles around joints, reduces pain, improves joint function and flexibility, lifts mood, controls weight, and helps prevent disease progression. Contrary to the outdated advice that people with arthritis should rest, exercise is now firmly recommended by NICE and Arthritis UK.",
+        "body": "For most people with arthritis, regular physical activity is one of the most beneficial things they can do. Exercise strengthens the muscles around joints, reduces pain, improves joint function and flexibility, lifts mood, controls weight, and helps prevent disease progression. Contrary to the outdated advice that people with arthritis should rest, exercise is now firmly recommended by NICE.",
         "bullets": []
       },
       {

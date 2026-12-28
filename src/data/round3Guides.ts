@@ -1,7 +1,7 @@
 /**
  * Round-3 answer-first guides (1 December 2026), built from the Searchable
  * topic gaps: Diagnosis & Medical Information had 0 of 6 tracked prompts,
- * and the site had no Topic Guide or How-To Guide while Arthritis UK has
+ * and the site had no Topic Guide or How-To Guide
  * many. One source drives the visible answer box, the visible FAQ, the
  * FAQPage JSON-LD and (via scripts/sync-support-head.ts) the static crawler
  * head in scripts/ai-head-data.json, so the schema cannot drift from the page.

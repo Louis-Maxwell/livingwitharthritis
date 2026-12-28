@@ -13,7 +13,7 @@ export const juvenileArthritisData: ConditionPageData = {
   metaDescription:
     "Child-specific JIA information: when to get help for a limp or joint symptoms, eye screening, paediatric treatment and adapted activity. Living With Arthritis.",
   keywords:
-    "juvenile arthritis, juvenile idiopathic arthritis, JIA, arthritis in children, childhood arthritis, paediatric rheumatology, methotrexate children, biologic therapy children, juvenile arthritis UK, school support arthritis",
+    "juvenile arthritis, juvenile idiopathic arthritis, JIA, arthritis in children, childhood arthritis, paediatric rheumatology, methotrexate children, biologic therapy children, juvenile arthritis, school support arthritis",
   alternateNames: ["JIA", "Juvenile idiopathic arthritis", "Childhood arthritis"],
   whatIs: (
     <>
