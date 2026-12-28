@@ -64,6 +64,8 @@ const EVENT_ALIASES: Record<string, string> = {
   search: "site_search",
   phone_click: "helpline_engagement",
   email_click: "helpline_engagement",
+  mailto_click: "helpline_engagement",
+  tel_click: "helpline_engagement",
   // GA4 has both donate_click (legacy, pre-#897 code) and donation_click
   // marked as key events. Emit only the canonical donation_click so one
   // click is never counted twice across the two key events.
@@ -77,8 +79,8 @@ function canonicalParams(name: string, params: Record<string, unknown>): Record<
     // Never include typed terms, even if a caller accidentally supplies them.
     return { result_count, zero_results: result_count === undefined ? undefined : result_count === 0 };
   }
-  if (name === "phone_click" || name === "email_click") {
-    return { channel: name === "phone_click" ? "phone" : "email", interaction_type: "intent" };
+  if (name === "phone_click" || name === "email_click" || name === "tel_click" || name === "mailto_click") {
+    return { channel: name === "phone_click" || name === "tel_click" ? "phone" : "email", interaction_type: "intent" };
   }
   if (name === "file_download" || name === "resource_download") {
     // Generated PDFs/files have no link for GA4 enhanced measurement to

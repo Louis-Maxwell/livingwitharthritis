@@ -489,7 +489,15 @@ function baseHeadDataFor(route, override) {
       noindex: true,
     };
   }
-  if (AI_DATA[route]) return AI_DATA[route];
+  if (AI_DATA[route]) {
+    // A title-only override layer must not ship an empty meta description
+    // when the generated layer is absent: fill missing fields from the
+    // slug-derived fallback (curated values always win).
+    const entry = AI_DATA[route];
+    if (entry.description && entry.question) return entry;
+    const fallback = deriveHeadData(route);
+    return fallback ? { ...fallback, ...entry, description: entry.description || fallback.description, question: entry.question || fallback.question, answer: entry.answer || fallback.answer, breadcrumb: entry.breadcrumb || fallback.breadcrumb } : entry;
+  }
   return deriveHeadData(route);
 }
 

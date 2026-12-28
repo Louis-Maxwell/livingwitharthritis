@@ -533,15 +533,15 @@
   },
   "/faq/arthritis-support-groups-uk": {
     "title": "Where can I find arthritis support groups in the UK?",
-    "description": "Local hospital rheumatology services also run groups.",
+    "description": "Living With Arthritis runs free Connect Groups, online and in person, each run by a physiotherapist. Local hospital rheumatology services also run groups.",
     "question": "Where can I find arthritis support groups in the UK?",
-    "answer": "Local hospital rheumatology services also run groups.",
+    "answer": "Living With Arthritis runs free Connect Groups, online and in person, each run by a physiotherapist. Local hospital rheumatology services also run groups.",
     "breadcrumb": "Arthritis Support Groups in the UK",
-    "bodyHtml": "<h2>Online Communities</h2><p>Facebook groups (search for arthritis support groups and check the group is moderated), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA).</p><h2>UK healthcare &amp; Hospital Services</h2><p>Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.</p><h2>Benefits of Support Groups</h2><p>Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.</p>",
+    "bodyHtml": "<h2>Living With Arthritis Connect Groups</h2><p>Our Connect Groups are free peer support groups, meeting online or in person, each with up to 30 people and run by a physiotherapist. Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation.</p><h2>Online Communities</h2><p>Moderated online communities and patient forums can help you connect with others, including condition-specific communities. Check who runs a group before sharing personal or medical details.</p><h2>UK healthcare &amp; Hospital Services</h2><p>Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.</p><h2>Benefits of Support Groups</h2><p>Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.</p>",
     "faqs": [
       {
         "q": "Where can I find arthritis support groups in the UK?",
-        "a": "Local hospital rheumatology services also run groups."
+        "a": "Living With Arthritis runs free Connect Groups, online and in person, each run by a physiotherapist. Local hospital rheumatology services also run groups."
       }
     ],
     "sources": [],

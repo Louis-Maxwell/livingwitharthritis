@@ -73,6 +73,14 @@ const Library = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Arthritis Health Library UK | Pain, Exercise & PIP" />
         <meta name="twitter:description" content="Explore our free UK arthritis health library: conditions, medicines, supplements and treatments, with links to exercise, pain relief and benefits guides." />
+        <meta property="og:site_name" content="Living With Arthritis" />
+        <meta property="og:locale" content="en_GB" />
+        <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Arthritis Health Library | Living With Arthritis" />
+        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta name="twitter:image:alt" content="Arthritis Health Library | Living With Arthritis" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",

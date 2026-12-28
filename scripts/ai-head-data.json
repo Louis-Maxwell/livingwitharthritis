@@ -833,7 +833,7 @@
     "faqs": [
       {
         "q": "What support is available when you are newly diagnosed with arthritis?",
-        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions), for rheumatoid arthritis, NRAS is on 0800 298 7650."
+        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Our free charity helpline is 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions). Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation."
       },
       {
         "q": "I’ve just been diagnosed — what should I do first?",
@@ -8312,10 +8312,6 @@
         "url": "https://livingwitharthritis.org.uk/about"
       },
       {
-        "name": "NRAS: Get support",
-        "url": "https://nras.org.uk/get-support/"
-      },
-      {
         "name": "Carers UK: Helpline and other support",
         "url": "https://www.carersuk.org/help-and-advice/helpline-and-other-support/"
       },
@@ -8358,8 +8354,8 @@
         "a": "Our support is free. 07760 512 084 is a UK mobile number, so your phone provider's usual charge for calling a mobile applies."
       },
       {
-        "q": "Which other UK charities run arthritis helplines?",
-        "a": "NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call."
+        "q": "Are you part of another arthritis charity?",
+        "a": "No. Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation."
       }
     ]
   },
@@ -8367,7 +8363,7 @@
     "title": "Arthritis Peer Support Groups: Connect Groups and UK Options",
     "description": "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
     "question": "Arthritis peer support groups",
-    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. NRAS and Arthritis Action also run peer support.",
+    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups.",
     "updatedAt": "2026-11-29",
     "breadcrumb": "Connect Groups",
     "sources": [
@@ -8378,10 +8374,6 @@
       {
         "name": "NHS: Living with rheumatoid arthritis",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
-      },
-      {
-        "name": "NRAS: Get support",
-        "url": "https://nras.org.uk/get-support/"
       }
     ],
     "faqs": [
@@ -8415,7 +8407,7 @@
       },
       {
         "q": "Where else can I find arthritis peer support in the UK?",
-        "a": "NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups."
+        "a": "Ask your GP practice about social prescribing: a link worker can connect you with local groups and activities. Many rheumatology services also run patient support groups."
       }
     ]
   },
@@ -9079,7 +9071,10 @@
         "q": "What if my PIP claim is turned down?",
         "a": "You can ask the DWP to look at the decision again. This is called mandatory reconsideration, and you usually have one month from the date on your decision letter. Citizens Advice gives free help with reconsiderations and with appeals to a tribunal if the decision does not change."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-27"
   },
   "/guides/self-management-arthritis": {
     "title": "Self-Management for Arthritis in Day-to-Day Life",
@@ -9131,7 +9126,10 @@
         "q": "Does self-management differ by type of arthritis?",
         "a": "Yes. In osteoarthritis, activity, muscle strength and weight are central. In rheumatoid arthritis and other inflammatory types, taking disease-modifying medicines as prescribed and keeping monitoring blood tests matters most, with activity and pacing on top. In gout, long-term urate-lowering treatment and lifestyle changes reduce further attacks. Your care team can advise on your type."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-27"
   },
   "/guides/arthritis-diagnosis-guide": {
     "title": "Arthritis Blood Tests Explained: What They Show (2026)",
@@ -9187,7 +9185,10 @@
         "q": "What happens after I am diagnosed with arthritis?",
         "a": "You should leave with a treatment plan: medicines if they are needed, activity and pain-relief advice, and a follow-up arrangement. Inflammatory types need regular monitoring, including blood tests while on disease-modifying medicines. Ask what to do in a flare and who to contact between appointments. Our newly diagnosed guide sets out the first steps and the support available."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-27"
   },
   "/guides/first-rheumatology-appointment": {
     "title": "Your First Rheumatology Appointment: How to Prepare",
@@ -9235,7 +9236,10 @@
         "q": "What happens after my first rheumatology appointment?",
         "a": "The department writes to your GP with the diagnosis and plan, and you should receive a copy. Treatment may start on the day or after test results. For inflammatory arthritis, NICE recommends starting a disease-modifying medicine as soon as possible after diagnosis, with regular blood-test monitoring. You will usually have a follow-up appointment and a contact number for the specialist nurse team."
       }
-    ]
+    ],
+    "reviewedBy": "Louis Maxwell",
+    "reviewerCredentials": "HCPC PH128483",
+    "lastReviewed": "2026-12-27"
   },
   "/guides/hand-exercises-arthritis": {
     "title": "Gentle Hand and Finger Exercises for Arthritis",
@@ -9337,7 +9341,7 @@
     "title": "Arthritis Peer Support: Finding a Support Group in the UK",
     "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect",
     "question": "Arthritis peer support groups: how to find and join one",
-    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
+    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist. The NHS says many people find peer support helps.",
     "updatedAt": "2026-12-02",
     "breadcrumb": "Arthritis peer support",
     "sources": [
@@ -9348,10 +9352,6 @@
       {
         "name": "NHS: Living with rheumatoid arthritis",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
-      },
-      {
-        "name": "NRAS: Get support",
-        "url": "https://nras.org.uk/get-support/"
       }
     ],
     "faqs": [
@@ -9361,11 +9361,11 @@
       },
       {
         "q": "How do I join a local peer support group for joint pain?",
-        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. NRAS lists local groups on its website. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
+        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
       },
       {
         "q": "Are arthritis peer support groups free?",
-        "a": "Our Connect Groups are free to join, and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
+        "a": "Our Connect Groups are free to join. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
       },
       {
         "q": "What happens at a peer support group?",
@@ -9373,7 +9373,7 @@
       },
       {
         "q": "Is arthritis peer support available online?",
-        "a": "Yes. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
+        "a": "Yes. Our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
       },
       {
         "q": "Can peer support help if I have just been diagnosed?",

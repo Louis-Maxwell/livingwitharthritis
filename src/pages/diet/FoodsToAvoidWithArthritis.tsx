@@ -246,6 +246,7 @@ export default function FoodsToAvoidWithArthritis() {
               alt="An assortment of ultra-processed foods, sugary drinks and biscuits on a kitchen counter"
               className="w-full h-auto object-cover"
               loading="eager"
+              fetchPriority="high"
               decoding="async"
               width={1600}
               height={900}

@@ -326,10 +326,10 @@ export const faqArticles: FaqArticle[] = [
     title: 'Arthritis Support Groups in the UK',
     question: 'Where can I find arthritis support groups in the UK?',
     quickAnswer:
-      'Local hospital rheumatology services also run groups.',
+      'Living With Arthritis runs free Connect Groups, online and in person, each run by a physiotherapist. Local hospital rheumatology services also run groups.',
     sections: [
-      
-      { heading: 'Online Communities', content: "Facebook groups (search for arthritis support groups and check the group is moderated), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA)." },
+      { heading: 'Living With Arthritis Connect Groups', content: 'Our Connect Groups are free peer support groups, meeting online or in person, each with up to 30 people and run by a physiotherapist. Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation.' },
+      { heading: 'Online Communities', content: 'Moderated online communities and patient forums can help you connect with others, including condition-specific communities. Check who runs a group before sharing personal or medical details.' },
       { heading: 'UK healthcare & Hospital Services', content: 'Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.' },
       { heading: 'Benefits of Support Groups', content: 'Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.' },
     ],

@@ -297,6 +297,7 @@ export default function KneeOsteoarthritisExercises() {
             alt="Woman performing a seated quadriceps strengthening exercise"
             className="w-full h-auto rounded-lg shadow-lg"
             loading="eager"
+            fetchPriority="high"
             decoding="async"
             width={1600}
             height={900}

@@ -213,6 +213,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
               alt="Close-up of a person interlacing their fingers about to crack their knuckles"
               className="w-full h-auto object-cover"
               loading="eager"
+              fetchPriority="high"
               decoding="async"
               width={1600}
               height={900}

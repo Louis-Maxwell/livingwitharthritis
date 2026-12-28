@@ -9,7 +9,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { SUPPORT_PAGES } from "../src/data/supportPages";
 import { FREE_RESOURCES_FAQS } from "../src/data/freeResourcesFaqs";
-import { ANSWER_GUIDES } from "../src/data/answerGuides";
+import { ANSWER_GUIDES, NEWLY_DIAGNOSED_SUPPORT_FAQ } from "../src/data/answerGuides";
 import { NIMT_GUIDES } from "../src/data/nimtGuides";
 import { EXERCISE_GUIDES } from "../src/data/exerciseGuides";
 import { ROUND2_GUIDES } from "../src/data/round2Guides";
@@ -24,7 +24,6 @@ const data = JSON.parse(readFileSync(PATH, "utf8")) as Record<string, Record<str
 const SOURCES: Record<string, { name: string; url: string }[]> = {
   "/helpline": [
     { name: "Living With Arthritis: About us", url: "https://livingwitharthritis.org.uk/about" },
-    { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" },
     { name: "Carers UK: Helpline and other support", url: "https://www.carersuk.org/help-and-advice/helpline-and-other-support/" },
     { name: "Age UK Advice Line", url: "https://www.ageuk.org.uk/services/age-uk-advice-line/" },
     { name: "Citizens Advice: Contact us", url: "https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" },
@@ -32,7 +31,6 @@ const SOURCES: Record<string, { name: string; url: string }[]> = {
   "/community/connect-groups": [
     { name: "NHS: Living with osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/living-with/" },
     { name: "NHS: Living with rheumatoid arthritis", url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/" },
-    { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" },
   ],
   "/guides/caring-for-someone-with-arthritis": [
     { name: "GOV.UK: Carer's Allowance", url: "https://www.gov.uk/carers-allowance" },
@@ -60,6 +58,7 @@ for (const page of SUPPORT_PAGES) {
     faqs: page.faqs.map((f) => ({ q: f.question, a: f.answer })),
   };
 }
+const PENDING_REVIEW_PATHS = new Set(ROUND4_GUIDES.map((g) => g.path));
 for (const page of [...ANSWER_GUIDES, ...NIMT_GUIDES, ...EXERCISE_GUIDES, ...ROUND2_GUIDES, ...ROUND3_GUIDES, ...ROUND4_GUIDES]) {
   data[page.path] = {
     title: fitSeoTitle(`${page.title} | Living With Arthritis`, { brand: false }),
@@ -70,11 +69,13 @@ for (const page of [...ANSWER_GUIDES, ...NIMT_GUIDES, ...EXERCISE_GUIDES, ...ROU
     breadcrumb: page.breadcrumb,
     sources: page.sources,
     faqs: page.faqs.map((f) => ({ q: f.question, a: f.answer })),
-    ...(REVIEWED[page.path]
+    ...(REVIEWED[page.path] && !PENDING_REVIEW_PATHS.has(page.path)
       ? { reviewedBy: "Louis Maxwell", reviewerCredentials: "HCPC PH128483", lastReviewed: REVIEWED[page.path] }
       : {}),
   };
 }
+const newly = data["/guides/newly-diagnosed"];
+if (newly?.faqs?.length) newly.faqs[0] = { q: NEWLY_DIAGNOSED_SUPPORT_FAQ.question, a: NEWLY_DIAGNOSED_SUPPORT_FAQ.answer };
 const free = data["/guides/free-arthritis-resources-uk"];
 free.faqs = FREE_RESOURCES_FAQS.map((f) => ({ q: f.question, a: f.answer }));
 

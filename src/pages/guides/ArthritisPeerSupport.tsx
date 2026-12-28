@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import AnswerGuideShell from "./AnswerGuideShell";
 import { EXTERNAL_LINK as ext, NHS_OA, NHS_RA } from "@/data/answerGuides";
-import { SRC_NRAS } from "@/data/nimtGuides";
 import { PEER_SUPPORT_PAGE } from "@/data/round4Guides";
 
 export default function ArthritisPeerSupport() {
@@ -22,15 +21,6 @@ export default function ArthritisPeerSupport() {
       </p>
 
       <h2>Other peer support in the UK</h2>
-      <p>If our groups do not suit you, these charities also run free peer support (checked on their own websites on 28 November 2026):</p>
-      <ul>
-        <li>
-          <a href={SRC_NRAS.url} {...ext}>NRAS</a>: JoinTogether online groups and local groups run by volunteers, for people with rheumatoid arthritis.
-        </li>
-        <li>
-          <strong>Arthritis Action</strong>: online groups as part of its self-management support.
-        </li>
-      </ul>
       <p>
         Your GP practice may also be able to help: many practices have a social prescribing link worker who can connect you with local groups and activities, including
         ones that are not arthritis-specific.

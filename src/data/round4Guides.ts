@@ -25,7 +25,7 @@
 import type { AnswerGuideCopy } from "@/data/answerGuides";
 import { NHS_ARTHRITIS, NHS_OA, NHS_RA, NHS_ACTIVITY_ADULTS } from "@/data/answerGuides";
 import { NICE_NG226 } from "@/data/exerciseGuides";
-import { NHS_CARER_ASSESSMENT, SRC_CARERS_UK, SRC_NRAS } from "@/data/nimtGuides";
+import { NHS_CARER_ASSESSMENT, SRC_CARERS_UK } from "@/data/nimtGuides";
 import type { HowToStepInput } from "@/lib/jsonLd";
 
 const CHECKED = "2026-12-02";
@@ -178,10 +178,10 @@ export const PEER_SUPPORT_PAGE: AnswerGuideCopy = {
   h1: "Arthritis peer support groups: how to find and join one",
   breadcrumb: "Arthritis peer support",
   description: "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect Groups work.",
-  answer: "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
+  answer: "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist. The NHS says many people find peer support helps.",
   updatedAt: CHECKED,
-  sourceLabel: "the NHS pages and organisations' own websites listed below",
-  sources: [NHS_OA_LIVING_WITH, NHS_RA_LIVING_WITH, SRC_NRAS],
+  sourceLabel: "the NHS pages listed below",
+  sources: [NHS_OA_LIVING_WITH, NHS_RA_LIVING_WITH],
   faqs: [
     {
       question: "What is a peer support group for arthritis?",
@@ -189,11 +189,11 @@ export const PEER_SUPPORT_PAGE: AnswerGuideCopy = {
     },
     {
       question: "How do I join a local peer support group for joint pain?",
-      answer: "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. NRAS lists local groups on its website. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups.",
+      answer: "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups.",
     },
     {
       question: "Are arthritis peer support groups free?",
-      answer: "Our Connect Groups are free to join, and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine.",
+      answer: "Our Connect Groups are free to join. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine.",
     },
     {
       question: "What happens at a peer support group?",
@@ -201,7 +201,7 @@ export const PEER_SUPPORT_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Is arthritis peer support available online?",
-      answer: "Yes. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home.",
+      answer: "Yes. Our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home.",
     },
     {
       question: "Can peer support help if I have just been diagnosed?",
@@ -218,7 +218,7 @@ export const CARER_PRACTICAL_PAGE: AnswerGuideCopy = {
   description: "Practical ways to support someone with arthritis at home: helping with pain relief and flares, medicines, moving around safely, bad-day plans, and who to call for advice.",
   answer: "Practical support means helping with the things pain and stiffness make hard: pain relief routines agreed with their pharmacist or GP, pacing daily tasks, help during flares, and keeping the home safe to move around. Our helpline (07760 512 084, Monday to Friday, 10am to 4pm) and Carers UK can advise you too.",
   updatedAt: CHECKED,
-  sourceLabel: "the NHS pages and organisations' own websites listed below",
+  sourceLabel: "the NHS pages listed below",
   sources: [NHS_CARER_ASSESSMENT, SRC_CARERS_UK, NHS_OA_LIVING_WITH],
   faqs: [
     {

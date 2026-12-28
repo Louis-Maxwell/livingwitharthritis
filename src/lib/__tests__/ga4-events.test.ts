@@ -2,7 +2,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { trackDonationComplete, trackNewsletterSignup, trackContactSubmit } from "@/lib/analytics";
+import { beginAnalyticsGesture, trackDonationComplete, trackEvent, trackNewsletterSignup, trackContactSubmit } from "@/lib/analytics";
 
 describe("GA4 conversion events", () => {
   beforeEach(() => {
@@ -35,6 +35,35 @@ describe("GA4 conversion events", () => {
     );
     expect(names).toEqual(["purchase"]);
     expect(vi.mocked(window.gtag!).mock.calls[0][2]).toMatchObject({ transaction_id: "txn_test", value: 50, currency: "GBP" });
+  });
+
+  it("emits only helpline_engagement (channel email) for mailto_click", () => {
+    trackEvent("mailto_click", { source: "contact_channel_card" });
+    const calls = vi.mocked(window.gtag!).mock.calls;
+    expect(calls.map(call => call[1])).toEqual(["helpline_engagement"]);
+    expect(calls[0][2]).toMatchObject({ channel: "email", interaction_type: "intent" });
+    expect(calls[0][2]).not.toHaveProperty("source");
+  });
+
+  it("emits only helpline_engagement (channel phone) for tel_click", () => {
+    trackEvent("tel_click", { source: "contact_channel_card" });
+    const calls = vi.mocked(window.gtag!).mock.calls;
+    expect(calls.map(call => call[1])).toEqual(["helpline_engagement"]);
+    expect(calls[0][2]).toMatchObject({ channel: "phone", interaction_type: "intent" });
+    expect(calls[0][2]).not.toHaveProperty("source");
+  });
+
+  it("counts one mailto click once when mailto_click and email_click fire in the same gesture", () => {
+    const click = new MouseEvent("click", { bubbles: true });
+    document.body.addEventListener("click", () => {
+      beginAnalyticsGesture(click);
+      trackEvent("mailto_click", { source: "contact_channel_card" });
+      trackEvent("email_click", { method: "email" });
+    }, { once: true });
+    document.body.dispatchEvent(click);
+    const calls = vi.mocked(window.gtag!).mock.calls;
+    expect(calls.map(call => call[1])).toEqual(["helpline_engagement"]);
+    expect(calls[0][2]).toMatchObject({ channel: "email", interaction_type: "intent" });
   });
 });
 
