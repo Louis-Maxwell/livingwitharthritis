@@ -199,7 +199,7 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   {
     path: "/guides/uk-arthritis-helplines-and-support",
     title: "UK arthritis helplines compared",
-    description: "Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK: numbers, hours and who to call.",
+    description: "NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK: numbers, hours and who to call.",
     cluster: "support",
   },
   {
@@ -247,7 +247,7 @@ export const GUIDE_REGISTRY: GuideEntry[] = [
   {
     path: "/guides/pip-resources-compared",
     title: "PIP help compared",
-    description: "The main sources of free PIP guidance compared: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK.",
+    description: "The main sources of free PIP guidance compared: Living With Arthritis, Citizens Advice, Turn2us and Disability Rights UK.",
     cluster: "support",
   },
   {
@@ -342,5 +342,5 @@ export function getRelatedGuides(currentPath: string, limit = 3): GuideEntry[] {
   const sameCluster = others.filter((g) => g.cluster === current.cluster);
   const otherCluster = others.filter((g) => g.cluster !== current.cluster);
 
-  return [...sameCluster, ...otherCluster].slice(0, limit);
+  return [...sameCluster,...otherCluster].slice(0, limit);
 }
