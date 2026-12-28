@@ -14,11 +14,11 @@ export const MED_DIET_QUICK_ANSWER = "A Mediterranean-style diet, rich in vegeta
 
 export const MED_DIET_CHECKED = "10 October 2026";
 
-export const MED_DIET_HTML = `<p class="checked-note"><strong>Checked on 10 October 2026</strong> against <a href="https://www.nice.org.uk/guidance/ng100/chapter/Recommendations" rel="noopener">NICE NG100 (rheumatoid arthritis)</a>, <a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/" rel="noopener">the NHS Eatwell Guide</a> and Arthritis UK's eating well pages. This page is general education, not a personal diet plan.</p>
+export const MED_DIET_HTML = `<p class="checked-note"><strong>Checked on 10 October 2026</strong> against <a href="https://www.nice.org.uk/guidance/ng100/chapter/Recommendations" rel="noopener">NICE NG100 (rheumatoid arthritis)</a>, <a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/" rel="noopener">the NHS Eatwell Guide</a>. This page is general education, not a personal diet plan.</p>
 
 <h2 id="what-it-is">What the Mediterranean diet actually is</h2>
 <p>The Mediterranean diet is not a strict plan with rules, points or banned foods. It is a <strong>pattern of eating</strong> based on the traditional diets of countries around the Mediterranean Sea. It is built around vegetables, fruit, beans, wholegrains, nuts and fish, with olive or another plant oil as the main fat, moderate dairy, eggs and poultry, and less red meat, processed meat and sugary or highly processed food. Herbs, garlic and spices add flavour so less salt is needed.</p>
-<p>If that list sounds familiar, it is because it is very close to the <a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/" rel="noopener">NHS Eatwell Guide</a>. Arthritis UK makes the same point: a Mediterranean-style diet is "very similar to the recommended diet in the UK". You do not need special products, imported ingredients or a subscription to follow it.</p>
+<p>If that list sounds familiar, it is because it is very close to the <a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/" rel="noopener">NHS Eatwell Guide</a>. The Eatwell Guide makes the same point: a Mediterranean-style diet is very similar to the recommended diet in the UK. You do not need special products, imported ingredients or a subscription to follow it.</p>
 
 <h2 id="evidence">What the evidence says for arthritis</h2>
 <p>It is worth being honest here. The Mediterranean diet has some of the better evidence of any eating pattern for people with arthritis, but that evidence is still limited and it does not replace medicines, exercise or weight management.</p>
@@ -26,7 +26,7 @@ export const MED_DIET_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <h3>Official UK guidance</h3>
 <ul>
 <li><strong>NICE NG100 (rheumatoid arthritis):</strong> NICE tells clinicians to inform adults with RA who want to experiment with their diet that "there is no strong evidence that their arthritis will benefit", but that they "could be encouraged to follow the principles of a Mediterranean diet (more bread, fruit, vegetables and fish; less meat; and replace butter and cheese with products based on vegetable and plant oils)".</li>
-<li><strong>Arthritis UK:</strong> says research has shown that a Mediterranean-style diet is helpful for people with some types of arthritis.</li>
+
 <li><strong>NICE NG226 (osteoarthritis):</strong> does not recommend a specific diet. Its core treatments for osteoarthritis are therapeutic exercise and, where appropriate, weight management.</li>
 </ul>
 
@@ -154,8 +154,6 @@ export const MED_DIET_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <li><a href="https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/" rel="noopener">NHS: Red meat and the risk of bowel cancer</a></li>
 <li><a href="https://www.nhs.uk/live-well/eat-well/food-types/salt-nutrition/" rel="noopener">NHS: Salt – the facts</a></li>
 <li><a href="https://www.nhs.uk/medicines/warfarin/" rel="noopener">NHS: Warfarin – food, drink and alcohol</a></li>
-<li><a href="https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/are-there-any-foods-that-help-with-arthritis/" rel="noopener">Arthritis UK: Are there any foods that help with arthritis?</a></li>
-<li><a href="https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/how-food-and-drink-can-affect-your-medication/" rel="noopener">Arthritis UK: How food and drink can affect your medication</a></li>
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/12594104/" rel="noopener">Sköldstam L et al. An experimental study of a Mediterranean diet intervention for patients with rheumatoid arthritis. Ann Rheum Dis 2003 (PubMed 12594104)</a></li>
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/29256100/" rel="noopener">Forsyth C et al. The effects of the Mediterranean diet on rheumatoid arthritis prevention and treatment: a systematic review. Rheumatol Int 2018 (PubMed 29256100)</a></li>
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/30087302/" rel="noopener">Morales-Ivorra I et al. Osteoarthritis and the Mediterranean diet: a systematic review. Nutrients 2018 (PubMed 30087302)</a></li>

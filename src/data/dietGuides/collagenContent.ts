@@ -14,7 +14,7 @@ export const COLLAGEN_QUICK_ANSWER = "Collagen supplements may slightly help pai
 
 export const COLLAGEN_CHECKED = "10 October 2026";
 
-export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 October 2026</strong> against <a href="https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/complementary-and-alternative-treatments/types-of-complementary-treatments/collagen/" rel="noopener">Arthritis UK's collagen page</a>, <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations" rel="noopener">NICE NG226</a> and the published trials listed below. This page is general education, not a recommendation to buy any product.</p>
+export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 October 2026</strong> against <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations" rel="noopener">NICE NG226</a> and the published trials listed below. This page is general education, not a recommendation to buy any product.</p>
 
 <h2 id="what-is-collagen">What collagen is</h2>
 <p>Collagen is a protein found throughout your body. It gives structure and strength to cartilage, bone, tendons, ligaments and skin. Your body makes its own collagen from the protein you eat, and it needs vitamin C to do this. The NHS lists "maintaining healthy skin, blood vessels, bones and cartilage" among the jobs vitamin C does.</p>
@@ -29,21 +29,21 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <tr><td><strong>Undenatured type II collagen</strong> (often sold as UC-II)</td><td>Collagen kept in its natural structure. Type II is the main collagen in cartilage. It is thought to work by influencing the immune system rather than by supplying building blocks.</td><td>Chicken breastbone cartilage</td></tr>
 </tbody>
 </table>
-<p>You will also see "plant-based collagen" or "vegan collagen". Arthritis UK points out this is not real collagen: it contains ingredients meant to help the body make its own, and there is much less research on it.</p>
+<p>You will also see "plant-based collagen" or "vegan collagen". This is not real collagen: it contains ingredients meant to help the body make its own, and there is much less research on it.</p>
 
 <h2 id="evidence">What the evidence shows</h2>
 <div class="callout"><p><strong>The honest summary:</strong> some trials suggest collagen may slightly improve pain or stiffness for some people with osteoarthritis, but results are inconsistent, products and doses differ, and many studies are small or industry-funded. There is no good evidence that collagen rebuilds damaged cartilage. The NHS does not recommend collagen for arthritis, and NICE does not include it in its osteoarthritis treatments.</p></div>
 
 <h3>Osteoarthritis</h3>
 <ul>
-<li><strong>Arthritis UK</strong> says studies suggest collagen may reduce pain or improve movement for some people, particularly with osteoarthritis, but studies have not all found the same results and there is not enough evidence to recommend it as a routine treatment.</li>
+<li><strong>Published trials</strong> suggest collagen may reduce pain or improve movement for some people, particularly with osteoarthritis, but studies have not all found the same results and there is not enough evidence to recommend it as a routine treatment.</li>
 <li><strong>A 2026 umbrella review</strong> (Ravindran and colleagues) pooled 16 systematic reviews covering 113 trials and almost 8,000 participants on skin and musculoskeletal outcomes. It found some evidence of benefit for osteoarthritis symptoms, but the trials used different types and doses of collagen and measured results in different ways, so firm conclusions are difficult.</li>
 <li><strong>A 2019 meta-analysis</strong> (García-Coronado and colleagues, <em>International Orthopaedics</em>) of placebo-controlled trials found collagen reduced overall osteoarthritis symptom scores and pain on a visual scale. However, when the symptom score was split into parts, only stiffness improved significantly; the pain and function sub-scores did not.</li>
 <li><strong>A 2016 trial of undenatured type II collagen</strong> (Lugo and colleagues, <em>Nutrition Journal</em>) gave 191 people with knee osteoarthritis either 40 mg a day of UC-II, glucosamine plus chondroitin, or placebo for 180 days. The UC-II group did better than both other groups. Two of the authors worked for the company that made the supplement, which is important to know when weighing the result.</li>
 </ul>
 
 <h3>Rheumatoid arthritis</h3>
-<p>Arthritis UK says studies of collagen for rheumatoid arthritis have had mixed results. Some found fewer swollen or tender joints and others found little or no benefit. In one trial that compared type II collagen with methotrexate, both groups improved, but the methotrexate group improved most. Overall, the results are not consistent enough to support collagen as a treatment for RA. Collagen should never be used instead of disease-modifying medicines.</p>
+<p>Studies of collagen for rheumatoid arthritis have had mixed results. Some found fewer swollen or tender joints and others found little or no benefit. In one trial that compared type II collagen with methotrexate, both groups improved, but the methotrexate group improved most. Overall, the results are not consistent enough to support collagen as a treatment for RA. Collagen should never be used instead of disease-modifying medicines.</p>
 
 <h3>What NICE says</h3>
 <p>NICE's osteoarthritis guideline, NG226, does not recommend collagen. Its core treatments are therapeutic exercise, weight management where appropriate, and information and support. It specifically says not to offer glucosamine, explaining there is "no strong evidence of benefit". For rheumatoid arthritis, NICE NG100 says complementary therapies may give some people short-term symptom relief, but there is little or no evidence of long-term benefit.</p>
@@ -68,7 +68,7 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <p>A varied, balanced diet based on the NHS Eatwell Guide covers these naturally. Taking large amounts of vitamin C, more than 1,000mg a day, can cause stomach pain, diarrhoea and wind, and will not boost collagen further.</p>
 
 <h2 id="safety">Is collagen safe?</h2>
-<p>Arthritis UK says studies suggest collagen supplements are safe for most people and serious side effects are uncommon. Reported side effects tend to be mild, such as feeling full or bloated, mild indigestion or an unpleasant taste.</p>
+<p>Studies suggest collagen supplements are safe for most people and serious side effects are uncommon. Reported side effects tend to be mild, such as feeling full or bloated, mild indigestion or an unpleasant taste.</p>
 <p>Collagen may not be suitable if:</p>
 <ul>
 <li><strong>you have a fish or shellfish allergy</strong> (marine collagen) or an egg allergy (some products contain eggshell membrane)</li>
@@ -78,11 +78,11 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 </ul>
 
 <h3>Medicines and interactions</h3>
-<p>Arthritis UK says there are no well-known interactions between collagen and arthritis medicines. The bigger risk is what else is in the product. Many "joint formula" supplements combine collagen with other ingredients, and some of those do matter:</p>
+<p>There are no well-known interactions between collagen and arthritis medicines. The bigger risk is what else is in the product. Many "joint formula" supplements combine collagen with other ingredients, and some of those do matter:</p>
 <ul>
 <li><strong>Warfarin and other anticoagulants:</strong> combination products may contain turmeric (curcumin) or fish oil, which may increase the risk of bleeding with blood thinners. The NHS also advises telling your doctor about any vitamins or supplements before taking warfarin and not taking vitamin K supplements. See our <a href="/blog/turmeric-curcumin-arthritis-evidence">turmeric evidence guide</a> for more on this.</li>
 <li><strong>Methotrexate:</strong> the NHS says not to take vitamin or mineral supplements that contain folic acid (folate) if you already take folic acid prescribed by your doctor, and not to take folic acid on the same day as methotrexate. Some "joint and skin" collagen blends contain added vitamins, so check the label. Turmeric products have also been linked with liver problems, and methotrexate can affect the liver.</li>
-<li><strong>NSAIDs such as ibuprofen and naproxen:</strong> Arthritis UK advises people taking anti-inflammatory painkillers to get medical advice before using fish oil, because it can increase the risk of bleeding. NSAIDs can already cause stomach bleeding on their own.</li>
+<li><strong>NSAIDs such as ibuprofen and naproxen:</strong> People taking anti-inflammatory painkillers should get medical advice before using fish oil, because it can increase the risk of bleeding. NSAIDs can already cause stomach bleeding on their own.</li>
 <li><strong>Glucosamine:</strong> often added to joint products. NICE does not recommend it for osteoarthritis. Ask a pharmacist before taking it with any blood thinner.</li>
 </ul>
 <p>Before you start any supplement, ask your community pharmacist to check the full ingredients list against everything you take, including over-the-counter medicines.</p>
@@ -95,7 +95,7 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <li><strong>Check the label</strong> for the collagen type and source, the amount per serving, other ingredients, and allergy information.</li>
 <li><strong>Be wary of big claims.</strong> Supplements cannot legally claim to treat, prevent or cure a disease. Words like "rebuilds cartilage" or "cures joint pain" are a red flag.</li>
 <li><strong>Start one thing at a time.</strong> If you start collagen, a new exercise programme and a new medicine in the same week, you will not know what made the difference.</li>
-<li><strong>Set a time limit and keep a record.</strong> Arthritis UK notes that most studies followed people for several months. Score your pain, stiffness and function from 0 to 10 each week. If you notice no difference after about 3 months, it is reasonable to stop and spend the money elsewhere.</li>
+<li><strong>Set a time limit and keep a record.</strong> Most studies followed people for several months. Score your pain, stiffness and function from 0 to 10 each week. If you notice no difference after about 3 months, it is reasonable to stop and spend the money elsewhere.</li>
 <li><strong>Keep taking your prescribed treatment.</strong> Collagen must not replace medicines, exercise or other treatment.</li>
 </ol>
 
@@ -131,7 +131,7 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 <p>Take the supplement packaging with you so the clinician can see exactly what you have been taking.</p>
 <h2 id="sources">Sources and further reading</h2>
 <ul>
-<li><a href="https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/complementary-and-alternative-treatments/types-of-complementary-treatments/collagen/" rel="noopener">Arthritis UK: Collagen (reviewed September 2026)</a></li>
+
 <li><a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations" rel="noopener">NICE NG226: Osteoarthritis in over 16s – recommendations</a></li>
 <li><a href="https://www.nice.org.uk/guidance/ng100/chapter/Recommendations" rel="noopener">NICE NG100: Rheumatoid arthritis in adults – diet and complementary therapies</a></li>
 <li><a href="https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-c/" rel="noopener">NHS: Vitamin C</a></li>
@@ -144,10 +144,10 @@ export const COLLAGEN_HTML = `<p class="checked-note"><strong>Checked on 10 Octo
 </ul>`;
 
 export const COLLAGEN_FAQS: { question: string; answer: string }[] = [
-  { question: "Does collagen help arthritis?", answer: "Possibly a little for some people with osteoarthritis, but the evidence is mixed. Some trials and reviews report small improvements in pain or stiffness, while others do not, and products and doses vary. Arthritis UK says there is not enough evidence to recommend collagen as a routine treatment, and the NHS does not recommend it." },
+  { question: "Does collagen help arthritis?", answer: "Possibly a little for some people with osteoarthritis, but the evidence is mixed. Some trials and reviews report small improvements in pain or stiffness, while others do not, and products and doses vary. There is not enough evidence to recommend collagen as a routine treatment, and the NHS does not recommend it." },
   { question: "Can collagen rebuild cartilage?", answer: "No. There is no good evidence that collagen supplements can rebuild cartilage that has already been damaged by arthritis. Be cautious of any product that claims to." },
   { question: "Which type of collagen is used for joints?", answer: "The two forms studied most are hydrolysed collagen (collagen peptides, mainly types I and III, from cow, pig or fish) and undenatured type II collagen (often sold as UC-II, from chicken cartilage). They work differently, so results for one do not apply to the other." },
-  { question: "Does collagen interact with arthritis medicines?", answer: "Arthritis UK says there are no well-known interactions between collagen and arthritis medicines. However, many joint products also contain ingredients such as turmeric, fish oil or glucosamine, which can matter if you take warfarin, other blood thinners, NSAIDs or methotrexate. Ask a pharmacist to check the full ingredients." },
+  { question: "Does collagen interact with arthritis medicines?", answer: "There are no well-known interactions between collagen and arthritis medicines. However, many joint products also contain ingredients such as turmeric, fish oil or glucosamine, which can matter if you take warfarin, other blood thinners, NSAIDs or methotrexate. Ask a pharmacist to check the full ingredients." },
   { question: "Is collagen available on the NHS?", answer: "No. Collagen is a food supplement, not a licensed medicine, and it is not recommended by NICE or the NHS for arthritis. It is not available on prescription." },
   { question: "Is there vegan collagen?", answer: "Real collagen only comes from animals or fish. Products sold as vegan or plant-based collagen contain ingredients meant to help your body make its own collagen, and there is very little research on whether they help joints." },
   { question: "How long should I try collagen for?", answer: "Most studies followed people for several months. If you decide to try it, keep a weekly symptom score and stop if you notice no difference after about 3 months. Never stop prescribed treatment to try a supplement." },
