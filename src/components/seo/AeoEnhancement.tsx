@@ -14,6 +14,8 @@ interface AeoEnhancementProps {
   /** Host emits the combined FAQ graph when false. Visible copy is unchanged. */
   injectSchema?: boolean;
   hideReviewBadge?: boolean;
+  /** The host already renders the same answer directly below its H1. */
+  hideAnswerBox?: boolean;
   /** Optional inline overrides. */
   question?: string;
   answer?: string;
@@ -78,7 +80,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
 
   return (
     <section className="my-8 space-y-6" aria-label="Key information">
-      {!hasPriorityAnswer && question && answer && (
+      {!hasPriorityAnswer && !props.hideAnswerBox && question && answer && (
         <AnswerBox question={question} reviewed={updatedAt}>
           <p>{answer}</p>
         </AnswerBox>

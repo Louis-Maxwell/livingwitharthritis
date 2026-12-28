@@ -1,12 +1,13 @@
 {
   "/exercises": {
+    "updatedAt": "2026-12-28",
     "title": "Arthritis exercises by joint",
     "description": "Free arthritis exercises by joint for knees, hips, hands, shoulders and back, with gentle starting points, pacing tips and advice on when to stop.",
     "quickAnswer": {
       "question": "What are good free physiotherapy exercises for arthritis at home?",
-      "answer": "NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop."
+      "answer": "Helpful home exercises for arthritis include gentle joint movements, tailored strengthening and low-impact activities such as walking or cycling. For osteoarthritis, NICE recommends exercises suited to your needs, including muscle strength and aerobic fitness. Start at a manageable level, adjust if symptoms worsen and ask a physiotherapist if you need guidance."
     },
-    "note": "Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.",
+    "note": "This edition includes a revised Quick Answer, checked against NICE and NHS sources on 28 December 2026 and awaiting clinical review. Published on: 14 June 2026. General information, not a diagnosis or personal treatment plan.",
     "sections": [
       {
         "heading": "When self-care is not enough",

@@ -6,7 +6,7 @@ const page = pages[route];
 describe('Approved 29 November hub edition', () => {
   it('has five sourced questions and honest review status', () => {
     expect(page.faqs).toHaveLength(5);
-    expect(page.note).toContain('Reviewed by Louis Maxwell');
+    expect(page.note).toContain('awaiting clinical review');
     expect(page.sections.every(s => s.sources.length > 0)).toBe(true);
     const head = headDataFor(route);
     expect(head.reviewedBy).toBeUndefined();

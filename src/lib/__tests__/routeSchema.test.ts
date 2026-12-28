@@ -43,11 +43,12 @@ describe("live schema parity", () => {
     expect(defaults).toContain('el.id === "priority-technical-page"');
   });
   it("does not carry an unsupported clinical date onto PIP", () => {
-    expect(recordedRouteReview("/guides/benefits-pip")).toBe("2026-12-27");
+    expect(recordedRouteReview("/guides/benefits-pip")).toBeUndefined();
     const [page] = normaliseRouteSchemaEntries([{ "@type": "MedicalWebPage", reviewedBy: { name: "Louis Maxwell" }, lastReviewed: "2026-11-11" }], "/guides/benefits-pip");
     expect(page).toMatchObject({ "@type": "WebPage" });
-    // The 27 December record covers every published route, benefits pages included.
-    expect(page).toMatchObject({ reviewedBy: { name: "Louis Maxwell" }, lastReviewed: "2026-12-27" });
+    // The 28 December Quick Answer was revised after its recorded review.
+    expect(page).not.toHaveProperty("reviewedBy");
+    expect(page).not.toHaveProperty("lastReviewed");
   });
   it("keeps one app-owned breadcrumb across hydration without changing other page types", () => {
     const staticTrail = { "@type": "BreadcrumbList", itemListElement: [{ name: "Static" }] };

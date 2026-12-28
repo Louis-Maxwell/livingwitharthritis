@@ -14,9 +14,9 @@ const words = (s: string) => s.trim().split(/\s+/).length;
 const data = headData as Record<string, Record<string, unknown>>;
 
 describe("/guides/benefits-pip claim answer", () => {
-  it("has a 40-52 word answer with the claim facts verified against GOV.UK", () => {
+  it("has a 40–55 word answer with the claim facts verified against GOV.UK", () => {
     expect(words(PIP_GUIDE_ANSWER)).toBeGreaterThanOrEqual(40);
-    expect(words(PIP_GUIDE_ANSWER)).toBeLessThanOrEqual(75);
+    expect(words(PIP_GUIDE_ANSWER)).toBeLessThanOrEqual(55);
     for (const fact of ["PIP", "not means-tested", "PIP2", "Adult Disability Payment"]) {
       expect(PIP_GUIDE_ANSWER).toContain(fact);
     }

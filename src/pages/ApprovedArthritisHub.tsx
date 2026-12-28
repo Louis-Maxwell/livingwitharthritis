@@ -46,20 +46,22 @@ export default function ApprovedArthritisHub({ path, children }: { path: PagePat
   const page = (pages as unknown as Record<string, HubPage>)[path];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })) };
   const faqIdPrefix = `hub-faq-${path.replace(/[^a-z0-9]+/gi, '-').replace(/(^-|-$)/g, '')}`;
+  const quickAnswer = page.quickAnswer && (
+    <AnswerBox question={page.quickAnswer.question}>
+      <p>{page.quickAnswer.answer}</p>
+    </AnswerBox>
+  );
+  const answerInHero = path === '/exercises';
   return <>
     <SeoHead title={page.seoTitle ?? page.title} description={page.description} path={path} includeSiteName={!page.seoTitle} />
     {page.faqs.length > 0 && <Helmet><script type="application/ld+json">{JSON.stringify(faq)}</script></Helmet>}
     <Header />
     <main id="main-content">
       <PageBreadcrumb segments={[{ label: page.title }]} />
-      <PageHero title={page.title} subtitle={page.description} />
+      <PageHero title={page.title} subtitle={page.description} lead={answerInHero && quickAnswer ? <div className="quick-answer max-w-3xl">{quickAnswer}</div> : undefined} />
       <div className="container mx-auto max-w-4xl px-6 py-10 space-y-10 text-foreground">
         <aside className="border-l-4 border-primary bg-muted/40 p-5 leading-relaxed" aria-label="Editorial status">{page.note}</aside>
-        {page.quickAnswer && (
-          <AnswerBox question={page.quickAnswer.question}>
-            <p>{page.quickAnswer.answer}</p>
-          </AnswerBox>
-        )}
+        {!answerInHero && quickAnswer}
         <nav aria-label="On this page" className="border rounded-lg p-5 bg-muted/20">
           <h2 className="font-display text-xl font-bold mb-3">On this page</h2>
           <ul className="space-y-2 list-disc pl-5">
