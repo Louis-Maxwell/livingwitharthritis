@@ -107,10 +107,6 @@
       {
         "name": "NHS: Arthritis",
         "url": "https://www.nhs.uk/conditions/arthritis/"
-      },
-      {
-        "name": "Arthritis UK: Osteoarthritis",
-        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
       }
     ],
     "condition": {
@@ -184,10 +180,6 @@
       {
         "name": "NHS: Rheumatoid arthritis treatment",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
-      },
-      {
-        "name": "Arthritis UK: Rheumatoid arthritis information",
-        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/"
       },
       {
         "name": "NICE CKS: Rheumatoid arthritis",
@@ -483,10 +475,6 @@
         "url": "https://www.nhs.uk/symptoms/knee-pain/"
       },
       {
-        "name": "Arthritis UK: Osteoarthritis information",
-        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
-      },
-      {
         "name": "NICE CKS: Osteoarthritis",
         "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
       }
@@ -516,10 +504,6 @@
       {
         "name": "NHS: Osteoarthritis treatment",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
-      },
-      {
-        "name": "Arthritis UK: Osteoarthritis information",
-        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/"
       },
       {
         "name": "NICE CKS: Osteoarthritis",
@@ -849,7 +833,7 @@
     "faqs": [
       {
         "q": "What support is available when you are newly diagnosed with arthritis?",
-        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions), For rheumatoid arthritis, NRAS is on 0800 298 7650."
+        "a": "Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Free charity helplines include ours on 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions), for rheumatoid arthritis, NRAS is on 0800 298 7650."
       },
       {
         "q": "I’ve just been diagnosed — what should I do first?",
@@ -889,7 +873,7 @@
       },
       {
         "q": "How do I find other people with arthritis?",
-        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis."
+        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. NRAS runs online and local groups for rheumatoid arthritis."
       }
     ]
   },
@@ -922,10 +906,6 @@
         "url": "https://www.nice.org.uk/guidance/ng226"
       },
       {
-        "name": "Arthritis UK: Exercise and arthritis",
-        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
-      },
-      {
         "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
         "url": "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report"
       },
@@ -953,10 +933,6 @@
       {
         "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
         "url": "https://www.nice.org.uk/guidance/ng226"
-      },
-      {
-        "name": "Arthritis UK: Exercise and arthritis",
-        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
       },
       {
         "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
@@ -1070,7 +1046,7 @@
     "title": "Free Arthritis Resources: Charity Guides and Tools",
     "description": "Free UK arthritis resources from Living With Arthritis (charity 1218461): home physio exercises, diet advice, PIP claim tools and newly diagnosed…",
     "question": "What free arthritis resources do UK charities offer?",
-    "answer": "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 10am to 4pm. Arthritis UK, NRAS and the NHS also offer free information.",
+    "answer": "Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on 07760 512 084, Monday to Friday, 10am to 4pm. NRAS and the NHS also offer free information.",
     "updatedAt": "2026-11-29",
     "sources": [
       {
@@ -1123,10 +1099,6 @@
       {
         "name": "NICE: Osteoarthritis in over 16s: diagnosis and management (NG226)",
         "url": "https://www.nice.org.uk/guidance/ng226"
-      },
-      {
-        "name": "Arthritis UK: Exercise and arthritis",
-        "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/"
       },
       {
         "name": "GOV.UK / UK Chief Medical Officers: Physical activity guidelines: UK Chief Medical Officers' report",
@@ -1440,7 +1412,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in London?",
-        "a": "London usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'London strength and balance class' or 'London tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "London usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'London strength and balance class' or 'London tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in London?",
@@ -1477,7 +1449,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Birmingham?",
-        "a": "Birmingham usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Birmingham strength and balance class' or 'Birmingham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Birmingham usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Birmingham strength and balance class' or 'Birmingham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Birmingham?",
@@ -1514,7 +1486,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Manchester?",
-        "a": "Manchester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Manchester strength and balance class' or 'Manchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Manchester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Manchester strength and balance class' or 'Manchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Manchester?",
@@ -1551,7 +1523,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Leeds?",
-        "a": "Leeds usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Leeds strength and balance class' or 'Leeds tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Leeds usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Leeds strength and balance class' or 'Leeds tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Leeds?",
@@ -1588,7 +1560,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Glasgow?",
-        "a": "Glasgow usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Glasgow strength and balance class' or 'Glasgow tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Glasgow usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Glasgow strength and balance class' or 'Glasgow tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Glasgow?",
@@ -1625,7 +1597,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Liverpool?",
-        "a": "Liverpool usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Liverpool strength and balance class' or 'Liverpool tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Liverpool usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Liverpool strength and balance class' or 'Liverpool tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Liverpool?",
@@ -1662,7 +1634,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bristol?",
-        "a": "Bristol usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bristol strength and balance class' or 'Bristol tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bristol usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bristol strength and balance class' or 'Bristol tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bristol?",
@@ -1699,7 +1671,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Sheffield?",
-        "a": "Sheffield usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Sheffield strength and balance class' or 'Sheffield tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Sheffield usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Sheffield strength and balance class' or 'Sheffield tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Sheffield?",
@@ -1736,7 +1708,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Edinburgh?",
-        "a": "Edinburgh usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Edinburgh strength and balance class' or 'Edinburgh tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Edinburgh usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Edinburgh strength and balance class' or 'Edinburgh tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Edinburgh?",
@@ -1773,7 +1745,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Cardiff?",
-        "a": "Cardiff usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Cardiff strength and balance class' or 'Cardiff tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Cardiff usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Cardiff strength and balance class' or 'Cardiff tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Cardiff?",
@@ -1810,7 +1782,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Newcastle upon Tyne?",
-        "a": "Newcastle upon Tyne usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Newcastle upon Tyne strength and balance class' or 'Newcastle upon Tyne tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Newcastle upon Tyne usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Newcastle upon Tyne strength and balance class' or 'Newcastle upon Tyne tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Newcastle upon Tyne?",
@@ -1847,7 +1819,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Nottingham?",
-        "a": "Nottingham usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Nottingham strength and balance class' or 'Nottingham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Nottingham usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Nottingham strength and balance class' or 'Nottingham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Nottingham?",
@@ -1884,7 +1856,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Belfast?",
-        "a": "Belfast usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Belfast strength and balance class' or 'Belfast tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Belfast usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Belfast strength and balance class' or 'Belfast tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Belfast?",
@@ -1921,7 +1893,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Leicester?",
-        "a": "Leicester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Leicester strength and balance class' or 'Leicester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Leicester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Leicester strength and balance class' or 'Leicester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Leicester?",
@@ -1958,7 +1930,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Southampton?",
-        "a": "Southampton usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Southampton strength and balance class' or 'Southampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Southampton usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Southampton strength and balance class' or 'Southampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Southampton?",
@@ -1995,7 +1967,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Portsmouth?",
-        "a": "Portsmouth usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Portsmouth strength and balance class' or 'Portsmouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Portsmouth usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Portsmouth strength and balance class' or 'Portsmouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Portsmouth?",
@@ -2032,7 +2004,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Brighton?",
-        "a": "Brighton usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Brighton strength and balance class' or 'Brighton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Brighton usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Brighton strength and balance class' or 'Brighton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Brighton?",
@@ -2069,7 +2041,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Coventry?",
-        "a": "Coventry usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Coventry strength and balance class' or 'Coventry tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Coventry usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Coventry strength and balance class' or 'Coventry tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Coventry?",
@@ -2106,7 +2078,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Hull?",
-        "a": "Hull usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Hull strength and balance class' or 'Hull tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Hull usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Hull strength and balance class' or 'Hull tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Hull?",
@@ -2143,7 +2115,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Plymouth?",
-        "a": "Plymouth usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Plymouth strength and balance class' or 'Plymouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Plymouth usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Plymouth strength and balance class' or 'Plymouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Plymouth?",
@@ -2180,7 +2152,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Stoke-on-Trent?",
-        "a": "Stoke-on-Trent usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Stoke-on-Trent strength and balance class' or 'Stoke-on-Trent tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Stoke-on-Trent usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Stoke-on-Trent strength and balance class' or 'Stoke-on-Trent tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Stoke-on-Trent?",
@@ -2217,7 +2189,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Wolverhampton?",
-        "a": "Wolverhampton usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Wolverhampton strength and balance class' or 'Wolverhampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Wolverhampton usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Wolverhampton strength and balance class' or 'Wolverhampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Wolverhampton?",
@@ -2254,7 +2226,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Derby?",
-        "a": "Derby usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Derby strength and balance class' or 'Derby tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Derby usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Derby strength and balance class' or 'Derby tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Derby?",
@@ -2291,7 +2263,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Swansea?",
-        "a": "Swansea usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Swansea strength and balance class' or 'Swansea tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Swansea usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Swansea strength and balance class' or 'Swansea tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Swansea?",
@@ -2328,7 +2300,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Sunderland?",
-        "a": "Sunderland usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Sunderland strength and balance class' or 'Sunderland tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Sunderland usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Sunderland strength and balance class' or 'Sunderland tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Sunderland?",
@@ -2365,7 +2337,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Oxford?",
-        "a": "Oxford usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Oxford strength and balance class' or 'Oxford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Oxford usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Oxford strength and balance class' or 'Oxford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Oxford?",
@@ -2402,7 +2374,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Cambridge?",
-        "a": "Cambridge usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Cambridge strength and balance class' or 'Cambridge tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Cambridge usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Cambridge strength and balance class' or 'Cambridge tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Cambridge?",
@@ -2439,7 +2411,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in York?",
-        "a": "York usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'York strength and balance class' or 'York tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "York usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'York strength and balance class' or 'York tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in York?",
@@ -2476,7 +2448,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Oswestry?",
-        "a": "Oswestry usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Oswestry strength and balance class' or 'Oswestry tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Oswestry usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Oswestry strength and balance class' or 'Oswestry tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Oswestry?",
@@ -2513,7 +2485,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Shrewsbury?",
-        "a": "Shrewsbury usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Shrewsbury strength and balance class' or 'Shrewsbury tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Shrewsbury usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Shrewsbury strength and balance class' or 'Shrewsbury tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Shrewsbury?",
@@ -2550,7 +2522,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Reading?",
-        "a": "Reading usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Reading strength and balance class' or 'Reading tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Reading usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Reading strength and balance class' or 'Reading tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Reading?",
@@ -2587,7 +2559,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Milton Keynes?",
-        "a": "Milton Keynes usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Milton Keynes strength and balance class' or 'Milton Keynes tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Milton Keynes usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Milton Keynes strength and balance class' or 'Milton Keynes tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Milton Keynes?",
@@ -2624,7 +2596,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Aberdeen?",
-        "a": "Aberdeen usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Aberdeen strength and balance class' or 'Aberdeen tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Aberdeen usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Aberdeen strength and balance class' or 'Aberdeen tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Aberdeen?",
@@ -2661,7 +2633,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Dundee?",
-        "a": "Dundee usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Dundee strength and balance class' or 'Dundee tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Dundee usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Dundee strength and balance class' or 'Dundee tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Dundee?",
@@ -2698,7 +2670,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Norwich?",
-        "a": "Norwich usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Norwich strength and balance class' or 'Norwich tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Norwich usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Norwich strength and balance class' or 'Norwich tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Norwich?",
@@ -2735,7 +2707,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Exeter?",
-        "a": "Exeter usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Exeter strength and balance class' or 'Exeter tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Exeter usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Exeter strength and balance class' or 'Exeter tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Exeter?",
@@ -2772,7 +2744,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bournemouth?",
-        "a": "Bournemouth usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bournemouth strength and balance class' or 'Bournemouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bournemouth usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bournemouth strength and balance class' or 'Bournemouth tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bournemouth?",
@@ -2809,7 +2781,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bradford?",
-        "a": "Bradford usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bradford strength and balance class' or 'Bradford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bradford usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bradford strength and balance class' or 'Bradford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bradford?",
@@ -2846,7 +2818,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bolton?",
-        "a": "Bolton usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bolton strength and balance class' or 'Bolton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bolton usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bolton strength and balance class' or 'Bolton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bolton?",
@@ -2883,7 +2855,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Stockport?",
-        "a": "Stockport usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Stockport strength and balance class' or 'Stockport tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Stockport usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Stockport strength and balance class' or 'Stockport tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Stockport?",
@@ -2920,7 +2892,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Preston?",
-        "a": "Preston usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Preston strength and balance class' or 'Preston tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Preston usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Preston strength and balance class' or 'Preston tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Preston?",
@@ -2957,7 +2929,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Blackpool?",
-        "a": "Blackpool usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Blackpool strength and balance class' or 'Blackpool tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Blackpool usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Blackpool strength and balance class' or 'Blackpool tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Blackpool?",
@@ -2994,7 +2966,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Blackburn?",
-        "a": "Blackburn usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Blackburn strength and balance class' or 'Blackburn tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Blackburn usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Blackburn strength and balance class' or 'Blackburn tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Blackburn?",
@@ -3031,7 +3003,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Lincoln?",
-        "a": "Lincoln usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Lincoln strength and balance class' or 'Lincoln tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Lincoln usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Lincoln strength and balance class' or 'Lincoln tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Lincoln?",
@@ -3068,7 +3040,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Peterborough?",
-        "a": "Peterborough usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Peterborough strength and balance class' or 'Peterborough tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Peterborough usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Peterborough strength and balance class' or 'Peterborough tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Peterborough?",
@@ -3105,7 +3077,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Northampton?",
-        "a": "Northampton usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Northampton strength and balance class' or 'Northampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Northampton usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Northampton strength and balance class' or 'Northampton tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Northampton?",
@@ -3142,7 +3114,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Ipswich?",
-        "a": "Ipswich usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Ipswich strength and balance class' or 'Ipswich tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Ipswich usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Ipswich strength and balance class' or 'Ipswich tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Ipswich?",
@@ -3179,7 +3151,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Colchester?",
-        "a": "Colchester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Colchester strength and balance class' or 'Colchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Colchester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Colchester strength and balance class' or 'Colchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Colchester?",
@@ -3216,7 +3188,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Southend-on-Sea?",
-        "a": "Southend-on-Sea usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Southend-on-Sea strength and balance class' or 'Southend-on-Sea tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Southend-on-Sea usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Southend-on-Sea strength and balance class' or 'Southend-on-Sea tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Southend-on-Sea?",
@@ -3253,7 +3225,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bedford?",
-        "a": "Bedford usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bedford strength and balance class' or 'Bedford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bedford usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bedford strength and balance class' or 'Bedford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bedford?",
@@ -3290,7 +3262,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Swindon?",
-        "a": "Swindon usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Swindon strength and balance class' or 'Swindon tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Swindon usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Swindon strength and balance class' or 'Swindon tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Swindon?",
@@ -3327,7 +3299,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Cheltenham?",
-        "a": "Cheltenham usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Cheltenham strength and balance class' or 'Cheltenham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Cheltenham usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Cheltenham strength and balance class' or 'Cheltenham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Cheltenham?",
@@ -3364,7 +3336,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Worcester?",
-        "a": "Worcester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Worcester strength and balance class' or 'Worcester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Worcester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Worcester strength and balance class' or 'Worcester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Worcester?",
@@ -3401,7 +3373,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Bath?",
-        "a": "Bath usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Bath strength and balance class' or 'Bath tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Bath usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Bath strength and balance class' or 'Bath tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Bath?",
@@ -3438,7 +3410,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Winchester?",
-        "a": "Winchester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Winchester strength and balance class' or 'Winchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Winchester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Winchester strength and balance class' or 'Winchester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Winchester?",
@@ -3475,7 +3447,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Chichester?",
-        "a": "Chichester usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Chichester strength and balance class' or 'Chichester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Chichester usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Chichester strength and balance class' or 'Chichester tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Chichester?",
@@ -3512,7 +3484,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Guildford?",
-        "a": "Guildford usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Guildford strength and balance class' or 'Guildford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Guildford usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Guildford strength and balance class' or 'Guildford tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Guildford?",
@@ -3549,7 +3521,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Stirling?",
-        "a": "Stirling usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Stirling strength and balance class' or 'Stirling tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Stirling usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Stirling strength and balance class' or 'Stirling tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Stirling?",
@@ -3586,7 +3558,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Inverness?",
-        "a": "Inverness usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Inverness strength and balance class' or 'Inverness tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Inverness usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Inverness strength and balance class' or 'Inverness tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Inverness?",
@@ -3623,7 +3595,7 @@
       },
       {
         "q": "Are there free arthritis exercise classes in Wrexham?",
-        "a": "Wrexham usually has options through NHS falls-prevention programmes, local council leisure schemes, Age UK, and Arthritis UK (formerly Versus Arthritis) groups. Search 'Wrexham strength and balance class' or 'Wrexham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
+        "a": "Wrexham usually has options through NHS falls-prevention programmes, local council leisure schemes and Age UK. Search 'Wrexham strength and balance class' or 'Wrexham tai chi for arthritis' — your GP practice or local library often maintain lists. Our online Tai Chi hub is free and joint-friendly if travelling is difficult."
       },
       {
         "q": "How do I claim PIP for arthritis if I live in Wrexham?",
@@ -7511,7 +7483,7 @@
         "a": "There is no guaranteed timescale. In the main RA trial, differences between groups only showed in the second half of the 12 weeks. Give it at least 3 months, keep a simple symptom record and discuss it with your healthcare team."
       }
     ],
-    "bodyHtml": "<p class=\"checked-note\"><strong>Checked on 10 October 2026</strong> against <a href=\"https://www.nice.org.uk/guidance/ng100/chapter/Recommendations\" rel=\"noopener\">NICE NG100 (rheumatoid arthritis)</a>, <a href=\"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/\" rel=\"noopener\">the NHS Eatwell Guide</a> and Arthritis UK's eating well pages. This page is general education, not a personal diet plan.</p>\n\n<h2 id=\"what-it-is\">What the Mediterranean diet actually is</h2>\n<p>The Mediterranean diet is not a strict plan with rules, points or banned foods. It is a <strong>pattern of eating</strong> based on the traditional diets of countries around the Mediterranean Sea. It is built around vegetables, fruit, beans, wholegrains, nuts and fish, with olive or another plant oil as the main fat, moderate dairy, eggs and poultry, and less red meat, processed meat and sugary or highly processed food. Herbs, garlic and spices add flavour so less salt is needed.</p>\n<p>If that list sounds familiar, it is because it is very close to the <a href=\"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/\" rel=\"noopener\">NHS Eatwell Guide</a>. Arthritis UK makes the same point: a Mediterranean-style diet is \"very similar to the recommended diet in the UK\". You do not need special products, imported ingredients or a subscription to follow it.</p>\n\n<h2 id=\"evidence\">What the evidence says for arthritis</h2>\n<p>It is worth being honest here. The Mediterranean diet has some of the better evidence of any eating pattern for people with arthritis, but that evidence is still limited and it does not replace medicines, exercise or weight management.</p>\n\n<h3>Official UK guidance</h3>\n<ul>\n<li><strong>NICE NG100 (rheumatoid arthritis):</strong> NICE tells clinicians to inform adults with RA who want to experiment with their diet that \"there is no strong evidence that their arthritis will benefit\", but that they \"could be encouraged to follow the principles of a Mediterranean diet (more bread, fruit, vegetables and fish; less meat; and replace butter and cheese with products based on vegetable and plant oils)\".</li>\n<li><strong>Arthritis UK:</strong> says research has shown that a Mediterranean-style diet is helpful for people with some types of arthritis.</li>\n<li><strong>NICE NG226 (osteoarthritis):</strong> does not recommend a specific diet. Its core treatments for osteoarthritis are therapeutic exercise and, where appropriate, weight management.</li>\n</ul>\n\n<h3>Key studies</h3>\n<ul>\n<li><strong>A Swedish randomised trial in rheumatoid arthritis</strong> (Sköldstam and colleagues, <em>Annals of the Rheumatic Diseases</em>, 2003) compared a Mediterranean diet with an ordinary Western diet for 12 weeks in 51 people with RA on stable medicines. The Mediterranean group had a small reduction in disease activity and better physical function and vitality. It was a small, short study.</li>\n<li><strong>A systematic review in rheumatoid arthritis</strong> (Forsyth and colleagues, <em>Rheumatology International</em>, 2018) found only four studies that met its criteria. It reported benefits for pain and physical function, but concluded there was not enough evidence to recommend the diet widely for preventing RA.</li>\n<li><strong>A systematic review in osteoarthritis</strong> (Morales-Ivorra and colleagues, <em>Nutrients</em>, 2018) found just three studies. Higher adherence was linked with better quality of life, but the authors said the evidence was limited and longer trials were needed.</li>\n<li><strong>A Cochrane review of diets for rheumatoid arthritis</strong> (Hagen and colleagues, 2009) found the effects of dietary changes, including Mediterranean diets, were uncertain because the trials were small and of low quality.</li>\n</ul>\n\n<div class=\"callout\"><p><strong>The honest summary:</strong> a Mediterranean-style diet may help some people with inflammatory arthritis a little and fits UK healthy-eating advice. It is not a cure, results vary, and you should never stop or change prescribed medicines because of a diet.</p></div>\n\n<h2 id=\"why-it-matters\">Why it is worth doing even if joint benefits are modest</h2>\n<p>The strongest reasons to eat this way are not only about joints:</p>\n<ul>\n<li><strong>Heart health.</strong> People with inflammatory arthritis, such as rheumatoid arthritis, have a higher risk of heart and circulatory disease. Eating more fibre, oily fish and unsaturated fats, and less saturated fat and salt, is standard NHS advice for protecting the heart.</li>\n<li><strong>Weight.</strong> For osteoarthritis, NICE says any weight loss is likely to help people living with overweight or obesity, and a filling, high-fibre pattern can make that easier. See our <a href=\"/blog/arthritis-and-weight-loss-uk\">healthy weight guide</a>.</li>\n<li><strong>It is flexible.</strong> Nothing is completely banned, so it is easier to keep going for years rather than weeks.</li>\n</ul>\n\n<h2 id=\"build-a-plate\">How to build a Mediterranean-style plate</h2>\n<p>A simple way to start is to use your plate as a guide, in line with the Eatwell Guide:</p>\n<ul>\n<li><strong>About half the plate:</strong> vegetables or salad, with fruit for dessert or snacks.</li>\n<li><strong>About a quarter:</strong> wholegrain starchy food, such as wholemeal bread, brown rice, wholewheat pasta, bulgur wheat, new potatoes with skins or oats.</li>\n<li><strong>About a quarter:</strong> protein, such as fish, beans, lentils, chickpeas, eggs, chicken or tofu.</li>\n<li><strong>A small amount of fat:</strong> olive or rapeseed oil for cooking and dressing.</li>\n<li><strong>Flavour:</strong> garlic, onions, lemon, herbs and spices instead of extra salt.</li>\n</ul>\n\n<h2 id=\"eat-more-less\">What to eat more of and less of</h2>\n<table>\n<thead><tr><th>Eat more often</th><th>Eat in moderation</th><th>Eat less often</th></tr></thead>\n<tbody>\n<tr><td>Vegetables, salad and fruit (fresh, frozen or tinned in juice or water)</td><td>Cheese, yoghurt and milk (choose lower-fat and lower-sugar options where you can)</td><td>Red meat such as beef, lamb and pork</td></tr>\n<tr><td>Beans, lentils, chickpeas and peas</td><td>Eggs</td><td>Processed meat such as bacon, ham, sausages and salami</td></tr>\n<tr><td>Wholegrain bread, oats, brown rice, wholewheat pasta</td><td>Chicken and turkey</td><td>Butter, lard, ghee and cream</td></tr>\n<tr><td>Oily fish such as salmon, sardines, mackerel, trout, pilchards and herring</td><td>Unsalted nuts and seeds (a small handful)</td><td>Sugary drinks, sweets, biscuits, cakes and pastries</td></tr>\n</tbody>\n</table>\n<p><strong>Useful NHS numbers:</strong></p>\n<ul>\n<li><strong>Fish:</strong> at least 2 portions a week, 1 of which should be oily. A portion is around 140g. Women who have not been through the menopause, including those trying for a baby, pregnant or breastfeeding, should have no more than 2 portions of oily fish a week. Tuna does not count as oily fish.</li>\n<li><strong>Red and processed meat:</strong> if you eat more than 90g (cooked weight) a day, the NHS recommends cutting down to 70g.</li>\n<li><strong>Salt:</strong> adults should have no more than 6g a day, around 1 level teaspoon.</li>\n<li><strong>Alcohol:</strong> the UK low-risk guideline is no more than 14 units a week, spread over 3 or more days. Wine is part of some traditional Mediterranean diets, but you do not need to drink to follow the pattern. See the medicine notes below.</li>\n</ul>\n<p>If you think a particular food makes your symptoms worse, read our guide to <a href=\"/blog/foods-to-avoid-with-arthritis\">foods that may trigger symptoms</a> before cutting anything out. It explains how to test a suspected food safely without losing important nutrients.</p>\n\n<h2 id=\"shopping-list\">A UK shopping list</h2>\n<p>Everything here is in ordinary UK supermarkets and discounters, and own-brand is fine.</p>\n<ul>\n<li><strong>Fresh:</strong> onions, garlic, carrots, peppers, tomatoes, salad leaves, broccoli, apples, bananas, oranges, plain yoghurt, milk, eggs and a block of feta or mature cheddar.</li>\n<li><strong>Freezer:</strong> peas, spinach, mixed vegetables, berries and fish fillets.</li>\n<li><strong>Cupboard:</strong> olive or rapeseed oil; tinned tomatoes, chickpeas, beans and lentils; tinned sardines, mackerel or salmon; porridge oats, wholewheat pasta, brown rice or bulgur wheat; wholemeal bread; unsalted nuts and seeds; dried herbs, cumin, paprika and lower-salt stock cubes.</li>\n</ul>\n\n<h2 id=\"seven-day-plan\">A sample 7-day Mediterranean-style week</h2>\n<p>This is an example to show what the pattern looks like with everyday UK food. It is <strong>not a calorie-counted plan</strong>. Portion sizes depend on your age, size, activity and goals. If you have diabetes, kidney disease, coeliac disease, gout, a history of eating problems, unplanned weight loss or other medical needs, ask your GP for a referral to a registered dietitian for advice that fits you.</p>\n<table>\n<thead><tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Evening meal</th></tr></thead>\n<tbody>\n<tr><td>Monday</td><td>Porridge with sliced banana and a spoon of seeds</td><td>Lentil and vegetable soup with wholemeal bread</td><td>Baked salmon, new potatoes with skins, broccoli and peas</td></tr>\n<tr><td>Tuesday</td><td>Plain yoghurt with frozen berries and oats</td><td>Wholemeal pitta with hummus, salad and a hard-boiled egg</td><td>Chickpea, spinach and tomato stew with brown rice</td></tr>\n<tr><td>Wednesday</td><td>Wholemeal toast with peanut butter and an apple</td><td>Leftover chickpea stew</td><td>Chicken and vegetable tray bake with olive oil and herbs, with bulgur wheat</td></tr>\n<tr><td>Thursday</td><td>Scrambled eggs with tomatoes on wholemeal toast</td><td>Sardines on toast with salad</td><td>Wholewheat pasta with tomato, courgette and bean sauce and a little cheese</td></tr>\n<tr><td>Friday</td><td>Porridge with grated apple and cinnamon</td><td>Tuna, sweetcorn and bean salad</td><td>Baked white fish with roasted peppers, onions and potatoes</td></tr>\n<tr><td>Saturday</td><td>Yoghurt, fruit and a handful of unsalted nuts</td><td>Vegetable omelette with salad</td><td>Homemade bean chilli with brown rice and a side salad</td></tr>\n<tr><td>Sunday</td><td>Wholemeal toast with mashed avocado or tomato</td><td>Leftover chilli in a jacket potato</td><td>Roast chicken with plenty of vegetables, gravy made with less salt, and fruit for pudding</td></tr>\n</tbody>\n</table>\n<p><strong>Snack ideas:</strong> fruit, a small handful of unsalted nuts, plain yoghurt, carrot sticks with hummus, or oatcakes. For a full planner with a shopping list and batch-cooking tips, see our <a href=\"/blog/arthritis-meal-planning-uk\">meal plans for arthritis</a>.</p>\n\n<h2 id=\"hands\">Making it easier when your joints hurt</h2>\n<ul>\n<li><strong>Use ready-prepared veg.</strong> Frozen chopped onions, pre-cut stir-fry packs and bagged salads save painful chopping.</li>\n<li><strong>Cook once, eat twice.</strong> Soups, stews, chilli and tray bakes reheat well. Freeze portions on a good day for a flare day.</li>\n<li><strong>Open tins safely.</strong> Ring-pull tins, an electric or lever tin opener and a jar opener reduce strain on the hands.</li>\n<li><strong>Keep a flare-day shelf</strong> of tinned fish, beans, oats and frozen veg.</li>\n</ul>\n\n<h2 id=\"budget\">Eating this way on a budget</h2>\n<p>You do not need expensive olive oil or fresh fish every day. Rapeseed oil is an unsaturated oil the NHS lists alongside olive oil and is usually cheaper. Tinned sardines, mackerel and pilchards count towards your fish portions. Dried or tinned beans and lentils are among the cheapest sources of protein and fibre, and frozen vegetables are as nutritious as fresh. If you are struggling to afford food, Citizens Advice can check whether you are getting all the help you are entitled to.</p>\n\n<h2 id=\"medicines\">Medicines and safety notes</h2>\n<p>Changing to a Mediterranean-style diet is safe for most people, but a few points matter if you take arthritis or other medicines:</p>\n<ul>\n<li><strong>Warfarin:</strong> foods high in vitamin K, such as broccoli, spinach and other green leafy vegetables, can affect how warfarin works. The NHS says you can still eat them, but talk to your warfarin clinic before making big changes, and aim to keep the amount you eat fairly steady from week to week. Do not take vitamin K supplements, and avoid cranberry and grapefruit juice while on warfarin.</li>\n<li><strong>Methotrexate:</strong> alcohol and methotrexate can both affect the liver. If wine is part of your idea of a Mediterranean diet, check with your rheumatology team how much, if any, is safe for you.</li>\n<li><strong>NSAIDs such as ibuprofen and naproxen:</strong> take them with or after food as your leaflet advises. A healthy diet does not replace any stomach protection you are prescribed.</li>\n<li><strong>Diabetes medicines:</strong> large changes to carbohydrate intake can affect blood glucose. Speak to your diabetes team or GP first.</li>\n<li><strong>Kidney disease:</strong> lots of beans, nuts, tomatoes and some salt substitutes can be high in potassium or phosphate. Ask your kidney team or dietitian.</li>\n</ul>\n<p>This is a food pattern, not a supplement plan. Ask a pharmacist to check any supplement, such as fish oil or turmeric, against your medicines first. Our <a href=\"/blog/arthritis-and-omega-3-fish-oil\">omega-3 evidence review</a> covers fish oil safety in detail.</p>\n\n<h2 id=\"first-steps\">Five small first steps</h2>\n<ol>\n<li>Swap butter for an olive or rapeseed oil spread, or use oil for cooking.</li>\n<li>Add one extra portion of vegetables to your main meal each day.</li>\n<li>Have one meal with tinned or fresh oily fish this week.</li>\n<li>Replace one meat meal with beans, lentils or chickpeas.</li>\n<li>Switch white bread, pasta or rice to wholegrain versions, one at a time.</li>\n</ol>\n<p>Small changes kept up for months matter more than a perfect week. Read our <a href=\"/blog/anti-inflammatory-diet\">anti-inflammatory diet guide</a> for how this pattern compares with other \"anti-inflammatory\" eating advice.</p>\n\n<h2 id=\"tracking\">How to tell if it is helping you</h2>\n<p>Effects on joints are usually modest and slow, so keep a simple record. Once a week, score pain, stiffness and fatigue from 0 to 10, and note flares, medicine changes, sleep and activity, since these affect symptoms too. Give it at least 3 months and take your notes to your next appointment. You may also notice benefits in energy, digestion, weight or blood pressure.</p>\n\n<h2 id=\"when-to-get-help\">When to get medical help</h2>\n<p>Diet changes should not delay medical care. Speak to your GP, rheumatology team or NHS 111 if:</p>\n<ul>\n<li>you have a hot, red, swollen joint, especially with a fever or feeling unwell. Call 999 or go to A&amp;E if you feel very unwell</li>\n<li>your joint pain, swelling or stiffness is getting worse despite your treatment</li>\n<li>you are losing weight without trying, or have lost your appetite</li>\n<li>you have ongoing diarrhoea, blood in your poo, or stomach pain after changing your diet</li>\n<li>you want individual advice because of diabetes, kidney disease, food allergies, coeliac disease or another condition. Ask your GP about a referral to an NHS dietitian</li>\n</ul>"
+    "bodyHtml": "<p class=\"checked-note\"><strong>Checked on 10 October 2026</strong> against <a href=\"https://www.nice.org.uk/guidance/ng100/chapter/Recommendations\" rel=\"noopener\">NICE NG100 (rheumatoid arthritis)</a>, <a href=\"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/\" rel=\"noopener\">the NHS Eatwell Guide</a>. This page is general education, not a personal diet plan.</p>\n\n<h2 id=\"what-it-is\">What the Mediterranean diet actually is</h2>\n<p>The Mediterranean diet is not a strict plan with rules, points or banned foods. It is a <strong>pattern of eating</strong> based on the traditional diets of countries around the Mediterranean Sea. It is built around vegetables, fruit, beans, wholegrains, nuts and fish, with olive or another plant oil as the main fat, moderate dairy, eggs and poultry, and less red meat, processed meat and sugary or highly processed food. Herbs, garlic and spices add flavour so less salt is needed.</p>\n<p>If that list sounds familiar, it is because it is very close to the <a href=\"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/\" rel=\"noopener\">NHS Eatwell Guide</a>. The Eatwell Guide makes the same point: a Mediterranean-style diet is very similar to the recommended diet in the UK. You do not need special products, imported ingredients or a subscription to follow it.</p>\n\n<h2 id=\"evidence\">What the evidence says for arthritis</h2>\n<p>It is worth being honest here. The Mediterranean diet has some of the better evidence of any eating pattern for people with arthritis, but that evidence is still limited and it does not replace medicines, exercise or weight management.</p>\n\n<h3>Official UK guidance</h3>\n<ul>\n<li><strong>NICE NG100 (rheumatoid arthritis):</strong> NICE tells clinicians to inform adults with RA who want to experiment with their diet that \"there is no strong evidence that their arthritis will benefit\", but that they \"could be encouraged to follow the principles of a Mediterranean diet (more bread, fruit, vegetables and fish; less meat; and replace butter and cheese with products based on vegetable and plant oils)\".</li>\n\n<li><strong>NICE NG226 (osteoarthritis):</strong> does not recommend a specific diet. Its core treatments for osteoarthritis are therapeutic exercise and, where appropriate, weight management.</li>\n</ul>\n\n<h3>Key studies</h3>\n<ul>\n<li><strong>A Swedish randomised trial in rheumatoid arthritis</strong> (Sköldstam and colleagues, <em>Annals of the Rheumatic Diseases</em>, 2003) compared a Mediterranean diet with an ordinary Western diet for 12 weeks in 51 people with RA on stable medicines. The Mediterranean group had a small reduction in disease activity and better physical function and vitality. It was a small, short study.</li>\n<li><strong>A systematic review in rheumatoid arthritis</strong> (Forsyth and colleagues, <em>Rheumatology International</em>, 2018) found only four studies that met its criteria. It reported benefits for pain and physical function, but concluded there was not enough evidence to recommend the diet widely for preventing RA.</li>\n<li><strong>A systematic review in osteoarthritis</strong> (Morales-Ivorra and colleagues, <em>Nutrients</em>, 2018) found just three studies. Higher adherence was linked with better quality of life, but the authors said the evidence was limited and longer trials were needed.</li>\n<li><strong>A Cochrane review of diets for rheumatoid arthritis</strong> (Hagen and colleagues, 2009) found the effects of dietary changes, including Mediterranean diets, were uncertain because the trials were small and of low quality.</li>\n</ul>\n\n<div class=\"callout\"><p><strong>The honest summary:</strong> a Mediterranean-style diet may help some people with inflammatory arthritis a little and fits UK healthy-eating advice. It is not a cure, results vary, and you should never stop or change prescribed medicines because of a diet.</p></div>\n\n<h2 id=\"why-it-matters\">Why it is worth doing even if joint benefits are modest</h2>\n<p>The strongest reasons to eat this way are not only about joints:</p>\n<ul>\n<li><strong>Heart health.</strong> People with inflammatory arthritis, such as rheumatoid arthritis, have a higher risk of heart and circulatory disease. Eating more fibre, oily fish and unsaturated fats, and less saturated fat and salt, is standard NHS advice for protecting the heart.</li>\n<li><strong>Weight.</strong> For osteoarthritis, NICE says any weight loss is likely to help people living with overweight or obesity, and a filling, high-fibre pattern can make that easier. See our <a href=\"/blog/arthritis-and-weight-loss-uk\">healthy weight guide</a>.</li>\n<li><strong>It is flexible.</strong> Nothing is completely banned, so it is easier to keep going for years rather than weeks.</li>\n</ul>\n\n<h2 id=\"build-a-plate\">How to build a Mediterranean-style plate</h2>\n<p>A simple way to start is to use your plate as a guide, in line with the Eatwell Guide:</p>\n<ul>\n<li><strong>About half the plate:</strong> vegetables or salad, with fruit for dessert or snacks.</li>\n<li><strong>About a quarter:</strong> wholegrain starchy food, such as wholemeal bread, brown rice, wholewheat pasta, bulgur wheat, new potatoes with skins or oats.</li>\n<li><strong>About a quarter:</strong> protein, such as fish, beans, lentils, chickpeas, eggs, chicken or tofu.</li>\n<li><strong>A small amount of fat:</strong> olive or rapeseed oil for cooking and dressing.</li>\n<li><strong>Flavour:</strong> garlic, onions, lemon, herbs and spices instead of extra salt.</li>\n</ul>\n\n<h2 id=\"eat-more-less\">What to eat more of and less of</h2>\n<table>\n<thead><tr><th>Eat more often</th><th>Eat in moderation</th><th>Eat less often</th></tr></thead>\n<tbody>\n<tr><td>Vegetables, salad and fruit (fresh, frozen or tinned in juice or water)</td><td>Cheese, yoghurt and milk (choose lower-fat and lower-sugar options where you can)</td><td>Red meat such as beef, lamb and pork</td></tr>\n<tr><td>Beans, lentils, chickpeas and peas</td><td>Eggs</td><td>Processed meat such as bacon, ham, sausages and salami</td></tr>\n<tr><td>Wholegrain bread, oats, brown rice, wholewheat pasta</td><td>Chicken and turkey</td><td>Butter, lard, ghee and cream</td></tr>\n<tr><td>Oily fish such as salmon, sardines, mackerel, trout, pilchards and herring</td><td>Unsalted nuts and seeds (a small handful)</td><td>Sugary drinks, sweets, biscuits, cakes and pastries</td></tr>\n</tbody>\n</table>\n<p><strong>Useful NHS numbers:</strong></p>\n<ul>\n<li><strong>Fish:</strong> at least 2 portions a week, 1 of which should be oily. A portion is around 140g. Women who have not been through the menopause, including those trying for a baby, pregnant or breastfeeding, should have no more than 2 portions of oily fish a week. Tuna does not count as oily fish.</li>\n<li><strong>Red and processed meat:</strong> if you eat more than 90g (cooked weight) a day, the NHS recommends cutting down to 70g.</li>\n<li><strong>Salt:</strong> adults should have no more than 6g a day, around 1 level teaspoon.</li>\n<li><strong>Alcohol:</strong> the UK low-risk guideline is no more than 14 units a week, spread over 3 or more days. Wine is part of some traditional Mediterranean diets, but you do not need to drink to follow the pattern. See the medicine notes below.</li>\n</ul>\n<p>If you think a particular food makes your symptoms worse, read our guide to <a href=\"/blog/foods-to-avoid-with-arthritis\">foods that may trigger symptoms</a> before cutting anything out. It explains how to test a suspected food safely without losing important nutrients.</p>\n\n<h2 id=\"shopping-list\">A UK shopping list</h2>\n<p>Everything here is in ordinary UK supermarkets and discounters, and own-brand is fine.</p>\n<ul>\n<li><strong>Fresh:</strong> onions, garlic, carrots, peppers, tomatoes, salad leaves, broccoli, apples, bananas, oranges, plain yoghurt, milk, eggs and a block of feta or mature cheddar.</li>\n<li><strong>Freezer:</strong> peas, spinach, mixed vegetables, berries and fish fillets.</li>\n<li><strong>Cupboard:</strong> olive or rapeseed oil; tinned tomatoes, chickpeas, beans and lentils; tinned sardines, mackerel or salmon; porridge oats, wholewheat pasta, brown rice or bulgur wheat; wholemeal bread; unsalted nuts and seeds; dried herbs, cumin, paprika and lower-salt stock cubes.</li>\n</ul>\n\n<h2 id=\"seven-day-plan\">A sample 7-day Mediterranean-style week</h2>\n<p>This is an example to show what the pattern looks like with everyday UK food. It is <strong>not a calorie-counted plan</strong>. Portion sizes depend on your age, size, activity and goals. If you have diabetes, kidney disease, coeliac disease, gout, a history of eating problems, unplanned weight loss or other medical needs, ask your GP for a referral to a registered dietitian for advice that fits you.</p>\n<table>\n<thead><tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Evening meal</th></tr></thead>\n<tbody>\n<tr><td>Monday</td><td>Porridge with sliced banana and a spoon of seeds</td><td>Lentil and vegetable soup with wholemeal bread</td><td>Baked salmon, new potatoes with skins, broccoli and peas</td></tr>\n<tr><td>Tuesday</td><td>Plain yoghurt with frozen berries and oats</td><td>Wholemeal pitta with hummus, salad and a hard-boiled egg</td><td>Chickpea, spinach and tomato stew with brown rice</td></tr>\n<tr><td>Wednesday</td><td>Wholemeal toast with peanut butter and an apple</td><td>Leftover chickpea stew</td><td>Chicken and vegetable tray bake with olive oil and herbs, with bulgur wheat</td></tr>\n<tr><td>Thursday</td><td>Scrambled eggs with tomatoes on wholemeal toast</td><td>Sardines on toast with salad</td><td>Wholewheat pasta with tomato, courgette and bean sauce and a little cheese</td></tr>\n<tr><td>Friday</td><td>Porridge with grated apple and cinnamon</td><td>Tuna, sweetcorn and bean salad</td><td>Baked white fish with roasted peppers, onions and potatoes</td></tr>\n<tr><td>Saturday</td><td>Yoghurt, fruit and a handful of unsalted nuts</td><td>Vegetable omelette with salad</td><td>Homemade bean chilli with brown rice and a side salad</td></tr>\n<tr><td>Sunday</td><td>Wholemeal toast with mashed avocado or tomato</td><td>Leftover chilli in a jacket potato</td><td>Roast chicken with plenty of vegetables, gravy made with less salt, and fruit for pudding</td></tr>\n</tbody>\n</table>\n<p><strong>Snack ideas:</strong> fruit, a small handful of unsalted nuts, plain yoghurt, carrot sticks with hummus, or oatcakes. For a full planner with a shopping list and batch-cooking tips, see our <a href=\"/blog/arthritis-meal-planning-uk\">meal plans for arthritis</a>.</p>\n\n<h2 id=\"hands\">Making it easier when your joints hurt</h2>\n<ul>\n<li><strong>Use ready-prepared veg.</strong> Frozen chopped onions, pre-cut stir-fry packs and bagged salads save painful chopping.</li>\n<li><strong>Cook once, eat twice.</strong> Soups, stews, chilli and tray bakes reheat well. Freeze portions on a good day for a flare day.</li>\n<li><strong>Open tins safely.</strong> Ring-pull tins, an electric or lever tin opener and a jar opener reduce strain on the hands.</li>\n<li><strong>Keep a flare-day shelf</strong> of tinned fish, beans, oats and frozen veg.</li>\n</ul>\n\n<h2 id=\"budget\">Eating this way on a budget</h2>\n<p>You do not need expensive olive oil or fresh fish every day. Rapeseed oil is an unsaturated oil the NHS lists alongside olive oil and is usually cheaper. Tinned sardines, mackerel and pilchards count towards your fish portions. Dried or tinned beans and lentils are among the cheapest sources of protein and fibre, and frozen vegetables are as nutritious as fresh. If you are struggling to afford food, Citizens Advice can check whether you are getting all the help you are entitled to.</p>\n\n<h2 id=\"medicines\">Medicines and safety notes</h2>\n<p>Changing to a Mediterranean-style diet is safe for most people, but a few points matter if you take arthritis or other medicines:</p>\n<ul>\n<li><strong>Warfarin:</strong> foods high in vitamin K, such as broccoli, spinach and other green leafy vegetables, can affect how warfarin works. The NHS says you can still eat them, but talk to your warfarin clinic before making big changes, and aim to keep the amount you eat fairly steady from week to week. Do not take vitamin K supplements, and avoid cranberry and grapefruit juice while on warfarin.</li>\n<li><strong>Methotrexate:</strong> alcohol and methotrexate can both affect the liver. If wine is part of your idea of a Mediterranean diet, check with your rheumatology team how much, if any, is safe for you.</li>\n<li><strong>NSAIDs such as ibuprofen and naproxen:</strong> take them with or after food as your leaflet advises. A healthy diet does not replace any stomach protection you are prescribed.</li>\n<li><strong>Diabetes medicines:</strong> large changes to carbohydrate intake can affect blood glucose. Speak to your diabetes team or GP first.</li>\n<li><strong>Kidney disease:</strong> lots of beans, nuts, tomatoes and some salt substitutes can be high in potassium or phosphate. Ask your kidney team or dietitian.</li>\n</ul>\n<p>This is a food pattern, not a supplement plan. Ask a pharmacist to check any supplement, such as fish oil or turmeric, against your medicines first. Our <a href=\"/blog/arthritis-and-omega-3-fish-oil\">omega-3 evidence review</a> covers fish oil safety in detail.</p>\n\n<h2 id=\"first-steps\">Five small first steps</h2>\n<ol>\n<li>Swap butter for an olive or rapeseed oil spread, or use oil for cooking.</li>\n<li>Add one extra portion of vegetables to your main meal each day.</li>\n<li>Have one meal with tinned or fresh oily fish this week.</li>\n<li>Replace one meat meal with beans, lentils or chickpeas.</li>\n<li>Switch white bread, pasta or rice to wholegrain versions, one at a time.</li>\n</ol>\n<p>Small changes kept up for months matter more than a perfect week. Read our <a href=\"/blog/anti-inflammatory-diet\">anti-inflammatory diet guide</a> for how this pattern compares with other \"anti-inflammatory\" eating advice.</p>\n\n<h2 id=\"tracking\">How to tell if it is helping you</h2>\n<p>Effects on joints are usually modest and slow, so keep a simple record. Once a week, score pain, stiffness and fatigue from 0 to 10, and note flares, medicine changes, sleep and activity, since these affect symptoms too. Give it at least 3 months and take your notes to your next appointment. You may also notice benefits in energy, digestion, weight or blood pressure.</p>\n\n<h2 id=\"when-to-get-help\">When to get medical help</h2>\n<p>Diet changes should not delay medical care. Speak to your GP, rheumatology team or NHS 111 if:</p>\n<ul>\n<li>you have a hot, red, swollen joint, especially with a fever or feeling unwell. Call 999 or go to A&amp;E if you feel very unwell</li>\n<li>your joint pain, swelling or stiffness is getting worse despite your treatment</li>\n<li>you are losing weight without trying, or have lost your appetite</li>\n<li>you have ongoing diarrhoea, blood in your poo, or stomach pain after changing your diet</li>\n<li>you want individual advice because of diabetes, kidney disease, food allergies, coeliac disease or another condition. Ask your GP about a referral to an NHS dietitian</li>\n</ul>"
   },
   "/arthritis-support": {
     "title": "UK Arthritis Support Directory | Living With Arthritis",
@@ -7595,10 +7567,6 @@
       {
         "name": "NICE: Chronic pain (primary and secondary) in over 16s",
         "url": "https://www.nice.org.uk/guidance/ng193"
-      },
-      {
-        "name": "Arthritis UK (formerly Versus Arthritis): Pain",
-        "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-pain/"
       }
     ]
   },
@@ -8231,7 +8199,7 @@
     "faqs": [
       {
         "q": "Does collagen help arthritis?",
-        "a": "Possibly a little for some people with osteoarthritis, but the evidence is mixed. Some trials and reviews report small improvements in pain or stiffness, while others do not, and products and doses vary. Arthritis UK says there is not enough evidence to recommend collagen as a routine treatment, and the NHS does not recommend it."
+        "a": "Possibly a little for some people with osteoarthritis, but the evidence is mixed. Some trials and reviews report small improvements in pain or stiffness, while others do not, and products and doses vary. There is not enough evidence to recommend collagen as a routine treatment, and the NHS does not recommend it."
       },
       {
         "q": "Can collagen rebuild cartilage?",
@@ -8243,7 +8211,7 @@
       },
       {
         "q": "Does collagen interact with arthritis medicines?",
-        "a": "Arthritis UK says there are no well-known interactions between collagen and arthritis medicines. However, many joint products also contain ingredients such as turmeric, fish oil or glucosamine, which can matter if you take warfarin, other blood thinners, NSAIDs or methotrexate. Ask a pharmacist to check the full ingredients."
+        "a": "There are no well-known interactions between collagen and arthritis medicines. However, many joint products also contain ingredients such as turmeric, fish oil or glucosamine, which can matter if you take warfarin, other blood thinners, NSAIDs or methotrexate. Ask a pharmacist to check the full ingredients."
       },
       {
         "q": "Is collagen available on the NHS?",
@@ -8344,10 +8312,6 @@
         "url": "https://livingwitharthritis.org.uk/about"
       },
       {
-        "name": "Arthritis UK: Get help",
-        "url": "https://www.arthritis-uk.org/get-help/"
-      },
-      {
         "name": "NRAS: Get support",
         "url": "https://nras.org.uk/get-support/"
       },
@@ -8414,10 +8378,6 @@
       {
         "name": "NHS: Living with rheumatoid arthritis",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
-      },
-      {
-        "name": "Arthritis UK: Online community",
-        "url": "https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/"
       },
       {
         "name": "NRAS: Get support",
