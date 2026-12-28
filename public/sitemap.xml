@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/library</loc>
@@ -2434,7 +2434,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/tai-chi-balance-arthritis-frailty-uk</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-tai-chi-balance-arthritis-frailty-uk.webp</image:loc>
     </image:image>
@@ -4344,13 +4344,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://livingwitharthritis.org.uk/blog/preventing-falls-guide-frail-adults</loc>
-    <lastmod>2026-12-28</lastmod>
-    <image:image>
-      <image:loc>https://livingwitharthritis.org.uk/openverse/cover-preventing-falls-guide-frail-adults.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults</loc>
     <lastmod>2026-12-28</lastmod>
     <image:image>
@@ -4369,6 +4362,27 @@
     <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-best-plantar-fasciitis-shoes-women-uk.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/blog/balance-exercises-to-prevent-falls</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/balance-exercises-to-prevent-falls-1.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/blog/falls</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/falls-1.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://livingwitharthritis.org.uk/blog/preventing-falls-at-home</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://livingwitharthritis.org.uk/openverse/preventing-falls-at-home-1.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4884,7 +4898,7 @@
   </url>
   <url>
     <loc>https://livingwitharthritis.org.uk/blog/balance-training-arthritis</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://livingwitharthritis.org.uk/openverse/cover-balance-training-arthritis.webp</image:loc>
     </image:image>

@@ -4056,6 +4056,29 @@ Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/bala
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: UK Chief Medical Officers physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 
+## Balance exercises that prevent falls: how to start
+URL: https://livingwitharthritis.org.uk/blog/balance-exercises-to-prevent-falls
+Last updated: 2026-12-28
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
+Q: Balance exercises that prevent falls: how to start
+A: Exercise is the best-supported way to reduce falls, but the type matters. Balance and functional training, plus leg strengthening, cut the rate of falls by about a quarter. Walking on its own is not enough. Start with a hand on a solid surface, keep support within reach, and build up over 12 weeks or more.
+> [!NOTE]
+> Balance and functional training reduce the rate of falls by about 24%; mixed balance and strength programmes by about a third.
+> [!NOTE]
+> Keep a hand on something solid. Standing on one leg unsupported, closing your eyes or balancing on a cushion is not needed and is not safe at home.
+> [!NOTE]
+> Balance work most days, strength work two or three times a week, for 12 weeks or longer.
+> [!NOTE]
+> Otago, FaME and tai chi all help; a supervised programme beats a leaflet if you have already fallen.
+Reference: WHO: Falls fact sheet — https://www.who.int/news-room/fact-sheets/detail/falls
+Reference: Harvard Health: Exercise still the best approach to prevent falls — https://www.health.harvard.edu/healthy-aging-and-longevity/exercise-still-the-best-approach-to-prevent-falls
+Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
+Reference: National Institute on Aging: Six tips to help prevent falls — https://www.nia.nih.gov/health/falls-and-falls-prevention/six-tips-help-prevent-falls
+Reference: Cochrane review: exercise for preventing falls in older people living in the community (2019) — https://www.cochrane.org/evidence/CD012424_exercise-preventing-falls-older-people-living-community
+
 ## Balance practice with painful arthritic feet (UK)
 URL: https://livingwitharthritis.org.uk/blog/balance-painful-feet-frailty-arthritis-uk
 Last updated: 2026-11-20
@@ -4077,7 +4100,7 @@ URL: https://livingwitharthritis.org.uk/blog/balance-training-arthritis
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Balance Training for Arthritis: Safe Exercises to Stay Steady (UK Guide)
 A: Balance training helps people with arthritis stay steady and reduce the risk of falls. Practise exercises such as heel-to-toe standing, sideways walking and single-leg stands, holding a sturdy support, on at least 2 days a week alongside strength work. Start easy, progress slowly, and talk to your GP if you are falling or feel unsteady.
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
@@ -6426,6 +6449,32 @@ Reference: NICE – Interventions to reduce the risk of falls — https://www.ni
 Reference: NHS England – Community-based falls response — https://www.england.nhs.uk/urgent-emergency-care/
 Reference: Leeds Community Healthcare – Falls service — https://www.leedscommunityhealthcare.nhs.uk/
 
+## Falls: why they happen and how arthritis raises the risk
+URL: https://livingwitharthritis.org.uk/blog/falls
+Last updated: 2026-12-28
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
+Q: Falls: why they happen and how arthritis raises the risk
+A: A fall is when you end up on the floor without meaning to. Most happen when several small problems line up: weaker legs, poorer balance, a medicine that makes you light-headed, a loose rug, a rush to the toilet at night. Most can be changed. If you have fallen in the past year, ask your GP for a falls assessment.
+> [!NOTE]
+> Exercise that challenges balance and builds leg strength reduces the rate of falls by about 23%.
+> [!NOTE]
+> NICE offers a full falls assessment after a fall in the past year plus frailty, injury, a blackout, being unable to get up, or two or more falls.
+> [!NOTE]
+> A medication review, a lying and standing blood pressure check, an eye test and a bone health review matter as much as exercise.
+> [!NOTE]
+> Arthritis raises risk through stiff joints, weaker muscles, poorer foot sensation and some pain medicines.
+Reference: Harvard Health: Preventing Falls — https://www.harvardhealth.org/healthy-aging-and-longevity/preventing-falls
+Reference: WHO: Falls fact sheet — https://www.who.int/news-room/fact-sheets/detail/falls
+Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
+Reference: National Institute on Aging: Falls and fractures in older adults — https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
+Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+Reference: NHS: Head injury and concussion — https://www.nhs.uk/conditions/head-injury-and-concussion/
+Reference: Cochrane review: exercise for preventing falls in older people living in the community (2019) — https://www.cochrane.org/evidence/CD012424_exercise-preventing-falls-older-people-living-community
+Reference: Cochrane review: reducing fall hazards in the home (2023) — https://www.cochrane.org/evidence/CD013258_reducing-fall-hazards-within-environment
+
 ## Fatigue and Sjögren’s disease
 URL: https://livingwitharthritis.org.uk/blog/fatigue-and-sjogrens-disease
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
@@ -7685,7 +7734,7 @@ URL: https://livingwitharthritis.org.uk/blog/inclusive-arthritis-frailty-support
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Inclusive Arthritis and Frailty Support Plan (UK)
 A: Everyone with arthritis or frailty should be able to understand their condition and get the right help, whatever their language, culture, faith, disability or immigration status. This page sets out how Living With Arthritis plans to make its information more accessible.
 Reference: NHS England: Interpreting and translation — https://www.england.nhs.uk/interpreting/
@@ -8389,7 +8438,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-fractures-and-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Fractures and Arthritis: Understanding Bone Injury Risks
 A: Arthritis itself does not make bones break, but several things that come with it can raise your fracture risk. The good news is that much of that risk can be reduced, and your GP can assess it. These include falls from pain, stiffness or weak muscles, long-term steroid tablets, inflammatory conditions such as rheumatoid arthritis.
 Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
@@ -9500,7 +9549,7 @@ URL: https://livingwitharthritis.org.uk/blog/nutrition-strategies-reduce-frailty
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Nutrition Strategies to Reduce Frailty Risk
 A: Frailty is linked to unintentional weight loss and inadequate nutrient intake. Optimising nutrition — particularly protein intake of 1.0–1.2 grams per kilogram of body weight daily, plus Vitamin D, calcium, B vitamins and adequate fluid — helps manage it. The body needs more protein to maintain muscle, more calcium and vitamin D for bones.
 Reference: NICE CG32: Nutrition support for adults — https://www.nice.org.uk/guidance/cg32
@@ -10290,19 +10339,29 @@ Reference: NHS: Pressure ulcers (pressure sores) — https://www.nhs.uk/conditio
 Reference: NHS: Care services, equipment and care homes — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
-## Preventing Falls: A Guide for Frail and At-Risk Adults
-URL: https://livingwitharthritis.org.uk/blog/preventing-falls-guide-frail-adults
-Last updated: 2026-09-05
+## Preventing falls at home, and what to do after a fall
+URL: https://livingwitharthritis.org.uk/blog/preventing-falls-at-home
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Preventing Falls: A Guide for Frail and At-Risk Adults
-A: Falls are a health risk for older adults, but most are preventable. Modifiable risk factors include muscle weakness, balance problems, medications, poor vision, and home hazards like loose rugs. Addressing these through exercise, home safety improvements such as grab bars and better lighting, vision checks, and medication reviews with a doctor can reduce fall risk.
-Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
+Author self-review date: 2026-12-28
+Q: Preventing falls at home, and what to do after a fall
+A: Most falls happen at home, doing ordinary things: getting out of bed, the bathroom at night, the bottom step. Rails, better lighting, a clear route and one visit from an occupational therapist cut the risk. If you do fall, knowing how to get up, or how to get help if you cannot, matters as much as preventing it.
+> [!NOTE]
+> Home hazard changes reduce the rate of falls by about 26%, and by 38% in people at higher risk of falling.
+> [!NOTE]
+> NICE recommends a home hazard assessment with a validated tool, ideally carried out by an occupational therapist.
+> [!NOTE]
+> Call 999 for a suspected hip, head, neck or back injury or if you cannot get up; call 111 for anything else after a fall.
+> [!NOTE]
+> After any bang to the head, get advice the same day if you take a blood thinner, even if you feel fine.
+Reference: National Institute on Aging: Preventing falls at home, room by room — https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
-Reference: NHS: Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
-Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
+Reference: Harvard Health: Preventing Falls — https://www.harvardhealth.org/healthy-aging-and-longevity/preventing-falls
+Reference: WHO: Falls fact sheet — https://www.who.int/news-room/fact-sheets/detail/falls
+Reference: NHS: Head injury and concussion — https://www.nhs.uk/conditions/head-injury-and-concussion/
+Reference: Cochrane review: reducing fall hazards in the home (2023) — https://www.cochrane.org/evidence/CD013258_reducing-fall-hazards-within-environment
 
 ## Can You Prevent Knee Osteoarthritis? UK Evidence Review
 URL: https://livingwitharthritis.org.uk/blog/preventing-knee-osteoarthritis-uk
@@ -12289,7 +12348,7 @@ URL: https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Understanding Frailty in Older Adults
 A: Frailty is a medical syndrome characterised by reduced strength, endurance, and physiological reserve, making individuals vulnerable to illness or injury. It is different from normal ageing, as many older people remain robust. Clinically, frailty is identified by unintentional weight loss, exhaustion, weakness, slow walking speed, and low physical activity.
 Reference: NICE NG56: Multimorbidity: clinical assessment and management — https://www.nice.org.uk/guidance/ng56
