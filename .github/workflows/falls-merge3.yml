@@ -1,0 +1,55 @@
+name: Falls merge main 3
+
+on:
+  push:
+    paths:
+      - '.github/workflows/falls-merge3.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publish-falls-clean
+          fetch-depth: 0
+      - name: Merge main and resolve the content conflicts
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch --no-tags origin main
+          git merge --no-edit origin/main || true
+          echo 'aW1wb3J0IGpzb24KaW1wb3J0IHN1YnByb2Nlc3MKCmZpbGVzID0gc3VicHJvY2Vzcy5ydW4oWydnaXQnLCAnZGlmZicsICctLW5hbWUtb25seScsICctLWRpZmYtZmlsdGVyPVUnXSwKICAgICAgICAgICAgICAgICAgICAgICBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpLnN0ZG91dC5zcGxpdCgpCnBvc3RzID0gW2YgZm9yIGYgaW4gZmlsZXMgaWYgZi5zdGFydHN3aXRoKCdzcmMvY29udGVudC9ibG9nL3Bvc3RzLycpXQpvdGhlcnMgPSBbZiBmb3IgZiBpbiBmaWxlcyBpZiBmIG5vdCBpbiBwb3N0c10KCmZvciBmIGluIHBvc3RzOgogICAgc3VicHJvY2Vzcy5ydW4oWydnaXQnLCAnY2hlY2tvdXQnLCAnLS10aGVpcnMnLCAnLS0nLCBmXSwgY2hlY2s9VHJ1ZSkKICAgIHMgPSBvcGVuKGYpLnJlYWQoKQogICAgcyA9IHMucmVwbGFjZSgnL2Jsb2cvcHJldmVudGluZy1mYWxscy1ndWlkZS1mcmFpbC1hZHVsdHMnLCAnL2Jsb2cvcHJldmVudGluZy1mYWxscy1hdC1ob21lJykKICAgIHMgPSBzLnJlcGxhY2UoJy9ibG9nL3BhcmFtZWRpYy1mYWxsLWxpZnQtYXJ0aHJpdGlzLXVrJywgJy9ibG9nL2ZhbGxzLXJlc3BvbnNlLXNlcnZpY2UtYXJ0aHJpdGlzLXVrJykKICAgIHMgPSBzLnJlcGxhY2UoJy9ibG9nL2ZlYXItb2YtZmFsbGluZy1oaXAtb2EtZnJhaWx0eS11aycsICcvYmxvZy9jb25maWRlbmNlLWFmdGVyLWZhbGwtYXJ0aHJpdGlzLWZyYWlsdHktdWsnKQogICAganNvbi5sb2FkcyhzKQogICAgb3BlbihmLCAndycpLndyaXRlKHMpCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2dpdCcsICdhZGQnLCBmXSwgY2hlY2s9VHJ1ZSkKICAgIHByaW50KCdrZXB0IG1haW4gdGV4dCArIHJlcG9pbnRlZCBsaW5rczonLCBmLnNwbGl0KCcvJylbLTFdKQoKZm9yIGYgaW4gb3RoZXJzOgogICAgc3VicHJvY2Vzcy5ydW4oWydnaXQnLCAnY2hlY2tvdXQnLCAnLS10aGVpcnMnLCAnLS0nLCBmXSwgY2hlY2s9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFsnZ2l0JywgJ2FkZCcsIGZdLCBjaGVjaz1UcnVlKQogICAgcHJpbnQoJ3Rvb2sgbWFpbiB2ZXJzaW9uOicsIGYpCgpsZWZ0ID0gc3VicHJvY2Vzcy5ydW4oWydnaXQnLCAnZGlmZicsICctLW5hbWUtb25seScsICctLWRpZmYtZmlsdGVyPVUnXSwKICAgICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnNwbGl0KCkKcHJpbnQoJ2NvbmZsaWN0cyByZW1haW5pbmc6JywgbGVuKGxlZnQpKQppZiBsZWZ0OgogICAgcmFpc2UgU3lzdGVtRXhpdCgxKQo=' | base64 -d > /tmp/resolve_falls.py
+          python3 /tmp/resolve_falls.py
+          git commit --no-edit
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - run: npm run prebuild
+      - run: node scripts/sync-host-redirects.mjs
+      - run: npm run build
+      - name: Snapshot rendered bodies
+        run: node scripts/snapshot-rendered-bodies.mjs /blog/falls /blog/balance-exercises-to-prevent-falls /blog/preventing-falls-at-home /blog/preventing-falls-guide-frail-adults
+        continue-on-error: true
+      - name: Regenerate exactly as the integrity check does
+        run: |
+          set -e
+          rm -rf dist
+          npm run content:generate
+      - name: Drop this workflow and commit
+        run: |
+          set -e
+          git rm -q --ignore-unmatch .github/workflows/falls-merge3.yml .github/workflows/falls-merge2.yml
+          git add -A
+          git commit -m 'Merge main, keep its new wording and re-point the falls links' || true
+          git push
