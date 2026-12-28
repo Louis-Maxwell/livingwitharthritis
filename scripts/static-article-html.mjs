@@ -242,10 +242,14 @@ export function buildStaticArticleInner(data, headingOverride) {
   const blogBlock = article && article.date
     ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
     : "";
-  const reviewFooter = blogBlock
+  // A recorded, attested review outranks the generic byline block: only the
+  // recorded one carries the review date the clinician signed off, so the served
+  // page keeps showing that date instead of a placeholder next-review date.
+  const reviewFooter = recordedReview
+    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Physiotherapy Practitioner.</p>${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}<p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>`
+    : blogBlock
     ? `<aside aria-label="Clinical review" class="article-byline review-dates">${blogBlock}${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}</aside>`
-    : recordedReview
-    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Physiotherapy Practitioner.</p><p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>` : '';
+    : '';
   const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
     ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
   const staticBlock = !article ? reviewBlockHtml(data?.reviewBlock) : "";
