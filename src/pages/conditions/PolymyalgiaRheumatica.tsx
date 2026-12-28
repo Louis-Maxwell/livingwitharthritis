@@ -10,7 +10,7 @@ const data: ConditionPageData = {
   metaDescription:
     "Polymyalgia rheumatica (PMR): sudden shoulder and hip stiffness over 50, low-dose steroid treatment, and what recovery looks like.",
   keywords:
-    "polymyalgia rheumatica, PMR, polymyalgia symptoms, polymyalgia treatment, steroid for PMR, prednisolone, shoulder stiffness over 50, hip stiffness morning, giant cell arteritis, inflammatory arthritis UK, polymyalgia diet, polymyalgia exercise",
+    "polymyalgia rheumatica, PMR, polymyalgia symptoms, polymyalgia treatment, steroid for PMR, prednisolone, shoulder stiffness over 50, hip stiffness morning, giant cell arteritis, inflammatory arthritis, polymyalgia diet, polymyalgia exercise",
   alternateNames: ["PMR", "Polymyalgia"],
   aeoAnswer: {
     question: "What is the best treatment for polymyalgia rheumatica?",

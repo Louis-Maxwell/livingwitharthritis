@@ -10,7 +10,7 @@ const data: ConditionPageData = {
   metaDescription:
     "UK guide to calcific periarthritis — sudden shoulder or joint pain from calcium deposits in a tendon. Symptoms, causes, X-ray findings, treatment and recovery time.",
   keywords:
-    "calcific periarthritis, calcific tendinitis, calcific tendinopathy, calcium deposits shoulder, hydroxyapatite deposition disease, sudden shoulder pain, calcific periarthritis treatment, calcific periarthritis UK, shoulder calcification, calcium crystals tendon",
+    "calcific periarthritis, calcific tendinitis, calcific tendinopathy, calcium deposits shoulder, hydroxyapatite deposition disease, sudden shoulder pain, calcific periarthritis treatment, calcific periarthritis, shoulder calcification, calcium crystals tendon",
   alternateNames: [
     "Calcific tendinitis (tendinopathy)",
     "Hydroxyapatite deposition disease",
