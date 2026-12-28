@@ -54,7 +54,6 @@ const movementLibrary: { key: keyof typeof TAI_CHI_ANIMATIONS; name: string; bri
 const ukResources = [
   { name: "Tai Chi Union for Great Britain", url: "https://taichiunion.com/", desc: "UK governing body — searchable directory of accredited instructors." },
   { name: "Tai Chi for Health Institute (UK chapters)", url: "https://taichiforhealthinstitute.org/", desc: "Sun-style 'Tai Chi for Arthritis' programme with trained instructors in some UK areas." },
-  { name: "Arthritis UK (formerly Versus Arthritis) — Exercise advice", url: "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/", desc: "Free UK charity guidance on safe arthritis exercise, including tai chi." },
   { name: "NHS: Balance exercises", url: "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/", desc: "Simple NHS balance exercises to practise alongside tai chi." },
 ];
 
@@ -78,8 +77,7 @@ const itemListJsonLd = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Tai Chi for Beginners (7-Day Plan)", url: `${SITE}/exercises/tai-chi-for-beginners` },
     { "@type": "ListItem", position: 2, name: "Tai Chi for Balance", url: `${SITE}/exercises/tai-chi-for-balance` },
-    { "@type": "ListItem", position: 3, name: "Seated Tai Chi for Arthritis", url: `${SITE}/exercises/seated-tai-chi-for-arthritis` },
-    ...jointLinks.map((j, i) => ({
+    { "@type": "ListItem", position: 3, name: "Seated Tai Chi for Arthritis", url: `${SITE}/exercises/seated-tai-chi-for-arthritis` },...jointLinks.map((j, i) => ({
       "@type": "ListItem",
       position: 4 + i,
       name: `Tai Chi for ${j.joint} Arthritis`,
@@ -133,7 +131,7 @@ export default function TaiChiForArthritis() {
         description={TAI_CHI_DESCRIPTION}
         path="/exercises/tai-chi-for-arthritis"
         type="article"
-        keywords="tai chi for arthritis, tai chi arthritis UK, NICE tai chi osteoarthritis, tai chi knee arthritis, tai chi hip arthritis, seated tai chi arthritis"
+        keywords="tai chi for arthritis, tai chi arthritis, NICE tai chi osteoarthritis, tai chi knee arthritis, tai chi hip arthritis, seated tai chi arthritis"
       />
       <Header />
 

@@ -93,8 +93,7 @@ export default function AnkleArthritisExercises() {
           <p className="mb-8">
             <a className="underline font-semibold" href="/resources/ankle-exercise-programme.html">
               Open the printable ankle exercise guide
-            </a>
-            .
+            </a>.
           </p>
           <p className="quick-answer mb-8 p-5 rounded-xl bg-muted/40 leading-relaxed">
             <strong>Quick answer:</strong> {FOOT_ANKLE_QUICK_ANSWER}
@@ -148,7 +147,7 @@ export default function AnkleArthritisExercises() {
             <strong>Medical disclaimer:</strong> Educational information for
             people in the UK, not a diagnosis or personal treatment plan.
             Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Sources: NICE NG226 and NG100, NHS foot
-            pain and osteoarthritis guidance, Arthritis UK exercise information.
+            pain and osteoarthritis guidance.
           </p>
 
           <section className="mt-16 pt-10 border-t border-border">
