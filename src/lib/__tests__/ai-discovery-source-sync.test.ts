@@ -27,8 +27,8 @@ describe('source-aligned AI discovery', () => {
       expect(text).not.toMatch(/independent of (Arthritis UK|Versus Arthritis)/i);
     }
     const resources = read('src/data/freeResourcesFaqs.ts');
-    expect(resources).toContain('Arthritis UK (formerly Versus Arthritis) and NRAS');
-    expect(read('src/pages/guides/NewlyDiagnosed.tsx')).toContain('https://www.arthritis-uk.org/');
+    expect(resources).not.toMatch(/Arthritis UK|Versus Arthritis/);
+    expect(read('src/pages/guides/NewlyDiagnosed.tsx')).not.toContain('arthritis-uk.org');
     expect(read('public/llms-full.txt')).toContain('https://livingwitharthritis.org.uk/blog/free-arthritis-support-northern-ireland');
   });
   it('keeps the three discovery entry points identical and removes old review guarantees', () => {
