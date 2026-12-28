@@ -1259,7 +1259,7 @@
     },
     {
       "source": "/preventing-falls-guide-frail-adults",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
       "statusCode": 301
     },
     {
@@ -4239,7 +4239,7 @@
     },
     {
       "source": "/lwa-archive-falls-prevention-for-people-living-with-arthritis",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
       "statusCode": 301
     },
     {
@@ -4689,7 +4689,7 @@
     },
     {
       "source": "/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
       "statusCode": 301
     },
     {
@@ -8580,6 +8580,26 @@
     {
       "source": "/what-is-osteopenia",
       "destination": "/blog/what-is-osteopenia",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/balance-exercises-to-prevent-falls",
+      "destination": "/blog/balance-exercises-to-prevent-falls",
+      "statusCode": 301
+    },
+    {
+      "source": "/falls",
+      "destination": "/blog/falls",
+      "statusCode": 301
+    },
+    {
+      "source": "/preventing-falls-at-home",
+      "destination": "/blog/preventing-falls-at-home",
       "statusCode": 301
     },
     {
