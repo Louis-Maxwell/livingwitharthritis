@@ -51,13 +51,12 @@ const REGIONS: Record<string, Region> = {
   "scotland": {
     slug: "scotland",
     name: "Scotland",
-    intro: "Access arthritis care across Glasgow, Edinburgh, Aberdeen and Dundee through Scotland's health service. Scottish patients benefit from Arthritis UK (formerly Versus Arthritis) support networks in Scotland and university-led research at Glasgow and Edinburgh.",
+    intro: "Access arthritis care across Glasgow, Edinburgh, Aberdeen and Dundee through Scotland's health service. Scottish patients also benefit from university-led research at Glasgow and Edinburgh.",
     citySlugs: ["glasgow", "edinburgh", "aberdeen", "dundee"],
     highlights: [
       "Gartnavel General Hospital Rheumatology — Glasgow",
       "Western General Hospital — Edinburgh",
       "Aberdeen Royal Infirmary Rheumatology",
-      "Arthritis UK Scotland support",
     ],
     keywords: "arthritis scotland, health services scotland rheumatology, scottish arthritis support",
   },
