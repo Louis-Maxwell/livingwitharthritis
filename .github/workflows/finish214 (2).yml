@@ -17,7 +17,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .nvmrc
       - name: Unpack helpers
         run: |
           mkdir -p .fix
@@ -39,7 +39,7 @@ jobs:
           git push
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: 1.4.5
       - name: Install and build
         run: |
           npm ci --no-audit --no-fund
