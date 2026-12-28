@@ -4,7 +4,6 @@ import { EXTERNAL_LINK as ext } from "@/data/answerGuides";
 import {
   HELPLINES_COMPARED_PAGE,
   SRC_AGE_UK,
-  SRC_ARTHRITIS_UK,
   SRC_CARERS_UK,
   SRC_CITIZENS_ADVICE,
   SRC_CITIZENS_ADVICE_WALES,
@@ -15,13 +14,6 @@ import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from "@/config
 type Row = { name: string; href?: string; internal?: string; phone: string; hours: string; bestFor: string };
 
 const ROWS: Row[] = [
-  {
-    name: "Arthritis UK (formerly Versus Arthritis)",
-    href: SRC_ARTHRITIS_UK.url,
-    phone: "0800 5200 520",
-    hours: "Monday to Friday, 9am to 6pm. Closed from 12pm on the last Friday of each month for training.",
-    bestFor: "Information about arthritis and musculoskeletal conditions, and emotional support",
-  },
   {
     name: "NRAS (National Rheumatoid Arthritis Society)",
     href: SRC_NRAS.url,
@@ -103,7 +95,7 @@ export default function UkArthritisHelplines() {
 
       <h2>Which one to call</h2>
       <ul>
-        <li><strong>You have questions about arthritis in general:</strong> Arthritis UK, or our <Link to="/helpline">helpline</Link>.</li>
+        <li><strong>You have questions about arthritis in general:</strong> our <Link to="/helpline">helpline</Link>.</li>
         <li><strong>You or someone close to you has rheumatoid arthritis:</strong> NRAS. Read our <Link to="/guides/newly-diagnosed-rheumatoid-arthritis">newly diagnosed rheumatoid arthritis guide</Link> too.</li>
         <li><strong>You need help with PIP or other benefits:</strong> our helpline on <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a>, or Citizens Advice. See our <Link to="/guides/benefits-pip">PIP guide</Link> and <Link to="/guides/pip-assessment-arthritis">PIP assessment guide</Link>.</li>
         <li><strong>You look after someone with arthritis:</strong> Carers UK. Read our guide to <Link to="/guides/carer-support-arthritis-uk">support for carers</Link>.</li>
@@ -112,7 +104,7 @@ export default function UkArthritisHelplines() {
 
       <h2>When to call the NHS instead</h2>
       <p>
-        Helplines cannot give individual medical advice. Arthritis UK says its advisers are not medically trained, and we do not advise on medicines.
+        Helplines cannot give individual medical advice. Our advisers are not medically trained, and we do not advise on medicines.
       </p>
       <ul>
         <li><strong>Call 999</strong> in an emergency.</li>

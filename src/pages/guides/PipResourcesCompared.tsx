@@ -17,12 +17,6 @@ const ROWS: { org: string; url?: string; offers: string; bestFor: string }[] = [
     bestFor: "Hands-on help with a claim, a reconsideration or an appeal, whatever your condition.",
   },
   {
-    org: "Arthritis UK",
-    url: "https://www.arthritis-uk.org/get-help/",
-    offers: "Information on PIP and other benefits for people with arthritis, alongside its wider arthritis information and a free helpline on 0800 5200 520.",
-    bestFor: "General arthritis information and support alongside benefits guidance.",
-  },
-  {
     org: "Turn2us",
     url: "https://www.turn2us.org.uk/",
     offers: "A free benefits calculator and grants search, with guides to PIP and other financial support.",

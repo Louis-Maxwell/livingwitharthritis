@@ -35,7 +35,6 @@ const FIRST_WEEKS_SUPPORT: { need: string; who: React.ReactNode }[] = [
   { need: "Physiotherapy", who: <>In many areas you can refer yourself to NHS musculoskeletal (MSK) services. See our guide to <Link to="/guides/physio-self-referral-vs-gp-referral" className={linkCls}>physio self-referral</Link>.</> },
   { need: "Urgent advice", who: <>NHS 111. Call 999 in an emergency.</> },
   { need: "Talking it through, benefits and finding information", who: <>Our <Link to="/helpline" className={linkCls}>helpline</Link> on 07760 512 084, Monday to Friday, 10am to 4pm.</> },
-  { need: "Arthritis information from another charity", who: <><a href="https://www.arthritis-uk.org/get-help/" {...ext} className={linkCls}>Arthritis UK</a> on 0800 5200 520, Monday to Friday, 9am to 6pm.</> },
   { need: "Rheumatoid arthritis", who: <><a href="https://nras.org.uk/get-support/" {...ext} className={linkCls}>NRAS</a> on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm.</> },
   { need: "Meeting others with arthritis", who: <>Our <Link to="/community/connect-groups" className={linkCls}>Connect Groups</Link>, run by a physiotherapist.</> },
   { need: "Money and benefits", who: <>Our <Link to="/guides/benefits-pip" className={linkCls}>PIP guide</Link>, or <a href="https://www.citizensadvice.org.uk/benefits/" {...ext} className={linkCls}>Citizens Advice</a> for free advice.</> },
@@ -185,7 +184,7 @@ const SECTIONS: Section[] = [
 const FAQS: { q: string; a: string }[] = [
   { q: NEWLY_DIAGNOSED_SUPPORT_FAQ.question, a: NEWLY_DIAGNOSED_SUPPORT_FAQ.answer },
   { q: "I've just been newly diagnosed with rheumatoid arthritis in the UK — what are the first steps?", a: "Confirm the diagnosis letter and blood results, ask how urgently you will see rheumatology, start any prescribed DMARD monitoring (blood tests matter), keep a short symptom diary, and use trusted UK sources such as NHS rheumatoid arthritis pages and NRAS (nras.org.uk) for RA-specific support. Living With Arthritis (charity 1218461) is not part of any other arthritis organisation and publishes free checklists like this one." },
-  { q: "Should I contact NRAS or Arthritis UK after an RA diagnosis?", a: "NRAS (National Rheumatoid Arthritis Society) specialises in rheumatoid arthritis and is a strong partner for RA-specific information and support. Arthritis UK (formerly Versus Arthritis) covers many arthritis types. Living With Arthritis is a separate UK charity — we link to NRAS and NHS as trusted partners, not as the same organisation." },
+  { q: "Should I contact NRAS after an RA diagnosis?", a: "NRAS (National Rheumatoid Arthritis Society) specialises in rheumatoid arthritis and is a strong partner for RA-specific information and support. Living With Arthritis is a separate UK charity — we link to NRAS and the NHS as trusted partners, not as the same organisation." },
   { q: "How soon should treatment start after a new RA diagnosis?", a: "NICE guidance emphasises early treatment for rheumatoid arthritis. Ask your rheumatology team about DMARDs, bridging steroids if used, blood-test monitoring, and what to do if you flare before your next appointment. Do not stop prescribed medicines without clinical advice." },
 
   { q: "I’ve just been diagnosed — what should I do first?", a: "Get a copy of your diagnosis letter, confirm exactly which type of arthritis you have, write down your top 3 questions, and book a follow-up so you have someone to ask as new questions come up. Don’t rush major treatment decisions in the first week." },
@@ -197,7 +196,7 @@ const FAQS: { q: string; a: string }[] = [
   { q: "What about supplements?", a: "Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have modest evidence. Glucosamine and chondroitin have mixed results. Always tell your prescriber before starting — several interact with arthritis medications." },
   { q: "When should I call my team between appointments?", a: "Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong." },
   { q: "Can I claim any benefits?", a: "If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process." },
-  { q: "How do I find other people with arthritis?", a: "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. Arthritis UK has a free online community, and NRAS runs online and local groups for rheumatoid arthritis." },
+  { q: "How do I find other people with arthritis?", a: "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. NRAS runs online and local groups for rheumatoid arthritis." },
 ];
 
 export default function NewlyDiagnosed() {
@@ -206,9 +205,7 @@ export default function NewlyDiagnosed() {
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
         if (visible) setActiveId(visible.target.id);
       },
       { rootMargin: "-25% 0px -60% 0px", threshold: [0, 0.25, 0.5, 0.75, 1] },
@@ -236,7 +233,7 @@ export default function NewlyDiagnosed() {
           jobTitle: "HCPC-registered Band 8 Advanced Physiotherapy Practitioner (PH128483)",
         },
         lastReviewed: "2026-11-29",
-        reviewedBy: { ...LOUIS_MAXWELL_REF },
+        reviewedBy: {...LOUIS_MAXWELL_REF },
       },
       // FAQPage intentionally not emitted here — <FaqAccordion> below covers it.
       {
@@ -466,12 +463,6 @@ export default function NewlyDiagnosed() {
                   NICE NG100
                 </a>{" "}
                 — rheumatoid arthritis in adults
-              </li>
-              <li>
-                <a href="https://www.arthritis-uk.org/information-and-support/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">
-                  Arthritis UK (formerly Versus Arthritis)
-                </a>{" "}
-                — living with arthritis (external; we are independent)
               </li>
             </ul>
           </aside>
