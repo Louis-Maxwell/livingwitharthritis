@@ -1,0 +1,39 @@
+name: urgentbake
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/urgentbake.yml'
+jobs:
+  bake:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/urgent-blog-paragraph-dec26
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Build and snapshot the affected routes
+        run: |
+          npm ci --no-audit --no-fund
+          npm i --no-save playwright@1.57.0
+          npx playwright install --with-deps chromium
+          npm run build
+          npm run content:generate
+          node scripts/snapshot-rendered-bodies.mjs /blog/expert-qa-how-to-talk-to-your-gp-about-medication-worries /blog/rheumatology-waiting-times-uk /blog/questions-to-ask-your-consultant-arthritis /blog/arthritis-symptoms-what-to-do-next
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Re-bake the four blank-record routes so the served bodies match the recorded-review strip' || true
+          git push
