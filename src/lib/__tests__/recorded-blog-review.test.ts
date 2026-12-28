@@ -39,8 +39,7 @@ describe('recorded clinical review of published editions', () => {
     const html = buildStaticArticleInner({ article: reviewed(article), question: article.title });
     const footer = html.indexOf('aria-label="Clinical review"');
     expect(footer).toBeGreaterThan(html.indexOf('static-article-body'));
-    const footerText = html.slice(footer).replace(/<[^>]+>/g, '');
-    expect(footerText).toContain('Clinically reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner');
+    expect(html.slice(footer)).toContain('Clinically reviewed by <a href="/authors/maxwell">Louis Maxwell</a>, Band 8 Advanced Physiotherapy Practitioner');
     expect(html.slice(footer)).toContain('Last reviewed');
     expect(html.slice(footer)).toContain('3 March 2026');
     expect(html.slice(footer)).toContain('Next review');
