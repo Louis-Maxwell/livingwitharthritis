@@ -1085,11 +1085,11 @@
     "faqs": [
       {
         "q": "Which UK arthritis charities offer free resources?",
-        "a": "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. Arthritis UK (formerly Versus Arthritis) and NRAS also offer free information and helplines. We are not part of any other arthritis organisation — use each organisation for what it does best."
+        "a": "Living With Arthritis (registered charity 1218461) publishes free clinically reviewed guides, home exercise routines, a PIP evidence diary and flare tools. NRAS also offers free information and a helpline. We are not part of any other arthritis organisation — use each organisation for what it does best."
       },
       {
         "q": "How do the main free UK arthritis support services differ?",
-        "a": "Arthritis UK offers broad condition information with a free helpline (0800 5200 520), an online community and booklets. NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares, and runs a helpline (07760 512 084, Monday to Friday, 10am to 4pm). Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site."
+        "a": "NRAS focuses on rheumatoid arthritis, with a free helpline (0800 298 7650), booklets and groups. Arthritis Action centres on self-management, including eating well. Living With Arthritis publishes free practical guides and tools on exercise, diet, PIP and flares, and runs a helpline (07760 512 084, Monday to Friday, 10am to 4pm). Contact details were checked on 28 November 2026; confirm opening hours on each charity's own site."
       },
       {
         "q": "Are Living With Arthritis resources really free?",
@@ -1105,11 +1105,11 @@
       },
       {
         "q": "Who can I talk to for free about arthritis?",
-        "a": "Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Arthritis UK's free helpline is 0800 5200 520 and NRAS is on 0800 298 7650 for rheumatoid arthritis. Our guide to UK arthritis helplines compares these and other services, including Carers UK, Citizens Advice and Age UK."
+        "a": "Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. NRAS is on 0800 298 7650 for rheumatoid arthritis. Our guide to UK arthritis helplines compares these and other services, including Carers UK, Citizens Advice and Age UK."
       },
       {
-        "q": "Are you the same as Arthritis UK (formerly Versus Arthritis)?",
-        "a": "No. Living With Arthritis is an independent UK charity (1218461). We are not Arthritis UK (formerly Versus Arthritis) or the US Arthritis Foundation."
+        "q": "Are you the same as other arthritis charities?",
+        "a": "No. Living With Arthritis is an independent UK charity (1218461). We are not part of any other arthritis organisation or the US Arthritis Foundation."
       }
     ]
   },
@@ -8395,7 +8395,7 @@
       },
       {
         "q": "Which other UK charities run arthritis helplines?",
-        "a": "Arthritis UK runs a free helpline on 0800 5200 520, Monday to Friday, 9am to 6pm. NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call."
+        "a": "NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call."
       }
     ]
   },
@@ -8403,7 +8403,7 @@
     "title": "Arthritis Peer Support Groups: Connect Groups and UK Options",
     "description": "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
     "question": "Arthritis peer support groups",
-    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. Arthritis UK, NRAS and Arthritis Action also run peer support.",
+    "answer": "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. NRAS and Arthritis Action also run peer support.",
     "updatedAt": "2026-11-29",
     "breadcrumb": "Connect Groups",
     "sources": [
@@ -8455,7 +8455,7 @@
       },
       {
         "q": "Where else can I find arthritis peer support in the UK?",
-        "a": "Arthritis UK has a free online community, Arthritis Connect, and local groups. NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups."
+        "a": "NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups."
       }
     ]
   },
@@ -8845,14 +8845,10 @@
     "title": "UK Arthritis Helplines Compared: Who to Call (UK guide)",
     "description": "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
     "question": "UK arthritis helplines and support: who to call",
-    "answer": "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
+    "answer": "For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
     "updatedAt": "2026-11-29",
     "breadcrumb": "UK arthritis helplines compared",
     "sources": [
-      {
-        "name": "Arthritis UK: Get help",
-        "url": "https://www.arthritis-uk.org/get-help/"
-      },
       {
         "name": "NRAS: Get support",
         "url": "https://nras.org.uk/get-support/"
@@ -8877,15 +8873,15 @@
     "faqs": [
       {
         "q": "Which arthritis helpline should I call?",
-        "a": "It depends on what you need. Arthritis UK (0800 5200 520) gives information on over 200 conditions. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice."
+        "a": "It depends on what you need. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice."
       },
       {
         "q": "Are arthritis helplines free to call?",
-        "a": "Arthritis UK says calls to its 0800 number are free from within the UK. Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies."
+        "a": "Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies."
       },
       {
         "q": "What are the helpline opening hours?",
-        "a": "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change."
+        "a": "As listed on each organisation's website on 29 November 2026: NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change."
       },
       {
         "q": "Is there an arthritis helpline open at weekends?",
@@ -8893,7 +8889,7 @@
       },
       {
         "q": "Can a helpline give me medical advice?",
-        "a": "No. Arthritis UK says its advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency."
+        "a": "No. Helpline advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency."
       }
     ],
     "reviewedBy": "Louis Maxwell",
@@ -9077,7 +9073,7 @@
     "title": "PIP Help Compared: Where to Get PIP Guidance in the UK",
     "description": "Compare free PIP guidance in the UK: Living With Arthritis, Citizens Advice, Arthritis UK, Turn2us and Disability Rights UK, and what each covers.",
     "question": "PIP help compared: where to get guidance",
-    "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis charities such as Living With Arthritis and Arthritis UK explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
+    "answer": "Most PIP guidance in the UK is free. Citizens Advice covers the whole claim, including challenging a decision. Arthritis-specific guides, including ours, explain how assessors look at daily living and mobility when you have arthritis. Turn2us checks wider benefit entitlement, and Disability Rights UK publishes detailed factsheets.",
     "updatedAt": "2026-12-01",
     "breadcrumb": "PIP help compared",
     "sources": [
@@ -9088,10 +9084,6 @@
       {
         "name": "Citizens Advice: Personal Independence Payment (PIP)",
         "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/"
-      },
-      {
-        "name": "Arthritis UK: Get help",
-        "url": "https://www.arthritis-uk.org/get-help/"
       },
       {
         "name": "Turn2us: Benefits calculator and grants search",
@@ -9109,7 +9101,7 @@
       },
       {
         "q": "Which PIP guidance is best for arthritis?",
-        "a": "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, such as ours and Arthritis UK's, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities."
+        "a": "There is no single best source; they do different jobs. GOV.UK states the current rules and rates. Citizens Advice is strongest on the process and on challenging a decision. Arthritis-specific guides, including ours, explain how pain, stiffness and fatigue are looked at against the 12 PIP activities."
       },
       {
         "q": "How does the PIP assessment process work?",
@@ -9385,7 +9377,7 @@
     "title": "Arthritis Peer Support: Finding a Support Group in the UK",
     "description": "How to find and join arthritis peer support groups in the UK: local groups, online communities and one-to-one support, what to expect, and how our Connect",
     "question": "Arthritis peer support groups: how to find and join one",
-    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and Arthritis UK, NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
+    "answer": "Peer support means talking to people who also live with arthritis, in a local group, an online community or one to one. Our Connect Groups are free and run by a physiotherapist, and NRAS and Arthritis Action run groups too. The NHS says many people find it helps.",
     "updatedAt": "2026-12-02",
     "breadcrumb": "Arthritis peer support",
     "sources": [
@@ -9396,10 +9388,6 @@
       {
         "name": "NHS: Living with rheumatoid arthritis",
         "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/"
-      },
-      {
-        "name": "Arthritis UK: Get help",
-        "url": "https://www.arthritis-uk.org/get-help/"
       },
       {
         "name": "NRAS: Get support",
@@ -9413,11 +9401,11 @@
       },
       {
         "q": "How do I join a local peer support group for joint pain?",
-        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. Arthritis UK and NRAS list local groups on their websites. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
+        "a": "For our Connect Groups, use the contact form on the Connect Groups page and tell us whether you want online or in-person support, and your area if relevant. NRAS lists local groups on its website. You can also ask your GP practice about social prescribing: a link worker can connect you with local groups."
       },
       {
         "q": "Are arthritis peer support groups free?",
-        "a": "Our Connect Groups are free to join, and the online communities run by Arthritis UK and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
+        "a": "Our Connect Groups are free to join, and the groups run by NRAS and Arthritis Action listed on this page are free too. If anyone asks you to pay to join a support group, check the organisation's own website first to make sure it is genuine."
       },
       {
         "q": "What happens at a peer support group?",
@@ -9425,7 +9413,7 @@
       },
       {
         "q": "Is arthritis peer support available online?",
-        "a": "Yes. Arthritis UK runs Arthritis Connect, a free online community and app. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
+        "a": "Yes. NRAS runs JoinTogether online groups for people with rheumatoid arthritis. Arthritis Action runs online groups as part of its self-management support, and our Connect Groups include online options. Online groups suit people who find travelling hard or prefer to join from home."
       },
       {
         "q": "Can peer support help if I have just been diagnosed?",
