@@ -14,7 +14,7 @@ describe('blood test evidence and safety boundaries', () => {
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe(isDec28Reviewed(post)?DEC28_CREDENTIALS:null);
     expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-    expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+    expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
   });
   it('maps urgent referral to the NG100 criteria, not all swollen joints', () => {
     expect(post.content).toContain('small joints of the hands or feet are affected');
@@ -46,7 +46,7 @@ describe('blood test evidence and safety boundaries', () => {
     expect(html).toContain('tophi or chronic gouty arthritis');
     expectRecordedReviewFooter(html);
     expect(html).not.toContain('Awaiting separate clinical review');
-    expect(html).not.toMatch(/Written and reviewed by|Checked on 10 October|2026-10-23/);
+    expect(html).not.toMatch(/Checked on 10 October|2026-10-23/);
     expect(post.citations).toHaveLength(21);
   });
 });

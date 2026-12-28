@@ -11,7 +11,7 @@ describe('Biologic safety editorial boundaries', () => {
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
     expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
     expect(post.cover).toBe('cover-biologic-side-effects-infections-injections-and-monitoring.webp');
   });
   it('puts emergency and urgent routes before general advice', () => {

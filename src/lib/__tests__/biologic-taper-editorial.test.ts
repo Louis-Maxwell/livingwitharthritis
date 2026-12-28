@@ -12,7 +12,7 @@ describe('Biologic taper editorial boundaries', () => {
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
     expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
     expect(post.cover).toBe('cover-tapering-biologics-what-the-latest-trials-show.webp');
   });
   it('keeps urgent infection routing ahead of taper information', () => {

@@ -13,7 +13,7 @@ describe('anti-inflammatory diet evidence and safety', () => {
   expect(post.date).toBe('2026-06-16');
   expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-  expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+  expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
   expect(post.content).not.toContain('Clinically reviewed by');
  });
  it('keeps NICE scope and current uncertainty', () => {

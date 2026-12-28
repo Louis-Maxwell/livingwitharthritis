@@ -19,7 +19,7 @@ describe('Sudden-confusion source-copy safety guard', () => {
     expect(menopause?.content).toContain('Seek urgent medical advice for sudden severe joint pain');
     expect(menopause?.citations?.some(c => c.url === 'https://www.nhs.uk/conditions/septic-arthritis/')).toBe(true);
     const diary = posts.find(p => p.slug === 'activity-diary-arthritis-frailty-uk');
-    expect((diary?.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['menopause-hrt-and-joint-pain','skin-pressure-care-arthritis-frailty-uk'].includes(diary?.slug));
+    expect((diary?.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!DEC28.has(diary?.slug) && !['menopause-hrt-and-joint-pain','skin-pressure-care-arthritis-frailty-uk'].includes(diary?.slug));
     expect(diary?.content).toContain('Call 999 or go to A&amp;E if someone suddenly becomes confused');
     expect(diary?.citations?.some(c => c.url === 'https://www.nhs.uk/conditions/confusion/')).toBe(true);
     const pressure = posts.find(p => p.slug === 'skin-pressure-care-arthritis-frailty-uk');

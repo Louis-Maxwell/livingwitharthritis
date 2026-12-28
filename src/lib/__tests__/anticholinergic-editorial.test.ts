@@ -17,7 +17,7 @@ describe('anticholinergic burden editorial boundaries', () => {
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
     expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
   });
   it('distinguishes a review score from diagnosis and uncertain cognitive benefit', () => {
     expect(post.content).toContain('not a diagnosis, a personal prediction of dementia');

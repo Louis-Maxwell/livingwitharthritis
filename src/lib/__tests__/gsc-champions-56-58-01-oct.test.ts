@@ -131,7 +131,7 @@ describe("GSC Champions 56–58 (1 Oct): carers-assessment + pacing + work", () 
     expect(workJson.reviewStatus).toBeUndefined();
     expect(workJson.reviewed_by).toBe(isDec28Reviewed(workJson)?DEC28_REVIEWER:null);
     expect(workJson.reviewer_credentials).toBe(isDec28Reviewed(workJson)?DEC28_CREDENTIALS:null);
-    expect(workJson.editorial_review_note).toBe("Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.");
+    expect(workJson.editorial_review_note).toBe(isDec28Reviewed(workJson) ? "Editorial source update." : "Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.");
     expect(workJson.meta_title).toMatch(/Arthritis at Work UK: Rights, Adjustments/i);
     const urls = (workJson.citations || []).map((c) => c.url);
     expect(urls).toEqual(

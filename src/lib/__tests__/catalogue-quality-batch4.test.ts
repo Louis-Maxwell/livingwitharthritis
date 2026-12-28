@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
+import { isDec28Reviewed } from "@/lib/__tests__/dec28Review";
 const load = (slug: string) => JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, "utf8"));
 const slugs = ["rheumatology-appointment-what-to-expect-uk", "hospital-appointments-frailty-arthritis-uk"];
 // All-589 real-photo programme: exact photographic credits (ATTRIBUTION.json).
@@ -16,7 +17,7 @@ describe("practical appointments editorial batch four", () => {
       expect(p.reviewed_by).toBe(['rheumatology-appointment-what-to-expect-uk'].includes(p.slug)?'Louis Maxwell':null);
       expect(p.reviewer_credentials).toBe(['rheumatology-appointment-what-to-expect-uk'].includes(p.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
       expect(p.last_reviewed).toBe(['rheumatology-appointment-what-to-expect-uk'].includes(p.slug)?'2026-12-28':undefined);
-      expect((p.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['rheumatology-appointment-what-to-expect-uk'].includes(p.slug));
+      expect((p.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(p) && !['rheumatology-appointment-what-to-expect-uk'].includes(p.slug));
       expect(p.updated_at).toBe("2026-11-18");
       expect(p.content).toContain("18 November 2026");
       expect(p.content).toContain("/resources/gp-appointment-symptom-medication-tracker.pdf");

@@ -17,7 +17,7 @@ describe('alcohol and arthritis editorial boundaries', () => {
     expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
     expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
   });
   it('distinguishes conflicting observational associations from treatment advice', () => {
     expect(post.content).toContain('2023 Swedish study following 1,228 people');
