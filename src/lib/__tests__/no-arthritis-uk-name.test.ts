@@ -3,16 +3,24 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 /**
- * Maxwell's rule (28 December 2026): the site must never name Arthritis UK or
- * Versus Arthritis in anything a reader can see or an AI crawler can read.
+ * Maxwell's rule (28 December 2026): the site must never name the charity
+ * Arthritis UK or Versus Arthritis in anything a reader can see or an AI
+ * crawler can read.
  *
- * The two names are matched case-sensitively and only as whole words, because
- * "hip arthritis uk", "osteoarthritis UK" and similar keyword phrases are
- * ordinary search terms, not the charity. The charity's domains are matched
- * case-insensitively, since a URL carries no capitalisation cue.
+ * Two kinds of false positive have to be excluded:
+ *  - lowercase search keywords such as "hip arthritis uk", which are ordinary
+ *    search terms, not the charity. The names are therefore matched
+ *    case-sensitively.
+ *  - page titles such as "Elbow Arthritis UK | Causes, Treatment & Exercises",
+ *    where a condition name is followed by UK. A match preceded by a body part
+ *    or condition word is a title, not the charity.
+ * The charity's domains are matched case-insensitively, since a URL carries no
+ * capitalisation cue.
  */
-const CHARITY_NAME = /(?<![A-Za-z])Arthritis UK|Versus Arthritis/;
-const CHARITY_DOMAIN = /versusarthritis\.org|arthritis-uk\.org/i;
+const TITLE_CONTEXT = /(?:^|[^A-Za-z])(?:elbow|shoulder|knee|hip|hand|wrist|back|neck|foot|ankle|spine|spinal|cervical|lumbar|finger|thumb|toe|jaw|heel|joint|osteo|rheumatoid|psoriatic|gout|arthritis|sacroiliac|tmj)\s+$/i;
+const VERSUS = /Versus Arthritis/g;
+const ARTHRITIS_UK = /(?<![A-Za-z])Arthritis UK/g;
+const DOMAIN = /versusarthritis\.org|arthritis-uk\.org/gi;
 
 const CONTENT_ROOTS = [
   'src/content/blog/posts',
@@ -45,15 +53,15 @@ function collect(target: string): string[] {
   return readdirSync(target).flatMap((name) => collect(join(target, name)));
 }
 
-function offending(file: string): string[] {
-  const text = readFileSync(file, 'utf8');
+export function charityHits(text: string): string[] {
   const hits: string[] = [];
-  for (const match of text.matchAll(new RegExp(CHARITY_NAME.source, 'g'))) {
+  for (const match of text.matchAll(ARTHRITIS_UK)) {
+    const before = text.slice(Math.max(0, match.index! - 40), match.index);
+    if (TITLE_CONTEXT.test(before)) continue;
     hits.push(match[0]);
   }
-  for (const match of text.matchAll(new RegExp(CHARITY_DOMAIN.source, 'gi'))) {
-    hits.push(match[0]);
-  }
+  for (const match of text.matchAll(VERSUS)) hits.push(match[0]);
+  for (const match of text.matchAll(DOMAIN)) hits.push(match[0]);
   return hits;
 }
 
@@ -66,16 +74,19 @@ describe('the charity Arthritis UK is never named in published content', () => {
 
   it('finds no Arthritis UK or Versus Arthritis name or domain', () => {
     const failures = files
-      .map((file) => ({ file, hits: offending(file) }))
+      .map((file) => ({ file, hits: charityHits(readFileSync(file, 'utf8')) }))
       .filter((entry) => entry.hits.length > 0)
       .map((entry) => `${entry.file}: ${[...new Set(entry.hits)].join(', ')}`);
     expect(failures).toEqual([]);
   });
 
-  it('does not trip on ordinary arthritis-plus-UK keyword phrases', () => {
-    expect(CHARITY_NAME.test('hip arthritis uk, knee arthritis UK')).toBe(false);
-    expect(CHARITY_NAME.test('osteoarthritis UK guidance')).toBe(false);
-    expect(CHARITY_NAME.test('Arthritis UK')).toBe(true);
-    expect(CHARITY_DOMAIN.test('https://www.versusarthritis.org/x')).toBe(true);
+  it('does not trip on keyword phrases or condition-page titles', () => {
+    expect(charityHits('hip arthritis uk, knee arthritis UK')).toEqual([]);
+    expect(charityHits('osteoarthritis UK guidance')).toEqual([]);
+    expect(charityHits('## Elbow Arthritis UK | Causes, Treatment & Exercises')).toEqual([]);
+    expect(charityHits('## Shoulder Arthritis UK | Symptoms & Exercises')).toEqual([]);
+    expect(charityHits('Arthritis UK recommends two portions of oily fish')).toEqual(['Arthritis UK']);
+    expect(charityHits('see Versus Arthritis for more')).toEqual(['Versus Arthritis']);
+    expect(charityHits('https://www.versusarthritis.org/x')).toEqual(['versusarthritis.org']);
   });
 });
