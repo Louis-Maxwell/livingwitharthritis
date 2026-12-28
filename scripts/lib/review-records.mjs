@@ -68,8 +68,7 @@ export function reviewBlockFor(route) {
   const path = String(route || "").replace(/\/$/, "") || "/";
   if (revisedSinceReview(path)) return null;
   if (!reviewRecordFor(path)) return null;
-  const family = "/" + path.split("/").filter(Boolean)[0];
-  const published = BLOCK.published[path] || (BLOCK.familyPublished || {})[family] || null;
+  const published = BLOCK.published[path] || null;
   return { reviewer: BLOCK.reviewer, published, nextReview: BLOCK.nextReview };
 }
 

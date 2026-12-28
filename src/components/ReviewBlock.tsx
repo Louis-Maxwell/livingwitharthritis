@@ -7,7 +7,6 @@ const BLOCK = REVIEW_BLOCK as {
   nextReview: string;
   reviewer: string;
   published: Record<string, string>;
-  familyPublished?: Record<string, string>;
 };
 
 function formatReviewBlockDate(iso: string) {
@@ -23,15 +22,15 @@ function formatReviewBlockDate(iso: string) {
  * Visible review block: who reviewed the page, when it was published, and when
  * the next review falls due. It renders only where reviewRecords.json holds a
  * recorded review for the route, so it can never invent a review. The
- * publication line is left out where the repository history cannot date the
- * page's first publication.
+ * publication line appears only where a per-entry record dates that page: its
+ * own blog record, a hub note, or the page's schema. Routes without one are
+ * left undated rather than given a family or bulk date.
  */
 export default function ReviewBlock({ path, className }: { path?: string; className?: string }) {
   const location = useLocation();
   const route = path ?? (location.pathname.replace(/\/+$/, "") || "/");
   if (!RECORDS[route]) return null;
-  const family = "/" + route.split("/").filter(Boolean)[0];
-  const published = BLOCK.published[route] ?? BLOCK.familyPublished?.[family];
+  const published = BLOCK.published[route];
   return (
     <div className={className ?? "text-sm text-muted-foreground"} data-review-block>
       <p>{`Reviewed by ${BLOCK.reviewer}`}</p>
