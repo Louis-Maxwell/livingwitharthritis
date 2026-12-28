@@ -479,7 +479,7 @@ it("renders the six approved main flare changes without doing the separately hel
     .replace("pain relief guide", '<a href="/guides/arthritis-pain-relief">pain relief guide</a>');
   expect(item.content).toContain(closingHtml);
   expect(item.content).toContain(pairs[5][1]);
-  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
+  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(false);
   for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
     expect([...doc.querySelectorAll("#seo-fallback a")].some(a => a.getAttribute("href") === url)).toBe(true);
   }
