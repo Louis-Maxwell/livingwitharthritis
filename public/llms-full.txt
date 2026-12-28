@@ -4106,7 +4106,7 @@ URL: https://livingwitharthritis.org.uk/blog/balance-training-arthritis
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Balance Training for Arthritis: Safe Exercises to Stay Steady (UK Guide)
 A: Balance training helps people with arthritis stay steady and reduce the risk of falls. Practise exercises such as heel-to-toe standing, sideways walking and single-leg stands, holding a sturdy support, on at least 2 days a week alongside strength work. Start easy, progress slowly, and talk to your GP if you are falling or feel unsteady.
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
@@ -7746,7 +7746,7 @@ URL: https://livingwitharthritis.org.uk/blog/inclusive-arthritis-frailty-support
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Inclusive Arthritis and Frailty Support Plan (UK)
 A: Everyone with arthritis or frailty should be able to understand their condition and get the right help, whatever their language, culture, faith, disability or immigration status. This page sets out how Living With Arthritis plans to make its information more accessible, and the practical rights you have now when using the NHS, such as a free interpreter.
 Reference: NHS England: Interpreting and translation — https://www.england.nhs.uk/interpreting/
@@ -8453,7 +8453,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-fractures-and-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Fractures and Arthritis: Understanding Bone Injury Risks
 A: Arthritis itself does not make bones break, but several things that come with it can raise your fracture risk. These include falls from pain, stiffness or weak muscles, long-term steroid tablets, inflammatory conditions such as rheumatoid arthritis, and being less active. The good news is that much of that risk can be reduced, and your GP can assess it.
 Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
@@ -9427,7 +9427,7 @@ URL: https://livingwitharthritis.org.uk/blog/neck-osteoarthritis-frailty-balance
 Last updated: 2026-11-02
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-02
 Q: Neck osteoarthritis, frailty and balance when looking down (UK)
 A: Neck osteoarthritis can cause stiffness that makes looking down at steps or turning the head harder. With frailty, this can affect balance. Good lighting, clear floors, handrails and gentle neck and balance exercises can help.
 Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
@@ -9569,7 +9569,7 @@ URL: https://livingwitharthritis.org.uk/blog/nutrition-strategies-reduce-frailty
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Nutrition Strategies to Reduce Frailty Risk
 A: Frailty is linked to unintentional weight loss and inadequate nutrient intake. Optimising nutrition — particularly protein intake of 1.0–1.2 grams per kilogram of body weight daily, plus Vitamin D, calcium, B vitamins and adequate fluid — helps manage it. Addressing barriers like reduced appetite or dental issues, and seeking guidance from a registered dietitian, improves outcomes.
 Reference: NICE CG32: Nutrition support for adults — https://www.nice.org.uk/guidance/cg32
@@ -11989,8 +11989,8 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 URL: https://livingwitharthritis.org.uk/blog/tai-chi-balance-arthritis-frailty-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: Tai chi for balance when arthritis and frailty overlap (UK)
 A: Tai chi is a gentle exercise with slow, flowing movements. It can help balance, strength and confidence, and may reduce falls risk. Moves can be adapted, including seated versions. Start slowly and tell the instructor about your arthritis.
 Reference: NHS: A guide to tai chi — https://www.nhs.uk/live-well/exercise/guide-to-tai-chi/
@@ -12373,7 +12373,7 @@ URL: https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Understanding Frailty in Older Adults
 A: Frailty is a medical syndrome characterised by reduced strength, endurance, and physiological reserve, making individuals vulnerable to illness or injury. It is different from normal ageing, as many older people remain robust. Clinically, frailty is identified by unintentional weight loss, exhaustion, weakness, slow walking speed, and low physical activity. Early identification is crucial for effective intervention and improved outcomes.
 Reference: NICE NG56: Multimorbidity: clinical assessment and management — https://www.nice.org.uk/guidance/ng56
