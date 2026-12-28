@@ -155,7 +155,6 @@ export const CITATIONS_RA: Citation[] = [
   NHS_RHEUMATOID,
   NHS_RA_SYMPTOMS,
   NHS_RA_TREATMENT,
-  VERSUS_ARTHRITIS_RA,
   NICE_CKS_RA,
 ];
 
@@ -189,7 +188,6 @@ export const CITATIONS_EXERCISE_OA_SAFETY: Citation[] = [
 /** Hip exercises for osteoarthritis */
 export const CITATIONS_HIP_EXERCISES: Citation[] = [
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_HIP_PAIN,
   NHS_OSTEOARTHRITIS,
@@ -199,7 +197,6 @@ export const CITATIONS_HIP_EXERCISES: Citation[] = [
 /** Knee exercises for osteoarthritis */
 export const CITATIONS_KNEE_EXERCISES: Citation[] = [
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_OSTEOARTHRITIS,
   NHS_OA_TREATMENT,
@@ -420,7 +417,6 @@ export const CITATIONS_KNEE_ARTHRITIS: Citation[] = [
 export const CITATIONS_SUPPLEMENTS: Citation[] = [
   NICE_OA_NG226,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_DIET,
 ];
 
 /** Symptom checker educational tool */
@@ -439,5 +435,4 @@ export const CITATIONS_SYMPTOM_CHECKER: Citation[] = [
 export const CITATIONS_FAQ_HUB: Citation[] = [
   GOV_UK_PIP,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_EXERCISE,
 ];
