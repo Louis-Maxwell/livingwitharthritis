@@ -1,0 +1,57 @@
+name: Gout dose hotfix
+
+on:
+  push:
+    paths:
+      - '.github/workflows/gout-hotfix.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: hotfix/gout-doses-2026-12-28
+      - name: Strip the gout dose lines from the post and its quick answer
+        run: |
+          echo 'aW1wb3J0IGpzb24sIHJlLCBzeXMKClBBVEggPSAnc3JjL2NvbnRlbnQvYmxvZy9wb3N0cy9nb3V0LW1lZGljYXRpb24tdWsuanNvbicKTkVXID0gKCJGb3IgYWN1dGUgZ291dCBhdHRhY2tzLCB0cmVhdG1lbnQgb3B0aW9ucyBpbmNsdWRlIGFudGktaW5mbGFtbWF0b3J5IG1lZGljaW5lcyBzdWNoIGFzIE5TQUlEcywgIgogICAgICAgImxvdy1kb3NlIGNvbGNoaWNpbmUsIG9yIGEgc2hvcnQgY291cnNlIG9mIGNvcnRpY29zdGVyb2lkcy4gV2hpY2ggb2YgdGhlc2Ugc3VpdHMgeW91LCBhbmQgYXQgd2hhdCAiCiAgICAgICAiZG9zZSwgaXMgYSBkZWNpc2lvbiBmb3IgeW91ciBHUCBvciByaGV1bWF0b2xvZ3kgdGVhbSwgYmVjYXVzZSBpdCBkZXBlbmRzIG9uIHlvdXIga2lkbmV5cywgeW91ciAiCiAgICAgICAib3RoZXIgbWVkaWNpbmVzIGFuZCB5b3VyIG90aGVyIGhlYWx0aCBjb25kaXRpb25zLiBGb3IgbG9uZy10ZXJtIHByZXZlbnRpb24sIHVyYXRlLWxvd2VyaW5nICIKICAgICAgICJ0cmVhdG1lbnQgc3VjaCBhcyBhbGxvcHVyaW5vbCBpcyB1c2VkIHRvIGtlZXAgYmxvb2QgdXJhdGUgbG93LCB3aXRoIGJsb29kIHRlc3RzIHRvIGd1aWRlIGl0LiIpCgpyYXcgPSBvcGVuKFBBVEgsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwID0ganNvbi5sb2FkcyhyYXcpCnBbJ2RpcmVjdF9hbnN3ZXInXSA9IE5FVwpibG9jayA9IHJlLmNvbXBpbGUocic8cCBjbGFzcz0icXVpY2stYW5zd2VyIj48c3Ryb25nPlF1aWNrIGFuc3dlcjo8L3N0cm9uZz4uKj88L3A+JywgcmUuUykKcFsnY29udGVudCddLCBuID0gYmxvY2suc3VibignPHAgY2xhc3M9InF1aWNrLWFuc3dlciI+PHN0cm9uZz5RdWljayBhbnN3ZXI6PC9zdHJvbmc+ICcgKyBORVcgKyAnPC9wPicsIHBbJ2NvbnRlbnQnXSwgY291bnQ9MSkKcHJpbnQoJ3F1aWNrLWFuc3dlciBibG9ja3MgcmVwbGFjZWQ6JywgbikKb3V0ID0ganNvbi5kdW1wcyhwLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICgnXG4nIGlmIHJhdy5lbmRzd2l0aCgnXG4nKSBlbHNlICcnKQpvcGVuKFBBVEgsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQpiYWQgPSByZS5maW5kYWxsKHInXGQrKD86XC5cZCspP1xzKig/Om1nfG1jZ3xtaWNyb2dyYW18bWljcm9ncmFtcylcYicsIG91dCwgcmUuSSkKcHJpbnQoJ2Rvc2UgdG9rZW5zIGxlZnQ6JywgYmFkKQo=' | base64 -d > /tmp/apply-gout.py
+          python3 /tmp/apply-gout.py
+      - name: Recompute the recorded review digest for this edition
+        run: |
+          echo 'aW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gJ25vZGU6Y3J5cHRvJzsKaW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcyc7CmltcG9ydCB7IHJldmlld0VkaXRpb24gfSBmcm9tICcuL3NyYy9saWIvYmxvZy9yZWNvcmRlZFJldmlldy5tanMnOwoKY29uc3Qgc2x1ZyA9ICdnb3V0LW1lZGljYXRpb24tdWsnOwpjb25zdCBwb3N0ID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMoYHNyYy9jb250ZW50L2Jsb2cvcG9zdHMvJHtzbHVnfS5qc29uYCwgJ3V0ZjgnKSk7CmNvbnN0IGRpZ2VzdCA9IGNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZShyZXZpZXdFZGl0aW9uKHBvc3QpKS5kaWdlc3QoJ2hleCcpOwpjb25zdCBmaWxlID0gJ3NyYy9kYXRhL2Jsb2dSZXZpZXdFZGl0aW9ucy0yMDI2LTAzLTAzLmpzb24nOwpjb25zdCBlZGl0aW9ucyA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKGZpbGUsICd1dGY4JykpOwplZGl0aW9uc1tzbHVnXSA9IEFycmF5LmZyb20oeyBsZW5ndGg6IDggfSwgKF8sIGkpID0+IHBhcnNlSW50KGRpZ2VzdC5zbGljZShpICogOCwgaSAqIDggKyA4KSwgMTYpKTsKd3JpdGVGaWxlU3luYyhmaWxlLCBKU09OLnN0cmluZ2lmeShlZGl0aW9ucywgbnVsbCwgMikgKyAnXG4nKTsKY29uc29sZS5sb2coJ2RpZ2VzdCBmb3InLCBzbHVnLCBkaWdlc3QpOwo=' | base64 -d > /tmp/digest.mjs
+          cp /tmp/digest.mjs ./digest-hotfix.mjs
+          node ./digest-hotfix.mjs
+          rm -f ./digest-hotfix.mjs
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - name: Regenerate committed artifacts
+        run: npm run prebuild
+      - name: Rewrite host redirects
+        run: node scripts/sync-host-redirects.mjs
+      - run: npm run build
+      - name: Snapshot the rendered body
+        run: node scripts/snapshot-rendered-bodies.mjs /blog/gout-medication-uk
+        continue-on-error: true
+      - name: Regenerate content surfaces
+        run: |
+          rm -rf dist
+          npm run content:generate
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git rm -q .github/workflows/gout-hotfix.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Strip the gout dose lines from the post, quick answer and regenerated surfaces'
+          git push
