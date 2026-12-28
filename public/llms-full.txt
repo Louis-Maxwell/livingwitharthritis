@@ -6898,7 +6898,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: Gout Medication UK: A Complete Guide to Drugs for Gout
-A: For acute gout attacks, common treatments include NSAIDs like naproxen (500mg twice daily) or indomethacin, which reduce inflammation and pain. Colchicine, taken as 1mg initially then 500 micrograms one hour later, is an alternative, especially if NSAIDs are unsuitable. If these are ineffective, corticosteroids such as prednisolone (30-35mg daily for 3-5 days) can be used.
+A: For acute gout attacks, treatment options include anti-inflammatory medicines such as NSAIDs, low-dose colchicine, or a short course of corticosteroids. Which of these suits you, and at what dose, is a decision for your GP or rheumatology team, because it depends on your kidneys, your other medicines and your other health conditions. For long-term prevention, urate-lowering treatment such as allopurinol is used to keep blood urate low, with blood tests to guide it.
 Reference: NICE NG219: Gout — https://www.nice.org.uk/guidance/ng219
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
