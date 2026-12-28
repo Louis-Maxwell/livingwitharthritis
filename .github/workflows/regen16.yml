@@ -1,0 +1,65 @@
+name: tmp-regen16
+on:
+  push:
+    paths:
+      - '.github/workflows/regen16.yml'
+permissions:
+  contents: write
+concurrency:
+  group: tmp-regen16
+  cancel-in-progress: false
+jobs:
+  regen:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: chore/regen-bodies-dec28
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Install
+        run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Playwright
+        run: |
+          npm i --no-save playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Build
+        run: npm run build
+      - name: Snapshot affected routes
+        run: |
+          set -e
+          ROUTES=$(node -e "
+            const fs=require('fs');
+            const store=JSON.parse(fs.readFileSync('scripts/data/rendered-bodies.json','utf8'));
+            const bad=Object.keys(store).filter(k=>typeof store[k]==='string' && (store[k].includes('arthritis-uk.org')||store[k].includes('Arthritis UK')));
+            const cand=['/conditions/knee-arthritis','/conditions/rheumatoid-arthritis','/faq','/guides/azathioprine','/guides/can-exercise-make-osteoarthritis-worse','/guides/diet','/guides/exercise','/guides/febuxostat','/guides/health-services','/guides/hip-exercises','/guides/hip-exercises-for-osteoarthritis','/guides/knee-exercises','/guides/knee-exercises-for-osteoarthritis','/guides/knee-replacement','/guides/painkillers-and-nsaids','/guides/steroids','/supplements','/symptom-checker','/about/uk-arthritis-search-insights'];
+            const sm=fs.readFileSync('public/sitemap.xml','utf8');
+            const keep=cand.filter(r=>sm.includes('livingwitharthritis.org.uk'+r+'<')||sm.includes('livingwitharthritis.org.uk'+r+'/'));
+            const all=[...new Set([...bad,...keep])];
+            console.log(all.join(' '));
+          ")
+          echo "ROUTES: $ROUTES"
+          node scripts/snapshot-rendered-bodies.mjs $ROUTES
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git status --short
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "Regenerate baked bodies for the routes whose Arthritis UK citations were removed"
+            git push origin HEAD:chore/regen-bodies-dec28
+          else
+            echo "no drift"
+          fi
+      - name: Remove this workflow
+        run: |
+          git rm -q .github/workflows/regen16.yml
+          git commit -m "Remove the temporary regeneration workflow"
+          git push origin HEAD:chore/regen-bodies-dec28
