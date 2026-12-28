@@ -436,7 +436,7 @@
 /mediterranean-diet-arthritis-14-day-plan /blog/mediterranean-diet-arthritis-14-day-plan 301
 /mindfulness-for-arthritis-pain /blog/mindfulness-chronic-pain-arthritis-guide 301
 /omega-3-foods-for-joints /blog/omega-3-foods-for-joints 301
-/preventing-falls-guide-frail-adults /blog/preventing-falls-guide-frail-adults 301
+/preventing-falls-guide-frail-adults /blog/preventing-falls-at-home 301
 /sarcopenia-muscle-loss-how-to-combat /blog/sarcopenia-muscle-loss-how-to-combat 301
 /exercise-for-hip-arthritis /blog/exercise-for-hip-arthritis 301
 /best-diet-for-joint-pain-uk /blog/best-diet-for-joint-pain-uk 301
@@ -1128,7 +1128,7 @@
 /lwa-archive-when-should-you-go-to-a-e-for-joint-or-back-pain /blog/arthritis-red-flag-symptoms 301
 /lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know /blog/lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know 301
 /lwa-archive-arthritis-medication-safety-preventing-side-effects-and-interactions /blog/medication-supplement-interactions-arthritis 301
-/lwa-archive-falls-prevention-for-people-living-with-arthritis /blog/preventing-falls-guide-frail-adults 301
+/lwa-archive-falls-prevention-for-people-living-with-arthritis /blog/preventing-falls-at-home 301
 /lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence /blog/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
@@ -1230,7 +1230,7 @@
 /blog/lwa-archive-ginger-for-arthritis /blog/ginger-root-natural-anti-inflammatory 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
-/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis /blog/preventing-falls-guide-frail-adults 301
+/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis /blog/preventing-falls-at-home 301
 /blog/lwa-archive-blue-badge-scheme-and-arthritis /blog/blue-badge-frailty-arthritis-uk 301
 /blog/lwa-archive-calcium-and-bone-health /blog/osteoporosis-arthritis-frailty-bone-joint-uk 301
 /blog/lwa-archive-when-is-surgery-needed-for-osteoarthritis /blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me 301
@@ -2133,3 +2133,9 @@
 /osteopenia-questions-to-ask-at-appointment /blog/osteopenia-questions-to-ask-at-appointment 301
 /osteoporosis-after-broken-bone-fracture-liaison-service /blog/osteoporosis-after-broken-bone-fracture-liaison-service 301
 /what-is-osteopenia /blog/what-is-osteopenia 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/preventing-falls-guide-frail-adults /blog/preventing-falls-at-home 301
+/balance-exercises-to-prevent-falls /blog/balance-exercises-to-prevent-falls 301
+/falls /blog/falls 301
+/preventing-falls-at-home /blog/preventing-falls-at-home 301

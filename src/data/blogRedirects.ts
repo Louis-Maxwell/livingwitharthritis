@@ -3,6 +3,9 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // Falls consolidation (28 Dec 2026): the three new falls guides replace the older
+  // frail-adults guide. Maxwell approved the redirect.
+  "preventing-falls-guide-frail-adults": "preventing-falls-at-home",
   // Search Console CTR clean-up (26 Dec 2026): these GSC-indexed slugs 404
   // with no redirect; send them to the live articles in one hop.
   // Bare slugs are synced by scripts/seo-redirect-map.mjs into
@@ -131,7 +134,7 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "lwa-archive-muscle-weakness-and-arthritis": "sarcopenia-muscle-loss-how-to-combat",
   "lwa-archive-ginger-for-arthritis": "ginger-root-natural-anti-inflammatory",
   // Thin-post follow-up (23 Oct 2026): short archive posts merged into the fuller guide on the same question.
-  "lwa-archive-falls-prevention-for-people-living-with-arthritis": "preventing-falls-guide-frail-adults",
+  "lwa-archive-falls-prevention-for-people-living-with-arthritis": "preventing-falls-at-home",
   "lwa-archive-blue-badge-scheme-and-arthritis": "blue-badge-frailty-arthritis-uk",
   "lwa-archive-calcium-and-bone-health": "osteoporosis-arthritis-frailty-bone-joint-uk",
   "lwa-archive-when-is-surgery-needed-for-osteoarthritis": "expert-qa-how-do-i-know-if-surgery-is-right-for-me",
