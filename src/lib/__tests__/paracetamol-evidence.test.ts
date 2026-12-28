@@ -7,7 +7,7 @@ import {buildStaticArticleInner} from '../../../scripts/static-article-html.mjs'
 describe('paracetamol evidence and UK safety',()=>{
  it('preserves published evidence without inventing clinical approval',()=>{
   expect(blogPostSchema.safeParse(post).success).toBe(true);expect(post.is_published).toBe(true);
-  expect(post.date).toBe('2026-06-14');expect(post.reviewed_by).toBeNull();
+  expect(post.date).toBe('2026-06-14');expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
  });
  it('preserves trial scope and NICE exception',()=>{

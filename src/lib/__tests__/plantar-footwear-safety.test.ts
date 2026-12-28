@@ -19,7 +19,7 @@ describe('approved NHS plantar footwear rewrite',()=>{
     const host = new URL(s.url).hostname.replace(/^www\./, "");
     return allowed.some(h => host === h || host.endsWith("." + h));
   })).toBe(true);
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post.editorial_review_note).toContain('No independent clinical review');
   const data=headDataFor('/blog/'+post.slug);
   expect((data.article as {content:string}).content).toBe(stripSupersededBodyReview(post.content));

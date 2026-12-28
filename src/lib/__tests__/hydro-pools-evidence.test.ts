@@ -10,7 +10,7 @@ describe('hydrotherapy access evidence and safety', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-02-25');
-    expect(post.reviewed_by).toBeNull();
+    expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBeNull();
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');

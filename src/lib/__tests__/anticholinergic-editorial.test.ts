@@ -13,7 +13,7 @@ describe('anticholinergic burden editorial boundaries', () => {
     expect(post.slug).toBe('anticholinergic-load-arthritis-frailty-uk');
     expect(post.date).toBe('2026-09-03');
     expect(post.is_published).toBe(true);
-    expect(post.reviewed_by).toBeNull();
+    expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBeNull();
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');

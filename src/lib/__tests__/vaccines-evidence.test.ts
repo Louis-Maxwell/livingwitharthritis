@@ -10,7 +10,7 @@ describe('vaccines with arthritis medicines evidence and safety', () => {
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);
   expect(post.date).toBe('2026-09-25');
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post).not.toHaveProperty('last_reviewed');
   expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
  });

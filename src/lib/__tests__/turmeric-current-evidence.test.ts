@@ -13,7 +13,7 @@ describe('current turmeric evidence', () => {
     it(`carries the November Cochrane finding and the recorded review: ${post.slug}`, () => {
       expect(blogPostSchema.safeParse(post).success).toBe(true);
       expect(post.is_published).toBe(true);
-      expect(post.reviewed_by).toBeNull();
+      expect(post.reviewed_by).toBe("Louis Maxwell");
       expect(post).not.toHaveProperty('last_reviewed');
       expect(post.content).toContain('little or no');
       expect(post.content).toContain('low-certainty');

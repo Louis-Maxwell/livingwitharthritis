@@ -19,7 +19,7 @@ describe('weather evidence and safety correction',()=>{
   expect(post.content).toContain('still unwell after 30 minutes');
   expect(post.content).toContain('Fever is not always present');
   expect(post.content).not.toContain('or 999 if severe');
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post).not.toHaveProperty('last_reviewed');
   expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
  });

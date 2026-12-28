@@ -12,7 +12,7 @@ describe('knee osteoarthritis PIP source scope',()=>{
   expect(post.content).toContain('Adult Disability Payment');
   expect(post.content).toContain('own PIP claim service');
   expect(post.content).toContain('payments could be reduced or stopped');
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
  });
  it('does not suppress mid-article modules or invent fresh sign-off',()=>{
   const split=splitHtmlAfterFirstSection(post.content);

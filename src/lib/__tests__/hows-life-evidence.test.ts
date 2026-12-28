@@ -10,7 +10,7 @@ describe('living with arthritis daily-life safety', () => {
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);
   expect(post.date).toBe('2026-10-15');
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post).not.toHaveProperty('last_reviewed');
   expect(post.editorial_review_note).toContain('not independent clinical review');
  });

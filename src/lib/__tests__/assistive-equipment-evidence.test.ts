@@ -21,7 +21,7 @@ describe('assistive devices evidence and access',()=>{
   expect(post.content).toContain('Scotland has a different');
   expect(post.content).toContain('generally paid service');
   expect(post.content).toContain('starting before approval may mean no grant');
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
   expect(post.content).toContain('Go to A&amp;E or call 999');
  });

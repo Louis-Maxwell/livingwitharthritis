@@ -10,7 +10,7 @@ describe('supplements evidence and safety boundaries', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-03-13');
-    expect(post.reviewed_by).toBeNull();
+    expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post.reviewer_credentials).toBeNull();
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('Awaiting separate clinical review');

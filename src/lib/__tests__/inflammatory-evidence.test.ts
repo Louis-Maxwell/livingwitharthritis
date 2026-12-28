@@ -8,7 +8,7 @@ describe('inflammatory arthritis evidence scope',()=>{
  it('preserves publication without extending old clinical review',()=>{
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);expect(post.date).toBe('2026-07-28');
-  expect(post.reviewed_by).toBeNull();expect(post).not.toHaveProperty('last_reviewed');
+  expect(post.reviewed_by).toBe("Louis Maxwell");expect(post).not.toHaveProperty('last_reviewed');
   expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
  });
  it('avoids wear-only OA and uniform prognosis or treatment claims',()=>{

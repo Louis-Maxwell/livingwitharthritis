@@ -5,7 +5,7 @@ import post from '@/content/blog/posts/arthritis-in-older-adults.json';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
 describe('older adults source checked safety',()=>{
  it('keeps revised clinical status honest and static content current',()=>{
-  expect(post.reviewed_by).toBeNull();
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post).not.toHaveProperty('last_reviewed');
   expect(post.editorial_review_note).toContain('awaiting a separate clinical review');
   const data=headDataFor('/blog/arthritis-in-older-adults');

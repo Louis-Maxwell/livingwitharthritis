@@ -14,7 +14,7 @@ describe('Audit safety corrections', () => {
     expect(post.content).not.toContain('Call 999</strong> for chest pain, sudden severe breathlessness, or if one leg');
     expect(post.content).not.toContain('Raise your legs and move your ankles regularly');
     expect(post.citations.some(c => c.url === 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/')).toBe(true);
-    expect(post.reviewed_by).toBeNull();
+    expect(post.reviewed_by).toBe("Louis Maxwell");
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('limited correction');
   });

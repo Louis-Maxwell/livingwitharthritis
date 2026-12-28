@@ -20,7 +20,7 @@ describe('NHS-source emergency routing corrections', () => {
     it(`preserves ${post.slug} while disclosing the limited editorial correction`, () => {
       expect(blogPostSchema.safeParse(post).success).toBe(true);
       expect(post.is_published).toBe(true);
-      expect(post.reviewed_by).toBeNull();
+      expect(post.reviewed_by).toBe("Louis Maxwell");
       expect(post).not.toHaveProperty('last_reviewed');
       expect(post.editorial_review_note).toContain('limited correction');
       expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');

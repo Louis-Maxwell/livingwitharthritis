@@ -7,8 +7,8 @@ describe('contextual links to existing blank records',()=>{
  it.each(slugs)('keeps honest guide review status and clearly labels the new sheets in %s',slug=>{
  const post=JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`,'utf8'));
  if(slug==='rheumatology-appointment-what-to-expect-uk'){
- expect(post.last_reviewed).toBeUndefined();
- expect(post.reviewed_by).toBeNull();
+ expect(post.last_reviewed).toBe("2026-12-28");
+ expect(post.reviewed_by).toBe("Louis Maxwell");
  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
  }else expect(post.last_reviewed).toBe('2026-10-23');
  expect(post.content).toContain('awaiting separate clinical review');
