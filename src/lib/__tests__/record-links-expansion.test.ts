@@ -57,6 +57,15 @@ describe("contextual blank-record link expansion",()=>{
    }
    expect(post.content).toContain("<h2>Sources and further reading</h2>");
    expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
+  }else if(slug==="arthritis-symptoms-what-to-do-next") {
+   // AEO completion 2026-12-28: Quick Answer trimmed to 40-55 words
+   // (urgent-assessment sentence kept verbatim) and post-specific
+   // structured FAQs appended; March review re-bound, no date bump.
+   expect(post.direct_answer).toContain("may need urgent medical assessment");
+   expect(post.direct_answer.trim().split(/\s+/).length).toBeGreaterThanOrEqual(40);
+   expect(post.direct_answer.trim().split(/\s+/).length).toBeLessThanOrEqual(55);
+   expect(post.content).toContain("## Frequently asked questions");
+   expect(post.content).toContain("earlier review dates apply to the existing guide, not these sheets");
   }else {
   expect(hash(clean)).toBe(baselines[slug].body);
   // All-589 real-photo programme: verified 2026-12-18 that `cover` is the
