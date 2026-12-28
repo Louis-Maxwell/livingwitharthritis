@@ -1,0 +1,88 @@
+name: Falls source links
+
+on:
+  push:
+    paths:
+      - '.github/workflows/falls-links.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  links:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publish-falls-clean
+          fetch-depth: 0
+      - name: Link the sources beside the statistics
+        run: |
+          set -e
+          python3 - <<'PY'
+          COCHRANE_EX = 'https://www.cochrane.org/evidence/CD012424_exercise-preventing-falls-older-people-living-community'
+          COCHRANE_HOME = 'https://www.cochrane.org/evidence/CD013258_reducing-fall-hazards-within-environment'
+          WHO = 'https://www.who.int/news-room/fact-sheets/detail/falls'
+
+          edits = {
+              'src/content/blog/posts/balance-exercises-to-prevent-falls.json': [
+                  ('a Cochrane review of 81 trials with nearly 20,000 participants',
+                   'a <a href="%s">Cochrane review</a> of 81 trials with nearly 20,000 participants' % COCHRANE_EX),
+                  ('24% fewer falls (high certainty evidence)',
+                   '24% fewer falls (<a href="%s">high certainty evidence</a>)' % COCHRANE_EX),
+                  ('about 34% fewer falls (moderate certainty)',
+                   'about 34% fewer falls (<a href="%s">moderate certainty</a>)' % COCHRANE_EX),
+                  ('(19% fewer falls, low certainty; 20% fewer people falling, high certainty)',
+                   '(19% fewer falls, <a href="%s">low certainty</a>; 20% fewer people falling, <a href="%s">high certainty</a>)' % (COCHRANE_EX, COCHRANE_EX)),
+              ],
+              'src/content/blog/posts/falls.json': [
+                  ('The World Health Organization estimated about 842,000 deaths',
+                   'The <a href="%s">World Health Organization</a> estimated about 842,000 deaths' % WHO),
+              ],
+              'src/content/blog/posts/preventing-falls-at-home.json': [
+                  ('A Cochrane review of home hazard interventions found',
+                   'A <a href="%s">Cochrane review</a> of home hazard interventions found' % COCHRANE_HOME),
+              ],
+          }
+
+          for path, pairs in edits.items():
+              text = open(path).read()
+              for old, new in pairs:
+                  if new in text:
+                      print('already linked:', path, old[:40])
+                      continue
+                  if old not in text:
+                      raise SystemExit('MISSING in %s: %s' % (path, old[:60]))
+                  text = text.replace(old, new, 1)
+              open(path, 'w').write(text)
+              print('linked sources in', path)
+          PY
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - run: npm run prebuild
+      - run: node scripts/sync-host-redirects.mjs
+      - run: npm run build
+      - name: Snapshot rendered bodies
+        run: node scripts/snapshot-rendered-bodies.mjs /blog/falls /blog/balance-exercises-to-prevent-falls /blog/preventing-falls-at-home
+        continue-on-error: true
+      - name: Regenerate exactly as the integrity check does
+        run: |
+          set -e
+          rm -rf dist
+          npm run content:generate
+      - name: Drop this workflow and commit
+        run: |
+          set -e
+          git rm -q .github/workflows/falls-links.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Link the Cochrane and WHO sources beside the falls statistics'
+          git push
