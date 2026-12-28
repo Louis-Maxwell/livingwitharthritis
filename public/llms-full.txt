@@ -3689,7 +3689,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-medications-and-sexual-fu
 Last updated: 2026-09-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How Arthritis Medications Affect Sexual Function: DMARDs, Biologics and NSAIDs
 A: Arthritis treatments manage pain and inflammation but can sometimes impact your intimate life. While physical dysfunction is rare, indirect methotrexate sexual side effects can include lowered libido due to severe fatigue or nausea. Other drugs, like steroids or opioids, might reduce desire or alter hormone levels.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -4100,7 +4100,7 @@ URL: https://livingwitharthritis.org.uk/blog/balance-training-arthritis
 Last updated: 2026-10-10
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Balance Training for Arthritis: Safe Exercises to Stay Steady (UK Guide)
 A: Balance training helps people with arthritis stay steady and reduce the risk of falls. Practise exercises such as heel-to-toe standing, sideways walking and single-leg stands, holding a sturdy support, on at least 2 days a week alongside strength work. Start easy, progress slowly, and talk to your GP if you are falling or feel unsteady.
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
@@ -4400,8 +4400,8 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint
 Last updated: 2026-11-17
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 17 November 2026 after a source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Best Supplement for Knee Joints? Evidence and Safety
 A: There is no established best supplement for knee joints. NICE says not to offer glucosamine for osteoarthritis. There is no reliable evidence that supplements restore damaged cartilage and should not replace an agreed care plan. Discuss any product with a pharmacist or clinician, especially if you take other medicines.
 > [!NOTE]
@@ -4451,8 +4451,8 @@ Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://w
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain
 Last updated: 2026-11-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Author self-review by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). This is not an independent clinical review. Self-review date: 3 March 2026. Page last updated 25 November 2026.
+Clinical review: no named reviewer recorded.
 Q: Best supplements for joint pain and stiffness: what does the evidence say?
 A: There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.
 > [!NOTE]
@@ -4793,8 +4793,8 @@ Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guida
 URL: https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthritis
 Last updated: 2026-12-09
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article is a new draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified benefits and clinical review.
+Clinical review: no named reviewer recorded.
 Q: Can You Claim PIP for Osteoarthritis? Who Qualifies
 A: Yes, you can claim PIP if you have osteoarthritis, but the diagnosis alone does not decide it. GOV.UK says PIP depends on how your long-term condition affects everyday tasks and getting around, expected to last at least 12 months. Working or having savings does not stop you claiming.
 > [!NOTE]
@@ -5820,8 +5820,8 @@ Reference: NICE rheumatoid arthritis guidance — https://www.nice.org.uk/guidan
 URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Easy Meals for Arthritis When Your Hands Hurt
 A: Cooking can become tiring when arthritis affects your fingers, thumbs, wrists or grip. The answer is not to stop enjoying food. A few thoughtful changes can make everyday meals easier, safer and less demanding. It includes quick meal ideas, simple recipes, a seven-day plan and equipment that may reduce strain on sore hands.
 Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
@@ -7213,8 +7213,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/healthy-habits-living-well-arthritis-ageing-uk
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Healthy Habits for Living Well With Arthritis as You Age
 A: Healthy habits that may support people ageing with arthritis include regular, suitable movement, muscle-strengthening activity, a balanced diet, good sleep routines, medication reviews and practical ways to protect joints. The right approach depends on the type of arthritis, other health conditions, mobility and personal goals. These habits complement, rather than replace, medical care.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7331,7 +7331,7 @@ URL: https://livingwitharthritis.org.uk/blog/hip-arthritis-symptoms-uk
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Hips: Pain Relief, Exercises and Mobility Tips
 A: Arthritis in the hips can cause pain, stiffness and reduced movement, often affecting walking, stairs, getting out of a chair and putting on shoes or socks. Management may include exercise, physiotherapy, pacing, weight management where appropriate, pain management and medical treatment. Gentle strengthening and regular comfortable movement can support mobility when adapted to the individual.
 > [!NOTE]
@@ -7437,7 +7437,7 @@ URL: https://livingwitharthritis.org.uk/blog/hip-replacement-arthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Hip Replacement for Arthritis – UK Guide
 A: Hip replacement is recommended when severe hip pain impacts daily life and non-surgical treatments have failed. Many people get lasting pain relief, but how long an implant lasts varies. There are two main types: total hip replacement and hip resurfacing.
 > [!NOTE]
@@ -7460,8 +7460,8 @@ Reference: DVLA: Assessing fitness to drive after surgery — https://www.gov.uk
 URL: https://livingwitharthritis.org.uk/blog/hip-replacement-recovery-week-by-week
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Editorial evidence update: 24 November 2026. This revision has not yet had a fresh clinical review. Awaiting separate clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Hip Replacement Recovery Week by Week
 A: Recovering from a hip replacement can take several months. At home, walk each day as far as is comfortable. There’s no fixed week to stop using walking aids. The NHS advises waiting at least 6 weeks before driving and checking with your doctor that you’re fit to drive.
 > [!NOTE]
@@ -7734,7 +7734,7 @@ URL: https://livingwitharthritis.org.uk/blog/inclusive-arthritis-frailty-support
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Inclusive Arthritis and Frailty Support Plan (UK)
 A: Everyone with arthritis or frailty should be able to understand their condition and get the right help, whatever their language, culture, faith, disability or immigration status. This page sets out how Living With Arthritis plans to make its information more accessible.
 Reference: NHS England: Interpreting and translation — https://www.england.nhs.uk/interpreting/
@@ -8438,7 +8438,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-fractures-and-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Fractures and Arthritis: Understanding Bone Injury Risks
 A: Arthritis itself does not make bones break, but several things that come with it can raise your fracture risk. The good news is that much of that risk can be reduced, and your GP can assess it. These include falls from pain, stiffness or weak muscles, long-term steroid tablets, inflammatory conditions such as rheumatoid arthritis.
 Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
@@ -8485,7 +8485,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Hands: Symptoms, Exercises and Daily Tips
 A: Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical adaptations may make everyday tasks easier. Persistent, worsening or unusual symptoms should be assessed by an appropriate healthcare professional.
 > [!NOTE]
@@ -8554,7 +8554,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Arthritis in the Knees: Symptoms, Treatment and Self-Care
 A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can also support day-to-day function.
 > [!NOTE]
@@ -8902,8 +8902,8 @@ Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/bala
 URL: https://livingwitharthritis.org.uk/blog/magnesium-for-arthritis
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
 A: Magnesium is an essential mineral that supports normal muscle and nerve function, energy production and bone health. Although magnesium deficiency can contribute to muscle cramps and weakness, there is insufficient evidence that magnesium supplements treat arthritis or joint pain. Magnesium supports normal muscle and bone function and is important for general wellbeing.
 Reference: NHS: Magnesium and other vitamins and minerals — https://www.nhs.uk/conditions/vitamins-and-minerals/others/
@@ -9113,7 +9113,7 @@ URL: https://livingwitharthritis.org.uk/blog/mediterranean-diet-for-arthritis-do
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Mediterranean Diet & Arthritis: Does It Help Pain?
 A: Possibly for some people, but it should not be promised as a pain treatment. Mediterranean-style eating is a nutritious overall pattern and research suggests possible benefits in some arthritis settings, while findings for joint pain remain mixed. It does not cure arthritis, reverse joint damage or replace appropriate treatment.
 > [!NOTE]
@@ -9316,7 +9316,7 @@ URL: https://livingwitharthritis.org.uk/blog/morning-stiffness-with-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Morning Stiffness With Arthritis: Why It Happens and What Helps
 A: Morning stiffness with arthritis can happen because joints have been relatively still overnight, while inflammation can also contribute in inflammatory types of arthritis. Gentle movement, warmth, pacing your morning and gradually increasing activity may help. Persistent, prolonged or worsening stiffness should be discussed with a healthcare professional.
 > [!NOTE]
@@ -9535,7 +9535,7 @@ URL: https://livingwitharthritis.org.uk/blog/nsaids-and-arthritis-benefits-risks
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: NSAIDs for Arthritis: Benefits, Risks and Safer Use
 A: NSAIDs effectively reduce arthritis pain and stiffness, with benefits often appearing within hours to days, though responses vary. Use the lowest effective dose for the shortest duration, as side effects on the digestive system and kidneys become more likely with higher doses and longer-term use.
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
@@ -9549,7 +9549,7 @@ URL: https://livingwitharthritis.org.uk/blog/nutrition-strategies-reduce-frailty
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Nutrition Strategies to Reduce Frailty Risk
 A: Frailty is linked to unintentional weight loss and inadequate nutrient intake. Optimising nutrition — particularly protein intake of 1.0–1.2 grams per kilogram of body weight daily, plus Vitamin D, calcium, B vitamins and adequate fluid — helps manage it. The body needs more protein to maintain muscle, more calcium and vitamin D for bones.
 Reference: NICE CG32: Nutrition support for adults — https://www.nice.org.uk/guidance/cg32
@@ -10100,8 +10100,8 @@ Reference: PIP regulations: mobility component (regulation 6) — https://www.le
 URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Can you get PIP for arthritis? Eligibility, points and evidence
 A: You can qualify for Personal Independence Payment (PIP) for arthritis if your symptoms restrict daily living or mobility on more than half of days. Awards depend on activity points, not diagnosis alone: 8 points secures the standard rate and 12 points the enhanced rate. Scotland claims Adult Disability Payment.
 > [!NOTE]
@@ -10129,8 +10129,8 @@ Reference: PIP Regulations 2013: mobility scoring, regulation 6 — https://www.
 URL: https://livingwitharthritis.org.uk/blog/pip-osteoarthritis-both-knees
 Last updated: 2026-12-04
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was source-checked on 25 November 2026. It has not had a fresh independent benefits or legal review. It has not yet had a fresh clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: PIP for Osteoarthritis in Both Knees: Evidence Guide
 A: You can claim PIP for osteoarthritis in both knees if walking, standing, or managing stairs is severely restricted or unsafe. Mobility descriptor points depend on whether you can walk more than 20, 50, or 200 metres reliably and repeatedly. Daily living awards cover dressing, bathing, and getting out of chairs.
 > [!NOTE]
@@ -10486,7 +10486,7 @@ URL: https://livingwitharthritis.org.uk/blog/psoriatic-arthritis-vs-rheumatoid-a
 Last updated: 2026-09-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Psoriatic Arthritis vs Rheumatoid Arthritis: Tests, Treatments and Prognosis
 A: When comparing psoriatic arthritis vs rheumatoid arthritis, the main differences lie in which joints are affected and the presence of other bodily symptoms. Rheumatoid arthritis typically affects joints symmetrically and produces specific antibodies. Psoriatic arthritis often involves asymmetrical joint pain, swollen fingers or toes, and is closely linked to psoriasis skin flare-ups.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
@@ -10796,8 +10796,8 @@ Reference: NHS: Rheumatoid arthritis: Living with — https://www.nhs.uk/conditi
 URL: https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-expect-uk
 Last updated: 2026-11-18
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 18 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: First Rheumatology Appointment: What to Ask and Expect
 A: At your first rheumatology appointment, expect questions about your symptoms, a joint examination and possibly blood tests or scans, arranged on the day or later. A diagnosis may take more than one visit. Bring a medicines list, a short symptom summary and your main questions, and follow your clinic letter.
 > [!NOTE]
@@ -10841,7 +10841,7 @@ URL: https://livingwitharthritis.org.uk/blog/rheumatology-waiting-times-uk
 Last updated: 2026-09-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Rheumatology Waiting Times – What You Can Do
 A: In England, you have a legal right to start non-urgent consultant-led treatment within 18 weeks of referral, with stated exceptions. Waiting times vary by service. You can often choose a hospital or team, check waits on My Planned Care, and ask your GP about an urgent referral if inflammatory arthritis is suspected.
 > [!NOTE]
@@ -11524,8 +11524,8 @@ Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 URL: https://livingwitharthritis.org.uk/blog/splints-night-hand-oa-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Night splints for hand osteoarthritis and frailty (UK)
 A: Night splints may help some people with hand osteoarthritis by supporting painful joints during rest and reducing discomfort overnight. They are not suitable for everyone, and the correct design depends on the affected joint. A well-fitted splint, professional advice and regular hand movement are important, particularly for older adults living with frailty.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -12348,7 +12348,7 @@ URL: https://livingwitharthritis.org.uk/blog/understanding-frailty-older-adults
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-17
 Q: Understanding Frailty in Older Adults
 A: Frailty is a medical syndrome characterised by reduced strength, endurance, and physiological reserve, making individuals vulnerable to illness or injury. It is different from normal ageing, as many older people remain robust. Clinically, frailty is identified by unintentional weight loss, exhaustion, weakness, slow walking speed, and low physical activity.
 Reference: NICE NG56: Multimorbidity: clinical assessment and management — https://www.nice.org.uk/guidance/ng56
@@ -12800,7 +12800,7 @@ URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: What Makes Arthritis Worse? Triggers and What Helps
 A: Arthritis pain can get worse for several reasons, including a flare-up, increased inflammation, doing more activity than usual, prolonged inactivity, stress, poor sleep, illness or injury. Osteoarthritis symptoms can also vary with activity and sometimes weather. New, severe, persistent or unusual pain should be medically assessed.
 Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
