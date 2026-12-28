@@ -656,9 +656,9 @@
   "author": "Louis Maxwell",
   "keywords": "neck osteoarthritis, cervical spondylosis, balance, falls, looking down, frailty, UK",
   "display_order": 4994,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-11-02",
   "image_url": "/openverse/cover-neck-osteoarthritis-frailty-balance-looking-down-uk.webp",
-  "word_count": 362,
+  "word_count": 368,
   "reading_minutes": 2
  },
  {
@@ -1302,7 +1302,6 @@
   "author": "Louis Maxwell",
   "keywords": "tai chi, balance, falls prevention, arthritis, frailty, older people, seated exercise, UK",
   "display_order": 4937,
-  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/cover-tai-chi-balance-arthritis-frailty-uk.webp",
   "word_count": 420,
   "reading_minutes": 3
@@ -5430,7 +5429,7 @@
   "author": "Louis Maxwell",
   "keywords": "arthritis and fractures, fracture risk rheumatoid arthritis, steroids bone fracture risk, osteoporosis and arthritis, broken bone warning signs",
   "display_order": 887,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks.webp",
   "word_count": 1009,
   "reading_minutes": 6
@@ -5991,7 +5990,7 @@
   "author": "Louis Maxwell",
   "keywords": null,
   "display_order": 163,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-nutrition-strategies-reduce-frailty-risk.webp",
   "word_count": 1740,
   "reading_minutes": 9
@@ -6014,23 +6013,6 @@
   "reading_minutes": 9
  },
  {
-  "slug": "preventing-falls-guide-frail-adults",
-  "title": "Preventing Falls: A Guide for Frail and At-Risk Adults",
-  "meta_title": "Preventing Falls: A Guide for Frail and At-Risk Adults",
-  "excerpt": "Falls are a leading cause of injury in older adults, but most are preventable. Practical, evidence-based steps to reduce fall risk at home and beyond.",
-  "date": "2026-06-21",
-  "updated_at": "2026-09-05T11:02:30.691Z",
-  "category": "Exercise & movement",
-  "cover": "cover-preventing-falls-guide-frail-adults.webp",
-  "author": "Louis Maxwell",
-  "keywords": null,
-  "display_order": 161,
-  "last_reviewed": "2026-03-03",
-  "image_url": "/openverse/cover-preventing-falls-guide-frail-adults.webp",
-  "word_count": 1713,
-  "reading_minutes": 9
- },
- {
   "slug": "understanding-frailty-older-adults",
   "title": "Understanding Frailty in Older Adults",
   "meta_title": "Understanding Frailty in Older Adults – UK Guide",
@@ -6042,7 +6024,7 @@
   "author": "Louis Maxwell",
   "keywords": null,
   "display_order": 160,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-11-17",
   "image_url": "/openverse/cover-understanding-frailty-older-adults.webp",
   "word_count": 1427,
   "reading_minutes": 8
@@ -6079,6 +6061,57 @@
   "image_url": "/openverse/cover-best-plantar-fasciitis-shoes-women-uk.webp",
   "word_count": 592,
   "reading_minutes": 3
+ },
+ {
+  "slug": "balance-exercises-to-prevent-falls",
+  "title": "Balance exercises that prevent falls: how to start",
+  "meta_title": "Balance Exercises to Prevent Falls",
+  "excerpt": "Why walking is not enough, the balance and strength exercises that reduce falls, how to progress them over 12 weeks, and the programmes that work.",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T17:50:00.000Z",
+  "category": "Exercise & movement",
+  "cover": "balance-exercises-to-prevent-falls-1.webp",
+  "author": "Louis Maxwell",
+  "keywords": "balance exercises to prevent falls, balance exercises for older adults, falls prevention exercises, strength and balance exercises, balance exercises with arthritis, Otago, tai chi",
+  "display_order": 0,
+  "last_reviewed": "2026-12-28",
+  "image_url": "/openverse/balance-exercises-to-prevent-falls-1.webp",
+  "word_count": 1997,
+  "reading_minutes": 10
+ },
+ {
+  "slug": "falls",
+  "title": "Falls: why they happen and how arthritis raises the risk",
+  "meta_title": "Falls and Arthritis: Risks and Prevention",
+  "excerpt": "Why falls happen, the risk factors that stack up when you live with arthritis, and how to get a falls assessment in the UK.",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T17:50:00.000Z",
+  "category": "Exercise & movement",
+  "cover": "falls-1.webp",
+  "author": "Louis Maxwell",
+  "keywords": "falls and arthritis, arthritis and falls risk, causes of falls in older adults, falls prevention UK, falls risk assessment, arthritis and balance problems",
+  "display_order": 0,
+  "last_reviewed": "2026-12-28",
+  "image_url": "/openverse/falls-1.webp",
+  "word_count": 2066,
+  "reading_minutes": 11
+ },
+ {
+  "slug": "preventing-falls-at-home",
+  "title": "Preventing falls at home, and what to do after a fall",
+  "meta_title": "How to Prevent Falls at Home: UK Guide",
+  "excerpt": "Most falls happen at home. The room-by-room changes that matter, safer night trips, how to get up after a fall, and when to call for help.",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T17:50:00.000Z",
+  "category": "Exercise & movement",
+  "cover": "preventing-falls-at-home-1.webp",
+  "author": "Louis Maxwell",
+  "keywords": "how to prevent falls at home, home falls prevention, falls prevention checklist, preventing falls in older adults, what to do after a fall, falls prevention UK",
+  "display_order": 0,
+  "last_reviewed": "2026-12-28",
+  "image_url": "/openverse/preventing-falls-at-home-1.webp",
+  "word_count": 1944,
+  "reading_minutes": 10
  },
  {
   "slug": "dexa-scan-results-t-scores-explained",
@@ -7067,7 +7100,7 @@
   "author": "Louis Maxwell",
   "keywords": "inclusive arthritis support, arthritis information other languages, NHS interpreter rights, refugees NHS arthritis, accessible health information UK",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-inclusive-arthritis-frailty-support-plan-uk.webp",
   "word_count": 970,
   "reading_minutes": 5
@@ -7322,7 +7355,7 @@
   "author": "Louis Maxwell",
   "keywords": "balance training arthritis, balance exercises for arthritis, balance exercises older adults UK, falls prevention exercises, improve balance knee arthritis",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-11-17",
   "image_url": "/openverse/cover-balance-training-arthritis.webp",
   "word_count": 2203,
   "reading_minutes": 12

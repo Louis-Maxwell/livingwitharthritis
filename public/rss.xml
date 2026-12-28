@@ -6,7 +6,31 @@
     <atom:link href="https://livingwitharthritis.org.uk/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free arthritis guides from Living With Arthritis, registered charity 1218461.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Balance exercises that prevent falls: how to start</title>
+      <link>https://livingwitharthritis.org.uk/blog/balance-exercises-to-prevent-falls</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/balance-exercises-to-prevent-falls</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Exercise &amp; movement</category>
+      <description>Why walking is not enough, the balance and strength exercises that reduce falls, how to progress them over 12 weeks, and the programmes that work.</description>
+    </item>
+    <item>
+      <title>Falls: why they happen and how arthritis raises the risk</title>
+      <link>https://livingwitharthritis.org.uk/blog/falls</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/falls</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Exercise &amp; movement</category>
+      <description>Why falls happen, the risk factors that stack up when you live with arthritis, and how to get a falls assessment in the UK.</description>
+    </item>
+    <item>
+      <title>Preventing falls at home, and what to do after a fall</title>
+      <link>https://livingwitharthritis.org.uk/blog/preventing-falls-at-home</link>
+      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/preventing-falls-at-home</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Exercise &amp; movement</category>
+      <description>Most falls happen at home. The room-by-room changes that matter, safer night trips, how to get up after a fall, and when to call for help.</description>
+    </item>
     <item>
       <title>What does my bone density scan mean? DEXA results and T-scores explained</title>
       <link>https://livingwitharthritis.org.uk/blog/dexa-scan-results-t-scores-explained</link>
@@ -3454,14 +3478,6 @@
       <pubDate>Sun, 21 Jun 2026 09:00:00 GMT</pubDate>
       <category>Diet &amp; lifestyle</category>
       <description>Good nutrition is one of the most powerful, modifiable tools for preventing and managing frailty. Here's what to prioritise.</description>
-    </item>
-    <item>
-      <title>Preventing Falls: A Guide for Frail and At-Risk Adults</title>
-      <link>https://livingwitharthritis.org.uk/blog/preventing-falls-guide-frail-adults</link>
-      <guid isPermaLink="true">https://livingwitharthritis.org.uk/blog/preventing-falls-guide-frail-adults</guid>
-      <pubDate>Sun, 21 Jun 2026 09:00:00 GMT</pubDate>
-      <category>Exercise &amp; movement</category>
-      <description>Falls are a leading cause of injury in older adults, but most are preventable. Practical, evidence-based steps to reduce fall risk at home and beyond.</description>
     </item>
     <item>
       <title>Sarcopenia: Muscle Loss and How to Combat It</title>
