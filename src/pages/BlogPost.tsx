@@ -366,7 +366,7 @@ const BlogPost = () => {
   const pdfDateLine = `${
     editorialReviewNote ||
     (hasVerifiedReviewer && blogLastReviewed
-      ? `Reviewed by ${reviewerName || "Louis Maxwell"}, Band 8 Advanced Physiotherapy Practitioner · Published on: ${formatReviewDate(String(article.date))} · Next review: 18 September 2027`
+      ? `Reviewed by ${reviewerName || "Louis Maxwell"}, Band 8 Advanced Physiotherapy Practitioner · Published on: ${formatReviewDate(String(article.date))} · Next review: ${nextBlogReview ? formatReviewDate(String(nextBlogReview)) : "18 September 2027"}`
       : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
   } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
@@ -939,10 +939,22 @@ const BlogPost = () => {
                     <time dateTime={article.date}>{publishDate}</time>
                   </dd>
                 </div>
+                {blogLastReviewed && (
+                  <div>
+                    <dt>Last reviewed</dt>
+                    <dd className="font-medium text-foreground">
+                      <time dateTime={String(blogLastReviewed)}>{formatReviewDate(String(blogLastReviewed))}</time>
+                    </dd>
+                  </div>
+                )}
                 <div>
                   <dt>Next review</dt>
                   <dd className="font-medium text-foreground">
-                    <time dateTime="2027-09-18">18 September 2027</time>
+                    {nextBlogReview ? (
+                      <time dateTime={String(nextBlogReview)}>{formatReviewDate(String(nextBlogReview))}</time>
+                    ) : (
+                      <time dateTime="2027-09-18">18 September 2027</time>
+                    )}
                   </dd>
                 </div>
               </dl>
