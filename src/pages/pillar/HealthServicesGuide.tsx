@@ -140,7 +140,7 @@ const CONTENT = `
 </ul>
 
 <h2 id="sources-public-health">Sources &amp; Disclaimer</h2>
-<p>Information sourced from the public health service Digital, NICE guidelines (NG100, NG226, CG177, CG79), the National Joint Registry Annual Report 2024, England's health service workforce data, and Arthritis UK (formerly Versus Arthritis). This guide is for educational purposes and does not constitute medical advice. Always consult your healthcare team for personalised guidance.</p>
+<p>Information sourced from the public health service Digital, NICE guidelines (NG100, NG226, CG177, CG79), the National Joint Registry Annual Report 2024 and England's health service workforce data. This guide is for educational purposes and does not constitute medical advice. Always consult your healthcare team for personalised guidance.</p>
 `;
 
 export default function HealthServicesGuide() {

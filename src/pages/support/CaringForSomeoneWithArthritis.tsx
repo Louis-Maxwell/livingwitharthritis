@@ -27,11 +27,11 @@ export default function CaringForSomeoneWithArthritis() {
           <tr><th scope="row">Medical or pain relief questions</th><td>The person&apos;s GP or pharmacist. NHS 111 for urgent advice, 999 in an emergency.</td></tr>
           <tr><th scope="row">Support for you as a carer</th><td>Your local council&apos;s adult social services, for a free carer&apos;s assessment. Carers UK&apos;s free helpline on 0808 808 7777.</td></tr>
           <tr><th scope="row">Arthritis and benefits advice</th><td>Our helpline on <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a> (Monday to Friday, 10am to 4pm) offers advice about diagnosis and benefits. See the <Link to="/helpline">helpline page</Link>.</td></tr>
-          <tr><th scope="row">Peer support</th><td>Ask about our <Link to="/community/connect-groups">Connect Groups</Link>, or see Arthritis UK&apos;s online community.</td></tr>
+          <tr><th scope="row">Peer support</th><td>Ask about our <Link to="/community/connect-groups">Connect Groups</Link>.</td></tr>
         </tbody>
       </table>
       <p>
-        For rheumatoid arthritis, NRAS runs a free helpline on 0800 298 7650. Arthritis UK&apos;s free helpline is 0800 5200 520.
+        For rheumatoid arthritis, NRAS runs a free helpline on 0800 298 7650.
       </p>
 
       <h2>Benefits you or the person you care for may be able to claim</h2>

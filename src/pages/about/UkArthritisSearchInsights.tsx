@@ -31,7 +31,7 @@ const TOPIC_CLUSTERS = [
 
 const COMPETITORS = [
   {
-    name: "Arthritis UK",
+    name: "Largest UK arthritis charity",
     note: "Strong UK charity authority — managing arthritis pain / symptoms hubs.",
     href: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-pain/",
   },
@@ -154,8 +154,7 @@ export default function UkArthritisSearchInsights() {
                   className="text-primary underline underline-offset-2"
                 >
                   semrush.com/mcp-access
-                </a>
-                .
+                </a>.
               </li>
               <li>
                 Where search geography is incomplete we use labelled{" "}
@@ -186,8 +185,7 @@ export default function UkArthritisSearchInsights() {
                   className="text-primary underline underline-offset-2"
                 >
                   Guardian Series / Elanic
-                </a>
-                .
+                </a>.
               </p>
               <p>
                 <strong>Raw search volume is not the same as per-capita need.</strong>{" "}
@@ -199,7 +197,7 @@ export default function UkArthritisSearchInsights() {
                 <strong>Highest regional prevalence</strong> (a proxy for local info need)
                 is the <strong>North East</strong> at <strong>23.1%</strong> in 2023.
                 South West (~19.0%) and North West (~19.1%) sit above or near the England
-                average. Deprived areas also concentrate MSK burden (OHID; Arthritis UK
+                average. Deprived areas also concentrate MSK burden (OHID
                 State of MSK Health 2025).
               </p>
               <div className="overflow-x-auto not-prose my-6" tabIndex={0} role="region" aria-label="Search insights table">
@@ -253,11 +251,10 @@ export default function UkArthritisSearchInsights() {
                   className="text-primary underline underline-offset-2"
                 >
                   Rheumatology keae163.087
-                </a>
-                .
+                </a>.
               </p>
               <p>
-                Public Semrush organic keywords for Arthritis UK (UK database, Jul 2026)
+                Public Semrush organic keywords for the largest UK arthritis charity (UK database, Jul 2026)
                 show medicine and supplement adjacency — for example{" "}
                 <code className="text-xs">arthritis</code> (position 2, volume{" "}
                 <strong>74,000</strong>), <code className="text-xs">naproxen</code>{" "}
@@ -271,8 +268,7 @@ export default function UkArthritisSearchInsights() {
                   className="text-primary underline underline-offset-2"
                 >
                   Semrush arthritis-uk.org overview
-                </a>
-                .
+                </a>.
               </p>
               <p>
                 NHS pathway language people are steered toward includes physiotherapy,
@@ -284,8 +280,7 @@ export default function UkArthritisSearchInsights() {
                   className="text-primary underline underline-offset-2"
                 >
                   MSK self-referral
-                </a>
-                , medicines, TENS, aids and surgery when severe. Flare / pacing education
+                </a>, medicines, TENS, aids and surgery when severe. Flare / pacing education
                 is a strong long-tail theme in NHS trust leaflets.
               </p>
 
@@ -336,7 +331,7 @@ export default function UkArthritisSearchInsights() {
               ))}
             </ul>
             <p className="mt-5 text-foreground/90 leading-relaxed">
-              Expect <strong>NHS + Arthritis UK</strong> to own YMYL trust signals.{" "}
+              Expect <strong>NHS and the largest UK arthritis charity</strong> to own YMYL trust signals.{" "}
               {CHARITY.shortName} differentiates with lived-experience, UK practical daily
               living, peer support, and clear “what to do next on the NHS” guidance —
               without claiming medical authority over NHS or NICE.
@@ -367,9 +362,6 @@ export default function UkArthritisSearchInsights() {
               </li>
               <li>
                 <a href="https://fingertips.phe.org.uk/static-reports/health-trends-in-england/North_East/musculoskeletal_health.html" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">OHID Fingertips — North East MSK</a>
-              </li>
-              <li>
-                <a href="https://www.arthritis-uk.org/media/flpbvm2m/arthritisuk_state_of_msk_health_-report_2025.pdf" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Arthritis UK State of MSK Health 2025</a>
               </li>
               <li>
                 <a href="https://doi.org/10.1093/rheumatology/keae163.087" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Google Trends IA study (Rheumatology)</a>

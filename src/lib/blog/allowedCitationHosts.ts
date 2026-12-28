@@ -1,5 +1,5 @@
 /**
- * Hosts allowed for upgraded-guide citations (NHS, NICE, BSR, Versus Arthritis (now Arthritis UK),
+ * Hosts allowed for upgraded-guide citations (NHS, NICE, BSR,
  * GOV.UK/DWP, NHS Inform, MHRA/BNF, Cochrane, PubMed/DOI). Official UK-nation
  * government sites are included where a guide is nation-specific (PIP in
  * Northern Ireland or Scotland).

@@ -97,7 +97,7 @@ export interface ConditionSubpages {
   diet: DietContent;
 }
 
-// UK-aligned, plain-English content. Sources: NHS, NICE, Arthritis UK (formerly Versus Arthritis),
+// UK-aligned, plain-English content. Sources: NHS, NICE,
 // NRAS, NASS, Lupus UK, PMRGCAuk, FMA UK clinical summaries (2024–2025).
 export const conditionSubpages: Record<string, ConditionSubpages> = {
   osteoarthritis: {

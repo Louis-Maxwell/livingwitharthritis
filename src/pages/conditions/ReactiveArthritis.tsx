@@ -10,7 +10,7 @@ const data: ConditionPageData = {
   metaDescription:
     "UK guide to reactive arthritis — joint pain after gut or urinary infection, symptoms, NICE-aligned treatment and recovery. Written for patients by Living With Arthritis.",
   keywords:
-    "reactive arthritis, reactive arthritis symptoms, reactive arthritis treatment, post infection arthritis, Reiter's syndrome, joint pain after stomach bug, joint pain after chlamydia, HLA-B27, reactive arthritis UK, swollen knee after infection, sausage toe",
+    "reactive arthritis, reactive arthritis symptoms, reactive arthritis treatment, post infection arthritis, Reiter's syndrome, joint pain after stomach bug, joint pain after chlamydia, HLA-B27, reactive arthritis, swollen knee after infection, sausage toe",
   alternateNames: ["Reiter's syndrome (historical term)", "Post-infectious arthritis"],
   whatIs: (
     <>

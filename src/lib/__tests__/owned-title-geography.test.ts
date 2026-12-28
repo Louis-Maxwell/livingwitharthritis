@@ -17,6 +17,6 @@ describe('owned titles keep UK separate from arthritis', () => {
     for (const path of ['src/components/Footer.tsx', 'src/components/InternalLinks.tsx', 'src/lib/guideRegistry.ts']) {
       expect(read(path)).not.toMatch(/title[:=]\s*["']UK arthritis guide/i);
     }
-    expect(read('src/pages/ResourceDirectory.tsx')).toContain("Arthritis UK (formerly Versus Arthritis)");
+    expect(read('src/pages/ResourceDirectory.tsx')).not.toMatch(/Arthritis UK|Versus Arthritis/);
   });
 });

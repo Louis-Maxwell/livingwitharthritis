@@ -37,13 +37,6 @@ const COMPARISON: {
     free: `Guides, home exercise routines, a PIP evidence diary and a flare action plan, with no sign-up. Helpline ${CONTACT_PHONE} (${HELPLINE_HOURS_SHORT})`,
   },
   {
-    name: "Arthritis UK (formerly Versus Arthritis)",
-    href: "https://www.arthritis-uk.org/get-help/",
-    external: true,
-    bestFor: "Broad information on over 200 conditions and a phone helpline",
-    free: "Helpline 0800 5200 520 (Monday to Friday, 9am to 6pm), online community, free information booklets and local groups",
-  },
-  {
     name: "NRAS (National Rheumatoid Arthritis Society)",
     href: "https://nras.org.uk/get-support/",
     external: true,
@@ -66,7 +59,7 @@ const COMPARISON: {
   },
 ];
 
-const QUICK_ANSWER = `Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}. Arthritis UK, NRAS and the NHS also offer free information.`;
+const QUICK_ANSWER = `Everything on Living With Arthritis is free, and you do not need an account. You can use home exercise routines, diet advice, PIP guides with a printable evidence diary, a flare action plan and a clinic pack. To talk to someone, call our helpline on ${CONTACT_PHONE}, ${HELPLINE_HOURS_SHORT}. NRAS and the NHS also offer free information.`;
 
 const RESOURCE_GROUPS: { need: string; items: { title: string; href: string; blurb: string }[] }[] = [
   {

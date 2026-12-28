@@ -19,7 +19,7 @@ import {
 
 /**
  * /supplements/collagen (Diet & Nutrition batch 4, topic 63). Content lives in
- * src/data/dietGuides/collagenContent.ts. Checked against Arthritis UK, NICE
+ * src/data/dietGuides/collagenContent.ts. Checked against NICE
  * NG226/NG100, NHS medicines pages and PubMed-indexed reviews on 10 October
  * 2026. Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner.
  */

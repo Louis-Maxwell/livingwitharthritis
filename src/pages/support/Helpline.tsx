@@ -60,7 +60,6 @@ export default function Helpline() {
           <tr><th scope="col">Organisation</th><th scope="col">Helps with</th><th scope="col">Phone and hours</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row"><a href="https://www.arthritis-uk.org/get-help/" {...ext}>Arthritis UK</a></th><td>Information about arthritis and over 200 musculoskeletal conditions</td><td>0800 5200 520, Monday to Friday, 9am to 6pm (closed from 12pm on the last Friday of each month)</td></tr>
           <tr><th scope="row"><a href="https://nras.org.uk/get-support/" {...ext}>NRAS</a></th><td>Rheumatoid arthritis, for people with RA and their family, friends and colleagues</td><td>0800 298 7650, Monday to Friday, 9.30am to 4.30pm</td></tr>
           <tr><th scope="row"><a href="https://www.carersuk.org/help-and-advice/helpline-and-other-support/" {...ext}>Carers UK</a></th><td>Information and signposting if you look after someone</td><td>0808 808 7777, Monday to Friday, 9am to 6pm</td></tr>
           <tr><th scope="row"><a href="https://www.ageuk.org.uk/services/age-uk-advice-line/" {...ext}>Age UK Advice Line</a></th><td>Older people, their families, friends and carers</td><td>0800 678 1602, 8am to 7pm, every day of the year</td></tr>

@@ -18,7 +18,6 @@ const sections: { title: string; id: string; items: SrcLink[] }[] = [
       { label: "NICE — Rheumatoid arthritis in adults: management (NG100)", url: "https://www.nice.org.uk/guidance/ng100" },
       { label: "NICE — Multimorbidity: clinical assessment and management (NG56)", url: "https://www.nice.org.uk/guidance/ng56" },
       { label: "Royal College of Physicians — Rheumatology clinical guidance", url: "https://www.rcp.ac.uk/" },
-      { label: "Arthritis UK (formerly Versus Arthritis) — patient resources", url: "https://www.arthritis-uk.org/" },
       { label: "Arthritis Society Canada — exercise & lifestyle", url: "https://arthritis.ca/" },
       { label: "Chartered Society of Physiotherapy (CSP) — practice standards", url: "https://www.csp.org.uk/" },
     ],
@@ -35,7 +34,7 @@ const sections: { title: string; id: string; items: SrcLink[] }[] = [
     title: "Condition-Specific Sources",
     id: "conditions",
     items: [
-      { label: "Osteoarthritis — NICE NG226, Arthritis UK (formerly Versus Arthritis)", url: "https://www.nice.org.uk/guidance/ng226" },
+      { label: "Osteoarthritis — NICE NG226", url: "https://www.nice.org.uk/guidance/ng226" },
       { label: "Rheumatoid Arthritis — British Society for Rheumatology guidelines", url: "https://www.rheumatology.org.uk/practice-quality/guidelines" },
       { label: "Frailty — British Geriatrics Society", url: "https://www.bgs.org.uk/" },
       { label: "Musculoskeletal — CSP guidelines", url: "https://www.csp.org.uk/" },

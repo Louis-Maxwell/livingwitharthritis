@@ -141,7 +141,6 @@ export default function FlareActionPlan() {
             <li><a href="https://www.nice.org.uk/guidance/ng226" rel="noopener noreferrer">NICE NG226: Osteoarthritis in over 16s</a></li>
             <li><a href="https://www.nice.org.uk/guidance/ng100" rel="noopener noreferrer">NICE NG100: Rheumatoid arthritis in adults</a></li>
             <li><a href="https://www.nice.org.uk/guidance/ng219" rel="noopener noreferrer">NICE NG219: Gout</a></li>
-            <li><a href="https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/" rel="noopener noreferrer">Arthritis UK: Managing arthritis flare-ups</a></li>
             <li><a href="https://www.nhs.uk/conditions/back-pain/" rel="noopener noreferrer">NHS: Back pain</a></li>
             <li><a href="https://www.nhs.uk/conditions/joint-pain/" rel="noopener noreferrer">NHS: Joint pain</a></li>
             <li><a href="https://www.nhs.uk/conditions/temporal-arteritis/" rel="noopener noreferrer">NHS: Temporal arteritis</a></li>

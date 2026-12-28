@@ -37,7 +37,6 @@ export default function ConnectGroups() {
       <h2>Other peer support in the UK</h2>
       <p>If our groups don&apos;t suit you, these charities also run free peer support:</p>
       <ul>
-        <li><a href="https://www.arthritis-uk.org/information-and-support/support-and-resources/online-community/" rel="noopener noreferrer" target="_blank">Arthritis UK</a>: Arthritis Connect, a free online community and app, plus local groups.</li>
         <li><a href="https://nras.org.uk/get-support/" rel="noopener noreferrer" target="_blank">NRAS</a>: JoinTogether online groups and local groups run by volunteers, for rheumatoid arthritis.</li>
         <li><a href="https://www.arthritisaction.org.uk/" rel="noopener noreferrer" target="_blank">Arthritis Action</a>: online groups as part of its self-management support.</li>
       </ul>

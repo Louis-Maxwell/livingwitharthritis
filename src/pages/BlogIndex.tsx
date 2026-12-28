@@ -299,7 +299,7 @@ const BlogIndex = ({ initialCategory, heroTitle, heroSubtitle }: BlogIndexProps 
         />
         <meta
           name="keywords"
-          content="arthritis blog UK, joint pain advice, arthritis, anti-inflammatory diet UK, osteoarthritis exercises, arthritis help UK, joint pain diet, rheumatoid arthritis UK, swimming arthritis, yoga arthritis, turmeric arthritis, arthritis flare up"
+          content="arthritis blog UK, joint pain advice, arthritis, anti-inflammatory diet UK, osteoarthritis exercises, arthritis help UK, joint pain diet, rheumatoid arthritis, swimming arthritis, yoga arthritis, turmeric arthritis, arthritis flare up"
         />
         <meta property="og:title" content="Arthritis Blog: Exercise, Diet and Pain Guides" />
         <meta

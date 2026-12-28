@@ -146,7 +146,6 @@ export const FRAILTY_ARTHRITIS_PAGE: AnswerGuideCopy = {
   ],
 };
 
-export const SRC_ARTHRITIS_UK = { name: "Arthritis UK: Get help", url: "https://www.arthritis-uk.org/get-help/" };
 export const SRC_NRAS = { name: "NRAS: Get support", url: "https://nras.org.uk/get-support/" };
 export const SRC_CARERS_UK = { name: "Carers UK: Helpline and other support", url: "https://www.carersuk.org/help-and-advice/helpline-and-other-support/" };
 export const SRC_AGE_UK = { name: "Age UK Advice Line", url: "https://www.ageuk.org.uk/services/age-uk-advice-line/" };
@@ -158,23 +157,23 @@ export const HELPLINES_COMPARED_PAGE: AnswerGuideCopy = {
   title: "UK Arthritis Helplines Compared: Who to Call (UK guide)",
   h1: "UK arthritis helplines and support: who to call",
   breadcrumb: "UK arthritis helplines compared",
-  description: "Which free UK helpline to call about arthritis: Arthritis UK, NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
-  answer: "For general arthritis information, Arthritis UK's free helpline is 0800 5200 520. For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
+  description: "Which free UK helpline to call about arthritis: NRAS, Living With Arthritis, Carers UK, Citizens Advice and Age UK, with numbers and hours.",
+  answer: "For rheumatoid arthritis, NRAS is on 0800 298 7650. Our helpline is 07760 512 084, Monday to Friday, 10am to 4pm. Carers UK, Citizens Advice and Age UK help with caring, benefits and later life. For urgent medical advice, contact NHS 111.",
   updatedAt: CHECKED,
   sourceLabel: "organisations' own websites",
-  sources: [SRC_ARTHRITIS_UK, SRC_NRAS, SRC_CARERS_UK, SRC_AGE_UK, SRC_CITIZENS_ADVICE, SRC_CITIZENS_ADVICE_WALES],
+  sources: [SRC_NRAS, SRC_CARERS_UK, SRC_AGE_UK, SRC_CITIZENS_ADVICE, SRC_CITIZENS_ADVICE_WALES],
   faqs: [
     {
       question: "Which arthritis helpline should I call?",
-      answer: "It depends on what you need. Arthritis UK (0800 5200 520) gives information on over 200 conditions. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice.",
+      answer: "It depends on what you need. NRAS (0800 298 7650) specialises in rheumatoid arthritis. Our helpline (07760 512 084) helps with your diagnosis, benefits such as PIP, and finding information. None of these helplines gives individual medical advice.",
     },
     {
       question: "Are arthritis helplines free to call?",
-      answer: "Arthritis UK says calls to its 0800 number are free from within the UK. Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies.",
+      answer: "Age UK says its Advice Line is free, Citizens Advice says calls to Adviceline are free from mobiles and landlines, and the NHS describes the NRAS helpline as free. Our helpline is a UK mobile number, so your provider's usual charge for calling a mobile applies.",
     },
     {
       question: "What are the helpline opening hours?",
-      answer: "As listed on each organisation's website on 29 November 2026: Arthritis UK Monday to Friday, 9am to 6pm; NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.",
+      answer: "As listed on each organisation's website on 29 November 2026: NRAS Monday to Friday, 9.30am to 4.30pm; Living With Arthritis Monday to Friday, 10am to 4pm; Carers UK Monday to Friday, 9am to 6pm; Age UK Advice Line 8am to 7pm every day. Hours can change.",
     },
     {
       question: "Is there an arthritis helpline open at weekends?",
@@ -182,7 +181,7 @@ export const HELPLINES_COMPARED_PAGE: AnswerGuideCopy = {
     },
     {
       question: "Can a helpline give me medical advice?",
-      answer: "No. Arthritis UK says its advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency.",
+      answer: "No. Helpline advisers are not medically trained and cannot give individual medical advice, and we do not advise on medicines. Speak to your GP or pharmacist, contact NHS 111 for urgent advice and call 999 in an emergency.",
     },
   ],
 };

@@ -17,7 +17,7 @@ describe("visibility pass 28 Nov: newly diagnosed and comparison", () => {
 
   it("compares free UK support with sources and a check date", () => {
     const src = read("src/pages/guides/FreeArthritisResourcesUK.tsx");
-    for (const name of ["Arthritis UK", "NRAS", "Arthritis Action", "NHS", "Living With Arthritis (registered charity 1218461)"]) {
+    for (const name of ["NRAS", "Arthritis Action", "NHS", "Living With Arthritis (registered charity 1218461)"]) {
       expect(src).toContain(name);
     }
     expect(src).toContain("28 November 2026");
