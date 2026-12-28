@@ -26,7 +26,7 @@ import {
 /**
  * /diet/mediterranean-diet-for-arthritis (Diet & Nutrition batch 4, topic 56).
  * Content lives in src/data/dietGuides/mediterraneanDietContent.ts. Claims
- * checked against NICE NG100/NG226, the NHS Eatwell Guide, Arthritis UK and
+ * checked against NICE NG100/NG226, the NHS Eatwell Guide and
  * PubMed-indexed reviews on 10 October 2026. Clinically reviewed by Louis Maxwell
  * (HCPC PH128483).
  */
