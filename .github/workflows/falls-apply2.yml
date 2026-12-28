@@ -1,0 +1,46 @@
+name: Falls release apply 2
+
+on:
+  push:
+    paths:
+      - '.github/workflows/falls-apply2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publish-falls-2026-12-28
+      - name: Apply the approved release patch
+        run: git apply --binary --verbose .ci/falls-publish-fba19bcc.patch
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - name: Regenerate committed artifacts
+        run: npm run prebuild
+      - name: Rewrite host redirects
+        run: node scripts/sync-host-redirects.mjs
+      - run: npm run build
+      - run: npm run content:generate
+      - name: Snapshot rendered bodies
+        run: node scripts/snapshot-rendered-bodies.mjs /blog/falls /blog/balance-exercises-to-prevent-falls /blog/preventing-falls-at-home /blog/preventing-falls-guide-frail-adults
+        continue-on-error: true
+      - name: Drop the patch and this workflow, then commit
+        run: |
+          set -e
+          git rm -q .ci/falls-publish-fba19bcc.patch .github/workflows/falls-apply.yml .github/workflows/falls-apply2.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Publish the three falls posts, retire the old guide and regenerate surfaces' || true
+          git push
