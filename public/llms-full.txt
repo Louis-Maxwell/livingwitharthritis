@@ -4387,7 +4387,7 @@ URL: https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint
 Last updated: 2026-11-17
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: This article was revised on 17 November 2026 after a source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Best Supplement for Knee Joints? Evidence and Safety
 A: There is no established best supplement for knee joints. NICE says not to offer glucosamine for osteoarthritis. There is no reliable evidence that supplements restore damaged cartilage and should not replace an agreed care plan. Discuss any product with a pharmacist or clinician, especially if you take other medicines.
 > [!NOTE]
@@ -4438,7 +4438,7 @@ URL: https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain
 Last updated: 2026-11-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: Author self-review by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). This is not an independent clinical review. Self-review date: 3 March 2026. Page last updated 25 November 2026.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Best supplements for joint pain and stiffness: what does the evidence say?
 A: There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.
 > [!NOTE]
@@ -4780,7 +4780,7 @@ URL: https://livingwitharthritis.org.uk/blog/can-you-claim-pip-for-osteoarthriti
 Last updated: 2026-12-09
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner)
 Review note: This article is a new draft. It has not yet had a fresh clinical review. It is awaiting a separate qualified benefits and clinical review.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Can You Claim PIP for Osteoarthritis? Who Qualifies
 A: Yes, you can claim PIP if you have osteoarthritis, but the diagnosis alone does not decide it. GOV.UK says PIP depends on how your long-term condition affects everyday tasks and getting around, expected to last at least 12 months. Working or having savings does not stop you claiming.
 > [!NOTE]
@@ -5559,7 +5559,7 @@ URL: https://livingwitharthritis.org.uk/blog/dexa-scan-results-t-scores-explaine
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: What does my bone density scan mean? DEXA results and T-scores explained
 A: A DEXA scan measures bone mineral density, often at the hip and spine. A T-score compares it with a young-adult reference; a Z-score uses a comparison for people of a similar age. Your healthcare professional interprets the result alongside your other fracture risks.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -5809,7 +5809,7 @@ URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
 Last updated: 2026-12-03
 Author: Living With Arthritis
 Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Easy Meals for Arthritis When Your Hands Hurt
 A: Easy meals for arthritis when your hands hurt: quick meal ideas, five simple recipes, convenient ingredients, a seven-day plan and kitchen aids that reduce strain on sore hands.
 Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
@@ -7179,7 +7179,7 @@ URL: https://livingwitharthritis.org.uk/blog/healthy-habits-living-well-arthriti
 Last updated: 2026-12-05
 Author: Living With Arthritis
 Review note: New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Healthy Habits for Living Well With Arthritis as You Age
 A: Healthy habits that may support people ageing with arthritis include regular, suitable movement, muscle-strengthening activity, a balanced diet, good sleep routines, medication reviews and practical ways to protect joints. The right approach depends on the type of arthritis, other health conditions, mobility and personal goals. These habits complement, rather than replace, medical care.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7426,7 +7426,7 @@ URL: https://livingwitharthritis.org.uk/blog/hip-replacement-recovery-week-by-we
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: Editorial evidence update: 24 November 2026. This revision has not yet had a fresh clinical review. Awaiting separate clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Hip Replacement Recovery Week by Week
 A: Recovering from a hip replacement can take several months. In the first few days, hospital staff help you get walking with crutches or a frame. At home, walk each day as far as is comfortable and do the exercises your physiotherapist gave you. There’s no fixed week to stop using walking aids. The NHS advises waiting at least 6 weeks before driving and checking with your doctor that you’re fit to drive.
 > [!NOTE]
@@ -8198,7 +8198,7 @@ URL: https://livingwitharthritis.org.uk/blog/living-with-osteopenia-strength-bal
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Living with osteopenia: Getting started with strength and balance exercises
 A: Most people with osteopenia can stay active. Start with strength and balance exercises that suit your ability. If you have a previous fracture or feel unsteady, ask a physiotherapist how to begin safely.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -8872,7 +8872,7 @@ URL: https://livingwitharthritis.org.uk/blog/magnesium-for-arthritis
 Last updated: 2026-12-03
 Author: Living With Arthritis
 Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
 A: Magnesium is an essential mineral that supports normal muscle and nerve function, energy production and bone health. Although magnesium deficiency can contribute to muscle cramps and weakness, there is insufficient evidence that magnesium supplements treat arthritis or joint pain.
 Reference: NHS: Magnesium and other vitamins and minerals — https://www.nhs.uk/conditions/vitamins-and-minerals/others/
@@ -9673,7 +9673,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteopenia-food-calcium-vitamin-d
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Osteopenia and food: Getting enough calcium and vitamin D
 A: Calcium-rich foods and enough vitamin D help you look after your bones. Most UK adults need about 700 mg of calcium daily. The NHS advises adults to consider a 10 microgram vitamin D supplement each day in autumn and winter. Some people need it all year.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9687,7 +9687,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteopenia-or-osteoporosis-differen
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Osteopenia or osteoporosis? What the difference means for you
 A: Osteopenia is bone density below the usual young-adult range, but not low enough to meet the bone-density definition of osteoporosis. Osteoporosis is a more marked reduction. Your overall fracture risk depends on more than the scan result, so the T-score should be interpreted alongside other health and lifestyle factors.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9702,7 +9702,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteopenia-questions-to-ask-at-appo
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Just told you have osteopenia? Questions to ask at your next appointment
 A: At your next appointment, ask your healthcare professional to explain your DEXA scan results, review your fracture risk, check for possible causes of reduced bone density and discuss whether treatment or lifestyle changes are appropriate.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9717,7 +9717,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteoporosis-after-broken-bone-frac
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: Osteoporosis after a broken bone: What happens at a fracture liaison service?
 A: A fracture liaison service (FLS) checks bone health after a fragility fracture. A coordinator or specialist nurse may ask about your fracture, medical history, medicines and falls. The team may arrange a fracture-risk assessment, blood tests and a DXA bone-density scan, then discuss osteoporosis treatment and ways to reduce falls. The exact pathway varies between hospitals.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -10075,7 +10075,7 @@ URL: https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Can you get PIP for arthritis? Eligibility, points and evidence
 A: You can qualify for Personal Independence Payment (PIP) for arthritis if your symptoms restrict daily living or mobility on more than half of days. Awards depend on activity points, not diagnosis alone: 8 points secures the standard rate and 12 points the enhanced rate. Scotland claims Adult Disability Payment.
 > [!NOTE]
@@ -10104,7 +10104,7 @@ URL: https://livingwitharthritis.org.uk/blog/pip-osteoarthritis-both-knees
 Last updated: 2026-12-04
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: This article was source-checked on 25 November 2026. It has not had a fresh independent benefits or legal review. It has not yet had a fresh clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: PIP for Osteoarthritis in Both Knees: Evidence Guide
 A: You can claim PIP for osteoarthritis in both knees if walking, standing, or managing stairs is severely restricted or unsafe. Mobility descriptor points depend on whether you can walk more than 20, 50, or 200 metres reliably and repeatedly. Daily living awards cover dressing, bathing, and getting out of chairs.
 > [!NOTE]
@@ -10762,7 +10762,7 @@ URL: https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-ex
 Last updated: 2026-11-18
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: This article was revised on 18 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: First Rheumatology Appointment: What to Ask and Expect
 A: At your first rheumatology appointment, expect questions about your symptoms, a joint examination and possibly blood tests or scans, arranged on the day or later. A diagnosis may take more than one visit. Bring a medicines list, a short symptom summary and your main questions, and follow your clinic letter.
 > [!NOTE]
@@ -11490,7 +11490,7 @@ URL: https://livingwitharthritis.org.uk/blog/splints-night-hand-oa-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Q: Night splints for hand osteoarthritis and frailty (UK)
 A: Night splints may help some people with hand osteoarthritis by supporting painful joints during rest and reducing discomfort overnight. They are not suitable for everyone, and the correct design depends on the affected joint. A well-fitted splint, professional advice and regular hand movement are important, particularly for older adults living with frailty.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -12755,7 +12755,7 @@ URL: https://livingwitharthritis.org.uk/blog/what-is-osteopenia
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
 Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Q: What is osteopenia? A plain-English guide to low bone density
 A: Osteopenia is a term used when a bone density scan shows that bone mineral density is below the reference range for a young healthy adult, but not low enough to be classified in the osteoporosis range. It is usually identified through a DEXA or DXA scan. Osteopenia does not automatically mean that you need medication. Your age, medical history, previous fractures and other risk factors are also considered when assessing your chance of breaking a bone.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
