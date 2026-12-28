@@ -96,7 +96,7 @@ const RheumatoidArthritis = () => (
     <Helmet>
       <title>Rheumatoid Arthritis: Symptoms, Treatment and Flares</title>
       <meta name="description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
-      <meta name="keywords" content="rheumatoid arthritis, what is rheumatoid arthritis, rheumatoid arthritis symptoms, rheumatoid arthritis treatment, RA, autoimmune arthritis, DMARDs, methotrexate, biologic therapy, rheumatoid arthritis UK, rheumatoid arthritis diet, anti-inflammatory diet, difference between osteoarthritis and rheumatoid arthritis, is rheumatoid arthritis curable, early signs of RA, rheumatoid arthritis hands, joint inflammation" />
+      <meta name="keywords" content="rheumatoid arthritis, what is rheumatoid arthritis, rheumatoid arthritis symptoms, rheumatoid arthritis treatment, RA, autoimmune arthritis, DMARDs, methotrexate, biologic therapy, rheumatoid arthritis, rheumatoid arthritis diet, anti-inflammatory diet, difference between osteoarthritis and rheumatoid arthritis, is rheumatoid arthritis curable, early signs of RA, rheumatoid arthritis hands, joint inflammation" />
       <meta property="og:title" content="Rheumatoid Arthritis: Symptoms, Treatment and Flares" />
       <meta property="og:description" content="Rheumatoid arthritis early symptoms and treatment: GP referral, DMARDs, flare care and self-care, explained in plain English for UK patients." />
       <meta property="og:url" content={`${BASE}/conditions/rheumatoid-arthritis`} />
