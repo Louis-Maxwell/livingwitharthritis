@@ -17,7 +17,7 @@ export function neutralIdentityText(value) {
 /** Only display-text fields. Citations, review facts, URLs and source data stay untouched. */
 export function neutralBlogIdentity(post) {
   if (!post || typeof post !== 'object') return post;
-  const result = { ...post };
+  const result = {...post };
   for (const key of ['content', 'direct_answer', 'excerpt', 'meta_description']) {
     if (typeof result[key] === 'string') result[key] = neutralIdentityText(result[key]);
   }
