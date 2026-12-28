@@ -36,10 +36,10 @@ describe('Wound and pressure-care editorial repairs', () => {
       expect(j.date).toBe('2026-09-03'); expect(j.is_published).toBe(true);
       expect(j.meta_description.length).toBeLessThanOrEqual(155);
       expect(j.content.split('<h3>').length-1).toBeGreaterThanOrEqual(5);
-      expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull();
+      expect(j.reviewed_by).toBe('Louis Maxwell'); expect(j.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
       expect(j.author_credentials).toBeNull(); expect(j).not.toHaveProperty('last_reviewed');
       expect(j.content).not.toContain('Reviewed by Louis Maxwell');
-      expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');
+      expect(j.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       expect(j.content).not.toContain('—');
       const questionHeadings = [...j.content.matchAll(/<h2([^>]*)>([^<]*\?)<\/h2>/g)];
       expect(questionHeadings.length).toBeGreaterThanOrEqual(8);

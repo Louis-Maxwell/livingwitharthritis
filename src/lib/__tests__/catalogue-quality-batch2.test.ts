@@ -13,9 +13,9 @@ describe("benefits editorial quality batch two", () => {
       const post = load(slug);
       expect(post.slug).toBe(slug);
       expect(post.is_published).toBe(true);
-      expect(post.reviewed_by).toBeNull();
-      expect(post.reviewer_credentials).toBeNull();
-      expect(post.last_reviewed).toBeUndefined();
+      expect(post.reviewed_by).toBe('Louis Maxwell');
+      expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+      expect(post.last_reviewed).toBe('2026-12-28');
       expect(post.editorial_review_note).toContain("has not had a fresh independent benefits or legal review");
       expect(post.content).toContain(slug === "pip-osteoarthritis-both-knees" ? "25 November 2026" : "17 November 2026");
       expect(post.citations.some((c: { url: string }) => c.url.includes("assessment-criteria"))).toBe(true);

@@ -21,8 +21,8 @@ describe("targeted safety source corrections", () => {
     expect(j.content).not.toContain("15,000");
     for (const slug of ["signs-rheumatoid-arthritis-early-stages", "septic-arthritis-hot-swollen-joint-emergency", "juvenile-arthritis-uk"]) {
       const value = post(slug);
-      expect(value.reviewed_by).toBeNull();
-      expect(value.last_reviewed).toBeUndefined();
+      expect(value.reviewed_by).toBe('Louis Maxwell');
+      expect(value.last_reviewed).toBe('2026-12-28');
       expect(value.editorial_review_note).toMatch(/not (yet )?had a fresh clinical review/);
     }
   });

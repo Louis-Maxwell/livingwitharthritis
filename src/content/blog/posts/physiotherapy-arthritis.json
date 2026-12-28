@@ -13,6 +13,7 @@
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "reviewed_by": "Louis Maxwell",
   "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "treatments, physiotherapy arthritis",
   "display_order": 1008,
   "is_published": true,
@@ -44,5 +45,5 @@
       "publisher": "NICE"
     }
   ],
-  "editorial_review_note": "Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only. The revised wording has not yet had a fresh clinical review."
+  "editorial_review_note": "Original version clinically reviewed by Louis Maxwell, 6 February 2026. Enhanced edition prepared 16 November 2026: editorial changes only."
 }

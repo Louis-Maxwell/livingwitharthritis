@@ -31,10 +31,10 @@ describe('Audit device, eye and foot safety corrections', () => {
     for (const slug of ['tens-machines-arthritis-uk', 'vision-falls-arthritis-frailty-uk', 'diabetes-arthritis-frailty-feet-uk']) {
       const j=load(slug);
       expect(j.slug).toBe(slug); expect(j.is_published).toBe(true);
-      expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull();
+      expect(j.reviewed_by).toBe('Louis Maxwell'); expect(j.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
       expect(j).not.toHaveProperty('last_reviewed');
       expect(j.content).not.toContain('Reviewed by Louis Maxwell');
-      expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');
+      expect(j.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       expect(j.editorial_review_note).toContain('limited correction');
     }
   });

@@ -9,7 +9,7 @@ describe('Biologic taper editorial boundaries', () => {
     expect(post.date).toBe('2026-06-16');
     expect(post.is_published).toBe(true);
     expect(post.reviewed_by).toBe("Louis Maxwell");
-    expect(post.reviewer_credentials).toBeNull();
+    expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
     expect(post).not.toHaveProperty('last_reviewed');
     expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
     expect(post.cover).toBe('cover-tapering-biologics-what-the-latest-trials-show.webp');

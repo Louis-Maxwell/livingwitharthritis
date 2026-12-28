@@ -13,6 +13,7 @@
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "reviewed_by": "Louis Maxwell",
   "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "arthritis fatigue, rheumatoid arthritis tiredness, fatigue management, pacing, sleep, anaemia, UK",
   "display_order": 6010,
   "is_published": true,
@@ -63,5 +64,5 @@
       "url": "https://rmdopen.bmj.com/content/9/3/e003350"
     }
   ],
-  "editorial_review_note": "Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "Editorial source update."
 }

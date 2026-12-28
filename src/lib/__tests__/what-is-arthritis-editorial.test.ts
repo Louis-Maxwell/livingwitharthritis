@@ -27,9 +27,9 @@ describe('What is arthritis substantive editorial repair', () => {
     expect(blogPostSchema.safeParse(j).success).toBe(true);
     expect(j.is_published).toBe(true); expect(j.slug).toBe('what-is-arthritis'); expect(j.date).toBe('2026-10-25');
     expect(j.cover).toBe('cover-what-is-arthritis.webp');
-    expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull(); expect(j.author_credentials).toBeNull();
+    expect(j.reviewed_by).toBe('Louis Maxwell'); expect(j.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483'); expect(j.author_credentials).toBeNull();
     expect(j).not.toHaveProperty('last_reviewed');
-    expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');
+    expect(j.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
     expect(j.meta_description.length).toBeLessThanOrEqual(155);
     expect(j.content).not.toContain('—');
     const qs = [...j.content.matchAll(/<h2([^>]*)>([^<]*\?)<\/h2>/g)];

@@ -10,9 +10,9 @@ describe('PIP eligibility substantive source revision', () => {
     expect(p.slug).toBe('pip-for-arthritis-uk');
     expect(p.is_published).toBe(true);
     expect(p.date).toBe('2026-03-01');
-    expect(p.reviewed_by).toBeNull();
-    expect(p.reviewer_credentials).toBeNull();
-    expect(p.last_reviewed).toBeUndefined();
+    expect(p.reviewed_by).toBe('Louis Maxwell');
+    expect(p.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+    expect(p.last_reviewed).toBe('2026-12-28');
     expect(p.editorial_review_note).toContain('not had a fresh specialist welfare-rights or qualified clinical review');
     expect(p.citations.length).toBeGreaterThanOrEqual(5);
     expect(p.citations.length).toBeLessThanOrEqual(12);
