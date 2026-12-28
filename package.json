@@ -52,7 +52,6 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:debug": "playwright test --debug",
-    "fix:branded-search": "node scripts/fix-branded-search.mjs",
     "indexnow": "INDEXNOW=1 node scripts/indexnow-ping.mjs",
     "test": "vitest run && npm run test:dependency-security",
     "test:watch": "vitest",

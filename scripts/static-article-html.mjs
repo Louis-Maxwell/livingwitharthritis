@@ -263,8 +263,9 @@ export function buildStaticArticleInner(data, headingOverride) {
   const citations = (article?.citations || data?.sources || [])
     .map((c) => ({ ...c, label: c.label || c.name }))
     .filter((c) => /^https?:\/\//i.test(c.url) && c.label);
+  const sourcesHeading = escText(data?.sourcesHeading || "Sources and references");
   const references = citations.length
-    ? `<section aria-label="Sources and references"><h2>Sources and references</h2><ol>${citations.map((c) => `<li><a href="${escText(c.url).replace(/"/g, "&quot;")}">${escText(c.label)}</a></li>`).join("")}</ol></section>` : "";
+    ? `<section aria-label="${sourcesHeading}"><h2>${sourcesHeading}</h2><ol>${citations.map((c) => `<li><a href="${escText(c.url).replace(/"/g, "&quot;")}">${escText(c.label)}</a></li>`).join("")}</ol></section>` : "";
   const seenLinks = new Set();
   const links = (data?.relatedLinks || []).filter((link) => /^\/(?!\/)/.test(link.path) && link.title)
     .map((link) => ({ ...link, path: resolveInternalHref(link.path) }))

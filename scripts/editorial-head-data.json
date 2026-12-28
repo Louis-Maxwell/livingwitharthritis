@@ -81,7 +81,7 @@
     "title": "Daily Living for Joint Health — Daily Living Tips",
     "description": "Practical UK habits that ease stiffness and support everyday life with arthritis: movement, food, hydration, rest and pacing.",
     "question": "Daily Living for Joint Health",
-    "bodyHtml": "<p>Living well with arthritis is less about perfect routines and more about small, repeatable habits that protect your joints day to day.</p><p>Joints need regular, gentle movement, steady hydration, and enough rest to recover. Long spells of sitting, skipping meals, or pushing through every good day often make stiffness and fatigue worse.</p><p>Focus on four building blocks:</p><p>• Movement — change position often; short walks and light stretches keep joints from locking up<br>• Food — favour oily fish, nuts, fruit, vegetables and whole foods; cut back on ultra-processed snacks where you can<br>• Hydration — water helps joints move more comfortably<br>• Rest — consistent sleep and pacing reduce next-day flares</p><p>At home, favour ergonomic tools (larger-handled cutlery, jar openers, perching stools) and plan tasks in short bursts. On tougher days, scale activity rather than stopping altogether — NHS advice emphasises staying as active as you safely can.</p><p>These habits will not replace prescribed treatment, but they make daily life more manageable alongside your care team.</p>",
+    "bodyHtml": "<p>Living well with arthritis is less about perfect routines and more about small, repeatable habits that protect your joints day to day.</p><p>Joints need regular, gentle movement, steady hydration, and enough rest to recover. Long spells of sitting, skipping meals, or pushing through every good day often make stiffness and fatigue worse.</p><p>Focus on four building blocks:</p><p>• Movement — change position often; short walks and light stretches keep joints from locking up<br>• Food — favour oily fish, nuts, fruit, vegetables and whole foods; cut back on ultra-processed snacks where you can<br>• Hydration — water helps joints move more comfortably<br>• Rest — consistent sleep and pacing reduce next-day flares</p><p>At home, favour ergonomic tools (larger-handled cutlery, jar openers, perching stools) and plan tasks in short bursts. On tougher days, scale activity rather than stopping altogether — NHS advice is to stay as active as you safely can.</p><p>These habits will not replace prescribed treatment, but they make daily life more manageable alongside your care team.</p>",
     "breadcrumb": "Daily Living for Joint Health",
     "relatedLinks": [
       {
@@ -533,15 +533,15 @@
   },
   "/faq/arthritis-support-groups-uk": {
     "title": "Where can I find arthritis support groups in the UK?",
-    "description": "Arthritis Action and NRAS run local groups, online communities, and telephone support.",
+    "description": "Local hospital rheumatology services also run groups.",
     "question": "Where can I find arthritis support groups in the UK?",
-    "answer": "Arthritis Action and NRAS run local groups, online communities, and telephone support. Local hospital rheumatology services also run groups.",
+    "answer": "Local hospital rheumatology services also run groups.",
     "breadcrumb": "Arthritis Support Groups in the UK",
-    "bodyHtml": "<h2>National Charity Support</h2><p>Arthritis Action and NRAS run local support groups (face-to-face), online communities, helplines and educational webinars. Free to join.</p><h2>Online Communities</h2><p>Facebook groups (search for arthritis support groups and check the group is moderated), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA).</p><h2>UK healthcare &amp; Hospital Services</h2><p>Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.</p><h2>Benefits of Support Groups</h2><p>Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.</p>",
+    "bodyHtml": "<h2>Online Communities</h2><p>Facebook groups (search for arthritis support groups and check the group is moderated), Reddit r/arthritis, patient forums, condition-specific communities (RA, OA, JA).</p><h2>UK healthcare &amp; Hospital Services</h2><p>Many rheumatology services run patient support groups, patient education sessions, physiotherapy classes, nurse telephone lines.</p><h2>Benefits of Support Groups</h2><p>Connect with others who understand, share coping strategies, reduce isolation, learn about treatments, emotional support, practical tips.</p>",
     "faqs": [
       {
         "q": "Where can I find arthritis support groups in the UK?",
-        "a": "Arthritis Action and NRAS run local groups, online communities, and telephone support. Local hospital rheumatology services also run groups."
+        "a": "Local hospital rheumatology services also run groups."
       }
     ],
     "sources": [],

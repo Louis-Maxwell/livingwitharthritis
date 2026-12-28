@@ -107,26 +107,6 @@ export const NICE_CKS_RA: Citation = {
   publisher: "NICE CKS",
 };
 
-export const VERSUS_ARTHRITIS_OA: Citation = {
-  label: "Osteoarthritis information",
-  url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/osteoarthritis/",
-  };
-
-export const VERSUS_ARTHRITIS_RA: Citation = {
-  label: "Rheumatoid arthritis information",
-  url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/rheumatoid-arthritis/",
-  };
-
-export const VERSUS_ARTHRITIS_EXERCISE: Citation = {
-  label: "Exercise and arthritis",
-  url: "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/",
-  };
-
-export const VERSUS_ARTHRITIS_PAIN: Citation = {
-  label: "Pain and arthritis",
-  url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-pain/",
-  };
-
 export const CMO_PHYSICAL_ACTIVITY: Citation = {
   label: "Physical activity guidelines: UK Chief Medical Officers' report",
   url: "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report",
@@ -137,7 +117,6 @@ export const CMO_PHYSICAL_ACTIVITY: Citation = {
 export const CITATIONS_PAINKILLERS_NSAIDS: Citation[] = [
   NICE_OA_NG226,
   NHS_NSAIDS,
-  VERSUS_ARTHRITIS_PAIN,
   NHS_OSTEOARTHRITIS,
 ];
 
@@ -155,7 +134,6 @@ export const CITATIONS_RA: Citation[] = [
   NHS_RHEUMATOID,
   NHS_RA_SYMPTOMS,
   NHS_RA_TREATMENT,
-  VERSUS_ARTHRITIS_RA,
   NICE_CKS_RA,
 ];
 
@@ -165,7 +143,6 @@ export const CITATIONS_HIP: Citation[] = [
   NHS_HIP_PAIN,
   NHS_OSTEOARTHRITIS,
   NHS_OA_TREATMENT,
-  VERSUS_ARTHRITIS_OA,
   NICE_CKS_OA,
 ];
 
@@ -173,13 +150,11 @@ export const CITATIONS_HIP: Citation[] = [
 export const CITATIONS_SHOULDER: Citation[] = [
   NHS_SHOULDER_PAIN,
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
 ];
 
 /** Can exercise make OA worse? */
 export const CITATIONS_EXERCISE_OA_SAFETY: Citation[] = [
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_OSTEOARTHRITIS,
   NHS_OA_TREATMENT,
@@ -189,7 +164,6 @@ export const CITATIONS_EXERCISE_OA_SAFETY: Citation[] = [
 /** Hip exercises for osteoarthritis */
 export const CITATIONS_HIP_EXERCISES: Citation[] = [
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_HIP_PAIN,
   NHS_OSTEOARTHRITIS,
@@ -199,7 +173,6 @@ export const CITATIONS_HIP_EXERCISES: Citation[] = [
 /** Knee exercises for osteoarthritis */
 export const CITATIONS_KNEE_EXERCISES: Citation[] = [
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   NHS_OSTEOARTHRITIS,
   NHS_OA_TREATMENT,
@@ -235,7 +208,6 @@ export const NHS_ALLOPURINOL: Citation = {
 export const CITATIONS_AZATHIOPRINE: Citation[] = [
   NHS_AZATHIOPRINE,
   NICE_RA_NG100,
-  VERSUS_ARTHRITIS_RA,
 ];
 
 /** Febuxostat for gout */
@@ -250,11 +222,6 @@ export const NHS_EAT_WELL: Citation = {
   url: "https://www.nhs.uk/live-well/eat-well/",
   publisher: "NHS",
 };
-
-export const VERSUS_ARTHRITIS_DIET: Citation = {
-  label: "Diet and arthritis",
-  url: "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/",
-  };
 
 export const GOV_UK_PIP: Citation = {
   label: "Personal Independence Payment (PIP)",
@@ -303,7 +270,6 @@ export const CITATIONS_PAIN_RELIEF: Citation[] = [
   NICE_RA_NG100,
   NHS_RHEUMATOID,
   NHS_STEROID_INJECTIONS,
-  VERSUS_ARTHRITIS_PAIN,
   NICE_OA_NG226,
   NHS_NSAIDS,
   NHS_OSTEOARTHRITIS,
@@ -311,7 +277,6 @@ export const CITATIONS_PAIN_RELIEF: Citation[] = [
 
 /** Diet hub + diet pillar */
 export const CITATIONS_DIET: Citation[] = [
-  VERSUS_ARTHRITIS_DIET,
   NHS_EAT_WELL,
   NICE_OA_NG226,
   NHS_OSTEOARTHRITIS,
@@ -322,7 +287,6 @@ export const CITATIONS_DISABILITY_PIP: Citation[] = [
   GOV_UK_PIP,
   GOV_UK_ACCESS_TO_WORK,
   GOV_UK_EQUALITY_ACT,
-  VERSUS_ARTHRITIS_OA,
 ];
 
 /** /guides/benefits-pip: the claim itself (GOV.UK / DWP, checked 29 Nov 2026) */
@@ -342,7 +306,6 @@ export const CITATIONS_WAITING_LIST: Citation[] = [
   NHS_REFERRALS,
   NHS_FIND_SERVICES,
   NICE_OA_NG226,
-  VERSUS_ARTHRITIS_OA,
   {
     label: "NHS: Guide to NHS waiting times in England",
     url: "https://www.nhs.uk/nhs-services/hospitals/guide-to-nhs-waiting-times-in-england/",
@@ -375,7 +338,6 @@ export const CITATIONS_EXERCISE_HUB: Citation[] = [
   NICE_OA_NG226,
   NICE_RA_NG100,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_EXERCISE,
   CMO_PHYSICAL_ACTIVITY,
   CSP_HOME,
 ];
@@ -385,7 +347,6 @@ export const CITATIONS_HEALTH_SERVICES: Citation[] = [
   NHS_FIND_SERVICES,
   NHS_REFERRALS,
   CSP_HOME,
-  VERSUS_ARTHRITIS_OA,
 ];
 
 /** Knee replacement surgery guide */
@@ -393,7 +354,6 @@ export const CITATIONS_KNEE_REPLACEMENT: Citation[] = [
   NHS_KNEE_REPLACEMENT,
   NICE_OA_NG226,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_OA,
 ];
 
 /** Osteoarthritis condition hub */
@@ -402,7 +362,6 @@ export const CITATIONS_OA: Citation[] = [
   NHS_OSTEOARTHRITIS,
   NHS_OA_SYMPTOMS,
   NHS_OA_TREATMENT,
-  VERSUS_ARTHRITIS_OA,
 ];
 
 /** Knee arthritis condition hub */
@@ -411,7 +370,6 @@ export const CITATIONS_KNEE_ARTHRITIS: Citation[] = [
   NHS_OSTEOARTHRITIS,
   NHS_OA_TREATMENT,
   NHS_KNEE_PAIN,
-  VERSUS_ARTHRITIS_OA,
   NICE_CKS_OA,
 ];
 
@@ -420,7 +378,6 @@ export const CITATIONS_KNEE_ARTHRITIS: Citation[] = [
 export const CITATIONS_SUPPLEMENTS: Citation[] = [
   NICE_OA_NG226,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_DIET,
 ];
 
 /** Symptom checker educational tool */
@@ -439,5 +396,4 @@ export const CITATIONS_SYMPTOM_CHECKER: Citation[] = [
 export const CITATIONS_FAQ_HUB: Citation[] = [
   GOV_UK_PIP,
   NHS_OSTEOARTHRITIS,
-  VERSUS_ARTHRITIS_EXERCISE,
 ];

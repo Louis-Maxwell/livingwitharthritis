@@ -10,6 +10,7 @@ import SeoHead from "@/components/SeoHead";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { COMPARISON_ROUTES } from "@/data/comparison-routes.generated";
 import { getComparisonArticle, COMPARISON_META_DESCRIPTIONS } from "@/data/comparison-content";
+import { OARA_COMPARISON_ROUTE, OARA_COMPARISON_SOURCES } from "@/data/oaraComparisonSources";
 import { TOPICAL_NSAID_COMPARISON_COPY } from "@/data/topicalNsaidComparisonCopy";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import relatedComparisons from "@/data/relatedNavigationLinks.json";
@@ -57,8 +58,9 @@ function StandardComparisonPage() {
   }
 
   const article = getComparisonArticle(path);
-  const revisionDate = article?.editorialUpdatedAt ?? LAST_REVIEWED_ISO;
-  const revisionLabel = new Date(revisionDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const isOara = path === OARA_COMPARISON_ROUTE;
+  const revisionDate = article?.editorialUpdatedAt ?? (isOara ? undefined : LAST_REVIEWED_ISO);
+  const revisionLabel = revisionDate ? new Date(revisionDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : undefined;
   const isEditorialUpdate = Boolean(article?.editorialUpdatedAt);
   const a = article?.optionA.name ?? prettify(parsed.a);
   const b = article?.optionB.name ?? prettify(parsed.b);
@@ -145,17 +147,17 @@ function StandardComparisonPage() {
             faqs={aeoFaqs}
             updatedAt={revisionDate}
           />
-          <p className="text-xs text-muted-foreground mb-4">
+          {revisionDate && <p className="text-xs text-muted-foreground mb-4">
             {isEditorialUpdate ? "Editorial update " : "Last reviewed "}
             <time dateTime={revisionDate} className="font-medium text-foreground/80">
               {isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
             </time>
             {isEditorialUpdate && ". Earlier review dates do not attest to this revision."}
-          </p>
-          <p className="text-lg text-muted-foreground mb-10">
+          </p>}
+          {!isOara && <p className="text-lg text-muted-foreground mb-10">
             {article?.intro ??
               `A plain-English comparison of ${a} and ${b}${context ? ` for ${context}` : ""}, written for UK arthritis patients. We cover what each option actually is, how effective it tends to be, common side-effects, UK healthcare availability and typical cost.`}
-          </p>
+          </p>}
           {path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet" && (
             <p className="mb-10">
               Read our <Link to="/diet/mediterranean-diet-for-arthritis">Mediterranean diet for arthritis</Link> guide for a practical UK eating pattern.
@@ -239,6 +241,17 @@ function StandardComparisonPage() {
                 </ul>
               </section>
             </>
+          )}
+
+          {isOara && (
+            <section aria-labelledby="oara-sources" className="mb-12">
+              <h2 id="oara-sources" className="text-xl font-bold mb-4">Sources and guidance</h2>
+              <ul className="list-disc space-y-2 pl-6">
+                {OARA_COMPARISON_SOURCES.map(({ name, url }) => (
+                  <li key={url}><a href={url} className="text-primary underline underline-offset-2">{name}</a></li>
+                ))}
+              </ul>
+            </section>
           )}
 
           <section className="rounded-2xl border border-border p-6 bg-secondary/20 mb-12">
