@@ -2713,6 +2713,21 @@ Reference: NICE NG206: ME/CFS activity and energy limits — https://www.nice.or
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
+## Acupuncture for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/acupuncture-for-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Acupuncture for Arthritis
+A: Acupuncture is not recommended by NICE as a treatment for osteoarthritis, and it is not usually offered on the NHS for arthritis. Some people say it eases pain for a short time, and NICE does allow a single course of acupuncture to be considered for chronic primary pain.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
+Reference: NICE NG59: Low back pain and sciatica in over 16s — https://www.nice.org.uk/guidance/ng59
+Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Adult Children as Carers: Managing Roles, Boundaries and Family Dynamics
 URL: https://livingwitharthritis.org.uk/blog/adult-children-as-caregivers-arthritis
 Last updated: 2026-11-29
@@ -2768,6 +2783,20 @@ Reference: NHS Drink less page — https://www.nhs.uk/better-health/drink-less/
 Reference: NHS alcohol-use disorder guidance — https://www.nhs.uk/conditions/alcohol-use-disorder/
 Reference: Call 999 if you suspect alcohol poisoning — https://www.nhs.uk/conditions/alcohol-poisoning/
 Reference: NHS septic arthritis guidance — https://www.nhs.uk/conditions/septic-arthritis/
+
+## Ankylosing Spondylitis: Symptoms and Management
+URL: https://livingwitharthritis.org.uk/blog/ankylosing-spondylitis-symptoms-and-management
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Ankylosing Spondylitis: Symptoms and Management
+A: Ankylosing spondylitis (AS), now often called axial spondyloarthritis, is a long-term inflammatory condition that mainly affects the spine and the joints where the spine meets the pelvis. Daily exercise and medicines can control it well. The classic sign is back pain and stiffness that started before 45, has lasted more than three months.
+Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
+Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
+Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Rheumatoid Arthritis Diet: Foods, Meal Ideas and Limits
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet-rheumatoid-arthritis
@@ -2827,8 +2856,8 @@ Reference: NHS: Anticoagulant side effects — https://www.nhs.uk/medicines/anti
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-herbs-spices-arthritis
 Last updated: 2026-11-19
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Herbs and Spices for Arthritis: Evidence and Safety
 A: Enjoy herbs and spices for flavour, but do not treat them as proven arthritis medicines. Studies of concentrated supplements do not establish that adding a spice to a meal relieves joint pain. Check the exact product with a pharmacist before taking it, and keep following your prescribed arthritis care.
 Reference: Cochrane: turmeric supplements for osteoarthritis — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
@@ -3698,6 +3727,22 @@ Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — http
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 
+## Arthritis Myths vs Facts
+URL: https://livingwitharthritis.org.uk/blog/arthritis-myths-vs-facts
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Arthritis Myths vs Facts
+A: Many common beliefs about arthritis are wrong, and some stop people getting help. Arthritis is not just an old person's condition, exercise does not wear joints out, and there is a lot that can be done to reduce pain. Here we check ten common myths against NHS and NICE guidance.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Arthritis Pain Management: What Actually Helps Day to Day?
 URL: https://livingwitharthritis.org.uk/blog/arthritis-pain-management-day-by-day
 Last updated: 2026-12-12
@@ -4247,6 +4292,21 @@ Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food
 Reference: NHS: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/
 Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 
+## Best Exercise for Rheumatoid Arthritis
+URL: https://livingwitharthritis.org.uk/blog/best-exercise-for-rheumatoid-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Best Exercise for Rheumatoid Arthritis
+A: The best exercise for rheumatoid arthritis is a mix: regular low-impact aerobic activity such as walking, swimming or cycling, strengthening exercises two or more days a week, and daily gentle stretches for stiff joints. Exercise does not make RA worse. It reduces pain, stiffness and fatigue and protects your heart.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Best Exercises for Osteoarthritis Knee Pain at Home
 URL: https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home
 Last updated: 2026-11-24
@@ -4719,6 +4779,22 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
+## Can Arthritis Be Prevented?
+URL: https://livingwitharthritis.org.uk/blog/can-arthritis-be-prevented
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Can Arthritis Be Prevented?
+A: You cannot always prevent arthritis, because some risk factors such as age, genes and sex cannot be changed. But you can lower your risk of some types, especially osteoarthritis and gout, and reduce how much arthritis affects you if you do develop it.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
+Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Can Arthritis Be Reversed or Cured?
 URL: https://livingwitharthritis.org.uk/blog/can-arthritis-be-reversed-or-cured
 Last updated: 2026-12-12
@@ -4962,10 +5038,10 @@ Reference: Royal Free London: cauda equina syndrome — https://www.royalfree.nh
 
 ## How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain
 URL: https://livingwitharthritis.org.uk/blog/cbt-chronic-pain-arthritis
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain
 A: CBT changes the brain's response to pain signals. How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain is one of the most discussed challenges in UK arthritis care. Recent reviews — including NICE guidance and Cochrane summaries — point to a clear pattern: small, consistent changes beat heroic one-off efforts.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -5081,6 +5157,22 @@ Reference: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-art
 Reference: Insomnia — https://www.nhs.uk/conditions/insomnia/
 Reference: NICE NG100: rheumatoid arthritis — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
+
+## Clicking Joints
+URL: https://livingwitharthritis.org.uk/blog/clicking-joints
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Clicking Joints
+A: Clicking, cracking or popping joints are very common and are usually harmless if there is no pain or swelling. The noise often comes from gas bubbles in joint fluid or tendons moving over bone. See your GP or physiotherapist if clicking comes with pain, swelling, locking or the joint giving way.
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Joint hypermobility syndrome — https://www.nhs.uk/conditions/joint-hypermobility-syndrome/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Clinical Trials for Arthritis: How to Find and Join One
 URL: https://livingwitharthritis.org.uk/blog/clinical-trials-for-arthritis-how-to-find-and-join-one
@@ -5419,6 +5511,21 @@ Reference: NHS: Physical activity guidelines for older adults — https://www.nh
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 
+## Daily Living Tips for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/daily-living-tips-for-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Daily Living Tips for Arthritis
+A: The biggest wins for daily life with arthritis come from three habits. Spread demanding tasks across the day and week, use your largest and strongest joints rather than small ones, and use simple aids that take the strain. Morning stiffness is common, especially with inflammatory arthritis.
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Daily Mobility Routine for Arthritis: A Gentle Whole-Day Plan (UK)
 URL: https://livingwitharthritis.org.uk/blog/daily-mobility-routine-arthritis
 Last updated: 2026-10-10
@@ -5617,6 +5724,22 @@ Reference: NHS: Personal budgets and direct payments — https://www.nhs.uk/soci
 Reference: Scottish Government: Self-directed Support statutory guidance — https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/
 Reference: Social Care Wales — https://socialcare.wales/
 Reference: nidirect: Direct payments for care — https://www.nidirect.gov.uk/articles/direct-payments-care
+
+## Disability Living Allowance and Arthritis
+URL: https://livingwitharthritis.org.uk/blog/disability-living-allowance-and-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Disability Living Allowance and Arthritis
+A: Disability Living Allowance (DLA) is now mainly for children under 16 in England, Wales and Northern Ireland, including children with juvenile arthritis. Most adults cannot make a new claim for DLA. Adults of working age claim Personal Independence Payment (PIP), or Adult Disability Payment in Scotland.
+Reference: GOV.UK: Disability Living Allowance for children — https://www.gov.uk/disability-living-allowance-children
+Reference: GOV.UK: DLA for adults — https://www.gov.uk/dla-disability-living-allowance-benefit
+Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
+Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
+Reference: mygov.scot: Child Disability Payment — https://www.mygov.scot/child-disability-payment
+Reference: mygov.scot: Adult Disability Payment — https://www.mygov.scot/adult-disability-payment
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Arthritis at Work: Your UK Disability Rights Explained
 URL: https://livingwitharthritis.org.uk/blog/disability-rights-workplace-arthritis
@@ -5820,14 +5943,16 @@ Reference: NICE rheumatoid arthritis guidance — https://www.nice.org.uk/guidan
 URL: https://livingwitharthritis.org.uk/blog/easy-meals-arthritis-hands-hurt
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Easy Meals for Arthritis When Your Hands Hurt
 A: Cooking can become tiring when arthritis affects your fingers, thumbs, wrists or grip. The answer is not to stop enjoying food. A few thoughtful changes can make everyday meals easier, safer and less demanding. It includes quick meal ideas, simple recipes, a seven-day plan and equipment that may reduce strain on sore hands.
 Reference: NHS: The Eatwell Guide — https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 Reference: NHS: 5 A Day — https://www.nhs.uk/live-well/eat-well/5-a-day/
 Reference: Food Standards Agency: Chilling, freezing and defrosting food safely — https://www.food.gov.uk/safety-hygiene/chilling
 Reference: GOV.UK: Food safety and hygiene guidance — https://www.gov.uk/food-safety-your-responsibilities
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 
 ## Elbow Arthritis: Exercises and Pain Relief Guide
 URL: https://livingwitharthritis.org.uk/blog/elbow-arthritis-exercises-and-pain-relief-guide
@@ -5998,10 +6123,10 @@ Reference: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiothera
 
 ## Best Exercises for Hip Arthritis: A Physiotherapist-Approved Guide
 URL: https://livingwitharthritis.org.uk/blog/exercise-for-hip-arthritis
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Best Exercises for Hip Arthritis: A Physiotherapist-Approved Guide
 A: Exercise is one of the main treatments for hip osteoarthritis. NICE and NHS guidance support muscle strengthening, general fitness and low-impact activity such as walking, cycling or swimming, built up gradually. Stay within a comfortable range, and stop if pain is sharp or unusual. A physiotherapist can help you choose suitable exercises.
 > [!NOTE]
@@ -6495,10 +6620,10 @@ Reference: NHS: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well
 
 ## How to Manage Fibromyalgia Flare Ups Without Medication
 URL: https://livingwitharthritis.org.uk/blog/fibromyalgia-flare-ups-without-medication
-Last updated: 2026-09-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: How to Manage Fibromyalgia Flare Ups Without Medication
 A: NHS treatment for fibromyalgia usually combines exercise, talking therapies and, when needed, medicines. During a flare, pace activity rather than stopping altogether, and look after sleep. A symptom diary may help you spot personal triggers. Speak to your GP if symptoms are hard to manage, and do not stop prescribed treatment without advice.
 > [!NOTE]
@@ -6515,6 +6640,20 @@ Reference: NICE NG193: chronic pain in over 16s — https://www.nice.org.uk/guid
 Reference: NHS: talking therapies — https://www.nhs.uk/tests-and-treatments/talking-therapies/
 Reference: NHS: get help with anxiety, fear or panic — https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/
 Reference: NHS: how to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/
+
+## Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment
+URL: https://livingwitharthritis.org.uk/blog/fibromyalgia-symptoms-causes-diagnosis-and-treatment
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment
+A: Fibromyalgia is a long-term condition that causes pain all over the body, along with extreme tiredness, poor sleep and problems with memory and concentration, often called "fibro fog". It does not damage joints, and it is not arthritis, though the two can occur together.
+Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
+Reference: NHS: Fibromyalgia treatment — https://www.nhs.uk/conditions/fibromyalgia/treatment/
+Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
+Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## How to Identify a True Arthritis Flare-Up (vs a Bad Day)
 URL: https://livingwitharthritis.org.uk/blog/flare-management-pain-spikes
@@ -6650,17 +6789,19 @@ Reference: NICE osteoarthritis (NG226) — https://www.nice.org.uk/guidance/ng22
 
 ## Foot and Ankle Arthritis: Symptoms, Exercises and Footwear (UK)
 URL: https://livingwitharthritis.org.uk/blog/foot-and-ankle-arthritis-uk
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Foot and Ankle Arthritis: Symptoms, Exercises and Footwear (UK)
-A: Foot and ankle arthritis symptoms vary by type but commonly include pain, stiffness, and swelling. For big toe arthritis, you might notice difficulty walking and a bony bump. Ankle arthritis often causes deep pain, stiffness in the morning, and swelling.
+A: Foot and ankle arthritis commonly causes pain, stiffness and swelling. Big toe arthritis can cause difficulty walking and a bony bump, while ankle arthritis often causes deep pain and morning stiffness. Around 9 in 10 people with rheumatoid arthritis develop foot problems at some point, including pain under the ball of the foot.
+
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
+Reference: Prevalence, impact and care of foot problems in people with rheumatoid arthritis: UK cross-sectional survey, 2017 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5658923/
 
 ## Foot and ankle osteoarthritis and frailty: safer indoor walking (UK)
 URL: https://livingwitharthritis.org.uk/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk
@@ -6697,6 +6838,38 @@ Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS inform: Looking after your feet — https://www.nhsinform.scot/healthy-living/preventing-falls/keeping-well/looking-after-your-feet/
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+
+## Fractures and Arthritis: Understanding Bone Injury Risks
+URL: https://livingwitharthritis.org.uk/blog/fractures-and-arthritis-understanding-bone-injury-risks
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Fractures and Arthritis: Understanding Bone Injury Risks
+A: Arthritis itself does not make bones break, but several things that come with it can raise your fracture risk. The good news is that much of that risk can be reduced, and your GP can assess it. These include falls from pain, stiffness or weak muscles, long-term steroid tablets, inflammatory conditions such as rheumatoid arthritis.
+Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
+Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
+Reference: NHS: Broken hip — https://www.nhs.uk/conditions/broken-hip/
+Reference: NHS: Broken arm or wrist — https://www.nhs.uk/conditions/broken-arm-or-wrist/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## Frailty and Arthritis: Maintaining Strength, Mobility and Independence
+URL: https://livingwitharthritis.org.uk/blog/frailty-and-arthritis-maintaining-strength-mobility-and-independence
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Frailty and Arthritis: Maintaining Strength, Mobility and Independence
+A: Frailty is not a normal or inevitable part of ageing. It means your body has less reserve, so a small illness, fall or change in medicines can knock you back more than expected. Arthritis can push people towards frailty by making it harder to stay active.
+Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
+Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Free Arthritis Exercise Classes Near Me England
 URL: https://livingwitharthritis.org.uk/blog/free-arthritis-exercise-classes-england
@@ -7194,6 +7367,28 @@ Reference: NHS: Carpal tunnel syndrome — https://www.nhs.uk/conditions/carpal-
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
+## Arthritis in the Hands: Symptoms, Exercises and Daily Tips
+URL: https://livingwitharthritis.org.uk/blog/hand-osteoarthritis
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Arthritis in the Hands: Symptoms, Exercises and Daily Tips
+A: Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical adaptations may make everyday tasks easier. Persistent, worsening or unusual symptoms should be assessed by an appropriate healthcare professional.
+> [!NOTE]
+> Arthritis in the hands can cause pain, stiffness, swelling and reduced movement.
+> [!NOTE]
+> Osteoarthritis often affects finger joints and the base of the thumb.
+> [!NOTE]
+> Rheumatoid arthritis commonly affects small joints in the hands and often, but not always, affects both sides.
+> [!NOTE]
+> Gentle hand exercises can support movement and function.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
+Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: University Hospitals Sussex hand osteoarthritis exercises: — https://www.uhsussex.nhs.uk/resources/range-of-movement-exercises-if-you-have-osteoarthritis-of-the-hand/
+
 ## Hand therapy for rheumatoid arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/hand-therapy-frail-ra-uk
 Last updated: 2026-11-20
@@ -7434,12 +7629,13 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 
 ## Hip Replacement for Arthritis – UK Guide
 URL: https://livingwitharthritis.org.uk/blog/hip-replacement-arthritis-uk
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-10-23
+Author self-review date: 2026-12-28
 Q: Hip Replacement for Arthritis – UK Guide
-A: Hip replacement is recommended when severe hip pain impacts daily life and non-surgical treatments have failed. Many people get lasting pain relief, but how long an implant lasts varies. There are two main types: total hip replacement and hip resurfacing.
+A: Hip replacement is considered when severe hip pain affects daily life and non-surgical treatments have not helped. Most people get good pain relief, and the NHS says a replacement usually lasts 10 to 20 years. Recovery usually involves crutches for about 6 weeks, with full benefits often seen by 12 months.
+
 > [!NOTE]
 > Hip replacement is considered when pain and limited movement persist despite other treatments.
 > [!NOTE]
@@ -7744,6 +7940,21 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
+## Inflammation and Arthritis
+URL: https://livingwitharthritis.org.uk/blog/inflammation-and-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Inflammation and Arthritis
+A: Inflammation is the body's natural response to injury or infection, causing heat, redness, swelling and pain. In inflammatory arthritis, such as rheumatoid or psoriatic arthritis, the immune system wrongly triggers this response in the joints and it keeps going, which can damage them. Osteoarthritis involves much less inflammation.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Getting through a flare week with inflammatory arthritis in later life (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/inflammatory-arthritis-frailty-flare-week-uk
 Last updated: 2026-11-20
@@ -7794,8 +8005,8 @@ Reference: Northern Ireland: GP out-of-hours service — https://www.nidirect.go
 URL: https://livingwitharthritis.org.uk/blog/injections-knee-frail-adults-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Knee injections in frail adults: questions worth asking (UK)
 A: Knee injections may be suitable for some older adults living with arthritis and frailty, but the decision should be based on individual circumstances. Knee pain can make everyday life difficult, particularly for older adults living with arthritis and frailty. For some people, a healthcare professional may discuss a knee injection as one possible treatment option.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7818,6 +8029,22 @@ Reference: NICE NG27: Transition between inpatient hospital settings and communi
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Is Arthritis Hereditary?
+URL: https://livingwitharthritis.org.uk/blog/is-arthritis-hereditary
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Is Arthritis Hereditary?
+A: Arthritis can run in families, but it is rarely passed on directly from parent to child. Genes can raise your risk of several types, including osteoarthritis, rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis and gout. Having a relative with arthritis does not mean you will get it.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## JAK Inhibitors for Rheumatoid Arthritis: Benefits, Risks and Checks
 URL: https://livingwitharthritis.org.uk/blog/jak-inhibitors-the-next-wave-of-ra-treatment
@@ -7875,6 +8102,22 @@ Reference: NICE NG180: Perioperative care in adults — https://www.nice.org.uk/
 Reference: NHS: Osteoarthritis: Treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Recovering from a hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/
 
+## Joint Pain and Arthritis
+URL: https://livingwitharthritis.org.uk/blog/joint-pain-and-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Joint Pain and Arthritis
+A: Joint pain is not always arthritis. Pain that lasts longer, comes with swelling or long morning stiffness, or affects several joints may be arthritis and is worth discussing with your GP. A single hot, red, swollen joint with fever needs urgent help.
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Joint Protection Techniques for Arthritis: Easier Ways to Do Everyday Tasks
 URL: https://livingwitharthritis.org.uk/blog/joint-protection-easier-everyday-tasks
 Last updated: 2026-11-29
@@ -7919,17 +8162,18 @@ Reference: CPOC and BGS guideline for people living with frailty undergoing surg
 
 ## Joint Replacement Surgery for Arthritis — A Complete UK Guide
 URL: https://livingwitharthritis.org.uk/blog/joint-replacement-surgery
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Joint Replacement Surgery for Arthritis — A Complete UK Guide
-A: Joint replacement surgery is considered when severe, persistent pain affects daily activities and sleep, other treatments have failed, X-rays show significant joint damage, and quality of life is impacted. Hip and knee replacement are common operations in the UK. Many people report less pain and easier movement afterwards, but results vary.
+A: Joint replacement surgery is considered when severe, persistent pain affects daily activities and sleep, other treatments have failed, X-rays show significant joint damage, and quality of life is impacted. In the UK, more than 260,000 hip and knee replacement procedures were recorded in 2025, and most people report substantial improvement in pain and function.
 Reference: NICE NG157: Joint replacement (primary): hip, knee and shoulder — https://www.nice.org.uk/guidance/ng157
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG180: Perioperative care in adults — https://www.nice.org.uk/guidance/ng180
 Reference: NHS: Recovering from a hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/
 Reference: NHS: Recovering from a knee replacement — https://www.nhs.uk/tests-and-treatments/knee-replacement/recovery/
+Reference: National Joint Registry annual report: activity and outcomes — https://www.ncbi.nlm.nih.gov/books/NBK618758/
 
 ## Juvenile Arthritis School Support Guide for Parents UK
 URL: https://livingwitharthritis.org.uk/blog/juvenile-arthritis-school-support-parents
@@ -8099,6 +8343,29 @@ Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/stre
 Reference: NHS: Walking aids, wheelchairs and mobility scooters — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/
 Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 
+## Arthritis in the Knees: Symptoms, Treatment and Self-Care
+URL: https://livingwitharthritis.org.uk/blog/knee-osteoarthritis
+Last updated: 2026-12-12
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Arthritis in the Knees: Symptoms, Treatment and Self-Care
+A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can also support day-to-day function.
+> [!NOTE]
+> Arthritis in the knees can cause pain, stiffness, swelling and reduced mobility.
+> [!NOTE]
+> Osteoarthritis is a common cause, but other forms of arthritis can affect the knees.
+> [!NOTE]
+> Persistent symptoms should be assessed rather than self-diagnosed.
+> [!NOTE]
+> Appropriate exercise is an important part of knee osteoarthritis management.
+Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
+
 ## Knee Replacement for Arthritis – UK Guide
 URL: https://livingwitharthritis.org.uk/blog/knee-replacement-arthritis-uk
 Last updated: 2026-11-29
@@ -8259,6 +8526,20 @@ Reference: Community Transport Association — https://ctauk.org/
 Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
+## Long-Term Outlook for Rheumatoid Arthritis
+URL: https://livingwitharthritis.org.uk/blog/long-term-outlook-for-rheumatoid-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Long-Term Outlook for Rheumatoid Arthritis
+A: The outlook for rheumatoid arthritis is much better than it was a generation ago. With early diagnosis and modern treatment, many people reach remission or low disease activity, keep working and live full lives. RA is a long-term condition that usually needs ongoing treatment.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Longevity habits with arthritis: living well as you age
 URL: https://livingwitharthritis.org.uk/blog/longevity-habits-arthritis-patients
 Last updated: 2026-11-20
@@ -8297,298 +8578,8 @@ Reference: NICE NG226: osteoarthritis — https://www.nice.org.uk/guidance/ng226
 Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: When to use NHS 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
-## Acupuncture for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-acupuncture-for-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Acupuncture for Arthritis
-A: Acupuncture is not recommended by NICE as a treatment for osteoarthritis, and it is not usually offered on the NHS for arthritis. Some people say it eases pain for a short time, and NICE does allow a single course of acupuncture to be considered for chronic primary pain.
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
-Reference: NICE NG59: Low back pain and sciatica in over 16s — https://www.nice.org.uk/guidance/ng59
-Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
-Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Ankylosing Spondylitis: Symptoms and Management
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Ankylosing Spondylitis: Symptoms and Management
-A: Ankylosing spondylitis (AS), now often called axial spondyloarthritis, is a long-term inflammatory condition that mainly affects the spine and the joints where the spine meets the pelvis. Daily exercise and medicines can control it well. The classic sign is back pain and stiffness that started before 45, has lasted more than three months.
-Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
-Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
-Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Arthritis Myths vs Facts
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-arthritis-myths-vs-facts
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Arthritis Myths vs Facts
-A: Many common beliefs about arthritis are wrong, and some stop people getting help. Arthritis is not just an old person's condition, exercise does not wear joints out, and there is a lot that can be done to reduce pain. Here we check ten common myths against NHS and NICE guidance.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Best Exercise for Rheumatoid Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-best-exercise-for-rheumatoid-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-10-23
-Q: Best Exercise for Rheumatoid Arthritis
-A: The best exercise for rheumatoid arthritis is a mix: regular low-impact aerobic activity such as walking, swimming or cycling, strengthening exercises two or more days a week, and daily gentle stretches for stiff joints. Exercise does not make RA worse. It reduces pain, stiffness and fatigue and protects your heart.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Can Arthritis Be Prevented?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-can-arthritis-be-prevented
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Can Arthritis Be Prevented?
-A: You cannot always prevent arthritis, because some risk factors such as age, genes and sex cannot be changed. But you can lower your risk of some types, especially osteoarthritis and gout, and reduce how much arthritis affects you if you do develop it.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
-Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Clicking Joints
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-clicking-joints
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Clicking Joints
-A: Clicking, cracking or popping joints are very common and are usually harmless if there is no pain or swelling. The noise often comes from gas bubbles in joint fluid or tendons moving over bone. See your GP or physiotherapist if clicking comes with pain, swelling, locking or the joint giving way.
-Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS: Knee pain — https://www.nhs.uk/symptoms/knee-pain/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Joint hypermobility syndrome — https://www.nhs.uk/conditions/joint-hypermobility-syndrome/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Daily Living Tips for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-daily-living-tips-for-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Daily Living Tips for Arthritis
-A: The biggest wins for daily life with arthritis come from three habits. Spread demanding tasks across the day and week, use your largest and strongest joints rather than small ones, and use simple aids that take the strain. Morning stiffness is common, especially with inflammatory arthritis.
-Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Disability Living Allowance and Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-disability-living-allowance-and-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Disability Living Allowance and Arthritis
-A: Disability Living Allowance (DLA) is now mainly for children under 16 in England, Wales and Northern Ireland, including children with juvenile arthritis. Most adults cannot make a new claim for DLA. Adults of working age claim Personal Independence Payment (PIP), or Adult Disability Payment in Scotland.
-Reference: GOV.UK: Disability Living Allowance for children — https://www.gov.uk/disability-living-allowance-children
-Reference: GOV.UK: DLA for adults — https://www.gov.uk/dla-disability-living-allowance-benefit
-Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
-Reference: GOV.UK: Attendance Allowance — https://www.gov.uk/attendance-allowance
-Reference: mygov.scot: Child Disability Payment — https://www.mygov.scot/child-disability-payment
-Reference: mygov.scot: Adult Disability Payment — https://www.mygov.scot/adult-disability-payment
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment
-A: Fibromyalgia is a long-term condition that causes pain all over the body, along with extreme tiredness, poor sleep and problems with memory and concentration, often called "fibro fog". It does not damage joints, and it is not arthritis, though the two can occur together.
-Reference: NHS: Fibromyalgia — https://www.nhs.uk/conditions/fibromyalgia/
-Reference: NHS: Fibromyalgia treatment — https://www.nhs.uk/conditions/fibromyalgia/treatment/
-Reference: NICE NG193: Chronic pain in over 16s — https://www.nice.org.uk/guidance/ng193
-Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Fractures and Arthritis: Understanding Bone Injury Risks
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-10-23
-Q: Fractures and Arthritis: Understanding Bone Injury Risks
-A: Arthritis itself does not make bones break, but several things that come with it can raise your fracture risk. The good news is that much of that risk can be reduced, and your GP can assess it. These include falls from pain, stiffness or weak muscles, long-term steroid tablets, inflammatory conditions such as rheumatoid arthritis.
-Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
-Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
-Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
-Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NHS: Broken hip — https://www.nhs.uk/conditions/broken-hip/
-Reference: NHS: Broken arm or wrist — https://www.nhs.uk/conditions/broken-arm-or-wrist/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Frailty and Arthritis: Maintaining Strength, Mobility and Independence
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Frailty and Arthritis: Maintaining Strength, Mobility and Independence
-A: Frailty is not a normal or inevitable part of ageing. It means your body has less reserve, so a small illness, fall or change in medicines can knock you back more than expected. Arthritis can push people towards frailty by making it harder to stay active.
-Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
-Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
-Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
-Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
-Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
-Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Gout and Living With Arthritis: Symptoms, Treatment and Self-Management
-URL: https://livingwitharthritis.org.uk/blog/gout-symptoms-treatment-self-management
-Last updated: 2026-12-10
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Gout and Living With Arthritis: Symptoms, Treatment and Self-Management
-A: Gout is a type of inflammatory arthritis caused by urate crystals in and around a joint. A flare can cause sudden, severe pain, swelling and heat, often at the base of the big toe. Treatment for a flare eases inflammation. Long-term urate-lowering treatment can prevent future flares and help protect your joints. [1, 2]
-Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NICE NG219: Rationale and impact — https://www.nice.org.uk/guidance/ng219/chapter/Rationale-and-impact
-Reference: NHS: About allopurinol — https://www.nhs.uk/medicines/allopurinol/about-allopurinol/
-Reference: NHS: Side effects of allopurinol — https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/
-
-## Arthritis in the Hands: Symptoms, Exercises and Daily Tips
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-hand-osteoarthritis
-Last updated: 2026-12-12
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-12-12
-Q: Arthritis in the Hands: Symptoms, Exercises and Daily Tips
-A: Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical adaptations may make everyday tasks easier. Persistent, worsening or unusual symptoms should be assessed by an appropriate healthcare professional.
-> [!NOTE]
-> Arthritis in the hands can cause pain, stiffness, swelling and reduced movement.
-> [!NOTE]
-> Osteoarthritis often affects finger joints and the base of the thumb.
-> [!NOTE]
-> Rheumatoid arthritis commonly affects small joints in the hands and often, but not always, affects both sides.
-> [!NOTE]
-> Gentle hand exercises can support movement and function.
-Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS osteoarthritis symptoms — https://www.nhs.uk/conditions/osteoarthritis/symptoms/
-Reference: NHS rheumatoid arthritis symptoms — https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/
-Reference: NHS rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: University Hospitals Sussex hand osteoarthritis exercises: — https://www.uhsussex.nhs.uk/resources/range-of-movement-exercises-if-you-have-osteoarthritis-of-the-hand/
-
-## Inflammation and Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-inflammation-and-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Inflammation and Arthritis
-A: Inflammation is the body's natural response to injury or infection, causing heat, redness, swelling and pain. In inflammatory arthritis, such as rheumatoid or psoriatic arthritis, the immune system wrongly triggers this response in the joints and it keeps going, which can damage them. Osteoarthritis involves much less inflammation.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Is Arthritis Hereditary?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-is-arthritis-hereditary
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Is Arthritis Hereditary?
-A: Arthritis can run in families, but it is rarely passed on directly from parent to child. Genes can raise your risk of several types, including osteoarthritis, rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis and gout. Having a relative with arthritis does not mean you will get it.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
-Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Joint Pain and Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-joint-pain-and-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Joint Pain and Arthritis
-A: Joint pain is not always arthritis. Pain that lasts longer, comes with swelling or long morning stiffness, or affects several joints may be arthritis and is worth discussing with your GP. A single hot, red, swollen joint with fever needs urgent help.
-Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Arthritis in the Knees: Symptoms, Treatment and Self-Care
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-knee-osteoarthritis
-Last updated: 2026-12-12
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-12-12
-Q: Arthritis in the Knees: Symptoms, Treatment and Self-Care
-A: Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair. Treatment depends on the type and severity of arthritis and may include exercise, physiotherapy, weight management where appropriate, pain management and medical treatment. Gentle movement, pacing and practical adaptations can also support day-to-day function.
-> [!NOTE]
-> Arthritis in the knees can cause pain, stiffness, swelling and reduced mobility.
-> [!NOTE]
-> Osteoarthritis is a common cause, but other forms of arthritis can affect the knees.
-> [!NOTE]
-> Persistent symptoms should be assessed rather than self-diagnosed.
-> [!NOTE]
-> Appropriate exercise is an important part of knee osteoarthritis management.
-Reference: NHS arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
-
-## Long-Term Outlook for Rheumatoid Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-long-term-outlook-for-rheumatoid-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Long-Term Outlook for Rheumatoid Arthritis
-A: The outlook for rheumatoid arthritis is much better than it was a generation ago. With early diagnosis and modern treatment, many people reach remission or low disease activity, keep working and live full lives. RA is a long-term condition that usually needs ongoing treatment.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
 ## Lupus and Arthritis: Understanding Joint Symptoms
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms
+URL: https://livingwitharthritis.org.uk/blog/lupus-and-arthritis-understanding-joint-symptoms
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
@@ -8600,275 +8591,6 @@ Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoi
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: Sjögren's syndrome — https://www.nhs.uk/conditions/sjogrens-syndrome/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Massage for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-massage-for-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Massage for Arthritis
-A: Massage can help some people with arthritis feel less stiff and more relaxed for a short time, but it does not treat the arthritis itself. NICE says manual therapy such as massage should only be used alongside exercise for osteoarthritis, not on its own.
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
-Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Neck Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-neck-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Neck Arthritis
-A: Neck arthritis, often called cervical spondylosis, is age-related wear in the joints and discs of the neck. It is very common after 40 and often causes no symptoms. When it does, it usually causes neck pain and stiffness that comes and goes. Most people improve with regular movement, good posture and simple pain relief.
-Reference: NHS: Neck pain and stiff neck — https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## New Treatments for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-new-treatments-for-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: New Treatments for Arthritis
-A: The biggest advances have been in inflammatory arthritis, such as rheumatoid, psoriatic and axial spondyloarthritis. Biologic medicines, cheaper biosimilar versions and JAK inhibitor tablets now give many people good control. For osteoarthritis there is still no medicine that reverses joint damage, so exercise and weight management remain the main treatments.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
-Reference: NIHR: Be Part of Research — https://bepartofresearch.nihr.ac.uk/
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Osteoporosis vs Arthritis: What's the Difference?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Osteoporosis vs Arthritis: What's the Difference?
-A: Osteoporosis is a condition where bones lose strength and break more easily. Arthritis is a group of conditions that cause pain and inflammation in joints. Osteoporosis has no symptoms until a bone breaks, while arthritis causes pain, stiffness and sometimes swelling.
-Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
-Reference: NHS: Preventing osteoporosis — https://www.nhs.uk/conditions/osteoporosis/prevention/
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Pilates for Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-pilates-for-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-10-23
-Q: Pilates for Arthritis
-A: Pilates can be a good choice for many people with arthritis. It builds core and muscle strength, improves posture, flexibility and balance, and is low impact. It counts as the kind of therapeutic exercise NICE recommends for osteoarthritis and low back pain.
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG59: Low back pain and sciatica in over 16s — https://www.nice.org.uk/guidance/ng59
-Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Psoriatic Arthritis: Early Signs and Treatment
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Psoriatic Arthritis: Early Signs and Treatment
-A: Psoriatic arthritis causes painful, swollen joints in some people who have psoriasis. Early signs include a whole finger or toe swelling up like a sausage, heel or foot pain, stiffness in the morning, and pitted or lifting nails. If you notice these, see your GP, because early treatment can prevent joint damage.
-Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
-Reference: NHS: Psoriasis — https://www.nhs.uk/conditions/psoriasis/
-Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Reactive Arthritis: Causes, Symptoms and Recovery
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-reactive-arthritis-causes-symptoms-and-recovery
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Reactive Arthritis: Causes, Symptoms and Recovery
-A: Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body, usually a sexually transmitted infection such as chlamydia or a bowel infection such as food poisoning. It often affects the knees, ankles or feet, and can also cause sore eyes and pain when weeing.
-Reference: NHS: Reactive arthritis — https://www.nhs.uk/conditions/reactive-arthritis/
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
-Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Reduced Mobility
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-reduced-mobility
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Reduced Mobility
-A: Reduced mobility with arthritis is common, but it is often improvable. A physiotherapist can build an exercise plan. The right walking aid and home changes can make getting around safer. If your mobility drops suddenly, see your GP, as this may need checking.
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
-Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
-Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Rheumatoid Arthritis Diagnosis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-rheumatoid-arthritis-diagnosis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Rheumatoid Arthritis Diagnosis
-A: Rheumatoid arthritis (RA) is diagnosed by a rheumatologist, based on your symptoms, an examination of your joints, blood tests and sometimes scans. If your GP finds persistent joint swelling, NICE says you should be referred urgently to rheumatology, even if your blood tests are normal.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Rheumatoid Arthritis Treatment
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-rheumatoid-arthritis-treatment
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Rheumatoid Arthritis Treatment
-A: Rheumatoid arthritis (RA) is treated with disease-modifying medicines called DMARDs, which calm the immune system and help prevent joint damage. Treatment should start as early as possible, ideally soon after diagnosis by a rheumatologist. The aim is remission or very low disease activity, and many people now reach it.
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Shoulder Osteoarthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-shoulder-osteoarthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Shoulder Osteoarthritis
-A: Shoulder osteoarthritis causes a deep, aching pain in the shoulder, stiffness and grinding, and difficulty reaching up or behind your back. It is less common than knee or hip osteoarthritis and is often linked to age, past injury or long-standing rotator cuff problems. Most people are helped by exercise, pain relief and activity changes.
-Reference: NHS: Shoulder pain — https://www.nhs.uk/symptoms/shoulder-pain/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Steroid Side Effects: What People with Arthritis Should Know
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Steroid Side Effects: What People with Arthritis Should Know
-A: Steroids such as prednisolone work quickly to calm inflammation, but they can cause side effects. Short courses usually cause mild, temporary effects such as raised appetite, poor sleep or mood changes. Never stop steroid tablets suddenly after more than a few weeks; your doctor will reduce them gradually.
-Reference: NHS: Steroids — https://www.nhs.uk/medicines/steroids/
-Reference: NHS: Prednisolone — https://www.nhs.uk/medicines/prednisolone/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
-Reference: MHRA: Yellow Card scheme — https://yellowcard.mhra.gov.uk/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## Sudden Joint Swelling: Causes and When to Seek Help
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Sudden Joint Swelling: Causes and When to Seek Help
-A: Sudden joint swelling is most often caused by an injury, gout, pseudogout or a flare of arthritis. A joint that is suddenly hot, red, swollen and very painful, especially with fever or feeling unwell, could be an infection called septic arthritis, which is an emergency.
-Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-
-## Types of Arthritis
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-types-of-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Types of Arthritis
-A: There are many types of arthritis, but most fall into a few groups. Osteoarthritis is by far the most common and develops gradually. Inflammatory types, such as rheumatoid arthritis, psoriatic arthritis and ankylosing spondylitis, are caused by the immune system. Crystal arthritis, such as gout, causes sudden severe attacks.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
-Reference: NHS: Lupus — https://www.nhs.uk/conditions/lupus/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## What Causes Arthritis?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-what-causes-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: What Causes Arthritis?
-A: Arthritis has different causes depending on the type. Osteoarthritis develops when joints cannot fully repair everyday wear and damage, with age, weight, injury and genes all playing a part. Inflammatory arthritis, such as rheumatoid arthritis, happens when the immune system attacks the joints. Gout is caused by crystals, and septic arthritis by infection.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
-Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## What Is Arthritis?
-URL: https://livingwitharthritis.org.uk/conditions/arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: What Is Arthritis?
-A: Arthritis is a common condition that causes pain and inflammation in joints. It is not one disease but a group of many different conditions. The most common in the UK are osteoarthritis and rheumatoid arthritis. Arthritis can affect people of any age, including children. There is usually no cure, but treatment can reduce pain, keep you moving and, for inflammatory types, prevent damage.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## What Is Rheumatoid Arthritis?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-what-is-rheumatoid-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: What Is Rheumatoid Arthritis?
-A: Rheumatoid arthritis (RA) is a long-term autoimmune condition where the immune system attacks the lining of the joints, causing pain, swelling and stiffness. It often affects the small joints of the hands and feet on both sides of the body. It can affect people of any adult age.
-Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
-Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
-## When Should You See a GP About Arthritis?
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-when-should-you-see-a-gp-about-arthritis
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: When Should You See a GP About Arthritis?
-A: See your GP if joint pain, swelling or stiffness lasts more than a few weeks, if stiffness lasts more than 30 minutes in the morning, or if pain is stopping you working, sleeping or doing everyday tasks. Ask for an urgent appointment if several joints are swollen.
-Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
-Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
-Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
-Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 
 ## Lymphoedema, arthritis and frailty: heavy limbs (UK)
 URL: https://livingwitharthritis.org.uk/blog/lymphoedema-arthritis-frailty-uk
@@ -8982,6 +8704,21 @@ Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
 Reference: NHS shortness of breath emergency advice — https://www.nhs.uk/conditions/shortness-of-breath/
 Reference: Northern Ireland poisoning advice — https://www.nidirect.gov.uk/conditions/poisoning
 Reference: Northern Ireland GP out-of-hours route — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Massage for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/massage-for-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Massage for Arthritis
+A: Massage can help some people with arthritis feel less stiff and more relaxed for a short time, but it does not treat the arthritis itself. NICE says manual therapy such as massage should only be used alongside exercise for osteoarthritis, not on its own.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Herbal medicines and complementary therapies — https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Meal delivery and help with food when arthritis makes cooking hard (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/meal-delivery-arthritis-frailty-uk
@@ -9196,31 +8933,36 @@ Reference: MHRA Yellow Card: report a side effect — https://yellowcard.mhra.go
 
 ## Mindfulness for Arthritis: A 10-Minute Daily Practice
 URL: https://livingwitharthritis.org.uk/blog/mindfulness-arthritis-beginners
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Mindfulness for Arthritis: A 10-Minute Daily Practice
-A: Mindfulness-based stress reduction (MBSR) is a structured way to practise paying attention to the present moment. Mindfulness for Arthritis is one of the most discussed challenges in UK arthritis care. Recent reviews — including NICE guidance and Cochrane summaries — point to a clear pattern: small, consistent changes beat heroic one-off efforts.
+A: Mindfulness-based stress reduction (MBSR) can reduce pain interference, depression and fear of progression in rheumatoid arthritis, though trials find no clear effect on pain intensity. A simple starter practice is a five-minute body scan, done at the same time each day.
+
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: 5 steps to mental wellbeing — https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
 Reference: NHS: Talking therapies — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
+Reference: DiRenzo et al., mindfulness-based interventions for rheumatoid arthritis: systematic review and meta-analysis, 2018 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6233984/
+Reference: Sharpe et al., mindfulness or CBT for rheumatoid arthritis, randomised trial, 2025 — https://pubmed.ncbi.nlm.nih.gov/39827846/
 
 ## Mindfulness and Chronic Pain: A Practical Guide for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/mindfulness-chronic-pain-arthritis-guide
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Mindfulness and Chronic Pain: A Practical Guide for Arthritis
-A: Mindfulness for arthritis pain involves changing your relationship with pain rather than ignoring it. Evidence, including a 2024 trial, suggests mindfulness-based stress reduction (MBSR) can reduce pain, improve function, and decrease fatigue. Daily practices like the 'Body Scan' and 'Breathing Space' help cultivate awareness. It's a complementary therapy, not a substitute for medical treatment.
+A: Mindfulness for arthritis pain means changing your relationship with pain rather than ignoring it. In rheumatoid arthritis, trials show it can reduce pain interference, depression and fear of progression, while pooled data find no clear effect on pain intensity. It is a complementary skill, not a substitute for treatment.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: 5 steps to mental wellbeing — https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
 Reference: NHS: Talking therapies — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
+Reference: Sharpe et al., randomised controlled trial of mindfulness or CBT for rheumatoid arthritis, 2025 — https://pubmed.ncbi.nlm.nih.gov/39827846/
+Reference: DiRenzo et al., systematic review and meta-analysis of mindfulness-based interventions for rheumatoid arthritis, 2018 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6233984/
 
 ## Mobility scooters, arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/mobility-scooter-arthritis-frailty-uk
@@ -9388,6 +9130,21 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
+## Neck Arthritis
+URL: https://livingwitharthritis.org.uk/blog/neck-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Neck Arthritis
+A: Neck arthritis, often called cervical spondylosis, is age-related wear in the joints and discs of the neck. It is very common after 40 and often causes no symptoms. When it does, it usually causes neck pain and stiffness that comes and goes. Most people improve with regular movement, good posture and simple pain relief.
+Reference: NHS: Neck pain and stiff neck — https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Neck osteoarthritis, frailty and balance when looking down (UK)
 URL: https://livingwitharthritis.org.uk/blog/neck-osteoarthritis-frailty-balance-looking-down-uk
 Last updated: 2026-11-02
@@ -9401,6 +9158,21 @@ Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — 
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NHS: Neck pain — https://www.nhs.uk/conditions/neck-pain/
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/balance-exercises/
+
+## New Treatments for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/new-treatments-for-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: New Treatments for Arthritis
+A: The biggest advances have been in inflammatory arthritis, such as rheumatoid, psoriatic and axial spondyloarthritis. Biologic medicines, cheaper biosimilar versions and JAK inhibitor tablets now give many people good control. For osteoarthritis there is still no medicine that reverses joint damage, so exercise and weight management remain the main treatments.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
+Reference: NIHR: Be Part of Research — https://bepartofresearch.nihr.ac.uk/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## NHS Access to Biologics: How the Approval Pathway Works
 URL: https://livingwitharthritis.org.uk/blog/nhs-access-to-biologics-how-the-approval-pathway-works
@@ -9485,8 +9257,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/nine-nine-nine-vs-111-arthritis-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: 999 or 111? Getting the right help with arthritis and frailty (UK)
 A: Call 999 if someone with arthritis or frailty has a life-threatening emergency, such as suspected stroke, heart attack, severe breathing difficulty or serious injury. Use NHS 111 for urgent medical problems that are not immediately life-threatening. If unsure, seek urgent advice rather than waiting for symptoms to worsen.
 Reference: NHS: When to go to A&E — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-go-to-ae/
@@ -9744,7 +9516,7 @@ URL: https://livingwitharthritis.org.uk/blog/osteoporosis-arthritis-frailty-bone
 Last updated: 2026-11-04
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-11-04
 Q: Osteoporosis and arthritis together: bone scans, falls, exercise and medicines (UK guide)
 A: Osteoporosis and arthritis are different conditions that often happen together. Arthritis affects joints and causes pain and stiffness. If you have any of these, or you have broken a bone after a minor fall, ask your GP whether you need a fracture risk check or a bone density (DEXA) scan.
 Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
@@ -9758,6 +9530,21 @@ Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-mineral
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## Osteoporosis vs Arthritis: What's the Difference?
+URL: https://livingwitharthritis.org.uk/blog/osteoporosis-vs-arthritis-what-s-the-difference
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Osteoporosis vs Arthritis: What's the Difference?
+A: Osteoporosis is a condition where bones lose strength and break more easily. Arthritis is a group of conditions that cause pain and inflammation in joints. Osteoporosis has no symptoms until a bone breaks, while arthritis causes pain, stiffness and sometimes swelling.
+Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+Reference: NHS: Preventing osteoporosis — https://www.nhs.uk/conditions/osteoporosis/prevention/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Outdoor steps, handrails and thresholds with arthritis (UK)
@@ -10025,6 +9812,21 @@ Reference: Hertfordshire Community NHS Trust: Frailty and community services —
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Pilates for Arthritis
+URL: https://livingwitharthritis.org.uk/blog/pilates-for-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Pilates for Arthritis
+A: Pilates can be a good choice for many people with arthritis. It builds core and muscle strength, improves posture, flexibility and balance, and is low impact. It counts as the kind of therapeutic exercise NICE recommends for osteoarthritis and low back pain.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG59: Low back pain and sciatica in over 16s — https://www.nice.org.uk/guidance/ng59
+Reference: NHS: Exercise — https://www.nhs.uk/live-well/exercise/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## PIP Refused for Fibromyalgia? Reconsideration and Appeal
 URL: https://livingwitharthritis.org.uk/blog/pip-fibromyalgia-denied-reapply
@@ -10455,6 +10257,20 @@ Reference: NHS – Falls — https://www.nhs.uk/conditions/falls/
 Reference: NICE NG56 – Multimorbidity — https://www.nice.org.uk/guidance/ng56
 Reference: Age UK – Frailty — https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/
 
+## Psoriatic Arthritis: Early Signs and Treatment
+URL: https://livingwitharthritis.org.uk/blog/psoriatic-arthritis-early-signs-and-treatment
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Psoriatic Arthritis: Early Signs and Treatment
+A: Psoriatic arthritis causes painful, swollen joints in some people who have psoriasis. Early signs include a whole finger or toe swelling up like a sausage, heel or foot pain, stiffness in the morning, and pitted or lifting nails. If you notice these, see your GP, because early treatment can prevent joint damage.
+Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS: Psoriasis — https://www.nhs.uk/conditions/psoriasis/
+Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Psoriatic arthritis in later life and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/psoriatic-arthritis-later-life-frailty-uk
 Last updated: 2026-11-29
@@ -10586,6 +10402,20 @@ Reference: Age UK: Understanding frailty — https://www.ageuk.org.uk/our-impact
 Reference: NICE NG249: Falls — assessment and prevention in older people — https://www.nice.org.uk/guidance/ng249
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
+## Reactive Arthritis: Causes, Symptoms and Recovery
+URL: https://livingwitharthritis.org.uk/blog/reactive-arthritis-causes-symptoms-and-recovery
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Reactive Arthritis: Causes, Symptoms and Recovery
+A: Reactive arthritis is joint inflammation that develops after an infection elsewhere in the body, usually a sexually transmitted infection such as chlamydia or a bowel infection such as food poisoning. It often affects the knees, ankles or feet, and can also cause sore eyes and pain when weeing.
+Reference: NHS: Reactive arthritis — https://www.nhs.uk/conditions/reactive-arthritis/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NICE NG65: Spondyloarthritis in over 16s — https://www.nice.org.uk/guidance/ng65
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Reasonable Adjustments That Actually Help
 URL: https://livingwitharthritis.org.uk/blog/reasonable-adjustments-that-actually-help
 Last updated: 2026-09-05
@@ -10613,6 +10443,22 @@ Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — http
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: 5 steps to mental wellbeing — https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
 Reference: NHS: Talking therapies — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
+
+## Reduced Mobility
+URL: https://livingwitharthritis.org.uk/blog/reduced-mobility
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Reduced Mobility
+A: Reduced mobility with arthritis is common, but it is often improvable. A physiotherapist can build an exercise plan. The right walking aid and home changes can make getting around safer. If your mobility drops suddenly, see your GP, as this may need checking.
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NICE NG249: Falls — assessment and prevention — https://www.nice.org.uk/guidance/ng249
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-and-support/help-from-social-services-and-charities/getting-a-needs-assessment/
+Reference: GOV.UK: Personal Independence Payment — https://www.gov.uk/pip
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## How Arthritis Changes Relationships (And How to Adapt)
 URL: https://livingwitharthritis.org.uk/blog/relationships-chronic-pain-arthritis
@@ -10768,6 +10614,19 @@ Reference: legislation.gov.uk: PIP Regulations 2013, regulation 25 — https://w
 Reference: GOV.UK: Lasting power of attorney — https://www.gov.uk/power-of-attorney
 Reference: GOV.UK: Plan your retirement income – get help — https://www.gov.uk/plan-retirement-income/get-financial-advice
 
+## Rheumatoid Arthritis Diagnosis
+URL: https://livingwitharthritis.org.uk/blog/rheumatoid-arthritis-diagnosis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Rheumatoid Arthritis Diagnosis
+A: Rheumatoid arthritis (RA) is diagnosed by a rheumatologist, based on your symptoms, an examination of your joints, blood tests and sometimes scans. If your GP finds persistent joint swelling, NICE says you should be referred urgently to rheumatology, even if your blood tests are normal.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## Best Diet for Rheumatoid Arthritis: Evidence-Based UK Guide
 URL: https://livingwitharthritis.org.uk/blog/rheumatoid-arthritis-diet-uk
 Last updated: 2026-09-05
@@ -10781,6 +10640,21 @@ Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — 
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Rheumatoid arthritis: Treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
 Reference: NHS: Rheumatoid arthritis: Living with — https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/
+
+## Rheumatoid Arthritis Treatment
+URL: https://livingwitharthritis.org.uk/blog/rheumatoid-arthritis-treatment
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Rheumatoid Arthritis Treatment
+A: Rheumatoid arthritis (RA) is treated with disease-modifying medicines called DMARDs, which calm the immune system and help prevent joint damage. Treatment should start as early as possible, ideally soon after diagnosis by a rheumatologist. The aim is remission or very low disease activity, and many people now reach it.
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## First Rheumatology Appointment: What to Ask and Expect
 URL: https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-expect-uk
@@ -10993,10 +10867,10 @@ Reference: NHS: Carer’s assessments — https://www.nhs.uk/social-care-and-sup
 
 ## SAD and Arthritis: A Hidden UK Connection
 URL: https://livingwitharthritis.org.uk/blog/seasonal-affective-disorder-arthritis
-Last updated: 2026-12-05
+Last updated: 2026-12-28
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: SAD and Arthritis: A Hidden UK Connection
 A: Seasonal Affective Disorder can worsen arthritis pain perception. SAD and Arthritis is one of the most discussed challenges in UK arthritis care. Recent reviews — including NICE guidance and Cochrane summaries — point to a clear pattern: small, consistent changes beat heroic one-off efforts.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -11222,6 +11096,21 @@ Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteo
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Shoulder Osteoarthritis
+URL: https://livingwitharthritis.org.uk/blog/shoulder-osteoarthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Shoulder Osteoarthritis
+A: Shoulder osteoarthritis causes a deep, aching pain in the shoulder, stiffness and grinding, and difficulty reaching up or behind your back. It is less common than knee or hip osteoarthritis and is often linked to age, past injury or long-standing rotator cuff problems. Most people are helped by exercise, pain relief and activity changes.
+Reference: NHS: Shoulder pain — https://www.nhs.uk/symptoms/shoulder-pain/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Shoulder Pain When Reaching: RA vs OA Differences
 URL: https://livingwitharthritis.org.uk/blog/shoulder-pain-reaching-ra-vs-oa
@@ -11648,8 +11537,8 @@ Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 URL: https://livingwitharthritis.org.uk/blog/steroid-injections-vs-oral-steroids-when-each-makes-sense
 Last updated: 2026-11-19
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Steroid Injections vs Tablets for Arthritis: Benefits and Risks
 A: A steroid joint injection acts mainly in that joint, while steroid tablets have a whole-body effect. An intramuscular injection can also have a wider effect. A suddenly hot, swollen joint needs urgent assessment, not a routine flare appointment. Follow your own team's plan for any taper.
 > [!NOTE]
@@ -11671,6 +11560,21 @@ Reference: NHS sepsis emergency advice — https://www.nhs.uk/conditions/sepsis/
 Reference: NHS Addison disease, adrenal crisis — https://www.nhs.uk/conditions/addisons-disease/
 Reference: NHS urgent mental health help — https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/
 Reference: Northern Ireland GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Steroid Side Effects: What People with Arthritis Should Know
+URL: https://livingwitharthritis.org.uk/blog/steroid-side-effects-what-people-with-arthritis-should-know
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Steroid Side Effects: What People with Arthritis Should Know
+A: Steroids such as prednisolone work quickly to calm inflammation, but they can cause side effects. Short courses usually cause mild, temporary effects such as raised appetite, poor sleep or mood changes. Never stop steroid tablets suddenly after more than a few weeks; your doctor will reduce them gradually.
+Reference: NHS: Steroids — https://www.nhs.uk/medicines/steroids/
+Reference: NHS: Prednisolone — https://www.nhs.uk/medicines/prednisolone/
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
+Reference: MHRA: Yellow Card scheme — https://yellowcard.mhra.gov.uk/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## Stopping Arthritis Medication Safely: A Step-By-Step Guide
 URL: https://livingwitharthritis.org.uk/blog/stopping-arthritis-medication-safely-a-step-by-step-guide
@@ -11775,6 +11679,21 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 
+## Sudden Joint Swelling: Causes and When to Seek Help
+URL: https://livingwitharthritis.org.uk/blog/sudden-joint-swelling-causes-and-when-to-seek-help
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Sudden Joint Swelling: Causes and When to Seek Help
+A: Sudden joint swelling is most often caused by an injury, gout, pseudogout or a flare of arthritis. A joint that is suddenly hot, red, swollen and very painful, especially with fever or feeling unwell, could be an infection called septic arthritis, which is an emergency.
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+
 ## Starting Sulfasalazine: Blood Tests, Side Effects and Warning Signs
 URL: https://livingwitharthritis.org.uk/blog/sulfasalazine-for-arthritis-what-to-expect
 Last updated: 2026-11-19
@@ -11804,7 +11723,7 @@ URL: https://livingwitharthritis.org.uk/blog/support-friend-diagnosed-lupus
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: How to Support a Friend Newly Diagnosed With Lupus
 A: Lupus is a long-term condition that can cause joint pain, rashes and extreme tiredness, and symptoms often flare and settle. To support a friend, offer specific practical help, be flexible when plans change, and avoid assuming they are well because they look well. NHS pages explain lupus and how to get medical and emotional support.
 > [!NOTE]
@@ -11925,8 +11844,8 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 URL: https://livingwitharthritis.org.uk/blog/swollen-joints-arthritis-or-something-else
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Swollen Joints: Is It Arthritis or Something Else?
 A: Noticing that your knee, fingers, wrists, ankles or other joints look swollen can be worrying. You might wonder whether it is arthritis, an injury or something else. Although arthritis is a common cause of joint swelling, it is not the only possibility.
 Reference: NHS — https://www.nhs.uk/conditions/joint-pain/
@@ -12307,6 +12226,23 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 Reference: NHS: Anaphylaxis — https://www.nhs.uk/conditions/anaphylaxis/
 Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 Reference: nidirect: GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Types of Arthritis
+URL: https://livingwitharthritis.org.uk/blog/types-of-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: Types of Arthritis
+A: There are many types of arthritis, but most fall into a few groups. Osteoarthritis is by far the most common and develops gradually. Inflammatory types, such as rheumatoid arthritis, psoriatic arthritis and ankylosing spondylitis, are caused by the immune system. Crystal arthritis, such as gout, causes sudden severe attacks.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Psoriatic arthritis — https://www.nhs.uk/conditions/psoriatic-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Ankylosing spondylitis — https://www.nhs.uk/conditions/ankylosing-spondylitis/
+Reference: NHS: Lupus — https://www.nhs.uk/conditions/lupus/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## What Arthritis Resource Offers Practical UK-Specific Daily Living Advice? Where to Find Help That Fits Life in Britain
 URL: https://livingwitharthritis.org.uk/blog/uk-specific-daily-living-advice-resource
@@ -12716,12 +12652,28 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
+## What Causes Arthritis?
+URL: https://livingwitharthritis.org.uk/blog/what-causes-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: What Causes Arthritis?
+A: Arthritis has different causes depending on the type. Osteoarthritis develops when joints cannot fully repair everyday wear and damage, with age, weight, injury and genes all playing a part. Inflammatory arthritis, such as rheumatoid arthritis, happens when the immune system attacks the joints. Gout is caused by crystals, and septic arthritis by infection.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
+Reference: NHS: Healthy weight — https://www.nhs.uk/live-well/healthy-weight/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
 ## What Is Arthritis? Symptoms, Types and Next Steps
 URL: https://livingwitharthritis.org.uk/conditions/arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS arthritis guidance and NICE referral recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: What Is Arthritis? Symptoms, Types and Next Steps
 A: Arthritis causes joint pain, swelling or stiffness, but it is not one diagnosis. Osteoarthritis, rheumatoid arthritis and gout differ in cause and treatment. See a GP for unexplained symptoms lasting more than a few days. A suddenly very painful, hot or swollen joint needs urgent GP or NHS 111 advice.
 > [!NOTE]
@@ -12785,6 +12737,20 @@ Reference: ISCD: Official adult positions on bone density reporting — https://
 Reference: NHS: Food for healthy bones — https://www.nhs.uk/live-well/bone-health/food-for-strong-bones/
 Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/
 Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/conditions/broken-hip/
+
+## What Is Rheumatoid Arthritis?
+URL: https://livingwitharthritis.org.uk/blog/what-is-rheumatoid-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: What Is Rheumatoid Arthritis?
+A: Rheumatoid arthritis (RA) is a long-term autoimmune condition where the immune system attacks the lining of the joints, causing pain, swelling and stiffness. It often affects the small joints of the hands and feet on both sides of the body. It can affect people of any adult age.
+Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
+Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
 ## What Makes Arthritis Worse? Triggers and What Helps
 URL: https://livingwitharthritis.org.uk/blog/what-makes-arthritis-pain-worse
@@ -12879,6 +12845,21 @@ Reference: Motability Scheme — https://www.motability.co.uk/
 Reference: Living Made Easy (Disabled Living Foundation) — https://livingmadeeasy.org.uk/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## When Should You See a GP About Arthritis?
+URL: https://livingwitharthritis.org.uk/blog/when-should-you-see-a-gp-about-arthritis
+Last updated: 2026-10-23
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
+Q: When Should You See a GP About Arthritis?
+A: See your GP if joint pain, swelling or stiffness lasts more than a few weeks, if stiffness lasts more than 30 minutes in the morning, or if pain is stopping you working, sleeping or doing everyday tasks. Ask for an urgent appointment if several joints are swollen.
+Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
+Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
+Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 
 ## Why Exercise Makes Your Arthritis Medication Work Better
 URL: https://livingwitharthritis.org.uk/blog/why-exercise-makes-your-arthritis-medication-work-better
