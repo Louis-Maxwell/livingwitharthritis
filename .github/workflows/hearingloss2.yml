@@ -1,0 +1,35 @@
+name: hearingloss2
+on:
+  push:
+    paths:
+      - '.github/workflows/hearingloss2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Sync the host redirects for the new hearing loss page
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          git add -A
+          git commit -m "Add the host redirect rule for the new hearing loss page" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap dates settle" || echo "stable"
+          git push
