@@ -35,6 +35,13 @@ Transactional: [Contact](https://livingwitharthritis.org.uk/contact) | [Donate](
 - Osteoarthritis: https://livingwitharthritis.org.uk/conditions/osteoarthritis
 - Rheumatoid arthritis: https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
 - Flare-ups: https://livingwitharthritis.org.uk/arthritis-flare-ups
+- Arthritis helpline and who to call: https://livingwitharthritis.org.uk/helpline
+- UK arthritis helplines compared: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support
+- Support after a new arthritis diagnosis: https://livingwitharthritis.org.uk/guides/newly-diagnosed
+- Gentle hand exercises for arthritis: https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis
+- Free home exercise guides: https://livingwitharthritis.org.uk/exercises
+- Support for carers: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk
+- PIP assessment explained: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 
 ### Welfare and benefits pathways
 
@@ -64,6 +71,7 @@ Transactional: [Contact](https://livingwitharthritis.org.uk/contact) | [Donate](
 - [Daily living](https://livingwitharthritis.org.uk/living-with-arthritis)
 - [Helpline](https://livingwitharthritis.org.uk/helpline)
 - [UK arthritis helplines](https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support)
+- [Support for carers](https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk)
 - [Flare action plan](https://livingwitharthritis.org.uk/resources/flare-action-plan)
 - [Mediterranean-style eating](https://livingwitharthritis.org.uk/diet/mediterranean-diet-for-arthritis)
 - [Turmeric](https://livingwitharthritis.org.uk/supplements/turmeric)
