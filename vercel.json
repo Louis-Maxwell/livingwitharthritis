@@ -8958,6 +8958,56 @@
       "statusCode": 301
     },
     {
+      "source": "/alendronic-acid-how-to-take-safely",
+      "destination": "/blog/alendronic-acid-how-to-take-safely",
+      "statusCode": 301
+    },
+    {
+      "source": "/cbd-oil-arthritis-evidence",
+      "destination": "/blog/cbd-oil-arthritis-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/clinical-frailty-scale-explained",
+      "destination": "/blog/clinical-frailty-scale-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/denosumab-prolia-injections",
+      "destination": "/blog/denosumab-prolia-injections",
+      "statusCode": 301
+    },
+    {
+      "source": "/duloxetine-arthritis-pain",
+      "destination": "/blog/duloxetine-arthritis-pain",
+      "statusCode": 301
+    },
+    {
+      "source": "/frax-score-explained",
+      "destination": "/blog/frax-score-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/knee-brace-osteoarthritis",
+      "destination": "/blog/knee-brace-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/knee-osteoarthritis-stages-kellgren-lawrence",
+      "destination": "/blog/knee-osteoarthritis-stages-kellgren-lawrence",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteomalacia-symptoms-treatment",
+      "destination": "/blog/osteomalacia-symptoms-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/vitamin-d-deficiency-treatment",
+      "destination": "/blog/vitamin-d-deficiency-treatment",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
