@@ -1,0 +1,38 @@
+name: cmp2
+on:
+  push:
+    paths:
+      - '.github/workflows/cmp2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Settle the generated files after the comparison change
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          git add -A
+          git commit -m "Regenerate the content surfaces for the comparison change" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap dates settle" || echo "stable"
+          npm run content:generate
+          git add -A
+          git commit -m "Third generation pass to prove the output is stable" || echo "stable"
+          git push
