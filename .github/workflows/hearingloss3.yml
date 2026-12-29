@@ -1,0 +1,34 @@
+name: hearingloss3
+on:
+  push:
+    paths:
+      - '.github/workflows/hearingloss3.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Name each source's real publisher
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          echo 'CmltcG9ydCBqc29uLCBwYXRobGliLCByZSwgc3lzCgpzbHVnID0gc3lzLmFyZ3ZbMV0KcCA9IHBhdGhsaWIuUGF0aChmJ3NyYy9jb250ZW50L2Jsb2cvcG9zdHMve3NsdWd9Lmpzb24nKQpkID0ganNvbi5sb2FkcyhwLnJlYWRfdGV4dCgpKQoKZGVmIHB1Ymxpc2hlcihsYWJlbCk6CiAgICBsID0gbGFiZWwuc3RyaXAoKQogICAgZm9yIHByZWZpeCwgcHViIGluICgKICAgICAgICAoJ05IUyBpbmZvcm0nLCAnTkhTIGluZm9ybScpLAogICAgICAgICgnTkhTJywgJ05IUycpLAogICAgICAgICgnTklDRScsICdOSUNFJyksCiAgICAgICAgKCdHT1YuVUsnLCAnR09WLlVLJyksCiAgICAgICAgKCdCcml0aXNoIEdlcmlhdHJpY3MgU29jaWV0eScsICdCcml0aXNoIEdlcmlhdHJpY3MgU29jaWV0eScpLAogICAgICAgICgnUk5JRCcsICdSTklEJyksCiAgICAgICAgKCdOYXRpb25hbCBPc3Rlb3Bvcm9zaXMgR3VpZGVsaW5lIEdyb3VwJywgJ05PR0cnKSwKICAgICAgICAoJ1JveWFsIENvbGxlZ2UnLCAnUm95YWwgQ29sbGVnZScpLAogICAgKToKICAgICAgICBpZiBsLnVwcGVyKCkuc3RhcnRzd2l0aChwcmVmaXgudXBwZXIoKSk6CiAgICAgICAgICAgIHJldHVybiBwdWIKICAgIGhlYWQgPSByZS5zcGxpdChyJ1suOl0nLCBsKVswXS5zdHJpcCgpCiAgICByZXR1cm4gaGVhZFs6NjBdCgpmb3IgYyBpbiBkWydjaXRhdGlvbnMnXToKICAgIGNbJ3B1Ymxpc2hlciddID0gcHVibGlzaGVyKGNbJ2xhYmVsJ10pCgppdGVtcyA9ICcnLmpvaW4oCiAgICBmJzxsaT48YSBocmVmPSJ7Y1sidXJsIl19IiByZWw9Im5vb3BlbmVyIG5vcmVmZXJyZXIiIHRhcmdldD0iX2JsYW5rIj57Y1sibGFiZWwiXX08L2E+IOKAlCB7Y1sicHVibGlzaGVyIl19PC9saT4nCiAgICBmb3IgYyBpbiBkWydjaXRhdGlvbnMnXQopCm5ld19ibG9jayA9ICc8aDI+U291cmNlczwvaDI+XG48dWw+JyArIGl0ZW1zICsgJzwvdWw+JwpkWydjb250ZW50J10gPSByZS5zdWIocic8aDI+U291cmNlczwvaDI+XHMqPHVsPi4qPzwvdWw+JywgbmV3X2Jsb2NrLCBkWydjb250ZW50J10sIGZsYWdzPXJlLlMpCnAud3JpdGVfdGV4dChqc29uLmR1bXBzKGQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpICsgIlxuIikKcHJpbnQoJ3B1Ymxpc2hlcnMgbm93JywgW2NbJ3B1Ymxpc2hlciddIGZvciBjIGluIGRbJ2NpdGF0aW9ucyddXSkK' | base64 -d > /tmp/fixpub.py
+          python3 /tmp/fixpub.py frailty-hearing-loss-health-appointments
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          git add -A
+          git commit -m "Name each source publisher correctly on the new page" || echo "nothing to commit"
+          git push
