@@ -1,0 +1,24 @@
+name: strip-blog-bodies
+on:
+  push:
+    paths:
+      - '.github/workflows/recapture4.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Strip the duplicate review block from the stored blog bodies
+        run: |
+          echo 'aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmNvbnN0IE9VVCA9ICJzY3JpcHRzL2RhdGEvcmVuZGVyZWQtYm9kaWVzLmpzb24iOwpjb25zdCBzdG9yZSA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKE9VVCwgInV0ZjgiKSk7CmNvbnN0IFJFID0gLzxwPlJldmlld2VkIGJ5IFtePF0qPFwvcD5ccyo8cD5QdWJsaXNoZWQgb246W148XSo8XC9wPlxzKjxwPk5leHQgcmV2aWV3OltePF0qPFwvcD5ccyo8YSBocmVmPSJcL2NsaW5pY2FsLWdvdmVybmFuY2UiPkhvdyB3ZSByZXZpZXc8XC9hPlxzKi9nOwpsZXQgY2hhbmdlZCA9IDA7CmZvciAoY29uc3Qga2V5IG9mIE9iamVjdC5rZXlzKHN0b3JlKSkgewogIGlmICgha2V5LnN0YXJ0c1dpdGgoIi9ibG9nLyIpKSBjb250aW51ZTsKICBjb25zdCBiZWZvcmUgPSBzdG9yZVtrZXldOwogIGlmICh0eXBlb2YgYmVmb3JlICE9PSAic3RyaW5nIikgY29udGludWU7CiAgY29uc3QgYWZ0ZXIgPSBiZWZvcmUucmVwbGFjZShSRSwgIiIpOwogIGlmIChhZnRlciAhPT0gYmVmb3JlKSB7IHN0b3JlW2tleV0gPSBhZnRlcjsgY2hhbmdlZCArPSAxOyB9Cn0Kd3JpdGVGaWxlU3luYyhPVVQsIEpTT04uc3RyaW5naWZ5KHN0b3JlLCBudWxsLCAyKSArICJcbiIpOwpjb25zb2xlLmxvZyhgW3N0cmlwXSAke2NoYW5nZWR9IGJsb2cgYm9kaWVzIHVwZGF0ZWRgKTsK' | base64 -d > /tmp/strip.mjs
+          node /tmp/strip.mjs
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git add -A
+          git commit -m "Strip the duplicate review block from the stored blog bodies" || echo "nothing to commit"
+          git push
