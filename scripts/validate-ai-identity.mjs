@@ -69,7 +69,7 @@ if (robotsText) {
 }
 
 // --- llms.txt and both ai.txt surfaces: required identity strings ----
-const requiredStrings = ['1218461', 'not part of any other arthritis organisation', 'PH128483', 'https://x.com/ArthritisOrg', 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315'];
+const requiredStrings = ['1218461', 'not part of any other arthritis organisation', 'PH128483', 'https://x.com/ArthritisOrgHQ', 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315'];
 for (const key of ['llms', 'ai', 'wellKnownAi', 'answerEngine']) {
   const text = contents[key];
   if (!text) continue; // missing-file failure already recorded
