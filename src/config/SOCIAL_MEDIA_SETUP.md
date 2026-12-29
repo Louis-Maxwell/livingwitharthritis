@@ -119,7 +119,7 @@ Social links automatically added to Organization schema:
   "@context": "https://schema.org",
   "@type": "MedicalOrganization",
   "sameAs": [
-    "https://x.com/ArthritisOrg",
+    "https://x.com/ArthritisOrgHQ",
     "https://www.facebook.com/profile.php?id=61583723925315",
     // ... all enabled social profiles
   ]
@@ -139,7 +139,7 @@ All URLs are validated:
 ```typescript
 import { validateSocialUrl } from '@/config/social-media';
 
-const isValid = validateSocialUrl('https://x.com/ArthritisOrg'); // true
+const isValid = validateSocialUrl('https://x.com/ArthritisOrgHQ'); // true
 ```
 
 ## Adding New Social Platforms
