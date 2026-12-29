@@ -1,0 +1,44 @@
+name: Finish the X handle change 3
+
+on:
+  push:
+    paths:
+      - '.github/workflows/social-x3.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/social-x-handle
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Replace the old handle everywhere it is published
+        run: |
+          set -e
+          echo 'CmltcG9ydCBpbywgb3MKCnJvb3RzID0gWydzcmMnLCAnc2NyaXB0cycsICdwdWJsaWMnXQpmaWxlcyA9IFsnaW5kZXguaHRtbCddCmZvciByb290IGluIHJvb3RzOgogICAgZm9yIGRpcnBhdGgsIGRpcm5hbWVzLCBmaWxlbmFtZXMgaW4gb3Mud2Fsayhyb290KToKICAgICAgICBkaXJuYW1lc1s6XSA9IFtkIGZvciBkIGluIGRpcm5hbWVzIGlmIGQgbm90IGluICgnbm9kZV9tb2R1bGVzJywgJy5naXQnLCAnZGlzdCcpXQogICAgICAgIGZvciBmIGluIGZpbGVuYW1lczoKICAgICAgICAgICAgaWYgZi5lbmRzd2l0aCgoJy50cycsICcudHN4JywgJy5tanMnLCAnLmpzJywgJy5qc29uJywgJy50eHQnLCAnLmh0bWwnLCAnLm1kJykpOgogICAgICAgICAgICAgICAgZmlsZXMuYXBwZW5kKG9zLnBhdGguam9pbihkaXJwYXRoLCBmKSkKCmNoYW5nZWQgPSBbXQpmb3IgcCBpbiBmaWxlczoKICAgIHRyeToKICAgICAgICBzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgY29udGludWUKICAgIGlmICdBcnRocml0aXNPcmcnIG5vdCBpbiBzOgogICAgICAgIGNvbnRpbnVlCiAgICBuZXcgPSBzLnJlcGxhY2UoJ2h0dHBzOi8veC5jb20vQXJ0aHJpdGlzT3JnJywgJ2h0dHBzOi8veC5jb20vQXJ0aHJpdGlzT3JnSFEnKS5yZXBsYWNlKCdAQXJ0aHJpdGlzT3JnJywgJ0BBcnRocml0aXNPcmdIUScpCiAgICBpZiBuZXcgIT0gczoKICAgICAgICBpby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUobmV3KQogICAgICAgIGNoYW5nZWQuYXBwZW5kKHApCnByaW50KCdmaWxlcyB1cGRhdGVkOicsIGxlbihjaGFuZ2VkKSkKZm9yIHAgaW4gY2hhbmdlZFs6MjBdOgogICAgcHJpbnQoJyAtJywgcCkK' | base64 -d > /tmp/social3.py
+          python3 /tmp/social3.py
+      - name: Regenerate the AI discovery artifacts
+        run: node scripts/generate-ai-discovery.mjs
+      - name: Validate the AI identity surfaces
+        run: node scripts/validate-ai-identity.mjs
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q --ignore-unmatch .github/workflows/social-x3.yml .github/workflows/social-x2.yml
+          git add -A
+          git commit -m 'Carry the X handle change through every published surface'
+          git push
