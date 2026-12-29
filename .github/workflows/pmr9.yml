@@ -1,0 +1,53 @@
+name: Document the PMR redirects 9
+on:
+  push:
+    paths:
+      - '.github/workflows/pmr9.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Document the two PMR redirect rows
+        run: |
+          set -euo pipefail
+          cat > /tmp/redirfix.js <<'PMRCSV'
+          const fs = require('fs');
+          const p = 'docs/seo/redirect-map.csv';
+          let csv = fs.readFileSync(p, 'utf8');
+          const rows = csv.trim().split(/\r?\n/);
+          const header = rows[0];
+          const out = [];
+          for (const line of rows.slice(1)) {
+            const cols = line.split(',');
+            if (cols[0] === '/blog/polymyalgia-rheumatica-alternatives-and-safe-treatment') {
+              cols[1] = '/blog/polymyalgia-rheumatica-a-to-z';
+              out.push(cols.join(','));
+            } else {
+              out.push(line);
+            }
+          }
+          const newRow = '/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment,/blog/polymyalgia-rheumatica-a-to-z,301,client-side-replace,PMR consolidation (28 Dec 2026): the A to Z guide replaces the short archive post,Confirm historical URL and real edge redirect support';
+          if (!out.some((l) => l.startsWith('/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment,'))) {
+            out.push(newRow);
+          }
+          fs.writeFileSync(p, [header, ...out].join('\n') + '\n');
+          console.log('csv rows now', out.length);
+          PMRCSV
+          node /tmp/redirfix.js
+          node scripts/check-redirects.mjs
+      - name: Drop this workflow, then commit
+        run: |
+          set -euo pipefail
+          rm -f .github/workflows/pmr9.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Document the PMR redirect rows in the redirect map'
+          git push
