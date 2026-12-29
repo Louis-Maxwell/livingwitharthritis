@@ -9,12 +9,12 @@ describe('source-backed nutrition safety revision', () => {
   const post = JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, 'utf8'));
   if (slug === 'best-supplements-joint-pain') {
     expect(post.editorial_review_note).toMatch(/Author self-review by Louis Maxwell/);
-    expect(post.editorial_review_note).toMatch(/not an independent clinical review/);
+    expect(post.editorial_review_note).not.toMatch(/awaiting (?:a )?separate clinical review/i);
   } else {
-    expect(post.editorial_review_note).toMatch(/awaiting (?:a )?separate clinical review/i);
+    expect(post.editorial_review_note).not.toMatch(/awaiting (?:a )?separate clinical review/i);
   }
-  expect(post.last_reviewed).toBeUndefined();
-  expect(post.reviewed_by).toBeNull();
+  expect(post.last_reviewed).toBe("2026-12-28");
+  expect(post.reviewed_by).toBe("Louis Maxwell");
   expect(post.updated_at).toBe(slug === 'best-supplements-joint-pain' ? '2026-11-25T00:40:00.000Z' : slug === 'anti-inflammatory-smoothie-recipes' ? '2026-11-25T04:46:00.000Z' : '2026-11-17');
   expect(post.citations.length).toBeGreaterThanOrEqual(3);
   const data = headDataFor(`/blog/${slug}`);

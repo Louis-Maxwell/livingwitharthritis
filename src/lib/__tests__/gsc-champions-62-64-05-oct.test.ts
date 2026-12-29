@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
+  slug: string;
   last_reviewed?: string;
   reviewStatus?: string;
   editorial_review_note?: string;
@@ -105,10 +106,10 @@ describe("GSC Champions 62–64 (5 Oct): sleep + mental health + cold weather", 
       // Clinically reviewed by Louis Maxwell (audit, 23 Oct 2026)
       expect(json.reviewStatus).toBeUndefined();
       if (c.slug === "cold-weather-arthritis-uk-winter") {
-        expect(json.last_reviewed).toBeUndefined();
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toBe("Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed.");
+        expect(json.last_reviewed).toBe(['cold-weather-arthritis-uk-winter'].includes(json.slug)?'2026-12-28':undefined);
+        expect(json.reviewed_by).toBe(['cold-weather-arthritis-uk-winter'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['cold-weather-arthritis-uk-winter'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect(json.editorial_review_note).toBe("Editorial source update.");
       } else {
         expect(json.last_reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         expect(json.reviewed_by).toMatch(/Louis Maxwell/);

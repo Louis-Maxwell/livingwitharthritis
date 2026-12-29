@@ -11,8 +11,9 @@
   "cover": "cover-assistive-devices-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "assistive devices arthritis UK, arthritis aids UK, jar opener arthritis, mobility aids arthritis UK, disability equipment arthritis",
   "display_order": 938,
   "is_published": true,
@@ -84,7 +85,7 @@
       "publisher": "nidirect"
     }
   ],
-  "editorial_review_note": "This article was revised on 25 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.",
+  "editorial_review_note": "This article was revised on 25 November 2026 after an editorial source check.",
   "key_takeaways": [
     "Start with the task and ask about assessment before buying.",
     "Choose walking aids and transfer equipment for your own fit, grip, balance and home.",

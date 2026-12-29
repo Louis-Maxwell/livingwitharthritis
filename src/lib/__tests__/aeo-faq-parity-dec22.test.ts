@@ -151,8 +151,9 @@ describe("AEO/FAQ parity (22 Dec 2026)", () => {
       (v) => (v.faqs?.length ?? 0) === 1,
     );
     // AEO completion (28 Dec 2026): every non-held blog now carries >=3
-    // structured FAQs; the 3 remaining single-FAQ entries are clinical-held.
-    expect(single.length).toBe(3);
+    // structured FAQs. Thin-tail/clinical staging unpublished the third
+    // single-FAQ duplicate; the 2 remaining are the held PIP posts.
+    expect(single.length).toBe(2);
   });
 
   it("guide review line uses Louis Maxwell's chosen title", () => {

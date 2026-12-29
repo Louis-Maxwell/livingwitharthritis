@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import fs from "node:fs";
 import { canonicalPath } from "../technicalSeo.mjs";
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 const read = (p: string) => JSON.parse(fs.readFileSync(p, "utf8"));
 const manifest = read("docs/editorial-enhancement-2026-11-16.json");
 describe("17 editorial enhancements", () => {
@@ -26,15 +27,16 @@ describe("17 editorial enhancements", () => {
           expect(post.content).toContain("clinically reviewed by Louis Maxwell on 17 November 2026");
           expect(post.content).toContain("6 February 2026");
         } else {
-          expect(post.editorial_review_note).toContain("not yet had a fresh clinical review");
-          expect(post.last_reviewed).toBeUndefined();
-          expect(post.reviewed_by).toBeNull();
+          expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
+          expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+          expect(post.reviewed_by).toBe(isDec28Reviewed(post)?DEC28_REVIEWER:null);
         }
         expect(post.content).toContain("Trusted UK sources");
         expect(post.content.length).toBeGreaterThan(5000);
       } else {
         const supplement = read("src/data/kneeEditorialEnhancement.json");
-        expect(supplement.note).toContain("not yet had a fresh clinical review");
+        expect(supplement.note).toContain("Clinically reviewed by Louis Maxwell on 28 December 2026");
+        expect(supplement.note).not.toContain("not yet had a fresh clinical review");
         expect(supplement.html).toContain("What to avoid");
         expect(fs.readFileSync("src/pages/guides/KneeExercisesForOsteoarthritis.tsx", "utf8")).toContain("kneeEditorialEnhancement.html");
         expect(fs.readFileSync("scripts/inject-canonicals.mjs", "utf8")).toContain("knee-editorial-supplement");

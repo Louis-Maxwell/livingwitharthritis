@@ -59,6 +59,14 @@ function pageJsonLd(): string {
     .join("\n");
 }
 
+it("renders knee urgent advice, official references and the matching FAQ schema", () => {
+  renderTopic("knee-pain");
+  expect(screen.getByText(/Do not wait for a fever/)).toBeTruthy();
+  expect(screen.getByRole("link", { name: "NHS: Septic arthritis" })).toBeTruthy();
+  expect(pageJsonLd()).toContain("even without a fever");
+  cleanup();
+});
+
 describe("library review status data", () => {
   it("has no library topic left pending after the 27 December 2026 review", () => {
     const pending = Object.entries(LIBRARY_REVIEW_STATUS)
@@ -70,7 +78,8 @@ describe("library review status data", () => {
   it("expanded and undocumented topics carry a completed review date", () => {
     for (const slug of EXPANDED_LIBRARY_TOPICS) {
       expect(getLibraryReviewStatus(slug)).toBe("reviewed");
-      expect(getLibraryLastReviewed(slug)).toBe("2026-12-27");
+      // knee-pain was re-reviewed 28 December 2026 (urgent-care wording, #967 subset).
+      expect(getLibraryLastReviewed(slug)).toBe(slug === "knee-pain" ? "2026-12-28" : "2026-12-27");
     }
     expect(getLibraryReviewStatus("fibromyalgia")).toBe("reviewed");
     expect(getLibraryLastReviewed("fibromyalgia")).toBe(LIBRARY_SITEWIDE_REVIEW_DATE);

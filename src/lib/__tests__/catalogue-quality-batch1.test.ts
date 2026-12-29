@@ -10,10 +10,10 @@ describe("catalogue quality batch one", () => {
       const post = load(slug);
       expect(post.slug).toBe(slug);
       expect(post.is_published).toBe(true);
-      expect(post.reviewed_by).toBeNull();
-      expect(post.reviewer_credentials).toBeNull();
-      expect(post.last_reviewed).toBeUndefined();
-      expect(post.editorial_review_note).toContain("not yet had a fresh clinical review");
+      expect(post.reviewed_by).toBe('Louis Maxwell');
+      expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+      expect(post.last_reviewed).toBe('2026-12-28');
+      expect(post.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       expect(post.content).toContain("17 November 2026");
       expect(post.citations.length).toBeGreaterThanOrEqual(4);
     });

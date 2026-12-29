@@ -13,6 +13,19 @@ This is a discovery index, not a clinical-review certificate. Read the source pa
 Full text for answer engines: https://livingwitharthritis.org.uk/llms-full.txt
 Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/.well-known/ai.txt | https://livingwitharthritis.org.uk/answer-engine.json
 
+## Priority pages
+
+- [Homepage](https://livingwitharthritis.org.uk/)
+- [Arthritis guide](https://livingwitharthritis.org.uk/arthritis)
+- [Exercise programmes](https://livingwitharthritis.org.uk/exercises)
+- [PIP and benefits](https://livingwitharthritis.org.uk/guides/benefits-pip)
+- [Conditions: arthritis overview](https://livingwitharthritis.org.uk/conditions/arthritis)
+- [Helpline](https://livingwitharthritis.org.uk/helpline) — call [07760 512084](tel:+447760512084), Monday to Friday, 10am to 4pm; festive hours above.
+- [About the charity](https://livingwitharthritis.org.uk/about)
+- [Blog](https://livingwitharthritis.org.uk/blog) and [Resource Centre](https://livingwitharthritis.org.uk/resource-centre)
+
+Transactional: [Contact](https://livingwitharthritis.org.uk/contact) | [Donate](https://livingwitharthritis.org.uk/donate) | [Email info@livingwitharthritis.org.uk](mailto:info@livingwitharthritis.org.uk)
+
 ## Primary page for each topic
 
 - Supplements: https://livingwitharthritis.org.uk/supplements
@@ -72,3 +85,6 @@ Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwith
 - [Anti-inflammatory diet](https://livingwitharthritis.org.uk/blog/anti-inflammatory-diet)
 - [Best supplements article](https://livingwitharthritis.org.uk/blog/best-supplements-arthritis-uk)
 - [PIP for arthritis](https://livingwitharthritis.org.uk/blog/pip-for-arthritis-uk)
+- [Hip pain](https://livingwitharthritis.org.uk/library/hip-pain)
+- [Methotrexate](https://livingwitharthritis.org.uk/library/methotrexate)
+- [Mediterranean vs anti-inflammatory diet](https://livingwitharthritis.org.uk/guides/mediterranean-diet-vs-anti-inflammatory-diet)

@@ -32,11 +32,21 @@ function sectionHtml(section: HealthTopicSection | ExtraSection): string {
         .map((p) => `<p>${esc(correctLibraryCopy(p))}</p>`)
         .join("")
     : "";
+  const table = section.table
+    ? `<table>${section.table.caption ? `<caption>${esc(section.table.caption)}</caption>` : ""}<thead><tr>${section.table.headers
+        .map((h) => `<th>${esc(h)}</th>`)
+        .join("")}</tr></thead><tbody>${section.table.rows
+        .map((row) => `<tr>${row.map((cell, i) => (i === 0 ? `<th>${esc(cell)}</th>` : `<td>${esc(cell)}</td>`)).join("")}</tr>`)
+        .join("")}</tbody></table>`
+    : "";
   const bullets =
     section.bullets && section.bullets.length > 0
       ? `<ul>${section.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`
       : "";
-  return `<h2>${esc(section.heading)}</h2>${paras}${bullets}`;
+  const afterBullets = "afterBullets" in section && section.afterBullets
+    ? `<p>${esc(section.afterBullets)}</p>`
+    : "";
+  return `<h2>${esc(section.heading)}</h2>${paras}${table}${bullets}${afterBullets}`;
 }
 
 export function buildLibraryHeadData() {
@@ -87,8 +97,12 @@ export function buildLibraryHeadData() {
       topic.slug === "hip-pain"
         ? `<h2>Sources and references</h2><ul><li><a href="https://www.nhs.uk/symptoms/hip-pain/">NHS: Hip pain in adults</a>. "There are lots of possible causes of hip pain. It might be caused by a sudden injury or a longer-lasting problem such as arthritis." The NHS advises seeing a GP if "hip pain is stopping you doing normal activities or affecting your sleep". Page last reviewed 20 November 2025.</li><li><a href="https://www.nhs.uk/conditions/bursitis/">NHS: Bursitis</a>. "Bursitis can affect any joint, but it's most common in the shoulders, hips, elbows or knees."</li><li><a href="https://www.nhs.uk/conditions/osteoarthritis/">NHS: Osteoarthritis</a>. "Almost any joint can be affected by osteoarthritis, but the condition most often causes problems in the knees, hips and small joints of the hands."</li><li><a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226: Osteoarthritis in over 16s</a>. "the core treatments for the condition are therapeutic exercise and weight management (if appropriate), along with information and support."</li></ul>`
         : "";
+    const sourcesHtml = seo?.sources?.length
+      ? `<h2>Official sources</h2><ul>${seo.sources.map(({ name, url }) =>
+          `<li><a href="${esc(url).replace(/"/g, "&quot;")}">${esc(name)}</a></li>`).join("")}</ul>`
+      : "";
     const bodyHtml =
-      [...topic.sections, ...extra].map(sectionHtml).join("") + hipPainSources + faqHtml;
+      [...topic.sections, ...extra].map(sectionHtml).join("") + hipPainSources + faqHtml + sourcesHtml;
 
     data[route] = {
       title,

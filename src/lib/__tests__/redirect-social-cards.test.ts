@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { buildRedirectHtml } from "../../../scripts/seo-redirect-map.mjs";
 import { writeRedirectHtml } from "../../../scripts/write-redirect-html.mjs";
 
-const destination = "/blog/lwa-archive-daily-living-tips-for-arthritis";
+const destination = "/blog/daily-living-tips-for-arthritis";
 const origin = "/blog/lwa-archive-living-well-with-arthritis";
 const headData = JSON.parse(readFileSync("scripts/blog-head-data.json", "utf8"));
 

@@ -928,9 +928,9 @@
   "author": "Louis Maxwell",
   "keywords": "osteoporosis and arthritis, osteoporosis vs arthritis, bone density scan arthritis, DEXA scan, exercise for osteoporosis and arthritis, calcium and bone health, fracture risk rheumatoid arthritis",
   "display_order": 4968,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-11-04",
   "image_url": "/openverse/cover-osteoporosis-arthritis-frailty-bone-joint-uk.webp",
-  "word_count": 1657,
+  "word_count": 1666,
   "reading_minutes": 9
  },
  {
@@ -2492,9 +2492,9 @@
   "author": "Louis Maxwell",
   "keywords": "999, NHS 111, urgent care, emergency, arthritis, frailty, hot swollen joint, falls, UK",
   "display_order": 4845,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-nine-nine-nine-vs-111-arthritis-frailty-uk.webp",
-  "word_count": 2090,
+  "word_count": 2104,
   "reading_minutes": 11
  },
  {
@@ -2951,9 +2951,9 @@
   "author": "Louis Maxwell",
   "keywords": "knee injections osteoarthritis, steroid injection knee, hyaluronic acid, frailty, older people, NICE, UK",
   "display_order": 4798,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-injections-knee-frail-adults-uk.webp",
-  "word_count": 2654,
+  "word_count": 2668,
   "reading_minutes": 14
  },
  {
@@ -3291,6 +3291,7 @@
   "author": "Louis Maxwell",
   "keywords": "hand splint, night splint, hand osteoarthritis, thumb base, arthritis, frailty, hand therapy, UK",
   "display_order": 4763,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-splints-night-hand-oa-frailty-uk.webp",
   "word_count": 2021,
   "reading_minutes": 11
@@ -3358,6 +3359,7 @@
   "author": "Louis Maxwell",
   "keywords": "exercise bike, pedal exerciser, osteoarthritis, frailty, knee, hip, low impact exercise, UK",
   "display_order": 4755,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-static-bike-frail-osteoarthritis-uk.webp",
   "word_count": 2633,
   "reading_minutes": 14
@@ -3425,6 +3427,7 @@
   "author": "Louis Maxwell",
   "keywords": "arthritis exercise for beginners, beginner arthritis exercises, low impact exercise",
   "display_order": 2000,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/commons-best-exercise-for-rheumatoid-arthritis-c26cdc.webp",
   "word_count": 1493,
   "reading_minutes": 8
@@ -3492,7 +3495,7 @@
   "author": "Louis Maxwell",
   "keywords": "what is arthritis, arthritis symptoms, types of arthritis",
   "display_order": 2000,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-what-is-arthritis.webp",
   "word_count": 1423,
   "reading_minutes": 8
@@ -3594,6 +3597,7 @@
   "author": "Louis Maxwell",
   "keywords": "best supplement for knee joint, glucosamine sulphate knee, UC-II collagen, Boswellia knee OA, curcumin knee pain",
   "display_order": 1004,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-best-supplement-for-knee-joint.webp",
   "word_count": 945,
   "reading_minutes": 5
@@ -3621,15 +3625,15 @@
   "meta_title": "Joint Replacement Surgery for Arthritis — UK Guide",
   "excerpt": "Everything you need to know about knee and hip replacement surgery on the NHS: when it's right, what to expect, and how to prepare and recover.",
   "date": "2026-06-16",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Surgery & recovery",
   "cover": "cover-joint-replacement-surgery.webp",
   "author": "Louis Maxwell",
   "keywords": "treatments, joint replacement surgery",
   "display_order": 1002,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-joint-replacement-surgery.webp",
-  "word_count": 1440,
+  "word_count": 1461,
   "reading_minutes": 8
  },
  {
@@ -3718,23 +3722,6 @@
   "reading_minutes": 10
  },
  {
-  "slug": "lwa-archive-what-is-arthritis",
-  "title": "What Is Arthritis?",
-  "meta_title": "What Is Arthritis? Symptoms, Types and Treatment (UK)",
-  "excerpt": "What is arthritis? A plain-English UK guide to what arthritis is, how common it is, the main types and symptoms, how it is diagnosed, treatment and support.",
-  "date": "2026-10-14",
-  "updated_at": "2026-10-23T12:00:00.000Z",
-  "category": "Conditions",
-  "cover": "cover-lwa-archive-what-is-arthritis.webp",
-  "author": "Louis Maxwell",
-  "keywords": "what is arthritis, arthritis meaning, arthritis symptoms, arthritis UK, joint inflammation",
-  "display_order": 999,
-  "last_reviewed": "2026-03-03",
-  "image_url": "/openverse/cover-lwa-archive-what-is-arthritis.webp",
-  "word_count": 796,
-  "reading_minutes": 4
- },
- {
   "slug": "sleep-quality-arthritis-pain",
   "title": "Poor sleep and arthritis pain: how to break the cycle (UK)",
   "meta_title": "Poor Sleep and Arthritis Pain: Breaking the Cycle (UK)",
@@ -3803,7 +3790,7 @@
   "reading_minutes": 12
  },
  {
-  "slug": "lwa-archive-types-of-arthritis",
+  "slug": "types-of-arthritis",
   "title": "Types of Arthritis",
   "meta_title": "Types of Arthritis: A Plain-English UK Guide",
   "excerpt": "The main types of arthritis explained: osteoarthritis, rheumatoid, psoriatic, gout, ankylosing spondylitis, lupus and more, with symptoms and treatment.",
@@ -3837,7 +3824,7 @@
   "reading_minutes": 7
  },
  {
-  "slug": "lwa-archive-what-causes-arthritis",
+  "slug": "what-causes-arthritis",
   "title": "What Causes Arthritis?",
   "meta_title": "What Causes Arthritis? Risk Factors and Triggers Explained",
   "excerpt": "What causes arthritis? How age, genes, injury, weight, the immune system, crystals and infection lead to different types, and the risks you can reduce.",
@@ -3859,19 +3846,19 @@
   "meta_title": "Mindfulness for Chronic Arthritis Pain: A Practical Guide",
   "excerpt": "Mindfulness for arthritis pain involves changing your relationship with pain rather than ignoring it. Evidence, including a 2024 trial, suggests.",
   "date": "2026-03-22",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "cover-mindfulness-chronic-pain-arthritis-guide.webp",
   "author": "Louis Maxwell",
   "keywords": "",
   "display_order": 995,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-mindfulness-chronic-pain-arthritis-guide.webp",
-  "word_count": 1381,
-  "reading_minutes": 7
+  "word_count": 1452,
+  "reading_minutes": 8
  },
  {
-  "slug": "lwa-archive-is-arthritis-hereditary",
+  "slug": "is-arthritis-hereditary",
   "title": "Is Arthritis Hereditary?",
   "meta_title": "Is Arthritis Hereditary? Genes, Family History and Risk",
   "excerpt": "Does arthritis run in families? How genes affect risk of osteoarthritis, rheumatoid arthritis, psoriatic arthritis, AS and gout, and what you can do about it.",
@@ -3905,7 +3892,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-can-arthritis-be-prevented",
+  "slug": "can-arthritis-be-prevented",
   "title": "Can Arthritis Be Prevented?",
   "meta_title": "Can Arthritis Be Prevented? What You Can and Can't Change",
   "excerpt": "Can you prevent arthritis? The risk factors you can change, such as weight, injury, smoking and activity, the ones you can't, and how to protect your joints.",
@@ -3956,7 +3943,7 @@
   "reading_minutes": 12
  },
  {
-  "slug": "lwa-archive-arthritis-myths-vs-facts",
+  "slug": "arthritis-myths-vs-facts",
   "title": "Arthritis Myths vs Facts",
   "meta_title": "Arthritis Myths vs Facts: What's True and What Isn't",
   "excerpt": "Common arthritis myths checked against NHS and NICE guidance: exercise, weather, diet, cracking knuckles, age, rest and whether arthritis can be helped.",
@@ -3990,7 +3977,7 @@
   "reading_minutes": 8
  },
  {
-  "slug": "lwa-archive-what-is-rheumatoid-arthritis",
+  "slug": "what-is-rheumatoid-arthritis",
   "title": "What Is Rheumatoid Arthritis?",
   "meta_title": "What Is Rheumatoid Arthritis? Symptoms, Causes, Treatment",
   "excerpt": "Rheumatoid arthritis explained in plain English: what it is, early symptoms, causes, how it is diagnosed on the NHS, treatment and living well with RA.",
@@ -4041,7 +4028,7 @@
   "reading_minutes": 12
  },
  {
-  "slug": "lwa-archive-rheumatoid-arthritis-diagnosis",
+  "slug": "rheumatoid-arthritis-diagnosis",
   "title": "Rheumatoid Arthritis Diagnosis",
   "meta_title": "How Rheumatoid Arthritis Is Diagnosed in the UK",
   "excerpt": "How rheumatoid arthritis is diagnosed on the NHS: GP checks, blood tests, rheumatoid factor and anti-CCP, scans, referral times and what to expect.",
@@ -4092,7 +4079,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-rheumatoid-arthritis-treatment",
+  "slug": "rheumatoid-arthritis-treatment",
   "title": "Rheumatoid Arthritis Treatment",
   "meta_title": "Rheumatoid Arthritis Treatment in the UK: What to Expect",
   "excerpt": "How rheumatoid arthritis is treated on the NHS: DMARDs, biologics, steroids, monitoring, physiotherapy and self-care, and why early treatment matters.",
@@ -4109,7 +4096,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-best-exercise-for-rheumatoid-arthritis",
+  "slug": "best-exercise-for-rheumatoid-arthritis",
   "title": "Best Exercise for Rheumatoid Arthritis",
   "meta_title": "Best Exercise for Rheumatoid Arthritis: A Safe UK Guide",
   "excerpt": "The best exercise for rheumatoid arthritis: strength, aerobic, flexibility and hand exercises, how to exercise around flares, and NHS physio support.",
@@ -4120,7 +4107,7 @@
   "author": "Louis Maxwell",
   "keywords": "best exercise for rheumatoid arthritis, RA exercise, exercise during RA flare, rheumatoid arthritis hand exercises, strength training RA",
   "display_order": 984,
-  "last_reviewed": "2026-10-23",
+  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/commons-hydrotherapy-for-arthritis-1e5f8f.webp",
   "word_count": 932,
   "reading_minutes": 5
@@ -4160,7 +4147,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-long-term-outlook-for-rheumatoid-arthritis",
+  "slug": "long-term-outlook-for-rheumatoid-arthritis",
   "title": "Long-Term Outlook for Rheumatoid Arthritis",
   "meta_title": "Rheumatoid Arthritis Long-Term Outlook: What to Expect",
   "excerpt": "What is the long-term outlook for rheumatoid arthritis? Remission, work, life expectancy, heart health, and the steps that give you the best future with RA.",
@@ -4211,7 +4198,7 @@
   "reading_minutes": 7
  },
  {
-  "slug": "lwa-archive-knee-osteoarthritis",
+  "slug": "knee-osteoarthritis",
   "title": "Arthritis in the Knees: Symptoms, Treatment and Self-Care",
   "meta_title": "Arthritis in the Knees: Symptoms, Treatment and Self-Care",
   "excerpt": "Arthritis in the knees can cause pain, stiffness, swelling and difficulty walking, climbing stairs or getting up from a chair.",
@@ -4222,13 +4209,13 @@
   "author": "Louis Maxwell",
   "keywords": "lwa, archive, knee, osteoarthritis, arthritis",
   "display_order": 978,
-  "last_reviewed": "2026-12-12",
+  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/cover-lwa-archive-knee-osteoarthritis.webp",
   "word_count": 2956,
   "reading_minutes": 15
  },
  {
-  "slug": "lwa-archive-shoulder-osteoarthritis",
+  "slug": "shoulder-osteoarthritis",
   "title": "Shoulder Osteoarthritis",
   "meta_title": "Shoulder Osteoarthritis: Symptoms, Treatment and Exercises",
   "excerpt": "Shoulder osteoarthritis explained: symptoms, how it differs from frozen shoulder and rotator cuff problems, exercises, injections and when surgery helps.",
@@ -4250,19 +4237,19 @@
   "meta_title": "Hip Exercises for Arthritis: A UK Guide",
   "excerpt": "Hip arthritis limits mobility and independence. These evidence-based exercises can reduce pain, strengthen muscles, and improve your daily life.",
   "date": "2026-03-08",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "cover-exercise-for-hip-arthritis.webp",
   "author": "Louis Maxwell",
   "keywords": "hip exercises for arthritis, exercises for arthritic hips, exercise with arthritis in hips, hip arthritis exercises uk, hip osteoarthritis exercises, rheumatoid arthritis hip exercises, hip strengthening exercises arthritis, physiotherapy hip arthritis, low impact hip exercises, exercises to avoid hip arthritis, hip replacement exercises, gentle hip exercises severe arthritis",
   "display_order": 976,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-exercise-for-hip-arthritis.webp",
-  "word_count": 1606,
-  "reading_minutes": 9
+  "word_count": 1595,
+  "reading_minutes": 8
  },
  {
-  "slug": "lwa-archive-hand-osteoarthritis",
+  "slug": "hand-osteoarthritis",
   "title": "Arthritis in the Hands: Symptoms, Exercises and Daily Tips",
   "meta_title": "Arthritis in the Hands: Symptoms, Exercises and Daily Tips",
   "excerpt": "Arthritis in the hands can cause pain, stiffness, swelling, tenderness and difficulty moving the fingers or thumb. Gentle movement, pacing and practical.",
@@ -4273,7 +4260,7 @@
   "author": "Louis Maxwell",
   "keywords": "lwa, archive, hand, osteoarthritis, arthritis",
   "display_order": 975,
-  "last_reviewed": "2026-12-12",
+  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/cover-lwa-archive-hand-osteoarthritis.webp",
   "word_count": 2794,
   "reading_minutes": 14
@@ -4296,7 +4283,7 @@
   "reading_minutes": 12
  },
  {
-  "slug": "lwa-archive-neck-arthritis",
+  "slug": "neck-arthritis",
   "title": "Neck Arthritis",
   "meta_title": "Neck Arthritis (Cervical Spondylosis): Symptoms and Relief",
   "excerpt": "Neck arthritis explained: symptoms of cervical spondylosis, exercises and self-care that help, NHS treatment, and warning signs that need urgent care.",
@@ -4381,7 +4368,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-joint-pain-and-arthritis",
+  "slug": "joint-pain-and-arthritis",
   "title": "Joint Pain and Arthritis",
   "meta_title": "Joint Pain: Is It Arthritis? Causes and When to See a GP",
   "excerpt": "Is your joint pain arthritis? Common causes, signs it may be inflammatory, self-care that helps, when to see a GP and when joint pain is an emergency.",
@@ -4449,7 +4436,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-clicking-joints",
+  "slug": "clicking-joints",
   "title": "Clicking Joints",
   "meta_title": "Clicking Joints: When Is It Arthritis and When Is It Normal?",
   "excerpt": "Why joints click, crack or pop, when it's harmless, when it could be arthritis or a cartilage problem, exercises that help and when to see your GP.",
@@ -4477,6 +4464,7 @@
   "author": "Louis Maxwell",
   "keywords": "tai chi arthritis UK, tai chi joint pain, tai chi beginners arthritis, tai chi balance, tai chi classes UK",
   "display_order": 966,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-tai-chi-for-arthritis-uk.webp",
   "word_count": 1297,
   "reading_minutes": 7
@@ -4499,7 +4487,7 @@
   "reading_minutes": 12
  },
  {
-  "slug": "lwa-archive-reduced-mobility",
+  "slug": "reduced-mobility",
   "title": "Reduced Mobility",
   "meta_title": "Reduced Mobility with Arthritis: Causes, Help and Support",
   "excerpt": "Struggling to get around with arthritis? Why mobility drops, exercises that help, walking aids, home changes, Blue Badge, benefits and when to get checked.",
@@ -4550,7 +4538,7 @@
   "reading_minutes": 7
  },
  {
-  "slug": "lwa-archive-inflammation-and-arthritis",
+  "slug": "inflammation-and-arthritis",
   "title": "Inflammation and Arthritis",
   "meta_title": "Inflammation and Arthritis: What It Means and What Helps",
   "excerpt": "What inflammation means in arthritis, how inflammatory arthritis and osteoarthritis differ, blood tests, treatments and lifestyle steps that help.",
@@ -4595,6 +4583,7 @@
   "author": "Louis Maxwell",
   "keywords": "best shoes for arthritis, walking shoes arthritis UK, arthritis footwear, shoes for bunions arthritis, podiatrist arthritis",
   "display_order": 960,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-best-walking-shoes-arthritis-uk.webp",
   "word_count": 1612,
   "reading_minutes": 9
@@ -4644,6 +4633,7 @@
   "author": "Louis Maxwell",
   "keywords": "hydrotherapy pools UK, warm water therapy arthritis, hydrotherapy near me UK, aqua therapy arthritis UK, NHS hydrotherapy",
   "display_order": 957,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-hydrotherapy-pools-uk.webp",
   "word_count": 1401,
   "reading_minutes": 8
@@ -4700,7 +4690,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-new-treatments-for-arthritis",
+  "slug": "new-treatments-for-arthritis",
   "title": "New Treatments for Arthritis",
   "meta_title": "New Treatments for Arthritis: What's Available in the UK",
   "excerpt": "A plain-English guide to newer arthritis treatments in the UK: biologics, biosimilars, JAK inhibitors, research into osteoarthritis, and how to join a trial.",
@@ -4887,7 +4877,7 @@
   "reading_minutes": 9
  },
  {
-  "slug": "lwa-archive-massage-for-arthritis",
+  "slug": "massage-for-arthritis",
   "title": "Massage for Arthritis",
   "meta_title": "Massage for Arthritis: Benefits, Safety and UK Options",
   "excerpt": "Can massage help arthritis? How it may ease pain and stiffness, when to avoid it, safety with medicines and flares, self-massage and UK access.",
@@ -4938,7 +4928,7 @@
   "reading_minutes": 7
  },
  {
-  "slug": "lwa-archive-pilates-for-arthritis",
+  "slug": "pilates-for-arthritis",
   "title": "Pilates for Arthritis",
   "meta_title": "Pilates for Arthritis: Benefits, Safety and Getting Started",
   "excerpt": "Is Pilates good for arthritis? How it helps strength, posture and balance, safe adaptations for knees, hips, back and hands, and finding a UK class.",
@@ -4949,13 +4939,13 @@
   "author": "Louis Maxwell",
   "keywords": "pilates for arthritis, pilates osteoarthritis, pilates back pain, clinical pilates UK, is pilates safe for arthritis",
   "display_order": 933,
-  "last_reviewed": "2026-10-23",
+  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/cover-lwa-archive-pilates-for-arthritis.webp",
   "word_count": 891,
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-acupuncture-for-arthritis",
+  "slug": "acupuncture-for-arthritis",
   "title": "Acupuncture for Arthritis",
   "meta_title": "Acupuncture for Arthritis: Does It Help? (UK Guide)",
   "excerpt": "Does acupuncture help arthritis? What NICE says for osteoarthritis, back pain and chronic pain, NHS access, safety, costs and better first steps in the UK.",
@@ -5028,15 +5018,15 @@
   "meta_title": "Foot & Ankle Arthritis – Symptoms & Footwear UK Guide",
   "excerpt": "Foot and ankle arthritis symptoms vary by type but commonly include pain, stiffness, and swelling. For big toe arthritis, you might notice difficulty walking.",
   "date": "2026-01-20",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Exercise & movement",
   "cover": "cover-foot-and-ankle-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "keywords": "foot arthritis UK, ankle arthritis symptoms, arthritis shoes UK, foot exercises arthritis, orthotics arthritis, podiatry arthritis UK",
   "display_order": 928,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-foot-and-ankle-arthritis-uk.webp",
-  "word_count": 1713,
+  "word_count": 1732,
   "reading_minutes": 9
  },
  {
@@ -5045,16 +5035,16 @@
   "meta_title": "Hip Replacement for Arthritis: NHS Guide",
   "excerpt": "Considering a hip replacement for arthritis? UK guide to NHS eligibility, types of hip replacement, recovery timeline, and physiotherapy after surgery.",
   "date": "2026-01-20",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Surgery & recovery",
   "cover": "cover-hip-replacement-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "keywords": "hip replacement arthritis UK, hip replacement NHS, hip replacement recovery, hip surgery UK, hip replacement waiting time",
   "display_order": 927,
-  "last_reviewed": "2026-10-23",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-hip-replacement-arthritis-uk.webp",
-  "word_count": 1210,
-  "reading_minutes": 7
+  "word_count": 1194,
+  "reading_minutes": 6
  },
  {
   "slug": "anti-inflammatory-herbs-spices-arthritis",
@@ -5068,10 +5058,10 @@
   "author": "Louis Maxwell",
   "keywords": "anti-inflammatory herbs arthritis, spices for arthritis, ginger arthritis, cinnamon joint pain, garlic inflammation, herbs for joint pain UK",
   "display_order": 926,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-anti-inflammatory-herbs-spices-arthritis.webp",
-  "word_count": 1397,
-  "reading_minutes": 7
+  "word_count": 1403,
+  "reading_minutes": 8
  },
  {
   "slug": "staying-active-arthritis-winter-uk",
@@ -5210,7 +5200,7 @@
   "reading_minutes": 7
  },
  {
-  "slug": "lwa-archive-disability-living-allowance-and-arthritis",
+  "slug": "disability-living-allowance-and-arthritis",
   "title": "Disability Living Allowance and Arthritis",
   "meta_title": "DLA and Arthritis: Who Can Claim and What Replaced It",
   "excerpt": "DLA and arthritis: DLA is now mainly for children under 16. Adults claim PIP, Adult Disability Payment in Scotland or Attendance Allowance.",
@@ -5261,7 +5251,7 @@
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-daily-living-tips-for-arthritis",
+  "slug": "daily-living-tips-for-arthritis",
   "title": "Daily Living Tips for Arthritis",
   "meta_title": "Daily Living Tips for Arthritis: Easier Everyday Tasks",
   "excerpt": "Practical UK tips for living with arthritis day to day: mornings, kitchen, washing, dressing, housework, pacing, gadgets and where to get free help.",
@@ -5278,7 +5268,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+  "slug": "fibromyalgia-symptoms-causes-diagnosis-and-treatment",
   "title": "Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment",
   "meta_title": "Fibromyalgia: Symptoms, Causes, Diagnosis and Treatment",
   "excerpt": "Fibromyalgia explained in plain English: widespread pain, fatigue and fibro fog, how it's diagnosed on the NHS, what NICE recommends, and self-help that works.",
@@ -5295,24 +5285,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-gout-causes-symptoms-and-treatment",
-  "title": "Gout and Living With Arthritis: Symptoms, Treatment and Self-Management",
-  "meta_title": "Gout: Symptoms, Treatment and Self-Management",
-  "excerpt": "A UK guide to spotting a gout flare, getting the right treatment and making a plan for the days between attacks.",
-  "date": "2026-10-14",
-  "updated_at": "2026-12-10",
-  "category": "Treatments & medicines",
-  "cover": "cover-lwa-archive-gout-causes-symptoms-and-treatment.webp",
-  "author": "Louis Maxwell",
-  "keywords": "gout, gout symptoms, gout causes, gout treatment UK, allopurinol, uric acid",
-  "display_order": 898,
-  "last_reviewed": "2026-03-03",
-  "image_url": "/openverse/cover-lwa-archive-gout-causes-symptoms-and-treatment.webp",
-  "word_count": 2387,
-  "reading_minutes": 12
- },
- {
-  "slug": "lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+  "slug": "psoriatic-arthritis-early-signs-and-treatment",
   "title": "Psoriatic Arthritis: Early Signs and Treatment",
   "meta_title": "Psoriatic Arthritis: Early Signs and Treatment (UK)",
   "excerpt": "Early signs of psoriatic arthritis, including swollen fingers, heel pain and nail changes, how it is diagnosed on the NHS, and the treatments that help.",
@@ -5329,7 +5302,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+  "slug": "ankylosing-spondylitis-symptoms-and-management",
   "title": "Ankylosing Spondylitis: Symptoms and Management",
   "meta_title": "Ankylosing Spondylitis: Symptoms and Management (UK)",
   "excerpt": "Ankylosing spondylitis explained: inflammatory back pain signs, how it's diagnosed, NHS treatments from exercise to biologics, and red flags such as uveitis.",
@@ -5346,7 +5319,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-reactive-arthritis-causes-symptoms-and-recovery",
+  "slug": "reactive-arthritis-causes-symptoms-and-recovery",
   "title": "Reactive Arthritis: Causes, Symptoms and Recovery",
   "meta_title": "Reactive Arthritis: Causes, Symptoms and Recovery (UK)",
   "excerpt": "Reactive arthritis explained: the infections that trigger it, symptoms in joints, eyes and urinary tract, NHS treatment, recovery time and when to get help.",
@@ -5363,7 +5336,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-lupus-and-arthritis-understanding-joint-symptoms",
+  "slug": "lupus-and-arthritis-understanding-joint-symptoms",
   "title": "Lupus and Arthritis: Understanding Joint Symptoms",
   "meta_title": "Lupus Arthritis Symptoms: Joint Pain and Warning Signs",
   "excerpt": "How lupus affects the joints, how lupus joint pain differs from rheumatoid arthritis, other symptoms to watch for, NHS diagnosis and treatment, and self-care.",
@@ -5380,7 +5353,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
+  "slug": "osteoporosis-vs-arthritis-what-s-the-difference",
   "title": "Osteoporosis vs Arthritis: What's the Difference?",
   "meta_title": "Osteoporosis vs Arthritis: What's the Difference?",
   "excerpt": "Osteoporosis and arthritis are often confused. How they differ in symptoms, causes, tests and treatment, and how to protect bones and joints.",
@@ -5397,7 +5370,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks",
+  "slug": "fractures-and-arthritis-understanding-bone-injury-risks",
   "title": "Fractures and Arthritis: Understanding Bone Injury Risks",
   "meta_title": "Fractures and Arthritis: Bone Injury Risks Explained",
   "excerpt": "Does arthritis raise your fracture risk? How falls, steroids, rheumatoid arthritis and osteoporosis affect bones, warning signs of a break and UK prevention.",
@@ -5408,13 +5381,13 @@
   "author": "Louis Maxwell",
   "keywords": "arthritis and fractures, fracture risk rheumatoid arthritis, steroids bone fracture risk, osteoporosis and arthritis, broken bone warning signs",
   "display_order": 887,
-  "last_reviewed": "2026-10-23",
+  "last_reviewed": "2026-03-03",
   "image_url": "/openverse/cover-lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks.webp",
   "word_count": 1009,
   "reading_minutes": 6
  },
  {
-  "slug": "lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
+  "slug": "sudden-joint-swelling-causes-and-when-to-seek-help",
   "title": "Sudden Joint Swelling: Causes and When to Seek Help",
   "meta_title": "Sudden Joint Swelling: Causes and When to Seek Help",
   "excerpt": "What causes sudden joint swelling, from injury and gout to infection and inflammatory arthritis, what to do at home, and when to call 999, NHS 111 or your GP.",
@@ -5431,7 +5404,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-when-should-you-see-a-gp-about-arthritis",
+  "slug": "when-should-you-see-a-gp-about-arthritis",
   "title": "When Should You See a GP About Arthritis?",
   "meta_title": "When Should You See a GP About Arthritis? Signs to Act On",
   "excerpt": "When to see a GP about joint pain or arthritis, the signs of inflammatory arthritis, how to prepare for an appointment, and when to use NHS 111 or 999.",
@@ -5448,7 +5421,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know",
+  "slug": "steroid-side-effects-what-people-with-arthritis-should-know",
   "title": "Steroid Side Effects: What People with Arthritis Should Know",
   "meta_title": "Steroid Side Effects: What People With Arthritis Should Know",
   "excerpt": "Steroid tablets and injections for arthritis: short- and long-term side effects, bone protection, steroid cards, never stopping suddenly, and when to get help.",
@@ -5465,7 +5438,7 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence",
+  "slug": "frailty-and-arthritis-maintaining-strength-mobility-and-independence",
   "title": "Frailty and Arthritis: Maintaining Strength, Mobility and Independence",
   "meta_title": "Frailty and Arthritis: Keeping Strength and Independence",
   "excerpt": "How arthritis and frailty are linked, early signs of frailty, and practical UK steps to keep your strength, mobility and independence.",
@@ -6037,6 +6010,7 @@
   "author": "Louis Maxwell",
   "keywords": "plantar fasciitis shoes women uk, heel pain shoes uk, arch support shoes women, plantar fasciitis insoles uk, best shoes for heel pain",
   "display_order": 5,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-best-plantar-fasciitis-shoes-women-uk.webp",
   "word_count": 1200,
   "reading_minutes": 6
@@ -6055,7 +6029,7 @@
   "display_order": 0,
   "last_reviewed": "2026-12-29",
   "image_url": "/openverse/lwa-title-talking-to-an-older-relative-about-frailty.webp",
-  "word_count": 1470,
+  "word_count": 1468,
   "reading_minutes": 8
  },
  {
@@ -6138,6 +6112,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "DEXA scan results, T-score, Z-score, bone density scan, bone mineral density",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-66a1a289-cover.webp",
   "word_count": 2026,
   "reading_minutes": 11
@@ -6154,6 +6129,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "exercise for osteopenia, strength exercise, balance, falls prevention",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-482704cb-cover.webp",
   "word_count": 1958,
   "reading_minutes": 10
@@ -6170,6 +6146,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "osteopenia and food, calcium, vitamin D, bone health diet",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-57a1e825-cover.webp",
   "word_count": 1810,
   "reading_minutes": 10
@@ -6186,6 +6163,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "osteopenia vs osteoporosis, bone density, T-score, fracture risk",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-56021f7e-cover.webp",
   "word_count": 2047,
   "reading_minutes": 11
@@ -6202,6 +6180,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "osteopenia appointment, DEXA results, fracture risk, questions to ask",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-cedbba5d-cover.webp",
   "word_count": 1805,
   "reading_minutes": 10
@@ -6218,6 +6197,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "fracture liaison service, osteoporosis after a broken bone, fragility fracture, DXA",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-05d5d507-cover.webp",
   "word_count": 2408,
   "reading_minutes": 13
@@ -6234,6 +6214,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "osteopenia, low bone density, bone health, fracture risk",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-bone-a13731ba-cover.webp",
   "word_count": 2276,
   "reading_minutes": 12
@@ -6250,6 +6231,7 @@
   "author": "Living With Arthritis Editorial Team",
   "keywords": "Sjögren’s disease, Sjögren’s fatigue, pacing, tiredness, autoimmune fatigue, sleep",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/lwa-sjogrens-fatigue-quiet-morning.webp",
   "word_count": 1288,
   "reading_minutes": 7
@@ -6419,6 +6401,7 @@
   "author": "Living With Arthritis",
   "keywords": "Living well with arthritis as you age, Healthy habits for arthritis, arthritis and ageing, exercise for older adults with arthritis, healthy eating and arthritis, managing arthritis symptoms, sleep and joint pain",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-healthy-habits-living-well-arthritis-ageing-uk.webp",
   "word_count": 2049,
   "reading_minutes": 11
@@ -6503,6 +6486,7 @@
   "author": "Living With Arthritis",
   "keywords": "safe, arthritis, exercises, at, home",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-safe-arthritis-exercises-at-home.webp",
   "word_count": 1558,
   "reading_minutes": 8
@@ -6655,9 +6639,10 @@
   "author": "Living With Arthritis",
   "keywords": "easy meals arthritis hands, cooking with arthritis, arthritis kitchen aids, simple recipes arthritis, arthritis-friendly meals uk",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-easy-meals-arthritis-hands-hurt.webp",
-  "word_count": 2189,
-  "reading_minutes": 11
+  "word_count": 2245,
+  "reading_minutes": 12
  },
  {
   "slug": "magnesium-for-arthritis",
@@ -6671,6 +6656,7 @@
   "author": "Living With Arthritis",
   "keywords": "magnesium for arthritis, magnesium for joint pain, magnesium and muscle pain, magnesium supplements for arthritis, magnesium-rich foods, magnesium for muscle stiffness, magnesium and bone health",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-magnesium-for-arthritis.webp",
   "word_count": 1953,
   "reading_minutes": 10
@@ -6721,6 +6707,7 @@
   "author": "Living With Arthritis",
   "keywords": "arthritis pain after exercise, arthritis flare after exercise, joint pain after exercise, exercise recovery arthritis, flare after exercise",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-what-to-do-after-exercise-arthritis-pain-flares.webp",
   "word_count": 1850,
   "reading_minutes": 10
@@ -6805,6 +6792,7 @@
   "author": "Living With Arthritis",
   "keywords": "",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-bed-exercises-for-arthritis-pain-and-limited-mobility.webp",
   "word_count": 1519,
   "reading_minutes": 8
@@ -6991,7 +6979,7 @@
   "author": "Living With Arthritis",
   "keywords": "",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-swollen-joints-arthritis-or-something-else.webp",
   "word_count": 1654,
   "reading_minutes": 9
@@ -7756,6 +7744,7 @@
   "author": "Louis Maxwell",
   "keywords": "rheumatology appointment, what happens at rheumatology appointment, first rheumatology appointment UK, rheumatologist what to expect, rheumatology clinic NHS",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-rheumatology-appointment-what-to-expect-uk.webp",
   "word_count": 1484,
   "reading_minutes": 8
@@ -8367,6 +8356,7 @@
   "author": "Louis Maxwell",
   "keywords": "best exercises osteoarthritis knee pain home, knee oa exercises at home, home exercise knee arthritis",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-best-exercises-osteoarthritis-knee-pain-home.webp",
   "word_count": 1554,
   "reading_minutes": 8
@@ -8383,6 +8373,7 @@
   "author": "Louis Maxwell",
   "keywords": "best supplements joint pain, joint pain supplements uk, arthritis supplements what works",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-best-supplements-joint-pain.webp",
   "word_count": 632,
   "reading_minutes": 4
@@ -8495,15 +8486,15 @@
   "meta_title": "Fibromyalgia Flare Ups: What Helps Without Medication",
   "excerpt": "Practical, evidence-based strategies for managing fibromyalgia flare ups without increasing medication — pacing, sleep, heat, movement and mind-body approaches.",
   "date": "2026-07-24",
-  "updated_at": "2026-09-05T11:02:30.693Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Pain & flares",
   "cover": "cover-fibromyalgia-flare-ups-without-medication.webp",
   "author": "Louis Maxwell",
   "keywords": "fibromyalgia flare ups without medication, manage fibromyalgia flare, fibromyalgia flare management uk",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-fibromyalgia-flare-ups-without-medication.webp",
-  "word_count": 1308,
+  "word_count": 1312,
   "reading_minutes": 7
  },
  {
@@ -8535,9 +8526,9 @@
   "author": "Louis Maxwell",
   "keywords": "arthritis support Northern Ireland, frailty Northern Ireland, Health and Social Care Trust, Age NI, NRAS, free support",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-free-arthritis-support-northern-ireland.webp",
-  "word_count": 750,
+  "word_count": 738,
   "reading_minutes": 4
  },
  {
@@ -8704,7 +8695,7 @@
   "author": "Louis Maxwell",
   "keywords": "support friend lupus diagnosis, how to help friend with lupus, lupus friend support uk",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-support-friend-diagnosed-lupus.webp",
   "word_count": 1248,
   "reading_minutes": 7
@@ -9214,6 +9205,7 @@
   "author": "Louis Maxwell",
   "keywords": "hip replacement recovery, THR, rehabilitation",
   "display_order": 0,
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-hip-replacement-recovery-week-by-week.webp",
   "word_count": 1974,
   "reading_minutes": 10
@@ -9723,9 +9715,9 @@
   "author": "Louis Maxwell",
   "keywords": "steroid injections vs tablets arthritis, joint injection prednisolone, steroid injection risks, steroid tablets taper, osteoarthritis steroid injection",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-steroid-injections-vs-oral-steroids-when-each-makes-sense.webp",
-  "word_count": 1414,
+  "word_count": 1424,
   "reading_minutes": 8
  },
  {
@@ -9972,15 +9964,15 @@
   "meta_title": "SAD and Arthritis: A Hidden UK Connection",
   "excerpt": "SAD and Arthritis: A Hidden UK Connection. Practical educational UK guidance for people living with arthritis. Information only — not a personal diagnosis.",
   "date": "2026-06-09",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "cover-seasonal-affective-disorder-arthritis.webp",
   "author": "Louis Maxwell",
   "keywords": "SAD arthritis, seasonal depression chronic pain",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-seasonal-affective-disorder-arthritis.webp",
-  "word_count": 1036,
+  "word_count": 1026,
   "reading_minutes": 6
  },
  {
@@ -10063,7 +10055,7 @@
   "author": "Louis Maxwell",
   "keywords": "standing desk arthritis, sit-stand desk",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-10-23",
   "image_url": "/openverse/cover-standing-desk-arthritis-pros-cons.webp",
   "word_count": 1075,
   "reading_minutes": 6
@@ -10142,15 +10134,15 @@
   "meta_title": "How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain",
   "excerpt": "CBT changes the brain's response to pain signals. Evidence from NICE and the Royal College of Physicians explains why it works for arthritis.",
   "date": "2026-06-06",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "cover-cbt-chronic-pain-arthritis.webp",
   "author": "Louis Maxwell",
   "keywords": "CBT arthritis, cognitive behavioural therapy pain",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-cbt-chronic-pain-arthritis.webp",
-  "word_count": 1109,
+  "word_count": 1105,
   "reading_minutes": 6
  },
  {
@@ -10174,17 +10166,17 @@
   "slug": "mindfulness-arthritis-beginners",
   "title": "Mindfulness for Arthritis: A 10-Minute Daily Practice",
   "meta_title": "Mindfulness for Arthritis: A 10-Minute Daily Practice",
-  "excerpt": "Mindfulness-based stress reduction (MBSR) is a structured way to practise paying attention to the present moment. A simple starter routine you can begin tonight.",
+  "excerpt": "Mindfulness for arthritis: what trials of MBSR actually show for pain, mood and function, plus a simple starter practice you can begin tonight.",
   "date": "2026-06-06",
-  "updated_at": "2026-12-05T12:00:00.000Z",
+  "updated_at": "2026-12-28T12:00:00.000Z",
   "category": "Mental health & fatigue",
   "cover": "cover-mindfulness-arthritis-beginners.webp",
   "author": "Louis Maxwell",
   "keywords": "mindfulness arthritis, MBSR chronic pain",
   "display_order": 0,
-  "last_reviewed": "2026-03-03",
+  "last_reviewed": "2026-12-28",
   "image_url": "/openverse/cover-mindfulness-arthritis-beginners.webp",
-  "word_count": 1024,
+  "word_count": 1034,
   "reading_minutes": 6
  },
  {
