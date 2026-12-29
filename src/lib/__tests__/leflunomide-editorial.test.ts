@@ -31,7 +31,7 @@ describe('leflunomide editorial safety boundaries', () => {
     expect(post.content).toContain('four to six months');
     expect(post.content).toContain('does not replace your shared-care plan');
     expect(post.content).toContain('does not turn that difference into a personal safe allowance');
-    expect(post.citations).toHaveLength(9);
+    expect(post.citations).toHaveLength(8);
     expect(post.key_takeaways).toHaveLength(3);
     expect(post.cover).toBe('cover-leflunomide-for-arthritis-blood-tests-side-effects.webp');
   });

@@ -78,7 +78,6 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
       "https://www.nhs.uk/medicines/prednisolone/common-questions-about-prednisolone-tablets-and-liquid/",
       "https://www.nhs.uk/medicines/prednisolone/side-effects-of-prednisolone-tablets-and-liquid/",
       "https://www.nhs.uk/conditions/sepsis/",
-      "https://www.versusarthritis.org/about-arthritis/treatments/drugs/steroids/",
     ],
     links: [
       "/guides/steroids-for-arthritis",

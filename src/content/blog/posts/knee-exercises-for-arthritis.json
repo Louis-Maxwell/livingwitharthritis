@@ -38,6 +38,11 @@
       "label": "NHS: Exercise guidelines",
       "url": "https://www.nhs.uk/live-well/exercise/",
       "publisher": "NHS"
+    },
+    {
+      "label": "NHS: Knee pain",
+      "url": "https://www.nhs.uk/conditions/knee-pain/",
+      "publisher": "NHS"
     }
   ],
   "key_takeaways": [

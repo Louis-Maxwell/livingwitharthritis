@@ -8056,6 +8056,7 @@ Reference: NHS: Osteoarthritis overview — https://www.nhs.uk/conditions/osteoa
 Reference: NHS: Osteoarthritis treatment and support, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Exercise guidelines — https://www.nhs.uk/live-well/exercise/
+Reference: NHS: Knee pain — https://www.nhs.uk/conditions/knee-pain/
 
 ## Knee osteoarthritis and frailty: stairs and banisters (UK)
 URL: https://livingwitharthritis.org.uk/blog/knee-oa-frailty-stairs-banisters-uk
