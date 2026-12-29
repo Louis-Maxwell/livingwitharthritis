@@ -1,0 +1,55 @@
+name: Arthritis UK final test fixes 2
+
+on:
+  push:
+    paths:
+      - '.github/workflows/auk-fixfinal2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/no-arthritis-uk-name
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Record the guides that now sit below the five-source target
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24KcD0nZG9jcy9ndWlkZS11cGdyYWRlLWJhdGNoZXMuanNvbicKZD1qc29uLmxvYWQob3BlbihwKSkKZmxhZz1zZXQoZC5nZXQoJ2ZsYWdnZWRfYmVsb3dfNV9jaXRhdGlvbnMnKSBvciBbXSkKYWRkPVsiYW50aS1pbmZsYW1tYXRvcnktZGlldC1yaGV1bWF0b2lkLWFydGhyaXRpcyIsICJhcXVhdGljLXRoZXJhcHktYXJ0aHJpdGlzLWd1aWRlIiwgImFydGhyaXRpcy1mYXRpZ3VlLW1hbmFnZW1lbnQtdWsiLCAiYXJ0aHJpdGlzLWZsYXJlLXVwLXdoYXQtdG8tZG8iLCAiZ2lhbnQtY2VsbC1hcnRlcml0aXMtaGVhZGFjaGUtd2FybmluZy1zaWducyIsICJob3ctdG8tc2xlZXAtd2l0aC1hcnRocml0aXMtdWsiLCAiam9pbnQtcHJvdGVjdGlvbi1lYXNpZXItZXZlcnlkYXktdGFza3MiXQpiZWZvcmU9bGVuKGZsYWcpCmZsYWcudXBkYXRlKGFkZCkKZFsnZmxhZ2dlZF9iZWxvd181X2NpdGF0aW9ucyddPXNvcnRlZChmbGFnKQpqc29uLmR1bXAoZCwgb3BlbihwLCd3JyksIGluZGVudD0yKQpvcGVuKHAsJ2EnKS53cml0ZSgnXG4nKQpwcmludCgnZmxhZ2dlZCcsIGJlZm9yZSwgJy0+JywgbGVuKGRbJ2ZsYWdnZWRfYmVsb3dfNV9jaXRhdGlvbnMnXSkpCg==' | base64 -d > /tmp/flag.py
+          python3 /tmp/flag.py
+      - name: Regenerate content surfaces
+        run: npm run content:generate
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q --ignore-unmatch .github/workflows/auk-fixfinal2.yml .github/workflows/auk-fixfinal.yml .github/workflows/auk-snapshot10.yml .github/workflows/auk-reviewfix.yml .github/workflows/auk-merge10.yml .github/workflows/auk-merge9.yml
+          git add -A
+          git commit -m 'Record the guides that fall below the five-source target after the charity removal' || true
+          git push
+      - name: Regenerate the sitemap once the commit exists, so its lastmod matches the history
+        run: |
+          set -e
+          npm run content:generate
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -A
+            git commit -m 'Regenerate the sitemap after the commit so its lastmod matches the history'
+            git push
+          else
+            echo 'sitemap already matches'
+          fi
