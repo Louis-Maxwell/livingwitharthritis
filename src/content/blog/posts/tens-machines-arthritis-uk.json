@@ -11,8 +11,9 @@
   "cover": "cover-tens-machines-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "TENS machine arthritis UK, TENS unit joint pain, electrotherapy arthritis, TENS pad placement arthritis, best TENS machine UK, pain relief without drugs",
   "display_order": 923,
   "is_published": true,
@@ -44,7 +45,7 @@
       "url": "https://cks.nice.org.uk/topics/osteoarthritis/"
     }
   ],
-  "editorial_review_note": "TENS precautions for pacemakers, epilepsy and numb or damaged skin were corrected on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.",
+  "editorial_review_note": "TENS precautions for pacemakers, epilepsy and numb or damaged skin were corrected on 20 November 2026 after an editorial check against current NHS or NICE guidance. This limited correction is not a full article rewrite.",
   "key_takeaways": [
     "TENS may give temporary pain relief for some people, but results vary.",
     "NICE advises against offering TENS for osteoarthritis because evidence of benefit is insufficient.",

@@ -41,6 +41,14 @@ export const ORGANIZATION_PAYLOAD = {
     name: "David Williams",
     url: `${BASE}/about`,
   },
+  employee: {
+    "@type": "Person",
+    "@id": `${BASE}/authors/maxwell#person`,
+    name: "Louis Maxwell",
+    url: `${BASE}/authors/maxwell`,
+    jobTitle: ["Operations Director", "Band 8 Advanced Physiotherapy Practitioner"],
+    identifier: "HCPC PH128483",
+  },
   description:
     ORGANIZATION_DESCRIPTION,
   email: "info@livingwitharthritis.org.uk",

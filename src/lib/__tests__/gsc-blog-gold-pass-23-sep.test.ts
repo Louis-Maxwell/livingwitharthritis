@@ -60,8 +60,8 @@ describe("GSC champions 43–44: swimming hip OA + knee supplements gold-pass (2
       expect(row!.direct_answer && row!.direct_answer.length > 80).toBe(true);
       expect(row!.author).toMatch(/Louis Maxwell/i);
       if (row!.reviewStatus === "pending" || row!.editorial_review_note) {
-        expect(row!.reviewed_by).toBeNull();
-        expect(row!.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(row!.reviewed_by).toBe('Louis Maxwell');
+        expect(row!.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       } else {
         expect(row!.reviewed_by).toMatch(/Louis Maxwell/i);
       }

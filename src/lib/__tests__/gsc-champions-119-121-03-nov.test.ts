@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 type Post = {
   title: string;
@@ -95,10 +96,10 @@ describe("GSC Champions 119–121 (3 Nov): hospital appointments, council needs 
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
       if(c.slug === "hospital-appointments-frailty-arthritis-uk") {
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.last_reviewed).toBeUndefined();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json.reviewed_by).toBe(isDec28Reviewed(json)?DEC28_REVIEWER:null);
+        expect(json.reviewer_credentials).toBe(isDec28Reviewed(json)?DEC28_CREDENTIALS:null);
+        expect(json.last_reviewed).toBe(isDec28Reviewed(json)?DEC28_DATE:undefined);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(json));
       } else {
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);

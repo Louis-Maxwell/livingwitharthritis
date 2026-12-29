@@ -1,7 +1,9 @@
 {
   "carpal-tunnel": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },
+  "hip-pain": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-28" },
   "hydroxychloroquine": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },
-  "knee-pain": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },
+  "knee-pain": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-28" },
+  "methotrexate": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-28" },
   "naproxen": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },
   "naproxen-side-effects": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },
   "osteoporosis": { "reviewStatus": "reviewed", "lastReviewed": "2026-12-27" },

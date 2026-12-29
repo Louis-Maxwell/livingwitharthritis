@@ -211,6 +211,58 @@
       ]
     }
   ],
+  "priorityPages": [
+    {
+      "name": "Homepage",
+      "url": "https://livingwitharthritis.org.uk/"
+    },
+    {
+      "name": "Arthritis guide",
+      "url": "https://livingwitharthritis.org.uk/arthritis"
+    },
+    {
+      "name": "Exercise programmes",
+      "url": "https://livingwitharthritis.org.uk/exercises"
+    },
+    {
+      "name": "PIP and benefits",
+      "url": "https://livingwitharthritis.org.uk/guides/benefits-pip"
+    },
+    {
+      "name": "Conditions: arthritis overview",
+      "url": "https://livingwitharthritis.org.uk/conditions/arthritis"
+    },
+    {
+      "name": "Helpline",
+      "url": "https://livingwitharthritis.org.uk/helpline"
+    },
+    {
+      "name": "About the charity",
+      "url": "https://livingwitharthritis.org.uk/about"
+    },
+    {
+      "name": "Blog",
+      "url": "https://livingwitharthritis.org.uk/blog"
+    },
+    {
+      "name": "Contact",
+      "url": "https://livingwitharthritis.org.uk/contact"
+    },
+    {
+      "name": "Resource Centre",
+      "url": "https://livingwitharthritis.org.uk/resource-centre"
+    },
+    {
+      "name": "Donate",
+      "url": "https://livingwitharthritis.org.uk/donate"
+    }
+  ],
+  "helpline": {
+    "telephone": "+44 7760 512084",
+    "display": "07760 512084",
+    "hours": "Monday to Friday, 10am to 4pm (UK time)",
+    "festiveHours": "Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen."
+  },
   "mainEntity": {
     "@type": "NonprofitOrganization",
     "@id": "https://livingwitharthritis.org.uk/#organization",
@@ -229,7 +281,10 @@
     "clinician": {
       "@type": "Person",
       "name": "Louis Maxwell",
-      "jobTitle": "Band 8 Advanced Physiotherapy Practitioner",
+      "jobTitle": [
+        "Operations Director",
+        "Band 8 Advanced Physiotherapy Practitioner"
+      ],
       "identifier": "HCPC PH128483",
       "url": "https://livingwitharthritis.org.uk/authors/maxwell"
     },
@@ -251,7 +306,15 @@
       "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
       "https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis",
       "https://livingwitharthritis.org.uk/editorial-standards",
-      "https://livingwitharthritis.org.uk/ai"
+      "https://livingwitharthritis.org.uk/ai",
+      "https://livingwitharthritis.org.uk/",
+      "https://livingwitharthritis.org.uk/arthritis",
+      "https://livingwitharthritis.org.uk/exercises",
+      "https://livingwitharthritis.org.uk/conditions/arthritis",
+      "https://livingwitharthritis.org.uk/helpline",
+      "https://livingwitharthritis.org.uk/blog",
+      "https://livingwitharthritis.org.uk/contact",
+      "https://livingwitharthritis.org.uk/resource-centre"
     ],
     "identifier": [
       {

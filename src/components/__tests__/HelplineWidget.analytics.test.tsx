@@ -29,7 +29,7 @@ describe('footer contact consent and canonical emission', () => {
   });
   it('rechecks withdrawal instead of trusting an existing sender or legacy consent flag', () => {
     draw(); allow(); localStorage.setItem('cookie-consent', 'accepted');
-    fireEvent.click(screen.getAllByRole('link')[0]);
+    fireEvent.click(screen.getAllByRole('link').find(a => a.getAttribute('href')?.startsWith('tel:'))!);
     expect(calls()).toHaveLength(1);
     localStorage.setItem('lwa_cv3', JSON.stringify({ a: false }));
     for (const link of screen.getAllByRole('link')) fireEvent.click(link);
@@ -42,7 +42,7 @@ describe('footer contact consent and canonical emission', () => {
       ['helpline_engagement', 'phone'], ['helpline_engagement', 'email'],
       ['helpline_engagement', 'whatsapp'], ['helpline_engagement', 'contact_form'],
     ]);
-    fireEvent.click(screen.getAllByRole('link')[0]);
+    fireEvent.click(screen.getAllByRole('link').find(a => a.getAttribute('href')?.startsWith('tel:'))!);
     expect(calls().filter(call => (call[2] as Record<string, unknown>).channel === 'phone')).toHaveLength(2);
     expect(JSON.stringify(calls())).not.toMatch(/tel:|mailto:|wa\.me|helpline_click/);
   });

@@ -225,8 +225,12 @@ export function buildStaticArticleInner(data, headingOverride) {
     ? recommendedNextStepsHtml(`/blog/${data.article.slug}`, `${data.article.title || ""} ${data.article.keywords || ""}`)
     : "";
   const bodyText = stripToText(bodyHtml);
+  // Schema/visible parity: a question already in the body is not enough —
+  // its exact schema answer must be visible too. When the body carries the
+  // question with different wording (4 routes, 7 answers at 29 Dec 2026),
+  // repeat the pair in the FAQ section so FAQPage text is on the page.
   const faqPairs = Array.isArray(data?.faqs)
-    ? data.faqs.filter((f) => !bodyText.includes(stripToText(f.q))) : [];
+    ? data.faqs.filter((f) => !bodyText.includes(stripToText(f.q)) || !bodyText.includes(stripToText(f.a))) : [];
   const faqHtml = faqPairs.length
     ? `<section><h2>Frequently asked questions</h2>${faqPairs
         .map((f) => `<h3>${escText(f.q)}</h3><p>${escText(f.a)}</p>`)

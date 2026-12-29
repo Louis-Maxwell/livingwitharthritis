@@ -63,6 +63,9 @@ function StandardComparisonPage() {
   const revisionDate = article?.editorialUpdatedAt ?? evidence?.updated ?? (isOara ? undefined : LAST_REVIEWED_ISO);
   const revisionLabel = revisionDate ? new Date(revisionDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : undefined;
   const isEditorialUpdate = Boolean(article?.editorialUpdatedAt);
+  // Pages whose content is the evidence blocks added on 29 December 2026 have not
+  // had a clinical review, so they show the date the content changed, not a review date.
+  const isEvidencePage = Boolean(evidence) && !article;
   const a = article?.optionA.name ?? prettify(parsed.a);
   const b = article?.optionB.name ?? prettify(parsed.b);
   const context = parsed.context ? prettify(parsed.context) : undefined;
@@ -96,7 +99,9 @@ function StandardComparisonPage() {
   };
 
   const fullTitle = enforceTitle(
-    /\bcompared\b/i.test(title) ? title : `${title} — Compared`,
+    path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet" || /\bcompared\b/i.test(title)
+      ? title
+      : `${title} — Compared`,
     { route: path },
   );
   const safeDesc = enforceDescription(metaDescription, path);
@@ -146,12 +151,13 @@ function StandardComparisonPage() {
             question={aeoQuestion}
             answer={aeoAnswer}
             faqs={aeoFaqs}
+            hideVisibleFaqs={path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet"}
             updatedAt={revisionDate}
           />
           {revisionDate && <p className="text-xs text-muted-foreground mb-4">
-            {isEditorialUpdate ? "Editorial update " : "Last reviewed "}
+            {isEvidencePage ? "Updated " : isEditorialUpdate ? "Editorial update " : "Last reviewed "}
             <time dateTime={revisionDate} className="font-medium text-foreground/80">
-              {isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
+              {isEvidencePage || isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
             </time>
             {isEditorialUpdate && ". Earlier review dates do not attest to this revision."}
           </p>}
@@ -203,17 +209,6 @@ function StandardComparisonPage() {
 
           {article && (
             <>
-              {article.sections.map((s) => (
-                <section key={s.heading} className="mb-10">
-                  <h2 className="text-2xl font-bold mb-3">{s.heading}</h2>
-                  {s.paragraphs.map((p, i) => (
-                    <p key={i} className="text-base leading-relaxed mb-3 text-foreground/90">
-                      {p}
-                    </p>
-                  ))}
-                </section>
-              ))}
-
               <section className="mb-12">
                 <h2 className="text-2xl font-bold mb-4">At a glance</h2>
                 <div className="overflow-x-auto rounded-2xl border border-border" tabIndex={0} role="region" aria-label="Comparison table">
@@ -237,6 +232,42 @@ function StandardComparisonPage() {
                   </table>
                 </div>
               </section>
+
+              {article.sections.map((s) => (
+                <section key={s.heading} className="mb-10">
+                  <h2 className="text-2xl font-bold mb-3">{s.heading}</h2>
+                  {s.paragraphs.map((p, i) => (
+                    <p key={i} className="text-base leading-relaxed mb-3 text-foreground/90">
+                      {p}
+                    </p>
+                  ))}
+                </section>
+              ))}
+
+              {path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet" && article.faqs && article.faqs.length > 0 && (
+                <section className="mb-12">
+                  <h2 className="text-2xl font-bold mb-4">Frequently asked questions</h2>
+                  <div className="space-y-4">
+                    {article.faqs.map((f) => (
+                      <div key={f.q}>
+                        <h3 className="font-semibold mb-2">{f.q}</h3>
+                        <p className="text-base leading-relaxed text-foreground/90">{f.a}</p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              {path === "/guides/mediterranean-diet-vs-anti-inflammatory-diet" && (
+                <section className="mb-12">
+                  <h2 className="text-2xl font-bold mb-4">Related diet guides</h2>
+                  <ul className="list-disc pl-6 space-y-2">
+                    <li><Link className="text-primary underline" to="/diet/mediterranean-diet-for-arthritis">Mediterranean-style eating for arthritis</Link></li>
+                    <li><Link className="text-primary underline" to="/blog/anti-inflammatory-diet">Anti-inflammatory diet article</Link></li>
+                    <li><Link className="text-primary underline" to="/blog/anti-inflammatory-shopping-list-for-arthritis-uk">Anti-inflammatory shopping list</Link></li>
+                  </ul>
+                </section>
+              )}
 
               <section className="mb-12 rounded-2xl border border-border p-6 bg-primary/5">
                 <h2 className="text-xl font-bold mb-4">Key takeaways</h2>

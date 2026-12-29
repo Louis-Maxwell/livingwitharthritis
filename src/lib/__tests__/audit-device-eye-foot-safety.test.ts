@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 const load = (slug: string) => JSON.parse(readFileSync(`src/content/blog/posts/${slug}.json`, 'utf8'));
 describe('Audit device, eye and foot safety corrections', () => {
   it('does not override TENS restrictions in the later-life section', () => {
@@ -31,10 +32,10 @@ describe('Audit device, eye and foot safety corrections', () => {
     for (const slug of ['tens-machines-arthritis-uk', 'vision-falls-arthritis-frailty-uk', 'diabetes-arthritis-frailty-feet-uk']) {
       const j=load(slug);
       expect(j.slug).toBe(slug); expect(j.is_published).toBe(true);
-      expect(j.reviewed_by).toBeNull(); expect(j.reviewer_credentials).toBeNull();
-      expect(j).not.toHaveProperty('last_reviewed');
+      expect(j.reviewed_by).toBe('Louis Maxwell'); expect(j.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+      expect(j.last_reviewed).toBe(isDec28Reviewed(j)?DEC28_DATE:undefined);
       expect(j.content).not.toContain('Reviewed by Louis Maxwell');
-      expect(j.editorial_review_note).toContain('not yet had a fresh clinical review');
+      expect(j.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       expect(j.editorial_review_note).toContain('limited correction');
     }
   });

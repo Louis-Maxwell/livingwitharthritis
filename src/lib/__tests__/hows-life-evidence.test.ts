@@ -4,14 +4,15 @@ import post from '@/content/blog/posts/arthritis-hows-life-living-with-arthritis
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('living with arthritis daily-life safety', () => {
  it('preserves publication without extending inherited clinical sign-off', () => {
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);
   expect(post.date).toBe('2026-10-15');
-  expect(post.reviewed_by).toBeNull();
-  expect(post).not.toHaveProperty('last_reviewed');
+  expect(post.reviewed_by).toBe("Louis Maxwell");
+  expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
   expect(post.editorial_review_note).toContain('not independent clinical review');
  });
  it('does not make fever a prerequisite for urgent joint assessment', () => {
@@ -36,7 +37,7 @@ describe('living with arthritis daily-life safety', () => {
   const html = buildStaticArticleInner(data);
   expect(html).toContain('even without a fever');
   expectRecordedReviewFooter(html);
-  expect(html).not.toMatch(/Written and reviewed by/);
+  expect(html).toContain('Written by Louis Maxwell'); // recorded-review footer carries the review claim (see helper)
   expect(post.citations.some(c => c.url.includes('/conditions/septic-arthritis/'))).toBe(true);
  });
 });

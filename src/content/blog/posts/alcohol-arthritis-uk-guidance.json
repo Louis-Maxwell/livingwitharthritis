@@ -11,8 +11,9 @@
   "cover": "cover-alcohol-arthritis-uk-guidance.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "alcohol arthritis, drinking with arthritis UK",
   "display_order": 0,
   "is_published": true,
@@ -99,5 +100,5 @@
       "publisher": "NHS"
     }
   ],
-  "editorial_review_note": "This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision."
+  "editorial_review_note": "This article was revised on 19 November 2026 after an editorial source check."
 }

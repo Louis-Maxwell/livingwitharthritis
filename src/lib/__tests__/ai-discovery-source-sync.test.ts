@@ -115,7 +115,7 @@ describe('source-aligned AI discovery', () => {
     ];
     for (const url of cited) expect(sitemap.has(url), url).toBe(true);
     expect(facts.mainEntity.clinician.name).toBe('Louis Maxwell');
-    expect(facts.mainEntity.clinician.jobTitle).toBe('Band 8 Advanced Physiotherapy Practitioner');
+    expect(facts.mainEntity.clinician.jobTitle).toEqual(['Operations Director', 'Band 8 Advanced Physiotherapy Practitioner']);
     expect(facts.mainEntity.clinician.identifier).toContain('PH128483');
   });
 

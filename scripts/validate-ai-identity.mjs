@@ -69,7 +69,7 @@ if (robotsText) {
 }
 
 // --- llms.txt and both ai.txt surfaces: required identity strings ----
-const requiredStrings = ['1218461', 'not part of any other arthritis organisation', 'PH128483', 'https://x.com/ArthritisOrgHQ', 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315'];
+const requiredStrings = ['1218461', 'not part of any other arthritis organisation', 'PH128483', 'David Williams', 'Operations Director', '07760 512', 'Monday to Friday, 10am to 4pm', 'closed on Monday 28 December and Friday 1 January', 'https://x.com/ArthritisOrgHQ', 'https://www.facebook.com/people/Living-With-Arthritis/61583723925315'];
 for (const key of ['llms', 'ai', 'wellKnownAi', 'answerEngine']) {
   const text = contents[key];
   if (!text) continue; // missing-file failure already recorded
@@ -79,6 +79,16 @@ for (const key of ['llms', 'ai', 'wellKnownAi', 'answerEngine']) {
       failures.push(`${files[key]}: missing "${needle}"`);
     }
   }
+  if (/Living With Arthritis UK\b/.test(text)) {
+    failures.push(`${files[key]}: brand+UK suffix`);
+  }
+}
+// 8 priority pages must be first-class links in the curated llms index.
+for (const path of ['/', '/arthritis', '/exercises', '/guides/benefits-pip',
+  '/conditions/arthritis', '/helpline', '/about', '/blog',
+  '/contact', '/resource-centre', '/donate']) {
+  const link = `](https://livingwitharthritis.org.uk${path})`;
+  if (!contents.llms.includes(link)) failures.push(`public/llms.txt: priority link missing ${link}`);
 }
 
 if (failures.length > 0) {

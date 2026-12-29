@@ -62,15 +62,15 @@ const CLUSTER: Record<string, string[]> = {
     "best-low-impact-exercises-for-arthritis",
     "what-to-do-after-exercise-arthritis-pain-flares",
   ],
-  "lwa-archive-best-exercise-for-rheumatoid-arthritis": [
+  "best-exercise-for-rheumatoid-arthritis": [
     "best-low-impact-exercises-for-arthritis",
-    "lwa-archive-pilates-for-arthritis",
+    "pilates-for-arthritis",
     "walking-with-arthritis",
   ],
-  "lwa-archive-pilates-for-arthritis": [
+  "pilates-for-arthritis": [
     "best-low-impact-exercises-for-arthritis",
     "arthritis-exercise-for-beginners",
-    "lwa-archive-best-exercise-for-rheumatoid-arthritis",
+    "best-exercise-for-rheumatoid-arthritis",
   ],
 };
 

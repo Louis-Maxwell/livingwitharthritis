@@ -32,12 +32,12 @@ function expectPublishedExactTitle(slug: string, title: string) {
 }
 
 describe("hub article links (indexing batch 4)", () => {
-  it("archive guide links are published, exact-title, non-redirecting", () => {
+  it("renamed archive guide links are published, exact-title, non-redirecting", () => {
     expect(ARCHIVE_GUIDE_LINKS.length).toBeGreaterThanOrEqual(30);
     const slugs = ARCHIVE_GUIDE_LINKS.map((l) => l.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
     for (const link of ARCHIVE_GUIDE_LINKS) {
-      expect(link.slug).toMatch(/^lwa-archive-/);
+      expect(link.slug, link.slug).not.toMatch(/^lwa-archive-/); // renamed 28 Dec 2026 (thin-tail batch 1)
       expectPublishedExactTitle(link.slug, link.title);
     }
     expect(blogArchive).toContain('aria-labelledby="archive-guides-heading"');

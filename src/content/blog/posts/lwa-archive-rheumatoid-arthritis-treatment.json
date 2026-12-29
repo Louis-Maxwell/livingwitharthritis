@@ -13,7 +13,7 @@
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "keywords": "rheumatoid arthritis treatment UK, RA treatment NHS, DMARDs, methotrexate, biologics rheumatoid arthritis, treat to target",
   "display_order": 985,
-  "is_published": true,
+  "is_published": false,
   "citations": [
     {
       "label": "NICE NG100: Rheumatoid arthritis in adults",

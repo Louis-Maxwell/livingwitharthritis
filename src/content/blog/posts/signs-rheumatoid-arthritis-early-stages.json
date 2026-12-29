@@ -11,8 +11,9 @@
   "cover": "cover-signs-rheumatoid-arthritis-early-stages.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "signs rheumatoid arthritis early stages, early ra symptoms, early rheumatoid arthritis signs uk",
   "display_order": 0,
   "is_published": true,
@@ -44,7 +45,7 @@
       "publisher": "NICE"
     }
   ],
-  "editorial_review_note": "Editorial source update, 26 November 2026. This revision has not had a fresh clinical review. No independent clinical review is claimed.",
+  "editorial_review_note": "Editorial source update, 26 November 2026.",
   "key_takeaways": [
     "Painful, swollen joints, stiffness after rest and tiredness can be early signs, especially in the hands or feet.",
     "Persistent unexplained swelling needs prompt GP assessment, even if a blood test has been normal.",

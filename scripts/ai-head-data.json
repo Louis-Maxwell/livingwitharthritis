@@ -9428,5 +9428,19 @@
         "a": "Caring is tiring, and your health matters too. A carer's assessment from your local council can recommend a break from caring, help at home or local support groups for carers. Tell your own GP that you are a carer, accept offers of help from family and friends, and look at the money and rights guides on this site: Carer's Allowance and carer's leave may apply to you."
       }
     ]
+  },
+  "/contact": {
+    "title": "Contact Us | Living With Arthritis",
+    "description": "Contact Living With Arthritis by email, phone or WhatsApp. Prepare an email draft to review and send from your own email app.",
+    "question": "How do I contact Living With Arthritis?",
+    "answer": "Contact Living With Arthritis (charity 1218461) by phone on 07760 512084, Monday to Friday, 10am to 4pm, or by email at info@livingwitharthritis.org.uk. Christmas and New Year: closed 28 December and 1 January; open 10am to 4pm 29 to 31 December and from 4 January. Urgent help: NHS 111, or 999 in an emergency.",
+    "breadcrumb": "Contact"
+  },
+  "/resource-centre": {
+    "title": "Resource Centre | Living With Arthritis",
+    "description": "One place for Living With Arthritis guides, exercise and diet hubs, PIP help, tools and chatbot — free educational resources. Charity 1218461.",
+    "question": "Where are the free Living With Arthritis resources?",
+    "answer": "The Resource Centre gathers Living With Arthritis guides, exercise and diet hubs, PIP help, printable booklets, tools and the chatbot in one place. Everything is free educational information from registered charity 1218461, with each guide showing its sources and clinical-review status.",
+    "breadcrumb": "Resource Centre"
   }
 }
