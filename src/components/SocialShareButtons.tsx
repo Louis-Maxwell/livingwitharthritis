@@ -95,7 +95,7 @@ const SocialShareButtons = ({
     {
       label: 'Pinterest',
       icon: Pin,
-      href: buildShareLinks(pagePath, title, image).find((link) => link.label === 'Pinterest')?.href || '',
+      href: buildShareLinks(pagePath, title, image).find((link) => link.label === 'Pinterest')?.href.replace(encodeURIComponent(canonicalUrl), encodeURIComponent(taggedUrl('pinterest'))) || '',
     },
     {
       label: "Email",
