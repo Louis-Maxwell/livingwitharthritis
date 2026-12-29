@@ -19,6 +19,7 @@ export interface HealthTopicSection {
   heading: string;
   body: string;
   bullets?: string[];
+  table?: { caption?: string; headers: string[]; rows: string[][] };
   image?: HealthTopicImage;
 }
 
@@ -1051,47 +1052,58 @@ export const healthTopics: HealthTopic[] = [
   {
     "slug": "methotrexate",
     "title": "Methotrexate",
-    "subtitle": "A key disease-modifying drug for arthritis",
+    "subtitle": "Blood tests, monitoring and safety",
     "category": "Medication",
     "keywords": [
       "methotrexate",
-      "what is methotrexate?",
-      "how does it work for arthritis?",
-      "how is it taken?",
-      "side effects",
-      "important precautions"
+      "methotrexate blood tests",
+      "methotrexate monitoring",
+      "side effects"
     ],
     "sections": [
       {
-        "heading": "What is Methotrexate?",
-        "body": "Methotrexate is a disease-modifying antirheumatic drug (DMARD) used to treat a range of inflammatory and autoimmune conditions, including rheumatoid arthritis, psoriatic arthritis, and psoriasis. It works by suppressing the overactive immune response that causes inflammation and joint damage in these conditions. Methotrexate is also used in cancer treatment at much higher doses.",
+        "heading": "What methotrexate is, and why monitoring matters",
+        "body": "Methotrexate is a disease-modifying antirheumatic drug (DMARD) used for conditions such as rheumatoid arthritis and psoriatic arthritis. It calms the immune response that drives inflammation. It does not give immediate pain relief. For arthritis it is usually taken once a week. Taking it every day would be dangerous. Folic acid is usually prescribed on a different day to reduce side effects. Regular blood tests are needed because methotrexate can affect blood cells, the liver and the kidneys. Your own rheumatology team sets the dates. The schedule depends on the condition and the local shared-care protocol.",
         "bullets": []
       },
       {
-        "heading": "How Does it Work for Arthritis?",
-        "body": "In autoimmune conditions, methotrexate interferes with the production of cells involved in inflammation. It helps reduce joint inflammation, prevent joint damage, and improve physical function. It does not provide immediate pain relief — it typically takes 6–12 weeks to notice significant benefit.",
+        "heading": "UK blood-test monitoring",
+        "body": "The table below summarises NHS Specialist Pharmacy Service monitoring for rheumatology patients, checked on 25 December 2026. SPS notes that it is updating this entry to align with the November 2025 British Society for Rheumatology csDMARD guideline. Clinically reviewed by Louis Maxwell on 28 December 2026. Local protocols can differ, so follow the monitoring plan from your own team. Dermatology and gastroenterology use different schedules. Do not change your own blood-test dates from this page.",
+        "table": {
+          "caption": "Rheumatology methotrexate monitoring described by NHS SPS",
+          "headers": ["Stage", "What SPS says for rheumatology patients", "Tests named"],
+          "rows": [
+            ["After starting, or after a dose change", "Every 2 weeks for at least 6 weeks; then every month for 3 to 12 months", "Albumin, full blood count, liver function tests, serum creatinine or eGFR"],
+            ["Once stable", "At least every 12 weeks", "Full blood count, liver function tests, serum creatinine or eGFR"],
+            ["Higher risk, or combined with leflunomide", "More frequent monitoring may be appropriate", "Same tests"]
+          ]
+        },
         "bullets": []
       },
       {
-        "heading": "How is it Taken?",
-        "body": "For arthritis, methotrexate is usually taken once a week — this is crucial to remember, as taking it every day would be dangerous. It can be taken as a tablet or by injection. Folic acid (usually 5mg once a week, on a different day to methotrexate) is prescribed alongside it to reduce side effects.",
+        "heading": "How methotrexate is taken",
+        "body": "The NHS says methotrexate is usually taken once a week, on the same day each week, as tablets, liquid or injection. Take it exactly as prescribed. If you miss a dose, follow NHS advice: if it is less than 2 days late, take it as soon as you remember; if it is 2 days or more late, speak to your doctor. Do not take two doses together. If you take more than your prescribed dose, call NHS 111.",
         "bullets": []
       },
       {
-        "heading": "Side Effects",
-        "body": "",
+        "heading": "Symptoms to report",
+        "body": "Speak to a pharmacist or doctor if side effects bother you or do not go away. The NHS lists serious problems that need prompt advice, including signs of infection, liver problems such as yellowing of the eyes or skin, unusual bleeding or bruising, a sudden sore throat or high temperature, and severe skin reactions. Call 999 if you think you have a severe skin reaction, a serious blood problem or anaphylaxis.",
         "bullets": [
-          "Nausea and stomach upset (often on the day of or after taking it)",
-          "Mouth sores",
-          "Fatigue",
-          "Liver problems — regular blood tests to monitor liver function are required",
-          "Lowered immunity — increased risk of infections",
-          "Rare: lung problems (methotrexate pneumonitis)"
+          "Feeling sick, tiredness, mouth problems or other side effects that do not settle",
+          "Signs of infection, including a high temperature or sudden sore throat",
+          "Yellowing of the eyes or skin, or feeling sick with loss of appetite",
+          "Unusual bruising or bleeding",
+          "Breathlessness or a new cough, which needs urgent clinical advice"
         ]
       },
       {
-        "heading": "Important Precautions",
-        "body": "Methotrexate must not be taken during pregnancy or when trying to conceive (men and women). Regular blood tests are essential to monitor liver, kidney, and blood cell counts. Alcohol should be avoided or minimised. Vaccinations should be discussed with your doctor before taking live vaccines.",
+        "heading": "Important precautions",
+        "body": "The NHS advises contraception while taking methotrexate, and for a period after stopping, if pregnancy is possible. Do not drink alcohol while taking methotrexate, because it can increase the risk of liver damage. Tell the person giving a vaccine that you take methotrexate. Discuss other medicines, including some antibiotics and NSAIDs, with your doctor or pharmacist.",
+        "bullets": []
+      },
+      {
+        "heading": "Related methotrexate guides",
+        "body": "See /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis, /blog/turmeric-and-methotrexate-interaction, /blog/arthritis-blood-tests-explained-uk and /blog/managing-methotrexate-side-effects-practical-tips. Monitoring source checked on 25 December 2026: https://sps.nhs.uk/monitorings/methotrexate-monitoring/. Patient information: https://www.nhs.uk/medicines/methotrexate/.",
         "bullets": []
       }
     ],
@@ -2234,7 +2246,7 @@ export const healthTopics: HealthTopic[] = [
   {
     "slug": "hip-pain",
     "title": "Hip pain: causes, treatment and when to get help",
-    "subtitle": "Causes, assessment, and management",
+    "subtitle": "Causes, treatment and when to get help",
     "category": "Symptom",
     "keywords": [
       "hip pain",

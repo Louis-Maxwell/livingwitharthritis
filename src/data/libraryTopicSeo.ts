@@ -22,6 +22,8 @@ export interface ExtraSection {
   heading: string;
   body: string;
   bullets?: string[];
+  table?: { caption?: string; headers: string[]; rows: string[][] };
+  afterBullets?: string;
   image?: ExtraSectionImage;
 }
 
@@ -32,6 +34,7 @@ export interface LibraryTopicSeo {
   related?: { label: string; href: string }[];
   extraSections?: ExtraSection[];
   faqs?: { q: string; a: string }[];
+  sources?: { name: string; url: string }[];
 }
 
 export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
@@ -324,17 +327,6 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
   "shoulder-pain": LIBRARY_EXPANSIONS["shoulder-pain"],
   "plantar-fasciitis": LIBRARY_EXPANSIONS["plantar-fasciitis"],
   "osteoporosis": LIBRARY_EXPANSIONS["osteoporosis"],
-  "hip-pain": {
-    title: "Causes of Hip Pain and Treatment: When to Get Help",
-    description:
-      "Hip pain causes, from osteoarthritis and bursitis to referred back pain, plus treatments that can help and signs you should see a GP or get urgent help.",
-    h1: "Hip pain: causes, treatment and when to get help",
-    related: [
-      { label: "Hip arthritis guide", href: "/conditions/hip-arthritis" },
-      { label: "Hip arthritis treatment", href: "/conditions/hip-arthritis/treatment" },
-      { label: "Exercise for arthritis", href: "/guides/exercise" },
-    ],
-  },
   naproxen: {
     title: "Naproxen for arthritis: UK NSAID library note",
     description:
@@ -345,6 +337,30 @@ export const LIBRARY_TOPIC_SEO: Record<string, LibraryTopicSeo> = {
       { label: "Understanding pain", href: "/guides/understanding-pain" },
       { label: "Osteoarthritis guide", href: "/conditions/osteoarthritis" },
       { label: "Diet pillar", href: "/guides/diet" },
+    ],
+  },
+  "hip-pain": {
+    title: "Causes of Hip Pain and Treatment: When to Get Help",
+    description:
+      "Hip pain causes, from osteoarthritis and bursitis to referred back pain, plus treatments that can help and signs you should see a GP or get urgent help.",
+    h1: "Hip pain: causes, treatment and when to get help",
+    related: [
+      { label: "Hip arthritis guide", href: "/conditions/hip-arthritis" },
+      { label: "Hip arthritis treatment", href: "/conditions/hip-arthritis/treatment" },
+      { label: "Hip exercises for osteoarthritis", href: "/guides/hip-exercises-for-osteoarthritis" },
+      { label: "Swimming for hip osteoarthritis", href: "/blog/swimming-exercises-hip-osteoarthritis" },
+    ],
+  },
+  methotrexate: {
+    title: "Methotrexate for Arthritis: Blood Tests and Monitoring",
+    description:
+      "How methotrexate is monitored in the UK: blood tests for blood count, liver and kidneys, plus side effects and questions for your rheumatology team.",
+    h1: "Methotrexate for arthritis: blood tests and monitoring",
+    related: [
+      { label: "DMARDs and methotrexate", href: "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis" },
+      { label: "Turmeric and methotrexate", href: "/blog/turmeric-and-methotrexate-interaction" },
+      { label: "Arthritis blood tests UK", href: "/blog/arthritis-blood-tests-explained-uk" },
+      { label: "Managing methotrexate side effects", href: "/blog/managing-methotrexate-side-effects-practical-tips" },
     ],
   },
   ibuprofen: {

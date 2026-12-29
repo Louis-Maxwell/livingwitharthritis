@@ -15,7 +15,7 @@
   "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "keywords": "lwa, archive, knee, osteoarthritis, arthritis",
   "display_order": 978,
-  "is_published": true,
+  "is_published": false,
   "citations": [
     {
       "label": "NHS arthritis",
