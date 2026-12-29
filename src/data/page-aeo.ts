@@ -484,9 +484,11 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     updatedAt: "2026-12-20",
   }),
   "/guides/benefits-pip": withDefaults({
+    reviewer: undefined,
+    updatedAt: "2026-12-28",
     question: "How to claim PIP for arthritis: step by step",
     answer:
-      "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.",
+      "To claim PIP for arthritis in England or Wales, contact DWP to start a claim, then complete the PIP2 form about how your condition affects daily living or mobility. Return it within one month or request extra time. PIP is not means-tested. In Scotland, apply for Adult Disability Payment instead.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
@@ -522,9 +524,11 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
     ],
   }),
   "/exercises": withDefaults({
+    reviewer: undefined,
+    updatedAt: "2026-12-28",
     question: "What are good free physiotherapy exercises for arthritis at home?",
     answer:
-      "NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.",
+      "Helpful home exercises for arthritis include gentle joint movements, tailored strengthening and low-impact activities such as walking or cycling. For osteoarthritis, NICE recommends exercises suited to your needs, including muscle strength and aerobic fitness. Start at a manageable level, adjust if symptoms worsen and ask a physiotherapist if you need guidance.",
     faqs: [
       { q: "Can I do physio exercises at home without a referral?", a: "Yes, for most people with stable joint pain. The NHS says that in many areas you can refer yourself to community musculoskeletal (MSK) physiotherapy without seeing a GP, and you can start gentle home exercise while you wait." },
       { q: "How often should I do arthritis exercises?", a: "Strength exercises are usually done two or three times a week, with gentle range-of-movement exercises daily, as in our knee routine. NICE NG226 advises exercise tailored to you, so build up slowly and adjust to how your joints respond." },

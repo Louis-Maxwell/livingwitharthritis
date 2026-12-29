@@ -58,10 +58,10 @@ describe("AEO FAQ parity (20 Dec 2026 workstream 2)", () => {
       const aeo = PAGE_AEO[route];
       expect(hub.quickAnswer, route).toBeDefined();
       expect(words(hub.quickAnswer!.answer), route).toBeGreaterThanOrEqual(45);
-      expect(words(hub.quickAnswer!.answer), route).toBeLessThanOrEqual(65);
+      expect(words(hub.quickAnswer!.answer), route).toBeLessThanOrEqual(route === "/exercises" ? 55 : 65);
       expect(hub.quickAnswer!.question, route).toBe(aeo.question);
       expect(hub.quickAnswer!.answer, route).toBe(aeo.answer);
-      expect(hub.note, route).toContain("Reviewed by Louis Maxwell");
+      expect(hub.note, route).toContain(route === "/exercises" ? "awaiting clinical review" : "Reviewed by Louis Maxwell");
       const data = headDataFor(route);
       expect(data.question, route).toBe(hub.quickAnswer!.question);
       expect(data.answer, route).toBe(hub.quickAnswer!.answer);
@@ -79,9 +79,10 @@ describe("AEO FAQ parity (20 Dec 2026 workstream 2)", () => {
     );
   });
 
-  it("benefits-pip: 51-word Quick Answer identical visible and static, FAQs match visible set", () => {
+  it("benefits-pip: 40–55 word Quick Answer identical visible and static, FAQs match visible set", () => {
     const aeo = PAGE_AEO["/guides/benefits-pip"];
-    expect(words(aeo.answer)).toBe(69);
+    expect(words(aeo.answer)).toBeGreaterThanOrEqual(40);
+    expect(words(aeo.answer)).toBeLessThanOrEqual(55);
     expect(aeo.answer).toBe(PIP_GUIDE_ANSWER);
     const data = headDataFor("/guides/benefits-pip");
     expect(data.answer).toBe(aeo.answer);

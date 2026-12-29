@@ -18,7 +18,7 @@ export const APPROVED_HUB_HEADS = Object.fromEntries(Object.entries(pages).map((
   question: page.quickAnswer?.question ?? page.title,
   answer: page.quickAnswer?.answer ?? page.description,
   about: page.title, breadcrumb: page.title,
-  summaryReviewNote: page.note, updatedAt: '2026-11-29', faqs: page.faqs,
+  summaryReviewNote: page.note, updatedAt: page.updatedAt ?? '2026-11-29', faqs: page.faqs,
   bodyHtml: page.sections.map((s,i) => `<section aria-labelledby="hub-section-${i}"><h2 id="hub-section-${i}">${esc(s.heading)}</h2>${s.paragraphs.map(p => `<p>${inline(p)}</p>`).join('')}${(s.links ?? []).map(l => `<p><a href="${esc(l.href)}">${esc(l.label)}</a></p>`).join('')}${s.sources.length ? `<p>Sources</p><ul>${s.sources.map(x => `<li><a href="${esc(x.url)}">${esc(x.name)}</a></li>`).join('')}</ul>` : ''}</section>`).join(''),
   sources: [...new Map(page.sections.flatMap(s => s.sources).map(s => [s.url,s])).values()],
   relatedLinks: [{href:'/conditions/arthritis',label:'Arthritis guide: types, symptoms, causes and treatment'}, ...Object.entries(pages).filter(([r]) => r !== route).map(([href,p]) => ({href,label:p.title}))],

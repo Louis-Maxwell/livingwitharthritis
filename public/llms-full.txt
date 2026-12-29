@@ -25,7 +25,7 @@ Sources: [NHS: living with arthritis](https://www.nhs.uk/conditions/arthritis/);
 ### Exercise for arthritis
 Canonical: https://livingwitharthritis.org.uk/exercises
 
-NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
+Helpful home exercises for arthritis include gentle joint movements, tailored strengthening and low-impact activities such as walking or cycling. For osteoarthritis, NICE recommends exercises suited to your needs, including muscle strength and aerobic fitness. Start at a manageable level, adjust if symptoms worsen and ask a physiotherapist if you need guidance.
 
 Sources: [NHS: joint pain and when to get help](https://www.nhs.uk/symptoms/joint-pain/); [Scotland urgent care](https://www.nhsinform.scot/campaigns/right-care-right-place/); [NHS 111 Wales](https://111.wales.nhs.uk/Calling111.aspx); [Northern Ireland GP out-of-hours](https://www.nidirect.gov.uk/articles/gp-out-hours-service); [Northern Ireland urgent care](https://www.nidirect.gov.uk/articles/urgent-and-emergency-care-services); [NICE NG226: osteoarthritis recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/); [NHS: rheumatoid arthritis and daily life](https://www.nhs.uk/conditions/rheumatoid-arthritis/living-with/); [NHS: hand pain](https://www.nhs.uk/symptoms/hand-pain/); [NHS: sitting exercises](https://www.nhs.uk/live-well/exercise/sitting-exercises/); [Kingston and Richmond NHS: managing an RA flare](https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/rheumatoid-arthritis-ra-flare-self-management)
 
@@ -58,7 +58,7 @@ Sources: [NHS: Arthritis](https://www.nhs.uk/conditions/arthritis/); [NICE NG226
 ### Claiming PIP with arthritis
 Canonical: https://livingwitharthritis.org.uk/guides/benefits-pip
 
-To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 "How your disability affects you" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.
+To claim PIP for arthritis in England or Wales, contact DWP to start a claim, then complete the PIP2 form about how your condition affects daily living or mobility. Return it within one month or request extra time. PIP is not means-tested. In Scotland, apply for Adult Disability Payment instead.
 
 > [!TIP]
 > - PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.
@@ -686,11 +686,11 @@ A: Living With Arthritis is a registered charity in England and Wales, no. 12184
 
 ## Arthritis exercises by joint | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/exercises
-Last updated: 2026-11-29
+Last updated: 2026-12-28
 Clinical review: check the status displayed on the source page.
-Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 14 June 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan.
+Review note: This edition includes a revised Quick Answer, checked against NICE and NHS sources on 28 December 2026 and awaiting clinical review. Published on: 14 June 2026. General information, not a diagnosis or personal treatment plan.
 Q: What are good free physiotherapy exercises for arthritis at home?
-A: NICE NG226 recommends therapeutic exercise tailored to you, such as local muscle strengthening and aerobic fitness, as a core osteoarthritis treatment. The NHS advises regular low-impact activity like walking, swimming or yoga. Start gently, keep effort around 4 out of 10, and build up slowly; next-day soreness means do less, not stop.
+A: Helpful home exercises for arthritis include gentle joint movements, tailored strengthening and low-impact activities such as walking or cycling. For osteoarthritis, NICE recommends exercises suited to your needs, including muscle strength and aerobic fitness. Start at a manageable level, adjust if symptoms worsen and ask a physiotherapist if you need guidance.
 Q: Where should I start if I am new to exercise?
 A: Start with an activity you can manage and build up gradually. Walking, swimming, cycling or a seated routine may be options, depending on your joints and health. For osteoarthritis, NICE recommends exercise tailored to you, including muscle strengthening and aerobic activity. A physiotherapist can help you choose an activity and amount that suit you.
 Q: Can chair exercises be a useful starting point?
@@ -1224,10 +1224,11 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 
 ## How to Claim PIP for Arthritis: Step-by-Step UK Guide
 URL: https://livingwitharthritis.org.uk/guides/benefits-pip
-Last updated: 2026-11-15
+Last updated: 2026-12-28
 Clinical review: check the status displayed on the source page.
+Review note: The revised Quick Answer was checked against GOV.UK on 28 December 2026 and awaits review.
 Q: How to claim PIP for arthritis: step by step
-A: To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 "How your disability affects you" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.
+A: To claim PIP for arthritis in England or Wales, contact DWP to start a claim, then complete the PIP2 form about how your condition affects daily living or mobility. Return it within one month or request extra time. PIP is not means-tested. In Scotland, apply for Adult Disability Payment instead.
 Q: Can I get PIP for arthritis?
 A: Yes, if arthritis makes everyday tasks or getting around difficult on most days, expected to last at least 12 months from when it started. PIP is based on effects, not diagnosis. Check GOV.UK rules.
 Q: What is the PIP new claims phone number?

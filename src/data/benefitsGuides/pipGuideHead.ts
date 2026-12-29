@@ -2,6 +2,7 @@
 // content the page renders, so the static HTML and the React page match.
 import {
   PIP_GUIDE_ANSWER,
+  PIP_GUIDE_ANSWER_NOTE,
   PIP_GUIDE_FAQS,
   PIP_GUIDE_HTML,
   PIP_HOWTO_STEPS,
@@ -32,7 +33,8 @@ export function buildPipGuideHead() {
     answer: PIP_GUIDE_ANSWER,
     keyTakeaways: aeo.takeaways ?? [],
     bodyHtml,
-    updatedAt: "2026-11-15",
+    updatedAt: aeo.updatedAt,
+    summaryReviewNote: PIP_GUIDE_ANSWER_NOTE,
     howTo: {
       name: "How to claim PIP for arthritis",
       description: PIP_GUIDE_ANSWER,

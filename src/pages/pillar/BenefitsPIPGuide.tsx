@@ -10,6 +10,8 @@ import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
+import AnswerBox from "@/components/seo/AnswerBox";
+import { getPageAeo } from "@/data/page-aeo";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import FaqAccordion from "@/components/faq/FaqAccordion";
@@ -28,6 +30,7 @@ import {
   PIP_GUIDE_HTML,
   PIP_GUIDE_META_TITLE,
   PIP_GUIDE_ANSWER,
+  PIP_GUIDE_ANSWER_NOTE,
   PIP_GUIDE_QUICK_ANSWER,
   PIP_GUIDE_TITLE,
   PIP_HOWTO_STEPS,
@@ -145,10 +148,11 @@ export default function BenefitsPIPGuide() {
           title="How to claim PIP for arthritis: step by step"
           subtitle="The phone call, the PIP2 form, the assessment, the decision and how to challenge it, with information about rates and how the points work. Check the linked GOV.UK sources for current rules and amounts."
           badge="Pillar Guide"
+          lead={<div className="quick-answer max-w-3xl"><AnswerBox question={getPageAeo("/guides/benefits-pip")!.question}><p>{PIP_GUIDE_ANSWER}</p></AnswerBox></div>}
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
-          <AeoEnhancement route="/guides/benefits-pip" hideReviewBadge updatedAt="2026-11-11" />
-          <p className="answer-first text-base leading-relaxed mb-4">{PIP_GUIDE_ANSWER}</p>
+          <AeoEnhancement route="/guides/benefits-pip" hideAnswerBox hideReviewBadge updatedAt="2026-12-28" />
+          <p className="text-sm text-muted-foreground">{PIP_GUIDE_ANSWER_NOTE}</p>
           <nav aria-label="PIP claim stages" className="my-6">
             <ol className="space-y-0">
               {[["Check you can claim", "#eligibility"], ["Phone DWP to start", "#claim"], ["Complete the PIP2 form", "#form"], ["Assessment, if invited", "#assessment"], ["Decision and appeals", "#challenge"]].map(([label, href], i) => (
