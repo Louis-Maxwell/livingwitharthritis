@@ -174,9 +174,12 @@ export function isHealthAdviceGuide(route) {
  * Never label translated pages as English or fabricate country/language
  * versions.
  */
-export const HREFLANG_UNIVERSAL_LANGS = ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
+// Every route serves one URL, so every route declares the same single
+// cluster. Regional variants pointing at the same URL are a hreflang
+// conflict, not a broader audience signal.
+export const HREFLANG_UNIVERSAL_LANGS = ["en-GB", "x-default"];
 export const HREFLANG_UK_ONLY_LANGS = ["en-GB", "x-default"];
-export const HREFLANG_DEFAULT_LANGS = ["en", "en-GB", "x-default"];
+export const HREFLANG_DEFAULT_LANGS = ["en-GB", "x-default"];
 export const HREFLANG_MANAGED_LANGS = ["en", "en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
 export const HREFLANG_UK_ONLY_BLOG_CATEGORY = "Benefits, PIP & work";
 export const HREFLANG_UNIVERSAL_BLOG_CATEGORIES = new Set([
