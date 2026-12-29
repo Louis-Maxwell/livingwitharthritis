@@ -13,7 +13,7 @@
   "publisher": {
     "@id": "https://livingwitharthritis.org.uk/#organization"
   },
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-29",
   "isAccessibleForFree": true,
   "keywords": [
     "arthritis charity UK",
@@ -157,6 +157,58 @@
         "turmeric benefits for arthritis",
         "is turmeric safe with arthritis medicines"
       ]
+    },
+    {
+      "topic": "Arthritis helpline and phone support",
+      "targetPage": "https://livingwitharthritis.org.uk/helpline",
+      "queries": [
+        "arthritis helpline uk",
+        "free arthritis helpline to call",
+        "what happens when you call an arthritis helpline",
+        "arthritis support service phone advice uk"
+      ]
+    },
+    {
+      "topic": "UK arthritis helplines compared",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support",
+      "queries": [
+        "which uk arthritis helpline should i call",
+        "arthritis helplines benefits support",
+        "best arthritis helpline for carers"
+      ]
+    },
+    {
+      "topic": "Support after a new arthritis diagnosis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/newly-diagnosed",
+      "queries": [
+        "support available newly diagnosed arthritis uk",
+        "just diagnosed with arthritis where to get support"
+      ]
+    },
+    {
+      "topic": "Gentle hand exercises for arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis",
+      "queries": [
+        "gentle exercises arthritis hands",
+        "hand exercises for arthritis at home"
+      ]
+    },
+    {
+      "topic": "Support for carers of someone with arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk",
+      "queries": [
+        "support for carers arthritis uk",
+        "carer looking after parent with arthritis help"
+      ]
+    },
+    {
+      "topic": "PIP assessment for arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis",
+      "queries": [
+        "how does pip assessment work arthritis",
+        "pip assessment points arthritis uk",
+        "appealing pip decision arthritis advice"
+      ]
     }
   ],
   "mainEntity": {
@@ -236,7 +288,9 @@
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday"],
+            "dayOfWeek": [
+              "Monday"
+            ],
             "opens": "00:00",
             "closes": "00:00",
             "validFrom": "2026-12-28",
@@ -244,7 +298,9 @@
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Friday"],
+            "dayOfWeek": [
+              "Friday"
+            ],
             "opens": "00:00",
             "closes": "00:00",
             "validFrom": "2027-01-01",
