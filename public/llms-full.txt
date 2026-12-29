@@ -11903,6 +11903,28 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/
 
+## Strontium ranelate: why it is no longer available in the UK
+URL: https://livingwitharthritis.org.uk/blog/strontium-ranelate-status
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Strontium ranelate: why it is no longer available in the UK
+A: Strontium ranelate, sold as Protelos, was once a treatment for severe osteoporosis. It was restricted in 2014 because of heart attack and clot risks, and its European marketing authorisation was withdrawn in 2020. It is no longer available on the NHS. If you were taking it, you should have been switched to another medicine.
+> [!NOTE]
+> It was restricted in 2014 because of heart attack and clot risks, and withdrawn from the European market in 2020.
+> [!NOTE]
+> It is not available on the NHS and should not be bought online.
+> [!NOTE]
+> Strontium food supplements are not the same as the medicine and are not a substitute.
+> [!NOTE]
+> If you were on it, ask for a medication review and a current bone health plan.
+Reference: MHRA. Strontium ranelate: cardiovascular risk — https://www.gov.uk/drug-safety-update/strontium-ranelate-cardiovascular-risk
+Reference: EMA. Withdrawal of the marketing authorisation for Osseor in the European Union — https://www.ema.europa.eu/en/documents/public-statement/public-statement-osseor-withdrawal-marketing-authorisation-european-union_en.pdf
+Reference: NICE. Raloxifene and teriparatide for the secondary prevention of osteoporotic fragility fractures (TA161) — https://www.nice.org.uk/guidance/ta161
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: BNF. Strontium ranelate — https://bnf.nice.org.uk/drugs/strontium-ranelate/
+
 ## Sudden Joint Swelling: Causes and When to Seek Help
 URL: https://livingwitharthritis.org.uk/blog/sudden-joint-swelling-causes-and-when-to-seek-help
 Last updated: 2026-10-23
@@ -12631,6 +12653,26 @@ Reference: Public Health Wales: Immunisation and vaccines — https://phw.nhs.wa
 Reference: Northern Ireland: Immunisation and vaccinations — https://www.nidirect.gov.uk/information-and-services/living-well/immunisation-and-vaccinations
 Reference: Northern Ireland: GP out-of-hours — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 Reference: NICE NG100: Information and shared decisions in RA — https://www.nice.org.uk/guidance/ng100/chapter/Recommendations
+
+## Vibration plates for bone density: what the evidence actually shows
+URL: https://livingwitharthritis.org.uk/blog/vibration-plates-bone-density
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Vibration plates for bone density: what the evidence actually shows
+A: Vibration plates produce small, repeated mechanical loads that some studies suggest can nudge bone density upwards. The effect is small, mostly at the spine, and no study has shown that plates prevent fractures. They are not a substitute for osteoporosis medicine in someone at high risk.
+> [!NOTE]
+> Whole-body vibration may produce small gains in spine bone density in postmenopausal women.
+> [!NOTE]
+> Hip effects are inconsistent, and no trial has shown fewer fractures.
+> [!NOTE]
+> NICE does not recommend it as an osteoporosis treatment.
+> [!NOTE]
+> It is not a substitute for medication in someone at high fracture risk.
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: NHS. Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
 
 ## Virtual Physiotherapy for Arthritis: How It Works
 URL: https://livingwitharthritis.org.uk/blog/virtual-physiotherapy-for-arthritis-how-it-works

@@ -2236,3 +2236,7 @@
 /osteonecrosis-of-the-jaw-mronj /blog/osteonecrosis-of-the-jaw-mronj 301
 /primary-hyperparathyroidism /blog/primary-hyperparathyroidism 301
 /romosozumab-evenity /blog/romosozumab-evenity 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/strontium-ranelate-status /blog/strontium-ranelate-status 301
+/vibration-plates-bone-density /blog/vibration-plates-bone-density 301

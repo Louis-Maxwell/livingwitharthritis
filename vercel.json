@@ -9038,6 +9038,16 @@
       "statusCode": 301
     },
     {
+      "source": "/strontium-ranelate-status",
+      "destination": "/blog/strontium-ranelate-status",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-plates-bone-density",
+      "destination": "/blog/vibration-plates-bone-density",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
