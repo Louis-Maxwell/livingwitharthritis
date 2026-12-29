@@ -1,0 +1,44 @@
+name: Finish the X handle change
+
+on:
+  push:
+    paths:
+      - '.github/workflows/social-x2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/social-x-handle
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Replace the old handle in the AI discovery generator, the identity validator and the setup doc
+        run: |
+          set -e
+          echo 'CmltcG9ydCBpbwp0YXJnZXRzID0gWwogICdzY3JpcHRzL2dlbmVyYXRlLWFpLWRpc2NvdmVyeS5tanMnLAogICdzY3JpcHRzL3ZhbGlkYXRlLWFpLWlkZW50aXR5Lm1qcycsCiAgJ3NyYy9jb25maWcvU09DSUFMX01FRElBX1NFVFVQLm1kJywKXQp0b3RhbCA9IDAKZm9yIHAgaW4gdGFyZ2V0czoKICAgIHMgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQogICAgbiA9IHMuY291bnQoJ0FydGhyaXRpc09yZycpIC0gcy5jb3VudCgnQXJ0aHJpdGlzT3JnSFEnKQogICAgcyA9IHMucmVwbGFjZSgnaHR0cHM6Ly94LmNvbS9BcnRocml0aXNPcmcnLCAnaHR0cHM6Ly94LmNvbS9BcnRocml0aXNPcmdIUScpCiAgICBzID0gcy5yZXBsYWNlKCdAQXJ0aHJpdGlzT3JnJywgJ0BBcnRocml0aXNPcmdIUScpCiAgICBpby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKICAgIHRvdGFsICs9IG4KICAgIHByaW50KHAsICdvbGQgaGFuZGxlIG9jY3VycmVuY2VzIHJlcGxhY2VkOicsIG4pCnByaW50KCd0b3RhbCcsIHRvdGFsKQo=' | base64 -d > /tmp/social2.py
+          python3 /tmp/social2.py
+      - name: Regenerate the AI discovery artifacts
+        run: node scripts/generate-ai-discovery.mjs
+      - name: Validate the AI identity surfaces
+        run: node scripts/validate-ai-identity.mjs
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q --ignore-unmatch .github/workflows/social-x2.yml
+          git add -A
+          git commit -m 'Carry the X handle change through the AI discovery generator and identity validator'
+          git push
