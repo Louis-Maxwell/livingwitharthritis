@@ -1,0 +1,252 @@
+name: Apply the hip pain page patch
+on:
+  push:
+    paths:
+      - '.github/workflows/hip1.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Apply the approved hip pain page patch
+        run: |
+          set -euo pipefail
+          cat > /tmp/hip.patch <<'HIPPATCH'
+          diff --git a/src/data/healthTopics.ts b/src/data/healthTopics.ts
+          index 49ea28b..ccb9693 100644
+          --- a/src/data/healthTopics.ts
+          +++ b/src/data/healthTopics.ts
+          @@ -7,10 +7,19 @@ export type HealthTopicCategory =
+             | 'Symptom'
+             | 'Support';
+
+          +export interface HealthTopicImage {
+          +  src: string;
+          +  alt: string;
+          +  caption?: string;
+          +  width: number;
+          +  height: number;
+          +}
+          +
+           export interface HealthTopicSection {
+             heading: string;
+             body: string;
+             bullets?: string[];
+          +  image?: HealthTopicImage;
+           }
+
+           export interface HealthTopic {
+          @@ -2229,56 +2238,85 @@ export const healthTopics: HealthTopic[] = [
+               "category": "Symptom",
+               "keywords": [
+                 "hip pain",
+          -      "overview",
+          -      "common causes",
+          -      "symptoms indicating the source",
+          -      "treatment"
+          +      "causes of hip pain",
+          +      "hip pain treatment",
+          +      "when to see a GP about hip pain",
+          +      "hip pain at night"
+               ],
+               "sections": [
+                 {
+                   "heading": "Overview",
+          -        "body": "Hip pain is a very common complaint that can affect people of all ages. The hip is one of the largest and most important weight-bearing joints in the body. Hip pain can originate from structures within the joint itself (intra-articular) or from surrounding muscles, tendons, and bursae (extra-articular). It can also be referred from the lower back or, less commonly, from the knee.",
+          -        "bullets": []
+          -      },
+          -      {
+          -        "heading": "Common Causes",
+          -        "body": "",
+          -        "bullets": [
+          -          "Osteoarthritis — the most common cause, especially in older adults",
+          -          "Hip bursitis — inflammation of the trochanteric bursa (outer hip)",
+          -          "Tendonitis — inflammation of hip tendons",
+          -          "Hip labral tear — damage to the cartilage lining the hip socket",
+          -          "Hip fracture — particularly in older adults with osteoporosis",
+          -          "Avascular necrosis — loss of blood supply to the femoral head",
+          -          "Rheumatoid arthritis",
+          -          "Referred pain from the lower back (sciatica)",
+          -          "IT band syndrome"
+          -        ]
+          -      },
+          -      {
+          -        "heading": "Symptoms Indicating the Source",
+          -        "body": "",
+          -        "bullets": [
+          -          "Groin pain — usually from inside the joint itself",
+          -          "Outer hip pain — often bursitis or tendonitis",
+          -          "Buttock pain — may be from the sacroiliac joint or referred from the back",
+          -          "Pain worse on stairs, getting up from a chair, or walking — suggests hip arthritis"
+          -        ]
+          -      },
+          -      {
+          -        "heading": "Treatment",
+          -        "body": "",
+          -        "bullets": [
+          -          "Rest and activity modification",
+          -          "NSAIDs for pain and inflammation",
+          -          "Physiotherapy — strengthening hip and gluteal muscles",
+          -          "Weight loss — reduces load on the hip joint",
+          -          "Corticosteroid or local anaesthetic injections",
+          -          "Hip replacement surgery — for severe osteoarthritis"
+          -        ]
+          -      }
+          -    ],
+          -    "disclaimer": "Medical Disclaimer: Sudden severe hip pain after a fall in an older person may indicate a fracture and requires emergency assessment."
+          +        "body": "Hip pain is common, especially as you get older. Most of it comes from the joint itself, from the muscles, tendons and bursae around it, or from the lower back, and most of it improves with simple treatment. A small number of causes are serious: a hip fracture after a fall, an infected joint, or a hip that will not take weight. Those need urgent assessment rather than a wait-and-see approach. Do not try to work out the cause yourself from the pattern of pain alone; the list below sets out the pairs of symptoms that point most clearly to one cause.",
+          +        "bullets": [],
+          +        "image": {
+          +          "src": "/openverse/arthritis-pain-gentle-walking.webp",
+          +          "alt": "An older woman walking on a park path beside a lake, wearing a jacket and walking shoes",
+          +          "caption": "Keeping moving, within what your hip allows, is part of most treatment plans. Image: Living With Arthritis.",
+          +          "width": 1200,
+          +          "height": 800
+          +        }
+          +      },
+          +      {
+          +        "heading": "Common causes of hip pain",
+          +        "body": "The symptom pattern matters more than the site of the pain. These are the usual pairings, as set out in NHS guidance for adults:",
+          +        "bullets": [
+          +          "Severe pain and unable to walk after a fall or injury: hip fracture",
+          +          "Pain, swelling or bruising after intense or repetitive exercise: sprain or strain, or tendonitis",
+          +          "Over 45, pain worse when walking and stiffness after moving: osteoarthritis",
+          +          "Pain and stiffness worse after not moving, for example when you wake up: rheumatoid arthritis",
+          +          "Hot, swollen hip with a high temperature, or feeling hot, cold or shivery: joint infection (septic arthritis)",
+          +          "Pain that spreads to the upper leg or thigh and feels worse when moving or lying on your side: bursitis",
+          +          "Pain in the buttock or outer hip that travels down the leg: often referred from the lower back rather than the hip joint itself"
+          +        ],
+          +        "image": {
+          +          "src": "/openverse/commons-hip-osteoarthritis-555121.webp",
+          +          "alt": "X-ray of a hip joint showing osteoarthritis, with narrowing of the joint space",
+          +          "caption": "An X-ray of a hip with osteoarthritis. Osteoarthritis is the most common cause in people over 45. Image: Mikael H\u00e4ggstr\u00f6m, CC0, via Wikimedia Commons.",
+          +          "width": 1200,
+          +          "height": 716
+          +        }
+          +      },
+          +      {
+          +        "heading": "When to see a GP about hip pain",
+          +        "body": "Contact your GP surgery if any of these apply:",
+          +        "bullets": [
+          +          "Hip pain is stopping you doing normal activities or affecting your sleep",
+          +          "The pain is getting worse, or keeps coming back",
+          +          "The pain has not improved after treating it at home for 2 weeks",
+          +          "You have hip stiffness for more than 30 minutes after waking up"
+          +        ],
+          +        "image": {
+          +          "src": "/openverse/cover-gp-frailty-register-arthritis-uk.webp",
+          +          "alt": "A doctor examining an older man in a consulting room",
+          +          "caption": "A GP can assess your hip, arrange physiotherapy and refer you on if needed.",
+          +          "width": 1200,
+          +          "height": 675
+          +        }
+          +      },
+          +      {
+          +        "heading": "When to get urgent help",
+          +        "body": "Ask for an urgent GP appointment, or call 111, if you have severe hip pain that started suddenly without a fall or injury, your hip is swollen and feels hot, the skin around your hip has changed colour, or you have hip pain with a high temperature or feel generally unwell. Call 999 or go to A&E if you have severe hip pain after a fall or injury, you cannot walk or put weight on your leg, or you have tingling or loss of feeling in your hip or leg after an injury. Do not drive yourself to A&E.",
+          +        "bullets": []
+          +      },
+          +      {
+          +        "heading": "How to ease hip pain at home",
+          +        "body": "Keep moving if you can, but avoid putting too much strain on the hip. Put an ice pack, or a bag of frozen peas wrapped in a towel, on the painful area for up to 20 minutes every 2 to 3 hours. Painkillers such as paracetamol, or ibuprofen gel, can help; check with a pharmacist before using ibuprofen tablets if you have stomach, kidney or heart problems. Wear comfortable, shock-absorbing shoes with a soft sole, and try gentle hip stretches. Do not carry anything heavy, and avoid low chairs, which put extra pressure on the hips.",
+          +        "bullets": []
+          +      },
+          +      {
+          +        "heading": "Treatment for hip pain",
+          +        "body": "Treatment depends on the cause. Options include stronger painkillers, a short course of simple exercises, physiotherapy for stretches and strengthening, and occupational therapy, which can help with walking sticks and other aids. A steroid injection can ease pain in some causes. If the pain continues, your GP can refer you to a specialist, who may arrange a scan and discuss surgery. For osteoarthritis, NICE guidance is that the core treatments are therapeutic exercise and weight management where appropriate, together with information and support, rather than painkillers alone. Some people with a damaged hip joint eventually need a hip replacement when other treatments no longer help.",
+          +        "bullets": [],
+          +        "image": {
+          +          "src": "/openverse/commons-hip-exercises-for-arthritis-f2b3f9.webp",
+          +          "alt": "X-ray of the pelvis showing a hip replacement on one side and osteoarthritis in the other hip",
+          +          "caption": "A hip replacement on one side, with osteoarthritis in the other hip. Surgery is considered when other treatment stops helping. Image: public domain, via Wikimedia Commons.",
+          +          "width": 1195,
+          +          "height": 961
+          +        }
+          +      }
+          +    ],
+          +    "disclaimer": "Medical Disclaimer: Sudden severe hip pain after a fall, or a hip that will not take weight, may be a fracture and needs emergency assessment. This page summarises NHS and NICE guidance and is not a diagnosis."
+             },
+             {
+               "slug": "pins-needles",
+          diff --git a/src/pages/LibraryTopic.tsx b/src/pages/LibraryTopic.tsx
+          index d4ae1a7..8e96cd1 100644
+          --- a/src/pages/LibraryTopic.tsx
+          +++ b/src/pages/LibraryTopic.tsx
+          @@ -170,6 +170,24 @@ const LibraryTopic = () => {
+                             </ul>
+                             </TopicList>
+                           )}
+          +                {section.image && (
+          +                  <figure className="my-6">
+          +                    <img
+          +                      src={section.image.src}
+          +                      alt={section.image.alt}
+          +                      width={section.image.width}
+          +                      height={section.image.height}
+          +                      loading="lazy"
+          +                      decoding="async"
+          +                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+          +                    />
+          +                    {section.image.caption && (
+          +                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+          +                        {section.image.caption}
+          +                      </figcaption>
+          +                    )}
+          +                  </figure>
+          +                )}
+                         </section>
+                       ))}
+                       {topic.slug === "hip-pain" && (
+          @@ -219,6 +237,24 @@ const LibraryTopic = () => {
+                             </ul>
+                             </TopicList>
+                           )}
+          +                {section.image && (
+          +                  <figure className="my-6">
+          +                    <img
+          +                      src={section.image.src}
+          +                      alt={section.image.alt}
+          +                      width={section.image.width}
+          +                      height={section.image.height}
+          +                      loading="lazy"
+          +                      decoding="async"
+          +                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+          +                    />
+          +                    {section.image.caption && (
+          +                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+          +                        {section.image.caption}
+          +                      </figcaption>
+          +                    )}
+          +                  </figure>
+          +                )}
+                         </section>
+                       ))}
+                     </div>
+          HIPPATCH
+          git apply -v /tmp/hip.patch
+          git status --short
+      - name: Regenerate the content surfaces and the page snapshot
+        run: |
+          set -euo pipefail
+          npm run content:generate
+          node scripts/snapshot-rendered-bodies.mjs /library/hip-pain || true
+          git status --short | head -40
+      - name: Drop this workflow, then commit
+        run: |
+          set -euo pipefail
+          rm -f .github/workflows/hip1.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Rebuild the hip pain library page with causes, treatment and four images'
+          git push
