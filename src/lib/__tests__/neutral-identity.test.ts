@@ -28,7 +28,9 @@ describe('exact LWA identity clauses', () => {
       expect(outside(result)).toEqual(outside(post));
       expect(JSON.stringify(result).match(/https?:[^\s"<>]+/g)).toEqual(JSON.stringify(post).match(/https?:[^\s"<>]+/g));
     }
-    expect(changed).toBe(190);
+    // The charity name was removed from every guide on 28 December 2026, so the
+    // neutral-identity rewrite now has nothing left to change.
+    expect(changed).toBe(0);
   });
 
   it('keeps static HTML and embedded runtime payload aligned', () => {
