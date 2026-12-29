@@ -715,9 +715,17 @@ async function main() {
   const extraHeadDates = ["scripts/condition-head-data.json", "scripts/library-head-data.json",
     "scripts/editorial-head-data.json"].map(headDataLastmods);
 
-  function lastmodFor(path: string, extra?: string): string | undefined {
+  function lastmodFor(
+    path: string,
+    extra?: string,
+    options?: { ignoreGit?: boolean },
+  ): string | undefined {
     const file = sourceFileFor(path, routeFiles);
-    const git = file ? asIsoDate(gitDates.get(file)) : undefined;
+    // A shared source file (a data table or a page template) is re-dated by
+    // every commit that touches it, so its git date is not evidence that this
+    // particular page changed. Callers that have a real content date pass
+    // ignoreGit and keep lastmod on the content, not the commit.
+    const git = options?.ignoreGit ? undefined : file ? asIsoDate(gitDates.get(file)) : undefined;
     const review = (reviewRecordFor(path) as { lastReviewed?: string } | null)?.lastReviewed;
     // Newest evidenced date wins; the previously published date is a floor
     // so a shallow build cannot move lastmod backwards or flatten it.
@@ -823,7 +831,9 @@ async function main() {
   }
   for (const slug of libraryTopicSlugs()) {
     const path = `/library/${slug}`;
-    const lastmod = lastmodFor(path);
+    // Library topics live in one shared data file, so take lastmod from the
+    // recorded review date (and the previous sitemap floor), never the commit.
+    const lastmod = lastmodFor(path, undefined, { ignoreGit: true });
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
