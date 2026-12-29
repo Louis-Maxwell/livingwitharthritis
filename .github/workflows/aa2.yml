@@ -1,0 +1,21 @@
+name: aa-reorder
+on:
+  push:
+    paths:
+      - '.github/workflows/aa2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply patch
+        run: |
+          echo 'ZGlmZiAtLWdpdCBhL3NyYy9kYXRhL3RvcGljQ2x1c3RlcnMudHMgYi9zcmMvZGF0YS90b3BpY0NsdXN0ZXJzLnRzCi0tLSBhL3NyYy9kYXRhL3RvcGljQ2x1c3RlcnMudHMKKysrIGIvc3JjL2RhdGEvdG9waWNDbHVzdGVycy50cwpAQCAtNDc1LDggKzQ3NSw4IEBACiAgICAgICAiL2Jsb2cvY2FyZXJzLWFsbG93YW5jZS1oZWxwLWlmLXlvdS1jYXJlLWZvci1zb21lb25lIiwKICAgICAgICIvYmxvZy9jYXJlcnMtYXNzZXNzbWVudC1hcnRocml0aXMtZnJhaWx0eS11ayIsCiAgICAgICAiL2Jsb2cvYXR0ZW5kYW5jZS1hbGxvd2FuY2UtYXJ0aHJpdGlzLWZyYWlsdHktdWsiLAotICAgICAgIi9ibG9nL3doYXQtaXMtYXR0ZW5kYW5jZS1hbGxvd2FuY2UiLAogICAgICAgIi9ibG9nL2FydGhyaXRpcy1hbmQtd29yay11ayIsCisgICAgICAiL2Jsb2cvd2hhdC1pcy1hdHRlbmRhbmNlLWFsbG93YW5jZSIsCiAgICAgICAiL2Jsb2cvYWNjZXNzLXRvLXdvcmstc2NoZW1lLWFydGhyaXRpcy1ndWlkZSIsCiAgICAgICAiL2xpYnJhcnkvYWNjZXNzLXRvLXdvcmsiLAogICAgICAgIi9ndWlkZXMvZGlzYWJpbGl0eS1zdXBwb3J0IiwK' | base64 -d > /tmp/fix.patch
+          git apply --whitespace=nowarn /tmp/fix.patch || (cat /tmp/fix.patch; exit 1)
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git add -A
+          git commit -m "PIP cluster: keep the two champion spokes inside the guarded first eleven"
+          git push
