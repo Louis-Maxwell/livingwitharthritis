@@ -8613,6 +8613,11 @@
       "statusCode": 301
     },
     {
+      "source": "/talking-to-an-older-relative-about-frailty",
+      "destination": "/blog/talking-to-an-older-relative-about-frailty",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
