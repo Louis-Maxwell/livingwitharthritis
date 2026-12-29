@@ -19,6 +19,12 @@ interface EducationalDisclaimerBoxProps {
   reviewStatus?: BlogReviewStatus;
   /** Line shown when pending (defaults to the blog byline). */
   pendingText?: string;
+  /**
+   * Render the clinical-review line. Off on /blog/* routes, where the article's
+   * own recorded review statement (last reviewed / next review) is the single
+   * source of truth and a second byline would contradict its dates.
+   */
+  showReview?: boolean;
   className?: string;
 }
 
@@ -32,6 +38,7 @@ export default function EducationalDisclaimerBox({
   reviewer = (REVIEW_BLOCK as { reviewer: string }).reviewer,
   reviewStatus = "reviewed",
   pendingText = PENDING_REVIEW_TEXT,
+  showReview = true,
   className = "",
 }: EducationalDisclaimerBoxProps) {
   const hasDate = Boolean(lastReviewed && /^\d{4}-\d{2}-\d{2}/.test(lastReviewed));
@@ -57,7 +64,7 @@ export default function EducationalDisclaimerBox({
       <div className="flex items-start gap-3">
         <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
         <div className="space-y-2">
-          {effectiveStatus === "pending" ? (
+          {!showReview ? null : effectiveStatus === "pending" ? (
             <p className="font-semibold text-foreground" data-testid="review-status-pending">
               {pendingText}
             </p>
