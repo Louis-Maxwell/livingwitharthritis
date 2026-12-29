@@ -43,7 +43,9 @@ for (const path of targets) {
     await expect(page.locator("html")).toHaveAttribute("data-shared", expected);
     for (const [network, key] of [["Facebook", "u"], ["LinkedIn", "url"], ["X", "url"], ["Pinterest", "url"]] as const) {
       const href = await widget.getByRole("link", { name: `Share on ${network}`, exact: true }).getAttribute("href");
-      expect(new URL(href!).searchParams.get(key)).toBe(expected);
+      const shared = new URL(new URL(href!).searchParams.get(key)!);
+expect(shared.origin + shared.pathname).toBe(expected);
+expect(shared.searchParams.get("utm_medium")).toBe("social_share");
     }
     for (const [network, key] of [["WhatsApp", "text"], ["Bluesky", "text"], ["Email", "body"]] as const) {
       const href = await widget.getByRole("link", { name: `Share on ${network}`, exact: true }).getAttribute("href");
