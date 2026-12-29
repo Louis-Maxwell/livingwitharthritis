@@ -11934,6 +11934,27 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
+## When an Older Relative Is Slowing Down: How to Start a Conversation About Frailty
+URL: https://livingwitharthritis.org.uk/blog/talking-to-an-older-relative-about-frailty
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: When an Older Relative Is Slowing Down: How to Start a Conversation About Frailty
+A: If an older relative seems to be slowing down, start with a gentle conversation about the specific changes you have noticed rather than telling them they are frail. Ask how they feel, listen without rushing to fix everything, and explore what would help them stay safe, confident and independent. If changes are persistent, getting worse or affecting daily life, encourage them to speak to their GP.
+> [!NOTE]
+> Talk about specific changes, not the label.
+> [!NOTE]
+> Choose a calm, private moment and ask permission to talk.
+> [!NOTE]
+> Listen to their concerns and keep the goal on independence.
+> [!NOTE]
+> Encourage a GP conversation when changes persist, worsen or affect daily life.
+Reference: NICE. Shared decision making. NG197 — https://www.nice.org.uk/guidance/ng197
+Reference: NICE. Multimorbidity: clinical assessment and management. NG56 — https://www.nice.org.uk/guidance/ng56
+Reference: NHS. Frailty — https://www.nhs.uk/conditions/frailty/
+Reference: British Geriatrics Society. Fit for Frailty — https://www.bgs.org.uk/resources/resource-series/fit-for-frailty
+
 ## Talking to Children About Your Arthritis
 URL: https://livingwitharthritis.org.uk/blog/talking-to-children-about-your-arthritis
 Last updated: 2026-09-05

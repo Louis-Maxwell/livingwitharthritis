@@ -9,7 +9,7 @@ import Header from "@/components/Header";
 import SeoHead from "@/components/SeoHead";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { COMPARISON_ROUTES } from "@/data/comparison-routes.generated";
-import { getComparisonArticle, COMPARISON_META_DESCRIPTIONS } from "@/data/comparison-content";
+import { getComparisonArticle, getComparisonEvidence, COMPARISON_META_DESCRIPTIONS } from "@/data/comparison-content";
 import { OARA_COMPARISON_ROUTE, OARA_COMPARISON_SOURCES } from "@/data/oaraComparisonSources";
 import { TOPICAL_NSAID_COMPARISON_COPY } from "@/data/topicalNsaidComparisonCopy";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
@@ -58,10 +58,14 @@ function StandardComparisonPage() {
   }
 
   const article = getComparisonArticle(path);
+  const evidence = getComparisonEvidence(path);
   const isOara = path === OARA_COMPARISON_ROUTE;
-  const revisionDate = article?.editorialUpdatedAt ?? (isOara ? undefined : LAST_REVIEWED_ISO);
+  const revisionDate = article?.editorialUpdatedAt ?? evidence?.updated ?? (isOara ? undefined : LAST_REVIEWED_ISO);
   const revisionLabel = revisionDate ? new Date(revisionDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : undefined;
   const isEditorialUpdate = Boolean(article?.editorialUpdatedAt);
+  // Pages whose content is the evidence blocks added on 29 December 2026 have not
+  // had a clinical review, so they show the date the content changed, not a review date.
+  const isEvidencePage = Boolean(evidence) && !article;
   const a = article?.optionA.name ?? prettify(parsed.a);
   const b = article?.optionB.name ?? prettify(parsed.b);
   const context = parsed.context ? prettify(parsed.context) : undefined;
@@ -151,9 +155,9 @@ function StandardComparisonPage() {
             updatedAt={revisionDate}
           />
           {revisionDate && <p className="text-xs text-muted-foreground mb-4">
-            {isEditorialUpdate ? "Editorial update " : "Last reviewed "}
+            {isEvidencePage ? "Updated " : isEditorialUpdate ? "Editorial update " : "Last reviewed "}
             <time dateTime={revisionDate} className="font-medium text-foreground/80">
-              {isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
+              {isEvidencePage || isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
             </time>
             {isEditorialUpdate && ". Earlier review dates do not attest to this revision."}
           </p>}
@@ -171,7 +175,7 @@ function StandardComparisonPage() {
             {(article ? [article.optionA, article.optionB] : [
               { name: a } as const,
               { name: b } as const,
-            ]).map((opt) => (
+            ]).map((opt, optIndex) => (
               <section
                 key={opt.name}
                 className="rounded-2xl border border-border bg-white shadow-sm p-6"
@@ -185,6 +189,14 @@ function StandardComparisonPage() {
                     <li><strong>{isEditorialUpdate ? "UK guidance:" : "UK healthcare availability:"}</strong> {opt.nhs}</li>
                     <li><strong>{isEditorialUpdate ? "Cost:" : "Typical UK cost:"}</strong> {opt.cost}</li>
                   </ul>
+                ) : evidence?.options[optIndex] ? (
+                  <div className="space-y-3">
+                    {evidence.options[optIndex].paragraphs.map((paragraph, i) => (
+                      <p key={i} className="text-base leading-relaxed text-foreground/90">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
                 ) : (
                   <p className="text-sm text-muted-foreground">
                     Detailed evidence for {opt.name} is being written by our clinical
