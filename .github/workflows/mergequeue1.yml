@@ -10,7 +10,7 @@ permissions:
 jobs:
   merge:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - name: Attempt the merge and report the answer on the pull request
         env:
@@ -18,10 +18,10 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           set +e
-          PR=1127
-          info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable, .mergeable_state, .head.sha')
-          echo "$info"
-          out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
-          echo "MERGE RESULT: $out"
-          body=$(printf 'merge probe at %s\n\nstate: %s\n\nresult: %s' "$(date -u +%H:%M:%SZ)" "$(echo "$info" | tr '\n' ' ')" "$out")
-          gh pr comment "$PR" --body "$body" || true
+          for PR in 1127 1128; do
+            info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " mergeable=" + (.mergeable|tostring)')
+            out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
+            echo "PR $PR state=$info result=$out"
+            body=$(printf 'merge attempt %s\n\nstate: %s\n\nresult: %s' "$(date -u +%H:%M:%SZ)" "$info" "$out")
+            gh pr comment "$PR" --body "$body" || true
+          done
