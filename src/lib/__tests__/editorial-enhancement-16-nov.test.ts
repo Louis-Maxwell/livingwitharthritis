@@ -34,7 +34,8 @@ describe("17 editorial enhancements", () => {
         expect(post.content.length).toBeGreaterThan(5000);
       } else {
         const supplement = read("src/data/kneeEditorialEnhancement.json");
-        expect(supplement.note).toContain("not yet had a fresh clinical review");
+        expect(supplement.note).toContain("Clinically reviewed by Louis Maxwell on 28 December 2026");
+        expect(supplement.note).not.toContain("not yet had a fresh clinical review");
         expect(supplement.html).toContain("What to avoid");
         expect(fs.readFileSync("src/pages/guides/KneeExercisesForOsteoarthritis.tsx", "utf8")).toContain("kneeEditorialEnhancement.html");
         expect(fs.readFileSync("scripts/inject-canonicals.mjs", "utf8")).toContain("knee-editorial-supplement");

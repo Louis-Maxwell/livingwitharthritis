@@ -60,13 +60,13 @@ const cases = [
     ],
     links: [
       "/blog/bone-protection-steroids-arthritis-frailty-uk",
-      "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
+      "/blog/osteoporosis-vs-arthritis-what-s-the-difference",
       "/blog/vitamin-d-winter-arthritis-frailty-uk",
       "/blog/falls-clinic-arthritis-what-to-expect-uk",
       "/blog/strength-training-arthritis-beginners",
       "/blog/living-alone-falls-plan-arthritis-uk",
     ],
-    early: ["/blog/bone-protection-steroids-arthritis-frailty-uk", "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference"],
+    early: ["/blog/bone-protection-steroids-arthritis-frailty-uk", "/blog/osteoporosis-vs-arthritis-what-s-the-difference"],
     must: [/usually causes no obvious symptoms/, /DEXA scan/, /fracture liaison service/, /Do not drive yourself/],
   },
   {
