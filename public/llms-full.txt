@@ -8676,21 +8676,6 @@ Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physio
 Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
 
-## Polymyalgia Rheumatica: Symptoms and Treatment
-URL: https://livingwitharthritis.org.uk/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment
-Last updated: 2026-10-23
-Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Polymyalgia Rheumatica: Symptoms and Treatment
-A: Polymyalgia rheumatica (PMR) is an inflammatory condition that causes pain and stiffness in the shoulders, neck and hips, usually in people over 50. Stiffness is worst in the morning and can make it hard to get out of bed or lift your arms. It is treated with steroid tablets, which usually work quickly.
-Reference: NHS: Polymyalgia rheumatica — https://www.nhs.uk/conditions/polymyalgia-rheumatica/
-Reference: NHS: Temporal arteritis (giant cell arteritis) — https://www.nhs.uk/conditions/temporal-arteritis/
-Reference: NHS: Steroids — https://www.nhs.uk/medicines/steroids/
-Reference: NHS: Prednisolone — https://www.nhs.uk/medicines/prednisolone/
-Reference: NICE CG146: Osteoporosis — assessing the risk of fragility fracture — https://www.nice.org.uk/guidance/cg146
-Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
-
 ## Psoriatic Arthritis: Early Signs and Treatment
 URL: https://livingwitharthritis.org.uk/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment
 Last updated: 2026-10-23
@@ -10200,6 +10185,10 @@ Reference: NHS: Corns and calluses — https://www.nhs.uk/conditions/corns-and-c
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Polymyalgia rheumatica: an A to Z guide (UK)
+URL: https://livingwitharthritis.org.uk/blog/polymyalgia-rheumatica-a-to-z
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## After a hip replacement: coming home when you are frail (UK)
 URL: https://livingwitharthritis.org.uk/blog/post-hip-replacement-frailty-home-uk
@@ -11891,6 +11880,7 @@ Reference: NICE NG226: Osteoarthritis recommendations, including exercise — ht
 Reference: Cochrane: Aquatic exercise for people with osteoarthritis in the knee or hip — https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip
 Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis treatment, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
+Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 
 ## Swimming for Arthritis: A Complete Guide
 URL: https://livingwitharthritis.org.uk/blog/swimming-for-arthritis

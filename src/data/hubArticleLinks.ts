@@ -38,7 +38,6 @@ export const ARCHIVE_GUIDE_LINKS: HubArticleLink[] = [
   { slug: "lwa-archive-new-treatments-for-arthritis", title: "New Treatments for Arthritis", category: "Treatments & medicines" },
   { slug: "lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference", title: "Osteoporosis vs Arthritis: What's the Difference?", category: "Conditions" },
   { slug: "lwa-archive-pilates-for-arthritis", title: "Pilates for Arthritis", category: "Exercise & movement" },
-  { slug: "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment", title: "Polymyalgia Rheumatica: Symptoms and Treatment", category: "Treatments & medicines" },
   { slug: "lwa-archive-psoriatic-arthritis-early-signs-and-treatment", title: "Psoriatic Arthritis: Early Signs and Treatment", category: "Treatments & medicines" },
   { slug: "lwa-archive-reactive-arthritis-causes-symptoms-and-recovery", title: "Reactive Arthritis: Causes, Symptoms and Recovery", category: "Conditions" },
   { slug: "lwa-archive-reduced-mobility", title: "Reduced Mobility", category: "Exercise & movement" },

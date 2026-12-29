@@ -1118,7 +1118,7 @@
 /lwa-archive-septic-arthritis-symptoms-and-emergency-treatment /blog/septic-arthritis-hot-swollen-joint-emergency 301
 /lwa-archive-juvenile-idiopathic-arthritis-arthritis-in-children /blog/juvenile-arthritis-uk 301
 /lwa-archive-lupus-and-arthritis-understanding-joint-symptoms /blog/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms 301
-/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment 301
+/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment /blog/polymyalgia-rheumatica-a-to-z 301
 /lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference /blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference 301
 /lwa-archive-cauda-equina-syndrome-symptoms-red-flags-and-emergency-treatment /blog/cauda-equina-warning-signs-uk 301
 /lwa-archive-septic-joint-recognising-a-joint-infection /blog/septic-arthritis-hot-swollen-joint-emergency 301
@@ -1602,7 +1602,7 @@
 /blog/living-with-osteoarthritis-everyday-ways-to-stay-active /blog/walking-with-arthritis-start-build-up-keep-going 301
 /blog/medical-management-of-arthritis /blog/arthritis-medication-guide 301
 /blog/pip-for-arthritis-eligibility /blog/pip-for-arthritis-uk 301
-/blog/polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment 301
+/blog/polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/polymyalgia-rheumatica-a-to-z 301
 /blog/pregnancy-and-arthritis /blog/pregnancy-and-arthritis-what-uk-guidelines-recommend 301
 /blog/protein-and-joint-pain-what-you-need-to-know /blog/protein-requirements-arthritis-uk 301
 /blog/psoriatic-arthritis-in-the-uk-symptoms-and-support /blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment 301
@@ -2051,7 +2051,7 @@
 /living-with-osteoarthritis-everyday-ways-to-stay-active /blog/walking-with-arthritis-start-build-up-keep-going 301
 /medical-management-of-arthritis /blog/arthritis-medication-guide 301
 /pip-for-arthritis-eligibility /blog/pip-for-arthritis-uk 301
-/polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment 301
+/polymyalgia-rheumatica-alternatives-and-safe-treatment /blog/polymyalgia-rheumatica-a-to-z 301
 /pregnancy-and-arthritis /blog/pregnancy-and-arthritis-what-uk-guidelines-recommend 301
 /protein-and-joint-pain-what-you-need-to-know /blog/protein-requirements-arthritis-uk 301
 /psoriatic-arthritis-in-the-uk-symptoms-and-support /blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment 301
@@ -2139,3 +2139,7 @@
 /balance-exercises-to-prevent-falls /blog/balance-exercises-to-prevent-falls 301
 /falls /blog/falls 301
 /preventing-falls-at-home /blog/preventing-falls-at-home 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment /blog/polymyalgia-rheumatica-a-to-z 301
+/polymyalgia-rheumatica-a-to-z /blog/polymyalgia-rheumatica-a-to-z 301

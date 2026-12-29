@@ -4189,7 +4189,7 @@
     },
     {
       "source": "/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
@@ -6404,7 +6404,7 @@
     },
     {
       "source": "/blog/polymyalgia-rheumatica-alternatives-and-safe-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
@@ -8329,7 +8329,7 @@
     },
     {
       "source": "/polymyalgia-rheumatica-alternatives-and-safe-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
@@ -8600,6 +8600,16 @@
     {
       "source": "/preventing-falls-at-home",
       "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
+      "statusCode": 301
+    },
+    {
+      "source": "/polymyalgia-rheumatica-a-to-z",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {

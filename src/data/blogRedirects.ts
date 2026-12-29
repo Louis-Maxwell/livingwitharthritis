@@ -3,6 +3,9 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // PMR consolidation (28 Dec 2026): the new A to Z guide replaces the short
+  // archive post. Maxwell approved removing the old one.
+  "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment": "polymyalgia-rheumatica-a-to-z",
   // Falls consolidation (28 Dec 2026): the three new falls guides replace the older
   // frail-adults guide. Maxwell approved the redirect.
   "preventing-falls-guide-frail-adults": "preventing-falls-at-home",
@@ -255,7 +258,7 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "living-with-osteoarthritis-everyday-ways-to-stay-active": "walking-with-arthritis-start-build-up-keep-going",
   "medical-management-of-arthritis": "arthritis-medication-guide",
   "pip-for-arthritis-eligibility": "pip-for-arthritis-uk",
-  "polymyalgia-rheumatica-alternatives-and-safe-treatment": "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+  "polymyalgia-rheumatica-alternatives-and-safe-treatment": "polymyalgia-rheumatica-a-to-z",
   "pregnancy-and-arthritis": "pregnancy-and-arthritis-what-uk-guidelines-recommend",
   "protein-and-joint-pain-what-you-need-to-know": "protein-requirements-arthritis-uk",
   "psoriatic-arthritis-in-the-uk-symptoms-and-support": "lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
