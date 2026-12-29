@@ -170,6 +170,24 @@ const LibraryTopic = () => {
                   </ul>
                   </TopicList>
                 )}
+                {section.image && (
+                  <figure className="my-6">
+                    <img
+                      src={section.image.src}
+                      alt={section.image.alt}
+                      width={section.image.width}
+                      height={section.image.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+                    />
+                    {section.image.caption && (
+                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+                        {section.image.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                )}
               </section>
             ))}
             {topic.slug === "hip-pain" && (
@@ -218,6 +236,24 @@ const LibraryTopic = () => {
                     ))}
                   </ul>
                   </TopicList>
+                )}
+                {section.image && (
+                  <figure className="my-6">
+                    <img
+                      src={section.image.src}
+                      alt={section.image.alt}
+                      width={section.image.width}
+                      height={section.image.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+                    />
+                    {section.image.caption && (
+                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+                        {section.image.caption}
+                      </figcaption>
+                    )}
+                  </figure>
                 )}
               </section>
             ))}
