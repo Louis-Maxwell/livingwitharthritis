@@ -1,0 +1,40 @@
+{
+  "slug": "osteomalacia-symptoms-treatment",
+  "title": "Osteomalacia: bone pain from low vitamin D",
+  "meta_title": "Osteomalacia: bone pain from low vitamin D",
+  "meta_description": "Osteomalacia softens bones when vitamin D stays low for a long time. The symptoms, the blood tests that confirm it, and how it is treated.",
+  "excerpt": "Osteomalacia is softening of the bones caused by prolonged vitamin D deficiency. It causes aching bone pain, muscle weakness and a waddling walk, and it is treated with vitamin D, usually a loading course followed by...",
+  "direct_answer": "Osteomalacia is softening of the bones caused by prolonged vitamin D deficiency. It causes aching bone pain, muscle weakness and a waddling walk, and it is treated with vitamin D, usually a loading course followed by a daily maintenance dose.",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T15:00:00.000Z",
+  "category": "Conditions",
+  "cover": "lwa-title-osteomalacia-symptoms-treatment.webp",
+  "author": "Louis Maxwell",
+  "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "HCPC PH128483",
+  "last_reviewed": "2026-12-29",
+  "next_review": "2027-09-18",
+  "keywords": "",
+  "display_order": 0,
+  "is_published": true,
+  "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> Osteomalacia is softening of the bones caused by prolonged vitamin D deficiency. It causes aching bone pain, muscle weakness and a waddling walk, and it is treated with vitamin D, usually a loading course followed by a daily maintenance dose.</p>\n<h2>How it differs from osteoporosis</h2>\n<p>Osteoporosis is a loss of bone quantity: the bone is thinner but otherwise normal. Osteomalacia is a problem with bone quality, because the bone is not being mineralised properly. You can have both. Osteomalacia is reversible with treatment; osteoporosis is managed, not cured.</p>\n<h2>Symptoms</h2>\n<p>NICE CKS lists the typical picture: lower back pain, bone pain in the shoulders, ribs, pelvis or legs, muscle pain and weakness, a waddling gait, and reduced physical function. The pain is often widespread and worse with activity or pressure on the bone. Muscle weakness can make stairs and standing up from a chair hard.</p>\n<h2>The tests</h2>\n<p>A blood test showing a low 25-hydroxyvitamin D level, with a raised alkaline phosphatase and low or normal calcium and phosphate, supports the diagnosis. Your GP may also check kidney function, calcium and parathyroid hormone, and look for the cause: diet, sun exposure, malabsorption, coeliac disease, kidney or liver disease, or medicines.</p>\n<h2>Treatment</h2>\n<p>The usual approach, from NICE CKS:</p>\n<ul>\n<li>A loading course totalling around 300,000 IU of vitamin D, taken as weekly or daily doses over six to ten weeks.</li>\n<li>Then a maintenance dose of 800 to 2,000 IU daily, higher only under specialist advice.</li>\n<li>A review of calcium intake, and calcium supplements if your diet is short.</li>\n<li>Follow-up blood tests to check calcium and vitamin D.</li>\n</ul>\n<p>Most people notice improvement over weeks to months, but bone pain can take longer to settle than blood results suggest.</p>\n<h2>When to get help</h2>\n<p>Seek advice if bone pain is getting worse, if you have a new fracture after a minor fall, if weakness is affecting walking or stairs, or if you have muscle twitching or cramps.</p>\n<h2>What to ask</h2>\n<p>1. Was my vitamin D level actually low, and by how much?</p>\n<p>2. Is anything else causing it that we should test for?</p>\n<p>3. How long will I need the maintenance dose?</p>\n<h2>Sources</h2>\n<ul><li><a href=\"https://cks.nice.org.uk/topics/vitamin-d-deficiency-in-adults/\" rel=\"noopener noreferrer\" target=\"_blank\">NICE CKS Vitamin D deficiency in adults (August 2026)</a> — NICE</li><li><a href=\"https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/\" rel=\"noopener noreferrer\" target=\"_blank\">NHS Vitamin D</a> — NHS</li></ul>",
+  "citations": [
+    {
+      "label": "NICE CKS Vitamin D deficiency in adults (August 2026)",
+      "url": "https://cks.nice.org.uk/topics/vitamin-d-deficiency-in-adults/",
+      "publisher": "NICE"
+    },
+    {
+      "label": "NHS Vitamin D",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+      "publisher": "NHS"
+    }
+  ],
+  "key_takeaways": [
+    "Osteomalacia is a problem with bone quality, because bone is not being mineralised properly; osteoporosis is a loss of bone quantity.",
+    "Typical signs are lower back and bone pain, muscle weakness, a waddling gait and reduced physical function.",
+    "A low vitamin D level with a raised alkaline phosphatase supports the diagnosis, and your GP will look for the cause.",
+    "Treatment is a loading course of vitamin D followed by a daily maintenance dose, with blood tests to check it."
+  ]
+}
