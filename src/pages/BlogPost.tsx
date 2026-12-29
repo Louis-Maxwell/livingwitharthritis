@@ -62,6 +62,7 @@ import { onCoverImgError, safeCoverSrc, DEFAULT_OG_PATH } from "@/lib/coverFallb
 import NotFound from "@/pages/NotFound";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 import { getClusterForPath } from "@/data/topicClusters";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
@@ -992,6 +993,7 @@ const BlogPost = () => {
               lastReviewed={blogLastReviewed}
               reviewStatus="reviewed"
             />
+            <HealthInformationDisclaimer />
             {getClusterForPath(`/blog/${slug}`) && (
               <ViewportSection>
                 <TopicClusterNav path={`/blog/${slug}`} />
