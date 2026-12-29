@@ -13,7 +13,7 @@
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "keywords": "acupuncture for arthritis, acupuncture osteoarthritis NICE, acupuncture NHS, acupuncture knee pain, acupuncture chronic pain UK",
   "display_order": 932,
-  "is_published": true,
+  "is_published": false,
   "citations": [
     {
       "label": "NICE NG226: Osteoarthritis in over 16s",

@@ -13,7 +13,7 @@
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
   "keywords": "rheumatoid arthritis diagnosis, RA blood test, rheumatoid factor, anti-CCP test, rheumatology referral UK",
   "display_order": 987,
-  "is_published": true,
+  "is_published": false,
   "citations": [
     {
       "label": "NICE NG100: Rheumatoid arthritis in adults",
