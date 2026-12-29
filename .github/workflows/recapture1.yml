@@ -1,0 +1,29 @@
+name: recapture-blog-bodies
+on:
+  push:
+    paths:
+      - '.github/workflows/recapture1.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+      - name: Regenerate the baked blog bodies
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate || true
+          npm run seo:snapshot-bodies
+      - name: Commit
+        run: |
+          git add -A
+          git commit -m "Re-capture the baked blog bodies so the served HTML matches the single review byline" || echo "nothing to commit"
+          git push
