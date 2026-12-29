@@ -1,0 +1,40 @@
+{
+  "slug": "clinical-frailty-scale-explained",
+  "title": "The Clinical Frailty Scale: what your score means",
+  "meta_title": "The Clinical Frailty Scale: what your score means",
+  "meta_description": "The CFS rates fitness and frailty from 1 to 9. What each level looks like in everyday life, who scores it, and why it is not a diagnosis.",
+  "excerpt": "The Clinical Frailty Scale is a nine-point summary of how fit or frail someone is, scored by a clinician from what they know about you. Level 1 means very fit and level 9 means terminally ill, and the middle levels...",
+  "direct_answer": "The Clinical Frailty Scale is a nine-point summary of how fit or frail someone is, scored by a clinician from what they know about you. Level 1 means very fit and level 9 means terminally ill, and the middle levels describe mild to severe frailty. It is used to plan care, not to label you.",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T15:00:00.000Z",
+  "category": "Conditions",
+  "cover": "lwa-title-clinical-frailty-scale-explained.webp",
+  "author": "Louis Maxwell",
+  "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "HCPC PH128483",
+  "last_reviewed": "2026-12-29",
+  "next_review": "2027-09-18",
+  "keywords": "",
+  "display_order": 0,
+  "is_published": true,
+  "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> The Clinical Frailty Scale is a nine-point summary of how fit or frail someone is, scored by a clinician from what they know about you. Level 1 means very fit and level 9 means terminally ill, and the middle levels describe mild to severe frailty. It is used to plan care, not to label you.</p>\n<h2>Where it comes from</h2>\n<p>The scale was developed in Canada by Rockwood and colleagues and is now used across the NHS, particularly in emergency departments and before surgery. It is a judgement, not a questionnaire: your clinician summarises your illnesses, symptoms and how you manage day to day.</p>\n<h2>The nine levels</h2>\n<ul>\n<li>1 Very fit: robust, active, energetic, motivated. Exercise is part of life.</li>\n<li>2 Fit: no active disease symptoms, but less fit than level 1.</li>\n<li>3 Managing well: medical problems are well controlled, but you are not regularly active beyond walking.</li>\n<li>4 Living with very mild frailty: not dependent on others for daily help, but symptoms limit activity. Often tired, and slower than before.</li>\n<li>5 Living with mild frailty: more slowing, and help with higher activities such as finances, transport and heavy housework.</li>\n<li>6 Living with moderate frailty: help with all outside activities and housekeeping; often problems with stairs, bathing, and dressing.</li>\n<li>7 Living with severe frailty: personal care needed for any reason, and usually physically stable but at high risk of further decline.</li>\n<li>8 Living with very severe frailty: completely dependent for personal care, approaching the end of life.</li>\n<li>9 Terminally ill: life expectancy under six months, otherwise similar to level 8.</li>\n</ul>\n<h2>What it is used for</h2>\n<p>Frailty affects how much treatment helps and how much it costs you. The score helps teams decide whether a hospital admission needs extra support, whether surgery is likely to be worth it, and what help to arrange at home. It is also used in research and in planning services.</p>\n<h2>What it is not</h2>\n<p>It is not a diagnosis, a disability score, or a prediction of how long you will live. Frailty can improve: strength work, eating well and treating depression all move people down the scale. NICE's guidance on falls and on multimorbidity both treat frailty as something to assess and act on, not a label to accept.</p>\n<h2>Other ways of measuring frailty</h2>\n<p>The Fried phenotype uses five physical measures (weight loss, exhaustion, weakness, slow walking, low activity). The electronic Frailty Index is calculated from GP records. They often disagree with each other, which is why the CFS is scored by a person who knows your circumstances.</p>\n<h2>What to ask</h2>\n<p>1. What is my score, and what put me at that level?</p>\n<p>2. What would move me down a level?</p>\n<p>3. Does this change what treatment you would offer me?</p>\n<h2>Sources</h2>\n<ul><li><a href=\"https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html\" rel=\"noopener noreferrer\" target=\"_blank\">Dalhousie University. Clinical Frailty Scale, version 2.0 (Rockwood and Theou)</a> — NOGG</li><li><a href=\"https://www.nice.org.uk/guidance/ng249\" rel=\"noopener noreferrer\" target=\"_blank\">NICE NG249 Falls: assessment and prevention</a> — NICE</li></ul>",
+  "citations": [
+    {
+      "label": "Dalhousie University. Clinical Frailty Scale, version 2.0 (Rockwood and Theou)",
+      "url": "https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html",
+      "publisher": "NOGG"
+    },
+    {
+      "label": "NICE NG249 Falls: assessment and prevention",
+      "url": "https://www.nice.org.uk/guidance/ng249",
+      "publisher": "NICE"
+    }
+  ],
+  "key_takeaways": [
+    "The scale runs from 1, very fit, to 9, terminally ill, and a clinician scores it from what they know about you.",
+    "It is a judgement rather than a questionnaire: it summarises your illnesses, symptoms and how you manage day to day.",
+    "It is not a diagnosis, a disability score, or a prediction of how long you will live.",
+    "Frailty can improve: strength work, eating well and treating depression all move people down the scale."
+  ]
+}
