@@ -10895,6 +10895,29 @@ Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/co
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
+## Risedronate: how it is taken, what to expect, and how long you stay on it
+URL: https://livingwitharthritis.org.uk/blog/risedronate-how-it-is-taken
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Risedronate: how it is taken, what to expect, and how long you stay on it
+A: Risedronate is a tablet that slows bone loss. It only works well if it is taken in a very specific way, on an empty stomach, with water, and without lying down afterwards. Most of the problems people have with it come from the timing, not the medicine itself.
+> [!NOTE]
+> Risedronate is an oral bisphosphonate that reduces fracture risk in osteoporosis.
+> [!NOTE]
+> The usual osteoporosis doses are 5 mg daily or 35 mg once a week.
+> [!NOTE]
+> Take it on an empty stomach with plain water, stay upright for 30 minutes, and take nothing else for 30 minutes.
+> [!NOTE]
+> Report thigh or groin pain, jaw symptoms, or a painful red eye promptly.
+Reference: NICE. Bisphosphonates for treating osteoporosis (TA464) — https://www.nice.org.uk/guidance/ta464
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: BNF. Risedronate sodium — https://bnf.nice.org.uk/drugs/risedronate-sodium/
+Reference: MHRA. Bisphosphonates: atypical femoral fractures — https://www.gov.uk/drug-safety-update/bisphosphonates-atypical-femoral-fractures
+Reference: MHRA. Bisphosphonates: osteonecrosis of the jaw — https://www.gov.uk/drug-safety-update/bisphosphonates-osteonecrosis-of-the-jaw
+
 ## Running With Arthritis: Is It Safe for Your Knees and Hips?
 URL: https://livingwitharthritis.org.uk/blog/running-with-arthritis-knees-and-hips
 Last updated: 2026-09-25
@@ -12180,6 +12203,28 @@ Reference: EULAR explanation of updated recommendations, March 2026 — https://
 URL: https://livingwitharthritis.org.uk/blog/tens-machines-arthritis-uk
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
+## Teriparatide: the daily bone-building injection
+URL: https://livingwitharthritis.org.uk/blog/teriparatide-bone-building-injection
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Teriparatide: the daily bone-building injection
+A: Teriparatide is a form of parathyroid hormone that builds bone rather than only slowing its loss. It is used for severe osteoporosis, given as a small daily injection for up to two years. What happens after you stop matters as much as the injections themselves.
+> [!NOTE]
+> Teriparatide is a daily injection that builds bone, used for severe osteoporosis.
+> [!NOTE]
+> The dose is 20 micrograms a day for a maximum of 24 months, and a course is not repeated.
+> [!NOTE]
+> Another osteoporosis medicine should follow to keep the bone gained.
+> [!NOTE]
+> It is not suitable with Paget's disease, previous skeletal radiotherapy or cancer, raised calcium, or unexplained raised alkaline phosphatase.
+Reference: NICE. Raloxifene and teriparatide for the secondary prevention of osteoporotic fragility fractures (TA161) — https://www.nice.org.uk/guidance/ta161
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: BNF. Teriparatide — https://bnf.nice.org.uk/drugs/teriparatide/
+Reference: NHS. Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
+
 ## Thumb base osteoarthritis, frailty and daily grip (UK)
 URL: https://livingwitharthritis.org.uk/blog/thumb-base-osteoarthritis-frailty-daily-grip-uk
 Last updated: 2026-11-20
@@ -13292,3 +13337,26 @@ Reference: Access to Work — https://www.gov.uk/access-to-work
 Reference: Statutory Sick Pay — https://www.gov.uk/statutory-sick-pay
 Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: Disability: Equality Act 2010 guidance — https://www.gov.uk/government/publications/equality-act-guidance/disability-equality-act-2010-guidance-on-matters-to-be-taken-into-account-in-determining-questions-relating-to-the-definition-of-disability-html
+
+## Zoledronic acid: the once-a-year osteoporosis infusion
+URL: https://livingwitharthritis.org.uk/blog/zoledronic-acid-annual-infusion
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Zoledronic acid: the once-a-year osteoporosis infusion
+A: Zoledronic acid is a bisphosphonate given into a vein once a year. It avoids the stomach and swallowing problems that tablets can cause, and it is the recommended first choice after a hip fracture. The trade-off is a flu-like reaction for a day or two after the first dose, and the need for kidney and dental checks.
+> [!NOTE]
+> Zoledronic acid is a 5 mg intravenous bisphosphonate given once a year for osteoporosis.
+> [!NOTE]
+> It is the recommended first choice after a hip fracture and useful for anyone who cannot manage bisphosphonate tablets.
+> [!NOTE]
+> A flu-like reaction for one to three days is common after the first infusion and usually settles.
+> [!NOTE]
+> Dental check before starting, and report jaw or thigh symptoms promptly.
+Reference: NICE. Bisphosphonates for treating osteoporosis (TA464) — https://www.nice.org.uk/guidance/ta464
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: BNF. Zoledronic acid — https://bnf.nice.org.uk/drugs/zoledronic-acid/
+Reference: MHRA. Bisphosphonates: osteonecrosis of the jaw — https://www.gov.uk/drug-safety-update/bisphosphonates-osteonecrosis-of-the-jaw
+Reference: MHRA. Bisphosphonates: atypical femoral fractures — https://www.gov.uk/drug-safety-update/bisphosphonates-atypical-femoral-fractures

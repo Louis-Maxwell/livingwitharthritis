@@ -9008,6 +9008,21 @@
       "statusCode": 301
     },
     {
+      "source": "/risedronate-how-it-is-taken",
+      "destination": "/blog/risedronate-how-it-is-taken",
+      "statusCode": 301
+    },
+    {
+      "source": "/teriparatide-bone-building-injection",
+      "destination": "/blog/teriparatide-bone-building-injection",
+      "statusCode": 301
+    },
+    {
+      "source": "/zoledronic-acid-annual-infusion",
+      "destination": "/blog/zoledronic-acid-annual-infusion",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

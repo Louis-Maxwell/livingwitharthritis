@@ -2226,3 +2226,8 @@
 /knee-osteoarthritis-stages-kellgren-lawrence /blog/knee-osteoarthritis-stages-kellgren-lawrence 301
 /osteomalacia-symptoms-treatment /blog/osteomalacia-symptoms-treatment 301
 /vitamin-d-deficiency-treatment /blog/vitamin-d-deficiency-treatment 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/risedronate-how-it-is-taken /blog/risedronate-how-it-is-taken 301
+/teriparatide-bone-building-injection /blog/teriparatide-bone-building-injection 301
+/zoledronic-acid-annual-infusion /blog/zoledronic-acid-annual-infusion 301
