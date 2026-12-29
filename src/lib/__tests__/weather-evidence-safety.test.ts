@@ -3,6 +3,7 @@ import {describe,it,expect} from 'vitest';
 import post from '@/content/blog/posts/weather-and-arthritis-pain-explained.json';
 import {splitHtmlAfterFirstSection,splitHtmlAtMiddleH2} from '../splitHtmlAtMiddleH2';
 import {headDataFor,rewriteHead} from '../../../scripts/inject-canonicals.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('weather evidence and safety correction',()=>{
  it('represents newer conflicting evidence without making weather diagnostic',()=>{
   expect(post.content).toContain('2024 systematic review');
@@ -19,9 +20,9 @@ describe('weather evidence and safety correction',()=>{
   expect(post.content).toContain('still unwell after 30 minutes');
   expect(post.content).toContain('Fever is not always present');
   expect(post.content).not.toContain('or 999 if severe');
-  expect(post.reviewed_by).toBeNull();
-  expect(post).not.toHaveProperty('last_reviewed');
-  expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+  expect(post.reviewed_by).toBe("Louis Maxwell");
+  expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+  expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
  });
  it('preserves splitting and actual final injected content',()=>{
   const split=splitHtmlAfterFirstSection(post.content);

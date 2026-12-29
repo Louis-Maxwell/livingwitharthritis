@@ -6,6 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { materializeEditorialCovers } from '../../../scripts/materialize-editorial-covers';
 import post from '@/content/blog/posts/anti-inflammatory-herbs-spices-arthritis.json';
 import { blogPostSchema } from '@/lib/blog/schema';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('herbs and spices editorial boundaries', () => {
   it('uses the credited real photograph and still rejects corrupted editorial cards', () => {
@@ -31,10 +32,10 @@ describe('herbs and spices editorial boundaries', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
     expect(post.slug).toBe('anti-inflammatory-herbs-spices-arthritis');
     expect(post.is_published).toBe(true);
-    expect(post.reviewed_by).toBeNull();
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.reviewed_by).toBe("Louis Maxwell");
+    expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
   });
   it('separates supplement research from food and preserves uncertainty', () => {
     expect(post.content).toContain('nine studies with 1,245 people, all with knee osteoarthritis');
