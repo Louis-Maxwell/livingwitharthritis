@@ -1,0 +1,41 @@
+name: fix2
+on:
+  push:
+    paths:
+      - '.github/workflows/fix2.yml'
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/gap-ten
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Merge main and regenerate
+        run: |
+          set -e
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main
+          if ! git merge origin/main --no-edit -m "Merge main into content/gap-ten"; then
+            F=src/content/blog/posts/talking-to-an-older-relative-about-frailty.json
+            git checkout --theirs "$F"
+            sed -i 's/"next_review": "2027-12-29"/"next_review": "2027-09-18"/' "$F"
+            python3 -c "import json; json.load(open('$F'))"
+            git add -A
+            git commit -m "Merge main into content/gap-ten, keep the corrected review date"
+          fi
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          git add -A
+          git commit -m "Regenerate catalogs after merging main" || echo "nothing to regenerate"
+          git push origin HEAD:content/gap-ten
