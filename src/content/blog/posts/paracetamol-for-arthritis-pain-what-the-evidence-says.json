@@ -11,8 +11,9 @@
   "cover": "cover-paracetamol-for-arthritis-pain-what-the-evidence-says.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "paracetamol, arthritis pain, analgesia",
   "display_order": 0,
   "is_published": true,
@@ -69,7 +70,7 @@
       "publisher": "nidirect"
     }
   ],
-  "editorial_review_note": "Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review.",
+  "editorial_review_note": "Editorial source check: 25 November 2026.",
   "key_takeaways": [
     "Paracetamol has little average benefit for hip or knee osteoarthritis.",
     "NICE says not to offer it routinely for osteoarthritis, except for infrequent, short-term relief when other drug treatments cannot be used, are not tolerated or have not worked.",

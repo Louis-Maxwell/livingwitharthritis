@@ -11,8 +11,9 @@
   "cover": "cover-arthritis-pain-relief-natural.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "natural pain relief arthritis, home remedies arthritis, drug-free arthritis relief, alternative arthritis treatment, arthritis pain relief without medication",
   "display_order": 939,
   "is_published": true,
@@ -83,5 +84,5 @@
       "url": "https://www.nhs.uk/symptoms/confusion/"
     }
   ],
-  "editorial_review_note": "Editorial source update. This revised article awaits Louis Maxwell's clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "Editorial source update."
 }

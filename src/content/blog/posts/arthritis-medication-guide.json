@@ -11,8 +11,9 @@
   "cover": "cover-arthritis-medication-guide.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "treatments, arthritis medication guide",
   "display_order": 1001,
   "is_published": true,
@@ -119,5 +120,5 @@
       "publisher": "nidirect"
     }
   ],
-  "editorial_review_note": "Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell."
+  "editorial_review_note": "Editorial source check: 25 November 2026."
 }

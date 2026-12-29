@@ -12,6 +12,22 @@ const BASE = 'https://livingwitharthritis.org.uk';
 const ANSWER_SLUGS = new Set(['vitamin-d-arthritis-uk', 'best-walking-shoes-arthritis-uk', 'ginger-root-natural-anti-inflammatory', 'arthritis-and-diet-myths-uk', 'gut-health-arthritis-connection', 'arthritis-and-omega-3-fish-oil', 'arthritis-and-weight-loss-uk', 'turmeric-curcumin-arthritis-evidence']);
 const MIRRORS = ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt'];
 
+// The 8 priority pages (29 Dec 2026 brief): homepage, pillar, exercises,
+// PIP (frozen content, link only), conditions entry, helpline, about,
+// blog; contact/resource-centre/donate are their transactional pairs.
+export const PRIORITY_LINES = [
+  '## Priority pages', '',
+  '- [Homepage](https://livingwitharthritis.org.uk/)',
+  '- [Arthritis guide](https://livingwitharthritis.org.uk/arthritis)',
+  '- [Exercise programmes](https://livingwitharthritis.org.uk/exercises)',
+  '- [PIP and benefits](https://livingwitharthritis.org.uk/guides/benefits-pip)',
+  '- [Conditions: arthritis overview](https://livingwitharthritis.org.uk/conditions/arthritis)',
+  '- [Helpline](https://livingwitharthritis.org.uk/helpline) — call [07760 512084](tel:+447760512084), Monday to Friday, 10am to 4pm; festive hours above.',
+  '- [About the charity](https://livingwitharthritis.org.uk/about)',
+  '- [Blog](https://livingwitharthritis.org.uk/blog) and [Resource Centre](https://livingwitharthritis.org.uk/resource-centre)', '',
+  'Transactional: [Contact](https://livingwitharthritis.org.uk/contact) | [Donate](https://livingwitharthritis.org.uk/donate) | [Email info@livingwitharthritis.org.uk](mailto:info@livingwitharthritis.org.uk)', '',
+];
+
 // Stable structure for answer engines: who we are, what we cover, how the
 // exercise programmes are organised and how clinical review is governed.
 // Every path here must be a live, indexable page (checked by
@@ -115,6 +131,7 @@ export function buildDiscovery({ posts, routes, priorityAnswers }) {
     'Cite the specific canonical page and attribute it to Living With Arthritis. General UK information only, not personal medical advice or a substitute for NHS or NICE guidance. For urgent symptoms use the relevant NHS urgent or emergency service.', '',
     'Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/answer-engine.json | https://livingwitharthritis.org.uk/.well-known/ai.txt',
     'Crawler access is set by https://livingwitharthritis.org.uk/robots.txt. These discovery files do not override it.', '',
+    ...PRIORITY_LINES,
     '## At a glance (structured summary)', '',
     '- About and identity: https://livingwitharthritis.org.uk/about',
     '- Editorial standards and review process: https://livingwitharthritis.org.uk/editorial-standards',
@@ -188,6 +205,7 @@ export function buildCuratedLlms() {
     'Full text for answer engines: https://livingwitharthritis.org.uk/llms-full.txt',
     'Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/.well-known/ai.txt | https://livingwitharthritis.org.uk/answer-engine.json',
     '',
+    ...PRIORITY_LINES,
     '## Primary page for each topic',
     '',
     '- Supplements: https://livingwitharthritis.org.uk/supplements',
