@@ -475,6 +475,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
       "/blog/carers-allowance-help-if-you-care-for-someone",
       "/blog/carers-assessment-arthritis-frailty-uk",
       "/blog/attendance-allowance-arthritis-frailty-uk",
+      "/blog/what-is-attendance-allowance",
       "/blog/arthritis-and-work-uk",
       "/blog/access-to-work-scheme-arthritis-guide",
       "/library/access-to-work",
