@@ -10614,6 +10614,28 @@ Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: NHS: 5 steps to mental wellbeing — https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
 Reference: NHS: Talking therapies — https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/
 
+## Recovering from a Broken Wrist: What to Ask About Your Bone Health
+URL: https://livingwitharthritis.org.uk/blog/recovering-from-a-broken-wrist-bone-health-uk
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Recovering from a Broken Wrist: What to Ask About Your Bone Health
+A: A broken wrist can sometimes be a sign of weaker bones, particularly if it happened after a minor fall or from standing height. Ask your GP or fracture clinic whether you need a bone health assessment, a fracture risk review or a bone density scan. Not every broken wrist is caused by osteoporosis, so your own circumstances matter.
+> [!NOTE]
+> A wrist fracture after a minor fall is a chance to ask about your bone health.
+> [!NOTE]
+> Not every broken wrist is caused by osteoporosis.
+> [!NOTE]
+> Ask whether a fracture risk assessment, a DXA scan or a fracture liaison service referral is right for you.
+> [!NOTE]
+> Follow your fracture clinic's advice on movement, rehabilitation and lifting, and get help if symptoms worsen.
+Reference: NICE. Osteoporosis: risk assessment. NG259, July 2026 — https://www.nice.org.uk/guidance/ng259
+Reference: NHS. Broken arm or wrist — https://www.nhs.uk/conditions/broken-arm-or-wrist/
+Reference: NHS. Living with osteoporosis — https://www.nhs.uk/conditions/osteoporosis/living-with/
+Reference: NHS inform. Wrist fracture — https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/wrist-fracture/
+Reference: National Osteoporosis Guideline Group. Fracture risk assessment and case finding — https://www.nogg.org.uk/full-guideline/section-3-fracture-risk-assessment-and-case-finding
+
 ## How Arthritis Changes Relationships (And How to Adapt)
 URL: https://livingwitharthritis.org.uk/blog/relationships-chronic-pain-arthritis
 Last updated: 2026-12-05
