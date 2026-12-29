@@ -10,12 +10,21 @@ import keyword25 from "./libraryKeyword25.json" with { type: "json" };
  */
 import { LIBRARY_EXPANSIONS } from "./libraryExpansions";
 
+export interface ExtraSectionImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  width: number;
+  height: number;
+}
+
 export interface ExtraSection {
   heading: string;
   body: string;
   bullets?: string[];
   table?: { caption?: string; headers: string[]; rows: string[][] };
   afterBullets?: string;
+  image?: ExtraSectionImage;
 }
 
 export interface LibraryTopicSeo {

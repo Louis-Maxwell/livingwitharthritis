@@ -7,11 +7,20 @@ export type HealthTopicCategory =
   | 'Symptom'
   | 'Support';
 
+export interface HealthTopicImage {
+  src: string;
+  alt: string;
+  caption?: string;
+  width: number;
+  height: number;
+}
+
 export interface HealthTopicSection {
   heading: string;
   body: string;
   bullets?: string[];
   table?: { caption?: string; headers: string[]; rows: string[][] };
+  image?: HealthTopicImage;
 }
 
 export interface HealthTopic {
@@ -2243,72 +2252,83 @@ export const healthTopics: HealthTopic[] = [
       "hip pain",
       "causes of hip pain",
       "hip pain treatment",
-      "when to get help"
+      "when to see a GP about hip pain",
+      "hip pain at night"
     ],
     "sections": [
       {
+        "heading": "Overview",
+        "body": "Hip pain is common, especially as you get older. Most of it comes from the joint itself, from the muscles, tendons and bursae around it, or from the lower back, and most of it improves with simple treatment. A small number of causes are serious: a hip fracture after a fall, an infected joint, or a hip that will not take weight. Those need urgent assessment rather than a wait-and-see approach. Do not try to work out the cause yourself from the pattern of pain alone; the list below sets out the pairs of symptoms that point most clearly to one cause.",
+        "bullets": [],
+        "image": {
+          "src": "/openverse/arthritis-pain-gentle-walking.webp",
+          "alt": "An older woman walking on a park path beside a lake, wearing a jacket and walking shoes",
+          "caption": "Keeping moving, within what your hip allows, is part of most treatment plans. Image: Living With Arthritis.",
+          "width": 1200,
+          "height": 800
+        }
+      },
+      {
         "heading": "Common causes of hip pain",
-        "body": "Hip pain can come from the hip joint itself, including osteoarthritis, or from nearby bursae, tendons and muscles. It can also be referred from the lower back. Osteoarthritis and rheumatoid arthritis are arthritis causes. Bursitis, tendon problems, a labral tear, a fracture, avascular necrosis, referred back pain and IT band syndrome are not arthritis, even though they can cause hip pain.",
+        "body": "The symptom pattern matters more than the site of the pain. These are the usual pairings, as set out in NHS guidance for adults:",
         "bullets": [
-          "Osteoarthritis of the hip joint, more often in older adults",
-          "Rheumatoid arthritis, which can cause pain and stiffness that is worse after rest",
-          "Hip bursitis, often felt on the outer hip",
-          "Tendon problems around the hip",
-          "Hip labral tear",
-          "Hip fracture, particularly after a fall in an older person",
-          "Avascular necrosis, loss of blood supply to the femoral head",
-          "Referred pain from the lower back",
-          "IT band syndrome"
-        ]
+          "Severe pain and unable to walk after a fall or injury: hip fracture",
+          "Pain, swelling or bruising after intense or repetitive exercise: sprain or strain, or tendonitis",
+          "Over 45, pain worse when walking and stiffness after moving: osteoarthritis",
+          "Pain and stiffness worse after not moving, for example when you wake up: rheumatoid arthritis",
+          "Hot, swollen hip with a high temperature, or feeling hot, cold or shivery: joint infection (septic arthritis)",
+          "Pain that spreads to the upper leg or thigh and feels worse when moving or lying on your side: bursitis",
+          "Pain in the buttock or outer hip that travels down the leg: often referred from the lower back rather than the hip joint itself"
+        ],
+        "image": {
+          "src": "/openverse/commons-hip-osteoarthritis-555121.webp",
+          "alt": "X-ray of a hip joint showing osteoarthritis, with narrowing of the joint space",
+          "caption": "An X-ray of a hip with osteoarthritis. Osteoarthritis is the most common cause in people over 45. Image: Mikael H\u00e4ggstr\u00f6m, CC0, via Wikimedia Commons.",
+          "width": 1200,
+          "height": 716
+        }
       },
       {
-        "heading": "Where the pain is, and what that can suggest",
-        "body": "Where it hurts can help, but it does not replace an assessment. Do not try to diagnose the cause yourself.",
-        "table": {
-          "caption": "Hip pain location and what it can suggest",
-          "headers": ["Where it hurts", "What that can suggest"],
-          "rows": [
-            ["Groin", "Often the hip joint itself, including osteoarthritis"],
-            ["Outer hip", "Often bursitis or tendon problems"],
-            ["Buttock", "May come from the sacroiliac joint or the lower back"],
-            ["Pain on stairs or standing from a chair", "Can suggest hip arthritis, among other causes"]
-          ]
-        },
+        "heading": "When to see a GP about hip pain",
+        "body": "Contact your GP surgery if any of these apply:",
+        "bullets": [
+          "Hip pain is stopping you doing normal activities or affecting your sleep",
+          "The pain is getting worse, or keeps coming back",
+          "The pain has not improved after treating it at home for 2 weeks",
+          "You have hip stiffness for more than 30 minutes after waking up"
+        ],
+        "image": {
+          "src": "/openverse/cover-gp-frailty-register-arthritis-uk.webp",
+          "alt": "A doctor examining an older man in a consulting room",
+          "caption": "A GP can assess your hip, arrange physiotherapy and refer you on if needed.",
+          "width": 1200,
+          "height": 675
+        }
+      },
+      {
+        "heading": "When to get urgent help",
+        "body": "Ask for an urgent GP appointment, or call 111, if you have severe hip pain that started suddenly without a fall or injury, your hip is swollen and feels hot, the skin around your hip has changed colour, or you have hip pain with a high temperature or feel generally unwell. Call 999 or go to A&E if you have severe hip pain after a fall or injury, you cannot walk or put weight on your leg, or you have tingling or loss of feeling in your hip or leg after an injury. Do not drive yourself to A&E.",
         "bullets": []
       },
       {
-        "heading": "Hip pain treatment",
-        "body": "Treatment depends on the cause. One treatment does not fit every cause of hip pain. NHS advice on easing hip pain includes keeping moving without overdoing it, ice wrapped in a towel, suitable pain relief, comfortable shoes, and gentle stretching. Physiotherapy can help with exercises. Weight loss can reduce load on the hip if you are overweight. Injections, walking aids and, for some people with a damaged hip joint, hip replacement may be discussed if other treatments do not help.",
-        "bullets": [
-          "Activity changes and keeping moving within comfort",
-          "Physiotherapy and simple exercises matched to the cause",
-          "Pain relief advised by a pharmacist or GP",
-          "Walking aids or occupational therapy for daily tasks",
-          "Steroid injections in some cases",
-          "Hip replacement for some people with severe hip joint damage"
-        ]
-      },
-      {
-        "heading": "When to get help",
-        "body": "Sudden severe hip pain after a fall, especially in an older person, needs emergency assessment. Call 999 or go to A&E if you have severe hip pain after a fall or injury, cannot walk or put weight on the leg, or have tingling or loss of feeling after an injury. Ask for an urgent GP appointment or contact NHS 111 if severe hip pain started suddenly without a fall, the hip is swollen and hot, the skin has changed colour, or you feel unwell with a high temperature. See a GP if hip pain stops normal activities, keeps coming back, or has not improved after 2 weeks of home care.",
-        "bullets": [
-          "999 or A&E: severe pain after a fall, unable to bear weight, or new numbness after injury",
-          "Urgent GP or NHS 111: sudden severe pain without injury, a hot swollen hip, or feeling unwell with fever",
-          "GP: persistent pain, night pain, or pain that limits walking, stairs or sleep"
-        ]
-      },
-      {
-        "heading": "Hip arthritis and related guides",
-        "body": "If hip osteoarthritis is the cause, see the hip arthritis guide and hip arthritis treatment page. Related movement guides include hip exercises for osteoarthritis and swimming for hip osteoarthritis.",
+        "heading": "How to ease hip pain at home",
+        "body": "Keep moving if you can, but avoid putting too much strain on the hip. Put an ice pack, or a bag of frozen peas wrapped in a towel, on the painful area for up to 20 minutes every 2 to 3 hours. Painkillers such as paracetamol, or ibuprofen gel, can help; check with a pharmacist before using ibuprofen tablets if you have stomach, kidney or heart problems. Wear comfortable, shock-absorbing shoes with a soft sole, and try gentle hip stretches. Do not carry anything heavy, and avoid low chairs, which put extra pressure on the hips.",
         "bullets": []
       },
       {
-        "heading": "Sources and review",
-        "body": "This library note uses NHS hip pain guidance for adults: https://www.nhs.uk/conditions/hip-pain/. It is general information, not a diagnosis. Clinically reviewed by Louis Maxwell on 28 December 2026. Check the current NHS page and speak to a GP or physiotherapist about your own symptoms.",
-        "bullets": []
+        "heading": "Treatment for hip pain",
+        "body": "Treatment depends on the cause. Options include stronger painkillers, a short course of simple exercises, physiotherapy for stretches and strengthening, and occupational therapy, which can help with walking sticks and other aids. A steroid injection can ease pain in some causes. If the pain continues, your GP can refer you to a specialist, who may arrange a scan and discuss surgery. For osteoarthritis, NICE guidance is that the core treatments are therapeutic exercise and weight management where appropriate, together with information and support, rather than painkillers alone. Some people with a damaged hip joint eventually need a hip replacement when other treatments no longer help.",
+        "bullets": [],
+        "image": {
+          "src": "/openverse/commons-hip-exercises-for-arthritis-f2b3f9.webp",
+          "alt": "X-ray of the pelvis showing a hip replacement on one side and osteoarthritis in the other hip",
+          "caption": "A hip replacement on one side, with osteoarthritis in the other hip. Surgery is considered when other treatment stops helping. Image: public domain, via Wikimedia Commons.",
+          "width": 1195,
+          "height": 961
+        }
       }
     ],
-    "disclaimer": "Medical Disclaimer: Sudden severe hip pain after a fall in an older person may indicate a fracture and requires emergency assessment."
+    "disclaimer": "Medical Disclaimer: Sudden severe hip pain after a fall, or a hip that will not take weight, may be a fracture and needs emergency assessment. This page summarises NHS and NICE guidance and is not a diagnosis."
   },
   {
     "slug": "pins-needles",
