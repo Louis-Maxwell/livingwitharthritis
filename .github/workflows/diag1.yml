@@ -1,0 +1,31 @@
+name: diag-jsonld
+on:
+  push:
+    paths:
+      - '.github/workflows/diag1.yml'
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Build
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+      - name: Run the JSON-LD validator and print its report
+        run: |
+          mkdir -p /tmp/jsonld
+          DIST_DIR=dist JSONLD_REPORT_DIR=/tmp/jsonld node scripts/validate-jsonld.mjs || echo "validator exited non-zero"
+          ls -la /tmp/jsonld || true
+          for f in /tmp/jsonld/*; do echo "=== $f"; head -c 4000 "$f"; echo; done
