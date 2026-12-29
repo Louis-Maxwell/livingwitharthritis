@@ -5380,23 +5380,6 @@
   "reading_minutes": 5
  },
  {
-  "slug": "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
-  "title": "Polymyalgia Rheumatica: Symptoms and Treatment",
-  "meta_title": "Polymyalgia Rheumatica: Symptoms and Treatment (UK)",
-  "excerpt": "Polymyalgia rheumatica explained: shoulder and hip stiffness in over-50s, how it's diagnosed, steroid treatment, and the warning signs of giant cell arteritis.",
-  "date": "2026-10-14",
-  "updated_at": "2026-10-23T12:00:00.000Z",
-  "category": "Treatments & medicines",
-  "cover": "cover-lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment.webp",
-  "author": "Louis Maxwell",
-  "keywords": "polymyalgia rheumatica, PMR symptoms, polymyalgia treatment steroids, giant cell arteritis warning signs, shoulder and hip stiffness over 50",
-  "display_order": 891,
-  "last_reviewed": "2026-03-03",
-  "image_url": "/openverse/cover-lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment.webp",
-  "word_count": 951,
-  "reading_minutes": 5
- },
- {
   "slug": "lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
   "title": "Osteoporosis vs Arthritis: What's the Difference?",
   "meta_title": "Osteoporosis vs Arthritis: What's the Difference?",
@@ -6091,6 +6074,23 @@
   "image_url": "/openverse/falls-1.webp",
   "word_count": 2066,
   "reading_minutes": 11
+ },
+ {
+  "slug": "polymyalgia-rheumatica-a-to-z",
+  "title": "Polymyalgia rheumatica: an A to Z guide (UK)",
+  "meta_title": "Polymyalgia rheumatica: an A to Z guide (UK)",
+  "excerpt": "Polymyalgia rheumatica causes shoulder, neck and hip pain with long morning stiffness. Symptoms, diagnosis, steroid treatment and when to get urgent help.",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T20:45:00.000Z",
+  "category": "Conditions",
+  "cover": "cover-polymyalgia-rheumatica-a-to-z.webp",
+  "author": "Louis Maxwell",
+  "keywords": "polymyalgia rheumatica, PMR symptoms, PMR treatment UK, giant cell arteritis, steroid treatment for PMR, PMR exercise",
+  "display_order": 0,
+  "last_reviewed": "2026-12-28",
+  "image_url": "/openverse/cover-polymyalgia-rheumatica-a-to-z.webp",
+  "word_count": 2340,
+  "reading_minutes": 12
  },
  {
   "slug": "preventing-falls-at-home",
