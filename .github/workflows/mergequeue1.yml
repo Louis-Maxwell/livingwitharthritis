@@ -9,13 +9,30 @@ permissions:
 jobs:
   merge:
     runs-on: ubuntu-24.04
+    timeout-minutes: 28
     steps:
-      - name: Merge the green, approved pull requests
+      - name: Update and merge the priority pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          for pr in 1122 1123 1124 1117; do
-            echo "== merging #$pr"
-            gh api -X PUT "repos/$REPO/pulls/$pr/merge" -f merge_method=merge -f commit_title="Merge pull request #$pr" 2>&1 || echo "merge failed for #$pr"
+          set +e
+          PR=1127
+          for i in $(seq 1 24); do
+            info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " " + (.mergeable|tostring)')
+            echo "attempt $i: $info"
+            state=${info%% *}
+            if [ "$state" = "clean" ] || [ "$state" = "unstable" ]; then
+              out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge -f commit_title="Merge pull request #$PR from Louis-Maxwell/content/comparison-bodies" 2>&1)
+              echo "merge: $out"
+              case "$out" in
+                *'"merged": true'*) echo "MERGED"; break;;
+              esac
+            fi
+            if [ "$state" = "behind" ]; then
+              echo "updating branch"
+              gh api -X PUT "repos/$REPO/pulls/$PR/update-branch" -f expected_head_sha="$(gh api repos/$REPO/pulls/$PR --jq .head.sha)" 2>&1 | tail -2
+            fi
+            sleep 45
           done
+          gh api "repos/$REPO/pulls/$PR" --jq '"final state: " + .mergeable_state + " merged=" + (.merged|tostring) + " sha=" + (.merge_commit_sha // "none")'
