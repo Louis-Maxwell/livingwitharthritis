@@ -1,0 +1,41 @@
+name: Regenerate the stale review-baked blog bodies
+on:
+  push:
+    paths:
+      - '.github/workflows/bylines1.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Install Chromium for the snapshot pass
+        run: npx playwright install --with-deps chromium
+      - name: Build the prerendered site
+        run: npm run build
+      - name: Re-capture the 149 stale blog bodies
+        run: |
+          set -euo pipefail
+          node scripts/snapshot-rendered-bodies.mjs /blog/anti-inflammatory-diet-rheumatoid-arthritis /blog/anxiety-arthritis-uk-guide /blog/apprenticeships-and-arthritis-a-realistic-look /blog/arthritis-and-alcohol-uk /blog/arthritis-and-pets-uk /blog/arthritis-and-pregnancy-uk /blog/arthritis-and-travel-uk /blog/arthritis-friendly-recipes-uk /blog/arthritis-pain-management /blog/arthritis-physiotherapy-nhs-waiting-list /blog/arthritis-support-groups-glasgow /blog/arthritis-support-groups-scotland /blog/arthritis-support-groups-wales /blog/arthritis-symptoms-what-to-do-next /blog/back-arthritis-exercises-uk /blog/balance-exercises-to-prevent-falls /blog/bedtime-routine-arthritis-relief /blog/best-diet-for-joint-pain-uk /blog/biologics-for-ra-a-realistic-year-one-roadmap /blog/blue-badge-arthritis-scotland /blog/building-strength-resilience-exercise-frailty-prevention /blog/caregiver-burnout-in-arthritis-families-spot-it-early /blog/cbt-chronic-pain-arthritis /blog/circadian-rhythm-arthritis-inflammation /blog/clinical-trials-for-arthritis-how-to-find-and-join-one /blog/collagen-for-arthritis /blog/core-strengthening-spinal-arthritis /blog/desk-setup-arthritis-uk-workers /blog/disability-rights-workplace-arthritis /blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis /blog/driving-with-arthritis-uk /blog/early-arthritis-intervention-uk /blog/early-signs-gout-big-toe /blog/exam-adjustments-for-students-with-arthritis /blog/exercise-for-hip-arthritis /blog/exercises-rheumatoid-arthritis-hands-wrists /blog/expert-brief-12-week-hip-exercise-protocol /blog/expert-brief-activity-safety-knee-arthritis /blog/expert-brief-exercise-order-pain-relief /blog/expert-brief-frozen-shoulder-vs-ra /blog/expert-qa-choosing-a-career-friendly-to-arthritis /blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me /blog/expert-qa-how-to-ask-for-help-without-feeling-guilty /blog/expert-qa-how-to-evaluate-a-clinical-trial-invitation /blog/expert-qa-how-to-talk-to-your-gp-about-medication-worries /blog/expert-qa-is-it-too-soon-for-joint-replacement /blog/expert-qa-is-it-worth-paying-for-a-second-opinion /blog/expert-qa-occupational-therapy-hand-pain /blog/expert-qa-returning-to-work-after-a-bad-flare /blog/expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild /blog/expert-qa-should-you-start-dmards-at-diagnosis /blog/expert-qa-spinal-injections-vs-exercise /blog/expert-qa-track-progress-without-measuring /blog/expert-qa-why-did-my-arthritis-come-back /blog/expert-qa-will-my-children-inherit-my-arthritis /blog/explain-juvenile-arthritis-school-teachers /blog/falls /blog/fatty-fish-omega-3-arthritis-evidence /blog/fibromyalgia-flare-ups-without-medication /blog/flexible-working-arthritis-pacing /blog/foot-and-ankle-arthritis-uk /blog/free-arthritis-exercise-classes-england /blog/free-arthritis-support-northern-ireland /blog/gadgets-aids-arthritis-uk /blog/glucosamine-vs-collagen /blog/glute-bridges-hip-osteoarthritis-guide /blog/gout-flare-up-diet-foods-avoid /blog/gout-medication-uk /blog/grants-for-adapting-your-home-with-arthritis /blog/grip-strength-exercises-hand-oa /blog/gut-joint-connection-microbiome-arthritis /blog/heat-or-ice-for-arthritis /blog/hip-pain-climbing-stairs-causes-relief /blog/hip-replacement-arthritis-uk /blog/hobbies-arthritis-friendly-uk /blog/hotel-rooms-accessibility-arthritis /blog/hydration-gout-frailty-older-adults-uk /blog/hydrotherapy-arthritis-uk /blog/joint-fusion-vs-replacement-how-surgeons-choose /blog/joint-replacement-surgery /blog/juvenile-arthritis-school-support-parents /blog/knee-arthroscopy-for-osteoarthritis-helpful-or-hype /blog/knee-exercises-for-arthritis /blog/knee-replacement-arthritis-uk /blog/lower-back-stiffness-worse-after-sitting /blog/managing-arthritis-at-work /blog/medication-management-travel-arthritis /blog/medication-supplement-interactions-arthritis /blog/mediterranean-diet-shopping-list-arthritis /blog/mindfulness-arthritis-beginners /blog/mindfulness-chronic-pain-arthritis-guide /blog/morning-knee-stiffness-30-minutes /blog/morning-stiffness-frailty-routine-uk /blog/nhs-access-to-biologics-how-the-approval-pathway-works /blog/nhs-rheumatologist-northern-ireland /blog/nsaid-stomach-protection-when-you-need-a-ppi /blog/nsaids-and-arthritis-benefits-risks-and-safer-use /blog/nutrition-strategies-reduce-frailty-risk /blog/occupational-therapy-arthritis-uk /blog/olive-oil-polyphenols-pain-management /blog/osteoarthritis-symptoms-uk /blog/packing-list-arthritis-traveller /blog/parenting-with-arthritis-hacks-for-babies-and-toddlers /blog/pendulum-swings-wall-slides-shoulder /blog/pip-fibromyalgia-uk-apply /blog/pip-for-arthritis-uk /blog/pregnancy-and-arthritis-what-uk-guidelines-recommend /blog/prehabilitation-how-pre-op-exercise-speeds-recovery /blog/prescription-costs-and-arthritis-nhs-prepayment-certificates /blog/preventing-falls-at-home /blog/preventing-falls-guide-frail-adults /blog/preventing-knee-osteoarthritis-uk /blog/private-rheumatology-in-the-uk-when-its-worth-considering /blog/questions-to-ask-your-consultant-arthritis /blog/reasonable-adjustments-that-actually-help /blog/relationships-chronic-pain-arthritis /blog/resistance-training-arthritis-longevity /blog/rheumatoid-arthritis-diet-uk /blog/rheumatology-waiting-times-uk /blog/sarcopenia-muscle-loss-how-to-combat /blog/seasonal-affective-disorder-arthritis /blog/seasonal-arthritis-guide-uk /blog/should-you-tell-your-employer-about-your-arthritis /blog/shoulder-arthroscopy-and-arthritis-what-it-can-and-cant-fix /blog/shoulder-pain-reaching-ra-vs-oa /blog/spinal-arthritis-back-pain-uk /blog/standing-desk-arthritis-pros-cons /blog/steroid-injections-vs-oral-steroids-when-each-makes-sense /blog/stopping-arthritis-medication-safely-a-step-by-step-guide /blog/straight-leg-raises-knee-osteoarthritis /blog/strength-training-on-biologics-is-it-safe /blog/support-friend-diagnosed-lupus /blog/supporting-a-partner-with-arthritis-a-practical-handbook /blog/swimming-full-body-arthritis /blog/tai-chi-arthritis-joint-pain /blog/talk-employer-rheumatoid-arthritis-work /blog/talking-to-children-about-your-arthritis /blog/thumb-base-pain-early-hand-arthritis /blog/topical-nsaids-often-overlooked-often-effective /blog/total-knee-replacement-a-uk-patients-guide-for-2026 /blog/understanding-frailty-older-adults /blog/walking-30-minutes-a-day-while-on-dmards-a-practical-plan /blog/weight-management-arthritis-evidence /blog/what-sustained-remission-means-in-ra /blog/why-exercise-makes-your-arthritis-medication-work-better /blog/working-with-arthritis-uk-rights /blog/yoga-ankylosing-spondylitis-stiffness /blog/yoga-for-arthritis /blog/your-workplace-rights-with-arthritis-the-equality-act-2010
+          git status --short
+      - name: Report the remaining old review lines
+        run: |
+          node -e "const d=require('./scripts/data/rendered-bodies.json');const left=Object.keys(d).filter(k=>k.startsWith('/blog/')&&JSON.stringify(d[k]).includes('Next review'));console.log('still old:',left.length,left.slice(0,5));"
+      - name: Drop this workflow, then commit
+        run: |
+          set -euo pipefail
+          rm -f .github/workflows/bylines1.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Regenerate the baked blog bodies so the old Next review block stops appearing beside the recorded review line'
+          git push
