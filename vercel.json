@@ -9023,6 +9023,21 @@
       "statusCode": 301
     },
     {
+      "source": "/osteonecrosis-of-the-jaw-mronj",
+      "destination": "/blog/osteonecrosis-of-the-jaw-mronj",
+      "statusCode": 301
+    },
+    {
+      "source": "/primary-hyperparathyroidism",
+      "destination": "/blog/primary-hyperparathyroidism",
+      "statusCode": 301
+    },
+    {
+      "source": "/romosozumab-evenity",
+      "destination": "/blog/romosozumab-evenity",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

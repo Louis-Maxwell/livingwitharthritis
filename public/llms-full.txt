@@ -9604,6 +9604,25 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 URL: https://livingwitharthritis.org.uk/blog/osteomalacia-symptoms-treatment
 Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
+## Osteonecrosis of the jaw: what it is, who is at risk, and what to do
+URL: https://livingwitharthritis.org.uk/blog/osteonecrosis-of-the-jaw-mronj
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Osteonecrosis of the jaw: what it is, who is at risk, and what to do
+A: Osteonecrosis of the jaw means an area of jaw bone that stops healing. It is rare in people taking osteoporosis medicines, more common with higher cancer doses, and it is much easier to prevent than to treat. A dental check before starting, and prompt attention to mouth problems afterwards, are the two things that matter.
+> [!NOTE]
+> MRONJ is an area of jaw bone that fails to heal in people taking certain bone medicines.
+> [!NOTE]
+> It is very rare with oral bisphosphonates for osteoporosis, and more common with high cancer doses.
+> [!NOTE]
+> Tell your dentist which medicine you take, and keep routine appointments.
+> [!NOTE]
+> Report exposed bone, a non-healing socket, or jaw swelling promptly.
+Reference: MHRA. Bisphosphonates: osteonecrosis of the jaw — https://www.gov.uk/drug-safety-update/bisphosphonates-osteonecrosis-of-the-jaw
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+
 ## Osteopenia and food: Getting enough calcium and vitamin D
 URL: https://livingwitharthritis.org.uk/blog/osteopenia-food-calcium-vitamin-d
 Last updated: 2026-12-27
@@ -10321,6 +10340,10 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis: Treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 
+## Primary hyperparathyroidism: when a high calcium result needs investigating
+URL: https://livingwitharthritis.org.uk/blog/primary-hyperparathyroidism
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
+
 ## Private Rheumatology in the UK: When It's Worth Considering
 URL: https://livingwitharthritis.org.uk/blog/private-rheumatology-in-the-uk-when-its-worth-considering
 Last updated: 2026-12-14
@@ -10917,6 +10940,27 @@ Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org
 Reference: BNF. Risedronate sodium — https://bnf.nice.org.uk/drugs/risedronate-sodium/
 Reference: MHRA. Bisphosphonates: atypical femoral fractures — https://www.gov.uk/drug-safety-update/bisphosphonates-atypical-femoral-fractures
 Reference: MHRA. Bisphosphonates: osteonecrosis of the jaw — https://www.gov.uk/drug-safety-update/bisphosphonates-osteonecrosis-of-the-jaw
+
+## Romosozumab (Evenity): who it is for and what the 12 months involve
+URL: https://livingwitharthritis.org.uk/blog/romosozumab-evenity
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Romosozumab (Evenity): who it is for and what the 12 months involve
+A: Romosozumab is a bone-building injection given once a month for a year. In the UK it is funded for a narrow group: women past the menopause who have had a major fracture in the last two years. It is not used in anyone with a history of heart attack or stroke.
+> [!NOTE]
+> Romosozumab is a monthly injection for 12 months that builds bone quickly.
+> [!NOTE]
+> UK funding is limited to postmenopausal women with a major osteoporotic fracture in the last 24 months.
+> [!NOTE]
+> It is not used in anyone with a history of heart attack or stroke.
+> [!NOTE]
+> It must be followed by an antiresorptive such as alendronic acid.
+Reference: NICE. Romosozumab for treating severe osteoporosis (TA791) — https://www.nice.org.uk/guidance/ta791
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: BNF. Romosozumab — https://bnf.nice.org.uk/drugs/romosozumab/
 
 ## Running With Arthritis: Is It Safe for Your Knees and Hips?
 URL: https://livingwitharthritis.org.uk/blog/running-with-arthritis-knees-and-hips
