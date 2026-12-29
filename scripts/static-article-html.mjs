@@ -281,6 +281,7 @@ export function buildStaticArticleInner(data, headingOverride) {
     ? `<nav aria-label="Arthritis support and guides"><a href="/arthritis-support">Arthritis support</a> · <a href="/guides">Arthritis guides</a> · <a href="/authors">Authors and editorial team</a></nav>`
     : "";
 
+  const healthDisclaimer = '<section aria-label="Health information disclaimer" class="health-information-disclaimer"><h2>Health Information Disclaimer</h2><p>The information provided by Living With Arthritis is intended to educate and support readers. Health guidance changes over time, so please check when each article was published or last reviewed.</p><p>Our content is not a substitute for professional medical advice. Always consult your GP or another qualified healthcare professional regarding your individual health concerns.</p><p>In an emergency, call 999. For urgent medical advice, contact NHS 111, or your GP or GP out-of-hours service in Northern Ireland.</p></section>';
   return labelArticleSections(
     `<article id="static-article" class="static-article">` +
     `<h1>${escText(heading)}</h1>` +
@@ -293,7 +294,7 @@ export function buildStaticArticleInner(data, headingOverride) {
     nextStep +
     references + related + supportLinks +
     conditionTopicLinks(data?.article) +
-    keywordRelatedLinks(data?.article) + reviewFooter +
+    keywordRelatedLinks(data?.article) + healthDisclaimer + reviewFooter +
     `</article>`
   );
 }
