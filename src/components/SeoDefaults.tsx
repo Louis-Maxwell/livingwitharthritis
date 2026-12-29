@@ -149,8 +149,10 @@ function pruneStaticMetaDuplicates() {
 
 /**
  * Global hreflang emitter. Translated routes get a full language cluster.
- * Every other route gets self-referencing en + en-GB + x-default tags (not
- * homepage-only). Canonical <link> tags are emitted by <SeoHead>.
+ * Every other route gets one self-referencing pair, en-GB plus x-default:
+ * a page that exists at a single URL must not declare regional variants of
+ * itself, which Google treats as a conflict. Canonical <link> tags are
+ * emitted by <SeoHead>.
  */
 export default function SeoDefaults() {
   const { pathname, search } = useLocation();
@@ -195,10 +197,9 @@ export default function SeoDefaults() {
   // does now, so these survive.
   useEffect(() => {
     if (search) return;
-    // Translated routes get the language cluster plus any regional
-    // English variants the classified English cluster adds (e.g. en-US
-    // for a universal clinical page, "en" for the homepage); the language
-    // cluster already covers en-GB and x-default, so those are not repeated.
+    // Translated routes get the language cluster; the classified English
+    // cluster adds only en-GB and x-default, which the language cluster
+    // already covers, so nothing extra is repeated for them.
     const englishLangs = hreflangLangsFor(basePath);
     const entries = hasTranslations
       ? [
