@@ -1,0 +1,31 @@
+name: Sync host redirects for the PMR post 6
+on:
+  push:
+    paths:
+      - '.github/workflows/pmr6.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Sync the host redirect files
+        run: |
+          set -euo pipefail
+          node scripts/sync-host-redirects.mjs
+          git status --short
+      - name: Drop this workflow, then commit
+        run: |
+          set -euo pipefail
+          rm -f .github/workflows/pmr6.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Sync the host redirect files for the PMR A to Z redirect'
+          git push
