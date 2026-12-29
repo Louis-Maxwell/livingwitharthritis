@@ -24,6 +24,10 @@
 //     not see the history behind it. The floor is still guarded: if >90% of
 //     prior dates are identical the prior sitemap is itself flattened and
 //     is ignored, so a bad run cannot perpetuate itself.
+//   - Blog posts take <lastmod> from the post's own recorded date (its date,
+//     updated_at, or a recorded content change), never from git history and
+//     never from the previous sitemap. A squash merge re-dates every file it
+//     carries, so git would publish the merge date and the floor would keep it.
 //   - Never stamp the build date. A build is not a content change; when no
 //     real date exists (genuinely new URL, no history), omit <lastmod>.
 //   - Omit <priority> and <changefreq> — Google ignores them.
@@ -830,8 +834,10 @@ async function main() {
   let newestPost: string | undefined;
   for (const p of posts) {
     const postDate = asIsoDate(p.lastmod);
-    const gitPost = asIsoDate(gitDates.get(`src/content/blog/posts/${p.slug}.json`));
-    const blogLastmod = maxIsoDate(gitPost, postDate, priorLastmods.get(`/blog/${p.slug}`));
+    // The post's own recorded date, never git history. A squash merge re-dates
+    // every file it carries, and the previous-sitemap floor then locks that
+    // merge date in place, so neither is an honest source for a blog lastmod.
+    const blogLastmod = postDate;
     entries.push({ path: `/blog/${p.slug}`, ...(blogLastmod ? { lastmod: blogLastmod } : {}) });
     newestPost = maxIsoDate(newestPost, postDate);
     if (p.category) {
