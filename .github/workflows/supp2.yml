@@ -1,0 +1,35 @@
+name: supp2
+on:
+  push:
+    paths:
+      - '.github/workflows/supp2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Trim the supplements meta description to the site limit
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          echo 'aW1wb3J0IGpzb24sIHBhdGhsaWIKcCA9IHBhdGhsaWIuUGF0aCgnc3JjL2NvbnRlbnQvYmxvZy9wb3N0cy9iZXN0LXN1cHBsZW1lbnRzLWpvaW50LXBhaW4uanNvbicpCmQgPSBqc29uLmxvYWRzKHAucmVhZF90ZXh0KCkpCm9sZCA9ICdObyBzdXBwbGVtZW50IGlzIHByb3ZlbiBiZXN0IGZvciBrbmVlIG9yIGpvaW50IHBhaW4uIE5JQ0Ugc2F5cyBkbyBub3Qgb2ZmZXIgZ2x1Y29zYW1pbmUsIGFuZCB0dXJtZXJpYyBldmlkZW5jZSBpcyBsb3cgY2VydGFpbnR5LiBDaGVjayBzYWZldHkgYmVmb3JlIGJ1eWluZy4nCm5ldyA9ICdObyBzdXBwbGVtZW50IGlzIHByb3ZlbiBiZXN0IGZvciBrbmVlIG9yIGpvaW50IHBhaW4uIE5JQ0Ugc2F5cyBkbyBub3Qgb2ZmZXIgZ2x1Y29zYW1pbmUsIGFuZCB0dXJtZXJpYyBldmlkZW5jZSBpcyBsb3cgY2VydGFpbnR5LiBDaGVjayBzYWZldHkgZmlyc3QuJwphc3NlcnQgZFsnbWV0YV9kZXNjcmlwdGlvbiddID09IG9sZCwgZFsnbWV0YV9kZXNjcmlwdGlvbiddCmRbJ21ldGFfZGVzY3JpcHRpb24nXSA9IG5ldwpwLndyaXRlX3RleHQoanNvbi5kdW1wcyhkLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICJcbiIpCnByaW50KCdtZXRhX2Rlc2NyaXB0aW9uIG5vdycsIGxlbihuZXcpKQo=' | base64 -d > /tmp/fix.py
+          python3 /tmp/fix.py
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          git add -A
+          git commit -m "Supplements: trim the meta description to the site 155 character limit" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap dates settle" || echo "stable"
+          git push
