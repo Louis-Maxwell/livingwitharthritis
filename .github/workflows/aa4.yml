@@ -1,0 +1,31 @@
+name: aa-regen-twice
+on:
+  push:
+    paths:
+      - '.github/workflows/aa4.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Generate, commit, then generate again so the sitemap dates settle
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          git add -A
+          git commit -m "Regenerate the blog artifacts for the Attendance Allowance FAQ" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap lastmod matches the new commit" || echo "stable"
+          git push
