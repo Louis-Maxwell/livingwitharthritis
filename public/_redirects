@@ -2143,3 +2143,6 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment /blog/polymyalgia-rheumatica-a-to-z 301
 /polymyalgia-rheumatica-a-to-z /blog/polymyalgia-rheumatica-a-to-z 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/talking-to-an-older-relative-about-frailty /blog/talking-to-an-older-relative-about-frailty 301
