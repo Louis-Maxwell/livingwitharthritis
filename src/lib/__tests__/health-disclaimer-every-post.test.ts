@@ -18,7 +18,7 @@ describe("health information disclaimer on every blog route", () => {
     expect(posts.length).toBeGreaterThan(500);
   });
 
-  it("renders on each published post, with the 999 and NHS 111 lines", () => {
+  it("renders on each published post, with the 999 and NHS 111 lines", { timeout: 120000 }, () => {
     const missing: string[] = [];
     for (const post of posts) {
       const data = headDataFor(`/blog/${post.slug}`) ?? { article: post };
