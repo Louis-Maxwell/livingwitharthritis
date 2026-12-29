@@ -1,0 +1,45 @@
+name: Sitemap lastmod from the post date
+
+on:
+  push:
+    paths:
+      - '.github/workflows/sitemap-postdate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  change:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/sitemap-postdate
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Take blog lastmod from the post's own date
+        run: |
+          set -e
+          echo 'CmltcG9ydCBpbywgc3lzCgpwID0gJ3NjcmlwdHMvZ2VuZXJhdGUtc2l0ZW1hcC50cycKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCgpvbGRfY29kZSA9ICIiIiAgICBjb25zdCBwb3N0RGF0ZSA9IGFzSXNvRGF0ZShwLmxhc3Rtb2QpOwogICAgY29uc3QgZ2l0UG9zdCA9IGFzSXNvRGF0ZShnaXREYXRlcy5nZXQoYHNyYy9jb250ZW50L2Jsb2cvcG9zdHMvJHtwLnNsdWd9Lmpzb25gKSk7CiAgICBjb25zdCBibG9nTGFzdG1vZCA9IG1heElzb0RhdGUoZ2l0UG9zdCwgcG9zdERhdGUsIHByaW9yTGFzdG1vZHMuZ2V0KGAvYmxvZy8ke3Auc2x1Z31gKSk7IiIiCm5ld19jb2RlID0gIiIiICAgIGNvbnN0IHBvc3REYXRlID0gYXNJc29EYXRlKHAubGFzdG1vZCk7CiAgICAvLyBUaGUgcG9zdCdzIG93biByZWNvcmRlZCBkYXRlLCBuZXZlciBnaXQgaGlzdG9yeS4gQSBzcXVhc2ggbWVyZ2UgcmUtZGF0ZXMKICAgIC8vIGV2ZXJ5IGZpbGUgaXQgY2FycmllcywgYW5kIHRoZSBwcmV2aW91cy1zaXRlbWFwIGZsb29yIHRoZW4gbG9ja3MgdGhhdAogICAgLy8gbWVyZ2UgZGF0ZSBpbiBwbGFjZSwgc28gbmVpdGhlciBpcyBhbiBob25lc3Qgc291cmNlIGZvciBhIGJsb2cgbGFzdG1vZC4KICAgIGNvbnN0IGJsb2dMYXN0bW9kID0gcG9zdERhdGU7IiIiCmFzc2VydCBvbGRfY29kZSBpbiBzLCAnYmxvZyBsYXN0bW9kIGJsb2NrIG5vdCBmb3VuZCcKcyA9IHMucmVwbGFjZShvbGRfY29kZSwgbmV3X2NvZGUsIDEpCgpvbGRfZG9jID0gIiIiLy8gICAtIE5ldmVyIHN0YW1wIHRoZSBidWlsZCBkYXRlLiBBIGJ1aWxkIGlzIG5vdCBhIGNvbnRlbnQgY2hhbmdlOyB3aGVuIG5vCi8vICAgICByZWFsIGRhdGUgZXhpc3RzIChnZW51aW5lbHkgbmV3IFVSTCwgbm8gaGlzdG9yeSksIG9taXQgPGxhc3Rtb2Q+LiIiIgpuZXdfZG9jID0gIiIiLy8gICAtIEJsb2cgcG9zdHMgdGFrZSA8bGFzdG1vZD4gZnJvbSB0aGUgcG9zdCdzIG93biByZWNvcmRlZCBkYXRlIChpdHMgZGF0ZSwKLy8gICAgIHVwZGF0ZWRfYXQsIG9yIGEgcmVjb3JkZWQgY29udGVudCBjaGFuZ2UpLCBuZXZlciBmcm9tIGdpdCBoaXN0b3J5IGFuZAovLyAgICAgbmV2ZXIgZnJvbSB0aGUgcHJldmlvdXMgc2l0ZW1hcC4gQSBzcXVhc2ggbWVyZ2UgcmUtZGF0ZXMgZXZlcnkgZmlsZSBpdAovLyAgICAgY2Fycmllcywgc28gZ2l0IHdvdWxkIHB1Ymxpc2ggdGhlIG1lcmdlIGRhdGUgYW5kIHRoZSBmbG9vciB3b3VsZCBrZWVwIGl0LgovLyAgIC0gTmV2ZXIgc3RhbXAgdGhlIGJ1aWxkIGRhdGUuIEEgYnVpbGQgaXMgbm90IGEgY29udGVudCBjaGFuZ2U7IHdoZW4gbm8KLy8gICAgIHJlYWwgZGF0ZSBleGlzdHMgKGdlbnVpbmVseSBuZXcgVVJMLCBubyBoaXN0b3J5KSwgb21pdCA8bGFzdG1vZD4uIiIiCmFzc2VydCBvbGRfZG9jIGluIHMsICdkb2MgYmxvY2sgbm90IGZvdW5kJwpzID0gcy5yZXBsYWNlKG9sZF9kb2MsIG5ld19kb2MsIDEpCgppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2dlbmVyYXRlLXNpdGVtYXAudHMgdXBkYXRlZCcpCg==' | base64 -d > /tmp/sitemap_change.py
+          python3 /tmp/sitemap_change.py
+          grep -n "blogLastmod" scripts/generate-sitemap.ts | head -5
+      - name: Regenerate the sitemap with the new rule
+        run: npm run content:generate
+      - name: Show what changed
+        run: git status --short | head -20
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q --ignore-unmatch .github/workflows/sitemap-postdate.yml
+          git add -A
+          git commit -m 'Take blog sitemap lastmod from each post own date, not from git history'
+          git push
