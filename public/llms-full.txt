@@ -2796,6 +2796,10 @@ Reference: NHS alcohol-use disorder guidance — https://www.nhs.uk/conditions/a
 Reference: Call 999 if you suspect alcohol poisoning — https://www.nhs.uk/conditions/alcohol-poisoning/
 Reference: NHS septic arthritis guidance — https://www.nhs.uk/conditions/septic-arthritis/
 
+## Alendronic acid: how to take it safely each week
+URL: https://livingwitharthritis.org.uk/blog/alendronic-acid-how-to-take-safely
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
+
 ## Ankylosing Spondylitis: Symptoms and Management
 URL: https://livingwitharthritis.org.uk/blog/ankylosing-spondylitis-symptoms-and-management
 Last updated: 2026-10-23
@@ -5055,6 +5059,25 @@ Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 Reference: Chesterfield Royal: Cauda equina — https://www.chesterfieldroyal.nhs.uk/all-services-and-wards/physiotherapy-services/musculoskeletal-and-rheumatology-services/cauda-equina
 Reference: Royal Free London: cauda equina syndrome — https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/cauda-equina-syndrome
 
+## CBD oil for arthritis: what the evidence says
+URL: https://livingwitharthritis.org.uk/blog/cbd-oil-arthritis-evidence
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: CBD oil for arthritis: what the evidence says
+A: CBD is not a licensed treatment for arthritis or any other long-term pain in the UK. NICE says not to offer CBD for chronic pain outside a clinical trial, and the CBD sold in shops is a food supplement, so its strength, purity and content are not checked.
+> [!NOTE]
+> CBD sold in shops is a food supplement, not a medicine, so nobody has checked what is in the bottle.
+> [!NOTE]
+> NICE says do not offer CBD for chronic pain in adults outside a clinical trial.
+> [!NOTE]
+> CBD affects liver enzymes that clear other medicines, including some blood thinners and immunosuppressants.
+> [!NOTE]
+> Exercise, weight management and a topical NSAID for knee pain have far better evidence behind them.
+Reference: NICE NG144 Cannabis-based medicinal products — https://www.nice.org.uk/guidance/ng144
+Reference: NHS Medical cannabis and cannabis oils — https://www.nhs.uk/conditions/medical-cannabis/
+
 ## How Cognitive Behavioural Therapy (CBT) Helps Arthritis Pain
 URL: https://livingwitharthritis.org.uk/blog/cbt-chronic-pain-arthritis
 Last updated: 2026-12-28
@@ -5192,6 +5215,25 @@ Reference: NHS: Joint hypermobility syndrome — https://www.nhs.uk/conditions/j
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## The Clinical Frailty Scale: what your score means
+URL: https://livingwitharthritis.org.uk/blog/clinical-frailty-scale-explained
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: The Clinical Frailty Scale: what your score means
+A: The Clinical Frailty Scale is a nine-point summary of how fit or frail someone is, scored by a clinician from what they know about you. Level 1 means very fit and level 9 means terminally ill, and the middle levels describe mild to severe frailty. It is used to plan care, not to label you.
+> [!NOTE]
+> The scale runs from 1, very fit, to 9, terminally ill, and a clinician scores it from what they know about you.
+> [!NOTE]
+> It is a judgement rather than a questionnaire: it summarises your illnesses, symptoms and how you manage day to day.
+> [!NOTE]
+> It is not a diagnosis, a disability score, or a prediction of how long you will live.
+> [!NOTE]
+> Frailty can improve: strength work, eating well and treating depression all move people down the scale.
+Reference: Dalhousie University. Clinical Frailty Scale, version 2.0 (Rockwood and Theou) — https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html
+Reference: NICE NG249 Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
 
 ## Clinical Trials for Arthritis: How to Find and Join One
 URL: https://livingwitharthritis.org.uk/blog/clinical-trials-for-arthritis-how-to-find-and-join-one
@@ -5618,6 +5660,10 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
+## Denosumab (Prolia): why the six-monthly timing matters
+URL: https://livingwitharthritis.org.uk/blog/denosumab-prolia-injections
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
+
 ## Dental Care When Arthritis, Frailty and Sore Hands Collide
 URL: https://livingwitharthritis.org.uk/blog/dental-care-arthritis-frailty-hands-uk
 Last updated: 2026-12-09
@@ -5915,6 +5961,25 @@ Reference: GOV.UK: Financial help if you're disabled – vehicles and transport 
 Reference: GOV.UK: Apply for or renew a Blue Badge — https://www.gov.uk/apply-blue-badge
 Reference: NHS: Recovering from a hip replacement — https://www.nhs.uk/tests-and-treatments/hip-replacement/recovering-from-a-hip-replacement/
 Reference: NHS: Knee replacement recovery — https://www.nhs.uk/tests-and-treatments/knee-replacement/recovery/
+
+## Duloxetine for arthritis pain: where it fits
+URL: https://livingwitharthritis.org.uk/blog/duloxetine-arthritis-pain
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Duloxetine for arthritis pain: where it fits
+A: Duloxetine is an antidepressant that is also used for nerve pain. It is not licensed for osteoarthritis in the UK and NICE's osteoarthritis guideline does not recommend it, though some clinicians prescribe it for long-term pain. If you are offered it, the aim is a modest reduction in pain over weeks, not an overnight fix.
+> [!NOTE]
+> Duloxetine is licensed in the UK for depression, anxiety, diabetic nerve pain and stress incontinence, not for osteoarthritis or back pain.
+> [!NOTE]
+> Trials in knee osteoarthritis show small average improvements in pain and function compared with placebo.
+> [!NOTE]
+> It takes several weeks to work: judge it at six to eight weeks, not six days.
+> [!NOTE]
+> Do not stop it suddenly, because it needs to be reduced gradually.
+Reference: NHS Duloxetine — https://www.nhs.uk/medicines/duloxetine/
+Reference: NICE NG226 Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
 
 ## Why Early Intervention Beats Late Treatment in Arthritis
 URL: https://livingwitharthritis.org.uk/blog/early-arthritis-intervention-uk
@@ -6889,6 +6954,25 @@ Reference: NHS: Getting a needs assessment — https://www.nhs.uk/social-care-an
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 Reference: UK Chief Medical Officers' physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
 Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+
+## Your FRAX score: what a 10-year fracture risk means
+URL: https://livingwitharthritis.org.uk/blog/frax-score-explained
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Your FRAX score: what a 10-year fracture risk means
+A: FRAX is a calculator that estimates your chance of breaking a bone over the next ten years: both a hip fracture and a major osteoporotic fracture (spine, hip, forearm or upper arm). It is used with the NOGG guidance to decide who needs a bone scan and who should start treatment.
+> [!NOTE]
+> FRAX gives two ten-year percentages: your risk of a major osteoporotic fracture and your risk of a hip fracture.
+> [!NOTE]
+> NOGG uses that result to sort you into low, intermediate, high or very high risk, and intermediate usually means a bone scan first.
+> [!NOTE]
+> A high score is not a diagnosis of osteoporosis, and a low score does not rule out a fracture.
+> [!NOTE]
+> FRAX is not designed to monitor treatment, so repeating it on treatment does not show whether the drug is working.
+Reference: NOGG. The 2024 UK clinical guideline for the prevention and treatment of osteoporosis, sections 3 and 4 — https://www.nogg.org.uk/
+Reference: NICE NG259 Osteoporosis: risk assessment (July 2026) — https://www.nice.org.uk/guidance/ng259
 
 ## Free Arthritis Exercise Classes Near Me England
 URL: https://livingwitharthritis.org.uk/blog/free-arthritis-exercise-classes-england
@@ -8304,6 +8388,25 @@ Reference: NICE NG180: Perioperative care in adults — https://www.nice.org.uk/
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
+## Does a knee brace help osteoarthritis?
+URL: https://livingwitharthritis.org.uk/blog/knee-brace-osteoarthritis
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Does a knee brace help osteoarthritis?
+A: NICE does not recommend braces, insoles, tape or supports for osteoarthritis routinely. They are considered only when the knee is unstable or loading abnormally, exercise alone has not worked, and the brace is likely to improve how you move. For most people with knee arthritis, exercise comes first.
+> [!NOTE]
+> NICE sets three conditions that all have to be met before a brace is offered, which makes it a narrow door.
+> [!NOTE]
+> The evidence for braces is weak and short-term: small gains over weeks, often no better than a simple sleeve.
+> [!NOTE]
+> Get fitted properly rather than buying online, and wear it for activity rather than all day.
+> [!NOTE]
+> Strengthening the thigh and hip muscles, walking and weight management come first.
+Reference: NICE NG226 Osteoarthritis in over 16s: diagnosis and management (devices) — https://www.nice.org.uk/guidance/ng226
+Reference: NHS Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
+
 ## Best Knee Exercises for Arthritis
 URL: https://livingwitharthritis.org.uk/blog/knee-exercises-for-arthritis
 Last updated: 2026-12-05
@@ -8366,6 +8469,25 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
 Reference: NHS: Walking aids, wheelchairs and mobility scooters — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/
 Reference: NHS: Physical activity for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
+
+## Knee osteoarthritis stages: what grades 1 to 4 mean
+URL: https://livingwitharthritis.org.uk/blog/knee-osteoarthritis-stages-kellgren-lawrence
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Knee osteoarthritis stages: what grades 1 to 4 mean
+A: Knee osteoarthritis is graded 1 to 4 on X-ray using the Kellgren-Lawrence scale, from doubtful narrowing at grade 1 to severe joint damage at grade 4. The grade describes the joint, not your pain or your function, and NICE does not recommend X-rays to diagnose osteoarthritis in the first place.
+> [!NOTE]
+> Kellgren-Lawrence grades 1 to 4 describe what an X-ray shows: joint space narrowing, bone spurs, sclerosis and changed bone shape.
+> [!NOTE]
+> The grade describes the joint, not your pain or your function.
+> [!NOTE]
+> NICE does not recommend X-rays to diagnose osteoarthritis in the first place.
+> [!NOTE]
+> The treatments that help do not change with the grade: exercise, weight management and pain relief.
+Reference: NICE NG226 Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
+Reference: NHS Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 
 ## Arthritis in the Knees: Symptoms, Treatment and Self-Care
 URL: https://livingwitharthritis.org.uk/blog/knee-osteoarthritis
@@ -9477,6 +9599,10 @@ Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — http
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis: Treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
+
+## Osteomalacia: bone pain from low vitamin D
+URL: https://livingwitharthritis.org.uk/blog/osteomalacia-symptoms-treatment
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Osteopenia and food: Getting enough calcium and vitamin D
 URL: https://livingwitharthritis.org.uk/blog/osteopenia-food-calcium-vitamin-d
@@ -12497,6 +12623,10 @@ Reference: NHS: vitamin D — https://www.nhs.uk/conditions/vitamins-and-mineral
 Reference: NICE PH56 recommendations — https://www.nice.org.uk/guidance/ph56/chapter/Recommendations
 Reference: Jin and colleagues, JAMA 2016 — https://jamanetwork.com/journals/jama/fullarticle/2499277
 Reference: NHS: who can take colecalciferol — https://www.nhs.uk/medicines/colecalciferol/who-can-and-cannot-take-colecalciferol/
+
+## Vitamin D deficiency: how it is treated
+URL: https://livingwitharthritis.org.uk/blog/vitamin-d-deficiency-treatment
+Navigation only. Article summary and references are withheld from this discovery digest pending a source-permissions review.
 
 ## Vitamin D in autumn and winter with arthritis (UK guide)
 URL: https://livingwitharthritis.org.uk/blog/vitamin-d-winter-arthritis-frailty-uk

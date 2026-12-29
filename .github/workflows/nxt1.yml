@@ -1,0 +1,27 @@
+name: nxt1
+on:
+  push:
+    paths:
+      - '.github/workflows/nxt1.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set the next review date to his 18 September 2027 instruction
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          grep -rl '"next_review": "2027-12-29"' src/content/blog/posts/ | while read f; do
+            sed -i 's/"next_review": "2027-12-29"/"next_review": "2027-09-18"/' "$f"
+            echo "updated $f"
+          done
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          git add -A
+          git commit -m "Next review date follows his 27 December instruction: 18 September 2027" || echo "nothing to commit"
+          git push
