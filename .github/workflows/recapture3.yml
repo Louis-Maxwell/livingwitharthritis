@@ -1,0 +1,37 @@
+name: recapture-blog-bodies3
+on:
+  push:
+    paths:
+      - '.github/workflows/recapture3.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Apply the blog-route fix
+        run: |
+          echo 'ZGlmZiAtLWdpdCBhL3NyYy9jb21wb25lbnRzL3Nlby9FZHVjYXRpb25hbERpc2NsYWltZXJCb3gudHN4IGIvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKLS0tIGEvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKKysrIGIvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKQEAgLTU0LDYgKzU0LDkgQEAKICAgY29uc3QgZWZmZWN0aXZlU3RhdHVzID0gcmVjb3JkZWQgJiYgcmV2aWV3U3RhdHVzID09PSAicGVuZGluZyIgPyAicmV2aWV3ZWQiIDogcmV2aWV3U3RhdHVzOwogICBjb25zdCBwdWJsaXNoZWRPbiA9IGJsb2NrLnB1Ymxpc2hlZFtwYXRobmFtZV07CiAgIGNvbnN0IG5leHRSZXZpZXdJc28gPSBibG9jay5uZXh0UmV2aWV3OworICAvLyBCbG9nIHJvdXRlcyBjYXJyeSB0aGVpciBvd24gcmVjb3JkZWQgcmV2aWV3IHN0YXRlbWVudCwgc28gdGhpcyBib3ggbmV2ZXIKKyAgLy8gcHJpbnRzIGEgc2Vjb25kIG9uZSB0aGVyZSwgd2hpY2hldmVyIHBhZ2UgdGVtcGxhdGUgcmVuZGVycyBpdC4KKyAgY29uc3QgaXNCbG9nUm91dGUgPSBwYXRobmFtZSA9PT0gIi9ibG9nIiB8fCBwYXRobmFtZS5zdGFydHNXaXRoKCIvYmxvZy8iKTsKICAgY29uc3QgY29weU1vZGUgPSBlZHVjYXRpb25hbERpc2NsYWltZXJDb3B5TW9kZSh1c2VEaXNjbGFpbWVyU3RyaXBTaG93bigpKTsKIAogICByZXR1cm4gKApAQCAtNjQsNyArNjcsNyBAQAogICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtc3RhcnQgZ2FwLTMiPgogICAgICAgICA8U2hpZWxkQ2hlY2sgY2xhc3NOYW1lPSJtdC0wLjUgaC01IHctNSBzaHJpbmstMCB0ZXh0LXByaW1hcnkiIGFyaWEtaGlkZGVuIC8+CiAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIiPgotICAgICAgICAgIHshc2hvd1JldmlldyA/IG51bGwgOiBlZmZlY3RpdmVTdGF0dXMgPT09ICJwZW5kaW5nIiA/ICgKKyAgICAgICAgICB7IXNob3dSZXZpZXcgfHwgaXNCbG9nUm91dGUgPyBudWxsIDogZWZmZWN0aXZlU3RhdHVzID09PSAicGVuZGluZyIgPyAoCiAgICAgICAgICAgICA8cCBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQgdGV4dC1mb3JlZ3JvdW5kIiBkYXRhLXRlc3RpZD0icmV2aWV3LXN0YXR1cy1wZW5kaW5nIj4KICAgICAgICAgICAgICAge3BlbmRpbmdUZXh0fQogICAgICAgICAgICAgPC9wPgo=' | base64 -d > /tmp/edb.patch
+          git apply --whitespace=nowarn /tmp/edb.patch
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+      - name: Build and re-capture
+        run: |
+          npm run build
+          node scripts/snapshot-rendered-bodies.mjs --all
+          npm run content:generate || true
+      - name: Commit
+        run: |
+          git add -A
+          git commit -m "Blog routes: never print the box review line, and re-capture the bodies" || echo "nothing to commit"
+          git push

@@ -1,0 +1,37 @@
+name: recapture-blog-bodies2
+on:
+  push:
+    paths:
+      - '.github/workflows/recapture2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for the snapshot script
+        run: npx playwright install --with-deps chromium
+      - name: Apply the skip-selector fix
+        run: |
+          echo 'ZGlmZiAtLWdpdCBhL3NjcmlwdHMvc25hcHNob3QtcmVuZGVyZWQtYm9kaWVzLm1qcyBiL3NjcmlwdHMvc25hcHNob3QtcmVuZGVyZWQtYm9kaWVzLm1qcwotLS0gYS9zY3JpcHRzL3NuYXBzaG90LXJlbmRlcmVkLWJvZGllcy5tanMKKysrIGIvc2NyaXB0cy9zbmFwc2hvdC1yZW5kZXJlZC1ib2RpZXMubWpzCkBAIC0zNCw1ICszNCw1IEBACiAgIGlmICghcm9vdCkgcmV0dXJuICIiOwogICBjb25zdCBLRUVQID0gbmV3IFNldChbIkgyIiwgIkgzIiwgIkg0IiwgIlAiLCAiVUwiLCAiT0wiLCAiTEkiLCAiQSIsICJTVFJPTkciLCAiRU0iLCAiVEFCTEUiLCAiVEhFQUQiLCAiVEJPRFkiLCAiVFIiLCAiVEgiLCAiVEQiLCAiQkxPQ0tRVU9URSIsICJETCIsICJEVCIsICJERCJdKTsKLSAgY29uc3Qgc2tpcCA9IChlbCkgPT4gZWwubWF0Y2hlcygibmF2LGhlYWRlcixmb290ZXIsZm9ybSxidXR0b24sc2VsZWN0LGlucHV0LHNjcmlwdCxzdHlsZSxzdmcsbm9zY3JpcHQsW2FyaWEtaGlkZGVuPXRydWVdLFtoaWRkZW5dLGRpYWxvZywjc3RhdGljLWFydGljbGUsI3Nlby1mYWxsYmFjaywuc3Itb25seSxbcm9sZT1iYW5uZXJdLFtyb2xlPWNvbnRlbnRpbmZvXSxbYXJpYS1sYWJlbD0nRG9uYXRlIHRvIGFydGhyaXRpcyByZXNlYXJjaCddLFthcmlhLWxhYmVsPSdDbGluaWNhbCByZXZpZXcgaW5mb3JtYXRpb24nXSxhW2hyZWZePScjJ10iKTsKKyAgY29uc3Qgc2tpcCA9IChlbCkgPT4gZWwubWF0Y2hlcygibmF2LGhlYWRlcixmb290ZXIsZm9ybSxidXR0b24sc2VsZWN0LGlucHV0LHNjcmlwdCxzdHlsZSxzdmcsbm9zY3JpcHQsW2FyaWEtaGlkZGVuPXRydWVdLFtoaWRkZW5dLGRpYWxvZywjc3RhdGljLWFydGljbGUsI3Nlby1mYWxsYmFjaywuc3Itb25seSxbcm9sZT1iYW5uZXJdLFtyb2xlPWNvbnRlbnRpbmZvXSxbYXJpYS1sYWJlbD0nRG9uYXRlIHRvIGFydGhyaXRpcyByZXNlYXJjaCddLFthcmlhLWxhYmVsXj0nQ2xpbmljYWwgcmV2aWV3J10sYVtocmVmXj0nIyddIik7CiAgIGNvbnN0IGVzYyA9IChzKSA9PiBzLnJlcGxhY2UoLyYvZywgIiZhbXA7IikucmVwbGFjZSgvPC9nLCAiJmx0OyIpLnJlcGxhY2UoLz4vZywgIiZndDsiKTsKICAgY29uc3Qgd2FsayA9IChub2RlKSA9PiB7Cg==' | base64 -d > /tmp/skip.patch
+          git apply --whitespace=nowarn /tmp/skip.patch
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+      - name: Build and re-capture every stored body
+        run: |
+          npm run build
+          node scripts/snapshot-rendered-bodies.mjs --all
+          npm run content:generate || true
+      - name: Commit
+        run: |
+          git add -A
+          git commit -m "Re-capture the baked blog bodies without the duplicate review byline" || echo "nothing to commit"
+          git push

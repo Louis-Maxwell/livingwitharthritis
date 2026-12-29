@@ -1,0 +1,33 @@
+name: recapture-bodies-history
+on:
+  push:
+    paths:
+      - '.github/workflows/recapture5.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Generate with full history, then commit
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          git add -A
+          git commit -m "Regenerate the sitemap with full git history for the body strip" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass with full history so the sitemap dates settle" || echo "stable"
+          git push
