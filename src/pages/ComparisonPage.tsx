@@ -63,6 +63,9 @@ function StandardComparisonPage() {
   const revisionDate = article?.editorialUpdatedAt ?? evidence?.updated ?? (isOara ? undefined : LAST_REVIEWED_ISO);
   const revisionLabel = revisionDate ? new Date(revisionDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : undefined;
   const isEditorialUpdate = Boolean(article?.editorialUpdatedAt);
+  // Pages whose content is the evidence blocks added on 29 December 2026 have not
+  // had a clinical review, so they show the date the content changed, not a review date.
+  const isEvidencePage = Boolean(evidence) && !article;
   const a = article?.optionA.name ?? prettify(parsed.a);
   const b = article?.optionB.name ?? prettify(parsed.b);
   const context = parsed.context ? prettify(parsed.context) : undefined;
@@ -149,9 +152,9 @@ function StandardComparisonPage() {
             updatedAt={revisionDate}
           />
           {revisionDate && <p className="text-xs text-muted-foreground mb-4">
-            {isEditorialUpdate ? "Editorial update " : "Last reviewed "}
+            {isEvidencePage ? "Updated " : isEditorialUpdate ? "Editorial update " : "Last reviewed "}
             <time dateTime={revisionDate} className="font-medium text-foreground/80">
-              {isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
+              {isEvidencePage || isEditorialUpdate ? revisionLabel : LAST_REVIEWED_LABEL}
             </time>
             {isEditorialUpdate && ". Earlier review dates do not attest to this revision."}
           </p>}
