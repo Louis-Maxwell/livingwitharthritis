@@ -10,18 +10,32 @@ permissions:
 jobs:
   merge:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
-      - name: Attempt the merge and report the answer on the pull request
+      - name: Wait for the required checks, then merge
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
           set +e
           for PR in 1127 1128; do
-            info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " mergeable=" + (.mergeable|tostring)')
-            out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
-            echo "PR $PR state=$info result=$out"
-            body=$(printf 'merge attempt %s\n\nstate: %s\n\nresult: %s' "$(date -u +%H:%M:%SZ)" "$info" "$out")
-            gh pr comment "$PR" --body "$body" || true
+            for i in $(seq 1 12); do
+              info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " merged=" + (.merged|tostring)')
+              echo "PR $PR attempt $i: $info"
+              case "$info" in
+                *"merged=true"*) echo "already merged"; break;;
+              esac
+              out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
+              echo "merge: $out"
+              case "$out" in
+                *'"merged": true'*)
+                  body=$(printf 'Merged at %s. %s' "$(date -u +%H:%M:%SZ)" "$out")
+                  gh pr comment "$PR" --body "$body" || true
+                  break;;
+              esac
+              sleep 45
+            done
+            final=$(gh api "repos/$REPO/pulls/$PR" --jq '"final: merged=" + (.merged|tostring) + " sha=" + (.merge_commit_sha // "none")')
+            echo "$final"
+            gh pr comment "$PR" --body "$final" || true
           done
