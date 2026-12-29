@@ -2,6 +2,7 @@ import { useState, useMemo, useRef, useEffect, useCallback } from "react";
 import { Search, X, ArrowRight, FileText, Dumbbell, Utensils, Sun, Stethoscope } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { useNavigate, Link } from "react-router-dom";
+import { trackSearch } from "@/lib/analytics";
 
 interface SearchItem {
   label: string;
@@ -183,6 +184,10 @@ export default function SiteSearch() {
 
   const goTo = useCallback(
     (href: string) => {
+      // A suggestion click goes straight to the page and never reaches /search,
+      // so it has to report itself or the search is invisible in analytics.
+      // Only the result count is sent, never the typed term.
+      trackSearch("", 1);
       setOpen(false);
       setQuery("");
       navigate(href);
