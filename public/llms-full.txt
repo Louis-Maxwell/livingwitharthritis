@@ -4757,6 +4757,26 @@ Reference: NHS: Side effects of prednisolone (thinner bones) — https://www.nhs
 Reference: NHS: Vitamin D — https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
 Reference: NHS: Falls — https://www.nhs.uk/conditions/falls/
 
+## Bone turnover markers: what CTX and P1NP tell you
+URL: https://livingwitharthritis.org.uk/blog/bone-turnover-markers-ctx-p1np
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Bone turnover markers: what CTX and P1NP tell you
+A: Bone turnover markers are blood tests that measure how quickly bone is being broken down and rebuilt. They do not diagnose osteoporosis and they do not replace a bone density scan. Their main use is checking whether an osteoporosis medicine is working and being taken.
+> [!NOTE]
+> Bone turnover markers measure the rate of bone breakdown and formation.
+> [!NOTE]
+> They are used to check response and adherence, not to diagnose osteoporosis.
+> [!NOTE]
+> CTX is best measured in the morning after an overnight fast, in the same laboratory each time.
+> [!NOTE]
+> After denosumab stops, they help guide the timing of zoledronic acid.
+Reference: National Osteoporosis Guideline Group (NOGG) — https://www.nogg.org.uk/
+Reference: NICE. Osteoporosis: risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
+Reference: NICE. Bisphosphonates for treating osteoporosis (TA464) — https://www.nice.org.uk/guidance/ta464
+
 ## Budget-Friendly Arthritis Diet Plan for UK Families
 URL: https://livingwitharthritis.org.uk/blog/budget-friendly-arthritis-diet-plan-uk-families
 Last updated: 2026-12-03
@@ -10686,6 +10706,27 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
+
+## Renal osteodystrophy: bone disease in chronic kidney disease
+URL: https://livingwitharthritis.org.uk/blog/renal-osteodystrophy
+Last updated: 2026-12-29
+Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-29
+Q: Renal osteodystrophy: bone disease in chronic kidney disease
+A: Renal osteodystrophy is the bone disease that develops when the kidneys stop regulating calcium, phosphate and vitamin D properly. It is part of a wider problem called chronic kidney disease mineral and bone disorder. Bones can become weak, and so can the blood vessels, which is why it is monitored and treated early.
+> [!NOTE]
+> Renal osteodystrophy is bone damage caused by advanced kidney disease, part of CKD-MBD.
+> [!NOTE]
+> It results from phosphate retention, low active vitamin D, low calcium and secondary hyperparathyroidism.
+> [!NOTE]
+> Treatment includes dietary phosphate control, binders, vitamin D, calcimimetics and occasionally surgery.
+> [!NOTE]
+> Bisphosphonates are avoided in advanced CKD unless a kidney specialist advises.
+Reference: NICE. Chronic kidney disease: assessment and management (NG203) — https://www.nice.org.uk/guidance/ng203
+Reference: Renal Association commentary on the KDIGO 2017 CKD-MBD guideline — https://pmc.ncbi.nlm.nih.gov/articles/PMC6149202/
+Reference: KDIGO 2017 clinical practice guideline update: CKD-mineral and bone disorder — https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/
+Reference: NHS. Chronic kidney disease — https://www.nhs.uk/conditions/kidney-disease/
 
 ## Repeat prescriptions with arthritis and frailty (UK)
 URL: https://livingwitharthritis.org.uk/blog/repeat-prescriptions-arthritis-frailty-uk

@@ -9048,6 +9048,16 @@
       "statusCode": 301
     },
     {
+      "source": "/bone-turnover-markers-ctx-p1np",
+      "destination": "/blog/bone-turnover-markers-ctx-p1np",
+      "statusCode": 301
+    },
+    {
+      "source": "/renal-osteodystrophy",
+      "destination": "/blog/renal-osteodystrophy",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

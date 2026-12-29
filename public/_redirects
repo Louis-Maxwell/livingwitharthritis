@@ -2240,3 +2240,7 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /strontium-ranelate-status /blog/strontium-ranelate-status 301
 /vibration-plates-bone-density /blog/vibration-plates-bone-density 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/bone-turnover-markers-ctx-p1np /blog/bone-turnover-markers-ctx-p1np 301
+/renal-osteodystrophy /blog/renal-osteodystrophy 301
