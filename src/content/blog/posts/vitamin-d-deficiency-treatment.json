@@ -1,0 +1,40 @@
+{
+  "slug": "vitamin-d-deficiency-treatment",
+  "title": "Vitamin D deficiency: how it is treated",
+  "meta_title": "Vitamin D deficiency: how it is treated",
+  "meta_description": "What a low vitamin D result means, the loading course used to correct it, the daily dose that follows, and who needs specialist advice first.",
+  "excerpt": "A vitamin D level below 25 nmol/L is a deficiency and is usually treated with a loading course of about 300,000 IU over six to ten weeks, followed by a daily maintenance dose of 800 to 2,000 IU. Between 25 and 50...",
+  "direct_answer": "A vitamin D level below 25 nmol/L is a deficiency and is usually treated with a loading course of about 300,000 IU over six to ten weeks, followed by a daily maintenance dose of 800 to 2,000 IU. Between 25 and 50 nmol/L is called insufficient, and treatment depends on your other risks.",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T15:00:00.000Z",
+  "category": "Treatments & medicines",
+  "cover": "lwa-title-vitamin-d-deficiency-treatment.webp",
+  "author": "Louis Maxwell",
+  "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "HCPC PH128483",
+  "last_reviewed": "2026-12-29",
+  "next_review": "2027-09-18",
+  "keywords": "",
+  "display_order": 0,
+  "is_published": true,
+  "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> A vitamin D level below 25 nmol/L is a deficiency and is usually treated with a loading course of about 300,000 IU over six to ten weeks, followed by a daily maintenance dose of 800 to 2,000 IU. Between 25 and 50 nmol/L is called insufficient, and treatment depends on your other risks.</p>\n<h2>What the numbers mean</h2>\n<p>UK guidance uses three bands for bone health:</p>\n<ul>\n<li>Below 25 nmol/L: deficiency, with a higher risk of osteomalacia and bone loss.</li>\n<li>25 to 50 nmol/L: may be insufficient for some people.</li>\n<li>Above 50 nmol/L: sufficient for most people.</li>\n</ul>\n<h2>Who is treated</h2>\n<p>Treatment is offered to everyone with a confirmed deficiency. For the insufficient band, treatment is usually advised if you have had a fragility fracture, osteoporosis or a high fracture risk, if you are starting a bone drug such as alendronate or denosumab, if you have symptoms, if you have risk factors, or if you take a medicine that lowers vitamin D.</p>\n<h2>The loading course</h2>\n<p>A total of about 300,000 IU, given as weekly or daily doses over six to ten weeks. It is used when correction needs to be quick: symptoms, or starting a potent bone treatment. Colecalciferol (vitamin D3) is the usual choice.</p>\n<h2>The maintenance dose</h2>\n<p>After loading, 800 to 2,000 IU daily, or an equivalent weekly dose. Higher doses, up to 4,000 IU daily, are used only in specific situations such as malabsorption, on specialist advice. If your deficiency is less urgent, maintenance alone can be started without loading.</p>\n<h2>Who needs specialist advice first</h2>\n<p>Speak to your GP before starting high doses if you have sarcoidosis, tuberculosis, lymphoma, primary hyperparathyroidism, kidney stones, severe liver disease, advanced kidney disease, or if you are pregnant. In these situations vitamin D can raise calcium dangerously, or a different form of vitamin D is needed.</p>\n<h2>Safety</h2>\n<p>Vitamin D toxicity is rare but real: nausea, constipation, confusion, thirst and passing a lot of urine. It comes from very high doses over time, not from a normal maintenance dose. Do not take several products at once without adding up the vitamin D in each.</p>\n<h2>What to ask</h2>\n<p>1. What was my level, and which band was I in?</p>\n<p>2. Do I need a loading course or just a daily dose?</p>\n<p>3. When will we recheck my blood, and my calcium?</p>\n<h2>Sources</h2>\n<ul><li><a href=\"https://cks.nice.org.uk/topics/vitamin-d-deficiency-in-adults/\" rel=\"noopener noreferrer\" target=\"_blank\">NICE CKS Vitamin D deficiency in adults (August 2026, including the management scenario)</a> — NICE</li><li><a href=\"https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/\" rel=\"noopener noreferrer\" target=\"_blank\">NHS Vitamin D</a> — NHS</li></ul>",
+  "citations": [
+    {
+      "label": "NICE CKS Vitamin D deficiency in adults (August 2026, including the management scenario)",
+      "url": "https://cks.nice.org.uk/topics/vitamin-d-deficiency-in-adults/",
+      "publisher": "NICE"
+    },
+    {
+      "label": "NHS Vitamin D",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+      "publisher": "NHS"
+    }
+  ],
+  "key_takeaways": [
+    "Below 25 nmol/L is deficiency and is treated; 25 to 50 nmol/L is insufficient and depends on your other risks.",
+    "A loading course of about 300,000 IU over six to ten weeks is used when correction needs to be quick.",
+    "After loading, the maintenance dose is 800 to 2,000 IU daily, or an equivalent weekly dose.",
+    "Ask your GP before high doses if you have sarcoidosis, kidney disease, kidney stones, or you are pregnant."
+  ]
+}
