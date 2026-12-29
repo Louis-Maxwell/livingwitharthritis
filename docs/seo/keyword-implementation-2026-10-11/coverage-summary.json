@@ -13,8 +13,8 @@
   },
   "authoredPagesAudited": 712,
   "statusCounts": {
-    "phrase_present": 564,
-    "intent_review": 28765,
+    "phrase_present": 565,
+    "intent_review": 28764,
     "content_gap": 75274
   },
   "invalidDeclaredTargetKeywords": 9718,
