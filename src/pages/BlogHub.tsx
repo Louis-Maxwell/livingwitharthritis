@@ -173,7 +173,7 @@ const CLUSTERS: HubCluster[] = [
     accent: "from-primary/12 to-primary/7",
     primary: { label: "Browse frailty support", to: "/guides/frailty-management-hub" },
     questions: [
-      { label: "Arthritis and frailty: maintaining independence", to: "/blog/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence" },
+      { label: "Arthritis and frailty: maintaining independence", to: "/blog/frailty-and-arthritis-maintaining-strength-mobility-and-independence" },
       { label: "Falls prevention and balance", to: "/blog/balance-training-arthritis" },
       { label: "Support for carers and families", to: "/blog/caring-for-parent-with-arthritis" },
       { label: "Strength and resilience in later life", to: "/blog/building-strength-resilience-exercise-frailty-prevention" },

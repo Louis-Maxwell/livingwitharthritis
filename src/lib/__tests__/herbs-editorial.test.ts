@@ -54,6 +54,6 @@ describe('herbs and spices editorial boundaries', () => {
     expect(post.citations.some(c=>c.publisher==='Cochrane')).toBe(true);
     expect(post.citations.some(c=>c.publisher==='NHS Specialist Pharmacy Service')).toBe(true);
     expect(post.content).toContain('/blog/turmeric-and-methotrexate-interaction');
-    expect(post.content).toContain('/blog/lwa-archive-daily-living-tips-for-arthritis');
+    expect(post.content).toContain('/blog/daily-living-tips-for-arthritis');
   });
 });
