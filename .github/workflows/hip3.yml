@@ -1,0 +1,27 @@
+name: Show the sitemap drift for the hip pain page
+on:
+  push:
+    paths:
+      - '.github/workflows/hip3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  drift:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Regenerate and show what changes
+        run: |
+          set -euo pipefail
+          npm run content:generate
+          git status --short
+          git diff --stat
+          git diff public/sitemap.xml | head -60
