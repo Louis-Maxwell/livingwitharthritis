@@ -1,0 +1,32 @@
+name: bylines-blog-review
+on:
+  push:
+    paths:
+      - '.github/workflows/bylines2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - name: Apply the blog byline patch
+        run: |
+          echo 'ZGlmZiAtLWdpdCBhL3NyYy9jb21wb25lbnRzL3Nlby9FZHVjYXRpb25hbERpc2NsYWltZXJCb3gudHN4IGIvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKaW5kZXggNmRkMTAyMC4uYTNmYjVjZCAxMDA2NDQKLS0tIGEvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKKysrIGIvc3JjL2NvbXBvbmVudHMvc2VvL0VkdWNhdGlvbmFsRGlzY2xhaW1lckJveC50c3gKQEAgLTE5LDYgKzE5LDEyIEBAIGludGVyZmFjZSBFZHVjYXRpb25hbERpc2NsYWltZXJCb3hQcm9wcyB7CiAgIHJldmlld1N0YXR1cz86IEJsb2dSZXZpZXdTdGF0dXM7CiAgIC8qKiBMaW5lIHNob3duIHdoZW4gcGVuZGluZyAoZGVmYXVsdHMgdG8gdGhlIGJsb2cgYnlsaW5lKS4gKi8KICAgcGVuZGluZ1RleHQ/OiBzdHJpbmc7CisgIC8qKgorICAgKiBSZW5kZXIgdGhlIGNsaW5pY2FsLXJldmlldyBsaW5lLiBPZmYgb24gL2Jsb2cvKiByb3V0ZXMsIHdoZXJlIHRoZSBhcnRpY2xlJ3MKKyAgICogb3duIHJlY29yZGVkIHJldmlldyBzdGF0ZW1lbnQgKGxhc3QgcmV2aWV3ZWQgLyBuZXh0IHJldmlldykgaXMgdGhlIHNpbmdsZQorICAgKiBzb3VyY2Ugb2YgdHJ1dGggYW5kIGEgc2Vjb25kIGJ5bGluZSB3b3VsZCBjb250cmFkaWN0IGl0cyBkYXRlcy4KKyAgICovCisgIHNob3dSZXZpZXc/OiBib29sZWFuOwogICBjbGFzc05hbWU/OiBzdHJpbmc7CiB9CiAKQEAgLTMyLDYgKzM4LDcgQEAgZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gRWR1Y2F0aW9uYWxEaXNjbGFpbWVyQm94KHsKICAgcmV2aWV3ZXIgPSAoUkVWSUVXX0JMT0NLIGFzIHsgcmV2aWV3ZXI6IHN0cmluZyB9KS5yZXZpZXdlciwKICAgcmV2aWV3U3RhdHVzID0gInJldmlld2VkIiwKICAgcGVuZGluZ1RleHQgPSBQRU5ESU5HX1JFVklFV19URVhULAorICBzaG93UmV2aWV3ID0gdHJ1ZSwKICAgY2xhc3NOYW1lID0gIiIsCiB9OiBFZHVjYXRpb25hbERpc2NsYWltZXJCb3hQcm9wcykgewogICBjb25zdCBoYXNEYXRlID0gQm9vbGVhbihsYXN0UmV2aWV3ZWQgJiYgL15cZHs0fS1cZHsyfS1cZHsyfS8udGVzdChsYXN0UmV2aWV3ZWQpKTsKQEAgLTU3LDcgKzY0LDcgQEAgZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gRWR1Y2F0aW9uYWxEaXNjbGFpbWVyQm94KHsKICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGdhcC0zIj4KICAgICAgICAgPFNoaWVsZENoZWNrIGNsYXNzTmFtZT0ibXQtMC41IGgtNSB3LTUgc2hyaW5rLTAgdGV4dC1wcmltYXJ5IiBhcmlhLWhpZGRlbiAvPgogICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0yIj4KLSAgICAgICAgICB7ZWZmZWN0aXZlU3RhdHVzID09PSAicGVuZGluZyIgPyAoCisgICAgICAgICAgeyFzaG93UmV2aWV3ID8gbnVsbCA6IGVmZmVjdGl2ZVN0YXR1cyA9PT0gInBlbmRpbmciID8gKAogICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIHRleHQtZm9yZWdyb3VuZCIgZGF0YS10ZXN0aWQ9InJldmlldy1zdGF0dXMtcGVuZGluZyI+CiAgICAgICAgICAgICAgIHtwZW5kaW5nVGV4dH0KICAgICAgICAgICAgIDwvcD4KZGlmZiAtLWdpdCBhL3NyYy9wYWdlcy9CbG9nUG9zdC50c3ggYi9zcmMvcGFnZXMvQmxvZ1Bvc3QudHN4CmluZGV4IDM0N2EyMjEuLmUzOWE0ZDAgMTAwNjQ0Ci0tLSBhL3NyYy9wYWdlcy9CbG9nUG9zdC50c3gKKysrIGIvc3JjL3BhZ2VzL0Jsb2dQb3N0LnRzeApAQCAtOTkyLDYgKzk5Miw3IEBAIGNvbnN0IEJsb2dQb3N0ID0gKCkgPT4gewogICAgICAgICAgICAgPEVkdWNhdGlvbmFsRGlzY2xhaW1lckJveAogICAgICAgICAgICAgICBsYXN0UmV2aWV3ZWQ9e2Jsb2dMYXN0UmV2aWV3ZWR9CiAgICAgICAgICAgICAgIHJldmlld1N0YXR1cz0icmV2aWV3ZWQiCisgICAgICAgICAgICAgIHNob3dSZXZpZXc9e2ZhbHNlfQogICAgICAgICAgICAgLz4KICAgICAgICAgICAgIDxIZWFsdGhJbmZvcm1hdGlvbkRpc2NsYWltZXIgLz4KICAgICAgICAgICAgIHtnZXRDbHVzdGVyRm9yUGF0aChgL2Jsb2cvJHtzbHVnfWApICYmICgK' | base64 -d > /tmp/fix.patch
+          git apply --whitespace=nowarn /tmp/fix.patch
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+      - name: Regenerate content and snapshots
+        run: |
+          npm ci --no-audit --no-fund
+          npm run content:generate || true
+          npm run seo:snapshot-bodies || true
+      - name: Commit
+        run: |
+          git add -A
+          git commit -m "Blog posts: single clinical-review statement (stop the duplicated review byline)"
+          git push

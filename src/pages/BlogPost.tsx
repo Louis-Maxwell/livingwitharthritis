@@ -992,6 +992,7 @@ const BlogPost = () => {
             <EducationalDisclaimerBox
               lastReviewed={blogLastReviewed}
               reviewStatus="reviewed"
+              showReview={false}
             />
             <HealthInformationDisclaimer />
             {getClusterForPath(`/blog/${slug}`) && (
