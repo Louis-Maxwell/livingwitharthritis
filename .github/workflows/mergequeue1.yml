@@ -12,30 +12,29 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - name: Wait for the required checks, then merge
+      - name: Merge 1128 when its required checks are green
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
           set +e
-          for PR in 1127 1128; do
-            for i in $(seq 1 12); do
-              info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " merged=" + (.merged|tostring)')
-              echo "PR $PR attempt $i: $info"
-              case "$info" in
-                *"merged=true"*) echo "already merged"; break;;
-              esac
-              out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
-              echo "merge: $out"
-              case "$out" in
-                *'"merged": true'*)
-                  body=$(printf 'Merged at %s. %s' "$(date -u +%H:%M:%SZ)" "$out")
-                  gh pr comment "$PR" --body "$body" || true
-                  break;;
-              esac
-              sleep 45
-            done
-            final=$(gh api "repos/$REPO/pulls/$PR" --jq '"final: merged=" + (.merged|tostring) + " sha=" + (.merge_commit_sha // "none")')
-            echo "$final"
-            gh pr comment "$PR" --body "$final" || true
+          PR=1128
+          for i in $(seq 1 14); do
+            info=$(gh api "repos/$REPO/pulls/$PR" --jq '.mergeable_state + " merged=" + (.merged|tostring)')
+            echo "attempt $i: $info"
+            case "$info" in
+              *"merged=true"*) break;;
+            esac
+            out=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge 2>&1)
+            echo "merge: $out"
+            case "$out" in
+              *'"merged": true'*) gh pr comment "$PR" --body "Merged at $(date -u +%H:%M:%SZ). $out" || true; break;;
+            esac
+            case "$out" in
+              *behind*|*"not up to date"*)
+                echo "branch behind, updating"
+                gh api -X PUT "repos/$REPO/pulls/$PR/update-branch" 2>&1 | tail -2;;
+            esac
+            sleep 45
           done
+          gh pr comment "$PR" --body "$(gh api "repos/$REPO/pulls/$PR" --jq '"final: merged=" + (.merged|tostring) + " sha=" + (.merge_commit_sha // "none")')" || true
