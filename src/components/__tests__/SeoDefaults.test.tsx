@@ -19,22 +19,21 @@ describe("Hreflang", () => {
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en", "en-GB", "x-default"],
+        ["en-GB", "x-default"],
       );
       expect(links.map((l) => l.getAttribute("href"))).toEqual([
-        "https://livingwitharthritis.org.uk/about",
         "https://livingwitharthritis.org.uk/about",
         "https://livingwitharthritis.org.uk/about",
       ]);
     });
   });
 
-  it("emits the full UK/US/CA/AU/IN cluster on a universal clinical page", async () => {
+  it("emits one cluster on a universal clinical page", async () => {
     mount(<></>, "/conditions/rheumatoid-arthritis");
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+        ["en-GB", "x-default"],
       );
       expect(new Set(links.map((l) => l.getAttribute("href")))).toEqual(
         new Set(["https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis"]),
@@ -47,7 +46,7 @@ describe("Hreflang", () => {
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+        ["en-GB", "x-default"],
       );
       expect(new Set(links.map((l) => l.getAttribute("href")))).toEqual(
         new Set(["https://livingwitharthritis.org.uk/conditions/osteoarthritis"]),
@@ -60,7 +59,7 @@ describe("Hreflang", () => {
     await waitFor(() => {
       const links = [...document.head.querySelectorAll("link[hreflang]")];
       expect(links.map((l) => l.getAttribute("hreflang"))).toEqual(
-        ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"],
+        ["en-GB", "x-default"],
       );
       expect(links.some((l) => /\/(es|fr|de|pt)(\/|$)/.test(l.getAttribute("href") || ""))).toBe(false);
     });
