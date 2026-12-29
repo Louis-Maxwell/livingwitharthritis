@@ -61,7 +61,6 @@ const cases: Array<{
       "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/sitting-exercises/",
       "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/",
       "https://www.nice.org.uk/guidance/ng226",
-      "https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/",
     ],
     links: [
       "/blog/chair-exercises-older-adults-arthritis",

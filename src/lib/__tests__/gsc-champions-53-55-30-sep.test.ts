@@ -138,7 +138,7 @@ describe("GSC Champions 53–55 (30 Sep): sick-pay + carers + joint-protection",
         "https://www.nice.org.uk/guidance/ng226",
       ]),
     );
-    expect(urls.some((u) => /^https:\/\/(?:[a-z0-9-]+\.)*arthritis-uk\.org(?:\/|$)/i.test(u))).toBe(true);
+    expect(urls.some((u) => /^https:\/\/(?:[a-z0-9-]+\.)*arthritis-uk\.org(?:\/|$)/i.test(u))).toBe(false); // charity source removed on the owner's 28 December instruction
     for (const href of JOINT_LINKS) {
       expect(jointJson.content.includes(`href="${href}"`), `Joint protection missing ${href}`).toBe(
         true,

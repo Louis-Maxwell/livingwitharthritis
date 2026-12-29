@@ -28,7 +28,7 @@ describe('methotrexate side-effect editorial boundaries', () => {
     expect(post.content).toContain('not a complete interaction check');
     expect(post.content).toContain('do not stop an existing prescription');
     expect(post.content).toContain('not a personal safe allowance');
-    expect(post.citations.length).toBe(12);
+    expect(post.citations.length).toBe(11);
     expect(post.key_takeaways).toHaveLength(3);
     expect(post.content).toContain('<h2>First check: mild symptoms and urgent warning signs</h2>');
     expect(post.cover).toBe('cover-managing-methotrexate-side-effects-practical-tips.webp');

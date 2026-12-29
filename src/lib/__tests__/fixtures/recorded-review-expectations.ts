@@ -12,3 +12,13 @@ export function expectRecordedReviewFooter(html: string) {
   expect(html).toContain('not an independent clinical review');
   expect(html).not.toContain('class="article-byline editorial-review-note"');
 }
+
+// A post with no recorded review must not claim a recorded review date in its
+// static HTML. It falls back to the generic review block, which carries the
+// publication date and the next-review date but no "last reviewed" claim.
+export function expectNoRecordedReviewFooter(html: string) {
+  expect(html).toContain('data-review-block');
+  expect(html).toContain('Reviewed by Louis Maxwell');
+  expect(html).not.toContain('Clinically reviewed by');
+  expect(html).not.toContain('Last reviewed');
+}

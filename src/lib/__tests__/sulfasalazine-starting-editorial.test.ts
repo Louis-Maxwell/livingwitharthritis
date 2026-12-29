@@ -31,7 +31,7 @@ describe('sulfasalazine starting-treatment editorial boundaries', () => {
     expect(post.content).toContain('not a complete interaction check');
     expect(post.content).toContain('high-dose folic acid can be prescribed');
     expect(post.content).toContain('men do not routinely have to stop');
-    expect(post.citations).toHaveLength(10);
+    expect(post.citations).toHaveLength(9);
     expect(post.key_takeaways).toHaveLength(3);
     expect(post.cover).toBe('cover-sulfasalazine-for-arthritis-what-to-expect.webp');
   });

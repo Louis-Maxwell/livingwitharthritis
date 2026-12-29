@@ -1,4 +1,4 @@
-import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
+import { expectNoRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/hydrotherapy-pools-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -41,7 +41,7 @@ describe('hydrotherapy access evidence and safety', () => {
     const html = buildStaticArticleInner(data);
     expect(data.answer).toBe(post.direct_answer);
     expect(html).toContain('not a live directory');
-    expectRecordedReviewFooter(html);
+    expectNoRecordedReviewFooter(html);
     expect(html).not.toContain('Awaiting separate clinical review');
     expect(html).not.toContain('Written and reviewed by');
     expect(post.citations).toHaveLength(10);

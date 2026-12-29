@@ -27,7 +27,6 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
       "https://www.nhs.uk/conditions/gout/",
       "https://www.nhs.uk/conditions/dehydration/",
       "https://www.nice.org.uk/guidance/ng219",
-      "https://www.versusarthritis.org/about-arthritis/conditions/gout/",
     ],
     links: [
       "/conditions/gout",

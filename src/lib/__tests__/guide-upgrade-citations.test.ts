@@ -32,7 +32,7 @@ describe("guide upgrade citations", () => {
     expect(isAllowedCitationUrl("https://www.gov.uk/pip/eligibility")).toBe(true);
     expect(isAllowedCitationUrl("https://pubmed.ncbi.nlm.nih.gov/123/")).toBe(true);
     expect(isAllowedCitationUrl("https://doi.org/10.1000/xyz")).toBe(true);
-    expect(isAllowedCitationUrl("https://www.versusarthritis.org/about-arthritis/")).toBe(true);
+    expect(isAllowedCitationUrl("https://www.versusarthritis.org/about-arthritis/")).toBe(false);
     expect(isAllowedCitationUrl("https://www.nhsinform.scot/illnesses-and-conditions/")).toBe(true);
     expect(isAllowedCitationUrl("https://www.nidirect.gov.uk/articles/disabled-facilities-grants")).toBe(true);
     expect(isAllowedCitationUrl("https://example.com/not-a-source")).toBe(false);

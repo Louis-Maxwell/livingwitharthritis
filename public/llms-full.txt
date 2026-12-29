@@ -2705,7 +2705,6 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: Age UK: Understanding frailty — https://www.ageuk.org.uk/our-impact/policy-research/frailty-in-older-people/understanding-frailty/
 Reference: Royal College of Occupational Therapists: Managing energy — https://www.rcot.co.uk/conserving-energy
-Reference: Arthritis UK (formerly Versus Arthritis) — https://www.arthritis-uk.org/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: RNOH NHS: Pacing — https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/pacing
 Reference: NICE NG56: Multimorbidity — https://www.nice.org.uk/guidance/ng56/chapter/Recommendations
@@ -2787,7 +2786,6 @@ A: A Mediterranean-style eating pattern can support a balanced diet for people w
 > [!NOTE]
 > Keep taking prescribed medicines unless your team advises otherwise.
 Reference: Rheumatoid arthritis in adults: management (NG100) — https://www.nice.org.uk/guidance/ng100
-Reference: Diet and arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/eating-well-with-arthritis/
 Reference: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/food-types/fish-and-shellfish-nutrition/
 Reference: Eating a balanced diet — https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/
 Reference: RA: dietary changes and treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
@@ -3013,7 +3011,6 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
 Reference: NHS physiotherapy — https://www.nhs.uk/tests-and-treatments/physiotherapy/
-Reference: Arthritis UK: Exercising with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/
 
 ## Arthritis and Alcohol – What You Need to Know
 URL: https://livingwitharthritis.org.uk/blog/arthritis-and-alcohol-uk
@@ -3316,8 +3313,8 @@ Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng2
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-for-beginners
 Last updated: 2026-11-20
 Author: Louis Maxwell
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS exercise and urgent-joint guidance and NICE osteoarthritis recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: Arthritis Exercise for Beginners: Safe First Steps
 A: Start with a manageable activity that suits your joints, balance and energy. Build gradually and use a stable setup for seated exercise. Some osteoarthritis discomfort can occur at first, but severe pain or new joint heat and swelling needs assessment. Ask a physiotherapist for an individual plan and adaptations.
 Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
@@ -3332,7 +3329,7 @@ URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-programme
 Last updated: 2026-10-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-29
 Q: Arthritis Exercise Programme: A Gentle 4-Week Plan
 A: Exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness. NICE recommends therapeutic exercise tailored to you, such as muscle strengthening and general aerobic activity. Start with a short, comfortable session, build gradually, and ask a GP or physiotherapist if you are unsure or a joint is hot and swollen.
 > [!NOTE]
@@ -3398,10 +3395,9 @@ A: Arthritis fatigue is extreme tiredness that is not fully fixed by sleep. Infl
 > [!NOTE]
 > Pacing, rest breaks and a regular sleep routine can make days more manageable.
 > [!NOTE]
-> The NHS and Arthritis UK both describe fatigue as something to raise with your care team.
+> The NHS describes fatigue as something to raise with your care team.
 > [!NOTE]
 > Seek medical advice for sudden, severe exhaustion, or fatigue with unexplained weight loss or fever.
-Reference: Arthritis UK: Managing fatigue — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/
 Reference: NHS: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
@@ -3422,7 +3418,7 @@ A: Recovering from arthritis fatigue usually takes a gradual plan, not a single 
 > [!NOTE]
 > Protect your sleep, then build activity in small steps.
 > [!NOTE]
-> Arthritis UK and NHS pages explain fatigue, occupational therapy and when to get help.
+> NHS pages explain fatigue, occupational therapy and when to get help.
 Reference: NHS: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NHS: Iron deficiency anaemia — https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
@@ -3474,7 +3470,6 @@ A: An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fa
 > Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever.
 > [!NOTE]
 > Sleep, stress and over-activity can all make a flare harder to manage.
-Reference: Arthritis UK: Managing arthritis flare ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -3801,7 +3796,6 @@ Reference: NHS: Osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 
 ## How to Get Arthritis Physiotherapy on the NHS Waiting List
 URL: https://livingwitharthritis.org.uk/blog/arthritis-physiotherapy-nhs-waiting-list
@@ -4120,8 +4114,8 @@ Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — ht
 URL: https://livingwitharthritis.org.uk/blog/bed-exercises-for-arthritis-pain-and-limited-mobility
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: Bed Exercises for Arthritis Pain and Limited Mobility
 A: Arthritis pain, stiffness or reduced mobility can make getting out of bed difficult. Gentle exercises performed while lying down or sitting on the edge of the bed may provide a manageable way to start moving. Exercises should be adapted to your symptoms and abilities.
 Reference: NICE — https://www.nice.org.uk/guidance/ng226
@@ -4257,8 +4251,8 @@ Reference: NHS: Fish and shellfish — https://www.nhs.uk/live-well/eat-well/foo
 URL: https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Exercise and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
+Clinical review: no named reviewer recorded.
 Q: Best Exercises for Osteoarthritis Knee Pain at Home
 A: For knee osteoarthritis, NICE recommends exercise tailored to your needs, including muscle strengthening and aerobic activity. Home options include seated knee straightening, heel slides, supported calf raises and shallow squats. Start with an amount you can manage and build up gradually. Ask a physiotherapist for help if pain, balance or other conditions make exercise difficult.
 > [!NOTE]
@@ -4298,7 +4292,7 @@ URL: https://livingwitharthritis.org.uk/blog/best-low-impact-exercises-for-arthr
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Best Low-Impact Exercises for Arthritis
 A: Low-impact exercises for arthritis can include walking, swimming, water-based exercise, cycling, gentle strengthening, mobility exercises and adapted tai chi or yoga. The best choice depends on your joints, fitness and health. Start gently, stay within a comfortable range and increase activity gradually rather than pushing through severe pain.
 > [!NOTE]
@@ -4525,8 +4519,8 @@ Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Editorial evidence and wording update: 26 November 2026. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 A: Choose footwear that fits the length, width and depth of your feet and holds them securely without squeezing painful joints. Sole stiffness, cushioning and space for insoles depend on your needs. NICE does not rank retail shoe brands. Ask for podiatry advice if arthritis makes comfortable footwear difficult to find.
 > [!NOTE]
@@ -5047,7 +5041,6 @@ Reference: NHS: Flexibility exercises — https://www.nhs.uk/live-well/exercise/
 Reference: NHS: Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NHS: A guide to yoga — https://www.nhs.uk/live-well/exercise/guide-to-yoga/
 Reference: NICE NG226: Osteoarthritis in over 16s — diagnosis and management — https://www.nice.org.uk/guidance/ng226
-Reference: Versus Arthritis (now Arthritis UK): Exercising with arthritis — https://www.versusarthritis.org/about-arthritis/exercising-with-arthritis/
 Reference: Age UK: Exercise and staying active — https://www.nhs.uk/live-well/exercise/flexibility-exercises/
 
 ## Chest infections and arthritis: self-care, warning signs and recovery (UK guide)
@@ -5749,7 +5742,6 @@ Author self-review date: 2026-03-03
 Q: Temporary Downstairs Living With Arthritis and Frailty: A Practical Guide
 A: Temporary downstairs living means arranging essential activities, sleeping, washing, toileting, eating and resting, on the ground floor when stairs are difficult or unsafe. It may be needed after a fall, illness, operation, hospital admission or worsening arthritis. A safe arrangement should include suitable sleeping space, toilet access, clear walking routes, lighting, food and drink access.
 Reference: NHS – Home adaptations — https://www.nhs.uk/conditions/social-care-and-support-guide/care-services-equipment-and-care-homes/home-adaptations/
-Reference: Arthritis UK – Equipment and aids — https://www.arthritis-uk.org/media/b43ajnrt/a5-gadgets-and-equipment-for-your-home-booklet_digital-2.pdf
 Reference: Age UK – Adapting your home — https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/
 Reference: NICE – Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
 Reference: NHS – Social care and support guide — https://www.nhs.uk/conditions/social-care-and-support-guide/
@@ -5889,7 +5881,6 @@ Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthri
 Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 Reference: NHS: Back pain — https://www.nhs.uk/conditions/back-pain/
 Reference: NHS: Side effects of methotrexate — https://www.nhs.uk/medicines/methotrexate/side-effects-of-methotrexate/
-Reference: Arthritis UK: Managing arthritis flare-ups — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
 
 ## Joint Pain, Frailty and Comfort-Focused Care
@@ -5922,7 +5913,6 @@ Q: Energy Management and Pacing: Daily Planning for Arthritis Fatigue
 A: Pacing arthritis is a practical approach to managing your activity levels to prevent severe fatigue and worsened joint pain. It involves breaking tasks into smaller steps, alternating heavy and light activities, and resting before you feel exhausted. Effective energy management helps you maintain a steadier routine without triggering painful flares.
 Reference: NHS: Sleep and tiredness — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: Managing arthritis symptoms — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 
 ## Which Evidence-Based Guides Explain Arthritis Pain Relief Options? What NHS and NICE Say, Option by Option
@@ -6729,7 +6719,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: Free arthritis and frailty support in Northern Ireland
-A: In Northern Ireland, free support includes the Arthritis UK helpline (0800 5200 520), the NRAS helpline for rheumatoid arthritis, peer and online groups, Age NI, and your Health and Social Care Trust, which arranges community care, occupational therapy, equipment and falls services. Your GP can refer you.
+A: In Northern Ireland, free support includes the NRAS helpline for rheumatoid arthritis, peer and online groups, Age NI, and your Health and Social Care Trust, which arranges community care, occupational therapy, equipment and falls services. Your GP can refer you.
 Reference: National Rheumatoid Arthritis Society (NRAS) — https://nras.org.uk/
 Reference: Age NI — https://www.ageuk.org.uk/northern-ireland/
 Reference: nidirect: Health and Social Care Trusts — https://www.nidirect.gov.uk/contacts/health-and-social-care-trusts
@@ -6980,7 +6970,6 @@ A: The NHS lists dehydration as something that can trigger a gout attack. In win
 Reference: NHS: Gout — https://www.nhs.uk/conditions/gout/
 Reference: NHS: Dehydration — https://www.nhs.uk/conditions/dehydration/
 Reference: NICE NG219: Gout diagnosis and management — https://www.nice.org.uk/guidance/ng219
-Reference: Versus Arthritis: Gout — https://www.versusarthritis.org/about-arthritis/conditions/gout/
 
 ## GP Frailty Registers If You Also Live With Arthritis
 URL: https://livingwitharthritis.org.uk/blog/gp-frailty-register-arthritis-uk
@@ -7678,7 +7667,6 @@ Reference: NHS: Insomnia — https://www.nhs.uk/conditions/insomnia/
 Reference: NHS: How to get to sleep — https://www.nhs.uk/live-well/sleep-and-tiredness/
 Reference: NHS: Sleep apnoea — https://www.nhs.uk/conditions/sleep-apnoea/
 Reference: NICE NG226 – Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: How can I sleep better with arthritis? — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/ask-the-experts/ask-the-sleep-expert-how-can-i-sleep-better-with-arthritis/
 
 ## Hydration, gout and frailty in older adults (UK)
 URL: https://livingwitharthritis.org.uk/blog/hydration-gout-frailty-older-adults-uk
@@ -7701,8 +7689,8 @@ Reference: NHS 111 Wales — https://111.wales.nhs.uk
 URL: https://livingwitharthritis.org.uk/blog/hydrotherapy-pools-uk
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Access and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
+Clinical review: no named reviewer recorded.
 Q: Hydrotherapy Pools Near You – UK Guide
 A: Ask your physiotherapist or local NHS musculoskeletal service whether aquatic physiotherapy is suitable and available. Some areas allow self-referral to physiotherapy, but hydrotherapy may need a separate clinical referral. Community pool sessions are not necessarily physiotherapy. Check water temperature, supervision, access, cost and medical screening with each provider before attending.
 > [!NOTE]
@@ -7907,7 +7895,6 @@ Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments
 Reference: NHS: Living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NHS: Care and support equipment — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/household-gadgets-and-equipment-to-make-life-easier/
-Reference: Occupational therapy — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/therapies/occupational-therapy/
 
 ## Joint Replacement and Frailty: Making the Right Decision
 URL: https://livingwitharthritis.org.uk/blog/joint-replacement-decision-frailty-uk
@@ -7951,7 +7938,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: Juvenile Arthritis School Support Guide for Parents UK
-A: For juvenile arthritis school support: request an Individual Health Care Plan (IHCP) with the SENCo, apply for exam access arrangements (extra time, rest breaks), ensure adjustments are in writing. Under the Equality Act 2010 schools must make reasonable adjustments for JIA. Arthritis UK (formerly Versus Arthritis) provides free school guides.
+A: For juvenile arthritis school support: request an Individual Health Care Plan (IHCP) with the SENCo, apply for exam access arrangements (extra time, rest breaks), ensure adjustments are in writing. Under the Equality Act 2010 schools must make reasonable adjustments for JIA.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
 Reference: NICE NG150: Supporting adult carers — https://www.nice.org.uk/guidance/ng150
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -8026,7 +8013,7 @@ URL: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-what-to-do
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Knee Arthritis Exercises: What to Do and What to Avoid
 A: Knee arthritis exercises can include gentle knee movement, muscle strengthening, walking, cycling and suitable water-based activity. Start gently, stay within a comfortable range and build up gradually. Avoid forcing painful movements or pushing through sharp, severe or unusual pain. Knee arthritis exercises can help support muscle strength.
 Reference: NICE osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/recommendations
@@ -8068,8 +8055,8 @@ A: Knee exercises are beneficial for arthritis by strengthening muscles, particu
 Reference: NHS: Osteoarthritis overview — https://www.nhs.uk/conditions/osteoarthritis/
 Reference: NHS: Osteoarthritis treatment and support, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
-Reference: Arthritis UK: Why exercise is important for people with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/why-is-exercise-important-for-people-with-arthritis/
 Reference: NHS: Exercise guidelines — https://www.nhs.uk/live-well/exercise/
+Reference: NHS: Knee pain — https://www.nhs.uk/conditions/knee-pain/
 
 ## Knee osteoarthritis and frailty: stairs and banisters (UK)
 URL: https://livingwitharthritis.org.uk/blog/knee-oa-frailty-stairs-banisters-uk
@@ -8212,7 +8199,6 @@ A: Leflunomide is a daily DMARD for inflammatory arthritis. Benefit builds over 
 > [!NOTE]
 > Pregnancy and suspected pregnancy need urgent specialist advice. Stopping tablets does not automatically clear leflunomide from the body.
 Reference: NRAS leflunomide guide — https://nras.org.uk/resource/leflunomide/
-Reference: Arthritis UK leflunomide guide — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/leflunomide/
 Reference: Specialist Pharmacy Service monitoring — https://sps.nhs.uk/monitorings/leflunomide-monitoring/
 Reference: BNF leflunomide prescribing reference — https://bnf.nice.org.uk/drugs/leflunomide/
 Reference: Leflunomide patient leaflet, revised June2026 — https://www.medicines.org.uk/emc/product/15715/pil
@@ -8361,7 +8347,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-best-exercise-for-rheum
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Best Exercise for Rheumatoid Arthritis
 A: The best exercise for rheumatoid arthritis is a mix: regular low-impact aerobic activity such as walking, swimming or cycling, strengthening exercises two or more days a week, and daily gentle stretches for stiff joints. Exercise does not make RA worse. It reduces pain, stiffness and fatigue and protects your heart.
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -8680,7 +8666,7 @@ URL: https://livingwitharthritis.org.uk/blog/lwa-archive-pilates-for-arthritis
 Last updated: 2026-10-23
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Pilates for Arthritis
 A: Pilates can be a good choice for many people with arthritis. It builds core and muscle strength, improves posture, flexibility and balance, and is low impact. It counts as the kind of therapeutic exercise NICE recommends for osteoarthritis and low back pain.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -9008,7 +8994,6 @@ Reference: SPS folic acid guidance — https://sps.nhs.uk/articles/using-folic-a
 Reference: Cochrane folate review,2013 — https://www.cochrane.org/evidence/CD000951_folic-acid-or-folinic-acid-reducing-side-effects-methotrexate-people-rheumatoid-arthritis
 Reference: SPS methotrexate interactions — https://sps.nhs.uk/articles/managing-interactions-with-methotrexate/
 Reference: BNF: Methotrexate — https://bnf.nice.org.uk/drugs/methotrexate/
-Reference: Arthritis UK methotrexate guide — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/methotrexate/
 Reference: NHS shortness of breath emergency advice — https://www.nhs.uk/conditions/shortness-of-breath/
 Reference: Northern Ireland poisoning advice — https://www.nidirect.gov.uk/conditions/poisoning
 Reference: Northern Ireland GP out-of-hours route — https://www.nidirect.gov.uk/articles/gp-out-hours-service
@@ -9323,8 +9308,6 @@ Reference: NHS – Rheumatoid arthritis symptoms — https://www.nhs.uk/conditio
 Reference: NICE – Osteoarthritis in over 16s: diagnosis and management (NG226) — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 Reference: NHS – Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: NICE – Falls: assessment and prevention (NG249) — https://www.nice.org.uk/guidance/ng249/chapter/recommendations
-Reference: Arthritis UK – What type of exercise should I do? — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/what-type-of-exercise-should-i-do/
-Reference: Arthritis UK – Walking with arthritis and pacing — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/walking-with-arthritis/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
@@ -9415,9 +9398,7 @@ Q: Naps or Inactivity? Rest and Arthritis When You Are Frail
 A: Rest is important when you live with arthritis and frailty, but spending too much time inactive can gradually reduce strength, balance and confidence. The aim is not to avoid naps or force yourself to stay active all day. It is to find a healthy balance between rest, gentle movement and activities that matter to you.
 Reference: NHS – Physical activity guidelines for older adults — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/
 Reference: UK Chief Medical Officers – Physical activity guidelines — https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report
-Reference: Arthritis UK – Managing arthritis flare-ups — https://www.arthritis-uk.org/
 Reference: NICE NG249 – Falls: assessment and prevention — https://www.nice.org.uk/guidance/ng249
-Reference: Arthritis UK – Managing arthritis fatigue — https://www.arthritis-uk.org/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 Reference: NHS: Septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
 Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
@@ -9427,7 +9408,7 @@ URL: https://livingwitharthritis.org.uk/blog/neck-osteoarthritis-frailty-balance
 Last updated: 2026-11-02
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-11-02
+Author self-review date: 2026-03-03
 Q: Neck osteoarthritis, frailty and balance when looking down (UK)
 A: Neck osteoarthritis can cause stiffness that makes looking down at steps or turning the head harder. With frailty, this can affect balance. Good lighting, clear floors, handrails and gentle neck and balance exercises can help. Stiff necks make it harder to check your feet, steps and surroundings.
 Reference: NICE NG249: Falls: assessment and prevention in older people and in people 50 and over at higher risk — https://www.nice.org.uk/guidance/ng249
@@ -10599,7 +10580,6 @@ Reference: NHS: Side effects of prednisolone — https://www.nhs.uk/medicines/pr
 Reference: NHS: How and when to take prednisolone — https://www.nhs.uk/medicines/prednisolone/
 Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/
-Reference: Versus Arthritis: Steroids — https://www.versusarthritis.org/about-arthritis/treatments/drugs/steroids/
 Reference: NHS: Sudden confusion (delirium) — https://www.nhs.uk/conditions/confusion/
 
 ## Reablement after hospital when you have arthritis (UK)
@@ -10624,7 +10604,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: Reasonable Adjustments That Actually Help
-A: Reasonable adjustments for arthritis work best when tailored to your symptoms and job, combining ergonomic equipment, task changes, flexible hours or home working, and a supportive workplace. UK guidance from NICE, the British Society for Rheumatology and Arthritis UK (formerly Versus Arthritis) consistently emphasises a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
+A: Reasonable adjustments for arthritis work best when tailored to your symptoms and job, combining ergonomic equipment, task changes, flexible hours or home working, and a supportive workplace. UK guidance from NICE and the British Society for Rheumatology consistently emphasise a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
 Reference: NHS: Occupational therapy — https://www.nhs.uk/tests-and-treatments/occupational-therapy/
 Reference: NHS: Arthritis — https://www.nhs.uk/conditions/arthritis/
 Reference: GOV.UK: Reasonable adjustments for workers with disabilities or health conditions — https://www.gov.uk/reasonable-adjustments-for-disabled-workers
@@ -10933,8 +10913,8 @@ Reference: Community Transport Association — https://ctauk.org/
 URL: https://livingwitharthritis.org.uk/blog/safe-arthritis-exercises-at-home
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: How Can I Learn Safe Arthritis Exercises at Home? A Careful, Step-by-Step Start
 A: You can learn safe arthritis exercises at home by starting with trusted sources, such as the NHS exercise pages, checking with a GP or physiotherapist first if you are unsure, and building up slowly. The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level.
 > [!NOTE]
@@ -11612,8 +11592,8 @@ Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions
 URL: https://livingwitharthritis.org.uk/blog/static-bike-frail-osteoarthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
+Clinical review: no named reviewer recorded.
 Q: Static exercise bikes for frailty and osteoarthritis (UK)
 A: A static bike or pedal exerciser can be a low-impact way to keep knees and hips moving with osteoarthritis. Start gently, set the seat at the right height and make getting on and off safe. Ask a physiotherapist if you are unsure.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11696,7 +11676,6 @@ Reference: NHS septic arthritis — https://www.nhs.uk/conditions/septic-arthrit
 Reference: NHS prednisolone — https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
 Reference: NHS steroids — https://www.nhs.uk/medicines/steroids/
 Reference: NHS hydrocortisone injection side effects — https://www.nhs.uk/medicines/hydrocortisone-injections/side-effects-of-hydrocortisone-injections/
-Reference: Arthritis UK steroid injections — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/steroid-injections/
 Reference: BNF: Prednisolone — https://bnf.nice.org.uk/drugs/prednisolone/
 Reference: NHS: Hydrocortisone injections — https://www.nhs.uk/medicines/hydrocortisone-injections/
 Reference: NHS sepsis emergency advice — https://www.nhs.uk/conditions/sepsis/
@@ -11829,7 +11808,6 @@ Reference: NHS medicine and herbal checks — https://www.nhs.uk/medicines/sulfa
 Reference: NHS suitability and allergy checks — https://www.nhs.uk/medicines/sulfasalazine/who-can-and-cannot-take-sulfasalazine/
 Reference: Specialist Pharmacy Service monitoring guidance — https://sps.nhs.uk/monitorings/sulfasalazine-monitoring/
 Reference: BNF: Sulfasalazine — https://bnf.nice.org.uk/drugs/sulfasalazine/
-Reference: Arthritis UK sulfasalazine guide — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/sulfasalazine/
 Reference: Northern Ireland GP out-of-hours service — https://www.nidirect.gov.uk/articles/gp-out-hours-service
 
 ## How to Support a Friend Newly Diagnosed With Lupus
@@ -11910,11 +11888,9 @@ A: There is no single swimming stroke that suits everyone with hip osteoarthriti
 > [!NOTE]
 > Check with your clinician before starting if you have an unhealed wound, an infection, or a sudden worsening of hip pain.
 Reference: NICE NG226: Osteoarthritis recommendations, including exercise — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
-Reference: Arthritis UK: Hydrotherapy — https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/therapies/hydrotherapy/
 Reference: Cochrane: Aquatic exercise for people with osteoarthritis in the knee or hip — https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip
 Reference: NHS: Hip pain — https://www.nhs.uk/symptoms/hip-pain/
 Reference: NHS: Osteoarthritis treatment, including exercise — https://www.nhs.uk/conditions/osteoarthritis/treatment/
-Reference: Arthritis UK: Why exercise is important for people with arthritis — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/why-is-exercise-important-for-people-with-arthritis/
 
 ## Swimming for Arthritis: A Complete Guide
 URL: https://livingwitharthritis.org.uk/blog/swimming-for-arthritis
@@ -11989,8 +11965,8 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 URL: https://livingwitharthritis.org.uk/blog/tai-chi-balance-arthritis-frailty-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite. It has not yet had a fresh clinical review. The article is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-03-03
 Q: Tai chi for balance when arthritis and frailty overlap (UK)
 A: Tai chi is a gentle exercise with slow, flowing movements. It can help balance, strength and confidence, and may reduce falls risk. Moves can be adapted, including seated versions. Start slowly and tell the instructor about your arthritis.
 Reference: NHS: A guide to tai chi — https://www.nhs.uk/live-well/exercise/guide-to-tai-chi/
@@ -12004,8 +11980,8 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Physiotherapist, HCPC PH128483)
-Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NICE, NHS, NIH, Cochrane and research sources. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
+Clinical review: no named reviewer recorded.
 Q: Tai Chi for Arthritis: Evidence and Getting Started
 A: Tai chi may help some people with knee osteoarthritis, but rheumatoid arthritis evidence is uncertain. Choose an adapted class, ask about the teacher's experience and follow your own exercise restrictions. It is not a cure or a replacement for medicines, physiotherapy or assessment of new joint symptoms.
 Reference: NICE NG226: Osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/
@@ -12056,7 +12032,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: Talking to Children About Your Arthritis
-A: Avoid hiding the condition, overwhelming medical detail, blame or false promises; invite questions and seek clinical advice for worsening symptoms, new concerns or overwhelm. UK guidance from NICE, the British Society for Rheumatology and Arthritis UK (formerly Versus Arthritis) consistently emphasises a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
+A: Avoid hiding the condition, overwhelming medical detail, blame or false promises; invite questions and seek clinical advice for worsening symptoms, new concerns or overwhelm. UK guidance from NICE and the British Society for Rheumatology consistently emphasise a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
 Reference: NICE NG150: Supporting adult carers — https://www.nice.org.uk/guidance/ng150
@@ -12466,7 +12442,7 @@ URL: https://livingwitharthritis.org.uk/blog/virtual-physiotherapy-for-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Virtual Physiotherapy for Arthritis: How It Works
 A: Virtual physiotherapy for arthritis usually involves a video appointment where a physiotherapist discusses your symptoms, observes suitable movements and provides exercise or self-management advice. It can be convenient for some people, but face-to-face assessment may be recommended when physical examination or other in-person care is needed.
 > [!NOTE]
@@ -12644,7 +12620,7 @@ URL: https://livingwitharthritis.org.uk/blog/walking-with-arthritis
 Last updated: 2026-12-12
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-12
 Q: Walking With Arthritis: Is It Good or Bad for Joint Pain?
 A: Walking is generally a useful low-impact activity for many people with arthritis. It can help maintain mobility, fitness and muscle strength, but distance, pace and terrain should be adapted to your symptoms. Start gently, build gradually and stop or reduce activity if pain becomes severe, sharp or unusual, or is accompanied by significant swelling.
 > [!NOTE]
@@ -12742,8 +12718,6 @@ Author self-review date: 2026-03-03
 Q: Wet Rooms and Arthritis: Washing When You Are Frail
 A: A wet room can make washing easier for some people living with arthritis or frailty because it can provide level access, more room to move and space for suitable equipment. However, a wet room is not automatically safe: flooring, drainage, grab rails, seating, lighting and the person's ability to transfer all matter.
 Reference: NHS – Home adaptations — https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/
-Reference: Arthritis UK – Adaptations in the bathroom — https://www.arthritis-uk.org/information-and-support/living-with-arthritis/home-and-garden/aids-and-adaptations/adaptations-in-the-bathroom/
-Reference: Arthritis UK – Tips for bathing, showering and using the toilet — https://www.arthritis-uk.org/news/2024/january/living-with-arthritis-tips-for-bathing-showering-using-the-toilet-and-navigating-the-bathroom/
 Reference: GOV.UK – Disabled Facilities Grants — https://www.gov.uk/disabled-facilities-grants
 Reference: GOV.UK – Disabled Facilities Grant eligibility — https://www.gov.uk/disabled-facilities-grants/eligibility
 Reference: NICE – Falls: assessment and prevention — https://www.nice.org.uk/guidance/NG249/chapter/recommendations
@@ -12844,7 +12818,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-03-03
 Q: What Sustained Remission Means in RA
-A: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. UK guidance from NICE, the British Society for Rheumatology and Arthritis UK (formerly Versus Arthritis) consistently emphasises a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
+A: Sustained remission in rheumatoid arthritis means stable minimal or no disease activity, not a cure. UK guidance from NICE and the British Society for Rheumatology consistently emphasise a combined approach: appropriate medication, regular movement, and supportive lifestyle changes.
 Reference: NICE NG100: Rheumatoid arthritis in adults: management — https://www.nice.org.uk/guidance/ng100
 Reference: NICE NG5: Medicines optimisation: the safe and effective use of medicines — https://www.nice.org.uk/guidance/ng5
 Reference: NHS: Rheumatoid arthritis — https://www.nhs.uk/conditions/rheumatoid-arthritis/
@@ -12855,8 +12829,8 @@ Reference: NHS: Rheumatoid arthritis: Living with — https://www.nhs.uk/conditi
 URL: https://livingwitharthritis.org.uk/blog/what-to-do-after-exercise-arthritis-pain-flares
 Last updated: 2026-12-02
 Author: Living With Arthritis
-Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Last clinically reviewed: 2026-03-03
+Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
+Clinical review: no named reviewer recorded.
 Q: What to Do After Exercise if Arthritis Pain Flares
 A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Gentle movement usually helps more than complete rest. Ask for an urgent GP appointment or get help from NHS 111 if a swollen joint also feels hot, or if you feel generally unwell or have a high temperature.
 > [!NOTE]
