@@ -1,0 +1,38 @@
+name: hearingloss5
+on:
+  push:
+    paths:
+      - '.github/workflows/hearingloss5.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Keep main's llms.txt and regenerate only llms-full.txt
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main --depth=1
+          git checkout origin/main -- public/llms.txt public/ai.txt public/.well-known/llms.txt
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          git add -A
+          git commit -m "List the new page in llms-full.txt and keep main llms.txt intact" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap dates settle" || echo "stable"
+          git push
