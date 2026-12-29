@@ -89,17 +89,17 @@
     },
     {
       "source": "13-arthritis-in-the-hands.md",
-      "slug": "lwa-archive-hand-osteoarthritis",
+      "slug": "hand-osteoarthritis",
       "existing": true,
       "title": "Arthritis in the Hands: Symptoms, Exercises and Daily Tips",
       "cover": "commons-hand-osteoarthritis-779740.webp"
     },
     {
       "source": "14-arthritis-in-the-knees.md",
-      "slug": "lwa-archive-knee-osteoarthritis",
+      "slug": "knee-osteoarthritis",
       "existing": true,
       "title": "Arthritis in the Knees: Symptoms, Treatment and Self-Care",
-      "cover": "lwa-title-lwa-archive-knee-osteoarthritis.webp"
+      "cover": "lwa-title-knee-osteoarthritis.webp"
     },
     {
       "source": "15-arthritis-in-the-hips.md",
