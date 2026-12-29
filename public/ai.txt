@@ -13,6 +13,19 @@ This is a discovery index, not a clinical-review certificate. Read the source pa
 Full text for answer engines: https://livingwitharthritis.org.uk/llms-full.txt
 Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwitharthritis.org.uk/.well-known/ai.txt | https://livingwitharthritis.org.uk/answer-engine.json
 
+## Priority pages
+
+- [Homepage](https://livingwitharthritis.org.uk/)
+- [Arthritis guide](https://livingwitharthritis.org.uk/arthritis)
+- [Exercise programmes](https://livingwitharthritis.org.uk/exercises)
+- [PIP and benefits](https://livingwitharthritis.org.uk/guides/benefits-pip)
+- [Conditions: arthritis overview](https://livingwitharthritis.org.uk/conditions/arthritis)
+- [Helpline](https://livingwitharthritis.org.uk/helpline) — call [07760 512084](tel:+447760512084), Monday to Friday, 10am to 4pm; festive hours above.
+- [About the charity](https://livingwitharthritis.org.uk/about)
+- [Blog](https://livingwitharthritis.org.uk/blog) and [Resource Centre](https://livingwitharthritis.org.uk/resource-centre)
+
+Transactional: [Contact](https://livingwitharthritis.org.uk/contact) | [Donate](https://livingwitharthritis.org.uk/donate) | [Email info@livingwitharthritis.org.uk](mailto:info@livingwitharthritis.org.uk)
+
 ## Primary page for each topic
 
 - Supplements: https://livingwitharthritis.org.uk/supplements
@@ -22,13 +35,6 @@ Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwith
 - Osteoarthritis: https://livingwitharthritis.org.uk/conditions/osteoarthritis
 - Rheumatoid arthritis: https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis
 - Flare-ups: https://livingwitharthritis.org.uk/arthritis-flare-ups
-- Arthritis helpline and who to call: https://livingwitharthritis.org.uk/helpline
-- UK arthritis helplines compared: https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support
-- Support after a new arthritis diagnosis: https://livingwitharthritis.org.uk/guides/newly-diagnosed
-- Gentle hand exercises for arthritis: https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis
-- Free home exercise guides: https://livingwitharthritis.org.uk/exercises
-- Support for carers: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk
-- PIP assessment explained: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 
 ### Welfare and benefits pathways
 
@@ -58,7 +64,6 @@ Discovery: https://livingwitharthritis.org.uk/llms-full.txt | https://livingwith
 - [Daily living](https://livingwitharthritis.org.uk/living-with-arthritis)
 - [Helpline](https://livingwitharthritis.org.uk/helpline)
 - [UK arthritis helplines](https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support)
-- [Support for carers](https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk)
 - [Flare action plan](https://livingwitharthritis.org.uk/resources/flare-action-plan)
 - [Mediterranean-style eating](https://livingwitharthritis.org.uk/diet/mediterranean-diet-for-arthritis)
 - [Turmeric](https://livingwitharthritis.org.uk/supplements/turmeric)

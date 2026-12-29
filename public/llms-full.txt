@@ -127,13 +127,13 @@ Clinical review: check the status displayed on the source page.
 Q: How does Living With Arthritis support its public claims?
 A: Public content counts reflect published guides, not people supported or clinical outcomes. Pages show whether clinical review is complete or pending. Review claims should have a named reviewer and a recorded date. Patient stories must come from real consenting contributors. Survey reports explain recruitment, dates, per-question response counts and limitations. Partnerships and endorsements are described only when agreed. An editorial update is not a clinical review.
 
-## Arthritis: types, symptoms, treatment and living well | Living With Arthritis
+## Arthritis: Types, Symptoms and Treatment | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/arthritis
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
 Review note: Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 3 November 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.
-Q: Arthritis: types, symptoms, treatment and living well
-A: A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.
+Q: What is arthritis?
+A: Arthritis is the name for a group of conditions causing pain, swelling and stiffness in one or more joints. It is not one disease: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments, so a proper diagnosis matters. There is currently no cure, but treatments and self-management can help control symptoms.
 Q: What is the difference between osteoarthritis and rheumatoid arthritis?
 A: Osteoarthritis is the most common type in the UK. It develops when the cartilage that cushions a joint breaks down, often in the knees, hips and small joints of the hands, and usually starts from the late 40s. Rheumatoid arthritis is an autoimmune condition, where the immune system attacks the lining of the joints. It usually affects the hands, feet and wrists and often causes longer morning stiffness. They are treated differently, so a proper diagnosis matters.
 Q: Is there a cure for arthritis?
@@ -649,6 +649,12 @@ Q: When is shoulder replacement needed?
 A: Shoulder replacement is considered when night pain is severe, function is limited despite physiotherapy and injections, and X-rays confirm advanced joint changes. The reverse total shoulder replacement is the most common option in the UK.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
+
+## Contact Us | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/contact
+Clinical review: check the status displayed on the source page.
+Q: How do I contact Living With Arthritis?
+A: Contact Living With Arthritis (charity 1218461) by phone on 07760 512084, Monday to Friday, 10am to 4pm, or by email at info@livingwitharthritis.org.uk. Christmas and New Year: closed 28 December and 1 January; open 10am to 4pm 29 to 31 December and from 4 January. Urgent help: NHS 111, or 999 in an emergency.
 
 ## Mediterranean Diet for Arthritis: Evidence & UK Plan
 URL: https://livingwitharthritis.org.uk/diet/mediterranean-diet-for-arthritis
@@ -2449,6 +2455,12 @@ Reference: NHS: rheumatoid arthritis and daily life — https://www.nhs.uk/condi
 Reference: NHS: osteoarthritis treatment and support — https://www.nhs.uk/conditions/osteoarthritis/treatment/
 Reference: NHS: living with osteoarthritis — https://www.nhs.uk/conditions/osteoarthritis/living-with/
 
+## Resource Centre | Living With Arthritis
+URL: https://livingwitharthritis.org.uk/resource-centre
+Clinical review: check the status displayed on the source page.
+Q: Where are the free Living With Arthritis resources?
+A: The Resource Centre gathers Living With Arthritis guides, exercise and diet hubs, PIP help, printable booklets, tools and the chatbot in one place. Everything is free educational information from registered charity 1218461, with each guide showing its sources and clinical-review status.
+
 ## Arthritis Flare-Up Action Plan: What to Do (Free Printable)
 URL: https://livingwitharthritis.org.uk/resources/flare-action-plan
 Last updated: 2026-11-22
@@ -2856,8 +2868,9 @@ Reference: NHS: Anticoagulant side effects — https://www.nhs.uk/medicines/anti
 URL: https://livingwitharthritis.org.uk/blog/anti-inflammatory-herbs-spices-arthritis
 Last updated: 2026-11-19
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: This article was revised on 19 November 2026 after an editorial source check.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Herbs and Spices for Arthritis: Evidence and Safety
 A: Enjoy herbs and spices for flavour, but do not treat them as proven arthritis medicines. Studies of concentrated supplements do not establish that adding a spice to a meal relieves joint pain. Check the exact product with a pharmacist before taking it, and keep following your prescribed arthritis care.
 Reference: Cochrane: turmeric supplements for osteoarthritis — https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis
@@ -3342,8 +3355,9 @@ Reference: NICE osteoarthritis guidance — https://www.nice.org.uk/guidance/ng2
 URL: https://livingwitharthritis.org.uk/blog/arthritis-exercise-for-beginners
 Last updated: 2026-11-20
 Author: Louis Maxwell
-Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS exercise and urgent-joint guidance and NICE osteoarthritis recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS exercise and urgent-joint guidance and NICE osteoarthritis recommendations.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Arthritis Exercise for Beginners: Safe First Steps
 A: Start with a manageable activity that suits your joints, balance and energy. Build gradually and use a stable setup for seated exercise. Some osteoarthritis discomfort can occur at first, but severe pain or new joint heat and swelling needs assessment. Ask a physiotherapist for an individual plan and adaptations.
 Reference: NHS: Sitting exercises — https://www.nhs.uk/live-well/exercise/sitting-exercises/
@@ -4159,8 +4173,9 @@ Reference: UK Chief Medical Officers' Physical Activity Guidelines (2019) — ht
 URL: https://livingwitharthritis.org.uk/blog/bed-exercises-for-arthritis-pain-and-limited-mobility
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Bed Exercises for Arthritis Pain and Limited Mobility
 A: Arthritis pain, stiffness or reduced mobility can make getting out of bed difficult. Gentle exercises performed while lying down or sitting on the edge of the bed may provide a manageable way to start moving. Exercises should be adapted to your symptoms and abilities.
 Reference: NICE — https://www.nice.org.uk/guidance/ng226
@@ -4311,8 +4326,9 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/best-exercises-osteoarthritis-knee-pain-home
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Exercise and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
-Clinical review: no named reviewer recorded.
+Review note: Exercise and safety wording updated on 24 November 2026 against NICE and NHS sources.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Best Exercises for Osteoarthritis Knee Pain at Home
 A: For knee osteoarthritis, NICE recommends exercise tailored to your needs, including muscle strengthening and aerobic activity. Home options include seated knee straightening, heel slides, supported calf raises and shallow squats. Start with an amount you can manage and build up gradually. Ask a physiotherapist for help if pain, balance or other conditions make exercise difficult.
 > [!NOTE]
@@ -4460,8 +4476,9 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/blog/best-supplement-for-knee-joint
 Last updated: 2026-11-17
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: This article was revised on 17 November 2026 after a source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: This article was revised on 17 November 2026 after a source check.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Best Supplement for Knee Joints? Evidence and Safety
 A: There is no established best supplement for knee joints. NICE says not to offer glucosamine for osteoarthritis. There is no reliable evidence that supplements restore damaged cartilage and should not replace an agreed care plan. Discuss any product with a pharmacist or clinician, especially if you take other medicines.
 > [!NOTE]
@@ -4511,8 +4528,9 @@ Reference: Cochrane: Turmeric for osteoarthritis, 19 November 2026 — https://w
 URL: https://livingwitharthritis.org.uk/blog/best-supplements-joint-pain
 Last updated: 2026-11-25
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Author self-review by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). This is not an independent clinical review. Self-review date: 3 March 2026. Page last updated 25 November 2026.
-Clinical review: no named reviewer recorded.
+Review note: Author self-review by Louis Maxwell, Band 8 Advanced Practice Physiotherapist (HCPC PH128483). Self-review date: 3 March 2026. Page last updated 25 November 2026.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Best supplements for joint pain and stiffness: what does the evidence say?
 A: There is no single best supplement for everyone with joint pain. Evidence depends on the product and type of arthritis, and supplements can interact with medicines. NICE says not to offer glucosamine for osteoarthritis. Ask your pharmacist or treating clinician before starting a product, and do not replace prescribed treatment.
 > [!NOTE]
@@ -4579,8 +4597,9 @@ Reference: NICE rheumatoid arthritis recommendations — https://www.nice.org.uk
 URL: https://livingwitharthritis.org.uk/blog/best-walking-shoes-arthritis-uk
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Editorial evidence and wording update: 26 November 2026. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Editorial evidence and wording update: 26 November 2026.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Best Shoes for Arthritis: How to Choose (UK Buying Guide)
 A: Choose footwear that fits the length, width and depth of your feet and holds them securely without squeezing painful joints. Sole stiffness, cushioning and space for insoles depend on your needs. NICE does not rank retail shoe brands. Ask for podiatry advice if arthritis makes comfortable footwear difficult to find.
 > [!NOTE]
@@ -5678,8 +5697,8 @@ Reference: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 URL: https://livingwitharthritis.org.uk/blog/dexa-scan-results-t-scores-explained
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: What does my bone density scan mean? DEXA results and T-scores explained
 A: A DEXA scan measures bone mineral density, often at the hip and spine. A T-score compares it with a young-adult reference; a Z-score uses a comparison for people of a similar age. Your healthcare professional interprets the result alongside your other fracture risks.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -6889,8 +6908,9 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 URL: https://livingwitharthritis.org.uk/blog/free-arthritis-support-northern-ireland
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: The sudden-confusion emergency advice was corrected on 20 November 2026 after an editorial check against current NHS guidance. This limited correction is not a full article rewrite.
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Free arthritis and frailty support in Northern Ireland
 A: In Northern Ireland, free support includes the NRAS helpline for rheumatoid arthritis, peer and online groups, Age NI, and your Health and Social Care Trust, which arranges community care, occupational therapy, equipment and falls services. Your GP can refer you.
 Reference: National Rheumatoid Arthritis Society (NRAS) — https://nras.org.uk/
@@ -7408,8 +7428,9 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/healthy-habits-living-well-arthritis-ageing-uk
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Review note: New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: New article published on 5 December 2026 from the long-form guide supplied by the author.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Healthy Habits for Living Well With Arthritis as You Age
 A: Healthy habits that may support people ageing with arthritis include regular, suitable movement, muscle-strengthening activity, a balanced diet, good sleep routines, medication reviews and practical ways to protect joints. The right approach depends on the type of arthritis, other health conditions, mobility and personal goals. These habits complement, rather than replace, medical care.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -7656,8 +7677,9 @@ Reference: DVLA: Assessing fitness to drive after surgery — https://www.gov.uk
 URL: https://livingwitharthritis.org.uk/blog/hip-replacement-recovery-week-by-week
 Last updated: 2026-11-29
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Editorial evidence update: 24 November 2026. This revision has not yet had a fresh clinical review. Awaiting separate clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Editorial evidence update: 24 November 2026.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Hip Replacement Recovery Week by Week
 A: Recovering from a hip replacement can take several months. At home, walk each day as far as is comfortable. There’s no fixed week to stop using walking aids. The NHS advises waiting at least 6 weeks before driving and checking with your doctor that you’re fit to drive.
 > [!NOTE]
@@ -7885,8 +7907,9 @@ Reference: NHS 111 Wales — https://111.wales.nhs.uk
 URL: https://livingwitharthritis.org.uk/blog/hydrotherapy-pools-uk
 Last updated: 2026-11-24
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Access and safety wording updated on 24 November 2026 against NICE and NHS sources. This version has not yet had a fresh clinical review. Awaiting separate clinical review; this is not an independent clinical sign-off.
-Clinical review: no named reviewer recorded.
+Review note: Access and safety wording updated on 24 November 2026 against NICE and NHS sources.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Hydrotherapy Pools Near You – UK Guide
 A: Ask your physiotherapist or local NHS musculoskeletal service whether aquatic physiotherapy is suitable and available. Some areas allow self-referral to physiotherapy, but hydrotherapy may need a separate clinical referral. Community pool sessions are not necessarily physiotherapy. Check water temperature, supervision, access, cost and medical screening with each provider before attending.
 > [!NOTE]
@@ -8005,8 +8028,9 @@ Reference: Northern Ireland: GP out-of-hours service — https://www.nidirect.go
 URL: https://livingwitharthritis.org.uk/blog/injections-knee-frail-adults-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Knee injections in frail adults: questions worth asking (UK)
 A: Knee injections may be suitable for some older adults living with arthritis and frailty, but the decision should be based on individual circumstances. Knee pain can make everyday life difficult, particularly for older adults living with arthritis and frailty. For some people, a healthcare professional may discuss a knee injection as one possible treatment option.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -8496,8 +8520,8 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/living-with-osteopenia-strength-balance-exercises
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Living with osteopenia: Getting started with strength and balance exercises
 A: Most people with osteopenia can stay active. Start with strength and balance exercises that suit your ability. If you have a previous fracture or feel unsteady, ask a physiotherapist how to begin safely. Your exercise choices should reflect your individual health and fracture risk.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -8610,8 +8634,9 @@ Reference: NHS: Balance exercises — https://www.nhs.uk/live-well/exercise/bala
 URL: https://livingwitharthritis.org.uk/blog/magnesium-for-arthritis
 Last updated: 2026-12-03
 Author: Living With Arthritis
-Review note: Publication wording approved by Louis Maxwell on 3 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: Publication wording approved by Louis Maxwell on 3 December 2026.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Magnesium for Arthritis: Can It Help Muscle and Joint Pain?
 A: Magnesium is an essential mineral that supports normal muscle and nerve function, energy production and bone health. Although magnesium deficiency can contribute to muscle cramps and weakness, there is insufficient evidence that magnesium supplements treat arthritis or joint pain. Magnesium supports normal muscle and bone function and is important for general wellbeing.
 Reference: NHS: Magnesium and other vitamins and minerals — https://www.nhs.uk/conditions/vitamins-and-minerals/others/
@@ -9257,8 +9282,9 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/nine-nine-nine-vs-111-arthritis-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: 999 or 111? Getting the right help with arthritis and frailty (UK)
 A: Call 999 if someone with arthritis or frailty has a life-threatening emergency, such as suspected stroke, heart attack, severe breathing difficulty or serious injury. Use NHS 111 for urgent medical problems that are not immediately life-threatening. If unsure, seek urgent advice rather than waiting for symptoms to worsen.
 Reference: NHS: When to go to A&E — https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-go-to-ae/
@@ -9456,8 +9482,8 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 URL: https://livingwitharthritis.org.uk/blog/osteopenia-food-calcium-vitamin-d
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Osteopenia and food: Getting enough calcium and vitamin D
 A: Calcium-rich foods and enough vitamin D help you look after your bones. Most UK adults need about 700 mg of calcium daily. The NHS advises adults to consider a 10 microgram vitamin D supplement each day in autumn and winter. Some people need it all year.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9470,8 +9496,8 @@ Reference: NHS: Osteoporosis — https://www.nhs.uk/conditions/osteoporosis/
 URL: https://livingwitharthritis.org.uk/blog/osteopenia-or-osteoporosis-difference
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Osteopenia or osteoporosis? What the difference means for you
 A: Osteopenia is bone density below the usual young-adult range, but not low enough to meet the bone-density definition of osteoporosis. Osteoporosis is a more marked reduction. Your overall fracture risk depends on more than the scan result, so the T-score should be interpreted alongside other health and lifestyle factors.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9485,8 +9511,8 @@ Reference: NHS: Broken hip and when to get help — https://www.nhs.uk/condition
 URL: https://livingwitharthritis.org.uk/blog/osteopenia-questions-to-ask-at-appointment
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Just told you have osteopenia? Questions to ask at your next appointment
 A: At your next appointment, ask your healthcare professional to explain your DEXA scan results, review your fracture risk, check for possible causes of reduced bone density and discuss whether treatment or lifestyle changes are appropriate. Osteopenia means bone density is lower than the expected normal range for a young adult reference population.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -9500,8 +9526,8 @@ Reference: NICE: Falls assessment and prevention (NG249) — https://www.nice.or
 URL: https://livingwitharthritis.org.uk/blog/osteoporosis-after-broken-bone-fracture-liaison-service
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Osteoporosis after a broken bone: What happens at a fracture liaison service?
 A: A fracture liaison service (FLS) checks bone health after a fragility fracture. A coordinator or specialist nurse may ask about your fracture, medical history, medicines and falls. The team may arrange a fracture-risk assessment, blood tests and a DXA bone-density scan, then discuss osteoporosis treatment and ways to reduce falls.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -10660,8 +10686,9 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/blog/rheumatology-appointment-what-to-expect-uk
 Last updated: 2026-11-18
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: This article was revised on 18 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: This article was revised on 18 November 2026 after an editorial source check.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: First Rheumatology Appointment: What to Ask and Expect
 A: At your first rheumatology appointment, expect questions about your symptoms, a joint examination and possibly blood tests or scans, arranged on the day or later. A diagnosis may take more than one visit. Bring a medicines list, a short symptom summary and your main questions, and follow your clinic letter.
 > [!NOTE]
@@ -10776,8 +10803,9 @@ Reference: Community Transport Association — https://ctauk.org/
 URL: https://livingwitharthritis.org.uk/blog/safe-arthritis-exercises-at-home
 Last updated: 2026-12-05
 Author: Living With Arthritis
-Review note: Publication approved by Louis Maxwell on 5 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: Publication approved by Louis Maxwell on 5 December 2026.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: How Can I Learn Safe Arthritis Exercises at Home? A Careful, Step-by-Step Start
 A: You can learn safe arthritis exercises at home by starting with trusted sources, such as the NHS exercise pages, checking with a GP or physiotherapist first if you are unsure, and building up slowly. The NHS says exercise is one of the most important treatments for osteoarthritis, whatever your age or fitness level.
 > [!NOTE]
@@ -11403,8 +11431,9 @@ Reference: NHS: Physiotherapy — https://www.nhs.uk/conditions/physiotherapy/
 URL: https://livingwitharthritis.org.uk/blog/splints-night-hand-oa-frailty-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Night splints for hand osteoarthritis and frailty (UK)
 A: Night splints may help some people with hand osteoarthritis by supporting painful joints during rest and reducing discomfort overnight. They are not suitable for everyone, and the correct design depends on the affected joint. A well-fitted splint, professional advice and regular hand movement are important, particularly for older adults living with frailty.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11427,13 +11456,13 @@ Reference: GOV.UK: Disabled Facilities Grants — https://www.gov.uk/disabled-fa
 Reference: Age UK: home adaptations and Disabled Facilities Grants — https://www.ageuk.org.uk/
 Reference: MoneyHelper: funding to adapt your home — https://www.moneyhelper.org.uk/
 
-## Standing Desks and Arthritis: Pros, Cons and How to Use One 
+## Standing Desks and Arthritis: Pros, Cons and How to Use One
 URL: https://livingwitharthritis.org.uk/blog/standing-desk-arthritis-pros-cons
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
-Q: Standing Desks and Arthritis: Pros, Cons and How to Use One 
+Author self-review date: 2026-10-23
+Q: Standing Desks and Arthritis: Pros, Cons and How to Use One
 A: Standing desks can help — or hurt. Standing Desks and Arthritis is one of the most discussed challenges in UK arthritis care. Recent reviews — including NICE guidance and Cochrane summaries — point to a clear pattern: small, consistent changes beat heroic one-off efforts.
 Reference: NICE NG226: Osteoarthritis in over 16s: diagnosis and management — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG193: Chronic pain (primary and secondary) in over 16s — https://www.nice.org.uk/guidance/ng193
@@ -11470,8 +11499,9 @@ Reference: NHS: Rheumatoid arthritis treatment — https://www.nhs.uk/conditions
 URL: https://livingwitharthritis.org.uk/blog/static-bike-frail-osteoarthritis-uk
 Last updated: 2026-12-05
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author. This revision has not yet had a fresh clinical review. Earlier review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: Full article text replaced on 5 December 2026 with the long-form guide supplied by the author.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Static exercise bikes for frailty and osteoarthritis (UK)
 A: A static bike or pedal exerciser can be a low-impact way to keep knees and hips moving with osteoarthritis. Start gently, set the seat at the right height and make getting on and off safe. Ask a physiotherapist if you are unsure.
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
@@ -11537,8 +11567,9 @@ Reference: NHS: Sepsis — https://www.nhs.uk/conditions/sepsis/
 URL: https://livingwitharthritis.org.uk/blog/steroid-injections-vs-oral-steroids-when-each-makes-sense
 Last updated: 2026-11-19
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
-Review note: This article was revised on 19 November 2026 after an editorial source check. It has not yet had a fresh clinical review and is awaiting a separate qualified clinical review. Earlier author self-review dates do not attest to this revision.
-Clinical review: no named reviewer recorded.
+Review note: This article was revised on 19 November 2026 after an editorial source check.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Steroid Injections vs Tablets for Arthritis: Benefits and Risks
 A: A steroid joint injection acts mainly in that joint, while steroid tablets have a whole-body effect. An intramuscular injection can also have a wider effect. A suddenly hot, swollen joint needs urgent assessment, not a routine flare appointment. Follow your own team's plan for any taper.
 > [!NOTE]
@@ -11844,8 +11875,9 @@ Reference: NHS: Strength exercises — https://www.nhs.uk/live-well/exercise/str
 URL: https://livingwitharthritis.org.uk/blog/swollen-joints-arthritis-or-something-else
 Last updated: 2026-11-29
 Author: Living With Arthritis
-Review note: Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: Publication wording approved by Louis Maxwell on 29 November 2026.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: Swollen Joints: Is It Arthritis or Something Else?
 A: Noticing that your knee, fingers, wrists, ankles or other joints look swollen can be worrying. You might wonder whether it is arthritis, an injury or something else. Although arthritis is a common cause of joint swelling, it is not the only possibility.
 Reference: NHS — https://www.nhs.uk/conditions/joint-pain/
@@ -11889,8 +11921,9 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/tai-chi-for-arthritis-uk
 Last updated: 2026-11-20
 Author: Louis Maxwell (Physiotherapist, HCPC PH128483)
-Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NICE, NHS, NIH, Cochrane and research sources. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NICE, NHS, NIH, Cochrane and research sources.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: Tai Chi for Arthritis: Evidence and Getting Started
 A: Tai chi may help some people with knee osteoarthritis, but rheumatoid arthritis evidence is uncertain. Choose an adapted class, ask about the teacher's experience and follow your own exercise restrictions. It is not a cure or a replacement for medicines, physiotherapy or assessment of new joint symptoms.
 Reference: NICE NG226: Osteoarthritis recommendations — https://www.nice.org.uk/guidance/ng226/chapter/Recommendations/
@@ -12693,8 +12726,9 @@ Reference: NHS: When to use 111 — https://www.nhs.uk/nhs-services/urgent-and-e
 URL: https://livingwitharthritis.org.uk/conditions/arthritis
 Last updated: 2026-11-29
 Author: Louis Maxwell
-Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS arthritis guidance and NICE referral recommendations. This article has not yet had a fresh clinical review. It is awaiting a separate qualified clinical review.
-Clinical review: no named reviewer recorded.
+Review note: Substantively revised on 20 November 2026 after editorial checks against the linked NHS arthritis guidance and NICE referral recommendations.
+Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
+Author self-review date: 2026-12-28
 Q: What Is Arthritis? Symptoms, Types and Next Steps
 A: Arthritis causes joint pain, swelling or stiffness, but it is not one diagnosis. Osteoarthritis, rheumatoid arthritis and gout differ in cause and treatment. See a GP for unexplained symptoms lasting more than a few days. A suddenly very painful, hot or swollen joint needs urgent GP or NHS 111 advice.
 > [!NOTE]
@@ -12747,8 +12781,8 @@ Reference: Rigid spine injuries: clinical review — https://pmc.ncbi.nlm.nih.go
 URL: https://livingwitharthritis.org.uk/blog/what-is-osteopenia
 Last updated: 2026-12-27
 Author: Living With Arthritis Editorial Team
-Review note: This article has not yet had a fresh clinical review.
-Clinical review: no named reviewer recorded.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: What is osteopenia? A plain-English guide to low bone density
 A: Osteopenia is a term used when a bone density scan shows that bone mineral density is below the reference range for a young healthy adult, but not low enough to be classified in the osteoporosis range. It is usually identified through a DEXA or DXA scan. Osteopenia does not automatically mean that you need medication.
 Reference: NICE: Osteoporosis risk assessment (NG259) — https://www.nice.org.uk/guidance/ng259
@@ -12806,8 +12840,9 @@ Reference: NHS: Rheumatoid arthritis: Living with — https://www.nhs.uk/conditi
 URL: https://livingwitharthritis.org.uk/blog/what-to-do-after-exercise-arthritis-pain-flares
 Last updated: 2026-12-02
 Author: Living With Arthritis
-Review note: First published 2 December 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed.
-Clinical review: no named reviewer recorded.
+Review note: First published 2 December 2026.
+Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Last clinically reviewed: 2026-12-28
 Q: What to Do After Exercise if Arthritis Pain Flares
 A: Arthritis pain after exercise is common when you start a new activity or do more than usual. Gentle movement usually helps more than complete rest. Ask for an urgent GP appointment or get help from NHS 111 if a swollen joint also feels hot, or if you feel generally unwell or have a high temperature.
 > [!NOTE]

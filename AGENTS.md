@@ -1,4 +1,4 @@
-# Agent rules — Living With Arthritis UK
+# Agent rules — Living With Arthritis
 
 Read this before changing the site. The live public site is
 https://livingwitharthritis.org.uk (charity 1218461).
