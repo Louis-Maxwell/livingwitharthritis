@@ -1,0 +1,40 @@
+name: aa7
+on:
+  push:
+    paths:
+      - '.github/workflows/aa7.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Drop the sitemap drift and the one-shot runner workflows from this branch
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main --depth=1
+          git checkout origin/main -- public/sitemap.xml
+          for f in aa-faq1 aa2 aa3 aa4 aa5 aa6; do
+            git rm -q --ignore-unmatch ".github/workflows/$f.yml" || true
+          done
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          git add -A
+          git commit -m "Attendance Allowance FAQ: keep main sitemap dates, drop the one-shot workflows" || echo "nothing to commit"
+          npm run content:generate
+          git add -A
+          git commit -m "Second generation pass so the sitemap dates settle" || echo "stable"
+          git push
