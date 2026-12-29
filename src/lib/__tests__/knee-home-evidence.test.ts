@@ -1,4 +1,4 @@
-import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
+import { expectNoRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/best-exercises-osteoarthritis-knee-pain-home.json';
 import { blogPostSchema } from '@/lib/blog/schema';
@@ -43,7 +43,7 @@ describe('home knee exercise evidence and safety', () => {
     const html = buildStaticArticleInner(data);
     expect(data.answer).toBe(post.direct_answer);
     expect(html).toContain('Do not add ankle weights');
-    expectRecordedReviewFooter(html);
+    expectNoRecordedReviewFooter(html);
     expect(html).not.toContain('Awaiting separate clinical review');
     expect(html).not.toMatch(/10[–-]15%|Written and reviewed by/);
     expect(post.citations).toHaveLength(8);
