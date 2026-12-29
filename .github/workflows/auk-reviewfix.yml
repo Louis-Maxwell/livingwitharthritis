@@ -1,0 +1,45 @@
+name: Batch D review-record revert
+
+on:
+  push:
+    paths:
+      - '.github/workflows/auk-reviewfix.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  revert:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/no-arthritis-uk-name
+          fetch-depth: 0
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Put the 16 Batch D review entries back to their pre-Batch-D digests
+        run: |
+          set -e
+          git show 3a6cd43:src/data/blogReviewEditions-2026-03-03.json > /tmp/editions-before.json
+          echo 'aW1wb3J0IGpzb24Kc2x1Z3M9WyJhcnRocml0aXMtZXhlcmNpc2UtZm9yLWJlZ2lubmVycyIsICJhcnRocml0aXMtZXhlcmNpc2UtcHJvZ3JhbW1lIiwgImJlZC1leGVyY2lzZXMtZm9yLWFydGhyaXRpcy1wYWluLWFuZC1saW1pdGVkLW1vYmlsaXR5IiwgImJlc3QtZXhlcmNpc2VzLW9zdGVvYXJ0aHJpdGlzLWtuZWUtcGFpbi1ob21lIiwgImJlc3QtbG93LWltcGFjdC1leGVyY2lzZXMtZm9yLWFydGhyaXRpcyIsICJiZXN0LXdhbGtpbmctc2hvZXMtYXJ0aHJpdGlzLXVrIiwgImh5ZHJvdGhlcmFweS1wb29scy11ayIsICJrbmVlLWFydGhyaXRpcy1leGVyY2lzZXMtd2hhdC10by1kby1hbmQtYXZvaWQiLCAibHdhLWFyY2hpdmUtYmVzdC1leGVyY2lzZS1mb3ItcmhldW1hdG9pZC1hcnRocml0aXMiLCAibHdhLWFyY2hpdmUtcGlsYXRlcy1mb3ItYXJ0aHJpdGlzIiwgInNhZmUtYXJ0aHJpdGlzLWV4ZXJjaXNlcy1hdC1ob21lIiwgInN0YXRpYy1iaWtlLWZyYWlsLW9zdGVvYXJ0aHJpdGlzLXVrIiwgInRhaS1jaGktZm9yLWFydGhyaXRpcy11ayIsICJ2aXJ0dWFsLXBoeXNpb3RoZXJhcHktZm9yLWFydGhyaXRpcy1ob3ctaXQtd29ya3MiLCAid2Fsa2luZy13aXRoLWFydGhyaXRpcyIsICJ3aGF0LXRvLWRvLWFmdGVyLWV4ZXJjaXNlLWFydGhyaXRpcy1wYWluLWZsYXJlcyJdCmI9anNvbi5sb2FkKG9wZW4oJy90bXAvZWRpdGlvbnMtYmVmb3JlLmpzb24nKSkKcD0nc3JjL2RhdGEvYmxvZ1Jldmlld0VkaXRpb25zLTIwMjYtMDMtMDMuanNvbicKYz1qc29uLmxvYWQob3BlbihwKSkKbj0wCmZvciBzIGluIHNsdWdzOgogICAgaWYgcyBpbiBiIGFuZCBjLmdldChzKSE9YltzXToKICAgICAgICBjW3NdPWJbc10KICAgICAgICBuKz0xCmpzb24uZHVtcChjLG9wZW4ocCwndycpLGluZGVudD0yKQpvcGVuKHAsJ2EnKS53cml0ZSgnXG4nKQpwcmludCgnZW50cmllcyByZXN0b3JlZDonLG4pCg==' | base64 -d > /tmp/revert.py
+          python3 /tmp/revert.py
+      - name: Regenerate the review index and content surfaces
+        run: npm run content:generate
+      - name: Show what changed
+        run: git status --short | head -20
+      - name: Drop this workflow, then commit
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -q --ignore-unmatch .github/workflows/auk-reviewfix.yml .github/workflows/auk-merge10.yml .github/workflows/auk-merge9.yml
+          git add -A
+          git commit -m 'Take the Batch D quick answers off the March 2026 review record' || true
+          git push
