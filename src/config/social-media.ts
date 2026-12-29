@@ -48,13 +48,15 @@ export const SOCIAL_LINKS: Record<SocialPlatform, SocialLink> = {
   // do not prove ownership — enable others only after verifying the account.
   twitter: {
     platform: 'twitter',
-    url: 'https://x.com/ArthritisOrg',
+    url: 'https://x.com/ArthritisOrgHQ',
     label: 'X',
     displayName: 'X',
     icon: 'Twitter',
     color: 'hover:text-blue-400',
     description: 'Follow us on X for daily arthritis tips and updates',
-    enabled: true, // Zoho-connected official X account (@ArthritisOrg)
+    // @ArthritisOrgHQ is the profile the charity actually posts from; the
+    // older @ArthritisOrg profile (3 followers) is only what Zoho linked to.
+    enabled: true,
   },
   facebook: {
     platform: 'facebook',
