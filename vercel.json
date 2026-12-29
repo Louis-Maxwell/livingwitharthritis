@@ -8613,6 +8613,11 @@
       "statusCode": 301
     },
     {
+      "source": "/frailty-hearing-loss-health-appointments",
+      "destination": "/blog/frailty-hearing-loss-health-appointments",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
