@@ -17,8 +17,12 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
       - name: Merge main and regenerate
         run: |
+          set -x
           git config user.name "instinct-bot"
           git config user.email "bot@livingwitharthritis.org.uk"
           git fetch origin main
