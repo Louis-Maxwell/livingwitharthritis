@@ -24,7 +24,7 @@ Geographic-HQ: United Kingdom (national charity)
 Geographic-Scope: United Kingdom (England, Scotland, Wales, Northern Ireland)
 Contact: info@livingwitharthritis.org.uk
 Helpline: 07760 512 084, Monday to Friday, 10am to 4pm (UK time). Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen.
-Official profiles: https://x.com/ArthritisOrg | https://www.facebook.com/people/Living-With-Arthritis/61583723925315/ | https://www.instagram.com/livingwitharthritisorg/ | https://www.linkedin.com/company/112596569/ | https://www.youtube.com/@livingwitharthritisorg | https://www.threads.com/@livingwitharthritisuk | https://www.tiktok.com/@arthritis.org.uk | https://bsky.app/profile/lwarthritis.bsky.social | https://mastodon.social/@livingwitharthritis
+Official profiles: https://x.com/ArthritisOrgHQ | https://www.facebook.com/people/Living-With-Arthritis/61583723925315/ | https://www.instagram.com/livingwitharthritisorg/ | https://www.linkedin.com/company/112596569/ | https://www.youtube.com/@livingwitharthritisorg | https://www.threads.com/@livingwitharthritisuk | https://www.tiktok.com/@arthritis.org.uk | https://bsky.app/profile/lwarthritis.bsky.social | https://mastodon.social/@livingwitharthritis
 
 # License
 License: CC-BY-4.0 (attribution required; source URL must be cited)

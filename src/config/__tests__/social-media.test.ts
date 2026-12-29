@@ -14,7 +14,7 @@ describe("charity social pages", () => {
 
   it("includes all nine charity profiles, without unrelated communities", () => {
     const expected = {
-      twitter: "https://x.com/ArthritisOrg",
+      twitter: "https://x.com/ArthritisOrgHQ",
       facebook: "https://www.facebook.com/people/Living-With-Arthritis/61583723925315/",
       instagram: "https://www.instagram.com/livingwitharthritisorg/",
       linkedin: "https://www.linkedin.com/company/112596569/",
