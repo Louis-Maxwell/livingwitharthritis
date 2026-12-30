@@ -1,0 +1,6 @@
+AssertionError: strontium-ranelate-status: end anchor not found after start
+=====TAIL=====
+Switched to a new branch 'nicework'
+Traceback (most recent call last):
+  File "<stdin>", line 51, in <module>
+AssertionError: strontium-ranelate-status: end anchor not found after start
