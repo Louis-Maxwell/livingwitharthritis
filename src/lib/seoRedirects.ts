@@ -94,6 +94,14 @@ function canonicalPathForKnownSlug(slug: string): string | null {
 }
 
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
+  // Bare locale roots: the four stub pages were serving a 200 meta-refresh
+  // document, which search engines flag as a soft redirect. Send them to the
+  // English homepage with a real 301 (and a noindex + canonical stub for hosts
+  // that ignore _redirects). Deeper locale paths keep their own exact rules.
+  "/de": "/",
+  "/fr": "/",
+  "/es": "/",
+  "/pt": "/",
   // GSC hard 404s (24 Dec 2026) → nearest live equivalents.
   "/glossary/arthritis": "/conditions/arthritis",
   "/library/managing-arthritis": "/library",
