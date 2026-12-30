@@ -487,7 +487,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/benefits-pip": withDefaults({
     question: "How to claim PIP for arthritis: step by step",
     answer:
-      "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.",
+      "To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",
