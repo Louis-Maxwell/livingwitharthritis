@@ -1,0 +1,41 @@
+name: auditfix2
+on:
+  push:
+    paths:
+      - '.github/workflows/auditfix2.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: chore/audit-minimatch
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Bump minimatch past GHSA-p9q2-3w37-w9wr and resync both lockfiles
+        run: |
+          set -e
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git pull --rebase origin chore/audit-minimatch || true
+          npm ci --no-audit --no-fund
+          echo "=== before:"; npm ls minimatch || true
+          npm audit fix --no-fund || true
+          bun install || true
+          echo "=== after:"; npm ls minimatch || true
+          echo "=== audit:"; npm audit --audit-level=low || true
+          git add package.json package-lock.json bun.lock
+          git commit -m "Bump minimatch past GHSA-p9q2-3w37-w9wr in both lockfiles" || echo "nothing changed"
+          for i in 1 2 3; do
+            if git push origin HEAD:chore/audit-minimatch; then break; fi
+            sleep 10
+            git pull --rebase origin chore/audit-minimatch || true
+          done
