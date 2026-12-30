@@ -42,7 +42,7 @@ export default function HomeHead() {
       <title>Living With Arthritis | Advice, Exercises & Support</title>
       <meta
         name="description"
-        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta
         name="robots"
@@ -60,11 +60,11 @@ export default function HomeHead() {
       />
       <meta
         property="og:description"
-        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta
         name="twitter:description"
-        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta property="og:image" content={`${SITE_URL}/og/landing-share.png`} />
       <meta property="og:image:secure_url" content={`${SITE_URL}/og/landing-share.png`} />
