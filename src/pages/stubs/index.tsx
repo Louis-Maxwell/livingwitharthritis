@@ -247,7 +247,7 @@ export const AdvocacyStub = () => (
 
 const RESEARCH_FAQS: StubPageFAQ[] = [
   { q: "What research does Living With Arthritis support?", a: "We focus on patient-priority research: real-world outcomes from existing treatments, self-management interventions, exercise and diet programmes, mental health and arthritis, and equity of access to UK musculoskeletal care." },
-  { q: "Do you fund research directly?", a: "We provide small seed grants and patient-and-public-involvement (PPI) support for early-stage UK research, partnering with academic institutions and established UK funders for larger studies." },
+  { q: "Do you fund research directly?", a: "We provide seed grants and patient-and-public-involvement (PPI) support for early-stage UK research, partnering with academic institutions and established UK funders for larger studies." },
   { q: "Can I take part in a study?", a: "Yes — see our clinical trials page for active UK studies recruiting people with arthritis. We highlight studies with ethical approval and clear, plain-English participant information." },
   { q: "How are research priorities decided?", a: "Through structured priority-setting partnerships with patients, clinicians and researchers — using established methods (e.g., the James Lind Alliance framework) to ensure patient voice drives the agenda." },
   { q: "Is the research independent?", a: "Yes. We have no commercial ties to pharmaceutical or device companies. Funding sources for any project we promote are disclosed transparently." },
@@ -330,7 +330,7 @@ export const GrantsStub = () => (
     slug="research/grants"
     title="Arthritis Research Grant Opportunities"
     description="UK seed grants (£1k–£5k) for early-stage arthritis research with strong patient involvement — open to academic, clinical and patient-organisation co-applicants."
-    answer="We award small seed grants (typically £1,000–£5,000) for early-stage UK arthritis research that includes meaningful patient-and-public-involvement. Funding rounds open periodically; lived-experience co-applicants are encouraged on every application."
+    answer="We award seed grants (typically £1,000–£5,000) for early-stage UK arthritis research that includes meaningful patient-and-public-involvement. Funding rounds open periodically; lived-experience co-applicants are encouraged on every application."
     intro={<>
         <p>We fund seed grants for early-stage UK arthritis research, with one condition attached: the people who live with arthritis help shape the work.</p>
         <h2>What the grants are for</h2>
