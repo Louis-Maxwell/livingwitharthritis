@@ -1,0 +1,165 @@
+name: exercisemerge5
+on:
+  push:
+    paths:
+      - '.github/workflows/exercisemerge5.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c68cc850fd0ae7197f885399451ed49dc0121711
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply, merge main, chain, tests, prerender, refresh snapshots, verify
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin chore/exercise-merge-run
+          git show origin/chore/exercise-merge-run:.github/workflows/exercisemerge1.yml > /tmp/w1.yml
+          python3 - <<'EX'
+          import re, base64, gzip
+          t = open('/tmp/w1.yml').read()
+          m = re.search(r"echo '([A-Za-z0-9+/=]{1000,})' \| base64 -d", t)
+          data = gzip.decompress(base64.b64decode(m.group(1)))
+          open('/tmp/ex.patch', 'wb').write(data)
+          print('patch bytes', len(data))
+          EX
+          git checkout -B exercisework
+          git apply --whitespace=nowarn /tmp/ex.patch
+          git add -A
+          git commit -m "Merge the 92 unindexed /exercises joint-condition pages into their joint keepers"
+          git fetch origin main
+          set +e
+          git merge origin/main --no-edit -m "Merge main into the exercise condition branch"
+          for f in public/_redirects vercel.json public/sitemap.xml public/sitemap-articles.xml public/sitemap-images.xml public/search-index.json public/llms-full.txt cloudflare/worker.js src/data/prerender-routes.generated.json; do
+            git checkout --theirs "$f" 2>/dev/null && git add "$f" 2>/dev/null
+          done
+          LEFT=$(git diff --name-only --diff-filter=U)
+          echo "unresolved: $LEFT"
+          if [ -n "$LEFT" ]; then echo STOP; exit 1; fi
+          git commit -m "Merge main into the exercise condition branch" || true
+          set -e
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium || npx playwright install chromium || true
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          npm run build:prerender
+          node scripts/snapshot-rendered-bodies.mjs /conditions/hip-arthritis /conditions/shoulder-arthritis /conditions/hand-arthritis
+          python3 - <<'SYNC'
+          import json
+          ROUTES = ["/conditions/hip-arthritis", "/conditions/shoulder-arthritis", "/conditions/hand-arthritis"]
+          snap = json.load(open("scripts/data/rendered-bodies.json"))
+          for r in ROUTES:
+              v = snap.get(r)
+              print("SNAP", r, "present" if v else "MISSING", len(v or ""), "phrase:", "another condition" in (v or ""))
+          path = "scripts/data/rendered-bodies.overrides.json"
+          raw = open(path, encoding="utf-8").read()
+          for r in ROUTES:
+              new_value = snap.get(r)
+              if not new_value:
+                  print("SKIP override", r, "(no fresh snapshot)")
+                  continue
+              key = json.dumps(r)
+              i = raw.find(key)
+              if i < 0:
+                  print("OVERRIDE absent", r)
+                  continue
+              j = raw.find(":", i) + 1
+              while raw[j] in " \n\t\r":
+                  j += 1
+              assert raw[j] == '"', (r, raw[j:j+20])
+              k = j + 1
+              while True:
+                  if raw[k] == "\\":
+                      k += 2
+                      continue
+                  if raw[k] == '"':
+                      break
+                  k += 1
+              old = raw[j:k+1]
+              new = json.dumps(new_value)
+              raw = raw[:j] + new + raw[k+1:]
+              print("OVERRIDE refreshed", r, len(old), "->", len(new), "phrase:", "another condition" in new_value)
+          open(path, "w", encoding="utf-8").write(raw)
+          json.load(open(path))
+          print("overrides file still valid JSON")
+          SYNC
+          npm run build:prerender
+          python3 - <<'CHECK'
+          import pathlib, sys
+          routes = {
+              "Knee": "/guides/knee-exercises-for-osteoarthritis",
+              "Hip": "/conditions/hip-arthritis",
+              "Shoulder": "/conditions/shoulder-arthritis",
+              "Hand": "/conditions/hand-arthritis",
+              "Back": "/exercises",
+              "Ankle": "/exercises/ankle-arthritis-exercises",
+          }
+          root = pathlib.Path("dist")
+          missing = []
+          for joint, route in routes.items():
+              seg = route.strip("/")
+              cands = [root / seg / "index.html", root / (seg + ".html")]
+              f = next((c for c in cands if c.exists()), None)
+              if f is None:
+                  print("NOFILE", joint, route)
+                  missing.append(joint)
+                  continue
+              html = f.read_text(errors="replace")
+              phrase = joint + " exercises when you have another condition"
+              ok = phrase in html
+              print("CHECK", joint, route, f, "phrase=", ok, "bytes=", len(html), "occurrences=", html.count("when you have another condition"))
+              if not ok:
+                  missing.append(joint)
+          print("MISSING:", missing)
+          if missing:
+              sys.exit(1)
+          CHECK
+          git add -A
+          git commit -m "Regenerate rendered bodies and derived files after the exercise condition merge" || echo "nothing to regenerate"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/exercise-condition-merge; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('CHECK ' in l or 'SNAP ' in l or 'OVERRIDE' in l or 'MISSING' in l or 'patch bytes' in l or 'snapshot' in l or 'FAIL' in l or 'Tests ' in l or 'unresolved' in l or 'DONE_WORK' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:4000]) + '\n=====TAIL=====\n' + t[-20000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch5 || true
+          git rm -rf . --quiet || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git -c user.name=instinct-bot -c user.email=bot@livingwitharthritis.org.uk commit -m "exercise merge log" || true
+          for i in 1 2 3; do
+            if git push -f origin HEAD:content/exercise-diag; then break; fi
+            sleep 10
+          done
