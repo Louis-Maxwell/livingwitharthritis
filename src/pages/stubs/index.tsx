@@ -331,6 +331,21 @@ export const GrantsStub = () => (
     title="Arthritis Research Grant Opportunities"
     description="UK seed grants (£1k–£5k) for early-stage arthritis research with strong patient involvement — open to academic, clinical and patient-organisation co-applicants."
     answer="We award small seed grants (typically £1,000–£5,000) for early-stage UK arthritis research that includes meaningful patient-and-public-involvement. Funding rounds open periodically; lived-experience co-applicants are encouraged on every application."
+    intro={<>
+        <p>We fund seed grants for early-stage UK arthritis research, with one condition attached: the people who live with arthritis help shape the work.</p>
+        <h2>What the grants are for</h2>
+        <p>Seed funding for work that is not yet ready for a national funder. Typical awards are £1,000 to £5,000.</p>
+        <h2>Who can apply</h2>
+        <ul>
+          <li>Academic and clinical teams based in the UK.</li>
+          <li>Patient organisations working with a research partner.</li>
+          <li>Lived-experience co-applicants are encouraged on every application.</li>
+        </ul>
+        <h2>What patient and public involvement means here</h2>
+        <p>People with arthritis helping to decide the question, shape what participants read, or oversee the study. An application should say who they are and what they did.</p>
+        <h2>Rounds and contact</h2>
+        <p>Rounds open periodically. Email <strong>info@livingwitharthritis.org.uk</strong> to ask whether a round is open before preparing an application.</p>
+      </>}
     breadcrumbs={[home, researchCrumb, { label: "Grants", href: "/research/grants" }]}
     faqs={GRANTS_FAQS}
     relatedLinks={[
