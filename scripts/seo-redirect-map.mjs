@@ -60,6 +60,7 @@ export const CITY_SLUGS = new Set(CITY_HUBS.map((c) => c.slug));
 
 // City×service matrix (src/data/city-services.ts): which cities have service
 // sections and which four topics each one covers.
+const EXERCISE_CONDITION_MERGES = JSON.parse(read("src/data/exerciseConditionMerges.json"));
 const CITY_SERVICES_SRC = read("src/data/city-services.ts");
 const CITY_SERVICE_CITIES = [
   ...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g),
@@ -221,6 +222,16 @@ export function exactRedirects() {
   // (16 Dec 2026); only the bare joint stubs stay redirected.
   for (const [joint, hub] of Object.entries(JOINT_EXERCISE_HUB)) {
     add(`/exercises/${joint}`, hub);
+  }
+
+  // Exercise×condition pages merged into their joint's keeper page
+  // (30 Dec 2026): Google crawled 92 of the 96 and indexed four, so the
+  // unindexed combinations 301 to the keeper that now carries their
+  // condition-specific notes, and the four indexed pages stay live.
+  for (const [joint, merge] of Object.entries(EXERCISE_CONDITION_MERGES.joints)) {
+    for (const condition of merge.merged) {
+      add(`/exercises/${joint}/for/${condition}`, merge.keeper);
+    }
   }
 
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.

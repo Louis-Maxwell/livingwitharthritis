@@ -316,8 +316,8 @@ describe("static blog HTML for Soft 404s", () => {
     const a = rewriteHead(TEMPLATE, "/exercises/knee/for/osteoarthritis");
     expect(a).toContain("Knee Exercises for Osteoarthritis");
     expect(a).not.toContain("noindex");
-    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/osteoarthritis");
-    expect(b).toContain("Hip Exercises for Osteoarthritis");
+    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/polymyalgia-rheumatica");
+    expect(b).toContain("Hip Exercises for Polymyalgia Rheumatica");
     expect(b).not.toContain(a.match(/<meta name="description" content="[^"]*"/)?.[0] ?? "impossible");
     const bad = rewriteHead(TEMPLATE, "/exercises/elbow/for/osteoarthritis");
     expect(bad).toContain("Page Not Found (404) | Living With Arthritis");

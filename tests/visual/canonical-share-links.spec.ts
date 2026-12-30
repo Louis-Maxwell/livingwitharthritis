@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 const SITE = "https://livingwitharthritis.org.uk";
 const targets = [
-  "/exercises/knee/for/gout",
+  "/exercises/knee/for/osteoarthritis",
   "/exercises/swimming-for-knee-arthritis",
   "/conditions/rheumatoid-arthritis/symptoms",
   "/arthritis-support/liverpool",
