@@ -1,0 +1,130 @@
+name: stuball12
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball12.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply the six approved snippets
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B sixpages
+          python3 - <<'PY'
+          import json, pathlib, re
+
+          PLANTAR_OLD = "For plantar-fasciitis heel or arch pain, NHS advice favours cushioned heels and good arch support. A shoe should fit comfortably rather than squeeze the toes or rub the heel. There is no verified best brand in this guide. A pharmacist or podiatrist can help if you need advice about insoles, pads or suitable footwear."
+          PLANTAR_NEW = "NHS advice for plantar fasciitis is to wear shoes with cushioned heels and good arch support, and to use insoles or heel pads if they help. Choose a shoe that does not squeeze the toes or rub the heel. No single brand is proven best."
+          PIP_OLD = "You can qualify for Personal Independence Payment (PIP) for arthritis if your symptoms restrict daily living or mobility on more than half of days. Awards depend on activity points, not diagnosis alone: 8 points secures the standard rate and 12 points the enhanced rate. Scotland claims Adult Disability Payment."
+          PIP_NEW = "PIP may be available if arthritis affects your daily living or mobility on more than half of the days over 12 months. A health professional recommends points and DWP decides: 8 points gets the standard rate, 12 the enhanced rate of each part. Scotland uses Adult Disability Payment."
+          NSAID_OLD = "If you take an oral NSAID such as ibuprofen for osteoarthritis, NICE advises offering a gastroprotective medicine such as a proton pump inhibitor (PPI) at the same time. Do not start or stop these medicines yourself; ask your GP or pharmacist."
+          NSAID_NEW = "If you take an oral NSAID such as ibuprofen for osteoarthritis, NICE advises offering a proton pump inhibitor (PPI) such as omeprazole at the same time to protect your stomach. Risk is higher if you are older or have had an ulcer. Do not start or stop either medicine yourself."
+          TURMERIC_OLD = "Ask your pharmacist or rheumatology team before taking a turmeric or curcumin supplement with methotrexate. Supplement safety with methotrexate is not established, and turmeric supplements have been linked to rare liver injury. Normal use of turmeric as a food spice is a different exposure. This guide cannot give you a safe supplement dose or timing schedule."
+          TURMERIC_NEW = "Ask your pharmacist or rheumatology team before taking a turmeric or curcumin supplement with methotrexate. Supplement safety with methotrexate is not established, and turmeric supplements have been linked to rare liver injury. Turmeric used as a food spice is a different exposure."
+
+          POSTS = pathlib.Path("src/content/blog/posts")
+
+          def set_field(text, field, value):
+              pat = re.compile(r'"' + field + r'": "(?:[^"\\\\]|\\\\.)*"')
+              m = pat.search(text)
+              assert m, "field missing: " + field
+              return text[:m.start()] + '"' + field + '": "' + value + '"' + text[m.end():]
+
+          def edit_post(slug, meta_title=None, meta_desc=None, old=None, new=None):
+              p = POSTS / (slug + ".json")
+              t = p.read_text()
+              if meta_title:
+                  t = set_field(t, "meta_title", meta_title)
+              if meta_desc:
+                  t = set_field(t, "meta_description", meta_desc)
+              if old:
+                  n = t.count(old)
+                  assert n == 2, slug + " quick answer count " + str(n)
+                  t = t.replace(old, new)
+              p.write_text(t)
+              print("updated", slug)
+
+          edit_post("best-plantar-fasciitis-shoes-women-uk",
+                    meta_title="Shoes for Plantar Fasciitis: What to Look For (UK)",
+                    meta_desc="What to look for in shoes for plantar fasciitis: cushioned heels, good arch support, a roomy toe box and removable insoles, plus what to avoid.",
+                    old=PLANTAR_OLD, new=PLANTAR_NEW)
+          edit_post("pip-for-arthritis-uk",
+                    meta_title="PIP for Arthritis: Can You Claim? Points and Evidence",
+                    meta_desc="Can you get PIP for arthritis? The 8 and 12 point thresholds, how daily living and mobility are scored, the evidence to send and Scotland's Adult Disability Payment.",
+                    old=PIP_OLD, new=PIP_NEW)
+          edit_post("nsaid-stomach-protection-when-you-need-a-ppi",
+                    meta_desc="If you take an oral NSAID such as ibuprofen for osteoarthritis, NICE advises offering a proton pump inhibitor (PPI) such as omeprazole at the same time. Who is at higher risk of an ulcer, and why.",
+                    old=NSAID_OLD, new=NSAID_NEW)
+          edit_post("rheumatology-appointment-what-to-expect-uk",
+                    meta_title="Rheumatology Appointment: What to Expect and Bring")
+          edit_post("turmeric-and-methotrexate-interaction",
+                    old=TURMERIC_OLD, new=TURMERIC_NEW)
+
+          # benefits-pip answer
+          pg = pathlib.Path("src/data/benefitsGuides/pipGuideContent.ts")
+          t = pg.read_text()
+          pat = re.compile(r'^  "To claim PIP for arthritis.*$', re.M)
+          m = pat.search(t)
+          assert m, "benefits-pip answer line missing"
+          new_line = '  "To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 \'How your disability affects you\' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.";'
+          t = t[:m.start()] + new_line + t[m.end():]
+          pg.write_text(t)
+          print("updated benefits-pip answer")
+
+          # plantar served body override
+          ov = pathlib.Path("scripts/data/rendered-bodies.overrides.json")
+          t = ov.read_text()
+          assert t.count(PLANTAR_OLD) == 1, "override quick answer count"
+          ov.write_text(t.replace(PLANTAR_OLD, PLANTAR_NEW))
+          print("updated plantar served body")
+          PY
+          bun scripts/sync-pip-guide-head.ts
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npm run build
+          node scripts/snapshot-rendered-bodies.mjs /blog/pip-for-arthritis-uk /blog/nsaid-stomach-protection-when-you-need-a-ppi
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Apply the approved titles, descriptions and quick answers to the six pages" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/six-page-snippets
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch40 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball12-diag || true
