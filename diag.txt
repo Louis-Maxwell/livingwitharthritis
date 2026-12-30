@@ -1,0 +1,137 @@
+SECTION back 16 conditions 64 links
+DROP skipped: hip, shoulder and hand stay as they are
+APPEND /exercises sections now 8
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts[2m > [22mApproved 29 November hub edition[2m > [22mhas five sourced questions and honest review status
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m2234 passed[39m[22m[90m (2235)[39m
+=====TAIL=====
+st.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/conversion-tracking.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/whatsapp-share.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/chat-thumbnails.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/blog/__tests__/review.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/gsc-page-two-links.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/minify-static-scripts.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 112[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pip-knees-source-scope.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 195[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/relatedClusters.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/english-alternates.node.test.mjs [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pet-image-truth.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/search-maintenance-truth.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 223[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/stripeDonateUrl.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/navigation-discovery-clarity.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/evidence-register-and-person.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/readableParagraphs.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/city-pilot.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/health-disclaimer-every-post.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/pages/__tests__/transparency-claims.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/website-risk-boundaries.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/visibility-23-oct.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/medicines-visible-safety.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/dmard-classification.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/aeo-visible-faq-citations.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/search-tracking-privacy.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/dmard-classification.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pip-pillar-m3-11-nov.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/__tests__/HeaderTopMenu.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/partner-share-pack-m3-12-nov.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/owned-title-geography.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/glossary-enrichment.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/neutral-search-snippets.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/smoothies-food-safety.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/data/__tests__/topicClusterLinks.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/seo-striking-distance.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/neutral-search-snippets.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/no-fake-donor-data.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 86[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/first-section-boundary.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/priority-image-appropriateness.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | scripts/__tests__/helpline-initial-html.test.mjs
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/route-widgets-readiness.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/content-lastmod.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/helpline-initial-html.test.mjs [2m([22m[2m4 tests[22m[2m)[22m[32m 192[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/research-topic-discovery.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/contact.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/ui/__tests__/touch-target-classes.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/scottish-waiting-source-links.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/visibility-28-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/__tests__/SkipToContentTarget.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/gbpMaps.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/readable-answer-html.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 50[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/utils.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/illustrated-printables.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/clusterHref.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogPost-hook-order.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/review-records.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/pain-pillar-m3-04-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/illustrated-printables.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pain-pillar-m3-04-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogShareUrl.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [31m❯[39m [30m[43m node [49m[39m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts [2m([22m[2m2 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 7[2mms[22m[39m
+   [31m❯[39m Approved 29 November hub edition [2m(2)[22m
+[31m     [31m×[31m has five sourced questions and honest review status[39m[32m 6[2mms[22m[39m
+     [32m✓[39m puts urgent care before self care[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/revised-since-review.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/internal-href.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/articleImagePicks-alt.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/linkLabel.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/formApi.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 2[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/sanitize-email.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/roadmap3-pdf-tools.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/groupShareText.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/data/__tests__/topicClusterPlacement.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/audit-visible-text.test.mjs [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/mobile-help-layout.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-review-index.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/zakat-retired.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/topic-clusters.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/article-audio.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/cover-container.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/hooks/__tests__/useBlogViews.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/locale-root-redirects.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/health-disclaimer-every-post.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 11471[2mms[22m[39m
+   [32m✓[39m health information disclaimer on every blog route [2m(2)[22m
+     [33m[2m✓[22m[39m renders on each published post, with the 999 and NHS 111 lines[33m 11469[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts[2m > [22mApproved 29 November hub edition[2m > [22mhas five sourced questions and honest review status
+[31m[1mAssertionError[22m: expected false to be true // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- true[39m
+[31m+ false[39m
+
+[36m [2m❯[22m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts:[2m10:60[22m[39m
+    [90m  8|[39m     expect(page.faqs).toHaveLength(5);
+    [90m  9|[39m     expect(page.note).toContain('Reviewed by Louis Maxwell');
+    [90m 10|[39m     expect(page.sections.every(s => s.sources.length > 0)).toBe(true);
+    [90m   |[39m                                                            [31m^[39m
+    [90m 11|[39m     const head = headDataFor(route);
+    [90m 12|[39m     expect(head.reviewedBy).toBeUndefined();
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m381 passed[39m[22m[90m (382)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m2234 passed[39m[22m[90m (2235)[39m
+[2m   Start at [22m 09:32:06
+[2m   Duration [22m 83.28s[2m (tests 29%, environment 28%, import 28%, setup 7%, transform 6%, worker 1%)[22m
+
+
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts,title=[node] src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts > Approved 29 November hub edition > has five sourced questions and honest review status,line=10,column=60::AssertionError: expected false to be true // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- true%0A+ false%0A%0A ❯ src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts:10:60%0A%0A
