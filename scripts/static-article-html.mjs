@@ -279,7 +279,8 @@ export function buildStaticArticleInner(data, headingOverride) {
     .map((link) => ({ ...link, path: resolveInternalHref(link.path) }))
     .filter((link) => !seenLinks.has(link.path) && seenLinks.add(link.path));
   const related = links.length
-    ? `<nav aria-label="Related guides"><h2>Related guides</h2><ul>${links.map((link) => `<li><a href="${escText(link.path).replace(/"/g, "&quot;")}">${escText(link.title)}</a></li>`).join("")}</ul></nav>` : "";
+    ? `<nav aria-label="Related guides"><h2>Related guides</h2><ul>${links.map((link) => `<li><a href="${escText(link.path).replace(/"/g, "&quot;")}">${escText(link.title)}</a></li>`).join("")}</ul></nav>`
+    : `<nav aria-label="Related guides"><h2>Related guides</h2><ul><li><a href="/guides/newly-diagnosed">Newly diagnosed with arthritis</a></li><li><a href="/exercises">Joint exercise programmes</a></li><li><a href="/guides/benefits-pip">PIP and benefits guidance</a></li><li><a href="/helpline">Arthritis helpline and support</a></li></ul></nav>`;
 
   const supportLinks = data?.article?.slug
     ? `<nav aria-label="Arthritis support and guides"><a href="/arthritis-support">Arthritis support</a> · <a href="/guides">Arthritis guides</a> · <a href="/authors">Authors and editorial team</a></nav>`

@@ -573,7 +573,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
                 Does knuckle cracking lead to arthritis of the fingers? Arthritis & Rheumatism, 1998
               </em>.{" "}
               <a
-                href="https://onlinelibrary.wiley.com/doi/10.1002/art.1780410528"
+                href="https://doi.org/10.1002/art.1780410528"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-primary underline"
