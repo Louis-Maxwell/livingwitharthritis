@@ -1,0 +1,155 @@
+From https://github.com/Louis-Maxwell/livingwitharthritis
+ * branch                main       -> FETCH_HEAD
+Merge made by the 'ort' strategy.
+ public/llms-full.txt                        |  4 +-
+ public/sitemap.xml                          | 13 ++++-
+ scripts/ai-head-data.json                   |  6 +--
+ scripts/data/rendered-bodies.json           |  8 +--
+ scripts/data/rendered-bodies.overrides.json | 82 ++++++++++++++---------------
+ scripts/generate-sitemap.ts                 |  8 ++-
+ src/data/nimtGuides.ts                      |  6 +--
+ src/data/prerender-routes.generated.json    |  3 ++
+ src/data/route-noindex.json                 |  3 --
+ src/pages/Services.tsx                      |  8 +--
+ src/pages/guides/PipAssessmentArthritis.tsx |  3 ++
+ src/pages/stubs/index.tsx                   | 78 +++++++++++++++++++++++++--
+ 12 files changed, 152 insertions(+), 70 deletions(-)
+
+added 644 packages in 16s
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @swc/core@1.13.2 (postinstall: node postinstall.js)
+npm warn install-scripts   core-js@3.49.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts   puppeteer@25.16.0 (postinstall: node install.mjs)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> livingwitharthritis@0.1.0 content:generate
+> node scripts/materialize-people-photos.mjs && bun scripts/generate-blog-catalog.ts && bun scripts/generate-city-service-sections.ts && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-rss.mjs
+
+materialized 10 people photos
+[blog-catalog] 620 published guides (up to date)
+[city-service-sections] wrote 26 cities × 4 services to /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/data/city-service-sections.json
+[blog-head-data] local JSON only — 620 entries, 620 with article content, 620 ogImage from cover map, 0 fallback /og/landing-share.png
+[sitemap] wrote 1192 entries (dropped 21 locale/redirect URLs) -> public/sitemap.xml
+[sitemap] wrote public/sitemap-index.xml (lastmod 2026-12-30)
+[sitemap] wrote 620 slugs -> src/data/blog-slugs.generated.json
+[sitemap] wrote 587 routes -> src/data/prerender-routes.generated.json
+[sitemap-images] added 617 existing article cover images
+rss.xml: 617 guides
+
+> livingwitharthritis@0.1.0 prebuild
+> node scripts/materialize-people-photos.mjs && node scripts/materialize-printable-companions.mjs && bun scripts/generate-aeo-synonyms.ts && bun scripts/generate-blog-catalog.ts && node scripts/generate-evidence-register.mjs && node scripts/generate-rss.mjs && node scripts/generate-cover-credits.mjs && node scripts/audit-cover-integrity.mjs && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-media-sitemap.mjs && node scripts/generate-article-sitemap.mjs && bun scripts/generate-condition-head-data.ts && bun scripts/generate-child-health-head-data.tsx && bun scripts/generate-library-head-data.ts && bun scripts/generate-hub-guide-head-data.ts && node scripts/generate-keyword-coverage.mjs && node scripts/generate-search-index.mjs && bun scripts/generate-editorial-head-data.ts && node scripts/generate-ai-discovery.mjs && node scripts/generate-llms-full.mjs && bun scripts/generate-og-images.ts && bun run seo:blog-guards && node scripts/materialize-neutral-identity.mjs
+
+materialized 10 people photos
+[printables] wrote 4 reviewed-layout PDF assets
+[aeo-synonyms] wrote 7 routes
+[blog-catalog] 620 published guides (up to date)
+evidence register: 699 sources { NHS: 511, NICE: 109, Research: 79 }
+rss.xml: 617 guides
+[cover-credits] 1665 credits written
+cover-integrity: 620 local covers present
+[blog-head-data] local JSON only — 620 entries, 620 with article content, 620 ogImage from cover map, 0 fallback /og/landing-share.png
+[sitemap] wrote 1192 entries (dropped 21 locale/redirect URLs) -> public/sitemap.xml
+[sitemap] wrote public/sitemap-index.xml (lastmod 2026-12-30)
+[sitemap] wrote 620 slugs -> src/data/blog-slugs.generated.json
+[sitemap] wrote 587 routes -> src/data/prerender-routes.generated.json
+[sitemap-images] added 617 existing article cover images
+[media-sitemap] 617 canonical image pages; video sitemap awaits playable videos with landing-page metadata.
+[article-sitemap] Wrote 617 canonical article URLs (not listed in the sitemap index).
+[condition-head-data] wrote 61 condition subpages -> /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/condition-head-data.json
+[library-head-data] wrote 51 library topics -> /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/library-head-data.json
+[hub-guide-head-data] wrote 5 hub guides -> /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/hub-guide-head-data.json
+{
+  "sourceEntries": 136468,
+  "uniqueKeywords": 104603,
+  "duplicates": 31865,
+  "sourceCounts": {
+    "public/data/organic-keywords-living-with-arthritis-2026.json": 61,
+    "public/data/keywords-30000.json": 30000,
+    "public/data/keywords-40000.json": 39928,
+    "public/data/keywords-arthritis-frailty-msk-disability.generated.json": 50000,
+    "src/data/keywords.generated.json": 4999,
+    "keywords_for_import.csv": 10000,
+    "docs/seo/growth-2026-10-11/keyword-map.csv": 1480
+  },
+  "authoredPagesAudited": 733,
+  "statusCounts": {
+    "phrase_present": 568,
+    "intent_review": 28785,
+    "content_gap": 75250
+  },
+  "invalidDeclaredTargetKeywords": 9718,
+  "searchAliases": 506,
+  "linkedBlogPages": 560,
+  "notes": [
+    "Stored/generated candidates are not measured organic rankings.",
+    "Literal presence and token co-occurrence do not prove intent satisfaction.",
+    "Local modifiers are retained: national pages cannot satisfy every local query.",
+    "Content gaps are not published as doorway pages."
+  ]
+}
+[search-index] wrote 784 items -> public/search-index.json
+[editorial-head-data] exported 102 existing FAQ and glossary pages
+[ai-discovery] generated 3 source-aligned discovery files
+[llms-full] wrote 171 condition/guide sections + 620 blog sections (792 total) -> public/llms-full.txt
+[og] home.png <- landing-share.png
+[og] blog.png <- landing-share.png
+[og] created=2 skipped=57 total=59
+$ bunx vitest run src/lib/__tests__/blog-share-guards.test.ts src/lib/__tests__/blog-image-url-backfill.test.ts src/lib/__tests__/blog-head-social-meta.test.ts src/lib/__tests__/articleImages.unique-covers.test.ts src/lib/__tests__/exercise-videos.test.ts
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/home/runner/work/livingwitharthritis/livingwitharthritis[39m
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/articleImages.unique-covers.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 69[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/exercise-videos.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-share-guards.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-head-social-meta.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 208[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-image-url-backfill.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[32m30 passed[39m[22m[90m (30)[39m
+[2m   Start at [22m 17:04:16
+[2m   Duration [22m 1.33s[2m (import 38%, transform 33%, setup 15%, tests 12%, worker 2%)[22m
+
+
+> livingwitharthritis@0.1.0 content:generate
+> node scripts/materialize-people-photos.mjs && bun scripts/generate-blog-catalog.ts && bun scripts/generate-city-service-sections.ts && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-rss.mjs
+
+materialized 10 people photos
+[blog-catalog] 620 published guides (up to date)
+[city-service-sections] wrote 26 cities × 4 services to /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/data/city-service-sections.json
+[blog-head-data] local JSON only — 620 entries, 620 with article content, 620 ogImage from cover map, 0 fallback /og/landing-share.png
+[sitemap] wrote 1192 entries (dropped 21 locale/redirect URLs) -> public/sitemap.xml
+[sitemap] wrote public/sitemap-index.xml (lastmod 2026-12-30)
+[sitemap] wrote 620 slugs -> src/data/blog-slugs.generated.json
+[sitemap] wrote 587 routes -> src/data/prerender-routes.generated.json
+[sitemap-images] added 617 existing article cover images
+rss.xml: 617 guides
+=== status before commit ===
+ M public/sitemap.xml
+[content/hand-guide-links 580dee2df] Merge main and settle the generated files on the hand-guide links branch
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+> livingwitharthritis@0.1.0 content:generate
+> node scripts/materialize-people-photos.mjs && bun scripts/generate-blog-catalog.ts && bun scripts/generate-city-service-sections.ts && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-rss.mjs
+
+materialized 10 people photos
+[blog-catalog] 620 published guides (up to date)
+[city-service-sections] wrote 26 cities × 4 services to /home/runner/work/livingwitharthritis/livingwitharthritis/scripts/data/city-service-sections.json
+[blog-head-data] local JSON only — 620 entries, 620 with article content, 620 ogImage from cover map, 0 fallback /og/landing-share.png
+[sitemap] wrote 1192 entries (dropped 21 locale/redirect URLs) -> public/sitemap.xml
+[sitemap] wrote public/sitemap-index.xml (lastmod 2026-12-30)
+[sitemap] wrote 620 slugs -> src/data/blog-slugs.generated.json
+[sitemap] wrote 587 routes -> src/data/prerender-routes.generated.json
+[sitemap-images] added 617 existing article cover images
+rss.xml: 617 guides
+=== pass3 ===
+On branch content/hand-guide-links
+Your branch is ahead of 'origin/content/hand-guide-links' by 12 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+nothing to commit pass3
+To https://github.com/Louis-Maxwell/livingwitharthritis
+   553e1849c..580dee2df  HEAD -> content/hand-guide-links
+DONE_WORK
