@@ -1,0 +1,12 @@
+unresolved: src/data/blogReviewIndex.generated.json
+=====TAIL=====
+From https://github.com/Louis-Maxwell/livingwitharthritis
+ * branch                main       -> FETCH_HEAD
+Auto-merging src/content/blog/catalog.generated.json
+Auto-merging src/content/blog/posts/what-is-attendance-allowance.json
+Auto-merging src/data/blogReviewIndex.generated.json
+CONFLICT (content): Merge conflict in src/data/blogReviewIndex.generated.json
+Auto-merging src/data/contentStats.generated.json
+Automatic merge failed; fix conflicts and then commit the result.
+unresolved: src/data/blogReviewIndex.generated.json
+STOP
