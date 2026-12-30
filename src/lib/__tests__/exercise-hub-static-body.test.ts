@@ -1,7 +1,22 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { APPROVED_HUB_HEADS, preferRenderedBody } from "../../../scripts/lib/approved-hubs.mjs";
+import { createRequire } from "node:module";
+
+// scripts/lib/approved-hubs.mjs is plain JavaScript with no type declaration,
+// so it is required with an explicit shape rather than imported statically.
+type HubHead = { bodyHtml?: string; noindex?: boolean };
+const { APPROVED_HUB_HEADS, preferRenderedBody } = createRequire(import.meta.url)(
+  "../../../scripts/lib/approved-hubs.mjs",
+) as {
+  APPROVED_HUB_HEADS: Record<string, HubHead>;
+  preferRenderedBody: (
+    route: string,
+    data: HubHead,
+    renderedBodies: Record<string, unknown>,
+    routes: Set<string>,
+  ) => HubHead;
+};
 
 /**
  * 30 Dec 2026: the /exercises hub page renders two blocks that the approved
