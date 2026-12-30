@@ -1,0 +1,122 @@
+name: nicefix3
+on:
+  push:
+    paths:
+      - '.github/workflows/nicefix3.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 30a369cbb4d5a8c270436a24b36c71e1691003dd
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply the approved NICE wording, chain, tests, build, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B nicework
+          python3 - <<'EDIT'
+          import json, pathlib, sys
+
+          P = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "src/content/blog/posts")
+
+
+          EDITS = [
+           ("strontium-ranelate-status", "content",
+            "The data behind that decision included a higher rate of heart attack in treated women, 1.7% compared with 1.1% in the placebo group, and a higher rate of venous thromboembolism, with a relative risk of about 1.4 (",
+            "The data behind that decision came from about 7,500 postmenopausal women with osteoporosis. They showed a higher rate of heart attack in treated women, 1.7% compared with 1.1% in the placebo group, and a higher rate of venous thrombotic and embolic events, 1.9% compared with 1.3%, a relative risk of about 1.5 ("),
+           ("strontium-ranelate-status", "content",
+            "EMA review of Protelos and Osseor</a>).",
+            "EMA review of Protelos and Osseor</a>, February 2014)."),
+           ("romosozumab-evenity", "content",
+            "The dose is 210 mg under the skin once a month for 12 months. It comes as a pre-filled syringe or pen, depending on the product supplied.",
+            "The dose is 210 mg under the skin once a month for 12 months, given as two 105 mg injections at different sites. It comes as a pre-filled syringe or pen, depending on the product supplied."),
+           ("teriparatide-bone-building-injection", "content",
+            "<p>In the UK, NICE recommends teriparatide for postmenopausal women with severe osteoporosis who have had a fragility fracture, where other treatments are unsuitable or have not worked. It is not a first-line treatment for most people, because it is expensive and needs daily injections.</p>",
+            "<p>In the UK, NICE recommends teriparatide for a narrow group of postmenopausal women who have had a fragility fracture. You must also be unable to take alendronate or risedronate, or not to have responded to them, and meet one of these bone density thresholds:</p>\n<ul>\n<li>aged 65 or over with a T-score of -4.0 or below</li>\n<li>aged 65 or over with a T-score of -3.5 or below and more than two fractures</li>\n<li>aged 55 to 64 with a T-score of -4.0 or below and more than two fractures</li>\n</ul>\n<p>The licence also covers men at increased risk of fracture and osteoporosis caused by steroid tablets, but the NICE criteria above are written for postmenopausal women and do not cover women on long-term steroid treatment. It is not a first-line treatment for most people, because it is expensive and needs daily injections.</p>"),
+           ("alendronic-acid-how-to-take-safely", "content",
+            "Alendronic acid is a bisphosphonate tablet, usually 70mg once a week, used to treat and prevent osteoporosis.",
+            "Alendronic acid is a bisphosphonate tablet used to treat and prevent osteoporosis. This page is about the weekly tablet, 70mg once a week, which is the usual dose for women past the menopause. Some people, including most men, take a 10mg tablet once a day instead."),
+           ("alendronic-acid-how-to-take-safely", "content",
+            "NICE recommends an oral bisphosphonate first line for most people who need drug treatment, with alendronate 70mg weekly or risedronate 35mg weekly.",
+            "NICE recommends an oral bisphosphonate first line for most people who need drug treatment. For women past the menopause, alendronate is 70mg once a week or 10mg once a day, and for men it is 10mg once a day. For osteoporosis caused by steroid tablets, the licensed dose is 10mg once a day, in women past the menopause who are not taking HRT. Risedronate 35mg once a week is an alternative."),
+           ("alendronic-acid-how-to-take-safely", "content",
+            "Take it at the same time each week, on a day you will remember.</li>",
+            "Take it at the same time each week, on a day you will remember, or at the same time each morning if you are on the daily tablet.</li>"),
+           ("alendronic-acid-how-to-take-safely", "content",
+            "If you miss a weekly dose, take one tablet the morning after you remember, then go back to your usual day. Do not take two on the same day.",
+            "If you take it once a week and miss a dose, take one tablet the morning after you remember, then go back to your usual day. Do not take two on the same day. If you take it every day and miss a dose, skip the missed tablet and take your next dose as normal the following morning."),
+           ("alendronic-acid-how-to-take-safely", "content",
+            "If you take too much, drink a full glass of milk, stay upright, and contact NHS 111.",
+            "If you take too much, drink a full glass of milk, do not make yourself vomit, stay sitting or standing up for 30 minutes, and contact NHS 111."),
+          ]
+
+          files = {}
+          order = []
+          for slug, field, old, new in EDITS:
+              if slug not in files:
+                  p = P / f"{slug}.json"
+                  files[slug] = (p, json.loads(p.read_text()))
+                  order.append(slug)
+              d = files[slug][1]
+              cur = d[field]
+              n = cur.count(old)
+              assert n == 1, f"{slug}/{field}: expected 1 match, found {n} for {old[:60]!r}"
+              d[field] = cur.replace(old, new, 1)
+              print("EDIT", slug, "|", old[:70].replace("\n", " "))
+
+          for slug in order:
+              p, d = files[slug]
+              p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
+              json.loads(p.read_text())
+              print("WROTE", slug)
+          print("EDITS applied:", len(EDITS))
+          EDIT
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          git add -A
+          git commit -m "Apply the approved NICE and BNF wording changes to the four bone-health posts" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/nice-alignment; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('EDIT ' in l or 'EDITS applied' in l or 'Tests ' in l or 'FAIL' in l or 'AssertionError' in l or 'DONE_WORK' in l or 'nothing to commit' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:2000]) + '\n=====TAIL=====\n' + t[-12000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch21 || true
+          git rm -rf . || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git commit -m diag || true
+          git push -f origin HEAD:content/nice-diag3
