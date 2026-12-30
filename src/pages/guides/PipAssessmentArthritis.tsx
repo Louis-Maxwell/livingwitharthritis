@@ -20,6 +20,9 @@ const DAILY_LIVING = [
 export default function PipAssessmentArthritis() {
   return (
     <AnswerGuideShell page={PIP_ASSESSMENT_PAGE} badge="Benefits">
+      <p>
+        The test is whether you can do each activity safely, to an acceptable standard, repeatedly and in a reasonable time. It looks at what applies on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens.
+      </p>
       <ClusterCanonicalNotice path="/guides/pip-assessment-arthritis" />
       <p>
         This guide explains the assessment step of a Personal Independence Payment (PIP) claim. For who can claim, how much PIP is and how to start a claim, read our <Link to="/guides/benefits-pip">PIP guide for arthritis</Link> first.
