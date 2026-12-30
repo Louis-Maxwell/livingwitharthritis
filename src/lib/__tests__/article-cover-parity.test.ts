@@ -1,5 +1,6 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import headData from "../../../scripts/blog-head-data.json";
 import { getBlogCatalog } from "@/lib/blog/catalog";
 import { coverFromFile, pickArticleImages, visualsFromArticle } from "@/lib/articleImagePicks";
 import { articleCoverPath } from "@/lib/articleCoverPath";
@@ -33,7 +34,10 @@ describe("article page cover parity", () => {
   });
 
   it("the article embedded in static HTML carries its cover file", () => {
-    const entries = Object.values(headData as Record<string, HeadEntry>).filter((e) => e?.article?.slug);
+    const headData = JSON.parse(
+      readFileSync(resolve(process.cwd(), "scripts/blog-head-data.json"), "utf8"),
+    ) as Record<string, HeadEntry>;
+    const entries = Object.values(headData).filter((e) => e?.article?.slug);
     expect(entries.length).toBe(catalog.length);
     const coverBySlug = new Map(catalog.map((row) => [row.slug, row.cover]));
     for (const entry of entries) {
