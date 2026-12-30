@@ -70,7 +70,7 @@ jobs:
           import pathlib
           g = pathlib.Path("scripts/generate-sitemap.ts")
           s = g.read_text()
-          old_block = '  "/events",\n  "/volunteer",\n  "/tools/find-specialist",\n  "/research/clinical-trials",\n  "/research/grants",\n});'
+          old_block = '  "/events",\n  "/volunteer",\n  "/tools/find-specialist",\n  "/research/clinical-trials",\n  "/research/grants",\n]);'
           new_block = '  "/events",\n  "/volunteer",\n});'
           assert s.count(old_block) == 1, "sitemap exclusion block anchor"
           s = s.replace(old_block, new_block)
