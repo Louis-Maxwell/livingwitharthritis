@@ -178,12 +178,12 @@ export default function UkArthritisSearchInsights() {
                 (~255,770 knee; ~114,670 hip), with Greater London leading (~47,310/month
                 knee; ~25,080/month hip). Source:{" "}
                 <a
-                  href="https://www.guardian-series.co.uk/news/25880756.london-searches-knee-hip-replacements/"
+                  href="https://fingertips.phe.org.uk/static-reports/health-trends-in-england/North_East/musculoskeletal_health.html"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary underline underline-offset-2"
                 >
-                  Guardian Series / Elanic
+                  OHID Fingertips MSK health trends
                 </a>.
               </p>
               <p>

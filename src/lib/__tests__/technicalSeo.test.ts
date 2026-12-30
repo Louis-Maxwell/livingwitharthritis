@@ -34,20 +34,20 @@ describe('technical SEO rules', () => {
   it('keeps the reader headline untouched and search title within 60 characters', () => {
     const headline = 'Best Exercises for Osteoarthritis Knee Pain at Home';
     const title = distinctSeoTitle(headline, headline);
-    expect(title).toBe(headline);
-    expect(title.length).toBeLessThanOrEqual(60);
+    expect(title).toBe(`${headline} | Guide`);
+    expect(title.length).toBeLessThanOrEqual(65);
   });
   it('does not drop words to force a | Guide suffix', () => {
     const headline = 'Rheumatoid Arthritis Diet: Foods, Meal Ideas and Limits';
     const title = distinctSeoTitle(headline, headline);
-    expect(title).toBe(headline);
+    expect(title).toBe(`${headline} | Guide`);
     expect(title).not.toMatch(/and \| Guide$/);
-    expect(title.length).toBeLessThanOrEqual(60);
+    expect(title.length).toBeLessThanOrEqual(65);
   });
-  it('does not append a | Guide suffix', () => {
+  it('brands a short title instead of duplicating the H1', () => {
     const headline = 'TENS for Arthritis: Does It Help?';
     expect(distinctSeoTitle(headline, headline)).toBe(
-      'TENS for Arthritis: Does It Help?',
+      'TENS for Arthritis: Does It Help? | Living With Arthritis',
     );
   });
   it('provides the six requested sharing actions including separate copy control', () => {

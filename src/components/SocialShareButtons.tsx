@@ -85,7 +85,7 @@ const SocialShareButtons = ({
     {
       label: "X",
       icon: Twitter,
-      href: `https://twitter.com/intent/tweet?url=${encodeURIComponent(taggedUrl('x'))}&text=${encodedTitle}`,
+      href: `https://x.com/intent/tweet?url=${encodeURIComponent(taggedUrl('x'))}&text=${encodedTitle}`,
     },
     {
       label: "Bluesky",

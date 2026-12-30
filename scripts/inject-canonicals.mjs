@@ -1342,7 +1342,7 @@ function enrichHead(html, route, url, override) {
   // Strip the root-only trail even when a route has no curated metadata.
   // Preserve a token boundary rather than joining surrounding HTML fragments.
   let out = route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n");
-  const d = normalizeStaticMeta(headDataFor(route, override));
+  const d = normalizeStaticMeta(headDataFor(route, override), PET_ARTICLE_TITLES.get(route));
   if (d && !d.path) d.path = route;
   if (!d) return out;
 
@@ -1510,8 +1510,8 @@ function writeRouteFiles() {
   }
   // collectRoutes excludes the root: enrich its English signals separately.
   const rootData = {
-    title: 'Arthritis Advice, Exercises & Support | Living With Arthritis',
-    description: 'Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.',
+    title: 'Living With Arthritis | Advice, Exercises & Support',
+    description: 'Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
   // Root is excluded from collectRoutes, so it never received the static
