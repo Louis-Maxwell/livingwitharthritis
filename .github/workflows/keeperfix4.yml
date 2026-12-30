@@ -1,0 +1,160 @@
+name: keeperfix4
+on:
+  push:
+    paths:
+      - '.github/workflows/keeperfix4.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 21e021813b56f0624a8b043deec44cacd533b7bc
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Add the back notes to the approved /exercises hub document
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B backnotes
+          npm ci --no-audit --no-fund
+          cat > scripts/tmp-back-notes.ts <<'TS'
+          import merges from "../src/data/exerciseConditionMerges.json";
+          import { conditionBySlug, jointLabel } from "../src/data/exerciseConditionRecommendations.ts";
+
+          const LABEL: Record<string, string> = {
+            swimming: "swimming", yoga: "yoga", cycling: "cycling", walking: "walking",
+            "tai-chi": "tai chi", pilates: "pilates", stretching: "stretching",
+            "strength-training": "strength training",
+          };
+          const joint = "back" as const;
+          const merge = (merges.joints as Record<string, { keeper: string; merged: string[] }>)[joint];
+          const paragraphs: string[] = [
+            "Arthritis is rarely the only thing going on. These notes cover how movement helps each condition, what to change before you start, and which back exercises suit it best. They are general guidance, not a personal programme.",
+          ];
+          const links: { label: string; href: string }[] = [];
+          for (const slug of merge.merged) {
+            const condition = conditionBySlug.get(slug);
+            if (!condition) continue;
+            const exercises = condition.safeExercises.slice(0, 3).map((e) => LABEL[e] ?? e).join(", ");
+            paragraphs.push(
+              `**${jointLabel[joint]} exercises with ${condition.name.toLowerCase()}.** ${condition.whyMovementHelps} Before you start: ${condition.modifications} Exercises that usually suit it: ${exercises}.`,
+            );
+            for (const e of condition.safeExercises.slice(0, 3)) {
+              links.push({ label: `${LABEL[e] ?? e} for ${jointLabel[joint].toLowerCase()} arthritis`, href: `/exercises/${e}-for-${joint}-arthritis` });
+            }
+            if (condition.hasConditionPage) links.push({ label: `Full ${condition.name.toLowerCase()} guide`, href: `/conditions/${condition.slug}` });
+          }
+          const section = { heading: `${jointLabel[joint]} exercises when you have another condition`, paragraphs, links };
+          await Bun.write("/tmp/back-notes-section.json", JSON.stringify(section, null, 2));
+          console.log("SECTION built with", paragraphs.length - 1, "conditions and", links.length, "links");
+          TS
+          bun scripts/tmp-back-notes.ts
+          rm -f scripts/tmp-back-notes.ts
+          python3 - <<'PATCH'
+          import json, pathlib
+          p = pathlib.Path("src/data/approvedHubPages.json")
+          data = json.loads(p.read_text())
+          hub = data["/exercises"]
+          section = json.loads(pathlib.Path("/tmp/back-notes-section.json").read_text())
+          assert not any(s.get("heading") == section["heading"] for s in hub["sections"]), "section already present"
+          hub["sections"].append(section)
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+          print("PATCH appended section; sections now", len(hub["sections"]))
+          PATCH
+          python3 - <<'UNWIRE'
+          import pathlib
+          p = pathlib.Path("src/pages/ExerciseHub.tsx")
+          src = p.read_text()
+          before = src
+          src = src.replace('import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";\n', "")
+          src = src.replace('      <ExerciseConditionNotes joint="back" />\n', "")
+          assert src != before, "nothing removed"
+          assert "ExerciseConditionNotes" not in src, "component still referenced"
+          p.write_text(src)
+          print("UNWIRE removed the back notes component from the hub (the approved document now carries them)")
+          UNWIRE
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          python3 - <<'CHECK'
+          import pathlib, sys
+          routes = {"Knee": "/guides/knee-exercises-for-osteoarthritis", "Hip": "/conditions/hip-arthritis", "Shoulder": "/conditions/shoulder-arthritis", "Hand": "/conditions/hand-arthritis", "Back": "/exercises", "Ankle": "/exercises/ankle-arthritis-exercises"}
+          root = pathlib.Path("dist"); bad = []
+          for joint, route in routes.items():
+              f = root / route.strip("/") / "index.html"
+              if not f.exists():
+                  print("PLAIN NOFILE", joint, route); bad.append(joint); continue
+              html = f.read_text(errors="replace")
+              phrase = joint + " exercises when you have another condition"
+              n = html.count(phrase)
+              print("PLAIN CHECK", joint, route, "phrase=", n >= 1, "count=", n, "bytes=", len(html))
+              if n < 1:
+                  bad.append(joint)
+          print("PLAIN BAD:", bad)
+          if bad:
+              sys.exit(1)
+          CHECK
+          npm run build:prerender
+          python3 - <<'CHECK2'
+          import pathlib, sys
+          routes = {"Knee": "/guides/knee-exercises-for-osteoarthritis", "Hip": "/conditions/hip-arthritis", "Shoulder": "/conditions/shoulder-arthritis", "Hand": "/conditions/hand-arthritis", "Back": "/exercises", "Ankle": "/exercises/ankle-arthritis-exercises"}
+          root = pathlib.Path("dist"); bad = []
+          for joint, route in routes.items():
+              f = root / route.strip("/") / "index.html"
+              if not f.exists():
+                  print("PRERENDER NOFILE", joint); bad.append(joint); continue
+              html = f.read_text(errors="replace")
+              n = html.count(joint + " exercises when you have another condition")
+              print("PRERENDER CHECK", joint, route, "count=", n, "bytes=", len(html))
+              if n < 1:
+                  bad.append(joint)
+          print("PRERENDER BAD:", bad)
+          if bad:
+              sys.exit(1)
+          CHECK2
+          git add -A
+          git commit -m "Put the back condition notes in the approved /exercises hub document" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/exercises-notes-static; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('SECTION ' in l or 'PATCH ' in l or 'UNWIRE ' in l or 'CHECK ' in l or 'BAD:' in l or 'NOFILE' in l or 'FAIL' in l or 'Tests ' in l or 'DONE_WORK' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:4000]) + '\n=====TAIL=====\n' + t[-14000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch10 || true
+          git rm -rf . --quiet || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git -c user.name=instinct-bot -c user.email=bot@livingwitharthritis.org.uk commit -m "back notes log" || true
+          for i in 1 2 3; do
+            if git push -f origin HEAD:content/keeper-diag; then break; fi
+            sleep 10
+          done
