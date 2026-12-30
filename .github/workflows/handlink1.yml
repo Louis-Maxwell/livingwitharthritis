@@ -1,0 +1,82 @@
+name: handlink1
+on:
+  push:
+    paths:
+      - '.github/workflows/handlink1.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 00591930688935df103adf46fbf49abc0c49228f
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Add the inbound hand-guide links, chain, tests, build, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B handlink
+          python3 - <<'EDIT'
+          import pathlib
+          P = pathlib.Path("src/pages/guides")
+          OLD1 = '        <Link to="/guides/knee-exercises-for-osteoarthritis">knee exercises</Link> and{" "}\n        <Link to="/guides/hip-exercises-for-osteoarthritis">hip exercises</Link>.'
+          NEW1 = '        <Link to="/guides/knee-exercises-for-osteoarthritis">knee exercises</Link>,{" "}\n        <Link to="/guides/hip-exercises-for-osteoarthritis">hip exercises</Link> and{" "}\n        <Link to="/guides/hand-exercises-arthritis">gentle hand exercises</Link>.'
+          OLD2 = '        <li><Link to="/guides/home-exercises-for-arthritis">Chair exercises at home for arthritis</Link></li>'
+          NEW2 = OLD2 + '\n        <li><Link to="/guides/hand-exercises-arthritis">Gentle hand exercises for arthritis</Link></li>'
+          edits = [("HomeExercisesForArthritis.tsx", OLD1, NEW1), ("SelfManagementArthritis.tsx", OLD2, NEW2)]
+          for name, old, new in edits:
+              p = P / name
+              t = p.read_text()
+              n = t.count(old)
+              assert n == 1, name + ": expected 1 match, found " + str(n)
+              p.write_text(t.replace(old, new, 1))
+              print("EDIT", name)
+          print("EDITS applied:", len(edits))
+          EDIT
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          git add -A
+          git commit -m "Add inbound internal links to the gentle hand exercises guide" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/hand-guide-links; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('EDIT ' in l or 'EDITS applied' in l or 'Tests ' in l or 'FAIL' in l or 'AssertionError' in l or 'DONE_WORK' in l or 'nothing to commit' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:2000]) + '\n=====TAIL=====\n' + t[-12000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch23 || true
+          git rm -rf . || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git commit -m diag || true
+          git push -f origin HEAD:content/handlink-diag
