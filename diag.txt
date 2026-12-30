@@ -1,0 +1,120 @@
+PIP snippet updated
+stub updated: tools/find-specialist
+stub updated: events
+stub updated: volunteer
+stub updated: research/clinical-trials
+STUBS applied: 4
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/nimt-guides.test.ts[2m > [22mAI-search plan guides (29 Nov 2026)[2m > [22mstatic head matches the visible answer and FAQ, with the recorded review
+[31m[1mAssertionError[22m: /guides/pip-assessment-arthritis: expected 'After you send the \'How your disabil…' to be 'At a PIP assessment you describe how …' // Object.is equality[39m
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/nimt-guides.test.ts[2m > [22mAI-search plan guides (29 Nov 2026)[2m > [22mopens with a short direct answer and cites only official sources
+[31m[1mAssertionError[22m: /guides/pip-assessment-arthritis: expected 75 to be less than or equal to 60[39m
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/stub-noindex-parity.test.ts[2m > [22mdraft stub noindex parity[2m > [22mlists every non-indexable StubPage slug in route-noindex.json
+[31m[1mAssertionError[22m: /tools/find-specialist is indexable but noindexed: expected [ '/library/mtx-methotrexal', …(17) ] to not include '/tools/find-specialist'[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m2232 passed[39m[22m[90m (2235)[39m
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/nimt-guides.test.ts,title=[node] src/lib/__tests__/nimt-guides.test.ts > AI-search plan guides (29 Nov 2026) > static head matches the visible answer and FAQ%2C with the recorded review,line=19,column=36::AssertionError: /guides/pip-assessment-arthritis: expected 'After you send the \'How your disabil…' to be 'At a PIP assessment you describe how …' // Object.is equality%0A%0AExpected: "At a PIP assessment you describe how arthritis affects 12 daily activities, and a health professional scores each one. You need 8 points for the standard rate and 12 for the enhanced rate of each part. The test is whether you can do the activity reliably, safely and repeatedly, on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens."%0AReceived: "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably."%0A%0A ❯ src/lib/__tests__/nimt-guides.test.ts:19:36%0A%0A
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/nimt-guides.test.ts,title=[node] src/lib/__tests__/nimt-guides.test.ts > AI-search plan guides (29 Nov 2026) > opens with a short direct answer and cites only official sources,line=31,column=45::AssertionError: /guides/pip-assessment-arthritis: expected 75 to be less than or equal to 60%0A ❯ src/lib/__tests__/nimt-guides.test.ts:31:45%0A%0A
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/stub-noindex-parity.test.ts,title=[node] src/lib/__tests__/stub-noindex-parity.test.ts > draft stub noindex parity > lists every non-indexable StubPage slug in route-noindex.json,line=26,column=73::AssertionError: /tools/find-specialist is indexable but noindexed: expected [ '/library/mtx-methotrexal', …(17) ] to not include '/tools/find-specialist'%0A ❯ src/lib/__tests__/stub-noindex-parity.test.ts:26:73%0A%0A
+=====TAIL=====
+2m[32m 39[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/helpline-initial-html.test.mjs [2m([22m[2m4 tests[22m[2m)[22m[32m 241[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/contact.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/ui/__tests__/touch-target-classes.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/scottish-waiting-source-links.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/visibility-28-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/__tests__/SkipToContentTarget.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/readable-answer-html.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 52[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/gbpMaps.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/utils.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/illustrated-printables.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/clusterHref.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogPost-hook-order.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/review-records.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/pain-pillar-m3-04-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/illustrated-printables.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pain-pillar-m3-04-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogShareUrl.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/revised-since-review.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/internal-href.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/articleImagePicks-alt.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/linkLabel.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/formApi.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/sanitize-email.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/roadmap3-pdf-tools.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/groupShareText.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/data/__tests__/topicClusterPlacement.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/audit-visible-text.test.mjs [2m([22m[2m3 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/mobile-help-layout.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-review-index.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/zakat-retired.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/topic-clusters.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/article-audio.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/cover-container.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/hooks/__tests__/useBlogViews.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/locale-root-redirects.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/health-disclaimer-every-post.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 14796[2mms[22m[39m
+   [32m✓[39m health information disclaimer on every blog route [2m(2)[22m
+     [33m[2m✓[22m[39m renders on each published post, with the 999 and NHS 111 lines[33m 14792[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/nimt-guides.test.ts[2m > [22mAI-search plan guides (29 Nov 2026)[2m > [22mstatic head matches the visible answer and FAQ, with the recorded review
+[31m[1mAssertionError[22m: /guides/pip-assessment-arthritis: expected 'After you send the \'How your disabil…' to be 'At a PIP assessment you describe how …' // Object.is equality[39m
+
+Expected: [32m"A[7mt a PIP assessment[27m you d[7mescribe how arthritis affects 12 daily activities, and a health professional scores each one. You need 8 points for the standard r[27mat[7me[27m a[7mnd 12 for the enhanced rate of each part. The test is whether you can do the activity reliably, safely and repeatedly, on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens[27m."[39m
+Received: [31m"A[7mfter you send the 'How[27m you[7mr[27m d[7misability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or [27mat a[7m centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably[27m."[39m
+
+[36m [2m❯[22m src/lib/__tests__/nimt-guides.test.ts:[2m19:36[22m[39m
+    [90m 17|[39m     for (const page of NIMT_GUIDES) {
+    [90m 18|[39m       const h = head[page.path];
+    [90m 19|[39m       expect(h?.answer, page.path).toBe(page.answer);
+    [90m   |[39m                                    [31m^[39m
+    [90m 20|[39m       expect(h?.description).toBe(fitSeoDescription(page.description));
+    [90m 21|[39m       expect(h?.faqs).toEqual(page.faqs.map((f) => ({ q: f.question, a…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/nimt-guides.test.ts[2m > [22mAI-search plan guides (29 Nov 2026)[2m > [22mopens with a short direct answer and cites only official sources
+[31m[1mAssertionError[22m: /guides/pip-assessment-arthritis: expected 75 to be less than or equal to 60[39m
+[36m [2m❯[22m src/lib/__tests__/nimt-guides.test.ts:[2m31:45[22m[39m
+    [90m 29|[39m     for (const page of NIMT_GUIDES) {
+    [90m 30|[39m       expect(words(page.answer), page.path).toBeGreaterThanOrEqual(30);
+    [90m 31|[39m       expect(words(page.answer), page.path).toBeLessThanOrEqual(60);
+    [90m   |[39m                                             [31m^[39m
+    [90m 32|[39m       expect(page.sources.length).toBeGreaterThanOrEqual(2);
+    [90m 33|[39m       // The helplines comparison lists services, not health facts, so…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/stub-noindex-parity.test.ts[2m > [22mdraft stub noindex parity[2m > [22mlists every non-indexable StubPage slug in route-noindex.json
+[31m[1mAssertionError[22m: /tools/find-specialist is indexable but noindexed: expected [ '/library/mtx-methotrexal', …(17) ] to not include '/tools/find-specialist'[39m
+[36m [2m❯[22m src/lib/__tests__/stub-noindex-parity.test.ts:[2m26:73[22m[39m
+    [90m 24|[39m       const route = `/${slug}`;
+    [90m 25|[39m       if (indexable) {
+    [90m 26|[39m         expect(routeNoindex, `${route} is indexable but noindexed`).no…
+    [90m   |[39m                                                                         [31m^[39m
+    [90m 27|[39m       } else {
+    [90m 28|[39m         expect(routeNoindex, `${route} draft stub missing from route-n…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m380 passed[39m[22m[90m (382)[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m2232 passed[39m[22m[90m (2235)[39m
+[2m   Start at [22m 13:19:39
+[2m   Duration [22m 107.89s[2m (environment 29%, import 29%, tests 28%, setup 7%, transform 6%, worker 1%)[22m
+
+
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/nimt-guides.test.ts,title=[node] src/lib/__tests__/nimt-guides.test.ts > AI-search plan guides (29 Nov 2026) > static head matches the visible answer and FAQ%2C with the recorded review,line=19,column=36::AssertionError: /guides/pip-assessment-arthritis: expected 'After you send the \'How your disabil…' to be 'At a PIP assessment you describe how …' // Object.is equality%0A%0AExpected: "At a PIP assessment you describe how arthritis affects 12 daily activities, and a health professional scores each one. You need 8 points for the standard rate and 12 for the enhanced rate of each part. The test is whether you can do the activity reliably, safely and repeatedly, on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens."%0AReceived: "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably."%0A%0A ❯ src/lib/__tests__/nimt-guides.test.ts:19:36%0A%0A
+
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/nimt-guides.test.ts,title=[node] src/lib/__tests__/nimt-guides.test.ts > AI-search plan guides (29 Nov 2026) > opens with a short direct answer and cites only official sources,line=31,column=45::AssertionError: /guides/pip-assessment-arthritis: expected 75 to be less than or equal to 60%0A ❯ src/lib/__tests__/nimt-guides.test.ts:31:45%0A%0A
+
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/stub-noindex-parity.test.ts,title=[node] src/lib/__tests__/stub-noindex-parity.test.ts > draft stub noindex parity > lists every non-indexable StubPage slug in route-noindex.json,line=26,column=73::AssertionError: /tools/find-specialist is indexable but noindexed: expected [ '/library/mtx-methotrexal', …(17) ] to not include '/tools/find-specialist'%0A ❯ src/lib/__tests__/stub-noindex-parity.test.ts:26:73%0A%0A
