@@ -1,0 +1,77 @@
+name: stuball17
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball17.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Point the plantar clinical head override at the approved copy
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B plantarhead
+          python3 - <<'PY'
+          import pathlib
+          p = pathlib.Path("scripts/clinical-head-overrides.json")
+          t = p.read_text()
+
+          OLD_TITLE = '"title": "Plantar Fasciitis Shoes for Women: Fit and Comfort"'
+          NEW_TITLE = '"title": "Shoes for Plantar Fasciitis: What to Look For (UK)"'
+          OLD_DESC = '"description": "Choose plantar fasciitis shoes for women with cushioned heels and good arch support. Use our fit checklist and see a GP if heel pain persists."'
+          NEW_DESC = '"description": "What to look for in shoes for plantar fasciitis: cushioned heels, good arch support, a roomy toe box and removable insoles, plus what to avoid."'
+          OLD_ANS = "For plantar-fasciitis heel or arch pain, NHS advice favours cushioned heels and good arch support. A shoe should fit comfortably rather than squeeze the toes or rub the heel. There is no verified best brand in this guide. A pharmacist or podiatrist can help if you need advice about insoles, pads or suitable footwear."
+          NEW_ANS = "NHS advice for plantar fasciitis is to wear shoes with cushioned heels and good arch support, and to use insoles or heel pads if they help. Choose a shoe that does not squeeze the toes or rub the heel. No single brand is proven best."
+
+          for old, new, want in [(OLD_TITLE, NEW_TITLE, 1), (OLD_DESC, NEW_DESC, 1), (OLD_ANS, NEW_ANS, 2)]:
+              n = t.count(old)
+              assert n == want, "anchor count " + str(n) + " for " + old[:40]
+              t = t.replace(old, new)
+          p.write_text(t)
+          print("plantar clinical head override updated: title, description and answer (answer twice, page and body)")
+          PY
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Point the plantar clinical head override at the approved title, description and answer" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/plantar-head-override
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch45 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball17-diag || true
