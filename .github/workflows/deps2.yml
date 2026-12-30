@@ -1,0 +1,30 @@
+name: deps2
+on:
+  push:
+    paths:
+      - '.github/workflows/deps2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Regenerate both lockfiles from package.json
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          bun install --ignore-scripts
+          git add package.json package-lock.json bun.lock
+          git rm -q .github/workflows/deps2.yml
+          git commit -m "Regenerate both lockfiles after the override bump"
+          git push origin HEAD
