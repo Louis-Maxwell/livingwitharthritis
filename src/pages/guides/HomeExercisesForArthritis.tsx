@@ -52,8 +52,9 @@ export default function HomeExercisesForArthritis() {
       <p>
         The NHS pages show each move with photos, so check them before you start. If you are an older adult, our guide to{" "}
         <Link to="/guides/osteoarthritis-exercise-older-adults">gentle exercise for older adults with osteoarthritis</Link> covers how much activity the NHS recommends. For specific joints, see{" "}
-        <Link to="/guides/knee-exercises-for-osteoarthritis">knee exercises</Link> and{" "}
-        <Link to="/guides/hip-exercises-for-osteoarthritis">hip exercises</Link>.
+        <Link to="/guides/knee-exercises-for-osteoarthritis">knee exercises</Link>,{" "}
+        <Link to="/guides/hip-exercises-for-osteoarthritis">hip exercises</Link> and{" "}
+        <Link to="/guides/hand-exercises-arthritis">gentle hand exercises</Link>.
       </p>
 
       <h2>What NICE says about exercise</h2>
