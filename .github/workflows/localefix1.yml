@@ -1,0 +1,126 @@
+name: localefix1
+on:
+  push:
+    paths:
+      - '.github/workflows/localefix1.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f189108054a2593c50a2b3d24c09b64034fc0982
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Add the four locale-root redirects, chain, tests, build, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B localework
+          python3 - <<'EDIT'
+          import re, pathlib
+          p = pathlib.Path("src/lib/seoRedirects.ts")
+          src = p.read_text()
+          m = re.search(r"export const EXACT_SEO_REDIRECTS[^=]*=\s*\{", src)
+          assert m, "EXACT_SEO_REDIRECTS block not found"
+          head = src[:m.end()]
+          assert '"/de"' not in head and "'/de'" not in head, "locale roots already present"
+          insert = '\n  // Bare locale roots: the four stub pages were serving a 200 meta-refresh\n  // document, which search engines flag as a soft redirect. Send them to the\n  // English homepage with a real 301 (and a noindex + canonical stub for hosts\n  // that ignore _redirects). Deeper locale paths keep their own exact rules.\n  "/de": "/",\n  "/fr": "/",\n  "/es": "/",\n  "/pt": "/",'
+          p.write_text(head + insert + src[m.end():])
+          print("edited EXACT_SEO_REDIRECTS")
+          EDIT
+          cat > src/lib/__tests__/locale-root-redirects.test.ts <<'TEST'
+          import { describe, expect, it } from "vitest";
+          import { resolveSeoRedirect } from "@/lib/seoRedirects";
+
+          describe("bare locale roots", () => {
+            it("301s the four locale roots to the English homepage", () => {
+              for (const root of ["/de", "/fr", "/es", "/pt"]) {
+                expect(resolveSeoRedirect(root)).toBe("/");
+                expect(resolveSeoRedirect(`${root}/`)).toBe("/");
+              }
+            });
+
+            it("keeps deeper locale paths on their own exact redirects", () => {
+              expect(resolveSeoRedirect("/de/glossary/methotrexate")).toBe("/glossary/methotrexate");
+            });
+          });
+          TEST
+          git add -A
+          git commit -m "301 the four bare locale roots to the English homepage"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          python3 - <<'VERIFY'
+          import pathlib, re
+          red = pathlib.Path("public/_redirects").read_text()
+          for root in ["/de", "/fr", "/es", "/pt"]:
+              lines = [l for l in red.splitlines() if re.match(rf"^{root}(/\*)?\s+/", l)]
+              print("REDIRECTS", root, lines[:3])
+          ver = pathlib.Path("vercel.json").read_text()
+          for root in ["/de", "/fr", "/es", "/pt"]:
+              print("VERCEL", root, ver.count(f'"{root}"'))
+          VERIFY
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          npm run build:prerender
+          python3 - <<'CHECK'
+          import pathlib, sys
+          root = pathlib.Path("dist")
+          bad = []
+          for loc in ["de", "fr", "es", "pt"]:
+              f = root / loc / "index.html"
+              if not f.exists():
+                  print("NOFILE", loc); bad.append(loc); continue
+              html = f.read_text(errors="replace")
+              print("STUB", loc, "bytes", len(html), "noindex", "noindex" in html, "canonical-home", 'href="https://livingwitharthritis.org.uk/"' in html, "metarefresh", "http-equiv=\"refresh\"" in html)
+              if "noindex" not in html:
+                  bad.append(loc)
+          print("BAD:", bad)
+          if bad:
+              sys.exit(1)
+          CHECK
+          git add -A
+          git commit -m "Regenerate derived files for the locale-root redirects" || echo "nothing to regenerate"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/locale-root-redirects; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('REDIRECTS ' in l or 'VERCEL ' in l or 'STUB ' in l or 'BAD:' in l or 'NOFILE' in l or 'FAIL' in l or 'Tests ' in l or 'DONE_WORK' in l or 'edited EXACT' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:4000]) + '\n=====TAIL=====\n' + t[-16000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch6 || true
+          git rm -rf . --quiet || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git -c user.name=instinct-bot -c user.email=bot@livingwitharthritis.org.uk commit -m "locale root redirect log" || true
+          for i in 1 2 3; do
+            if git push -f origin HEAD:content/locale-diag; then break; fi
+            sleep 10
+          done
