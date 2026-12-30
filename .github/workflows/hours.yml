@@ -1,0 +1,33 @@
+name: hours1
+on:
+  push:
+    paths:
+      - '.github/workflows/hours.yml'
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 00591930688935df103adf46fbf49abc0c49228f
+      - name: Scan for helpline hour strings
+        run: |
+          set -e
+          exec > /tmp/out.txt 2>&1
+          echo "=== matches for 9am / 9:00 / 09:00 / 4pm ==="
+          grep -rn --binary-files=without-match -E "9 ?(am|AM)|9[:.]00|09[:.]00|4 ?pm|16[:.]00" src public scripts *.txt *.json 2>/dev/null | grep -v node_modules | head -120
+          echo "=== end ==="
+      - name: Publish the log
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log" > /tmp/diag.txt
+          git fetch origin || true
+          git checkout --orphan diagbranch27 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt
+          git add -f diag.txt
+          git commit -m diag || true
+          git push -f origin HEAD:content/hours-diag
