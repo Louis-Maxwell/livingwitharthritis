@@ -5,7 +5,6 @@ const targets = [
   "/exercises/knee/for/gout",
   "/exercises/swimming-for-knee-arthritis",
   "/conditions/rheumatoid-arthritis/symptoms",
-  "/uk/liverpool/physiotherapy",
   "/arthritis-support/liverpool",
   "/blog/why-is-sugar-unhealthy",
 ] as const;

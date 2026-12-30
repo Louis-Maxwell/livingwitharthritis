@@ -146,7 +146,9 @@ describe("SEO build safety", () => {
     );
 
     expect(sitemapSource).not.toContain("`/arthritis-support/${c}/${cond}`");
-    expect(sitemapSource).toContain("`/uk/${city}/${service}`");
+    // City×service was merged into the city hubs on 29 Dec 2026, so the
+    // sitemap generator no longer synthesises or filters those paths.
+    expect(sitemapSource).not.toContain("`/uk/${city}/${service}`");
     expect(sitemapSource).toContain("`/exercises/${joint}/for/${cond}`");
     expect(sitemapSource).toContain("/^\\/uk\\/[^/]+\\/[^/]+$/");
     expect(sitemapSource).toContain("`/conditions/${c}/${s}`");

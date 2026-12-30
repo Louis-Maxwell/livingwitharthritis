@@ -74,20 +74,27 @@ describe("visible hub link parity", () => {
     });
   }, 20000);
 
-  it("links the four city service guides from a service city's hub", () => {
+  it("renders the four merged service sections on a service city's hub", () => {
     renderCityHub("london");
     const section = screen
       .getByRole("heading", { name: "Arthritis services and support in London" })
       .closest("section");
     if (!section) throw new Error("Missing city services section");
 
+    // 29 Dec 2026: the /uk/<city>/<service> pages were merged into the hub,
+    // so each service renders its own heading here and links the national
+    // guide instead of a city×service URL.
+    for (const service of services) {
+      expect(
+        within(section).getByRole("heading", {
+          name: `${serviceLabel[service]} in London`,
+        }),
+      ).toBeTruthy();
+    }
     const links = within(section).getAllByRole("link");
-    expect(links.map((link) => link.getAttribute("href"))).toEqual(
-      services.map((service) => `/uk/london/${service}`),
-    );
-    expect(links.map((link) => link.textContent?.trim())).toEqual(
-      services.map((service) => `${serviceLabel[service]} for arthritis in London`),
-    );
+    expect(links.some((link) => link.getAttribute("href")?.startsWith("/uk/"))).toBe(false);
+    expect(links.map((link) => link.getAttribute("href"))).toContain("/exercises");
+    expect(links.map((link) => link.getAttribute("href"))).toContain("/guides/diet");
   }, 20000);
 
   it("shows no city service section for a city without service pages", () => {
