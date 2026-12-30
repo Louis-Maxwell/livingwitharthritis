@@ -7,9 +7,9 @@ export function normalizeStaticMeta(data, headingOverride) {
   const heading = headingOverride || data.article?.title || data.question || data.title;
   return {
     ...data,
-    // Brand when it fits (matching runtime enforceTitle), and never ship a
-    // <title> identical to the static H1.
-    title: distinctSeoTitle(fitSeoTitle(data.title, { brand: true }), heading),
+    // Never ship a <title> identical to the static H1; otherwise keep the
+    // stored title as written (normalize is a no-op on fitted head data).
+    title: distinctSeoTitle(fitSeoTitle(data.title, { brand: false }), heading),
     description: fitSeoDescription(data.description),
   };
 }

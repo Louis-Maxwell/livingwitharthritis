@@ -24,8 +24,13 @@ export function minifyHtml(html) {
       }
     },
   );
-  // Strip HTML comments (no conditional comments are used).
-  out = out.replace(/<!--[\s\S]*?-->/g, '');
+  // Strip HTML comments (no conditional comments are used). Loop so a
+  // nested marker cannot survive a single pass.
+  let previous;
+  do {
+    previous = out;
+    out = out.replace(/<!--[\s\S]*?-->/g, '');
+  } while (out !== previous);
   // Collapse whitespace runs that contain a newline (indentation), and
   // whitespace strictly between tags. Single spaces inside text survive.
   out = out.replace(/>\s+</g, '><').replace(/[ \t]*\n[ \t]*/g, '\n').replace(/\n{2,}/g, '\n');
