@@ -22,6 +22,7 @@ import RecommendedNextStep from "@/components/RecommendedNextStep";
 import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -345,8 +346,9 @@ export default function KneeExercisesForOsteoarthritis() {
           <RoutineBuilder />
           <WhatsAppShare path="/guides/knee-exercises-for-osteoarthritis" title="Knee osteoarthritis exercises: 8-move home routine" />
           <JointVisualizer joint="knee" />
+          <ExerciseConditionNotes joint="knee" />
           <ArticleCitations citations={CITATIONS_KNEE_EXERCISES} />
-          <EducationalDisclaimerBox reviewStatus="pending" pendingText="The original 8-move routine retains its prior review record. The separate 16 November 2026 editorial supplement below has not had a fresh clinical review." />
+          <EducationalDisclaimerBox lastReviewed="2026-12-28" />
           <TopicClusterNav path="/guides/knee-exercises-for-osteoarthritis" />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Free knee exercises for osteoarthritis in the UK. NICE guidance

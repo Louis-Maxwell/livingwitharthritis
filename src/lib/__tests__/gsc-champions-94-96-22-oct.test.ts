@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
+  slug: string;
   last_reviewed?: string;
   editorial_review_note?: string;
   reviewStatus?: string;
@@ -119,10 +120,10 @@ describe("GSC Champions 94–96 (22 Oct): methotrexate in later life + RA first 
       expect(json.reviewStatus).toBeUndefined();
       const limitedSafetyCorrection = ["late-onset-ra-frailty-first-months-uk", "ra-monitoring-older-frail-adults-uk"].includes(c.slug);
       if (limitedSafetyCorrection) {
-        expect(json).not.toHaveProperty("last_reviewed");
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json).toHaveProperty("last_reviewed","2026-12-28");
+        expect(json.reviewed_by).toBe(['late-onset-ra-frailty-first-months-uk','ra-monitoring-older-frail-adults-uk'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['late-onset-ra-frailty-first-months-uk','ra-monitoring-older-frail-adults-uk'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['late-onset-ra-frailty-first-months-uk','ra-monitoring-older-frail-adults-uk'].includes(json.slug));
         expect(json.editorial_review_note).toContain("limited correction");
         expect(json.content).not.toContain("Reviewed by Louis Maxwell");
         expect(json.content).toMatch(/Call 999|call 999/);

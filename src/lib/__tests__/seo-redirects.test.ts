@@ -88,8 +88,39 @@ describe("resolveSeoRedirect", () => {
     ).toBe("/arthritis-support/manchester");
   });
 
-  it("serves UK city×service pages directly, no 301 (indexable since 16 Dec 2026)", () => {
-    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBeNull();
+  it("301s merged city×service pages to their city hub (29 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/uk/coventry/waiting-list-help")).toBe(
+      "/arthritis-support/coventry",
+    );
+    expect(resolveSeoRedirect("/uk/london/physiotherapy")).toBe(
+      "/arthritis-support/london",
+    );
+    // Unknown service or city slugs still resolve to nothing (real 404).
+    expect(resolveSeoRedirect("/uk/london/not-a-real-service-xyz")).toBeNull();
+    expect(resolveSeoRedirect("/uk/not-a-real-city-xyz/physiotherapy")).toBeNull();
+  });
+
+  it("301s merged exercise×condition pages to their joint keeper (30 Dec 2026)", () => {
+    expect(resolveSeoRedirect("/exercises/knee/for/gout")).toBe(
+      "/guides/knee-exercises-for-osteoarthritis",
+    );
+    expect(resolveSeoRedirect("/exercises/shoulder/for/lupus")).toBe(
+      "/conditions/shoulder-arthritis",
+    );
+    expect(resolveSeoRedirect("/exercises/ankle/for/gout")).toBe(
+      "/exercises/ankle-arthritis-exercises",
+    );
+    expect(resolveSeoRedirect("/exercises/back/for/fibromyalgia")).toBe("/exercises");
+    // The four combinations Google indexes stay live.
+    for (const kept of [
+      "/exercises/knee/for/osteoarthritis",
+      "/exercises/knee/for/rheumatoid-arthritis",
+      "/exercises/knee/for/ankylosing-spondylitis",
+      "/exercises/hip/for/polymyalgia-rheumatica",
+    ]) {
+      expect(resolveSeoRedirect(kept)).toBeNull();
+    }
+    expect(resolveSeoRedirect("/exercises/knee/for/not-a-condition")).toBeNull();
   });
 
   it("301s legacy short exercise slugs onto the -arthritis canonical", () => {

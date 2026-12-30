@@ -11,8 +11,9 @@
   "cover": "75-lwa-pdf29-hand-exercises-for-arthritis-simple-daily-routine.webp",
   "author": "Living With Arthritis",
   "author_credentials": "",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "",
   "display_order": 0,
   "is_published": true,
@@ -35,5 +36,5 @@
       "url": "https://www.nice.org.uk/guidance/ng100"
     }
   ],
-  "editorial_review_note": "Publication wording approved by Louis Maxwell on 29 November 2026. This article has not yet had a fresh clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "Publication wording approved by Louis Maxwell on 29 November 2026."
 }

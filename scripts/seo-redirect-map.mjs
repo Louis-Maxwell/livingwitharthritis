@@ -58,6 +58,17 @@ export const CITY_HUBS = [
 
 export const CITY_SLUGS = new Set(CITY_HUBS.map((c) => c.slug));
 
+// City×service matrix (src/data/city-services.ts): which cities have service
+// sections and which four topics each one covers.
+const EXERCISE_CONDITION_MERGES = JSON.parse(read("src/data/exerciseConditionMerges.json"));
+const CITY_SERVICES_SRC = read("src/data/city-services.ts");
+const CITY_SERVICE_CITIES = [
+  ...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g),
+].map((m) => m[1]);
+const CITY_SERVICE_TOPICS = [
+  ...(CITY_SERVICES_SRC.match(/export const services\s*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g),
+].map((m) => m[1]);
+
 const CONDITION_SLUGS = [
   ...read("src/data/arthritisConditions.ts").matchAll(/^\s*slug:\s*"([a-z0-9-]+)"/gm),
 ].map((m) => m[1]);
@@ -164,10 +175,21 @@ export function exactRedirects() {
 
   // Finite city×condition stubs so Lovable SPA
   // fallback cannot serve homepage OG on those GSC doorways.
-  // /uk/:city/:service pages are real indexable content (16 Dec 2026).
   for (const city of CITY_SLUGS) {
     for (const condition of CONDITION_SLUGS) {
       add(`/arthritis-support/${city}/${condition}`, `/arthritis-support/${city}`);
+    }
+  }
+
+  // City×service matrix merged into the city hubs (29 Dec 2026). Google had
+  // crawled all 99 of the 104 /uk/:city/:service pages and indexed none, so
+  // each city's four service sections now render on its /arthritis-support
+  // hub and every old address 301s there in one hop. The 16 Dec 2026 note
+  // that these were indexable is superseded by Maxwell's 29 Dec instruction
+  // to strengthen or merge pages Google will not index.
+  for (const city of CITY_SERVICE_CITIES) {
+    for (const service of CITY_SERVICE_TOPICS) {
+      add(`/uk/${city}/${service}`, `/arthritis-support/${city}`);
     }
   }
 
@@ -200,6 +222,16 @@ export function exactRedirects() {
   // (16 Dec 2026); only the bare joint stubs stay redirected.
   for (const [joint, hub] of Object.entries(JOINT_EXERCISE_HUB)) {
     add(`/exercises/${joint}`, hub);
+  }
+
+  // Exercise×condition pages merged into their joint's keeper page
+  // (30 Dec 2026): Google crawled 92 of the 96 and indexed four, so the
+  // unindexed combinations 301 to the keeper that now carries their
+  // condition-specific notes, and the four indexed pages stay live.
+  for (const [joint, merge] of Object.entries(EXERCISE_CONDITION_MERGES.joints)) {
+    for (const condition of merge.merged) {
+      add(`/exercises/${joint}/for/${condition}`, merge.keeper);
+    }
   }
 
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.

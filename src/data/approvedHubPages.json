@@ -627,7 +627,12 @@
   },
   "/arthritis": {
     "title": "Arthritis: types, symptoms, treatment and living well",
-    "description": "A plain-English guide to arthritis in the UK: the main types, causes, symptoms, diagnosis, treatments, exercise, food, pain relief, flares, mood, work, benefits and support, using NICE guidance first and then the NHS.",
+    "seoTitle": "Arthritis: Types, Symptoms and Treatment | Living With Arthritis",
+    "description": "Arthritis types, causes, symptoms, diagnosis, treatment, exercise, pain relief, benefits and support in plain English, using NICE first, then the NHS.",
+    "quickAnswer": {
+      "question": "What is arthritis?",
+      "answer": "Arthritis is the name for a group of conditions causing pain, swelling and stiffness in one or more joints. It is not one disease: osteoarthritis, rheumatoid arthritis and gout have different causes and treatments, so a proper diagnosis matters. There is currently no cure, but treatments and self-management can help control symptoms."
+    },
     "note": "Reviewed by Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner. Published on: 3 November 2026. Next review: 18 September 2027. General information, not a diagnosis or personal treatment plan. Based on NICE guidance first, then NHS and GOV.UK pages. Where an NHS page and newer NICE guidance differ, we follow NICE. Information was checked in December 2026 and can change.",
     "sections": [
       {

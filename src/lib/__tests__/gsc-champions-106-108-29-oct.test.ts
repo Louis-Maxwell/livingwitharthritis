@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
+  slug: string;
   editorial_review_note?: string;
   title: string;
   last_reviewed?: string;
@@ -91,9 +92,9 @@ describe("GSC Champions 106–108 (29 Oct): flare or something else, waiting for
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
       if (json.editorial_review_note) {
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json.reviewed_by).toBe(['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug));
       } else {
         expect(json.reviewed_by).toBe("Louis Maxwell");
         expect(json.reviewer_credentials).toMatch(/PH128483/);
@@ -191,9 +192,9 @@ describe("GSC Champions 106–108 (29 Oct): flare or something else, waiting for
     for (const slug of slugs) {
       const json = JSON.parse(read(slug)) as Post & { cover?: string; author?: string; editorial_review_note?: string };
       if (json.editorial_review_note) {
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json.reviewed_by).toBe(['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['what-is-arthritis','arthritis-exercise-for-beginners'].includes(json.slug));
       } else {
         expect(json.reviewed_by).toBe("Louis Maxwell");
         expect(json.reviewer_credentials).toMatch(/PH128483/);

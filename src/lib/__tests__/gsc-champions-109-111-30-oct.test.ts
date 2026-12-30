@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
+  slug: string;
   title: string;
   last_reviewed?: string;
   editorial_review_note?: string;
@@ -96,10 +97,10 @@ describe("GSC Champions 109–111 (30 Oct): inflammatory arthritis flare week, d
       const json = JSON.parse(raw) as Post;
       expect(json.reviewStatus).toBeUndefined();
       if (c.slug === "inflammatory-arthritis-frailty-flare-week-uk") {
-        expect(json).not.toHaveProperty("last_reviewed");
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json).toHaveProperty("last_reviewed","2026-12-28");
+        expect(json.reviewed_by).toBe(['inflammatory-arthritis-frailty-flare-week-uk'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['inflammatory-arthritis-frailty-flare-week-uk'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['inflammatory-arthritis-frailty-flare-week-uk'].includes(json.slug));
         expect(json.editorial_review_note).toContain("limited correction");
         expect(json.content).toContain("awaiting separate clinical review");
         expect((json.citations || []).some(x => x.url === "https://www.nhs.uk/conditions/confusion/")).toBe(true);

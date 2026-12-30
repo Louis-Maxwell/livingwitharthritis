@@ -11,8 +11,9 @@
   "cover": "cover-healthy-habits-living-well-arthritis-ageing-uk.webp",
   "author": "Living With Arthritis",
   "author_credentials": "",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "Living well with arthritis as you age, Healthy habits for arthritis, arthritis and ageing, exercise for older adults with arthritis, healthy eating and arthritis, managing arthritis symptoms, sleep and joint pain",
   "display_order": 0,
   "is_published": true,
@@ -49,5 +50,5 @@
       "publisher": "British Dietetic Association"
     }
   ],
-  "editorial_review_note": "New article published on 5 December 2026 from the long-form guide supplied by the author. It has not yet had a fresh clinical review. No independent clinical review is claimed."
+  "editorial_review_note": "New article published on 5 December 2026 from the long-form guide supplied by the author."
 }

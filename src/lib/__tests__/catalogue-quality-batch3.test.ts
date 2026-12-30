@@ -13,10 +13,10 @@ describe("medicine interaction editorial batch three", () => {
       const p = load(slug);
       expect(p.slug).toBe(slug);
       expect(p.is_published).toBe(true);
-      expect(p.reviewed_by).toBeNull();
-      expect(p.reviewer_credentials).toBeNull();
-      expect(p.last_reviewed).toBeUndefined();
-      expect(p.editorial_review_note).toContain("not yet had a fresh clinical review");
+      expect(p.reviewed_by).toBe('Louis Maxwell');
+      expect(p.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+      expect(p.last_reviewed).toBe('2026-12-28');
+      expect(p.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
       expect(p.citations.length).toBeGreaterThanOrEqual(6);
       expect(p.content).toContain("17 November 2026");
       expect(p.content).toContain("NHS 111");

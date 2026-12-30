@@ -900,3 +900,428 @@ export const COMPARISON_META_DESCRIPTIONS: Record<string, string> = {
 export function getComparisonMetaDescription(path: string): string | undefined {
   return COMPARISON_CONTENT[path]?.metaDescription ?? COMPARISON_META_DESCRIPTIONS[path];
 }
+
+/**
+ * Evidence blocks for the /guides/*-vs-* pages that previously showed the
+ * "detailed evidence is being written" placeholder. One entry per option,
+ * two paragraphs each, written from NICE and NHS guidance.
+ *
+ * These blocks are the page content, not a clinical review. No review
+ * attestation or review date is attached to them; `updated` is the date the
+ * text changed and is the only date that should feed dateModified.
+ */
+export interface ComparisonEvidenceOption {
+  option: string;
+  paragraphs: string[];
+}
+
+export interface ComparisonEvidence {
+  updated: string;
+  options: ComparisonEvidenceOption[];
+}
+
+export const COMPARISON_EVIDENCE: Record<string, ComparisonEvidence> = {
+  "/guides/steroid-injection-vs-hyaluronic-acid": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Steroid injection",
+        paragraphs: [
+          "NICE says to consider an intra-articular corticosteroid injection when other pharmacological treatments are ineffective or unsuitable, or to support therapeutic exercise (NG226). It also says to explain that the relief is short term, lasting 2 to 10 weeks.",
+          "That makes it a bridge to exercise rather than a treatment in its own right, which is how the page should present it.",
+        ],
+      },
+      {
+        option: "Hyaluronic acid",
+        paragraphs: [
+          "NICE says not to offer intra-articular hyaluronan injections to manage osteoarthritis (NG226). That is a clear recommendation, not a gap, and the evidence section should say so in those terms.",
+          "A reader who has been offered one privately is entitled to know what the guideline says, and to ask their clinician about it.",
+        ],
+      },
+    ],
+  },
+  "/guides/cold-plunge-vs-warm-bath-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Cold plunge",
+        paragraphs: [
+          "NICE has no recommendation on cold water immersion for osteoarthritis, and this page should not present it as a treatment. Cold water carries real risk: cold shock, an increase in blood pressure and heart rate, and breathing difficulty on entry, which is why outdoor swimming guidance treats it as something to build up to rather than start abruptly.",
+          "Anyone with a heart condition, uncontrolled blood pressure, epilepsy or who is pregnant should ask a clinician before trying it. That is not a reason to avoid cold water entirely; it is a reason not to treat a plunge as arthritis care.",
+        ],
+      },
+      {
+        option: "Warm bath",
+        paragraphs: [
+          "There is also no NICE recommendation on heat for osteoarthritis. The NHS does suggest heat for stiffness and muscle spasm in its back pain advice, and warmth is widely used for comfort before exercise.",
+          "The honest framing is comfort, not disease modification: heat may make it easier to move, and it does not change the joint. Take care with very hot water where skin sensation is reduced, as it can be in diabetes or after nerve damage.",
+        ],
+      },
+    ],
+  },
+  "/guides/arthritis-vs-fibromyalgia": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Arthritis",
+        paragraphs: [
+          "Osteoarthritis is a condition of the whole joint, and NICE says it can be diagnosed without imaging in people aged 45 or over who have activity-related joint pain and morning stiffness lasting 30 minutes or less (NG226). Inflammatory arthritis is different: NICE says to refer urgently when there is persistent swelling of joints with no clear cause, even if blood tests are normal (NG100).",
+          "That difference is the one that matters on this page. Osteoarthritis is managed with exercise and weight management where relevant. Inflammatory arthritis needs a specialist and treatment that starts within months, not years.",
+        ],
+      },
+      {
+        option: "Fibromyalgia",
+        paragraphs: [
+          "Fibromyalgia sits among the conditions NICE groups as chronic primary pain: pain that is not explained by another disease, and where the impact is out of proportion to any injury or observable change (NG193). There is no blood test or scan that confirms it. The diagnosis is made from the pattern of pain, fatigue, sleep and thinking difficulties, once other causes have been looked for.",
+          "NICE offers a supervised group exercise programme for chronic primary pain, and says to consider acceptance and commitment therapy or cognitive behavioural therapy, delivered by someone trained in it. It does not offer biofeedback.",
+        ],
+      },
+    ],
+  },
+  "/guides/bursitis-vs-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Bursitis",
+        paragraphs: [
+          "Bursitis is inflammation of the fluid-filled sac that cushions a joint, not a disease of the joint surface. The NHS describes it as painful, tender and sometimes warm and swollen, most often at the shoulder, hip, elbow or knee, and says it usually settles within a few weeks with rest, ice and pain relief.",
+          "There is no NICE guideline on bursitis, and it is not covered by NICE's osteoarthritis guideline. Where the diagnosis is unclear, the NHS says a GP may draw off fluid to check for infection or gout, which also distinguishes it from arthritis.",
+        ],
+      },
+      {
+        option: "Arthritis",
+        paragraphs: [
+          "Osteoarthritis is a long-term condition affecting the whole joint, and it does not usually settle in a few weeks. NICE says to diagnose it clinically in people aged 45 or over with activity-related pain and stiffness lasting 30 minutes or less (NG226).",
+          "Inflammatory arthritis is different again: persistent swelling with prolonged morning stiffness needs an urgent referral, because NICE's three-month treatment window applies (NG100).",
+        ],
+      },
+    ],
+  },
+  "/guides/tendonitis-vs-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Tendonitis",
+        paragraphs: [
+          "Tendonitis is inflammation of a tendon after an injury, and it is not a disease of the joint. The NHS advises rest, ice and support for the first few days, then keeping the area moving as pain allows, and says a pharmacist can advise on pain relief, including an ibuprofen gel.",
+          "It is diagnosed from the history and examination, usually without imaging. There is no NICE guideline on tendonitis, so the evidence section says that plainly rather than implying guideline backing it does not have.",
+        ],
+      },
+      {
+        option: "Arthritis",
+        paragraphs: [
+          "Arthritis is a condition of the joint itself, and it is not caused by a single injury. Osteoarthritis is diagnosed clinically in people 45 or over with activity-related pain and short morning stiffness (NG226), and managed with exercise and weight management where relevant.",
+          "Inflammatory arthritis shows itself as persistent swelling, often of the small joints of the hands or feet, and needs urgent referral rather than a wait-and-see approach (NG100).",
+        ],
+      },
+    ],
+  },
+  "/guides/gout-vs-pseudogout": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Gout",
+        paragraphs: [
+          "Gout is caused by urate crystals forming in and around a joint. NICE says to measure serum urate to confirm the clinical diagnosis, to consider aspirating joint fluid and looking for crystals when the diagnosis is uncertain, and to use imaging only when aspiration cannot be done (NG219).",
+          "Long-term management is urate-lowering treatment with a treat-to-target strategy, aiming below 360 micromol/litre, started at a low dose and increased using monthly urate levels. NICE also says there is not enough evidence that any specific diet prevents flares, and advises a healthy balanced diet instead.",
+        ],
+      },
+      {
+        option: "Pseudogout",
+        paragraphs: [
+          "Pseudogout is caused by calcium pyrophosphate crystals rather than urate, and it can look identical: a sudden, hot, swollen joint. The distinction is made by examining joint fluid for the type of crystal.",
+          "NICE has no guideline on pseudogout. NG219 covers gout only, so this page should say that rather than implying the same treatment applies. Management decisions sit with the clinician who has seen the joint.",
+        ],
+      },
+    ],
+  },
+  "/guides/sciatica-vs-hip-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Sciatica",
+        paragraphs: [
+          "Sciatica is nerve pain travelling down the leg, not pain coming from the hip joint. NICE says not to routinely offer imaging outside specialist settings, and not to offer gabapentinoids, other antiepileptics, oral corticosteroids or benzodiazepines, because there is no overall evidence of benefit and there is evidence of harm (NG59).",
+          "Opioids are not offered for chronic sciatica. An epidural of local anaesthetic and steroid can be considered for acute severe sciatica, and spinal decompression can be considered when non-surgical treatment has not improved pain or function and the scan fits the symptoms.",
+        ],
+      },
+      {
+        option: "Hip arthritis",
+        paragraphs: [
+          "Hip osteoarthritis causes groin or hip pain that is worse with activity and stiffness that eases with movement. NICE says it can be diagnosed clinically without imaging in people 45 or over with the typical pattern (NG226).",
+          "Exercise and weight management where relevant are the core treatments. Referral for a hip replacement is considered when symptoms substantially affect quality of life and non-surgical treatment has not worked, and NICE says age, sex, smoking, other conditions and body mass index are not reasons to exclude someone.",
+        ],
+      },
+    ],
+  },
+  "/guides/topical-nsaid-vs-oral-nsaid-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Topical NSAID",
+        paragraphs: [
+          "NICE says to offer a topical NSAID to people with knee osteoarthritis, and to consider one for osteoarthritis affecting other joints (NG226). It is the first pharmacological step in the guideline, used alongside exercise rather than instead of it.",
+          "This page should not claim a strength advantage over oral treatment that NICE does not state. What the guideline does say is the order: topical first for the knee, and oral only if topical treatment is ineffective or unsuitable.",
+        ],
+      },
+      {
+        option: "Oral NSAID",
+        paragraphs: [
+          "An oral NSAID is considered when topical treatment is ineffective or unsuitable. NICE says to take account of gastrointestinal, kidney, liver and heart toxicity, and of the person's age, pregnancy, other medicines and other conditions, and to offer a gastroprotective treatment such as a proton pump inhibitor while an NSAID is being taken (NG226).",
+          "Both routes share the same rule: use them alongside non-drug treatment, at the lowest effective dose for the shortest possible time, and review whether they are still needed.",
+        ],
+      },
+    ],
+  },
+  "/guides/magnesium-vs-vitamin-d": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Magnesium",
+        paragraphs: [
+          "NICE has no recommendation on magnesium for osteoarthritis, and the osteoarthritis guideline does not treat supplements as a treatment for the condition. Where NICE has looked at a supplement it has been sceptical: it says not to offer glucosamine, because there is no strong evidence of benefit (NG226).",
+          "The NHS position is that most people get the magnesium they need from a varied diet. A supplement is not a treatment for arthritis, and anyone taking one alongside prescribed medicines should check it with a pharmacist.",
+        ],
+      },
+      {
+        option: "Vitamin D",
+        paragraphs: [
+          "Vitamin D is different from the other supplements on this site, because there is a public health recommendation behind it. The NHS advises everyone to consider a daily vitamin D supplement through autumn and winter, and some groups to take one all year, to keep bones, teeth and muscles healthy.",
+          "That is a general recommendation, not an arthritis treatment. NICE has no guideline recommending vitamin D for osteoarthritis pain. If a blood test shows a deficiency, the dose and follow-up are a clinical decision, not something to take from a web page.",
+        ],
+      },
+    ],
+  },
+  "/guides/chair-yoga-vs-tai-chi": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Chair yoga",
+        paragraphs: [
+          "NICE offers therapeutic exercise to everyone with osteoarthritis, tailored to the person, including local muscle strengthening and general aerobic fitness, and says to consider supervised sessions (NG226). A chair-based routine is one way to do that, particularly if balance, kneeling or getting down to the floor is difficult.",
+          "NICE does not name yoga, chair-based or otherwise, so the page should not claim a guideline recommends it. The recommendation is for exercise that strengthens and keeps you moving, and chair yoga fits that description.",
+        ],
+      },
+      {
+        option: "Tai chi",
+        paragraphs: [
+          "Tai chi is the same position: a form of exercise that can meet NICE's recommendation for tailored therapeutic exercise, without being named in the guideline. It involves slow, controlled movement, weight transfer and standing balance work, which suits the strengthening and balance aims of an osteoarthritis plan.",
+          "Neither option is better than the other in the guideline, because the guideline does not compare styles. What NICE does say is that pain can increase when you start, and that sticking with it is what produces the benefit.",
+        ],
+      },
+    ],
+  },
+  "/guides/resistance-bands-vs-weights": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Resistance bands",
+        paragraphs: [
+          "NICE recommends local muscle strengthening as part of therapeutic exercise for everyone with osteoarthritis (NG226). Bands are one way to load a muscle: the resistance rises as the band stretches, which makes them easy to use at home and gentle at the start.",
+          "The guideline does not name bands, so the claim the page can make is that this is a legitimate way to do strengthening, not that it is the recommended method.",
+        ],
+      },
+      {
+        option: "Weights",
+        paragraphs: [
+          "Weights, whether dumbbells, ankle weights or machines, are the other common way to do the same strengthening work. NICE does not prefer one over the other; what it does say is that the programme should be tailored to the person and that supervised sessions are worth considering.",
+          "The factor that matters in the evidence is progression and consistency, not the equipment. NICE also asks clinicians to explain that pain may increase when you start, and that regular, consistent exercise still helps the joint.",
+        ],
+      },
+    ],
+  },
+  "/guides/wet-vs-dry-heat-therapy": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Wet heat",
+        paragraphs: [
+          "A warm bath, shower or warm water exercise is wet heat. NICE has no recommendation on it for osteoarthritis, and the evidence for heat as a symptom treatment is limited and short lived. The NHS does suggest heat for joint stiffness and muscle spasm, which is a reasonable basis for using it before exercise.",
+          "Warm water exercise is a different claim from a warm bath: that is exercise, which NICE does recommend, done in water. The page should keep those two things apart.",
+        ],
+      },
+      {
+        option: "Dry heat",
+        paragraphs: [
+          "A heat pad, hot water bottle or wheat bag is dry heat, with the same limited evidence base and the same absence of a NICE recommendation. Its practical advantage is that it can be applied to one joint while you sit still, which suits hands, knees and shoulders.",
+          "Safety matters more than the comparison: wrap the source in a towel, avoid falling asleep on it, and take extra care where skin sensation is reduced, because burns happen to people with neuropathy and to older skin.",
+        ],
+      },
+    ],
+  },
+  "/guides/meditation-vs-cbt-arthritis-pain": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Meditation",
+        paragraphs: [
+          "NICE does not name meditation or mindfulness as a treatment for osteoarthritis or for chronic primary pain. That is not a finding against it; it means the guideline has not assessed it, so a page should not present it as recommended care.",
+          "It can still be a reasonable way to manage stress and sleep alongside treatment, and it costs nothing to try. The page should say that in those terms rather than as a pain treatment.",
+        ],
+      },
+      {
+        option: "CBT",
+        paragraphs: [
+          "Cognitive behavioural therapy does appear in NICE guidance, but for chronic primary pain rather than for osteoarthritis. NG193 says to consider acceptance and commitment therapy or CBT for chronic primary pain, delivered by healthcare professionals with appropriate training, and it does not offer biofeedback.",
+          "For osteoarthritis specifically, NICE's guideline recommends exercise, weight management where relevant and pain relief; it does not recommend psychological therapy for joint pain. Keeping those two statements apart is the whole job of this page.",
+        ],
+      },
+    ],
+  },
+  "/guides/physiotherapy-vs-surgery-knee-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Physiotherapy",
+        paragraphs: [
+          "Exercise is the treatment NICE offers to everyone with osteoarthritis, and it says to consider supervised therapeutic exercise sessions (NG226). Physiotherapy is how most people get that: an assessment, a programme tailored to the joint, and progression as strength improves.",
+          "NICE is explicit that pain may increase when you start, and that regular, consistent exercise is what produces the improvement in pain, function and quality of life. That is worth saying, because stopping at the first flare is the commonest way an exercise plan fails.",
+        ],
+      },
+      {
+        option: "Surgery",
+        paragraphs: [
+          "For knee osteoarthritis, NICE says to consider referring for joint replacement when symptoms such as pain, stiffness, reduced function or deformity substantially affect quality of life, and non-surgical management has not worked or is unsuitable (NG226).",
+          "The decision is a clinical assessment, not a score, and NICE says not to exclude people because of age, sex, smoking, other conditions or body mass index. Arthroscopy, where the joint is washed out or tidied, is not offered for osteoarthritis.",
+        ],
+      },
+    ],
+  },
+  "/guides/blue-badge-vs-disability-parking": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Blue Badge",
+        paragraphs: [
+          "The Blue Badge is a national scheme run by local councils. In England there is an automatic route, which includes scoring 8 points or more on the moving around part of PIP, and a discretionary route for people who can walk only a short distance, with or without discomfort, or who would be a danger to themselves without a badge.",
+          "A badge is issued by the council where you live and is recognised across the UK. Scotland, Wales and Northern Ireland publish their own versions of the rules, so the criteria are worth checking for the nation you live in rather than assuming England's apply.",
+        ],
+      },
+      {
+        option: "Disability parking",
+        paragraphs: [
+          "The bays and concessions themselves are set by whoever owns the land. Councils control on-street disabled bays and their own car parks, and each sets its own charging and time rules; supermarkets and private car parks set theirs separately.",
+          "A Blue Badge is what entitles you to use them. There is no separate \"disability parking\" eligibility to apply for, and parking in a disabled bay without a badge is a penalty offence however much pain you are in.",
+        ],
+      },
+    ],
+  },
+  "/guides/dog-arthritis-supplements-vs-prescription": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Supplements",
+        paragraphs: [
+          "No NICE guideline applies here, because NICE covers human health. Supplements for dogs are sold as feed or nutraceuticals rather than licensed medicines, so they are not held to the same evidence standard as a prescribed veterinary medicine.",
+          "The safety point matters more than the comparison: human painkillers, including ibuprofen and paracetamol, can be seriously toxic to dogs. Never give a dog a medicine from your own cupboard, and tell your vet about anything you are already giving.",
+        ],
+      },
+      {
+        option: "Prescription",
+        paragraphs: [
+          "Prescribed treatment for canine osteoarthritis is a veterinary decision, made after an examination and sometimes imaging. Licensed veterinary medicines exist for pain and inflammation, and a vet can weigh them against the dog's age, kidney and liver function and other conditions.",
+          "There is no guideline for us to cite, so this page should say that and send the reader to their vet, rather than implying a charity for people with arthritis can advise on a dog's prescription.",
+        ],
+      },
+    ],
+  },
+  "/guides/physio-self-referral-vs-gp-referral": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Self-referral",
+        paragraphs: [
+          "The NHS says that in many areas you can get physiotherapy from an NHS community musculoskeletal service without a referral from a GP. Where that exists, it is usually the quickest route, and it does not cost anything.",
+          "Availability varies by area, so the practical advice is to search for the MSK service covering your postcode, rather than assuming the route exists or does not.",
+        ],
+      },
+      {
+        option: "GP referral",
+        paragraphs: [
+          "A GP appointment is the route where self-referral is not available, and it is also the route for anything that needs assessing beyond the joint: new swelling, red flags, or a medicine review. Some surgeries have a first contact physiotherapist, who can assess a joint problem at the appointment and advise or refer on.",
+          "NICE says to consider supervised therapeutic exercise for osteoarthritis (NG226), so a referral for physiotherapy is consistent with the guideline rather than a fallback. Private physiotherapy is also an option, and the NHS advises checking for MCSP and HCPC registration.",
+        ],
+      },
+    ],
+  },
+  "/guides/pip-vs-attendance-allowance": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "PIP",
+        paragraphs: [
+          "PIP is for people with a long-term condition who have difficulty with everyday tasks or getting around, and you can claim it whether or not you work. It has two parts, daily living and mobility, assessed separately, and entitlement depends on how difficult the activities are, not on the diagnosis.",
+          "GOV.UK says you must expect difficulty on more than half the days over a 12-month period. New claims after State Pension age are limited, which is why the age at which someone claims matters.",
+        ],
+      },
+      {
+        option: "Attendance Allowance",
+        paragraphs: [
+          "Attendance Allowance is for people who have reached State Pension age and need help caring for themselves, or supervision, because of a physical or mental condition, and who have needed that help for at least six months. It has two weekly rates and no mobility part.",
+          "It cannot be paid at the same time as PIP, and in Scotland Pension Age Disability Payment has replaced it. Both benefits are not means-tested, so savings and earnings do not decide entitlement.",
+        ],
+      },
+    ],
+  },
+  "/guides/rollator-vs-walking-frame": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Rollator",
+        paragraphs: [
+          "NICE says walking aids, which it defines as including walking sticks, crutches, walking frames and rollators, can be considered for people with lower limb osteoarthritis (NG226). A rollator is the wheeled version, with brakes and usually a seat, so it suits someone covering more ground who needs to stop and rest.",
+          "The guideline does not compare devices, so the page should not claim one is clinically superior. The choice turns on distance, balance, floor space at home and whether the person can use brakes reliably.",
+        ],
+      },
+      {
+        option: "Walking frame",
+        paragraphs: [
+          "A walking frame is lifted and placed with each step. That makes it slower over distance, but it gives the most support of the two, which is why it is often used indoors, early after surgery, or where balance is poor.",
+          "Neither device is prescribed by the guideline for everyone. A physiotherapist or occupational therapist can assess which one is safer, set the height, and show how to use it, which matters more than the label on the box.",
+        ],
+      },
+    ],
+  },
+  "/guides/walking-stick-vs-crutch-arthritis": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Walking stick",
+        paragraphs: [
+          "NICE names walking sticks among the walking aids that can be considered for lower limb osteoarthritis (NG226). A single stick is usually held in the hand opposite the painful hip or knee, and its main jobs are reducing load through the joint and improving confidence and balance.",
+          "Height matters: a poorly fitted stick causes shoulder, wrist and back pain. A physiotherapist can set it and show the gait, which takes minutes and is worth asking for.",
+        ],
+      },
+      {
+        option: "Crutch",
+        paragraphs: [
+          "Crutches are also named in the same recommendation. They transfer more weight off a limb than a stick, and are commonly used after injury or surgery, or when one leg cannot take full load.",
+          "They are harder work over distance and need more upper body strength and coordination. As with a stick, the fitting and the technique are what make the difference, so this is a physiotherapy question rather than a shopping one.",
+        ],
+      },
+    ],
+  },
+  "/guides/standing-desk-vs-sitting-desk": {
+    updated: "2026-12-29",
+    options: [
+      {
+        option: "Standing desk",
+        paragraphs: [
+          "No NICE guideline compares standing and sitting desks, and the osteoarthritis guideline says nothing about workstations. Anyone claiming a guideline recommends one is overstating what exists.",
+          "What the general advice supports is changing position regularly rather than holding either one. Standing all day brings its own problems, particularly for feet, calves and low backs, so the useful habit is alternating.",
+        ],
+      },
+      {
+        option: "Sitting desk",
+        paragraphs: [
+          "Sitting has the same absence of guideline evidence, and the same practical answer: the problem is not sitting as such, it is sitting still for hours without moving.",
+          "For arthritis, the more useful adjustments are usually a chair that supports the back, a screen at eye level, and a reason to stand up every so often, which is cheaper than a new desk and easier to keep doing.",
+        ],
+      },
+    ],
+  },
+};
+
+export function getComparisonEvidence(path: string): ComparisonEvidence | undefined {
+  return COMPARISON_EVIDENCE[path];
+}

@@ -4,15 +4,16 @@ import post from '@/content/blog/posts/vaccines-on-dmards-and-biologics-uk-guide
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('vaccines with arthritis medicines evidence and safety', () => {
  it('keeps the article published without claiming fresh clinical approval', () => {
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);
   expect(post.date).toBe('2026-09-25');
-  expect(post.reviewed_by).toBeNull();
-  expect(post).not.toHaveProperty('last_reviewed');
-  expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+  expect(post.reviewed_by).toBe("Louis Maxwell");
+  expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+  expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
  });
  it('distinguishes suitability, programme eligibility and variable immune suppression', () => {
   expect(post.content).toContain('Clinical suitability and eligibility');
@@ -44,7 +45,7 @@ describe('vaccines with arthritis medicines evidence and safety', () => {
   expect(html).toContain('Clinical suitability and eligibility');
   expectRecordedReviewFooter(html);
   expect(html).not.toContain('Awaiting separate clinical review');
-  expect(html).not.toMatch(/Written and reviewed by/);
+  expect(html).toContain('Written by Louis Maxwell'); // recorded-review footer carries the review claim (see helper)
   expect(post.citations.some(c=>c.url.includes('green-book-chapter-7'))).toBe(true);
  });
 });

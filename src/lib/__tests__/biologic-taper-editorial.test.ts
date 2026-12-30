@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/tapering-biologics-what-the-latest-trials-show.json';
 import { blogPostSchema } from '@/lib/blog/schema';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('Biologic taper editorial boundaries', () => {
   it('preserves route and publication without inheriting clinical review', () => {
@@ -8,10 +9,10 @@ describe('Biologic taper editorial boundaries', () => {
     expect(post.slug).toBe('tapering-biologics-what-the-latest-trials-show');
     expect(post.date).toBe('2026-06-16');
     expect(post.is_published).toBe(true);
-    expect(post.reviewed_by).toBeNull();
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.reviewed_by).toBe("Louis Maxwell");
+    expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
     expect(post.cover).toBe('cover-tapering-biologics-what-the-latest-trials-show.webp');
   });
   it('keeps urgent infection routing ahead of taper information', () => {

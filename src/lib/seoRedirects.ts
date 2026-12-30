@@ -10,6 +10,8 @@ import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
 import prerenderRoutes from "@/data/prerender-routes.generated.json";
 import blogSlugsGenerated from "@/data/blog-slugs.generated.json";
 import { ukCities } from "@/data/ukCities";
+import { CITY_SERVICE_SLUGS, services as CITY_SERVICE_TOPICS } from "@/data/city-services";
+import exerciseConditionMerges from "@/data/exerciseConditionMerges.json";
 import {
   TRANSLATED_BASE_PATHS,
   detectLangFromPath,
@@ -92,6 +94,14 @@ function canonicalPathForKnownSlug(slug: string): string | null {
 }
 
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
+  // Bare locale roots: the four stub pages were serving a 200 meta-refresh
+  // document, which search engines flag as a soft redirect. Send them to the
+  // English homepage with a real 301 (and a noindex + canonical stub for hosts
+  // that ignore _redirects). Deeper locale paths keep their own exact rules.
+  "/de": "/",
+  "/fr": "/",
+  "/es": "/",
+  "/pt": "/",
   // GSC hard 404s (24 Dec 2026) → nearest live equivalents.
   "/glossary/arthritis": "/conditions/arthritis",
   "/library/managing-arthritis": "/library",
@@ -349,12 +359,34 @@ function resolveOnce(path: string): string | null {
     }
   }
 
+  // City×service pages merged into their city hubs (29 Dec 2026): the four
+  // service sections now render on /arthritis-support/:city, and every old
+  // /uk/:city/:service address 301s there in one hop.
+  const cityService = path.match(/^\/uk\/([^/]+)\/([^/]+)$/);
+  if (
+    cityService &&
+    CITY_SERVICE_SLUGS.includes(cityService[1]) &&
+    (CITY_SERVICE_TOPICS as readonly string[]).includes(cityService[2])
+  ) {
+    return `/arthritis-support/${cityService[1]}`;
+  }
+
   const cityCondition = path.match(/^\/arthritis-support\/([^/]+)\/([^/]+)$/);
   if (cityCondition) return cityHubOrIndex(cityCondition[1]);
 
   const cityHub = path.match(/^\/arthritis-support\/([^/]+)$/);
   if (cityHub && cityHub[1] !== "index" && !CITY_SLUGS.has(cityHub[1])) {
     return cityHubOrIndex(cityHub[1]);
+  }
+
+  // Exercise×condition pages merged into their joint keeper (30 Dec 2026):
+  // the unindexed combinations 301 to the keeper, the four indexed stay live.
+  const exerciseCondition = path.match(/^\/exercises\/([^/]+)\/for\/([^/]+)$/);
+  if (exerciseCondition) {
+    const merge = (exerciseConditionMerges.joints as Record<string, { keeper: string; merged: string[] }>)[
+      exerciseCondition[1]
+    ];
+    if (merge && merge.merged.includes(exerciseCondition[2])) return merge.keeper;
   }
 
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);

@@ -1,0 +1,40 @@
+{
+  "slug": "frax-score-explained",
+  "title": "Your FRAX score: what a 10-year fracture risk means",
+  "meta_title": "Your FRAX score: what a 10-year fracture risk means",
+  "meta_description": "FRAX estimates your chance of a fracture over ten years. What goes into it, what the result means, and why you may still need a bone scan.",
+  "excerpt": "FRAX is a calculator that estimates your chance of breaking a bone over the next ten years: both a hip fracture and a major osteoporotic fracture (spine, hip, forearm or upper arm). It is used with the NOGG guidance...",
+  "direct_answer": "FRAX is a calculator that estimates your chance of breaking a bone over the next ten years: both a hip fracture and a major osteoporotic fracture (spine, hip, forearm or upper arm). It is used with the NOGG guidance to decide who needs a bone scan and who should start treatment.",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T15:00:00.000Z",
+  "category": "Conditions",
+  "cover": "lwa-title-frax-score-explained.webp",
+  "author": "Louis Maxwell",
+  "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-29",
+  "next_review": "2027-09-18",
+  "keywords": "",
+  "display_order": 0,
+  "is_published": true,
+  "content": "<p class=\"quick-answer\"><strong>Quick answer:</strong> FRAX is a calculator that estimates your chance of breaking a bone over the next ten years: both a hip fracture and a major osteoporotic fracture (spine, hip, forearm or upper arm). It is used with the NOGG guidance to decide who needs a bone scan and who should start treatment.</p>\n<h2>What goes into it</h2>\n<p>Age, sex, weight, height, a previous fracture, a parent who broke a hip, current smoking, steroid tablets, rheumatoid arthritis, other causes of secondary osteoporosis, alcohol intake, and, if you have had one, your hip bone density.</p>\n<h2>What comes out</h2>\n<p>Two percentages over ten years: your risk of a major osteoporotic fracture, and your risk of a hip fracture. Your clinician then places you in one of four groups under the NOGG approach:</p>\n<ul>\n<li>Low risk: lifestyle advice, and a review if things change.</li>\n<li>Intermediate: a DXA bone scan, then FRAX is recalculated with the result.</li>\n<li>High risk: treatment is usually offered.</li>\n<li>Very high risk: specialist assessment is usually suggested.</li>\n</ul>\n<p>Where bone density and the clinical risk score disagree, the higher of the two is used.</p>\n<h2>FRAX is not a diagnosis and not a monitor</h2>\n<p>A high score does not mean you have osteoporosis, and a low score does not rule out a fracture. FRAX is not designed to monitor treatment, and repeating it while you are on treatment does not tell you whether the drug is working.</p>\n<h2>QFracture is the other calculator</h2>\n<p>NICE recommends FRAX or QFracture for assessing fracture risk. They are not interchangeable: they give different outputs, and the NOGG thresholds apply to FRAX only.</p>\n<h2>What to ask</h2>\n<p>1. Which calculator did you use, and can I see the numbers?</p>\n<p>2. Do I need a bone scan before we decide?</p>\n<p>3. If I start treatment, when will we reassess?</p>\n<h2>Sources</h2>\n<ul><li><a href=\"https://www.nogg.org.uk/\" rel=\"noopener noreferrer\" target=\"_blank\">NOGG. The 2024 UK clinical guideline for the prevention and treatment of osteoporosis, sections 3 and 4</a> — NOGG</li><li><a href=\"https://www.nice.org.uk/guidance/ng259\" rel=\"noopener noreferrer\" target=\"_blank\">NICE NG259 Osteoporosis: risk assessment (July 2026)</a> — NICE</li></ul>",
+  "citations": [
+    {
+      "label": "NOGG. The 2024 UK clinical guideline for the prevention and treatment of osteoporosis, sections 3 and 4",
+      "url": "https://www.nogg.org.uk/",
+      "publisher": "NOGG"
+    },
+    {
+      "label": "NICE NG259 Osteoporosis: risk assessment (July 2026)",
+      "url": "https://www.nice.org.uk/guidance/ng259",
+      "publisher": "NICE"
+    }
+  ],
+  "key_takeaways": [
+    "FRAX gives two ten-year percentages: your risk of a major osteoporotic fracture and your risk of a hip fracture.",
+    "NOGG uses that result to sort you into low, intermediate, high or very high risk, and intermediate usually means a bone scan first.",
+    "A high score is not a diagnosis of osteoporosis, and a low score does not rule out a fracture.",
+    "FRAX is not designed to monitor treatment, so repeating it on treatment does not show whether the drug is working."
+  ]
+}

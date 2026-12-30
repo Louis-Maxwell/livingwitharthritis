@@ -179,7 +179,7 @@ describe("schema and crawler HTML", () => {
     const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
     const page = graphs.find((g) => g["@type"] === "MedicalWebPage");
     expect(page.reviewedBy).toBeUndefined();
-    expect(p.editorial_review_note).toContain("not yet had a fresh clinical review");
+    expect(p.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
   });
 
   it("strips decorative SVG, comments and stray JSON from body only", () => {

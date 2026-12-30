@@ -185,7 +185,6 @@ const AnkleArthritisExercises = lazyWithRetry(() => import("./pages/exercises/An
 const NeckArthritisExercises = lazyWithRetry(() => import("./pages/exercises/NeckArthritisExercises"));
 const ExerciseConditionPage = lazyWithRetry(() => import("./pages/ExerciseConditionPage"));
 const ConditionSubpagePage = lazyWithRetry(() => import("./pages/ConditionSubpagePage"));
-const CityServicePage = lazyWithRetry(() => import("./pages/CityServicePage"));
 const Pedometer = lazyWithRetry(() => import("./pages/Pedometer"));
 const SelfAssessment = lazyWithRetry(() => import("./pages/SelfAssessment"));
 const DebugSchema = lazyWithRetry(() => import("./pages/DebugSchema"));
@@ -423,7 +422,6 @@ function AnimatedRoutes() {
         <Route path="/arthritis-support/:city" element={<CityArthritisPage />} />
         <Route path="/arthritis-support/:city/:condition" element={<CityConditionPage />} />
         <Route path="/exercises/:joint/for/:condition" element={<ExerciseConditionPage />} />
-        <Route path="/uk/:city/:service" element={<CityServicePage />} />
         <Route path="/exercises/:slug" element={<ExerciseJointPage />} />
         <Route path="/site-index" element={<Sitemap />} />
         <Route path="/corporate-giving" element={<CorporateGiving />} />
