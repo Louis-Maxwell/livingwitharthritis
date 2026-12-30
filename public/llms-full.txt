@@ -58,7 +58,7 @@ Sources: [NHS: Arthritis](https://www.nhs.uk/conditions/arthritis/); [NICE NG226
 ### Claiming PIP with arthritis
 Canonical: https://livingwitharthritis.org.uk/guides/benefits-pip
 
-To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
+To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
 
 > [!TIP]
 > - PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.
@@ -1233,7 +1233,7 @@ URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
 Q: How to claim PIP for arthritis: step by step
-A: To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
+A: To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
 Q: Can I get PIP for arthritis?
 A: Yes, if arthritis makes everyday tasks or getting around difficult on most days, expected to last at least 12 months from when it started. PIP is based on effects, not diagnosis. Check GOV.UK rules.
 Q: What is the PIP new claims phone number?
