@@ -1,0 +1,99 @@
+name: stuball5
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball5.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 00591930688935df103adf46fbf49abc0c49228f
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply everything, regenerate, test, build, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B stuball
+          npm ci --no-audit --no-fund
+          python3 - <<'EDIT'
+          import json, pathlib, re
+
+          LIVE_ANSWER = "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably."
+
+          nimt = pathlib.Path("src/data/nimtGuides.ts")
+          t = nimt.read_text()
+          pat = re.compile(r'(path: "/guides/pip-assessment-arthritis",[\s\S]{0,800}?answer: ")([^"]*)(")')
+          m = pat.search(t)
+          assert m, "pip block not found"
+          print("OLD ANSWER:", m.group(2)[:120])
+          t = t[:m.start(2)] + LIVE_ANSWER + t[m.end(2):]
+          nimt.write_text(t)
+          print("guide answer set to the live text")
+
+          head = pathlib.Path("scripts/ai-head-data.json")
+          h = head.read_text()
+          hpat = re.compile(r'("/guides/pip-assessment-arthritis":\s*\{\s*"answer":\s*")([^"]*)(")')
+          m2 = hpat.search(h)
+          if m2:
+              print("OLD HEAD ANSWER:", m2.group(2)[:100])
+              h = h[:m2.start(2)] + LIVE_ANSWER + h[m2.end(2):]
+              head.write_text(h)
+              print("head answer set to the live text")
+          else:
+              print("head answer pattern not found; leaving head alone")
+
+          pip = pathlib.Path("src/pages/guides/PipAssessmentArthritis.tsx")
+          p = pip.read_text()
+          mpat = re.compile(r'\n\s*<p>\s*\n\s*The test is whether you can do the activity reliably[\s\S]{0,400}?</p>')
+          if mpat.search(p):
+              p = mpat.sub("", p, count=1)
+              pip.write_text(p)
+              print("moved paragraph removed")
+          else:
+              print("moved paragraph not present")
+          print("PIPREVERT2 done")
+          EDIT
+          npm run content:generate
+          npm run prebuild
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          rm -rf dist
+          npm run content:generate
+          echo "=== git status before commit ==="
+          git status --porcelain | head -30
+          git add -A
+          git commit -m "Keep the live PIP opening and ship the rest" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/stub-pages-and-pip; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git fetch origin || true
+          git checkout --orphan diagbranch33 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball5-diag || true
