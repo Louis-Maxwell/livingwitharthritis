@@ -1,0 +1,66 @@
+name: stuball7
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball7.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/stub-pages-and-pip
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Sync the PIP head entry and settle the generated files
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          python3 - <<'PY'
+          import pathlib
+          p = pathlib.Path("scripts/ai-head-data.json")
+          t = p.read_text()
+          old_title = '"title": "How Does the PIP Assessment Work for Arthritis? (UK)"'
+          new_title = '"title": "PIP Assessment for Arthritis: 12 Activities and Points (UK)"'
+          old_desc = "How the PIP assessment works with arthritis: the 12 activities, points, the 'reliably' test, what happens on the day and explaining flares."
+          new_desc = "PIP assessment with arthritis: the 12 activities, how points add up to the standard or enhanced rate, what \u2018reliably\u2019 means and how to describe a flare."
+          assert t.count(old_title) == 1, "title anchor"
+          assert t.count(old_desc) == 1, "desc anchor"
+          t = t.replace(old_title, new_title).replace(old_desc, new_desc)
+          p.write_text(t)
+          print("head entry updated")
+          PY
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== status before commit ==="
+          git status --porcelain | head -40
+          git add -A
+          git commit -m "Sync the PIP head entry and settle the generated files" || echo "nothing to commit"
+          git push origin HEAD:content/stub-pages-and-pip
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch35 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball7-diag || true
