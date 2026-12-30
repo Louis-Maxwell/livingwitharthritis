@@ -10,6 +10,7 @@ import { BLOG_SLUG_REDIRECTS } from "@/data/blogRedirects";
 import prerenderRoutes from "@/data/prerender-routes.generated.json";
 import blogSlugsGenerated from "@/data/blog-slugs.generated.json";
 import { ukCities } from "@/data/ukCities";
+import { CITY_SERVICE_SLUGS, services as CITY_SERVICE_TOPICS } from "@/data/city-services";
 import {
   TRANSLATED_BASE_PATHS,
   detectLangFromPath,
@@ -347,6 +348,18 @@ function resolveOnce(path: string): string | null {
       const canonical = canonicalPathForKnownSlug(blogMatch[1]);
       if (canonical) return canonical;
     }
+  }
+
+  // City×service pages merged into their city hubs (29 Dec 2026): the four
+  // service sections now render on /arthritis-support/:city, and every old
+  // /uk/:city/:service address 301s there in one hop.
+  const cityService = path.match(/^\/uk\/([^/]+)\/([^/]+)$/);
+  if (
+    cityService &&
+    CITY_SERVICE_SLUGS.includes(cityService[1]) &&
+    (CITY_SERVICE_TOPICS as readonly string[]).includes(cityService[2])
+  ) {
+    return `/arthritis-support/${cityService[1]}`;
   }
 
   const cityCondition = path.match(/^\/arthritis-support\/([^/]+)\/([^/]+)$/);

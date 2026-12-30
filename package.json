@@ -78,7 +78,7 @@
     "seo:crawler-access": "node scripts/audit-crawler-access.mjs",
     "prebuild:prerender": "npm run prebuild",
     "pretest": "npm run content:generate",
-    "content:generate": "node scripts/materialize-people-photos.mjs && bun scripts/generate-blog-catalog.ts && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-rss.mjs",
+    "content:generate": "node scripts/materialize-people-photos.mjs && bun scripts/generate-blog-catalog.ts && bun scripts/generate-city-service-sections.ts && node scripts/generate-blog-head-data.mjs && bun scripts/generate-sitemap.ts && node scripts/enrich-sitemap-images.mjs && node scripts/generate-rss.mjs",
     "seo:priority-ai": "node scripts/validate-priority-ai.mjs"
   },
   "dependencies": {

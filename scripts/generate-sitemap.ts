@@ -497,18 +497,6 @@ function exerciseJointSlugs(): string[] {
   return slugs;
 }
 
-function cityServiceSlugs(): string[] {
-  const src = read("src/data/city-services.ts");
-  const block = src.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
-  return extractAll(/"([^"]+)"/g, block);
-}
-
-function cityServiceServices(): string[] {
-  const src = read("src/data/city-services.ts");
-  const block = src.match(/export const services\s*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
-  return extractAll(/"([^"]+)"/g, block);
-}
-
 function exerciseConditionJoints(): string[] {
   const src = read("src/data/exerciseConditionRecommendations.ts");
   const block = src.match(/export const jointSlugs[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
@@ -797,12 +785,12 @@ async function main() {
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
-  // City×service and exercise×condition matrices stay live for visitors
-  // but are templated combinations; GSC 24 Dec 2026 showed city/discovered
-  // and crawled-not-indexed bloat, so they are no longer advertised in the
-  // sitemap. City hubs and exercise hubs remain listed and internally link
-  // onward. (Helpers retained for prerender/route inventories.)
-  void cityServiceSlugs; void cityServiceServices;
+  // Exercise×condition matrix pages stay live for visitors but are templated
+  // combinations; GSC 24 Dec 2026 showed crawled-not-indexed bloat, so they
+  // are no longer advertised in the sitemap. Exercise hubs remain listed and
+  // internally link onward. (Helpers retained for prerender/route inventories.)
+  // The city×service matrix is gone: those pages were merged into their city
+  // hubs on 29 Dec 2026 and 301 there (scripts/seo-redirect-map.mjs).
   void exerciseConditionJoints; void exerciseConditionSlugs;
 
   // Condition sub-pages have unique written content (src/data/conditionSubpages.ts).
@@ -1017,16 +1005,12 @@ async function main() {
         routeNoindex.has(e.path) ||
         e.path.startsWith("/blog/category/") ||
         e.path === "/blog/archive" ||
-        /^\/uk\/[^/]+\/[^/]+$/.test(e.path) ||
         /^\/exercises\/[^/]+\/for\/[^/]+$/.test(e.path),
     ),
     // Category/matrix entries are no longer pushed above; synthesise their
     // prerender paths so they still serve real HTML (noindex where set).
     ...[...cats].map((cat) => ({ path: `/blog/category/${cat}` })),
     { path: "/blog/archive" },
-    ...cityServiceSlugs().flatMap((city) =>
-      cityServiceServices().map((service) => ({ path: `/uk/${city}/${service}` })),
-    ),
     ...exerciseConditionJoints().flatMap((joint) =>
       exerciseConditionSlugs().map((cond) => ({ path: `/exercises/${joint}/for/${cond}` })),
     ),

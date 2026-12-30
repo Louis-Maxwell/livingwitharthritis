@@ -323,11 +323,12 @@ describe("static blog HTML for Soft 404s", () => {
     expect(bad).toContain("Page Not Found (404) | Living With Arthritis");
   });
 
-  it("valid /uk/:city/:service pages ship unique indexable heads (16 Dec 2026)", () => {
+  it("merged /uk/:city/:service paths no longer ship their own heads (29 Dec 2026)", () => {
+    // The four service pages per city were folded into the city hub and 301
+    // there; the static head layer must not keep advertising them as pages.
     const html = rewriteHead(TEMPLATE, "/uk/london/waiting-list-help");
-    expect(html).toContain("Waiting-List Help for Arthritis in London");
-    expect(html).not.toContain("noindex");
-    expect(html).not.toContain("Page Not Found");
+    expect(html).toContain("Page Not Found (404) | Living With Arthritis");
+    expect(html).toContain('content="noindex, follow"');
   });
 
   it("known city hubs ship unique indexable heads (never homepage OG)", async () => {
