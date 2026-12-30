@@ -1,0 +1,173 @@
+name: stubpub
+on:
+  push:
+    paths:
+      - '.github/workflows/stubpub.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 00591930688935df103adf46fbf49abc0c49228f
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply the approved PIP snippet and stub pages, chain, tests, build, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B stubpub
+          python3 - <<'EDIT'
+          import json, pathlib, re
+
+          # ---------- 1. PIP snippet ----------
+          nimt = pathlib.Path("src/data/nimtGuides.ts")
+          t = nimt.read_text()
+
+          old_title = 'title: "How Does the PIP Assessment Work for Arthritis? (UK)",'
+          new_title = 'title: "PIP Assessment for Arthritis: 12 Activities and Points (UK)",'
+          assert t.count(old_title) == 1, "pip title anchor"
+          t = t.replace(old_title, new_title)
+
+          old_desc = 'description: "How the PIP assessment works with arthritis: the 12 activities, points, the \'reliably\' test, what happens on the day and explaining flares.",'
+          new_desc = 'description: "PIP assessment with arthritis: the 12 activities, how points add up to the standard or enhanced rate, what \u2018reliably\u2019 means and how to describe a flare.",'
+          assert t.count(old_desc) == 1, "pip desc anchor"
+          t = t.replace(old_desc, new_desc)
+
+          old_ans = "answer: \"After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.\","
+          new_ans = "answer: \"At a PIP assessment you describe how arthritis affects 12 daily activities, and a health professional scores each one. You need 8 points for the standard rate and 12 for the enhanced rate of each part. The test is whether you can do the activity reliably, safely and repeatedly, on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens.\","
+          assert t.count(old_ans) == 1, "pip answer anchor"
+          t = t.replace(old_ans, new_ans)
+          nimt.write_text(t)
+          print("PIP snippet updated")
+
+          # ---------- 2. Stub pages ----------
+          st = pathlib.Path("src/pages/stubs/index.tsx")
+          s = st.read_text()
+
+          INTROS = {
+           "tools/find-specialist": """<>
+                  <p>Most people with arthritis start with their GP, and the referral that follows decides who they see and how quickly. This page explains who does what in the UK and how to check that someone treating you is registered.</p>
+                  <h2>Who treats arthritis</h2>
+                  <ul>
+                    <li><strong>GP.</strong> First port of call for pain, stiffness and swelling. Can start pain relief, arrange tests and refer on.</li>
+                    <li><strong>Rheumatologist.</strong> A hospital doctor for inflammatory arthritis and complex disease, reached by GP referral.</li>
+                    <li><strong>Physiotherapist.</strong> Builds strength and movement around a painful joint, and can advise on aids.</li>
+                    <li><strong>Occupational therapist.</strong> Practical help with daily tasks: splints, equipment, adaptations, pacing.</li>
+                    <li><strong>Orthopaedic surgeon.</strong> Joint replacement and other surgery, by referral.</li>
+                  </ul>
+                  <h2>How quickly a referral should happen</h2>
+                  <p>NICE quality standard QS33 says adults with suspected persistent synovitis affecting more than one joint, or the small joints of the hands and feet, should be referred to rheumatology within 3 working days of presenting in primary care, and assessed in a rheumatology service within 3 weeks of referral. Routine referrals are covered by the NHS 18-week standard. If your symptoms change while you wait, tell your GP, because a referral can be escalated.</p>
+                  <h2>Checking who is treating you</h2>
+                  <p>Doctors are on the GMC register, and physiotherapists and occupational therapists are on the HCPC register. Both can be searched online before you book or attend. For private care, ask what a course of sessions will cost before you start, and tell your GP about it so your records stay together.</p>
+                </>""",
+           "events": """<>
+                  <p>There is no bookable events programme at the moment, so this page lists no dates or venues. Here is what is running instead, and how to ask about dates when they are set.</p>
+                  <h2>What is available now</h2>
+                  <ul>
+                    <li><strong>Telephone advice and educational advice, Monday to Friday, 9am to 4pm.</strong> Practical answers about arthritis and about claiming Attendance Allowance.</li>
+                    <li><strong>Attendance Allowance advice and assistance.</strong></li>
+                    <li><strong>Connect Groups.</strong> Free peer support from Living With Arthritis, meeting online or in person, up to 30 people, run by a physiotherapist. No medical advice is given in the groups.</li>
+                    <li><strong>Written guides.</strong> Conditions, medicines, exercise, benefits and daily living, all free to read on the site.</li>
+                  </ul>
+                  <h2>Asking about dates</h2>
+                  <p>Email <strong>info@livingwitharthritis.org.uk</strong> and ask to be told when events are arranged. If you would like to be considered for a Connect Group, say whether you want online or in-person support and give your area, which is what the group page asks for.</p>
+                </>""",
+           "volunteer": """<>
+                  <p>We are not advertising specific volunteer roles at the moment. You can still put your name forward, and this page explains how.</p>
+                  <h2>Expressing interest</h2>
+                  <p>Email <strong>info@livingwitharthritis.org.uk</strong> with your skills and how much time you could give. Being in touch does not guarantee a role, training or expenses.</p>
+                  <h2>Other ways to help now</h2>
+                  <ul>
+                    <li><strong>Tell us where a guide did not answer your question.</strong> That is how the next guides get chosen.</li>
+                    <li><strong>Join a Connect Group</strong> and take part in the peer support that already runs.</li>
+                    <li><strong>Support the research fund</strong> through our <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research">GoFundMe page</a>.</li>
+                  </ul>
+                </>""",
+           "research/clinical-trials": """<>
+                  <p>A clinical trial tests whether a treatment works and how it compares with current care. Taking part is a choice you can change your mind about.</p>
+                  <h2>How trials are kept safe</h2>
+                  <p>Every UK trial needs approval from a research ethics committee and, for medicines, from the MHRA. You are given written information and the chance to ask questions before you agree, and you sign a consent form.</p>
+                  <h2>How to find one</h2>
+                  <ul>
+                    <li><strong>Be Part of Research</strong> (NIHR) lists studies you can search by condition and by where you live.</li>
+                    <li><strong>Your hospital team.</strong> Rheumatology departments can tell you what is running locally.</li>
+                  </ul>
+                  <h2>Your rights</h2>
+                  <ul>
+                    <li>You can withdraw at any time without affecting your care.</li>
+                    <li>You can ask what will happen to your data and who will see it.</li>
+                    <li>You can ask about the time and appointments involved before you agree.</li>
+                  </ul>
+                </>""",
+          }
+
+          INDEXABLE = ["tools/find-specialist", "research/clinical-trials"]
+
+          for slug, intro in INTROS.items():
+              anchor = 'slug="%s"' % slug
+              i = s.find(anchor)
+              assert i > 0, "slug anchor missing: " + slug
+              # add indexable right after the slug line for the two approved pages
+              if slug in INDEXABLE and '\n    indexable' not in s[i:i+200]:
+                  s = s[:i+len(anchor)] + "\n    indexable" + s[i+len(anchor):]
+                  i = s.find(anchor)
+              # find the end of the answer prop that follows
+              ai = s.find('answer="', i)
+              assert ai > i, "answer anchor missing: " + slug
+              close = s.find('"', ai + len('answer="'))
+              assert close > ai, "answer close missing: " + slug
+              s = s[:close+1] + "\n    intro={" + intro + "}" + s[close+1:]
+              print("stub updated:", slug)
+
+          st.write_text(s)
+          print("STUBS applied:", len(INTROS))
+          EDIT
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          npm run content:generate
+          git status --porcelain | head -20
+          git add -A
+          git commit -m "Fill the placeholder pages and sharpen the PIP snippet" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/stub-pages-and-pip; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('stub updated' in l or 'PIP snippet' in l or 'STUBS applied' in l or 'Tests ' in l or 'FAIL' in l or 'AssertionError' in l or 'DONE_WORK' in l or 'nothing to commit' in l or 'error TS' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:2000]) + '\n=====TAIL=====\n' + t[-12000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch26 || true
+          git rm -rf . || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git commit -m diag || true
+          git push -f origin HEAD:content/stubpub-diag
