@@ -1,0 +1,41 @@
+### grep -n 'uk' in generate-sitemap.ts (regex lines)
+50:const BASE_URL = "https://livingwitharthritis.org.uk";
+121:  if (path.startsWith("/arthritis-support/")) return "src/data/ukCities.ts";
+426:  const src = read("src/data/ukCities.ts");
+888:  // exactRedirectPathSet() below — only real ukCities slugs are listed above.
+918:    /^\/uk\/[^/]+\/[^/]+$/,
+
+### EXCLUDE_FROM_SITEMAP block after patch
+  const EXCLUDE_FROM_SITEMAP = [
+    /^\/(es|fr|de|pt)(\/|$)/,
+    /^\/arthritis-support\/[^/]+\/[^/]+/,
+    /^\/blog\/category\//,
+    /^\/blog\/archive$/,
+    /^\/uk\/[^/]+\/[^/]+$/,
+    /^\/exercises\/[^/]+\/for\/[^/]+$/,
+    /[?&]_r=/,
+  ];
+
+### sitemapSource assertions after patch
+106:    const sitemapSource = readFileSync(
+111:    expect(sitemapSource).toContain('p.startsWith("/blog/category/")');
+143:    const sitemapSource = readFileSync(
+148:    expect(sitemapSource).not.toContain("`/arthritis-support/${c}/${cond}`");
+151:    expect(sitemapSource).not.toContain("`/uk/${city}/${service}`");
+152:    expect(sitemapSource).toContain("`/exercises/${joint}/for/${cond}`");
+153:    expect(sitemapSource).not.toContain("/^\\/uk\\/[^/]+\\/[^/]+$/");
+154:    expect(sitemapSource).toContain("`/conditions/${c}/${s}`");
+155:    expect(sitemapSource).toContain("src/data/conditionSubpages.ts");
+156:    expect(sitemapSource).toContain("src/data/faqArticles.ts");
+157:    expect(sitemapSource).toContain("src/data/healthTopics.ts");
+158:    expect(sitemapSource).toContain("`/faq/${slug}`");
+159:    expect(sitemapSource).toContain("`/library/${slug}`");
+
+### patch hunks touching generate-sitemap.ts
+1463:diff --git a/scripts/generate-sitemap.ts b/scripts/generate-sitemap.ts
+1464-index 8fed238..53db4de 100644
+1465---- a/scripts/generate-sitemap.ts
+1466-+++ b/scripts/generate-sitemap.ts
+
+### count of the literal in generate-sitemap.ts
+5
