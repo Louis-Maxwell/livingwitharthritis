@@ -10038,6 +10038,111 @@
       "statusCode": 301
     },
     {
+      "source": "/fr/glossary/enthesitis",
+      "destination": "/glossary/enthesitis",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/musculoskeletal",
+      "destination": "/glossary/musculoskeletal",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/dass-score",
+      "destination": "/glossary/dass-score",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/seronegative",
+      "destination": "/glossary/seronegative",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/musculoskeletal",
+      "destination": "/glossary/musculoskeletal",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/seronegative",
+      "destination": "/glossary/seronegative",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/methotrexate",
+      "destination": "/glossary/methotrexate",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/methotrexate",
+      "destination": "/glossary/methotrexate",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/pain-scale",
+      "destination": "/glossary/pain-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/facet-joint-injection",
+      "destination": "/glossary/facet-joint-injection",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/enthesitis",
+      "destination": "/glossary/enthesitis",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/etanercept",
+      "destination": "/glossary/etanercept",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/blue-badge",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/ultrasound",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/septic-arthritis",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

@@ -2444,3 +2444,26 @@
 /exercises/ankle/for/hip-arthritis /exercises/ankle-arthritis-exercises 301
 /exercises/ankle/for/elbow-arthritis /exercises/ankle-arthritis-exercises 301
 /exercises/ankle/for/foot-and-ankle-arthritis /exercises/ankle-arthritis-exercises 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/fr/glossary/enthesitis /glossary/enthesitis 301
+/de/glossary/musculoskeletal /glossary/musculoskeletal 301
+/pt/glossary/dass-score /glossary/dass-score 301
+/de/glossary/seronegative /glossary/seronegative 301
+/pt/glossary/ankylosis /glossary/ankylosis 301
+/es/glossary/musculoskeletal /glossary/musculoskeletal 301
+/fr/glossary/synovium /glossary/synovium 301
+/fr/glossary/ankylosis /glossary/ankylosis 301
+/fr/glossary/seronegative /glossary/seronegative 301
+/es/glossary/synovium /glossary/synovium 301
+/es/glossary/methotrexate /glossary/methotrexate 301
+/fr/glossary/methotrexate /glossary/methotrexate 301
+/es/glossary/ankylosis /glossary/ankylosis 301
+/pt/glossary/pain-scale /glossary/pain-scale 301
+/es/glossary/facet-joint-injection /glossary/facet-joint-injection 301
+/de/glossary/synovium /glossary/synovium 301
+/de/glossary/enthesitis /glossary/enthesitis 301
+/pt/glossary/etanercept /glossary/etanercept 301
+/fr/glossary/blue-badge /glossary 301
+/es/glossary/ultrasound /glossary 301
+/pt/glossary/septic-arthritis /glossary 301
