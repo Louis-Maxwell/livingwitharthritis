@@ -519,6 +519,12 @@ delete RENDERED_BODIES["/blog/archive"];
 for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk", "driving-with-arthritis-uk"]) {
   delete RENDERED_BODIES[`/blog/${slug}`];
 }
+// Hubs whose React page renders child blocks that the approved JSON body does
+// not carry (30 Dec 2026: /exercises adds "Exercises by joint and condition"
+// and the back-condition notes built from exerciseConditionMerges.json). The
+// captured snapshot is the only static body that matches what a reader sees,
+// so for these routes it wins over the approved sections.
+const PREFER_SNAPSHOT_BODY = new Set(["/exercises"]);
 // Same counting rule as scripts/lib/route-words.mjs (the word gate).
 const textWords = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 function withRenderedBody(route, data) {
@@ -535,7 +541,8 @@ function withRenderedBody(route, data) {
       .replace("During an active flare — rest and let it settle first", "A hot, swollen joint or sudden severe joint pain needs urgent GP or NHS 111 advice, not routine exercise adaptation") : captured;
   if (!data || data.noindex) return data;
   let out = data;
-  if (snap && !(textWords(data.bodyHtml) + textWords(data.answer) >= 300 && textWords(data.bodyHtml) >= textWords(snap))) {
+  const preferSnapshot = PREFER_SNAPSHOT_BODY.has(route);
+  if (snap && (preferSnapshot || !(textWords(data.bodyHtml) + textWords(data.answer) >= 300 && textWords(data.bodyHtml) >= textWords(snap)))) {
     out = { ...data, bodyHtml: unwrapUnknownLinks(snap) };
   }
   if (route === "/blog/vitamin-d-arthritis-uk") {
