@@ -23,3 +23,15 @@ export const APPROVED_HUB_HEADS = Object.fromEntries(Object.entries(pages).map((
   sources: [...new Map(page.sections.flatMap(s => s.sources).map(s => [s.url,s])).values()],
   relatedLinks: [{href:'/conditions/arthritis',label:'Arthritis guide: types, symptoms, causes and treatment'}, ...Object.entries(pages).filter(([r]) => r !== route).map(([href,p]) => ({href,label:p.title}))],
 }]));
+
+// Hub routes take their head data from the approved JSON below, which carries
+// only the approved sections. A hub whose React page also renders generated
+// blocks (30 Dec 2026: /exercises adds "Exercises by joint and condition" and
+// the merged back-condition notes) needs the captured rendered body instead,
+// otherwise its static first response does not match the page a reader sees.
+export function preferRenderedBody(route, data, renderedBodies, routes) {
+  if (!routes || !routes.has(route)) return data;
+  const snap = renderedBodies?.[route];
+  if (typeof snap !== 'string' || !data || data.noindex) return data;
+  return { ...data, bodyHtml: snap };
+}
