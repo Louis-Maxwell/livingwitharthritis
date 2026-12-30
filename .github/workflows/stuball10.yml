@@ -1,0 +1,58 @@
+name: stuball10
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball10.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/pip-opening-correction
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Settle the generated files
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Settle the generated files after the PIP opening change" || echo "nothing to commit pass2"
+          npm run content:generate
+          echo "=== pass3 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass3"
+          git push origin HEAD:content/pip-opening-correction
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch38 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball10-diag || true
