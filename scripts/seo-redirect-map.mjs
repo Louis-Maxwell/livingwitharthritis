@@ -234,6 +234,39 @@ export function exactRedirects() {
     }
   }
 
+  // Locale glossary pages duplicate the English term (policy since 24 Dec
+  // 2026: no translated glossary is advertised). These are the ones Google
+  // still reports as crawled-not-indexed (GSC 25 Dec 2026 export); they 301
+  // to the English term, or to the glossary index where no English term
+  // exists. The set is listed rather than generated from every glossary term
+  // because vercel.json is capped at 2,048 redirects and the full
+  // term x locale matrix would add 176 rules.
+  for (const [from, to] of [
+    ["/fr/glossary/enthesitis", "/glossary/enthesitis"],
+    ["/de/glossary/musculoskeletal", "/glossary/musculoskeletal"],
+    ["/pt/glossary/dass-score", "/glossary/dass-score"],
+    ["/de/glossary/seronegative", "/glossary/seronegative"],
+    ["/pt/glossary/ankylosis", "/glossary/ankylosis"],
+    ["/es/glossary/musculoskeletal", "/glossary/musculoskeletal"],
+    ["/fr/glossary/synovium", "/glossary/synovium"],
+    ["/fr/glossary/ankylosis", "/glossary/ankylosis"],
+    ["/fr/glossary/seronegative", "/glossary/seronegative"],
+    ["/es/glossary/synovium", "/glossary/synovium"],
+    ["/es/glossary/methotrexate", "/glossary/methotrexate"],
+    ["/fr/glossary/methotrexate", "/glossary/methotrexate"],
+    ["/es/glossary/ankylosis", "/glossary/ankylosis"],
+    ["/pt/glossary/pain-scale", "/glossary/pain-scale"],
+    ["/es/glossary/facet-joint-injection", "/glossary/facet-joint-injection"],
+    ["/de/glossary/synovium", "/glossary/synovium"],
+    ["/de/glossary/enthesitis", "/glossary/enthesitis"],
+    ["/pt/glossary/etanercept", "/glossary/etanercept"],
+    ["/fr/glossary/blue-badge", "/glossary"],
+    ["/es/glossary/ultrasound", "/glossary"],
+    ["/pt/glossary/septic-arthritis", "/glossary"],
+  ]) {
+    add(from, to);
+  }
+
   // Bare /{blog-slug} soft-404s (missing /blog/ prefix) → canonical article.
   try {
     const blogSlugs = JSON.parse(read("src/data/blog-slugs.generated.json"));

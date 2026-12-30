@@ -94,6 +94,29 @@ function canonicalPathForKnownSlug(slug: string): string | null {
 }
 
 export const EXACT_SEO_REDIRECTS: Record<string, string> = {
+  // Locale glossary stubs (24 Dec 2026 policy: no translated glossary is advertised).
+  "/fr/glossary/enthesitis": "/glossary/enthesitis",
+  "/de/glossary/musculoskeletal": "/glossary/musculoskeletal",
+  "/pt/glossary/dass-score": "/glossary/dass-score",
+  "/de/glossary/seronegative": "/glossary/seronegative",
+  "/pt/glossary/ankylosis": "/glossary/ankylosis",
+  "/es/glossary/musculoskeletal": "/glossary/musculoskeletal",
+  "/fr/glossary/synovium": "/glossary/synovium",
+  "/fr/glossary/ankylosis": "/glossary/ankylosis",
+  "/fr/glossary/seronegative": "/glossary/seronegative",
+  "/es/glossary/synovium": "/glossary/synovium",
+  "/es/glossary/methotrexate": "/glossary/methotrexate",
+  "/fr/glossary/methotrexate": "/glossary/methotrexate",
+  "/es/glossary/ankylosis": "/glossary/ankylosis",
+  "/pt/glossary/pain-scale": "/glossary/pain-scale",
+  "/es/glossary/facet-joint-injection": "/glossary/facet-joint-injection",
+  "/de/glossary/synovium": "/glossary/synovium",
+  "/de/glossary/enthesitis": "/glossary/enthesitis",
+  "/pt/glossary/etanercept": "/glossary/etanercept",
+  "/fr/glossary/blue-badge": "/glossary",
+  "/es/glossary/ultrasound": "/glossary",
+  "/pt/glossary/septic-arthritis": "/glossary",
+
   // Bare locale roots: the four stub pages were serving a 200 meta-refresh
   // document, which search engines flag as a soft redirect. Send them to the
   // English homepage with a real 301 (and a noindex + canonical stub for hosts
