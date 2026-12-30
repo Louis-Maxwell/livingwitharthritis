@@ -2022,7 +2022,7 @@ Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE: Osteoarthritis in over 16s (NG226) — https://www.nice.org.uk/guidance/ng226
 Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org.uk/guidance/ng100
 
-## How Does the PIP Assessment Work for Arthritis? (UK)
+## PIP Assessment for Arthritis: 12 Activities and Points (UK)
 URL: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis
 Last updated: 2026-11-29
 Clinical review: Louis Maxwell; last reviewed 2026-11-29.
