@@ -14,7 +14,7 @@ export const PIP_GUIDE_DESCRIPTION = "How to claim PIP for arthritis, step by st
 export const PIP_GUIDE_QUICK_ANSWER = "Daily living and mobility are scored separately across 12 activities. In each part, 8 to 11 points gives the standard rate and 12 or more the enhanced rate. PIP is not means-tested and you can claim while working. In Scotland you claim Adult Disability Payment instead.";
 
 export const PIP_GUIDE_ANSWER =
-  "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.";
+  "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.";
 export const PIP_GUIDE_CHECKED = ""; // No historical source-check record retained.
 
 /** Numbered claim steps: rendered as the visible <ol> and as HowTo JSON-LD. */

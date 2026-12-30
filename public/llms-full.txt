@@ -58,7 +58,7 @@ Sources: [NHS: Arthritis](https://www.nhs.uk/conditions/arthritis/); [NICE NG226
 ### Claiming PIP with arthritis
 Canonical: https://livingwitharthritis.org.uk/guides/benefits-pip
 
-To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 "How your disability affects you" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.
+To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
 
 > [!TIP]
 > - PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.
@@ -1233,7 +1233,7 @@ URL: https://livingwitharthritis.org.uk/guides/benefits-pip
 Last updated: 2026-11-15
 Clinical review: check the status displayed on the source page.
 Q: How to claim PIP for arthritis: step by step
-A: To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 "How your disability affects you" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.
+A: To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.
 Q: Can I get PIP for arthritis?
 A: Yes, if arthritis makes everyday tasks or getting around difficult on most days, expected to last at least 12 months from when it started. PIP is based on effects, not diagnosis. Check GOV.UK rules.
 Q: What is the PIP new claims phone number?
@@ -10082,7 +10082,7 @@ Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483
 Review note: This guide was revised on 18 November 2026 after an editorial source check. It has not had a fresh specialist welfare-rights or qualified clinical review. Earlier author self-review dates do not attest to this revision.
 Clinical review: no named reviewer recorded.
 Q: Can you get PIP for arthritis? Eligibility, points and evidence
-A: You can qualify for Personal Independence Payment (PIP) for arthritis if your symptoms restrict daily living or mobility on more than half of days. Awards depend on activity points, not diagnosis alone: 8 points secures the standard rate and 12 points the enhanced rate. Scotland claims Adult Disability Payment.
+A: PIP may be available if arthritis affects your daily living or mobility on more than half of the days over 12 months. A health professional recommends points and DWP decides: 8 points gets the standard rate, 12 the enhanced rate of each part. Scotland uses Adult Disability Payment.
 > [!NOTE]
 > An arthritis diagnosis alone does not guarantee PIP; the decision is based on how your condition affects daily living and mobility tasks.
 > [!NOTE]
@@ -12494,10 +12494,11 @@ Reference: Osteoarthritis treatment — https://www.nhs.uk/conditions/osteoarthr
 URL: https://livingwitharthritis.org.uk/blog/turmeric-and-methotrexate-interaction
 Last updated: 2026-12-04
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: This article was revised on 17 November 2026 after an editorial source check.
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Turmeric and Methotrexate: Evidence and Safety Questions
-A: Ask your pharmacist or rheumatology team before taking a turmeric or curcumin supplement with methotrexate. Supplement safety with methotrexate is not established, and turmeric supplements have been linked to rare liver injury. Normal use of turmeric as a food spice is a different exposure. This guide cannot give you a safe supplement dose or timing schedule.
+A: Ask your pharmacist or rheumatology team before taking a turmeric or curcumin supplement with methotrexate. Supplement safety with methotrexate is not established, and turmeric supplements have been linked to rare liver injury. Turmeric used as a food spice is a different exposure.
 > [!NOTE]
 > Ask your pharmacist or rheumatology team before taking a turmeric or curcumin supplement with methotrexate.
 > [!NOTE]

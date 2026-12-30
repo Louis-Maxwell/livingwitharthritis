@@ -24,7 +24,7 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
-    expect(pip.meta_title).toBe("PIP for Arthritis: Can You Claim? Points & Rates 2026");
+    expect(pip.meta_title).toBe("PIP for Arthritis: Can You Claim? Points and Evidence");
   });
 
   it("Quick Answers stay 40-55 words and benefits answer mirrors page-aeo", () => {
