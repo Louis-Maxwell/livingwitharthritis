@@ -84,10 +84,26 @@ const FIND_SPECIALIST_FAQS: StubPageFAQ[] = [
 
 export const FindSpecialistStub = () => (
   <StubPage
+    indexable
     slug="tools/find-specialist"
     title="Find an Arthritis Specialist in the UK"
     description="How to find a rheumatologist, physiotherapist or occupational therapist in the UK — official registers, GP referrals, self-referral routes and what to expect from each."
     answer="UK arthritis specialists work through both UK healthcare and private routes. Rheumatology and complex care usually require a GP referral. Physiotherapists can be seen privately without referral. Always check professional registers (GMC, HCPC) before paying, and verify UK healthcare specialists through your local trust."
+    intro={<>
+        <p>Most people with arthritis start with their GP, and the referral that follows decides who they see and how quickly. This page explains who does what in the UK and how to check that someone treating you is registered.</p>
+        <h2>Who treats arthritis</h2>
+        <ul>
+          <li><strong>GP.</strong> First port of call for pain, stiffness and swelling. Can start pain relief, arrange tests and refer on.</li>
+          <li><strong>Rheumatologist.</strong> A hospital doctor for inflammatory arthritis and complex disease, reached by GP referral.</li>
+          <li><strong>Physiotherapist.</strong> Builds strength and movement around a painful joint, and can advise on aids.</li>
+          <li><strong>Occupational therapist.</strong> Practical help with daily tasks: splints, equipment, adaptations, pacing.</li>
+          <li><strong>Orthopaedic surgeon.</strong> Joint replacement and other surgery, by referral.</li>
+        </ul>
+        <h2>How quickly a referral should happen</h2>
+        <p>NICE quality standard QS33 says adults with suspected persistent synovitis affecting more than one joint, or the small joints of the hands and feet, should be referred to rheumatology within 3 working days of presenting in primary care, and assessed in a rheumatology service within 3 weeks of referral. Routine referrals are covered by the NHS 18-week standard. If your symptoms change while you wait, tell your GP, because a referral can be escalated.</p>
+        <h2>Checking who is treating you</h2>
+        <p>Doctors are on the GMC register, and physiotherapists and occupational therapists are on the HCPC register. Both can be searched online before you book or attend. For private care, ask what a course of sessions will cost before you start, and tell your GP about it so your records stay together.</p>
+      </>}
     breadcrumbs={[home, guidesCrumb, { label: "Find a Specialist", href: "/tools/find-specialist" }]}
     faqs={FIND_SPECIALIST_FAQS}
     relatedLinks={[
@@ -103,7 +119,7 @@ export const FindSpecialistStub = () => (
 
 const EVENTS_FAQS: StubPageFAQ[] = [
   { q: "Are there any events I can book now?", a: "We do not currently publish a bookable events programme, so there are no event dates, venues or tickets to list here. This page will be updated if events are arranged." },
-  { q: "What support is available now?", a: "Online arthritis information and support, plus telephone advice and educational advice Monday to Friday, 9am to 4pm. We also provide Attendance Allowance advice and assistance online." },
+  { q: "What support is available now?", a: "Online arthritis information and support, plus telephone advice and educational advice Monday to Friday, 10am to 4pm. We also provide Attendance Allowance advice and assistance online." },
   { q: "How will I hear about future events?", a: "Contact us at info@livingwitharthritis.org.uk and tell us you are interested in events. We will only contact you about events if a programme is arranged." },
 ];
 
@@ -112,7 +128,19 @@ export const EventsStub = () => (
     slug="events"
     title="Events"
     description="Living With Arthritis does not currently publish a bookable events programme. See the online and telephone arthritis support available now."
-    answer="Living With Arthritis (UK registered charity 1218461) does not currently publish a bookable events programme, so no dates or venues are listed. Support available now is online information, telephone advice and educational advice Monday to Friday 9am to 4pm, and Attendance Allowance advice and assistance."
+    answer="Living With Arthritis (UK registered charity 1218461) does not currently publish a bookable events programme, so no dates or venues are listed. Support available now is online information, telephone advice and educational advice Monday to Friday 10am to 4pm, and Attendance Allowance advice and assistance."
+    intro={<>
+        <p>There is no bookable events programme at the moment, so this page lists no dates or venues. Here is what is running instead, and how to ask about dates when they are set.</p>
+        <h2>What is available now</h2>
+        <ul>
+          <li><strong>Telephone advice and educational advice, Monday to Friday, 10am to 4pm.</strong> Practical answers about arthritis and about claiming Attendance Allowance.</li>
+          <li><strong>Attendance Allowance advice and assistance.</strong></li>
+          <li><strong>Connect Groups.</strong> Free peer support from Living With Arthritis, meeting online or in person, up to 30 people, run by a physiotherapist. No medical advice is given in the groups.</li>
+          <li><strong>Written guides.</strong> Conditions, medicines, exercise, benefits and daily living, all free to read on the site.</li>
+        </ul>
+        <h2>Asking about dates</h2>
+        <p>Email <strong>info@livingwitharthritis.org.uk</strong> and ask to be told when events are arranged. If you would like to be considered for a Connect Group, say whether you want online or in-person support and give your area, which is what the group page asks for.</p>
+      </>}
     breadcrumbs={[home, communityCrumb, { label: "Events", href: "/events" }]}
     faqs={EVENTS_FAQS}
     relatedLinks={[
@@ -128,7 +156,7 @@ export const EventsStub = () => (
 const VOLUNTEER_FAQS: StubPageFAQ[] = [
   { q: "Are volunteer roles open now?", a: "We are not currently advertising specific volunteer roles, training, expenses or time commitments. This page will be updated if roles open." },
   { q: "Can I express interest?", a: "Yes. Email info@livingwitharthritis.org.uk with your skills, availability and any lived experience of arthritis you wish to share. Expressing interest does not guarantee a role." },
-  { q: "What support does the charity provide now?", a: "Online arthritis information and support, telephone advice and educational advice Monday to Friday 9am to 4pm, and Attendance Allowance advice and assistance online." },
+  { q: "What support does the charity provide now?", a: "Online arthritis information and support, telephone advice and educational advice Monday to Friday 10am to 4pm, and Attendance Allowance advice and assistance online." },
 ];
 
 export const VolunteerStub = () => (
@@ -137,6 +165,17 @@ export const VolunteerStub = () => (
     title="Volunteer With Living With Arthritis"
     description="Express interest in volunteering with Living With Arthritis, UK registered charity 1218461. No specific roles are currently advertised."
     answer="Living With Arthritis (UK registered charity 1218461) is not currently advertising specific volunteer roles. You can express interest by emailing info@livingwitharthritis.org.uk with your skills and availability; this does not guarantee a role, training or expenses."
+    intro={<>
+        <p>We are not advertising specific volunteer roles at the moment. You can still put your name forward, and this page explains how.</p>
+        <h2>Expressing interest</h2>
+        <p>Email <strong>info@livingwitharthritis.org.uk</strong> with your skills and how much time you could give. Being in touch does not guarantee a role, training or expenses.</p>
+        <h2>Other ways to help now</h2>
+        <ul>
+          <li><strong>Tell us where a guide did not answer your question.</strong> That is how the next guides get chosen.</li>
+          <li><strong>Join a Connect Group</strong> and take part in the peer support that already runs.</li>
+          <li><strong>Support the research fund</strong> through our <a href="https://www.gofundme.com/f/help-fund-critical-arthritis-research">GoFundMe page</a>.</li>
+        </ul>
+      </>}
     breadcrumbs={[home, involvedCrumb, { label: "Volunteer", href: "/volunteer" }]}
     faqs={VOLUNTEER_FAQS}
     relatedLinks={[
@@ -244,10 +283,27 @@ const TRIALS_FAQS: StubPageFAQ[] = [
 
 export const ClinicalTrialsStub = () => (
   <StubPage
+    indexable
     slug="research/clinical-trials"
     title="Arthritis Clinical Trials in the UK: How to Find & Join"
     description="Plain-English guide to UK arthritis clinical trials — how they work, how to find one near you, what to expect, your rights, and how trials are kept safe."
     answer="UK arthritis clinical trials test new treatments under strict ethical oversight by the MHRA and research ethics committees. The Be Part of Research portal (NIHR) lists active studies you can search by condition and location. You can withdraw at any time without affecting your care."
+    intro={<>
+        <p>A clinical trial tests whether a treatment works and how it compares with current care. Taking part is a choice you can change your mind about.</p>
+        <h2>How trials are kept safe</h2>
+        <p>Every UK trial needs approval from a research ethics committee and, for medicines, from the MHRA. You are given written information and the chance to ask questions before you agree, and you sign a consent form.</p>
+        <h2>How to find one</h2>
+        <ul>
+          <li><strong>Be Part of Research</strong> (NIHR) lists studies you can search by condition and by where you live.</li>
+          <li><strong>Your hospital team.</strong> Rheumatology departments can tell you what is running locally.</li>
+        </ul>
+        <h2>Your rights</h2>
+        <ul>
+          <li>You can withdraw at any time without affecting your care.</li>
+          <li>You can ask what will happen to your data and who will see it.</li>
+          <li>You can ask about the time and appointments involved before you agree.</li>
+        </ul>
+      </>}
     breadcrumbs={[home, researchCrumb, { label: "Clinical Trials", href: "/research/clinical-trials" }]}
     faqs={TRIALS_FAQS}
     relatedLinks={[
@@ -270,6 +326,7 @@ const GRANTS_FAQS: StubPageFAQ[] = [
 
 export const GrantsStub = () => (
   <StubPage
+    indexable
     slug="research/grants"
     title="Arthritis Research Grant Opportunities"
     description="UK seed grants (£1k–£5k) for early-stage arthritis research with strong patient involvement — open to academic, clinical and patient-organisation co-applicants."

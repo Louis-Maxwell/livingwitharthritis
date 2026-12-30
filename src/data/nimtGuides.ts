@@ -29,10 +29,10 @@ export const GOV_MR = { name: "GOV.UK: Mandatory reconsideration", url: "https:/
 
 export const PIP_ASSESSMENT_PAGE: AnswerGuideCopy = {
   path: "/guides/pip-assessment-arthritis",
-  title: "How Does the PIP Assessment Work for Arthritis? (UK)",
+  title: "PIP Assessment for Arthritis: 12 Activities and Points (UK)",
   h1: "How does the PIP assessment work for arthritis?",
   breadcrumb: "PIP assessment and arthritis",
-  description: "How the PIP assessment works with arthritis: the 12 activities, points, the 'reliably' test, what happens on the day and explaining flares.",
+  description: "PIP assessment with arthritis: the 12 activities, how points add up to the standard or enhanced rate, what ‘reliably’ means and how to describe a flare.",
   answer: "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably.",
   updatedAt: CHECKED,
   sourceLabel: "GOV.UK pages",
