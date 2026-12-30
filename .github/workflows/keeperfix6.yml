@@ -1,0 +1,195 @@
+name: keeperfix6
+on:
+  push:
+    paths:
+      - '.github/workflows/keeperfix6.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 21e021813b56f0624a8b043deec44cacd533b7bc
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Restore the approved documents for hip, shoulder and hand, with the notes appended
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B approveddocs
+          npm ci --no-audit --no-fund
+          cat > scripts/tmp-joint-notes.ts <<'TS'
+          import merges from "../src/data/exerciseConditionMerges.json";
+          import { conditionBySlug, jointLabel } from "../src/data/exerciseConditionRecommendations.ts";
+
+          const LABEL: Record<string, string> = {
+            swimming: "swimming", yoga: "yoga", cycling: "cycling", walking: "walking",
+            "tai-chi": "tai chi", pilates: "pilates", stretching: "stretching",
+            "strength-training": "strength training",
+          };
+          const out: Record<string, { heading: string; paragraphs: string[]; links: { label: string; href: string }[]; sources: { name: string; url: string }[] }> = {};
+          for (const joint of ["back", "hip", "shoulder", "hand"] as const) {
+            const merge = (merges.joints as Record<string, { keeper: string; merged: string[] }>)[joint];
+            const paragraphs: string[] = [
+              "Arthritis is rarely the only thing going on. These notes cover how movement helps each condition, what to change before you start, and which " + jointLabel[joint].toLowerCase() + " exercises suit it best. They are general guidance, not a personal programme.",
+            ];
+            const links: { label: string; href: string }[] = [];
+            for (const slug of merge.merged) {
+              const condition = conditionBySlug.get(slug);
+              if (!condition) continue;
+              const exercises = condition.safeExercises.slice(0, 3).map((e) => LABEL[e] ?? e).join(", ");
+              paragraphs.push(
+                `${jointLabel[joint]} exercises with ${condition.name.toLowerCase()}. ${condition.whyMovementHelps} Before you start: ${condition.modifications} Exercises that usually suit it: ${exercises}.`,
+              );
+              for (const e of condition.safeExercises.slice(0, 3)) {
+                links.push({ label: `${LABEL[e] ?? e} for ${jointLabel[joint].toLowerCase()} arthritis`, href: `/exercises/${e}-for-${joint}-arthritis` });
+              }
+              if (condition.hasConditionPage) links.push({ label: `Full ${condition.name.toLowerCase()} guide`, href: `/conditions/${condition.slug}` });
+            }
+            out[joint] = { heading: `${jointLabel[joint]} exercises when you have another condition`, paragraphs, links, sources: [] };
+            console.log("SECTION", joint, paragraphs.length - 1, "conditions", links.length, "links");
+          }
+          await Bun.write("/tmp/joint-notes.json", JSON.stringify(out, null, 2));
+          TS
+          bun scripts/tmp-joint-notes.ts
+          rm -f scripts/tmp-joint-notes.ts
+          python3 - <<'PATCH'
+          import json, pathlib
+          notes = json.loads(pathlib.Path("/tmp/joint-notes.json").read_text())
+          routes = {"back": "/exercises", "hip": "/conditions/hip-arthritis", "shoulder": "/conditions/shoulder-arthritis", "hand": "/conditions/hand-arthritis"}
+
+          # 1. drop the stored bodies that were replacing the approved documents
+          def rewrite(path, drop):
+              p = pathlib.Path(path)
+              raw = p.read_text()
+              data = json.loads(raw)
+              pretty = '\n  "' in raw
+              removed = [r for r in drop if data.pop(r, None) is not None]
+              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n" if pretty else json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+              print("DROP", path, removed)
+
+          DROP = ["/conditions/hip-arthritis", "/conditions/shoulder-arthritis", "/conditions/hand-arthritis"]
+          rewrite("scripts/data/rendered-bodies.json", DROP)
+          rewrite("scripts/data/rendered-bodies.overrides.json", DROP)
+
+          # 2. append the notes section to each approved hub document
+          p = pathlib.Path("src/data/approvedHubPages.json")
+          data = json.loads(p.read_text())
+          for joint, route in routes.items():
+              hub = data[route]
+              section = notes[joint]
+              assert not any(s.get("heading") == section["heading"] for s in hub["sections"]), route
+              hub["sections"].append(section)
+              print("APPEND", route, "sections now", len(hub["sections"]))
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+          PATCH
+          python3 - <<'UNWIRE'
+          import pathlib
+          p = pathlib.Path("src/pages/ExerciseHub.tsx")
+          src = p.read_text()
+          before = src
+          src = src.replace('import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";\n', "")
+          src = src.replace('      <ExerciseConditionNotes joint="back" />\n', "")
+          assert src != before and "ExerciseConditionNotes" not in src, "unwire failed"
+          p.write_text(src)
+          print("UNWIRE removed the back notes component from the hub")
+          UNWIRE
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          python3 - <<'CHECK'
+          import html as htmlmod, json, pathlib, re, sys
+          hubs = json.loads(pathlib.Path("src/data/approvedHubPages.json").read_text())
+          routes = {"Back": "/exercises", "Hip": "/conditions/hip-arthritis", "Shoulder": "/conditions/shoulder-arthritis", "Hand": "/conditions/hand-arthritis"}
+          root = pathlib.Path("dist")
+          bad = []
+          for joint, route in routes.items():
+              f = root / route.strip("/") / "index.html"
+              if not f.exists():
+                  print("PLAIN NOFILE", joint, route); bad.append(joint); continue
+              html = htmlmod.unescape(f.read_text(errors="replace"))
+              heads = [s["heading"] for s in hubs[route]["sections"]]
+              missing = [h for h in heads if h not in html]
+              notes_heading = joint + " exercises when you have another condition"
+              n = html.count(notes_heading)
+              print("PLAIN", joint, route, "sections", len(heads), "missing", len(missing), "notes-count", n, "bytes", len(html))
+              if missing:
+                  print("   MISSING SECTIONS:", missing[:6])
+              if missing or n != 1:
+                  bad.append(joint)
+          # the other two keepers must be unaffected
+          for joint, route in {"Knee": "/guides/knee-exercises-for-osteoarthritis", "Ankle": "/exercises/ankle-arthritis-exercises"}.items():
+              f = root / route.strip("/") / "index.html"
+              html = f.read_text(errors="replace") if f.exists() else ""
+              n = html.count(joint + " exercises when you have another condition")
+              print("PLAIN", joint, route, "notes-count", n, "bytes", len(html))
+              if n < 1:
+                  bad.append(joint)
+          print("PLAIN BAD:", bad)
+          if bad:
+              sys.exit(1)
+          CHECK
+          npm run build:prerender
+          python3 - <<'CHECK2'
+          import html as htmlmod, json, pathlib, sys
+          hubs = json.loads(pathlib.Path("src/data/approvedHubPages.json").read_text())
+          routes = {"Back": "/exercises", "Hip": "/conditions/hip-arthritis", "Shoulder": "/conditions/shoulder-arthritis", "Hand": "/conditions/hand-arthritis"}
+          root = pathlib.Path("dist"); bad = []
+          for joint, route in routes.items():
+              f = root / route.strip("/") / "index.html"
+              html = htmlmod.unescape(f.read_text(errors="replace")) if f.exists() else ""
+              heads = [s["heading"] for s in hubs[route]["sections"]]
+              missing = [h for h in heads if h not in html]
+              n = html.count(joint + " exercises when you have another condition")
+              print("PRERENDER", joint, route, "missing", len(missing), "notes-count", n, "bytes", len(html))
+              if missing or n != 1:
+                  bad.append(joint)
+          print("PRERENDER BAD:", bad)
+          if bad:
+              sys.exit(1)
+          CHECK2
+          git add -A
+          git commit -m "Serve the approved hip, shoulder and hand documents again, with the condition notes appended" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push -f origin HEAD:content/restore-approved-docs; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('SECTION ' in l or 'DROP ' in l or 'APPEND ' in l or 'PLAIN ' in l or 'PRERENDER ' in l or 'BAD:' in l or 'MISSING SECTIONS' in l or 'NOFILE' in l or 'FAIL' in l or 'Tests ' in l or 'DONE_WORK' in l)]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:4000]) + '\n=====TAIL=====\n' + t[-14000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch12 || true
+          git rm -rf . --quiet || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git -c user.name=instinct-bot -c user.email=bot@livingwitharthritis.org.uk commit -m "approved doc restore log" || true
+          for i in 1 2 3; do
+            if git push -f origin HEAD:content/keeper-diag3; then break; fi
+            sleep 10
+          done
