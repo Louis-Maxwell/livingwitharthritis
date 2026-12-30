@@ -9008,6 +9008,56 @@
       "statusCode": 301
     },
     {
+      "source": "/risedronate-how-it-is-taken",
+      "destination": "/blog/risedronate-how-it-is-taken",
+      "statusCode": 301
+    },
+    {
+      "source": "/teriparatide-bone-building-injection",
+      "destination": "/blog/teriparatide-bone-building-injection",
+      "statusCode": 301
+    },
+    {
+      "source": "/zoledronic-acid-annual-infusion",
+      "destination": "/blog/zoledronic-acid-annual-infusion",
+      "statusCode": 301
+    },
+    {
+      "source": "/osteonecrosis-of-the-jaw-mronj",
+      "destination": "/blog/osteonecrosis-of-the-jaw-mronj",
+      "statusCode": 301
+    },
+    {
+      "source": "/primary-hyperparathyroidism",
+      "destination": "/blog/primary-hyperparathyroidism",
+      "statusCode": 301
+    },
+    {
+      "source": "/romosozumab-evenity",
+      "destination": "/blog/romosozumab-evenity",
+      "statusCode": 301
+    },
+    {
+      "source": "/strontium-ranelate-status",
+      "destination": "/blog/strontium-ranelate-status",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-plates-bone-density",
+      "destination": "/blog/vibration-plates-bone-density",
+      "statusCode": 301
+    },
+    {
+      "source": "/bone-turnover-markers-ctx-p1np",
+      "destination": "/blog/bone-turnover-markers-ctx-p1np",
+      "statusCode": 301
+    },
+    {
+      "source": "/renal-osteodystrophy",
+      "destination": "/blog/renal-osteodystrophy",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301
