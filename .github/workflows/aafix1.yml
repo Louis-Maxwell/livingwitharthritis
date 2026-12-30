@@ -1,0 +1,78 @@
+name: aafix1
+on:
+  push:
+    paths:
+      - '.github/workflows/aafix1.yml'
+permissions:
+  contents: write
+jobs:
+  regen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/aa-faq
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Merge main, regenerate, test, push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main
+          set +e
+          git merge origin/main --no-edit -m "Merge main into the Attendance Allowance branch"
+          for f in public/_redirects vercel.json public/sitemap.xml public/sitemap-articles.xml public/sitemap-images.xml public/search-index.json public/llms-full.txt cloudflare/worker.js src/data/prerender-routes.generated.json scripts/data/rendered-bodies.json scripts/data/rendered-bodies.overrides.json; do
+            git checkout --theirs "$f" 2>/dev/null && git add "$f" 2>/dev/null
+          done
+          LEFT=$(git diff --name-only --diff-filter=U)
+          echo "unresolved: $LEFT"
+          if [ -n "$LEFT" ]; then echo STOP; exit 1; fi
+          git commit -m "Merge main into the Attendance Allowance branch" || true
+          set -e
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          git add -A
+          git commit -m "Regenerate committed outputs for the Attendance Allowance patch" || echo "nothing to regenerate"
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          for i in 1 2 3 4; do
+            if git push origin HEAD:content/aa-faq; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('unresolved' in l or 'nothing to regenerate' in l or 'Tests ' in l or 'FAIL' in l or 'DONE_WORK' in l or 'error' in l.lower())]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:2000]) + '\n=====TAIL=====\n' + t[-12000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch14 || true
+          git rm -rf . --quiet || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git -c user.name=instinct-bot -c user.email=bot@livingwitharthritis.org.uk commit -m "aa fix log" || true
+          for i in 1 2 3; do
+            if git push -f origin HEAD:content/aa-diag; then break; fi
+            sleep 10
+          done
