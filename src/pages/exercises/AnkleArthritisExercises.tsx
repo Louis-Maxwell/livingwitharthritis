@@ -19,6 +19,7 @@ import {
   FOOT_ANKLE_QUICK_ANSWER,
   FOOT_ANKLE_TITLE,
 } from "@/data/exerciseGuides/footAnkleExercisesContent";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 /**
  * Foot and ankle arthritis exercises — UK guide (same URL as the original
@@ -109,6 +110,7 @@ export default function AnkleArthritisExercises() {
             </p>
           </aside>
 
+          <ExerciseConditionNotes joint="ankle" />
           <EducationalDisclaimerBox lastReviewed={REVIEW_RECORDS.pages["/exercises/ankle-arthritis-exercises"]} />
 
           <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(FOOT_ANKLE_BEFORE_HTML) }} />

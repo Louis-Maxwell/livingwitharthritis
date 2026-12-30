@@ -18,6 +18,7 @@ import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_SHOULDER } from "@/data/clinical/ukCitations";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import LastReviewed, { LAST_REVIEWED_ISO } from "@/components/LastReviewed";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/conditions/shoulder-arthritis`;
@@ -304,6 +305,7 @@ const ShoulderArthritis = () => (
               Read our articles
             </Link>
           </div>
+          <ExerciseConditionNotes joint="shoulder" />
           <CrossLinkBanner preset="condition" exclude="/conditions/shoulder-arthritis" title="Explore related resources" />
         </div>
       </main>

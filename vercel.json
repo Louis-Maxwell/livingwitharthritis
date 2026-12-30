@@ -9578,6 +9578,466 @@
       "statusCode": 301
     },
     {
+      "source": "/exercises/knee/for/psoriatic-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/gout",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/juvenile-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/fibromyalgia",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/lupus",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/knee-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/hand-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/shoulder-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/polymyalgia-rheumatica",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/reactive-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/hip-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/elbow-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/foot-and-ankle-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/osteoarthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/rheumatoid-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/psoriatic-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/gout",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/ankylosing-spondylitis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/juvenile-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/fibromyalgia",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/lupus",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/knee-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/hand-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/shoulder-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/reactive-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/hip-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/elbow-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/osteoarthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/rheumatoid-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/psoriatic-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/gout",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/ankylosing-spondylitis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/juvenile-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/fibromyalgia",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/lupus",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/knee-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/hand-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/shoulder-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/polymyalgia-rheumatica",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/reactive-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/hip-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/elbow-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/osteoarthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/rheumatoid-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/psoriatic-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/gout",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/ankylosing-spondylitis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/juvenile-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/fibromyalgia",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/lupus",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/knee-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/hand-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/shoulder-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/polymyalgia-rheumatica",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/reactive-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/hip-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/elbow-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/osteoarthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/rheumatoid-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/psoriatic-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/gout",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/ankylosing-spondylitis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/juvenile-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/fibromyalgia",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/lupus",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/knee-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/hand-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/shoulder-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/polymyalgia-rheumatica",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/reactive-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/hip-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/elbow-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/foot-and-ankle-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/osteoarthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/rheumatoid-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/psoriatic-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/gout",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/ankylosing-spondylitis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/juvenile-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/fibromyalgia",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/lupus",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/knee-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/hand-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/shoulder-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/polymyalgia-rheumatica",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/reactive-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/hip-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/elbow-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/foot-and-ankle-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
       "source": "/arthritis-support/:city/:condition",
       "destination": "/arthritis-support/:city",
       "statusCode": 301

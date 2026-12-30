@@ -11,6 +11,7 @@ import prerenderRoutes from "@/data/prerender-routes.generated.json";
 import blogSlugsGenerated from "@/data/blog-slugs.generated.json";
 import { ukCities } from "@/data/ukCities";
 import { CITY_SERVICE_SLUGS, services as CITY_SERVICE_TOPICS } from "@/data/city-services";
+import exerciseConditionMerges from "@/data/exerciseConditionMerges.json";
 import {
   TRANSLATED_BASE_PATHS,
   detectLangFromPath,
@@ -368,6 +369,16 @@ function resolveOnce(path: string): string | null {
   const cityHub = path.match(/^\/arthritis-support\/([^/]+)$/);
   if (cityHub && cityHub[1] !== "index" && !CITY_SLUGS.has(cityHub[1])) {
     return cityHubOrIndex(cityHub[1]);
+  }
+
+  // Exercise×condition pages merged into their joint keeper (30 Dec 2026):
+  // the unindexed combinations 301 to the keeper, the four indexed stay live.
+  const exerciseCondition = path.match(/^\/exercises\/([^/]+)\/for\/([^/]+)$/);
+  if (exerciseCondition) {
+    const merge = (exerciseConditionMerges.joints as Record<string, { keeper: string; merged: string[] }>)[
+      exerciseCondition[1]
+    ];
+    if (merge && merge.merged.includes(exerciseCondition[2])) return merge.keeper;
   }
 
   const exerciseSlug = path.match(/^\/exercises\/([^/]+)$/);

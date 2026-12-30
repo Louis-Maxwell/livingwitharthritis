@@ -22,6 +22,7 @@ import RecommendedNextStep from "@/components/RecommendedNextStep";
 import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -345,6 +346,7 @@ export default function KneeExercisesForOsteoarthritis() {
           <RoutineBuilder />
           <WhatsAppShare path="/guides/knee-exercises-for-osteoarthritis" title="Knee osteoarthritis exercises: 8-move home routine" />
           <JointVisualizer joint="knee" />
+          <ExerciseConditionNotes joint="knee" />
           <ArticleCitations citations={CITATIONS_KNEE_EXERCISES} />
           <EducationalDisclaimerBox lastReviewed="2026-12-28" />
           <TopicClusterNav path="/guides/knee-exercises-for-osteoarthritis" />
