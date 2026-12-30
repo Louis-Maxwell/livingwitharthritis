@@ -1,5 +1,5 @@
 {
-  "blogArticleCount": 610,
+  "blogArticleCount": 620,
   "wordCounts": {
     "30-day-arthritis-pain-reduction-challenge": 2028,
     "access-to-work-scheme-arthritis-guide": 2363,
@@ -113,6 +113,7 @@
     "blue-badge-arthritis-scotland": 1255,
     "blue-badge-frailty-arthritis-uk": 2259,
     "bone-protection-steroids-arthritis-frailty-uk": 1173,
+    "bone-turnover-markers-ctx-p1np": 1066,
     "budget-friendly-arthritis-diet-plan-uk-families": 1674,
     "building-strength-resilience-exercise-frailty-prevention": 1793,
     "bunions-arthritis-frailty-shoes-uk": 529,
@@ -394,6 +395,7 @@
     "orthotics-insoles-arthritis-frailty-uk": 400,
     "osteoarthritis-symptoms-uk": 1137,
     "osteomalacia-symptoms-treatment": 365,
+    "osteonecrosis-of-the-jaw-mronj": 1117,
     "osteopenia-food-calcium-vitamin-d": 1810,
     "osteopenia-or-osteoporosis-difference": 2047,
     "osteopenia-questions-to-ask-at-appointment": 1805,
@@ -438,6 +440,7 @@
     "pressure-cushion-arthritis-frailty-uk": 2357,
     "preventing-falls-at-home": 1944,
     "preventing-knee-osteoarthritis-uk": 1050,
+    "primary-hyperparathyroidism": 1137,
     "private-rheumatology-in-the-uk-when-its-worth-considering": 1362,
     "private-treatment-costs-uk-arthritis": 2105,
     "protein-painful-joints-frailty-uk": 1071,
@@ -458,6 +461,7 @@
     "relationships-chronic-pain-arthritis": 1014,
     "reliable-websites-arthritis-pain-guidance": 1691,
     "remote-gp-apps-arthritis-frailty-uk": 405,
+    "renal-osteodystrophy": 1201,
     "repeat-prescriptions-arthritis-frailty-uk": 2450,
     "resistance-band-workouts-arthritis": 2144,
     "resistance-training-arthritis-longevity": 1027,
@@ -471,6 +475,8 @@
     "rheumatology-clinic-frail-older-adult-uk": 1442,
     "rheumatology-waiting-times-uk": 1526,
     "rise-recline-chair-arthritis-frailty-uk": 705,
+    "risedronate-how-it-is-taken": 1540,
+    "romosozumab-evenity": 1068,
     "running-with-arthritis-knees-and-hips": 1196,
     "rural-living-arthritis-frailty-uk": 3260,
     "safe-arthritis-exercises-at-home": 1558,
@@ -529,6 +535,7 @@
     "strength-training-on-biologics-is-it-safe": 1375,
     "strength-training-with-arthritis-is-it-safe": 1578,
     "stretching-with-arthritis-safe-beginner-routine": 1440,
+    "strontium-ranelate-status": 1056,
     "sudden-joint-swelling-causes-and-when-to-seek-help": 912,
     "sulfasalazine-for-arthritis-what-to-expect": 1694,
     "support-friend-diagnosed-lupus": 1248,
@@ -548,6 +555,7 @@
     "talking-to-your-partner-about-arthritis": 2725,
     "tapering-biologics-what-the-latest-trials-show": 1378,
     "tens-machines-arthritis-uk": 575,
+    "teriparatide-bone-building-injection": 1183,
     "thumb-base-osteoarthritis-frailty-daily-grip-uk": 389,
     "thumb-base-pain-early-hand-arthritis": 1192,
     "toe-arthritis-symptoms-causes-and-daily-management": 1894,
@@ -568,6 +576,7 @@
     "university-with-arthritis-disability-support-and-dsa": 1309,
     "uti-confusion-arthritis-frailty-uk": 1205,
     "vaccines-on-dmards-and-biologics-uk-guide": 1748,
+    "vibration-plates-bone-density": 1122,
     "virtual-physiotherapy-for-arthritis-how-it-works": 1703,
     "vision-falls-arthritis-frailty-uk": 489,
     "vitamin-d-and-arthritis-why-it-matters-uk": 2229,
@@ -610,6 +619,7 @@
     "yoga-ankylosing-spondylitis-stiffness": 1243,
     "yoga-for-arthritis": 1226,
     "your-arthritis-care-team-who-does-what": 1200,
-    "your-workplace-rights-with-arthritis-the-equality-act-2010": 1516
+    "your-workplace-rights-with-arthritis-the-equality-act-2010": 1516,
+    "zoledronic-acid-annual-infusion": 1395
   }
 }
