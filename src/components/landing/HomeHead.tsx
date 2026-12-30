@@ -39,10 +39,10 @@ export default function HomeHead() {
 
   return (
     <Helmet>
-      <title>Arthritis Advice, Exercises & Support | Living With Arthritis</title>
+      <title>Living With Arthritis | Advice, Exercises & Support</title>
       <meta
         name="description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
       />
       <meta
         name="robots"
@@ -52,19 +52,19 @@ export default function HomeHead() {
       <meta property="og:url" content={SITE_URL + "/"} />
       <meta
         property="og:title"
-        content="Arthritis Advice, Exercises & Support | Living With Arthritis"
+        content="Living With Arthritis | Advice, Exercises & Support"
       />
       <meta
         name="twitter:title"
-        content="Arthritis Advice, Exercises & Support | Living With Arthritis"
+        content="Living With Arthritis | Advice, Exercises & Support"
       />
       <meta
         property="og:description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
       />
       <meta
         name="twitter:description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline."
       />
       <meta property="og:image" content={`${SITE_URL}/og/landing-share.png`} />
       <meta property="og:image:secure_url" content={`${SITE_URL}/og/landing-share.png`} />

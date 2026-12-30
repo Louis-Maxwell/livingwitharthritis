@@ -1494,8 +1494,8 @@ function writeRouteFiles() {
   }
   // collectRoutes excludes the root: enrich its English signals separately.
   const rootData = {
-    title: 'Arthritis Advice, Exercises & Support | Living With Arthritis',
-    description: 'Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.',
+    title: 'Living With Arthritis | Advice, Exercises & Support',
+    description: 'Living With Arthritis is a registered charity (1218461) offering free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
   // Root is excluded from collectRoutes, so it never received the static
