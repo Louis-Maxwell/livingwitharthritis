@@ -1,0 +1,81 @@
+name: stuball14
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball14.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/six-page-snippets
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Sync the benefits head, move the pinned word count, hold the NSAID description
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          python3 - <<'PY'
+          import pathlib
+          tf = pathlib.Path("src/lib/__tests__/aeo-faq-parity-dec20.test.ts")
+          t = tf.read_text()
+          old = "expect(words(aeo.answer)).toBe(69);"
+          new = "expect(words(aeo.answer)).toBe(44);"
+          assert t.count(old) == 1, "word count assertion anchor"
+          t = t.replace(old, new)
+          old_title = "benefits-pip: 51-word Quick Answer identical visible and static, FAQs match visible set"
+          new_title = "benefits-pip: 44-word Quick Answer identical visible and static, FAQs match visible set"
+          if t.count(old_title) == 1:
+              t = t.replace(old_title, new_title)
+          tf.write_text(t)
+          print("pinned benefits answer word count moved to 44")
+
+          pj = pathlib.Path("src/content/blog/posts/nsaid-stomach-protection-when-you-need-a-ppi.json")
+          t = pj.read_text()
+          cur = "If you take an oral NSAID such as ibuprofen for osteoarthritis, NICE advises offering a proton pump inhibitor (PPI) such as omeprazole at the same time. Who is at higher risk of an ulcer, and why."
+          live = "If you take an oral NSAID such as ibuprofen for osteoarthritis, NICE advises offering a PPI such as omeprazole at the same time. Who has higher ulcer risk."
+          assert t.count(cur) == 1, "nsaid description anchor"
+          pj.write_text(t.replace(cur, live))
+          print("NSAID description left as it is live, pending the decision")
+          PY
+          bun scripts/sync-pip-guide-head.ts
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Sync the benefits head data, move the pinned answer length and hold the NSAID description" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/six-page-snippets
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch42 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball14-diag || true
