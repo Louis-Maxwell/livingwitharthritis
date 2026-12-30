@@ -203,13 +203,11 @@ const STATIC_EXCLUDE = new Set([
   // service claims and editorial content have been approved.
   // /events and /volunteer returned to noindex 24 Dec 2026: no current
   // events programme or open volunteer roles are published, so they must
-  // not be advertised. /guides/insurance-coverage, /advocacy and /research
-  // remain indexable. The routes below are noindex drafts.
+  // not be advertised. /guides/insurance-coverage, /advocacy, /research,
+  // /tools/find-specialist, /research/clinical-trials and /research/grants
+  // are indexable, so they stay in the sitemap.
   "/events",
   "/volunteer",
-  "/tools/find-specialist",
-  "/research/clinical-trials",
-  "/research/grants",
 ]);
 
 // Prefix-based exclusions for entire route trees that must never appear in
