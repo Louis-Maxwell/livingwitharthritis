@@ -1,0 +1,106 @@
+name: stuball8
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball8.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Apply the approved PIP opening and settle the generated files
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B pipopening
+          python3 - <<'PY'
+          import json, pathlib
+          OLD = "After you send the 'How your disability affects you' form, DWP may ask a health professional to assess you by phone, video, at home or at a centre, usually for about an hour. They score 12 activities. 8 points gets the standard rate and 12 the enhanced rate of each part. You must be able to do each task reliably."
+          NEW = "At a PIP assessment you describe how arthritis affects you across 10 daily living and 2 mobility activities. A health professional recommends the points and DWP makes the decision. You need 8 points for the standard rate and 12 for the enhanced rate of each part."
+          PARA = "The test is whether you can do each activity safely, to an acceptable standard, repeatedly and in a reasonable time. It looks at what applies on more than half of the days over a 12-month period, so describe the good days and the bad days and say how often each happens."
+          print("answer words:", len(NEW.split()))
+
+          nimt = pathlib.Path("src/data/nimtGuides.ts")
+          t = nimt.read_text()
+          assert t.count(OLD) == 1, "nimt answer anchor"
+          nimt.write_text(t.replace(OLD, NEW))
+          print("nimtGuides answer updated")
+
+          head = pathlib.Path("scripts/ai-head-data.json")
+          h = head.read_text()
+          assert h.count(OLD) == 1, "head answer anchor"
+          head.write_text(h.replace(OLD, NEW))
+          print("head answer updated")
+
+          page = pathlib.Path("src/pages/guides/PipAssessmentArthritis.tsx")
+          p = page.read_text()
+          shell = '<AnswerGuideShell page={PIP_ASSESSMENT_PAGE} badge="Benefits">\n'
+          assert p.count(shell) == 1, "shell anchor"
+          assert PARA not in p, "paragraph already present"
+          p = p.replace(shell, shell + "      <p>\n        " + PARA + "\n      </p>\n")
+          page.write_text(p)
+          print("approved paragraph added under the answer")
+
+          over = pathlib.Path("scripts/data/rendered-bodies.overrides.json")
+          d = json.loads(over.read_text())
+          key = "/guides/pip-assessment-arthritis"
+          body = d[key]
+          assert body.count("<p>" + OLD + "</p>") == 1, "served body answer anchor"
+          body = body.replace("<p>" + OLD + "</p>", "<p>" + NEW + "</p> <p>" + PARA + "</p>")
+          d[key] = body
+          over.write_text(json.dumps(d, indent=2) + "\n")
+          print("served body updated")
+          PY
+          python3 - <<'PY2'
+          import pathlib
+          g = pathlib.Path("scripts/generate-sitemap.ts")
+          s = g.read_text()
+          old_block = '  "/events",\n  "/volunteer",\n  "/tools/find-specialist",\n  "/research/clinical-trials",\n  "/research/grants",\n});'
+          new_block = '  "/events",\n  "/volunteer",\n});'
+          assert s.count(old_block) == 1, "sitemap exclusion block anchor"
+          s = s.replace(old_block, new_block)
+          old_note = "  // not be advertised. /guides/insurance-coverage, /advocacy and /research\n  // remain indexable. The routes below are noindex drafts."
+          new_note = "  // not be advertised. /guides/insurance-coverage, /advocacy, /research,\n  // /tools/find-specialist, /research/clinical-trials and /research/grants\n  // are indexable, so they stay in the sitemap."
+          assert s.count(old_note) == 1, "sitemap comment anchor"
+          s = s.replace(old_note, new_note)
+          g.write_text(s)
+          print("sitemap exclusion list updated: the three promoted pages now enter the sitemap")
+          PY2
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== status before commit ==="
+          git status --porcelain | head -40
+          git add -A
+          git commit -m "Use the approved PIP opening answer, and let the three promoted pages into the sitemap" || echo "nothing to commit"
+          git push -f origin HEAD:content/pip-opening-correction
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch36 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball8-diag || true
