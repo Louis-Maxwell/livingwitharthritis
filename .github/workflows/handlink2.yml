@@ -1,0 +1,71 @@
+name: handlink2
+on:
+  push:
+    paths:
+      - '.github/workflows/handlink2.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/hand-guide-links
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Regenerate in the order the integrity gate expects, then push
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          npm ci --no-audit --no-fund
+          npm run sitemap
+          node scripts/generate-search-index.mjs
+          node scripts/generate-llms-full.mjs
+          node scripts/sync-host-redirects.mjs
+          npm run content:generate
+          echo "=== git status after final generate ==="
+          git status --porcelain | head -20
+          npx vitest run
+          npm run lint
+          npx tsc --noEmit -p tsconfig.app.json
+          npm run build
+          echo "=== git status after build ==="
+          git status --porcelain | head -20
+          npm run content:generate
+          echo "=== git status final ==="
+          git status --porcelain | head -20
+          git add -A
+          git commit -m "Regenerate the sitemap in the order the integrity gate checks" || echo "nothing to commit"
+          for i in 1 2 3 4; do
+            if git push origin HEAD:content/hand-guide-links; then break; fi
+            sleep 10
+          done
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          set -e
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          python3 - <<'DIAG'
+          import pathlib
+          t = pathlib.Path('/tmp/diag.txt').read_text(errors='replace')
+          keep = [l for l in t.splitlines() if ('git status' in l or l.strip().startswith('M ') or 'Tests ' in l or 'FAIL' in l or 'DONE_WORK' in l or 'nothing to commit' in l or 'error' in l.lower())]
+          pathlib.Path('/tmp/diag-cut.txt').write_text('\n'.join(keep[:2000]) + '\n=====TAIL=====\n' + t[-12000:])
+          DIAG
+          git fetch origin || true
+          git checkout --orphan diagbranch24 || true
+          git rm -rf . || true
+          cp /tmp/diag-cut.txt diag.txt
+          git add -f diag.txt
+          git commit -m diag || true
+          git push -f origin HEAD:content/handlink2-diag
