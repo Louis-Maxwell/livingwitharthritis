@@ -1,5 +1,5 @@
 import { buildArticleVisuals } from "../src/lib/articleImagePresentation.mjs";
-import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
+import { APPROVED_HUB_HEADS, preferRenderedBody } from "./lib/approved-hubs.mjs";
 // Post-build: emit per-route static HTML with the correct
 // <meta property="og:url">, titles, descriptions, FAQ JSON-LD and
 // unique article bodies so non-JS crawlers (Semrush, Bing, social
@@ -650,6 +650,15 @@ function withRouteOgImage(route, data) {
   return ogImage ? { ...data, ogImage } : data;
 }
 
+// Hub routes skip withRenderedBody (their head data comes from the approved
+// JSON), so a hub whose React page renders extra blocks kept a static body
+// that did not match the page. For the routes in PREFER_SNAPSHOT_BODY the
+// captured rendered body is the faithful one.
+function withHubRenderedBody(route, data) {
+  const next = preferRenderedBody(route, data, RENDERED_BODIES, PREFER_SNAPSHOT_BODY);
+  return next === data ? data : { ...next, bodyHtml: unwrapUnknownLinks(next.bodyHtml) };
+}
+
 function headDataForRaw(route, override) {
   const cardiac = readJson(resolve("src/data/cardiacBookletRelease.json"));
   if (route === cardiac.path) {
@@ -664,7 +673,7 @@ function headDataForRaw(route, override) {
     };
   }
 
-  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, APPROVED_HUB_HEADS[route]);
+  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, withHubRenderedBody(route, APPROVED_HUB_HEADS[route]));
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (route === "/blog" && data) {
