@@ -15,7 +15,6 @@ import {
 } from "./exerciseConditionRecommendations.ts";
 import { exerciseJointPages } from "./exerciseJointMatrix.ts";
 import { EXERCISE_EMERGENCY_ADVICE, EXERCISE_ROUTINE_ADVICE, EXERCISE_URGENT_ADVICE } from "./exerciseSafety.ts";
-import { CITY_SERVICE_SLUGS, getCityService, serviceLabel, type ServiceSlug } from "./city-services.ts";
 import { GLOSSARY_CONTENT } from "./glossary-content.ts";
 import { buildExerciseConditionFaqs, type KneeCopy } from "./exerciseConditionFaqs.ts";
 
@@ -165,49 +164,6 @@ function exerciseConditionContent(
   };
 }
 
-function cityServiceContent(
-  citySlug: string,
-  serviceSlug: ServiceSlug,
-  cityPilot: Record<string, CityPilotShape> = {},
-): StaticFamilyContent | null {
-  const data = getCityService(citySlug, serviceSlug);
-  if (!data) return null;
-  const { city, service, content } = data;
-  const pilot = cityPilot[city.slug];
-  // The city-service templates name specific local services and private price
-  // ranges that have not all been verified, so the crawler-first body states
-  // only what is sourced: the checked pilot content for the five cities that
-  // have it, plus generic practical steps. The named list stays on the hydrated
-  // page for the editorial check that is still outstanding.
-  const localGuidance = pilot
-    ? `<p>For what this site lists for ${esc(city.name)}, see <a href="/arthritis-support/${esc(city.slug)}">arthritis support in ${esc(city.name)}</a>. Services, referral routes and costs change, so confirm current details with the provider or your GP surgery.</p>`
-    : `<p>Services, referral routes and costs change, and this page does not list individual local providers. Ask your GP surgery or the local ${esc(city.localTrust)} rheumatology service what is currently available in ${esc(city.name)}, or see <a href="/arthritis-support/${esc(city.slug)}">arthritis support in ${esc(city.name)}</a>.</p>`;
-  const bodyHtml = [
-    `<p>${esc(content.intro)}</p>`,
-    `<h2>Practical steps</h2><ul>${content.tips.map((tip) => `<li>${esc(tip)}</li>`).join("")}</ul>`,
-    `<p>${esc(content.localStats)}</p>`,
-    pilot
-      ? `<h2>${esc(pilot.heading)}</h2>${pilot.paragraphs.map((para) => `<p>${esc(para)}</p>`).join("")}<p>${esc(pilot.referralNote)}</p>`
-      : "",
-    localGuidance,
-    `<h2>When to get help</h2><p>${esc(EXERCISE_URGENT_ADVICE)}</p><p>${esc(EXERCISE_EMERGENCY_ADVICE)}</p>`,
-    wordsExplained(["physiotherapy-triage", "musculoskeletal", "self-referral", "flare"]),
-    processBlock(),
-    FEEDBACK_BLOCK,
-  ]
-    .filter(Boolean)
-    .join("");
-  const siblingServices = (Object.keys(serviceLabel) as ServiceSlug[])
-    .filter((s) => s !== service)
-    .slice(0, 3)
-    .map((s) => ({ path: `/uk/${city.slug}/${s}`, title: `${serviceLabel[s]} for arthritis in ${city.name}` }));
-  return {
-    bodyHtml,
-    sources: pilot?.sources?.length ? pilot.sources : [NHS_SERVICES],
-    relatedLinks: [{ path: `/arthritis-support/${city.slug}`, title: `Arthritis support in ${city.name}` }, ...siblingServices],
-  };
-}
-
 function glossaryContent(slug: string): StaticFamilyContent | null {
   const entry = GLOSSARY_CONTENT[slug];
   if (!entry) return null;
@@ -243,10 +199,6 @@ export function familyStaticContent(
     const cond = conditionBySlug.get(exercise[2]);
     if (!jointSlugs.includes(joint) || !cond) return null;
     return exerciseConditionContent(joint, cond, options.kneeCopy);
-  }
-  const city = /^\/uk\/([^/]+)\/([^/]+)$/.exec(route);
-  if (city && CITY_SERVICE_SLUGS.includes(city[1])) {
-    return cityServiceContent(city[1], city[2] as ServiceSlug, options.cityPilot);
   }
   const glossary = /^\/glossary\/([^/]+)$/.exec(route);
   if (glossary) return glossaryContent(glossary[1]);

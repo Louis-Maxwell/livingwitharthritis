@@ -309,17 +309,6 @@ function blogArchiveHeadData() {
   };
 }
 
-// /uk/:city/:service pages are real, indexable content (Maxwell, 16 Dec
-// 2026). Parse the service matrix from its TS source (plain node cannot
-// import the .ts data module directly).
-const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
-const UK_SERVICE_CITY_SLUGS = new Set(
-  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
-);
-const UK_SERVICE_LABELS = Object.fromEntries(
-  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
-);
-
 const APPROVED_KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
 const EX_COND_SRC = readFileSync(resolve("src/data/exerciseConditionRecommendations.ts"), "utf8");
 const EX_COND_JOINT_LABELS = Object.fromEntries(
@@ -417,26 +406,6 @@ function baseHeadDataFor(route, override) {
       }
     }
     return NOT_FOUND_HEAD;
-  }
-  // /uk/:city/:service pages are real indexable content (16 Dec 2026);
-  // unknown city or service combos keep the not-found head.
-  const ukServiceMatch = /^\/uk\/([^/]+)\/([^/]+)$/.exec(route);
-  if (ukServiceMatch) {
-    const [, ukCitySlug, ukServiceSlug] = ukServiceMatch;
-    const ukCity = CITY_HUBS.find((c) => c.slug === ukCitySlug);
-    const ukServiceLabel = UK_SERVICE_LABELS[ukServiceSlug];
-    if (!ukCity || !UK_SERVICE_CITY_SLUGS.has(ukCitySlug) || !ukServiceLabel) {
-      return NOT_FOUND_HEAD;
-    }
-    return {
-      title: fitSeoTitle(`${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`, { brand: false }),
-      description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
-      question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
-      answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
-      breadcrumb: `${ukServiceLabel} in ${ukCity.name}`,
-      breadcrumbParent: { name: ukCity.name, item: `/arthritis-support/${ukCity.slug}` },
-      noindex: false,
-    };
   }
   // /exercises/:joint/for/:condition pages are real indexable content
   // (16 Dec 2026); heads mirror ExerciseConditionPage. Unknown combos keep
@@ -770,8 +739,8 @@ function headDataForRaw(route, override) {
 const KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
 const CITY_PILOT_DATA = readJson(resolve("src/data/city-pilot.json"));
 /**
- * Programmatic families (/exercises/:joint/for/:condition, /uk/:city/:service,
- * /glossary/:term) shipped only an answer capsule plus a link list in their
+ * Programmatic families (/exercises/:joint/for/:condition, /glossary/:term)
+ * shipped only an answer capsule plus a link list in their
  * first response, so crawlers saw a thin shell while readers saw a full page.
  * Add the same data-driven body the React page renders. Idempotent: the block
  * is only added when the route's own body does not already carry it.
@@ -911,18 +880,13 @@ function headDataForInner(route, override) {
 
 function augmentRelatedLinks(route, data) {
   if (!data || data.noindex) return data;
-  const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
   const children = LINKABLE_PATHS.filter((path) =>
     (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
     (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
     // Exercise condition variants have no /exercises/<joint> hub route, so
     // the exercises hub is their parent in the static link graph.
-    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)) ||
-    // City service pages live under /uk/<city>/<topic> while their hub is
-    // /arthritis-support/<city> (write-city-hub-html.mjs adds the same
-    // links, as it overwrites city hub documents after this step).
-    (cityHub && path.startsWith(`/uk/${cityHub[1]}/`)));
+    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)));
   const extra = [
     ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
     ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),

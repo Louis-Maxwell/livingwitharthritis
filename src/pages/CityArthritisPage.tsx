@@ -14,7 +14,7 @@ import { distinctSeoTitle } from "@/lib/technicalSeo.mjs";
 import { ukCities } from "@/data/ukCities";
 import { CITY_PILOT, CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { arthritisConditions } from "@/data/arthritisConditions";
-import { CITY_SERVICE_SLUGS, serviceLabel, services } from "@/data/city-services";
+import { CITY_SERVICE_SLUGS, getCityService, serviceLabel, services } from "@/data/city-services";
 import { MapPin, Hospital, Phone, BookOpen, ArrowRight, Users, Dumbbell, Apple, Heart, Stethoscope, Timer } from "lucide-react";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -308,26 +308,40 @@ const CityArthritisPage = () => {
           </section>
 
 
-          {/* City service guides — visible parity with the static hub
-              document, which links /uk/<city>/<topic> for the 26 cities
-              that have service pages (src/data/city-services.ts). */}
+          {/* City services — the four /uk/<city>/<service> pages were merged
+              into this hub on 29 Dec 2026 (Google crawled all 99 and indexed
+              none). Each service's substance lives here now and the old
+              addresses 301 to this page. */}
           {CITY_SERVICE_SLUGS.includes(cityData.slug) && (
           <section className="mb-8" aria-labelledby="city-services-heading">
             <h2 id="city-services-heading" className="text-xl font-semibold text-foreground mb-4">
               Arthritis services and support in {cityData.name}
             </h2>
-            <div className="grid sm:grid-cols-2 gap-3">
-              {services.map((service) => (
-                <Link
-                  key={service}
-                  to={`/uk/${cityData.slug}/${service}`}
-                  className="bg-card border border-border rounded-xl p-4 hover:border-primary/50 hover:shadow-sm transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
-                >
-                  <span className="font-semibold text-foreground text-sm underline underline-offset-4">
-                    {serviceLabel[service]} for arthritis in {cityData.name}
-                  </span>
-                </Link>
-              ))}
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              Four routes cover most of what people in {cityData.name} ask us about. Each section below
+              names the local services to ask for and links to the national guide that explains it in full.
+            </p>
+            <div className="space-y-6">
+              {services.map((service) => {
+                const content = getCityService(cityData.slug, service)?.content;
+                if (!content) return null;
+                return (
+                  <div key={service} className="bg-card border border-border rounded-xl p-5">
+                    <h3 className="font-semibold text-foreground mb-2">
+                      {serviceLabel[service]} in {cityData.name}
+                    </h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed mb-3">{content.summary}</p>
+                    <ul className="list-disc pl-5 space-y-1 text-sm text-muted-foreground mb-3">
+                      {content.tips.slice(0, 3).map((tip) => (
+                        <li key={tip}>{tip}</li>
+                      ))}
+                    </ul>
+                    <Link to={content.ctaPath} className="text-sm text-primary hover:underline inline-flex min-h-11 items-center gap-1">
+                      {content.ctaLabel} <ArrowRight aria-hidden="true" className="w-3 h-3" />
+                    </Link>
+                  </div>
+                );
+              })}
             </div>
           </section>
           )}
