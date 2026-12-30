@@ -1,0 +1,126 @@
+name: stuball9
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball9.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/hand-guide-links
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Bring the branch up to main and settle the generated files
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main
+          git merge --no-ff --no-edit origin/main || true
+          if git ls-files -u | grep -q .; then
+            echo "=== conflicts ==="
+            git ls-files -u | awk '{print $4}' | sort -u
+            for f in public/sitemap.xml public/llms-full.txt scripts/ai-head-data.json public/sitemap-index.xml; do
+              git checkout --theirs -- "$f" 2>/dev/null || true
+              git add "$f" 2>/dev/null || true
+            done
+            if git ls-files -u | grep -q .; then
+              echo "UNRESOLVED CONFLICTS"
+              git merge --abort
+              exit 1
+            fi
+            git commit --no-edit
+          fi
+          python3 - <<'PY3'
+          import pathlib
+          g = pathlib.Path("scripts/generate-sitemap.ts")
+          s = g.read_text()
+          for route in ['  "/tools/find-specialist",\n', '  "/research/clinical-trials",\n', '  "/research/grants",\n']:
+              assert s.count(route) == 1, route
+              s = s.replace(route, "")
+          old_note = "  // not be advertised. /guides/insurance-coverage, /advocacy and /research\n  // remain indexable. The routes below are noindex drafts."
+          new_note = "  // not be advertised. /guides/insurance-coverage, /advocacy, /research,\n  // /tools/find-specialist, /research/clinical-trials and /research/grants\n  // are indexable, so they stay in the sitemap."
+          if s.count(old_note) == 1:
+              s = s.replace(old_note, new_note)
+          else:
+              print("note anchor not found, left as is")
+          g.write_text(s)
+          print("the three promoted pages are no longer held out of the sitemap")
+          PY3
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== status before commit ==="
+          git status --porcelain | head -40
+          git add -A
+          git commit -m "Merge main, settle the generated files and let the three promoted pages into the sitemap" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass3 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass3"
+          git push origin HEAD:content/hand-guide-links
+          echo DONE_WORK
+      - name: Drop "small" from our own grants wording and re-snapshot the grants body
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out2.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git fetch origin main
+          git checkout -B grantswording origin/main
+          python3 - <<'PY4'
+          import pathlib
+          p = pathlib.Path("src/pages/stubs/index.tsx")
+          s = p.read_text()
+          a = "We provide small seed grants and patient-and-public-involvement (PPI) support"
+          b = "We provide seed grants and patient-and-public-involvement (PPI) support"
+          c = "We award small seed grants (typically \u00a31,000\u2013\u00a35,000)"
+          d = "We award seed grants (typically \u00a31,000\u2013\u00a35,000)"
+          assert s.count(a) == 1, "faq anchor"
+          assert s.count(c) == 1, "answer anchor"
+          s = s.replace(a, b).replace(c, d)
+          p.write_text(s)
+          print("removed the word small from our own grants wording")
+          PY4
+          npx playwright install --with-deps chromium
+          npm run build
+          node scripts/snapshot-rendered-bodies.mjs /research/grants
+          npm run content:generate
+          echo "=== grants pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Drop the word small from our own grants wording and re-snapshot the grants page body" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== grants pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/grants-wording
+          echo DONE_GRANTS
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch37 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball9-diag || true
