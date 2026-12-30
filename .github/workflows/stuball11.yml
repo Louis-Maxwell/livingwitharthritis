@@ -1,0 +1,74 @@
+name: stuball11
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball11.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Sitemap entries and a served body for the three promoted pages
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          git checkout -B promotedstubs
+          python3 - <<'PY'
+          import pathlib
+          g = pathlib.Path("scripts/generate-sitemap.ts")
+          s = g.read_text()
+          for route in ['  "/tools/find-specialist",\n', '  "/research/clinical-trials",\n', '  "/research/grants",\n']:
+              assert s.count(route) == 1, route
+              s = s.replace(route, "")
+          old_note = "  // not be advertised. /guides/insurance-coverage, /advocacy and /research\n  // remain indexable. The routes below are noindex drafts."
+          new_note = "  // not be advertised. /guides/insurance-coverage, /advocacy, /research,\n  // /tools/find-specialist, /research/clinical-trials and /research/grants\n  // are indexable, so they stay in the sitemap."
+          if s.count(old_note) == 1:
+              s = s.replace(old_note, new_note)
+          else:
+              print("note anchor not found, left as is")
+          g.write_text(s)
+          print("the three promoted pages are no longer held out of the sitemap")
+          PY
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npm run build
+          node scripts/snapshot-rendered-bodies.mjs /tools/find-specialist /research/clinical-trials /research/grants
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Let the three promoted pages into the sitemap and give them a served body" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/promoted-stubs-indexing
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch39 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball11-diag || true
