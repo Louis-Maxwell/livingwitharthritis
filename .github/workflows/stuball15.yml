@@ -1,0 +1,69 @@
+name: stuball15
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball15.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/six-page-snippets
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Move the two curated head files to the approved benefits answer
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          python3 - <<'PY'
+          import pathlib, re
+          NEW = "To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead."
+          pat = re.compile(r'To claim PIP for arthritis, start your claim(?:\\.|[^"\\\\])*')
+          for f, want in [("scripts/route-head-curated.json", 1), ("scripts/pip-head-overrides.json", 2)]:
+              p = pathlib.Path(f)
+              t = p.read_text()
+              n = len(pat.findall(t))
+              assert n == want, f + " occurrences " + str(n)
+              p.write_text(pat.sub(NEW, t))
+              print("updated", f, n)
+          PY
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Move the curated head files to the approved benefits answer" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/six-page-snippets
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch43 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball15-diag || true
