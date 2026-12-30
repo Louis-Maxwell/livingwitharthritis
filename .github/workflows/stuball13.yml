@@ -1,0 +1,87 @@
+name: stuball13
+on:
+  push:
+    paths:
+      - '.github/workflows/stuball13.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/six-page-snippets
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - name: Sync the benefits answer, the pinned title and the PIP description
+        run: |
+          set -e
+          exec > >(tee -a /tmp/out.txt) 2>&1
+          git config user.name "instinct-bot"
+          git config user.email "bot@livingwitharthritis.org.uk"
+          python3 - <<'PY'
+          import pathlib, re
+
+          NEW = "To claim PIP for arthritis, start by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead."
+
+          pa = pathlib.Path("src/data/page-aeo.ts")
+          t = pa.read_text()
+          pat = re.compile(r'^      "To claim PIP for arthritis.*$', re.M)
+          m = pat.search(t)
+          assert m, "page-aeo answer line missing"
+          t = t[:m.start()] + '      "' + NEW + '",' + t[m.end():]
+          pa.write_text(t)
+          print("page-aeo answer synced")
+
+          tf = pathlib.Path("src/lib/__tests__/mobile-aeo-top-pages.test.ts")
+          t = tf.read_text()
+          old_title = '"PIP for Arthritis: Can You Claim? Points & Rates 2026"'
+          new_title = '"PIP for Arthritis: Can You Claim? Points and Evidence"'
+          assert t.count(old_title) == 1, "pinned title anchor"
+          tf.write_text(t.replace(old_title, new_title))
+          print("pinned PIP title updated in the test")
+
+          pj = pathlib.Path("src/content/blog/posts/pip-for-arthritis-uk.json")
+          t = pj.read_text()
+          old_desc = "Can you get PIP for arthritis? Eligibility, 8/12-point thresholds, weekly rates, evidence to send and Scotland's Adult Disability Payment."
+          cur = "Can you get PIP for arthritis? The 8 and 12 point thresholds, how daily living and mobility are scored, the evidence to send and Scotland's Adult Disability Payment."
+          assert t.count(cur) == 1, "current description anchor"
+          pj.write_text(t.replace(cur, old_desc))
+          print("PIP blog description left as it is live, pending the decision")
+          PY
+          npm ci --no-audit --no-fund
+          npm run content:generate
+          npm run prebuild
+          rm -rf dist
+          npm run content:generate
+          echo "=== pass1 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Sync the benefits answer and the pinned title, and hold the PIP description" || echo "nothing to commit"
+          npm run content:generate
+          echo "=== pass2 ==="
+          git status --porcelain
+          git add -A
+          git commit -m "Second generation pass so the generated files settle" || echo "nothing to commit pass2"
+          git push -f origin HEAD:content/six-page-snippets
+          echo DONE_WORK
+      - name: Publish the log to the diag branch
+        if: always()
+        run: |
+          cp /tmp/out.txt /tmp/diag.txt || echo "no log captured" > /tmp/diag.txt
+          git config user.name "instinct-bot" || true
+          git config user.email "bot@livingwitharthritis.org.uk" || true
+          git checkout --orphan diagbranch41 || true
+          git rm -rf . || true
+          cp /tmp/diag.txt diag.txt || true
+          git add -f diag.txt || true
+          git commit -m diag || true
+          git push -f origin HEAD:content/stuball13-diag || true
