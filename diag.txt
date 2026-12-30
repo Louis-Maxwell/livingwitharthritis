@@ -1,0 +1,119 @@
+REDIRECTS locale glossary rules: 37
+VERCEL redirects total: 2034 cap 2048
+VERCEL locale glossary rules: 37
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/host-redirects.test.ts[2m > [22mhost + client SEO redirects[2m > [22mkeeps the JS map and the TypeScript resolver in lockstep for exact paths
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m2234 passed[39m[22m[90m (2235)[39m
+=====TAIL=====
+43m node [49m[39m src/lib/__tests__/stripeDonateUrl.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/navigation-discovery-clarity.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/evidence-register-and-person.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/readableParagraphs.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 56[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/health-disclaimer-every-post.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/pages/__tests__/transparency-claims.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/city-pilot.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/website-risk-boundaries.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/visibility-23-oct.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 51[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/medicines-visible-safety.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/dmard-classification.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/aeo-visible-faq-citations.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/search-tracking-privacy.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/dmard-classification.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/__tests__/HeaderTopMenu.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pip-pillar-m3-11-nov.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/owned-title-geography.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/partner-share-pack-m3-12-nov.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/neutral-search-snippets.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/glossary-enrichment.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/smoothies-food-safety.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/data/__tests__/topicClusterLinks.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/seo-striking-distance.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/neutral-search-snippets.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/no-fake-donor-data.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/first-section-boundary.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/priority-image-appropriateness.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | scripts/__tests__/helpline-initial-html.test.mjs
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/route-widgets-readiness.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/content-lastmod.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/helpline-initial-html.test.mjs [2m([22m[2m4 tests[22m[2m)[22m[32m 189[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/research-topic-discovery.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/contact.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/ui/__tests__/touch-target-classes.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/scottish-waiting-source-links.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/visibility-28-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/components/__tests__/SkipToContentTarget.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/config/__tests__/gbpMaps.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 2[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/utils.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/readable-answer-html.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 52[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/illustrated-printables.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/clusterHref.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogPost-hook-order.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/review-records.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/pain-pillar-m3-04-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/illustrated-printables.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+[90mstdout[2m | src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts
+[22m[39m[prerender] curated=122 other=584 blog=620 total=1102
+
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/pain-pillar-m3-04-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blogShareUrl.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/revised-since-review.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/internal-href.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/articleImagePicks-alt.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/formApi.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/linkLabel.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/sanitize-email.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/roadmap3-pdf-tools.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/groupShareText.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/data/__tests__/topicClusterPlacement.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/audit-visible-text.test.mjs [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/mobile-help-layout.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/blog-review-index.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/zakat-retired.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/topic-clusters.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/article-audio.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m scripts/__tests__/cover-container.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/hooks/__tests__/useBlogViews.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/locale-root-redirects.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m node [49m[39m src/lib/__tests__/health-disclaimer-every-post.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 10857[2mms[22m[39m
+   [32m✓[39m health information disclaimer on every blog route [2m(2)[22m
+     [33m[2m✓[22m[39m renders on each published post, with the 999 and NHS 111 lines[33m 10852[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m node [49m[39m src/lib/__tests__/host-redirects.test.ts[2m > [22mhost + client SEO redirects[2m > [22mkeeps the JS map and the TypeScript resolver in lockstep for exact paths
+[31m[1mAssertionError[22m: expected '/glossary/blue-badge' to be '/glossary' // Object.is equality[39m
+
+Expected: [32m"/glossary"[39m
+Received: [31m"/glossary[7m/blue-badge[27m"[39m
+
+[36m [2m❯[22m src/lib/__tests__/host-redirects.test.ts:[2m53:40[22m[39m
+    [90m 51|[39m   it("keeps the JS map and the TypeScript resolver in lockstep for exa…
+    [90m 52|[39m     for (const { from, to } of exactRedirects()) {
+    [90m 53|[39m       expect(resolveSeoRedirect(from)).toBe(to);
+    [90m   |[39m                                        [31m^[39m
+    [90m 54|[39m     }
+    [90m 55|[39m   });
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m381 passed[39m[22m[90m (382)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m2234 passed[39m[22m[90m (2235)[39m
+[2m   Start at [22m 10:41:29
+[2m   Duration [22m 83.68s[2m (tests 29%, environment 29%, import 28%, setup 7%, transform 6%, worker 1%)[22m
+
+
+::error file=/home/runner/work/livingwitharthritis/livingwitharthritis/src/lib/__tests__/host-redirects.test.ts,title=[node] src/lib/__tests__/host-redirects.test.ts > host + client SEO redirects > keeps the JS map and the TypeScript resolver in lockstep for exact paths,line=53,column=40::AssertionError: expected '/glossary/blue-badge' to be '/glossary' // Object.is equality%0A%0AExpected: "/glossary"%0AReceived: "/glossary/blue-badge"%0A%0A ❯ src/lib/__tests__/host-redirects.test.ts:53:40%0A%0A
