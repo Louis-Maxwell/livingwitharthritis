@@ -85,14 +85,19 @@ export function reviewBlockFor(route) {
 
 export function reviewBlockHtml(block) {
   if (!block) return "";
+  // A withdrawn review credit passes an empty reviewer and no next review, so
+  // the block keeps the publication date and claims nothing else.
+  const reviewer = block.reviewer ? `<p>Reviewed by ${block.reviewer}</p>` : "";
   const published = block.published && ISO.test(block.published)
     ? `<p>Published on: <time datetime="${block.published}">${formatReviewDate(block.published)}</time></p>`
     : "";
   const lastReviewed = block.lastReviewed && ISO.test(block.lastReviewed)
     ? `<p>Last reviewed: <time datetime="${block.lastReviewed}">${formatReviewDate(block.lastReviewed)}</time></p>`
     : "";
-  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}${lastReviewed}`
-    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;
+  const nextReview = block.nextReview && ISO.test(block.nextReview)
+    ? `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p>`
+    : "";
+  return `<div class="review-block" data-review-block>${reviewer}${published}${lastReviewed}${nextReview}</div>`;
 }
 
 export function reviewLineHtml({ reviewer, lastReviewed }) {
