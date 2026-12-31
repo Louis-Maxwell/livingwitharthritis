@@ -5,7 +5,7 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
-import { reviewBlockHtml } from "./lib/review-records.mjs";
+import { reviewBlockHtml, nextReviewDate, blogLastReviewedFor } from "./lib/review-records.mjs";
 
 /** ISO dates must never reach visible copy; write them out in UK style. */
 const formatWrittenDate = (value) => {
@@ -253,8 +253,16 @@ export function buildStaticArticleInner(data, headingOverride) {
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
+  // Mirror src/pages/BlogPost.tsx: the review index overrides the post field,
+  // next review is the recorded date or last reviewed plus twelve months, and
+  // his 18 September 2027 default stands in only when no review is recorded.
+  const indexLastReviewed = blogLastReviewedFor(article?.slug);
+  const effectiveLastReviewed = article?.editorial_review_note ? undefined : (indexLastReviewed || article?.last_reviewed);
+  const blogNextReview = effectiveLastReviewed
+    ? (article?.next_review || nextReviewDate(String(effectiveLastReviewed)) || "2027-09-18")
+    : "2027-09-18";
   const blogBlock = article && article.date
-    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
+    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), lastReviewed: effectiveLastReviewed, nextReview: blogNextReview })
     : "";
   // A recorded, attested review outranks the generic byline block: only the
   // recorded one carries the review date the clinician signed off, so the served
