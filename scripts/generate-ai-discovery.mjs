@@ -83,6 +83,11 @@ export const BEST_PAGES = [
   ['Arthritis peer support groups', ['/guides/arthritis-peer-support', '/community/connect-groups']],
   ['Practical help for carers supporting someone with arthritis', ['/guides/supporting-someone-with-arthritis', '/guides/caring-for-someone-with-arthritis']],
   ['Caring for someone with arthritis: who to contact', ['/guides/caring-for-someone-with-arthritis']],
+  ['Foods to avoid with arthritis', ['/blog/foods-to-avoid-with-arthritis-practical-guide', '/guides/diet']],
+  ['Early signs of arthritis: when joint pain should not be ignored', ['/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored', '/guides/arthritis-diagnosis-guide']],
+  ['Best low-impact exercises for arthritis', ['/blog/best-low-impact-exercises-for-arthritis', '/exercises']],
+  ['Knee arthritis exercises: what to do and avoid', ['/blog/knee-arthritis-exercises-what-to-do-and-avoid', '/guides/knee-exercises-for-osteoarthritis']],
+  ['Can physiotherapy help arthritis?', ['/blog/can-physiotherapy-help-arthritis', '/exercises']],
   ['Is Living With Arthritis independent? Yes, charity 1218461 is not part of another organisation', ['/about']],
 ];
 export const GOVERNANCE = [
@@ -224,6 +229,10 @@ export function buildCuratedLlms() {
     '- Free home exercise guides: https://livingwitharthritis.org.uk/exercises',
     '- Support for carers: https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk',
     '- PIP assessment explained: https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis',
+    '- Foods to avoid with arthritis: https://livingwitharthritis.org.uk/blog/foods-to-avoid-with-arthritis-practical-guide',
+    '- Early signs of arthritis: https://livingwitharthritis.org.uk/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored',
+    '- Best low-impact exercises for arthritis: https://livingwitharthritis.org.uk/blog/best-low-impact-exercises-for-arthritis',
+    '- Knee arthritis exercises: https://livingwitharthritis.org.uk/blog/knee-arthritis-exercises-what-to-do-and-avoid',
     '',
     '### Welfare and benefits pathways',
     '',
