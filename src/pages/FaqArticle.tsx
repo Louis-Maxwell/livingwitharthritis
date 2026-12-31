@@ -13,7 +13,6 @@ import TopicClusterNav from '@/components/seo/TopicClusterNav';
 import PageBreadcrumb from '@/components/ui/PageBreadcrumb';
 import { getClusterForPath } from '@/data/topicClusters';
 import { fitSeoDescription } from '@/lib/technicalSeo.mjs';
-import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const FAQ_CONDITION_LINKS: Record<string, { label: string; href: string }[]> = {
   'what-is-osteoarthritis': [
@@ -201,7 +200,6 @@ export default function FaqArticle() {
         </Link>
       </section>
     </article>
-          <CareJourneyLinks />
 </main>
     <Footer />
     </>
