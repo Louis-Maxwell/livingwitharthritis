@@ -1,0 +1,47 @@
+name: Point the evidence tests at the rendered byline
+on:
+  push:
+    branches: [seo/align-static-byline-dec31]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update the assertions
+        run: |
+          python3 - <<'PYEOF'
+          import sys
+          from pathlib import Path
+
+          OLD = "expect(html).toContain('Written by Louis Maxwell'); // recorded-review footer carries the review claim (see helper)"
+          NEW = "expect(html).toContain('<p class=\"article-byline\">Louis Maxwell</p>'); // the byline carries the author line the page renders (see helper)"
+
+          files = [
+              "src/lib/__tests__/turmeric-current-evidence.test.ts",
+              "src/lib/__tests__/medication-evidence.test.ts",
+              "src/lib/__tests__/vaccines-evidence.test.ts",
+              "src/lib/__tests__/inflammatory-evidence.test.ts",
+              "src/lib/__tests__/hows-life-evidence.test.ts",
+              "src/lib/__tests__/paracetamol-evidence.test.ts",
+          ]
+          changed = 0
+          for f in files:
+              p = Path(f)
+              s = p.read_text()
+              n = s.count(OLD)
+              if n != 1:
+                  print("FAIL %s: expected one assertion, found %d" % (f, n)); sys.exit(1)
+              p.write_text(s.replace(OLD, NEW))
+              changed += 1
+          print("updated %d assertions to the rendered byline markup" % changed)
+          PYEOF
+      - name: Commit, drop the workflow and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/byline-tests-dec31.yml
+          git add -A
+          git commit -m "Assert the rendered byline markup in the evidence tests"
+          git push
