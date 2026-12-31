@@ -10,6 +10,7 @@ import SeoHead from "@/components/SeoHead";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 /** Data-driven pet guides with one source-checked animal illustration each. */
 export default function PetArticle() {

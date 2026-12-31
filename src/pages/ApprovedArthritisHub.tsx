@@ -10,6 +10,7 @@ import FaqAccordion from '@/components/faq/FaqAccordion';
 import AnswerBox from '@/components/seo/AnswerBox';
 import pages from '@/data/approvedHubPages.json';
 import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from '@/config/contact';
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 type PagePath = keyof typeof pages;
 
