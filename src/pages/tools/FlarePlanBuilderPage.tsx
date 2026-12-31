@@ -22,7 +22,6 @@ import {
 } from "@/data/tools/flarePlanBuilder";
 import { CHARITY } from "@/config/charity";
 import { CONTACT_EMAILS, CONTACT_PHONE } from "@/config/contact";
-import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 /**
  * My Flare Plan builder page.
@@ -247,7 +246,6 @@ export default function FlarePlanBuilderPage() {
             {CHARITY.shortName} is a UK registered charity ({CHARITY.number}).{" "}
             {CONTACT_PHONE} · {CONTACT_EMAILS.info}
           </p>
-          <CareJourneyLinks />
         </main>
         <div className="no-print">
           <Footer />
