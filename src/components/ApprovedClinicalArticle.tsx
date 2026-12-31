@@ -9,6 +9,7 @@ import { recordedRouteReview } from "@/lib/routeSchema";
 import { Helmet } from "react-helmet-async";
 import drafts from "@/data/approvedClinicalRewrites.json";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const slugify = (s: string) =>
   s
@@ -182,7 +183,10 @@ export default function ApprovedClinicalArticle({
           </nav>
           {children}
         </article>
-      </main>
+      <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
+        <HealthInformationDisclaimer />
+      </div>
+    </main>
       <Footer />
     </>
   );

@@ -14,6 +14,7 @@ import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_STEROIDS } from "@/data/clinical/ukCitations";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -195,6 +196,7 @@ export default function SteroidsGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_STEROIDS} />
         <EducationalDisclaimerBox lastReviewed="2026-09-15" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/steroids-for-arthritis" />
       </div>
       <GuideOnwardJourney currentPath="/guides/steroids-for-arthritis" />

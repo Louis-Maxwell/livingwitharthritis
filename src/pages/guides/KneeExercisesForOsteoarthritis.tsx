@@ -23,6 +23,7 @@ import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
 import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -349,6 +350,7 @@ export default function KneeExercisesForOsteoarthritis() {
           <ExerciseConditionNotes joint="knee" />
           <ArticleCitations citations={CITATIONS_KNEE_EXERCISES} />
           <EducationalDisclaimerBox lastReviewed="2026-12-28" />
+          <HealthInformationDisclaimer />
           <TopicClusterNav path="/guides/knee-exercises-for-osteoarthritis" />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Free knee exercises for osteoarthritis in the UK. NICE guidance

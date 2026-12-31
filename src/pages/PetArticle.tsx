@@ -10,6 +10,7 @@ import SeoHead from "@/components/SeoHead";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { fitSeoDescription } from "@/lib/technicalSeo.mjs";
 import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 /** Data-driven pet guides with one source-checked animal illustration each. */
 export default function PetArticle() {
@@ -111,6 +112,9 @@ export default function PetArticle() {
           {selected?.some((row) => !row.href.startsWith('/pets/')) && <nav aria-label="Related reading" className="mt-8"><h2 className="text-xl font-bold mb-4">Related reading</h2><ul>{selected.filter((row) => !row.href.startsWith('/pets/')).map((row) => <li key={row.href}><Link className="underline underline-offset-2" to={row.href}>{row.title}</Link></li>)}</ul></nav>}
           <PetPhotoCredits images={[...article.images, ...related.flatMap(guide => guide.images)]} />
         </article>
+        <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
+          <HealthInformationDisclaimer />
+        </div>
               <CareJourneyLinks />
 </main>
     </>
