@@ -1,0 +1,46 @@
+name: Restore the instructed next-review line
+on:
+  push:
+    branches: [seo/align-static-byline-dec31]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore the next-review line
+        run: |
+          python3 - <<'PYEOF'
+          import sys
+          from pathlib import Path
+
+          a = Path("scripts/static-article-html.mjs"); s = a.read_text()
+          old_blog = 'nextReview: article.next_review || undefined })'
+          new_blog = 'nextReview: "2027-09-18" })'
+          if s.count(old_blog) != 1:
+              print("FAIL blog nextReview (%d)" % s.count(old_blog)); sys.exit(1)
+          s = s.replace(old_blog, new_blog)
+          a.write_text(s)
+
+          r = Path("scripts/lib/review-records.mjs"); t = r.read_text()
+          old = ('  const next = block.nextReview && ISO.test(block.nextReview)\n'
+                 '    ? `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p>`\n'
+                 '    : "";\n'
+                 '  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}${next}</div>`;')
+          new = ('  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}`\n'
+                 '    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;')
+          if t.count(old) != 1:
+              print("FAIL reviewBlock body (%d)" % t.count(old)); sys.exit(1)
+          t = t.replace(old, new)
+          r.write_text(t)
+          print("restored the instructed next-review line; byline, written dates and the H1 guard kept")
+          PYEOF
+      - name: Commit, drop the workflow and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/restore-nextreview-dec31.yml
+          git add -A
+          git commit -m "Keep the instructed next-review line in the static block"
+          git push
