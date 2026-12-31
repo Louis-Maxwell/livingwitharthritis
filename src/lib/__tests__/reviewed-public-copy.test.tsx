@@ -58,14 +58,17 @@ describe("reviewed public wording", () => {
     expect(head["/disclaimer"]).not.toHaveProperty("reviewedBy");
   });
 
-  it("preserves the PIP title, national scope, application cross-link and honest review limits", () => {
+  it("preserves the PIP title, national scope and application cross-link, and records the 31 December 2026 review", () => {
     const body = new DOMParser().parseFromString(pip.content, "text/html");
     expect(body.querySelector("p.quick-answer")?.textContent).toBe(`Quick answer: ${pip.direct_answer}`);
     expect(body.querySelectorAll("p")[1]?.textContent).toBe(PIP_INTRODUCTION);
     expect(body.querySelector('a[href="/guides/benefits-pip"]')).not.toBeNull();
     expect(pip.content).toContain("Adult Disability Payment");
     expect(pip.content).toContain("Northern Ireland");
-    expect(pip.editorial_review_note).toContain("not had a fresh specialist welfare-rights or qualified clinical review");
+    expect(pip.reviewed_by).toBe("Louis Maxwell");
+    expect(pip.last_reviewed).toBe("2026-12-31");
+    expect(pip.next_review).toBe("2027-09-18");
+    expect(pip.content).not.toContain("not had a fresh specialist welfare-rights or qualified clinical review");
     expect(PIP_ANSWER_HEADING).not.toBe(pip.title);
   });
 });
