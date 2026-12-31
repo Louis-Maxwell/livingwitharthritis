@@ -98,10 +98,11 @@
          preload of the hashed /assets/*.woff2 (see vite.config.ts). -->
     <!-- INTER_FONT_PRELOAD -->
     <style>
-      /* Keep crawler HTML in the document but never paint it for JS visitors.
-         Blog/condition inject used to set this block visible, which flashed a
-         wall of unstyled article text before React replaced #root. */
-      #seo-fallback{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
+      /* Keep crawler HTML in the document but never paint it for JS visitors,
+         except on a route that opts in with data-visible (blog articles): that
+         block paints the article as the first paint, and React's createRoot
+         clears #root (and with it this block) as soon as it commits. */
+      #seo-fallback:not([data-visible]){position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
     </style>
     <noscript>
       <style>#seo-fallback{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important;}</style>

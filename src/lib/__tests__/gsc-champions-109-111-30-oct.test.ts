@@ -108,7 +108,7 @@ describe("GSC Champions 109–111 (30 Oct): inflammatory arthritis flare week, d
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);
       expect(json.last_reviewed).toBe("2026-10-30");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 30 October 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       }
       expect(json.category).toBe(c.category);

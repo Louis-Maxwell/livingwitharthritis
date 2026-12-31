@@ -219,8 +219,24 @@ export const DEC28 = new Set ([
 ]);
 
 /** True when this post is inside the approved 28 December 2026 review set. */
+// 11 of the 28 December posts were replaced on 31 December 2026 with full-length guides the
+// author supplied. Their new bodies did not exist on 28 December, so they carry the 31 December
+// review and are not treated as part of the 28 December set.
+export const REPLACED_DEC31 = new Set([
+ "remote-gp-apps-arthritis-frailty-uk",
+ "community-strength-classes-frail-oa-uk",
+ "podiatry-footcare-arthritis-frailty-uk",
+ "short-breaks-accessible-arthritis-frailty-uk",
+ "orthotics-insoles-arthritis-frailty-uk",
+ "shoulder-osteoarthritis-frailty-washing-dressing-uk",
+ "longevity-habits-arthritis-patients",
+ "tai-chi-balance-arthritis-frailty-uk",
+ "prehabilitation-frail-arthritis-before-surgery-uk",
+ "knee-oa-frailty-stairs-banisters-uk",
+ "hospital-stay-arthritis-frailty-what-to-pack-uk",
+]);
 export function isDec28Reviewed(post: unknown): boolean {
  const slug = (post as { slug?: string } | null | undefined)?.slug;
- return typeof slug === "string" && DEC28.has(slug);
+ return typeof slug === "string" && DEC28.has(slug) && !REPLACED_DEC31.has(slug);
 }
 // Verified 28 December 2026: pending-review sentences are removed from this set and the tests assert the recorded review.

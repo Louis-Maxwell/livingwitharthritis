@@ -104,7 +104,7 @@ describe("GSC Champions 119–121 (3 Nov): hospital appointments, council needs 
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);
       expect(json.last_reviewed).toBe("2026-11-03");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 3 November 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       }
       expect(json.category).toBe(c.category);
