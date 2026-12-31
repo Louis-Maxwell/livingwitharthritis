@@ -77,8 +77,10 @@ export function reviewBlockHtml(block) {
   const published = block.published && ISO.test(block.published)
     ? `<p>Published on: <time datetime="${block.published}">${formatReviewDate(block.published)}</time></p>`
     : "";
-  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}`
-    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;
+  const next = block.nextReview && ISO.test(block.nextReview)
+    ? `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p>`
+    : "";
+  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}${next}</div>`;
 }
 
 export function reviewLineHtml({ reviewer, lastReviewed }) {
