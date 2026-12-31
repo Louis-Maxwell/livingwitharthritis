@@ -5,7 +5,15 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
-import { reviewBlockHtml } from "./lib/review-records.mjs";
+import { reviewBlockHtml, nextReviewDate, blogLastReviewedFor } from "./lib/review-records.mjs";
+
+/** ISO dates must never reach visible copy; write them out in UK style. */
+const formatWrittenDate = (value) => {
+  const raw = String(value ?? "");
+  if (!/^\d{4}-\d{2}-\d{2}/.test(raw)) return raw;
+  return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${raw.slice(0, 10)}T12:00:00Z`));
+};
 import { altFromSrc } from "../src/lib/articleImagePresentation.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
@@ -236,15 +244,25 @@ export function buildStaticArticleInner(data, headingOverride) {
         .map((f) => `<h3>${escText(f.q)}</h3><p>${escText(f.a)}</p>`)
         .join("")}</section>`
     : "";
-  const updated = data?.updatedAt ? `Last updated ${escText(data.updatedAt)}. ` : "";
+  const updated = data?.updatedAt
+    ? `Last updated ${escText(formatWrittenDate(data.updatedAt))}. `
+    : "";
   const article = data?.article;
   const noteSelfReview = /self[-\s]?review by\s+[A-Za-z]/i.test(article?.editorial_review_note || "");
   const selfReview = (article?.author && article?.reviewed_by && sameNamedPerson(article.author, article.reviewed_by)) || noteSelfReview;
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
+  // Mirror src/pages/BlogPost.tsx: the review index overrides the post field,
+  // next review is the recorded date or last reviewed plus twelve months, and
+  // his 18 September 2027 default stands in only when no review is recorded.
+  const indexLastReviewed = blogLastReviewedFor(article?.slug);
+  const effectiveLastReviewed = article?.editorial_review_note ? undefined : (indexLastReviewed || article?.last_reviewed);
+  const blogNextReview = effectiveLastReviewed
+    ? (article?.next_review || nextReviewDate(String(effectiveLastReviewed)) || "2027-09-18")
+    : "2027-09-18";
   const blogBlock = article && article.date
-    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
+    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), lastReviewed: effectiveLastReviewed, nextReview: blogNextReview })
     : "";
   // A recorded, attested review outranks the generic byline block: only the
   // recorded one carries the review date the clinician signed off, so the served
@@ -255,7 +273,7 @@ export function buildStaticArticleInner(data, headingOverride) {
     ? `<aside aria-label="Clinical review" class="article-byline review-dates">${blogBlock}${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}</aside>`
     : '';
   const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
-    ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
+    ? `<p class="article-byline">${escText(article.author)}</p>${article.author_credentials ? `<p class="article-byline-credentials">${escText(article.author_credentials)}</p>` : ""}` : "";
   const staticBlock = !article ? reviewBlockHtml(data?.reviewBlock) : "";
   const reviewer = blogBlock ? "" : staticBlock ? staticBlock : recordedReview ? "" : article?.editorial_review_note
     ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
@@ -287,6 +305,12 @@ export function buildStaticArticleInner(data, headingOverride) {
     : "";
 
   const healthDisclaimer = '<section aria-label="Health information disclaimer" class="health-information-disclaimer"><h2>Health Information Disclaimer</h2><p>The information provided by Living With Arthritis is intended to educate and support readers. Health guidance changes over time, so please check when each article was published or last reviewed.</p><p>Our content is not a substitute for professional medical advice. Always consult your GP or another qualified healthcare professional regarding your individual health concerns.</p><p>In an emergency, call 999. For urgent medical advice, contact NHS 111, or your GP or GP out-of-hours service in Northern Ireland.</p></section>';
+  // The static block is what a reader sees before React paints, so its H1
+  // must be the same heading the page renders. Blog articles carry the title
+  // in article.title; a mismatch means the block would show a different H1.
+  if (article?.title && !headingOverride && String(article.title).trim() !== String(heading).trim()) {
+    throw new Error(`static article H1 "${heading}" does not match the page title "${article.title}"`);
+  }
   return labelArticleSections(
     `<article id="static-article" class="static-article">` +
     `<h1>${escText(heading)}</h1>` +
