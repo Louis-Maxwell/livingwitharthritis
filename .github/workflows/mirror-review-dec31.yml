@@ -1,0 +1,81 @@
+name: Mirror the page review block in static HTML
+on:
+  push:
+    branches: [seo/align-static-byline-dec31]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror the review block
+        run: |
+          python3 - <<'PYEOF'
+          import sys
+          from pathlib import Path
+
+          r = Path("scripts/lib/review-records.mjs"); t = r.read_text()
+
+          anchor = 'const BLOCK = JSON.parse(read("src/data/reviewBlock.json"));\n'
+          if t.count(anchor) != 1:
+              print("FAIL anchor (%d)" % t.count(anchor)); sys.exit(1)
+          helper = anchor + '\nconst BLOG_REVIEW_INDEX = JSON.parse(read("src/data/blogReviewIndex.generated.json"));\n' + \
+          '/**\n' + \
+          ' * The last-reviewed date the blog page shows for a post. src/lib/blog/reviewIndex.ts\n' + \
+          ' * applies this index over the post own field, so the static block must too.\n' + \
+          ' */\n' + \
+          'export function blogLastReviewedFor(slug) {\n' + \
+          '  if (!slug) return undefined;\n' + \
+          '  const value = BLOG_REVIEW_INDEX?.lastReviewed?.[slug];\n' + \
+          '  return typeof value === "string" && ISO.test(value) ? value : undefined;\n' + \
+          '}\n'
+          t = t.replace(anchor, helper)
+
+          old = ('  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}`\n'
+                 '    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;')
+          new = ('  const lastReviewed = block.lastReviewed && ISO.test(block.lastReviewed)\n'
+                 '    ? `<p>Last reviewed: <time datetime="${block.lastReviewed}">${formatReviewDate(block.lastReviewed)}</time></p>`\n'
+                 '    : "";\n'
+                 '  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}${lastReviewed}`\n'
+                 '    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;')
+          if t.count(old) != 1:
+              print("FAIL reviewBlockHtml (%d)" % t.count(old)); sys.exit(1)
+          t = t.replace(old, new)
+          r.write_text(t)
+
+          a = Path("scripts/static-article-html.mjs"); s = a.read_text()
+          old_imp = 'import { reviewBlockHtml } from "./lib/review-records.mjs";'
+          new_imp = 'import { reviewBlockHtml, nextReviewDate, blogLastReviewedFor } from "./lib/review-records.mjs";'
+          if s.count(old_imp) != 1:
+              print("FAIL import (%d)" % s.count(old_imp)); sys.exit(1)
+          s = s.replace(old_imp, new_imp)
+
+          old_blog = ('  const blogBlock = article && article.date\n'
+                      '    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })\n'
+                      '    : "";')
+          new_blog = ('  // Mirror src/pages/BlogPost.tsx: the review index overrides the post field,\n'
+                      '  // next review is the recorded date or last reviewed plus twelve months, and\n'
+                      '  // his 18 September 2027 default stands in only when no review is recorded.\n'
+                      '  const indexLastReviewed = blogLastReviewedFor(article?.slug);\n'
+                      '  const effectiveLastReviewed = article?.editorial_review_note ? undefined : (indexLastReviewed || article?.last_reviewed);\n'
+                      '  const blogNextReview = effectiveLastReviewed\n'
+                      '    ? (article?.next_review || nextReviewDate(String(effectiveLastReviewed)) || "2027-09-18")\n'
+                      '    : "2027-09-18";\n'
+                      '  const blogBlock = article && article.date\n'
+                      '    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), lastReviewed: effectiveLastReviewed, nextReview: blogNextReview })\n'
+                      '    : "";')
+          if s.count(old_blog) != 1:
+              print("FAIL blogBlock (%d)" % s.count(old_blog)); sys.exit(1)
+          s = s.replace(old_blog, new_blog)
+          a.write_text(s)
+          print("static review block now mirrors the page")
+          PYEOF
+      - name: Commit, drop the workflow and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/mirror-review-dec31.yml
+          git add -A
+          git commit -m "Mirror the page's review dates in the static block"
+          git push
