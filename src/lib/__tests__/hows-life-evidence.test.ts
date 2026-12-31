@@ -37,7 +37,7 @@ describe('living with arthritis daily-life safety', () => {
   const html = buildStaticArticleInner(data);
   expect(html).toContain('even without a fever');
   expectRecordedReviewFooter(html);
-  expect(html).toContain('Written by Louis Maxwell'); // recorded-review footer carries the review claim (see helper)
+  expect(html).toContain('<p class="article-byline">Louis Maxwell</p>'); // the byline carries the author line the page renders (see helper)
   expect(post.citations.some(c => c.url.includes('/conditions/septic-arthritis/'))).toBe(true);
  });
 });

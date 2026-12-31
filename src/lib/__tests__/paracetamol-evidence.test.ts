@@ -28,6 +28,6 @@ describe('paracetamol evidence and UK safety',()=>{
   const html=buildStaticArticleInner(data);expect(html).toContain('GP out-of-hours service');
   expectRecordedReviewFooter(html);
   expect(html).not.toContain('Awaiting separate clinical review');expect(html).toContain('proton pump inhibitor (PPI)');
-  expect(html).toContain('Written by Louis Maxwell'); // recorded-review footer carries the review claim (see helper)
+  expect(html).toContain('<p class="article-byline">Louis Maxwell</p>'); // the byline carries the author line the page renders (see helper)
  });
 });
