@@ -68,6 +68,7 @@ import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
 import { HIP_RECOVERY_SLUG, HIP_RECOVERY_URGENT_ID, splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
 // (ViewportSection), so the first paint only pays for the article itself.
@@ -981,6 +982,7 @@ const BlogPost = () => {
                   preferUnvisited
                 />
               )}
+              <CareJourneyLinks />
               {slug && <BlogComments slug={slug} />}
             </ViewportSection>
           </footer>
