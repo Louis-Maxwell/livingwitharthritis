@@ -49,11 +49,11 @@ const PURIFY_CONFIG = {
   ],
   ALLOWED_ATTR: [
     "href", "target", "rel", "src", "alt", "title", "class", "id",
-    "colspan", "rowspan", "width", "height", "loading", "decoding", "scope",
+    "colspan", "rowspan", "width", "height", "loading", "decoding", "fetchpriority", "scope",
   ],
   // Table semantics are plain tokens/numbers, not URLs. Keep the strict URL
   // policy for actual links and images without stripping authored table metadata.
-  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan", "width", "height", "loading", "decoding"],
+  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan", "width", "height", "loading", "decoding", "fetchpriority"],
   // Explicit schemes only — closes incomplete-url-scheme-check (no data:/vbscript:).
   ALLOWED_URI_REGEXP: /^(?:(?:https?|mailto|tel):|\/|#)/i,
   FORBID_TAGS: ["script", "style", "iframe", "object", "embed", "form", "link", "meta", "base"],
@@ -192,6 +192,9 @@ export function withStaticImageDefaults(html) {
     }
     if (!/\sloading=/i.test(a)) a += ' loading="lazy"';
     if (!/\sdecoding=/i.test(a)) a += ' decoding="async"';
+    // Lazy static images must not compete with the entry scripts, route
+    // chunk or hero image for bandwidth on first paint.
+    if (/\sloading="lazy"/i.test(a) && !/\sfetchpriority=/i.test(a)) a += ' fetchpriority="low"';
     if (!/\swidth=/i.test(a) && !/\sheight=/i.test(a)) a += ' width="1200" height="800"';
     return `<img${a} />`;
   });

@@ -65,22 +65,13 @@
     <meta name="publisher" content="Living With Arthritis" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
-    <meta name="bingbot" content="index, follow" />
-
-    <!-- Geographic and audience signals for UK-focused content. Article-level
-         authorship and review data is emitted only on the relevant route. -->
-    <meta name="rating" content="General" />
-    <meta name="distribution" content="UK" />
-    <meta name="coverage" content="United Kingdom" />
-    <meta name="target" content="UK, England, Scotland, Wales, Northern Ireland" />
-    <meta name="HandheldFriendly" content="True" />
-
-    <!-- Geo targeting for UK -->
+    <!-- UK geo/language signals. Obsolete rating/distribution/coverage/
+         target/HandheldFriendly and duplicate geo/content-language tags were
+         removed Dec 2026: no crawler uses them, and they cost ~450 bytes of
+         head on every route (SEMrush slow-HTML / low text-to-HTML). The
+         robots tag above already covers Bing. -->
     <meta name="geo.region" content="GB" />
-    <meta name="geo.country" content="GB" />
-    <meta name="geo.placename" content="United Kingdom" />
     <meta name="content-language" content="en-GB" />
-    <meta http-equiv="content-language" content="en-GB" />
 
     <!-- Per-route hreflang (en-GB + x-default) is emitted by <SeoDefaults />
          (react-helmet-async). Static homepage-pointing alternates were
