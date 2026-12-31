@@ -166,14 +166,34 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).not.toContain(HOME_SHELL_HEADING);
   });
 
-  it("keeps unique article HTML in rewriteHead without painting it", () => {
+  it("paints the static article when a route opts in with data-visible", () => {
+    const inner = buildStaticArticleInner({
+      question: "Best exercises for hand arthritis",
+      answer:
+        "Daily range-of-motion and gentle grip work preserves hand function.",
+      bodyHtml:
+        "<p>Daily range-of-motion and gentle grip work preserves hand function, reduces stiffness, and protects the small joints from contracture.</p>",
+    });
+    const html = replaceSeoFallback(TEMPLATE, inner, { visible: true });
+
+    // Opted-in routes paint this block, so it must carry the marker index.html
+    // keys off and must not carry the inline clip the hidden variant uses.
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
+    expect(html).not.toContain(HOME_SHELL_HEADING);
+  });
+
+  it("paints unique article HTML in rewriteHead on a blog route", () => {
     const html = rewriteHead(
       TEMPLATE,
       "/blog/arthritis-and-work-uk",
       WORK_HEAD,
     );
     expect(html).toContain("Equality Act 2010");
-    expect(html).toContain("clip:rect(0 0 0 0)");
+    // Blog routes opt into the first paint, so the block is marked visible and
+    // carries no inline clip; index.html scopes the clip to :not([data-visible]).
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
     expect(html).not.not.toContain('id="seo-fallback" aria-hidden="true"');
   });
 
