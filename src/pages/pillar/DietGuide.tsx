@@ -19,6 +19,7 @@ import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_DIET } from "@/data/clinical/ukCitations";
 import ClusterCanonicalNotice from "@/components/seo/ClusterCanonicalNotice";
 import KeyFactsTable, { QuestionHeadings } from "@/components/seo/KeyFactsTable";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 

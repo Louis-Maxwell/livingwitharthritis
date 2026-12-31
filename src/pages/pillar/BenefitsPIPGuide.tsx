@@ -32,6 +32,7 @@ import {
   PIP_GUIDE_TITLE,
   PIP_HOWTO_STEPS,
 } from "@/data/benefitsGuides/pipGuideContent";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 

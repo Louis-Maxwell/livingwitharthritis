@@ -19,6 +19,7 @@ import FaqAccordion from "@/components/faq/FaqAccordion";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_EXERCISE_HUB } from "@/data/clinical/ukCitations";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
