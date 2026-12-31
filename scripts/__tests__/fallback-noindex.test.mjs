@@ -82,5 +82,15 @@ describe('exact-path fallback guard', () => {
     expect(robotsAt('/blog/this-slug-does-not-exist')).toEqual({ robots: ['noindex, follow'], canonical: false });
     expect(robotsAt('/blog/can-exercise-make-osteoarthritis-worse')).toEqual({ robots: ['noindex, follow'], canonical: false });
   });
-});
 
+  it('stores exact routes compactly and still handles trailing slash and case', () => {
+    const many = knownPathPatterns(Array.from({ length: 200 }, (_, i) => `/guides/guide-${i}`), ['/admin']);
+    const script = buildFallbackScript(many);
+    // Regex-per-route encoding cost ~7 extra bytes per route in the shell.
+    expect(script.length).toBeLessThan(200 * 25);
+    expect(script).not.toContain('^/guides/guide-0');
+    expect(robotsAt('/conditions/arthritis/').robots).toEqual(['index, follow']);
+    expect(robotsAt('/admin').robots).toEqual(['index, follow']);
+    expect(robotsAt('/conditions/arthritis//').robots).toEqual(['noindex, follow']);
+  });
+});
