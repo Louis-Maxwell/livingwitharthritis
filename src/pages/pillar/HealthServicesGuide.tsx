@@ -216,6 +216,7 @@ export default function HealthServicesGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_HEALTH_SERVICES} />
         <EducationalDisclaimerBox lastReviewed="2026-09-16" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/health-services" />
       </div>
       <GuideOnwardJourney currentPath="/guides/health-services" />

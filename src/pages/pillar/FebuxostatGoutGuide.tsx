@@ -177,6 +177,7 @@ export default function FebuxostatGoutGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_FEBUXOSTAT} />
         <EducationalDisclaimerBox lastReviewed="2026-09-16" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/febuxostat-for-gout" />
       </div>
       <GuideOnwardJourney currentPath="/guides/febuxostat-for-gout" />

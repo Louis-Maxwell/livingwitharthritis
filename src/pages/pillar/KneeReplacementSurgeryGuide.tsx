@@ -230,6 +230,7 @@ export default function KneeReplacementSurgeryGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_KNEE_REPLACEMENT} />
         <EducationalDisclaimerBox reviewStatus="pending" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/knee-replacement-surgery" />
       </div>
       <GuideOnwardJourney currentPath="/guides/knee-replacement-surgery" />

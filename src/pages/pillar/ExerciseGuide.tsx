@@ -194,6 +194,7 @@ export default function ExerciseGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_EXERCISE_HUB} />
         <EducationalDisclaimerBox lastReviewed="2026-11-10" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/exercise" />
       </div>
       <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>

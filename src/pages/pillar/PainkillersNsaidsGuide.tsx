@@ -201,6 +201,7 @@ export default function PainkillersNsaidsGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_PAINKILLERS_NSAIDS} />
         <EducationalDisclaimerBox lastReviewed="2026-09-15" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/painkillers-and-nsaids" />
       </div>
       <GuideOnwardJourney currentPath="/guides/painkillers-and-nsaids" />
