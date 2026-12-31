@@ -1428,16 +1428,20 @@ function enrichHead(html, route, url, override) {
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: staticBodyVisible,
   });
-  if (d.article) {
-    // The clipped duplicate body can put every lazy image near the viewport.
-    // Let the visible React article discover its own images instead. Keep the
-    // static images, alt text and captions available when scripting is disabled.
+  // The duplicate static body can put every lazy image near the viewport.
+  // Let the visible React page discover its own images instead. Keep the
+  // static images, alt text and captions available when scripting is
+  // disabled. Applies to any route whose static body carries lazy images,
+  // not only blog articles.
+  if (/<img\b[^>]*loading="lazy"/i.test(out)) {
     out = out.replace(/<\/head>/i, `<style id="static-blog-image-scheduling">@media (scripting: enabled){#static-main-content .static-article img[loading="lazy"]{display:none!important}}</style>\n</head>`);
-    // Lean first response for crawlers/LLMs: drop decorative SVG icons,
-    // comments and stray JSON from <body>. JSON-LD lives in <head>, and the
-    // #static-article-data hydration payload is kept (it avoids a second
-    // network request before the article can paint).
-    out = stripDocumentBodyBloat(out);
+  }
+  // Lean first response for crawlers/LLMs on every route: drop decorative
+  // SVG icons, comments and stray JSON from <body>. JSON-LD lives in
+  // <head>, and the #static-article-data hydration payload is kept (it
+  // avoids a second network request before the article can paint).
+  out = stripDocumentBodyBloat(out);
+  if (d.article) {
     out = embedArticleJson(out, {
       ...d.article,
       visuals: buildArticleVisuals(d.article.cover, d.article.slug, articleImageMetadata),

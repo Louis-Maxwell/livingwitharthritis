@@ -37,11 +37,11 @@ export function knownPathPatterns(exactPaths, spaPrefixes = []) {
   for (const p of exactPaths || []) {
     if (!p || p === '*' || p === '/') continue;
     const normalised = String(p).replace(/\/+$/, '') || '/';
-    const src = normalised
-      .split('/')
-      .map((seg) => seg.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-      .join('/');
-    out.add(`^${src}/?$`);
+    // Exact paths are stored compactly ("=/path"): the guard script builds
+    // one Set from a space-joined string instead of compiling a RegExp per
+    // route. 587 regex sources cost ~22KB of homepage HTML; the Set form
+    // is ~5KB smaller and an O(1) lookup on every shell hit.
+    out.add(`=${normalised}`);
   }
   for (const p of spaPrefixes || []) {
     if (!p) continue;
@@ -56,8 +56,15 @@ export function knownPathPatterns(exactPaths, spaPrefixes = []) {
 }
 
 export function buildFallbackScript(patterns) {
-  const list = JSON.stringify(patterns).replace(/</g, '\\u003c');
-  return `<script id="fallback-noindex">(function(){try{var p=location.pathname;if(p==="/")return;if(p==="/index.html"){location.replace("/"+location.search+location.hash);return;}var r=${list};var lower=p.toLowerCase();if(lower!==p){for(var k=0;k<r.length;k++){if(new RegExp(r[k]).test(lower)){location.replace(lower+location.search+location.hash);return;}}}for(var i=0;i<r.length;i++){if(new RegExp(r[i]).test(p))return;}document.title="Page Not Found (404) | Living With Arthritis";var h=document.head,m=h.querySelectorAll('meta[name="robots"],meta[name="googlebot"],link[rel="canonical"],meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[name="twitter:title"],meta[name="twitter:description"]');for(var j=0;j<m.length;j++)m[j].parentNode.removeChild(m[j]);var n=document.createElement("meta");n.name="robots";n.content="noindex, follow";h.appendChild(n);var d=document.createElement("meta");d.name="description";d.content="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.";h.appendChild(d);}catch(e){}})();</script>`;
+  const exact = [];
+  const regexes = [];
+  for (const pattern of patterns || []) {
+    if (typeof pattern === 'string' && pattern.startsWith('=') && !/[\s<>]/.test(pattern)) exact.push(pattern.slice(1));
+    else regexes.push(pattern);
+  }
+  const exactList = JSON.stringify(exact.join(' ')).replace(/</g, '\\u003c');
+  const list = JSON.stringify(regexes).replace(/</g, '\\u003c');
+  return `<script id="fallback-noindex">(function(){try{var p=location.pathname;if(p==="/")return;if(p==="/index.html"){location.replace("/"+location.search+location.hash);return;}var e=new Set(${exactList}.split(" "));var r=${list};var known=function(q){var t=q.length>1&&q.charAt(q.length-1)==="/"?q.slice(0,-1):q;if(e.has(t))return true;for(var i=0;i<r.length;i++){if(new RegExp(r[i]).test(q))return true;}return false;};var lower=p.toLowerCase();if(lower!==p&&known(lower)){location.replace(lower+location.search+location.hash);return;}if(known(p))return;document.title="Page Not Found (404) | Living With Arthritis";var h=document.head,m=h.querySelectorAll('meta[name="robots"],meta[name="googlebot"],link[rel="canonical"],meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[name="twitter:title"],meta[name="twitter:description"]');for(var j=0;j<m.length;j++)m[j].parentNode.removeChild(m[j]);var n=document.createElement("meta");n.name="robots";n.content="noindex, follow";h.appendChild(n);var d=document.createElement("meta");d.name="description";d.content="The page you are looking for could not be found. Search Living With Arthritis or pick a popular guide instead.";h.appendChild(d);}catch(e){}})();</script>`;
 }
 
 /** Insert the guard at the end of <head>, after the static robots/canonical tags it replaces. Idempotent. */
