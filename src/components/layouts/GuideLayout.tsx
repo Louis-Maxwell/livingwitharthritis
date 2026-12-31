@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import { DisclaimerStripShown } from "@/components/disclaimerChrome";
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 // Lazy Footer, matching Index.tsx, keeps the entry chunk small.
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
@@ -30,6 +31,7 @@ export default function GuideLayout({ children, currentPath }: GuideLayoutProps)
         <main id="main-content" className="flex-1">
           {children}
           <div className="container mx-auto px-6 md:px-10 max-w-5xl pb-6">
+            <CareJourneyLinks />
             <ReviewBlock path={currentPath} />
           </div>
         </main>
