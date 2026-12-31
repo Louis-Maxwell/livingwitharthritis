@@ -1,0 +1,57 @@
+name: Fix the static article date helper
+on:
+  push:
+    branches: [seo/align-static-byline-dec31]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the fix
+        run: |
+          python3 - <<'PYEOF'
+          import sys
+          from pathlib import Path
+          p = Path("scripts/static-article-html.mjs")
+          s = p.read_text()
+
+          # 1. drop the misplaced local helper
+          line = '  const writtenDate = (value) => (/^\\d{4}-\\d{2}-\\d{2}/.test(String(value)) ? reviewDate(String(value).slice(0, 10)) : String(value));\n'
+          if s.count(line) != 1:
+              print("FAIL: local writtenDate helper not found exactly once (%d)" % s.count(line)); sys.exit(1)
+          s = s.replace(line, "")
+
+          # 2. use a module-level formatter
+          old = '  const updated = data?.updatedAt\n    ? `Last updated ${escText(writtenDate(String(data.updatedAt)))}. `\n    : "";'
+          new = '  const updated = data?.updatedAt\n    ? `Last updated ${escText(formatWrittenDate(data.updatedAt))}. `\n    : "";'
+          if s.count(old) != 1:
+              print("FAIL: updated block not found exactly once (%d)" % s.count(old)); sys.exit(1)
+          s = s.replace(old, new)
+
+          # 3. define the helper at module scope, before it is used
+          anchor = 'import { reviewBlockHtml } from "./lib/review-records.mjs";\n'
+          if s.count(anchor) != 1:
+              print("FAIL: import anchor not found"); sys.exit(1)
+          helper = anchor + """
+          /** ISO dates must never reach visible copy; write them out in UK style. */
+          const formatWrittenDate = (value) => {
+            const raw = String(value ?? "");
+            if (!/^\\d{4}-\\d{2}-\\d{2}/.test(raw)) return raw;
+            return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+              .format(new Date(`${raw.slice(0, 10)}T12:00:00Z`));
+          };
+          """
+          s = s.replace(anchor, helper)
+          p.write_text(s)
+          print("fix applied")
+          PYEOF
+      - name: Commit, drop the workflows and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/align-static-dec31.yml .github/workflows/fix-align-dec31.yml
+          git add -A
+          git commit -m "Move the date formatter to module scope; drop the one-shot workflows"
+          git push
