@@ -32,6 +32,9 @@ export default function GuideLayout({ children, currentPath }: GuideLayoutProps)
           <div className="container mx-auto px-6 md:px-10 max-w-5xl pb-6">
             <ReviewBlock path={currentPath} />
           </div>
+          <div className="container mx-auto px-6 md:px-10 max-w-5xl pb-6">
+            <HealthInformationDisclaimer />
+          </div>
         </main>
         <GuideOnwardJourney currentPath={currentPath} />
         <Suspense fallback={null}>
