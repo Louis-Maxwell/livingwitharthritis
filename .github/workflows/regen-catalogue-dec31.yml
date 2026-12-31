@@ -1,0 +1,27 @@
+name: Regenerate derived catalogue for the review-credit branch
+on:
+  push:
+    branches: [tmp/regenerate-catalogue-dec31]
+permissions:
+  contents: write
+jobs:
+  regen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: content/duplicate-review-credit-dec31
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Regenerate the catalogue, stats and review index
+        run: npx --yes tsx scripts/generate-blog-catalog.ts
+      - name: Commit and push
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/content/blog/catalog.generated.json src/data/contentStats.generated.json src/data/blogReviewIndex.generated.json
+          git commit -q -m "Regenerate the catalogue after removing the duplicated credit"
+          git push origin HEAD:content/duplicate-review-credit-dec31
