@@ -96,6 +96,7 @@ export default function ApprovedArthritisHub({ path, children }: { path: PagePat
           </ul>
         </nav>
         <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3"><li><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></li>{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
+        <HealthInformationDisclaimer />
       </div>
     </main>
     <Footer />
