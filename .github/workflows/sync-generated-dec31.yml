@@ -40,3 +40,5 @@ jobs:
             git commit -m "Sync generated blog files for the 14 upgraded guides"
             git push
           fi
+
+# Re-run to pick up the committed catalogue.
