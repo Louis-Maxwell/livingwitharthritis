@@ -57,3 +57,18 @@ export const CARE_JOURNEY_CLUSTERS: CareJourneyCluster[] = [
     ],
   },
 ];
+
+/**
+ * Spare contextual links, used only to keep the block at twenty when the page
+ * itself is one of the twenty targets (the block never links to itself).
+ * Ordered by editorial priority; the builder takes the first unused one that
+ * resolves and is not the current page.
+ */
+export const CARE_JOURNEY_RESERVES: CareJourneyLink[] = [
+  { label: "Arthritis symptom checker", to: "/symptom-checker" },
+  { label: "Your arthritis health toolkit", to: "/health-tools" },
+  { label: "Arthritis support near you", to: "/arthritis-support" },
+  { label: "Guides, tools and downloads in one place", to: "/resource-centre" },
+  { label: "Common arthritis questions answered", to: "/faq" },
+  { label: "Arthritis terms explained", to: "/glossary" },
+];
