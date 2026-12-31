@@ -100,7 +100,7 @@ describe("GSC Champions 106–108 (29 Oct): flare or something else, waiting for
         expect(json.reviewer_credentials).toMatch(/PH128483/);
       }
       expect(json.last_reviewed).toBe("2026-10-29");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 29 October 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       expect(json.category).toBe(c.category);
       expect(json.meta_title).toMatch(c.title);

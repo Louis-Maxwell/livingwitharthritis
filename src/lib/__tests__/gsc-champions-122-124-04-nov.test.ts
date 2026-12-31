@@ -103,7 +103,7 @@ describe("GSC Champions 122–124 (4 Nov): pacing housework, osteoporosis with a
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);
       expect(json.last_reviewed).toBe("2026-11-04");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 4 November 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       expect(json.category).toBe(c.category);
       expect(json.meta_title).toMatch(c.title);
