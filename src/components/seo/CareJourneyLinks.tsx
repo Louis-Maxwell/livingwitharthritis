@@ -1,7 +1,6 @@
 import { useLocation } from "react-router-dom";
-import ContextualLinks, { type ContextualLinkGroup } from "@/components/ContextualLinks";
-import { CARE_JOURNEY_CLUSTERS } from "@/data/careJourneyClusters";
-import { isResolvableClusterHref } from "@/lib/clusterHref";
+import ContextualLinks from "@/components/ContextualLinks";
+import { buildCareJourneyGroups } from "@/lib/careJourney";
 
 interface CareJourneyLinksProps {
   heading?: string;
@@ -13,20 +12,18 @@ interface CareJourneyLinksProps {
  * treatments, exercise and diet, and UK benefits and tools. Twenty contextual
  * links on every guide and article, with the current page filtered out and any
  * target that is not a live route or published guide dropped.
+ *
+ * When the page itself is one of the twenty targets the block tops back up to
+ * twenty with the first unused reserve link, so every page still carries the
+ * full twenty Maxwell asked for.
  */
 export default function CareJourneyLinks({
   heading = "Where to go next",
   id = "care-journey-links",
 }: CareJourneyLinksProps) {
   const { pathname } = useLocation();
-  const current = pathname.split("?")[0].split("#")[0].replace(/\/+$/, "") || "/";
 
-  const groups: ContextualLinkGroup[] = CARE_JOURNEY_CLUSTERS.map((cluster) => ({
-    title: cluster.title,
-    links: cluster.links
-      .filter((link) => link.to !== current && isResolvableClusterHref(link.to))
-      .map((link) => ({ label: link.label, to: link.to })),
-  })).filter((group) => group.links.length > 0);
+  const groups = buildCareJourneyGroups(pathname);
 
   if (groups.length === 0) return null;
 
