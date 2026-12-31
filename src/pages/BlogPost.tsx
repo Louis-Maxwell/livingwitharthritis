@@ -69,6 +69,7 @@ import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCateg
 import { HIP_RECOVERY_SLUG, HIP_RECOVERY_URGENT_ID, splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
 import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
+import { withInBodyAnchors } from "@/lib/blog/inBodyAnchors";
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
 // (ViewportSection), so the first paint only pays for the article itself.
@@ -755,7 +756,7 @@ const BlogPost = () => {
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
               prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-32 lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-60" : ""}`}
           >
-            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
+            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(withInBodyAnchors(sanitizeArticleFragment(htmlBeforeStrip), slug ? `/blog/${slug}` : "")) }} />
             {htmlAfterStrip && relatedImages[0] && (
               <figure className="not-prose my-8">
                 <img
