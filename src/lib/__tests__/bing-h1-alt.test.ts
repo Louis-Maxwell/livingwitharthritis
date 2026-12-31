@@ -52,6 +52,22 @@ describe("Bing H1 / alt drilldown guards", () => {
     }
   });
 
+  it("lazy static images are low fetch priority; eager images are untouched", () => {
+    expect(withStaticImageDefaults('<img src="/a.webp" alt="A">')).toContain('fetchpriority="low"');
+    const eager = withStaticImageDefaults('<img src="/a.webp" alt="A" loading="eager" fetchpriority="high">');
+    expect(eager).toContain('fetchpriority="high"');
+    expect(eager).not.toContain('fetchpriority="low"');
+  });
+
+  it("template head carries no obsolete meta tags", () => {
+    const template = fs.readFileSync(path.resolve(__dirname, "../../../index.html"), "utf8");
+    for (const name of ["rating", "distribution", "coverage", "target", "HandheldFriendly", "geo.country", "geo.placename", "bingbot"]) {
+      expect(template, name).not.toContain(`name="${name}"`);
+    }
+    expect(template).not.toContain('http-equiv="content-language"');
+    expect(template).toContain('name="geo.region"');
+  });
+
   it("representative served routes have exactly one non-empty H1 and no empty-alt image", () => {
     const template = fs.readFileSync(path.resolve(__dirname, "../../../index.html"), "utf8");
     const routes = [
