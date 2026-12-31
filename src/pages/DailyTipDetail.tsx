@@ -9,7 +9,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeoHead from '@/components/SeoHead';
 import { enforceTitle } from '@/lib/seoMeta';
-import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const iconMap: Record<string, React.ElementType> = {
   Sun, Droplets, Apple, Footprints, Moon, Lightbulb,
@@ -285,7 +284,6 @@ const DailyTipDetail = () => {
             </motion.div>
           </div>
         </section>
-        <CareJourneyLinks />
       </main>
 
       <Footer />

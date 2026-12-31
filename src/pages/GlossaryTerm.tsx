@@ -10,7 +10,6 @@ import { GLOSSARY_ROUTES } from "@/data/glossary-routes.generated";
 import { getGlossaryEntry, GLOSSARY_CONTENT } from "@/data/glossary-content";
 import SeoHead from "@/components/SeoHead";
 import relatedNavigation from "@/data/relatedNavigationLinks.json";
-import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -192,7 +191,6 @@ export default function GlossaryTerm() {
             </>
           )}
         </article>
-              {entry && <CareJourneyLinks />}
 </main>
       <Suspense fallback={<div className="h-80 bg-secondary" aria-hidden="true" />}>
         <Footer />

@@ -33,7 +33,6 @@ import MedicalPageSchema from "@/components/seo/MedicalPageSchema";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
-import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 // Below-the-fold — lazy to reduce initial route chunk + speed up LCP
 const InternalLinks = lazyWithRetry(() => import("@/components/InternalLinks"));
@@ -488,7 +487,6 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
           <UrgentHelpAndSources path={`/conditions/${data.slug}`} />
           <EducationalDisclaimerBox lastReviewed={reviewPending ? undefined : recordedReview} reviewStatus={reviewPending ? "pending" : "reviewed"} pendingText={recordedReview ? "Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." : "Clinical review status: not yet recorded for this page."} />
           <TopicClusterNav path={`/conditions/${data.slug}`} />
-          <CareJourneyLinks />
         </Body>
         </HeroAndBody>
         <Suspense fallback={null}>

@@ -14,6 +14,7 @@ import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
 import FooterConnect from "@/components/FooterConnect";
 import { CHARITY, hasCharityAddress } from "@/config/charity";
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const columns = [
   {
@@ -131,6 +132,9 @@ const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
         </Suspense></DeferredMount>
       )
     )}
+    <div className="container mx-auto px-5 md:px-10 max-w-5xl pb-10">
+      <CareJourneyLinks />
+    </div>
     <footer className="bg-muted/30 border-t border-border/20 pb-20 lg:pb-0" role="contentinfo" aria-label="Site footer">
       {/* Helpline strip — sits above the footer on every page */}
       {/* Keep catalogue-backed recommendations off the initial route request.
