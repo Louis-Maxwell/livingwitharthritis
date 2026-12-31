@@ -31,12 +31,11 @@ describe("recorded review set matches the approved 28 December list",()=>{
       const d=JSON.parse(readFileSync(dir+"/"+f,"utf8"));
       if(d.last_reviewed==="2026-12-31"&&d.reviewed_by==="Louis Maxwell") carryingDec31.push(f.replace(/.json$/,""));
     }
-    // Three further guides (soft-foods, PMR morning stiffness, speech and swallowing) were
-    // added or replaced on 31 December and were never on the 28 December list, so they carry
-    // the same 31 December review.
-    const NEW_DEC31 = ["soft-foods-jaw-arthritis-frailty-uk", "pmr-frailty-morning-stiffness-uk", "speech-swallowing-meals-arthritis-frailty-uk",
-    // Maxwell read the revised PIP guide and recorded his review on 31 December 2026 (15:06 GMT).
-    "pip-for-arthritis-uk"];
-    expect(carryingDec31.sort()).toEqual([...REPLACED_DEC31, ...NEW_DEC31].sort());
+    // The 31 December review credit on the 14 replaced guides was withdrawn the
+    // same day (he had not confirmed reading them). Maxwell did read and record his
+    // review of the revised PIP guide at 15:06 GMT on 31 December, so that one stands.
+    // Restoring the 14 means restoring reviewed_by, reviewer_credentials and
+    // last_reviewed 2026-12-31 on those slugs and putting this list back.
+    expect(carryingDec31.sort()).toEqual(["pip-for-arthritis-uk"]);
   });
 });
