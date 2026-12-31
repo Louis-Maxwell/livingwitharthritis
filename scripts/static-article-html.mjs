@@ -6,6 +6,14 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
 import { reviewBlockHtml } from "./lib/review-records.mjs";
+
+/** ISO dates must never reach visible copy; write them out in UK style. */
+const formatWrittenDate = (value) => {
+  const raw = String(value ?? "");
+  if (!/^\d{4}-\d{2}-\d{2}/.test(raw)) return raw;
+  return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${raw.slice(0, 10)}T12:00:00Z`));
+};
 import { altFromSrc } from "../src/lib/articleImagePresentation.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
@@ -237,7 +245,7 @@ export function buildStaticArticleInner(data, headingOverride) {
         .join("")}</section>`
     : "";
   const updated = data?.updatedAt
-    ? `Last updated ${escText(writtenDate(String(data.updatedAt)))}. `
+    ? `Last updated ${escText(formatWrittenDate(data.updatedAt))}. `
     : "";
   const article = data?.article;
   const noteSelfReview = /self[-\s]?review by\s+[A-Za-z]/i.test(article?.editorial_review_note || "");
@@ -245,7 +253,6 @@ export function buildStaticArticleInner(data, headingOverride) {
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
-  const writtenDate = (value) => (/^\d{4}-\d{2}-\d{2}/.test(String(value)) ? reviewDate(String(value).slice(0, 10)) : String(value));
   const blogBlock = article && article.date
     ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: article.next_review || undefined })
     : "";
