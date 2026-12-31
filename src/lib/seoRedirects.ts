@@ -124,6 +124,8 @@ export const EXACT_SEO_REDIRECTS: Record<string, string> = {
   "/de": "/",
   "/fr": "/",
   "/es": "/",
+  "/es/sitemap.xml": "/sitemap.xml",
+  "/es/sitemap-index.xml": "/sitemap-index.xml",
   "/pt": "/",
   // GSC hard 404s (24 Dec 2026) → nearest live equivalents.
   "/glossary/arthritis": "/conditions/arthritis",

@@ -61,6 +61,8 @@ describe("Bing H1 / alt drilldown guards", () => {
       "/exercises/tai-chi-for-arthritis",
       "/arthritis",
       "/helpline",
+      "/blog/arthritis-treatment-hub",
+      "/exercises/strength-training-for-ankle-arthritis",
     ];
     for (const route of routes) {
       const html = rewriteHead(template, route);

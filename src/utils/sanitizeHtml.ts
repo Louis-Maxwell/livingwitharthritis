@@ -69,7 +69,8 @@ export function sanitizeHtml(rawHtml: string, { tablesAlreadyWrapped = false } =
     KEEP_CONTENT: true,
     RETURN_DOM: false,
   });
-  return tablesAlreadyWrapped ? clean : wrapTablesForMobile(clean);
+  const tidy = clean.replace(/<p>\s*(?:<em>\s*<\/em>)?\s*<\/p>/gi, "").replace(/<li>\s*<\/li>/gi, "");
+  return tablesAlreadyWrapped ? tidy : wrapTablesForMobile(tidy);
 }
 
 /** JSON-LD must not be able to close a surrounding script tag. */
