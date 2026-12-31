@@ -11,8 +11,8 @@ describe('Sudden-confusion source-copy safety guard', () => {
   });
   it('keeps the explicitly limited corrections valid, cited and pending separate clinical review', () => {
     const revised = posts.filter(p => p.is_published && p.editorial_review_note?.startsWith('The sudden-confusion emergency advice was corrected on 20 November 2026'));
-    // Pressure-care, activity-diary and menopause now have broader source revisions. 14 more were replaced by full-length updated drafts on 9 December 2026 (77 -> 63); 8 more were replaced by clinically reviewed versions on 12 December 2026 (63 -> 55).
-    expect(revised.length).toBe(55);
+    // Pressure-care, activity-diary and menopause now have broader source revisions. 14 more were replaced by full-length updated drafts on 9 December 2026 (77 -> 63); 8 more were replaced by clinically reviewed versions on 12 December 2026 (63 -> 55). 11 more were replaced by full-length author guides on 31 December 2026 (55 -> 44).
+    expect(revised.length).toBe(44);
     const menopause = posts.find(p => p.slug === 'menopause-hrt-and-joint-pain');
     expect(menopause?.editorial_review_note).toBe("Editorial source update.");
     expect(menopause?.reviewed_by).toBe(['menopause-hrt-and-joint-pain','skin-pressure-care-arthritis-frailty-uk'].includes(menopause?.slug ?? '')?'Louis Maxwell':null);
