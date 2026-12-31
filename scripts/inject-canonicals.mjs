@@ -1338,10 +1338,24 @@ export function buildJsonLd(route, url, d) {
     .join("\n");
 }
 
+function slimRootSchema(html, route) {
+  if (route === "/") return html;
+  return html.replace(/<script\b[^>]*id=["']root-(organization|website)-jsonld["'][^>]*>([\s\S]*?)<\/script>/gi, (m, kind, body) => {
+    try {
+      const node = JSON.parse(body);
+      const keep = kind === "organization"
+        ? ["@context","@type","@id","name","url","logo","identifier","telephone","email","sameAs"]
+        : ["@context","@type","@id","name","url","publisher","inLanguage"];
+      const slim = Object.fromEntries(Object.entries(node).filter(([k]) => keep.includes(k)));
+      return m.replace(body, JSON.stringify(slim).replace(/</g, "\\u003c"));
+    } catch { return m; }
+  });
+}
+
 function enrichHead(html, route, url, override) {
   // Strip the root-only trail even when a route has no curated metadata.
   // Preserve a token boundary rather than joining surrounding HTML fragments.
-  let out = route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n");
+  let out = slimRootSchema(route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n"), route);
   const d = normalizeStaticMeta(headDataFor(route, override), PET_ARTICLE_TITLES.get(route));
   if (d && !d.path) d.path = route;
   if (!d) return out;
@@ -1407,7 +1421,10 @@ function enrichHead(html, route, url, override) {
   // clipping it, and createRoot clears #root once React commits.
   // The PIP guide keeps its bespoke welfare-rights caveat on the React page only,
   // so it stays clipped until that wording is settled.
-  const staticBodyVisible = Boolean(d.article) && d.article.slug !== "pip-for-arthritis-uk";
+  // SEMrush low text-to-HTML: clipped fallback text does not count as visible
+  // text, so paint the static body as first paint on every route (React
+  // clears it on commit). PIP guide stays clipped (bespoke caveat). 
+  const staticBodyVisible = !(d.article && d.article.slug === "pip-for-arthritis-uk") && route !== "/guides/benefits-pip";
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: staticBodyVisible,
   });
