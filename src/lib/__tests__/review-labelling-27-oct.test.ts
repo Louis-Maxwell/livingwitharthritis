@@ -55,7 +55,7 @@ describe("Review labelling gate (27 Oct 2026)", () => {
       if (REPLACED_DEC31.has(p.slug)) {
         expect(p.reviewed_by, p.slug).toBe("Louis Maxwell");
         expect(p.reviewer_credentials, p.slug).toBe(CREDS);
-        expect(p.last_reviewed, p.slug).toBe("2026-12-31");
+        expect((p as { last_reviewed?: string }).last_reviewed, p.slug).toBe("2026-12-31");
         expect(p.editorial_review_note, p.slug).toBe("Full article text replaced on 31 December 2026 with the long-form guide supplied by the author.");
         continue;
       }
