@@ -2467,3 +2467,7 @@
 /fr/glossary/blue-badge /glossary 301
 /es/glossary/ultrasound /glossary 301
 /pt/glossary/septic-arthritis /glossary 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/es/sitemap.xml /sitemap.xml 301
+/es/sitemap-index.xml /sitemap-index.xml 301

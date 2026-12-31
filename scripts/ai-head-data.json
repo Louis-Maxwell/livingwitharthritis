@@ -1,19 +1,19 @@
 {
   "/donate": {
-    "title": "Donate to Living With Arthritis | Gift Aid",
-    "description": "Give to Living With Arthritis: your donation funds free arthritis exercises, diet guides and UK support. Gift Aid adds 25p for every £1 at no extra cost.",
+    "title": "Donate to Living With Arthritis",
+    "description": "Give to Living With Arthritis: your donation funds free arthritis exercises, diet guides and support across the UK. Registered charity 1218461.",
     "question": "How do I donate to Living With Arthritis?",
-    "answer": "Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, not part of any other arthritis organisation.",
+    "answer": "Give a one-off or monthly donation on this page to fund free arthritis exercises, diet guides and support. Gift Aid is not currently offered through this website; we will confirm if HMRC registration becomes live. Living With Arthritis is a registered charity in England and Wales, no. 1218461.",
     "breadcrumb": "Donate",
     "about": "Charitable donations",
     "faqs": [
       {
-        "q": "Can I add Gift Aid to my donation?",
-        "a": "Yes, if you are a UK taxpayer. Tick Gift Aid when you donate and we reclaim 25p from HMRC for every £1 you give, at no extra cost to you. A £100 gift becomes £125."
-      },
-      {
         "q": "What is your charity number?",
         "a": "Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation."
+      },
+      {
+        "q": "Can I add Gift Aid to my donation?",
+        "a": "Not currently through this website. We will update this page if HMRC Gift Aid registration becomes live."
       }
     ]
   },
