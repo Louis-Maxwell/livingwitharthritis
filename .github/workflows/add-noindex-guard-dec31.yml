@@ -1,0 +1,77 @@
+name: Add unknown-route noindex e2e guard
+on:
+  push:
+    branches: [test/unknown-route-noindex-dec31]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: test/unknown-route-noindex-dec31
+      - name: Add the spec
+        run: |
+          cat > /tmp/noindex.patch <<'PATCH'
+          diff --git a/e2e/unknown-route-noindex.spec.ts b/e2e/unknown-route-noindex.spec.ts
+          new file mode 100644
+          index 0000000..7fa55b1
+          --- /dev/null
+          +++ b/e2e/unknown-route-noindex.spec.ts
+          @@ -0,0 +1,45 @@
+          +import { test, expect } from "@playwright/test";
+          +
+          +// The router's catch-all mounts NotFound, which sets noindex. That must be the
+          +// only way a page becomes noindex: a real route that picked it up would drop
+          +// itself out of search. These are the routes a reader is most likely to land on.
+          +const REAL_ROUTES = [
+          +  "/",
+          +  "/blog",
+          +  "/blog/best-anti-inflammatory-foods-for-arthritis",
+          +  "/conditions/osteoarthritis",
+          +  "/guides/exercise",
+          +  "/about",
+          +  "/contact",
+          +  "/donate",
+          +  "/library",
+          +];
+          +
+          +const UNKNOWN_ROUTES = [
+          +  "/blog/this-post-does-not-exist-xyz9",
+          +  "/definitely-not-a-page-xyz9",
+          +];
+          +
+          +const robots = (page: import("@playwright/test").Page) =>
+          +  page.locator('meta[name="robots"]').first().getAttribute("content");
+          +
+          +test.describe("unknown routes are noindex, real routes are not", () => {
+          +  for (const route of REAL_ROUTES) {
+          +    test(`${route} stays indexable`, async ({ page }) => {
+          +      await page.goto(route, { waitUntil: "domcontentloaded" });
+          +      await expect(page.locator("h1").first()).toBeVisible();
+          +      const content = (await robots(page)) ?? "";
+          +      expect(content).toContain("index");
+          +      expect(content).not.toContain("noindex");
+          +    });
+          +  }
+          +
+          +  for (const route of UNKNOWN_ROUTES) {
+          +    test(`${route} is noindex and shows the not-found page`, async ({ page }) => {
+          +      await page.goto(route, { waitUntil: "domcontentloaded" });
+          +      await expect(page.getByRole("heading", { name: /could not find that page/i })).toBeVisible();
+          +      const content = (await robots(page)) ?? "";
+          +      expect(content).toContain("noindex");
+          +    });
+          +  }
+          +});
+          PATCH
+          git apply --whitespace=nowarn /tmp/noindex.patch
+      - name: Commit and push
+        run: |
+          git config user.name "instinct-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git rm -q .github/workflows/add-noindex-guard-dec31.yml
+          git add -A
+          git commit -q -m "Guard that only unknown routes are noindex"
+          git push origin HEAD:test/unknown-route-noindex-dec31
