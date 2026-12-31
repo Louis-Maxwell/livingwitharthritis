@@ -9,6 +9,7 @@ import { exerciseJointPages } from "@/data/exerciseJointMatrix";
 import { Dumbbell, CheckCircle, AlertTriangle, ShieldAlert, BookOpen } from "lucide-react";
 import { motion } from "framer-motion";
 import { EXERCISE_URGENT_ADVICE, EXERCISE_EMERGENCY_ADVICE, EXERCISE_ROUTINE_ADVICE } from "@/data/exerciseSafety";
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const BASE = "https://livingwitharthritis.org.uk";
 
@@ -219,6 +220,7 @@ const ExerciseJointPage = () => {
             Always consult your GP or physiotherapist before starting a new exercise programme, especially if you have active joint inflammation.
           </div>
         </motion.div>
+        <CareJourneyLinks />
       </main>
 
       <Footer />
