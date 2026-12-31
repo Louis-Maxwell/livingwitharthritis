@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import { DisclaimerStripShown } from "@/components/disclaimerChrome";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 // Lazy Footer, matching Index.tsx, keeps the entry chunk small.
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
