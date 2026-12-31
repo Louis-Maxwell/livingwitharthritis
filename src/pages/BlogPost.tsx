@@ -68,6 +68,7 @@ import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
 import { HIP_RECOVERY_SLUG, HIP_RECOVERY_URGENT_ID, splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
+import { applyInBodyAnchors } from "@/lib/blog/inBodyAnchors";
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
 // (ViewportSection), so the first paint only pays for the article itself.
@@ -300,6 +301,10 @@ const BlogPost = () => {
   // Do not separate a heading from its explanation or cut an authored wrapper.
   const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(articleBodyHtml);
   const splitAt = htmlBeforeStrip.length;
+  // Links are added to the rendered text nodes; the stored article is untouched.
+  const attachArticleBody = (el: HTMLDivElement | null) => {
+    if (el) applyInBodyAnchors(el, slug ? `/blog/${slug}` : "");
+  };
   // Second split at the section boundary (<h2>) closest to the halfway point,
   // for the prerendered "Recommended next step" module.
   const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
@@ -754,7 +759,7 @@ const BlogPost = () => {
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
               prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-32 lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-60" : ""}`}
           >
-            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
+            <div ref={attachArticleBody} dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
             {htmlAfterStrip && relatedImages[0] && (
               <figure className="not-prose my-8">
                 <img
