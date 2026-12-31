@@ -183,14 +183,17 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).not.toContain(HOME_SHELL_HEADING);
   });
 
-  it("keeps unique article HTML in rewriteHead without painting it", () => {
+  it("paints unique article HTML in rewriteHead on a blog route", () => {
     const html = rewriteHead(
       TEMPLATE,
       "/blog/arthritis-and-work-uk",
       WORK_HEAD,
     );
     expect(html).toContain("Equality Act 2010");
-    expect(html).toContain("clip:rect(0 0 0 0)");
+    // Blog routes opt into the first paint, so the block is marked visible and
+    // carries no inline clip; index.html scopes the clip to :not([data-visible]).
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
     expect(html).not.not.toContain('id="seo-fallback" aria-hidden="true"');
   });
 
