@@ -254,7 +254,7 @@ export function buildStaticArticleInner(data, headingOverride) {
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
   const blogBlock = article && article.date
-    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: article.next_review || undefined })
+    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
     : "";
   // A recorded, attested review outranks the generic byline block: only the
   // recorded one carries the review date the clinician signed off, so the served
