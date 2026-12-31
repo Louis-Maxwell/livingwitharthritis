@@ -192,7 +192,7 @@ export default function GlossaryTerm() {
             </>
           )}
         </article>
-              <CareJourneyLinks />
+              {entry && <CareJourneyLinks />}
 </main>
       <Suspense fallback={<div className="h-80 bg-secondary" aria-hidden="true" />}>
         <Footer />
@@ -200,3 +200,4 @@ export default function GlossaryTerm() {
     </>
   );
       }
+
