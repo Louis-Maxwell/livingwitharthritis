@@ -72,10 +72,10 @@ function physiotherapy(city: UKCity): CityServiceContent {
   const hospital = city.localResources[0] ?? `${city.name} rheumatology services`;
   return {
     headline: `Arthritis Physiotherapy in ${city.name}`,
-    summary: "Physiotherapy is the main long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored 6 to 12 week programme is what drives the benefit, not the number of appointments.",
+    summary: "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
     intro:
       `Physiotherapy is the single most effective long-term treatment for arthritis pain — more reliable than any drug for most people with osteoarthritis, and a core part of managing inflammatory arthritis. In ${city.name}, you can access physiotherapy through Public Healthcare Services via a GP referral, or directly through a private practitioner. ` +
-      `Local options range from hospital-based musculoskeletal teams at ${hospital} to community clinics across ${city.region}. Whichever route you take, a tailored exercise programme — usually 6 to 12 weeks — is what drives results, not the number of appointments.`,
+      `Local options range from hospital-based musculoskeletal teams at ${hospital} to community clinics across ${city.region}. Whichever route you take, a tailored exercise programme you keep up between appointments is what drives results, not the number of appointments.`,
     localResources: [
       {
         name: hospital,
@@ -101,7 +101,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
     tips: [
       `Ask your GP for a musculoskeletal (MSK) referral — in many parts of ${city.region} you can self-refer directly to physio without seeing a GP first.`,
       `Bring a list of your most painful movements and your goals (e.g. "I want to walk the dog without stopping") — physios plan around function, not just pain.`,
-      `Stick with the home exercises between sessions — 80% of the benefit comes from what you do daily, not in the clinic.`,
+      `Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic.`,
       `If Public Healthcare Services waits are long, a private assessment can give you a home programme to start straight away, though prices vary by clinic and none are quoted here.`,
       `Check that any private physio is registered with the Health & Care Professions Council (HCPC) and a member of the Chartered Society of Physiotherapy (CSP).`,
     ],
