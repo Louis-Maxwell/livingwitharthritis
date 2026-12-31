@@ -120,7 +120,7 @@ Retrieved from https://livingwitharthritis.org.uk/[slug]`}
         <section className="mb-12">
           <h2 className="font-display text-2xl font-bold mb-4">License</h2>
           <p className="text-foreground/85">
-            Content is available under <strong>CC-BY-4.0</strong>:
+            Please attribute Living With Arthritis and link to the source URL; reuse beyond quotation needs permission:
             attribution required, source URL must be cited. See{" "}
             <a href="/.well-known/ai.txt" className="text-primary underline underline-offset-2">/.well-known/ai.txt</a>{" "}
             for the full AI usage policy.

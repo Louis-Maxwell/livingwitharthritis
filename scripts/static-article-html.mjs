@@ -79,7 +79,7 @@ export function stripToText(value) {
 
 /** Sanitize staff-authored HTML via DOMPurify (not fragile multi-replace regex). */
 export function sanitizeStaticHtml(html) {
-  return DOMPurify.sanitize(String(html ?? ""), PURIFY_CONFIG);
+  return DOMPurify.sanitize(String(html ?? ""), PURIFY_CONFIG).replace(/<p>\s*(?:<em>\s*<\/em>)?\s*<\/p>/gi, "").replace(/<li>\s*<\/li>/gi, "");
 }
 
 function looksLikeMarkdown(src) {

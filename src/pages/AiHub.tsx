@@ -96,7 +96,7 @@ export default function AiHub() {
             Arthritis: [claim]. Source: [page URL]."
           </p>
           <p className="mt-4 text-sm">
-            License: <strong>CC-BY-4.0</strong> — attribution required, link to source URL, preserve
+            Attribution: please name Living With Arthritis, link to the source URL, preserve
             medical disclaimers.
           </p>
         </div>

@@ -68,7 +68,7 @@ To claim PIP for arthritis, start your claim by phone with DWP, or by post or on
 
 Sources: [GOV.UK: Personal Independence Payment (PIP)](https://www.gov.uk/pip); [GOV.UK: PIP eligibility](https://www.gov.uk/pip/eligibility); [GOV.UK: How to claim PIP](https://www.gov.uk/pip/how-to-claim); [Department for Work and Pensions: Benefit and pension rates 2026 to 2027](https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027); [Department for Work and Pensions: PIP assessment guide part 1: the assessment process](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-1-the-assessment-process); [Department for Work and Pensions: PIP assessment guide part 2: the assessment criteria](https://www.gov.uk/government/publications/personal-independence-payment-assessment-guide-for-assessment-providers/pip-assessment-guide-part-2-the-assessment-criteria); [GOV.UK: Challenge a benefit decision (mandatory reconsideration)](https://www.gov.uk/mandatory-reconsideration); [GOV.UK: Appeal a benefit decision](https://www.gov.uk/appeal-benefit-decision)
 
-## Arthritis Advice, Exercises & Support | Living With Arthritis
+## Living With Arthritis | Advice, Exercises & Support
 URL: https://livingwitharthritis.org.uk/
 Last updated: 2026-11-22
 Clinical review: check the status displayed on the source page.
@@ -680,15 +680,15 @@ Clinical review: check the status displayed on the source page.
 Q: What are the limits of this information?
 A: Living With Arthritis publishes educational information about arthritis and related everyday concerns. Articles, exercises, tools, downloads and help-chat responses do not replace an individual assessment, diagnosis or treatment plan from a qualified healthcare professional.
 
-## Donate to Living With Arthritis | Gift Aid
+## Donate to Living With Arthritis
 URL: https://livingwitharthritis.org.uk/donate
 Clinical review: check the status displayed on the source page.
 Q: How do I donate to Living With Arthritis?
-A: Give a one-off or monthly donation on this page to fund free UK arthritis exercises, diet guides and support. UK taxpayers can add Gift Aid. Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support, not part of any other arthritis organisation.
-Q: Can I add Gift Aid to my donation?
-A: Yes, if you are a UK taxpayer. Tick Gift Aid when you donate and we reclaim 25p from HMRC for every £1 you give, at no extra cost to you. A £100 gift becomes £125.
+A: Give a one-off or monthly donation on this page to fund free arthritis exercises, diet guides and support. Gift Aid is not currently offered through this website; we will confirm if HMRC registration becomes live. Living With Arthritis is a registered charity in England and Wales, no. 1218461.
 Q: What is your charity number?
 A: Living With Arthritis is a registered charity in England and Wales, no. 1218461 — a UK national charity providing remote UK support. We are not part of any other arthritis organisation.
+Q: Can I add Gift Aid to my donation?
+A: Not currently through this website. We will update this page if HMRC Gift Aid registration becomes live.
 
 ## Arthritis exercises by joint | Living With Arthritis
 URL: https://livingwitharthritis.org.uk/exercises
@@ -2775,11 +2775,12 @@ Reference: nidirect: GP out-of-hours service — https://www.nidirect.gov.uk/art
 URL: https://livingwitharthritis.org.uk/blog/alcohol-arthritis-uk-guidance
 Last updated: 2026-11-19
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: This article was revised on 19 November 2026 after an editorial source check.
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Alcohol and Arthritis: Evidence, Medicines and Safety
 A: Do not start drinking alcohol to treat arthritis. Research is mixed and does not prove that alcohol improves rheumatoid arthritis. UK low-risk guidance is no more than 14 units a week regularly, but medicines and health conditions may mean less or none. Get medical help before cutting down if you have withdrawal symptoms.
-Reference: 2023 Swedish study following 1,228 people with newly diagnosed RA — https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.42442
+Reference: 2023 Swedish study following 1,228 people with newly diagnosed RA — https://doi.org/10.1002/art.42442
 Reference: longitudinal study of changes in alcohol use — https://pmc.ncbi.nlm.nih.gov/articles/PMC6754326/
 Reference: systematic review informing EULAR lifestyle recommendations — https://rmdopen.bmj.com/content/8/1/e002170
 Reference: NICE advises that excessive alcohol can worsen gout flares and symptoms — https://www.nice.org.uk/guidance/ng219/chapter/Recommendations
@@ -12285,8 +12286,9 @@ Reference: Carer's Allowance — https://www.gov.uk/carers-allowance
 URL: https://livingwitharthritis.org.uk/blog/tapering-biologics-what-the-latest-trials-show
 Last updated: 2026-11-20
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
+Review note: This article was revised on 20 November 2026 after an editorial source check.
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-12-28
 Q: Tapering Biologics for RA: Reduction, Withdrawal and Flare Risk
 A: Some adults with rheumatoid arthritis in sustained remission can consider a specialist-led reduction in biologic treatment. Continuing effective treatment remains a valid choice. Complete withdrawal can substantially raise flare risk. Do not space, halve or stop doses yourself; agree monitoring, rapid advice and a written fallback plan first.
 > [!NOTE]
@@ -12298,7 +12300,7 @@ A: Some adults with rheumatoid arthritis in sustained remission can consider a s
 Reference: NICE NG100 recommendations, including 1.9.5 — https://www.nice.org.uk/guidance/NG100/chapter/Recommendations
 Reference: EULAR 2025 RA management update, published March 2026 — https://ard.eular.org/article/S0003-4967(26)00075-0/fulltext
 Reference: ARCTIC REWIND TNFi, primary 12-month trial, 2023 — https://ard.eular.org/article/S0003-4967(24)10266-X/fulltext
-Reference: ARCTIC REWIND TNFi, three-year results, 2025 — https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.43199
+Reference: ARCTIC REWIND TNFi, three-year results, 2025 — https://doi.org/10.1002/art.43199
 Reference: DRESS randomised trial, 2015 — https://www.bmj.com/content/350/bmj.h1389
 Reference: Anti-TNF reduction and discontinuation review, 2019 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6534285/
 Reference: NHS septic arthritis — https://www.nhs.uk/conditions/septic-arthritis/
