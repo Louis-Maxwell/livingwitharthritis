@@ -154,6 +154,7 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_EXERCISE_OA_SAFETY} />
         <EducationalDisclaimerBox lastReviewed="2026-09-15" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/can-exercise-make-osteoarthritis-worse" />
       </div>
       <GuideOnwardJourney currentPath="/guides/can-exercise-make-osteoarthritis-worse" />

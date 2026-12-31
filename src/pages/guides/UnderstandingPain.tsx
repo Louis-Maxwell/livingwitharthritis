@@ -516,6 +516,7 @@ const UnderstandingPain = () => (
       </nav>
 
       <EducationalDisclaimerBox lastReviewed="2026-09-21" />
+      <HealthInformationDisclaimer />
       <TopicClusterNav path={PATH} />
       <GuideOnwardJourney currentPath={PATH} />
       <Footer />

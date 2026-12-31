@@ -181,6 +181,7 @@ export default function FreeArthritisResourcesUK() {
             </p>
           </aside>
           <EducationalDisclaimerBox lastReviewed="2026-11-29" />
+          <HealthInformationDisclaimer />
           <p className="speakable-intro text-lg text-foreground/85 leading-relaxed mb-8">
             Looking for the best free arthritis charity resources in the UK?
             Living With Arthritis (charity {CHARITY.number}) publishes free home
