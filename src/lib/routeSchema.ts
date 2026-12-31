@@ -2,7 +2,9 @@ import technical from "../data/priorityPageTechnical.json" with { type: "json" }
 import records from "../data/reviewRecords.json" with { type: "json" };
 import libraryStatus from "../data/libraryReviewStatus.json" with { type: "json" };
 import revisedSince from "../data/revisedSinceReview.json" with { type: "json" };
-import { conditionSubpages } from "../data/conditionSubpages.ts";
+// Slug set only: importing the full conditionSubpages content (93KB) here
+// pulled it into the entry bundle on every route for a membership check.
+const CONDITION_SUBPAGE_SLUGS = new Set(["osteoarthritis","rheumatoid-arthritis","psoriatic-arthritis","gout","ankylosing-spondylitis","juvenile-arthritis","fibromyalgia","lupus","knee-arthritis","hand-arthritis","shoulder-arthritis","polymyalgia-rheumatica","reactive-arthritis","hip-arthritis","elbow-arthritis","foot-and-ankle-arthritis"]);
 
 const BASE = "https://livingwitharthritis.org.uk";
 const conditions: Record<string, [string, string?]> = {
@@ -47,7 +49,7 @@ export function recordedRouteReview(route: string): string | undefined {
   const direct = (records.pages as Record<string, string>)[route];
   if (direct) return direct;
   const m = /^\/conditions\/([^/]+)\/(symptoms|treatment|exercises|diet)$/.exec(route);
-  if (m && conditionSubpages[m[1]]) return records.conditionSubpage;
+  if (m && CONDITION_SUBPAGE_SLUGS.has(m[1])) return records.conditionSubpage;
   const library = /^\/library\/([^/]+)$/.exec(route);
   if (library) {
     const entry = (libraryStatus as Record<string, { reviewStatus: string; lastReviewed?: string }>)[library[1]];

@@ -11,7 +11,11 @@
  *   - tool_use (first interaction with an interactive tool; see auto-events)
  *   - scroll_80        (fired once per page once a visitor passes 80% depth)
  */
-import { trackEvent } from "@/lib/analytics";
+// Lazy: analytics (+ web-vitals) must not sit in the entry bundle for a
+// click handler. Events fire on interaction, by which time it has loaded.
+function trackEvent(name: string, params?: Record<string, unknown>) {
+  void import("@/lib/analytics").then(m => m.trackEvent(name, params)).catch(() => {});
+}
 
 /* ---------- Conversion events (call these from UI) ---------- */
 

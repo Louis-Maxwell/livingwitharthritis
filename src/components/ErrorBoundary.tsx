@@ -1,10 +1,10 @@
-import { Component, type ReactNode } from "react";
+import { Component, Suspense, lazy, type ReactNode } from "react";
 import { reportError } from "@/lib/errorReporting";
 import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { isChunkLoadError, reloadOnce } from "@/lib/chunkRecovery";
 import { getStaticFallbackHtml } from "@/lib/staticFallback";
-import { sanitizeHtml } from "@/utils/sanitizeHtml";
+const StaticFallbackHtml = lazy(() => import("@/components/StaticFallbackHtml"));
 
 interface Props {
   children: ReactNode;
@@ -68,7 +68,7 @@ class ErrorBoundary extends Component<Props, State> {
               </button>{" "}
               for the full version.
             </p>
-            <div dangerouslySetInnerHTML={{ __html: sanitizeHtml(staticHtml) }} />
+            <Suspense fallback={null}><StaticFallbackHtml html={staticHtml} /></Suspense>
           </div>
         );
       }
