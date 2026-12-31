@@ -30,9 +30,9 @@ const cityPage = readFileSync(resolve("src/pages/CityArthritisPage.tsx"), "utf8"
 const schemaTs = readFileSync(resolve("src/lib/rootOrganizationSchema.ts"), "utf8");
 
 const BRAND_STRING = "Living With Arthritis (charity 1218461)";
-const HOME_TITLE = "Arthritis Advice, Exercises & Support | Living With Arthritis";
+const HOME_TITLE = "Living With Arthritis | Advice, Exercises & Support";
 const HOME_DESCRIPTION =
-  "Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.";
+  "Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461.";
 const OFFICIAL_SAME_AS = [
   ...getSchemaOrgSameAs(),
   "https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0",
@@ -182,7 +182,7 @@ describe("public SEO / AEO identity", () => {
     );
   });
 
-  it("leads homepage titles with practical help and keeps a crawlable brand string", () => {
+  it("leads homepage title with the exact brand and keeps a crawlable brand string", () => {
     expect(HOME_TITLE.length).toBeLessThanOrEqual(65);
     expect(HOME_DESCRIPTION.length).toBeGreaterThanOrEqual(120);
     expect(HOME_DESCRIPTION.length).toBeLessThanOrEqual(160);
