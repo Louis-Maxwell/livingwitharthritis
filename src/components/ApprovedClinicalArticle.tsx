@@ -9,6 +9,7 @@ import { recordedRouteReview } from "@/lib/routeSchema";
 import { Helmet } from "react-helmet-async";
 import drafts from "@/data/approvedClinicalRewrites.json";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const slugify = (s: string) =>
   s
