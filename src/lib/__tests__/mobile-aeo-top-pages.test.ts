@@ -36,7 +36,9 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
     expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain("PIP_GUIDE_ANSWER");
     expect(PIP_GUIDE_ANSWER).toBe(PAGE_AEO["/guides/benefits-pip"].answer);
     expect(PIP_GUIDE_ANSWER).toBeTruthy();
-    expect(pip.reviewed_by).toBe(isDec28Reviewed(pip)?DEC28_REVIEWER:null);
+    // The PIP guide carries its own recorded review: Maxwell read the revision on 31 December 2026.
+    expect(pip.reviewed_by).toBe(DEC28_REVIEWER);
+    expect(pip.last_reviewed).toBe("2026-12-31");
     expect(rheum.reviewed_by).toBe(isDec28Reviewed(rheum)?DEC28_REVIEWER:null);
   });
 

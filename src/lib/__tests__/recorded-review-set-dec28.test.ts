@@ -34,7 +34,9 @@ describe("recorded review set matches the approved 28 December list",()=>{
     // Three further guides (soft-foods, PMR morning stiffness, speech and swallowing) were
     // added or replaced on 31 December and were never on the 28 December list, so they carry
     // the same 31 December review.
-    const NEW_DEC31 = ["soft-foods-jaw-arthritis-frailty-uk", "pmr-frailty-morning-stiffness-uk", "speech-swallowing-meals-arthritis-frailty-uk"];
+    const NEW_DEC31 = ["soft-foods-jaw-arthritis-frailty-uk", "pmr-frailty-morning-stiffness-uk", "speech-swallowing-meals-arthritis-frailty-uk",
+    // Maxwell read the revised PIP guide and recorded his review on 31 December 2026 (15:06 GMT).
+    "pip-for-arthritis-uk"];
     expect(carryingDec31.sort()).toEqual([...REPLACED_DEC31, ...NEW_DEC31].sort());
   });
 });

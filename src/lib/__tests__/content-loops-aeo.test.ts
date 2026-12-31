@@ -154,8 +154,9 @@ describe("AEO on priority pages", () => {
   it("static article HTML shows takeaways and the next step", () => {
     const p = post("pip-for-arthritis-uk");
     const html = buildStaticArticleInner({ article: p, answer: p.direct_answer, title: p.title });
-    expect(html).toContain("Key takeaways");
-    expect(html).not.toContain("Key clinical takeaways");
+    // This guide now carries a recorded clinical review (31 December 2026), so its
+    // takeaway list takes the reviewed label rather than the unreviewed one.
+    expect(html).toContain("Key clinical takeaways");
     expect(html).toContain('aria-label="Recommended next step"');
   });
 });

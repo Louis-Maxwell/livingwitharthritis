@@ -102,7 +102,7 @@ export const HOMEPAGE_FAQS = [
   }
 ];
 
-export const PIP_INTRODUCTION = "Arthritis can turn an ordinary task into a difficult one: preparing a meal may take longer, fastening clothes may need help, or walking may require rests. For PIP, the important question is not simply which diagnosis you have. It is how your condition affects the assessed daily-living and mobility activities, whether you can do them reliably, and how often the difficulties occur. This guide explains those rules and how to describe your own experience honestly. First check the benefit and claim service for where you live; new working-age disability claims in Scotland use Adult Disability Payment.";
+export const PIP_INTRODUCTION = "Arthritis can turn an ordinary task into a difficult one: a meal takes longer, fastening clothes needs help, walking needs rests. For PIP the question is not which diagnosis you have, but how your condition affects the assessed daily living and mobility activities, whether you can do them reliably, and how often the difficulty occurs. This guide covers those rules. The application itself is in our step-by-step guide to claiming PIP for arthritis.";
 
 export const PIP_ANSWER_HEADING = "How is arthritis assessed for PIP?";
 
