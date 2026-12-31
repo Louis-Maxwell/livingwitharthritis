@@ -3,6 +3,7 @@ import ReviewBlock from "@/components/ReviewBlock";
 import SeoHead from "@/components/SeoHead";
 import { Link, useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 import PageHero from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/button";
@@ -225,6 +226,8 @@ const SelfAssessment = () => {
             </form>
           )}
         </section>
+
+        <CareJourneyLinks />
       </main>
     </>
   );
