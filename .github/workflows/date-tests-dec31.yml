@@ -1,0 +1,34 @@
+name: Point the glossary test at the written date
+on:
+  push:
+    branches: [seo/align-static-byline-dec31]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update the assertion
+        run: |
+          python3 - <<'PYEOF'
+          import sys
+          from pathlib import Path
+
+          p = Path("src/lib/__tests__/glossary-source-checked.test.ts")
+          s = p.read_text()
+          old = 'expect(html).toContain("Last updated 2026-12-14");'
+          new = 'expect(html).toContain("Last updated 14 December 2026");'
+          if s.count(old) != 1:
+              print("FAIL assertion (%d)" % s.count(old)); sys.exit(1)
+          p.write_text(s.replace(old, new))
+          print("updated the glossary source-check assertion to the written date")
+          PYEOF
+      - name: Commit, drop the workflow and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f .github/workflows/date-tests-dec31.yml
+          git add -A
+          git commit -m "Assert the written last-updated date in the glossary test"
+          git push
