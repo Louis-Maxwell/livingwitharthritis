@@ -15,6 +15,7 @@ import { CHARITY } from "@/config/charity";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
 import { FREE_RESOURCES_FAQS as FAQS } from "@/data/freeResourcesFaqs";
 import { CONTACT_PHONE, HELPLINE_HOURS_SHORT } from "@/config/contact";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 

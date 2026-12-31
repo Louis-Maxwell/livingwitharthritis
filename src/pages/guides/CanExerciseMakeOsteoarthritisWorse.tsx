@@ -16,6 +16,7 @@ import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import GpPrepSheet from "@/components/tools/GpPrepSheet";
 import WhatsAppShare from "@/components/share/WhatsAppShare";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 

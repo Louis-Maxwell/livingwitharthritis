@@ -23,6 +23,7 @@ import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
 import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 

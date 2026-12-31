@@ -22,6 +22,7 @@ import WhatsAppShare from "@/components/share/WhatsAppShare";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const PATH = "/guides/understanding-pain";
