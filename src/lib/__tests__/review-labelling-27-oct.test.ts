@@ -53,9 +53,10 @@ describe("Review labelling gate (27 Oct 2026)", () => {
     expect(published.length).toBeGreaterThan(0);
     for (const p of allPublished.filter((p) => p.editorial_review_note)) {
       if (REPLACED_DEC31.has(p.slug)) {
-        expect(p.reviewed_by, p.slug).toBe("Louis Maxwell");
-        expect(p.reviewer_credentials, p.slug).toBe(CREDS);
-        expect((p as { last_reviewed?: string }).last_reviewed, p.slug).toBe("2026-12-31");
+        // Review credit withdrawn 31 December 2026: no reviewer, no review date.
+        expect(p.reviewed_by, p.slug).toBeNull();
+        expect(p.reviewer_credentials, p.slug).toBeNull();
+        expect((p as { last_reviewed?: string }).last_reviewed, p.slug).toBeUndefined();
         expect(p.editorial_review_note, p.slug).toBe("Full article text replaced on 31 December 2026 with the long-form guide supplied by the author.");
         continue;
       }

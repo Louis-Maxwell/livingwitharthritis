@@ -219,7 +219,7 @@ export const DEC28 = new Set ([
 ]);
 
 /** True when this post is inside the approved 28 December 2026 review set. */
-// 11 of the 28 December posts were replaced on 31 December 2026 with full-length guides the
+// 11 of the 28 December posts (plus 3 new guides) were replaced on 31 December 2026 with full-length guides the
 // author supplied. Their new bodies did not exist on 28 December, so they carry the 31 December
 // review and are not treated as part of the 28 December set.
 export const REPLACED_DEC31 = new Set([
@@ -234,6 +234,9 @@ export const REPLACED_DEC31 = new Set([
  "prehabilitation-frail-arthritis-before-surgery-uk",
  "knee-oa-frailty-stairs-banisters-uk",
  "hospital-stay-arthritis-frailty-what-to-pack-uk",
+ "soft-foods-jaw-arthritis-frailty-uk",
+ "pmr-frailty-morning-stiffness-uk",
+ "speech-swallowing-meals-arthritis-frailty-uk",
 ]);
 export function isDec28Reviewed(post: unknown): boolean {
  const slug = (post as { slug?: string } | null | undefined)?.slug;
