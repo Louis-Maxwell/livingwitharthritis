@@ -1402,8 +1402,14 @@ function enrichHead(html, route, url, override) {
   // see a wall of unstyled text before React paints the designed page.
   // PetArticle uses the registered guide title; keep its lead question in
   // the existing FAQ instead of using it as the static article's title.
+  // Blog articles now paint their static body as the first paint instead of
+  // waiting for React: the block is marked data-visible so index.html stops
+  // clipping it, and createRoot clears #root once React commits.
+  // The PIP guide keeps its bespoke welfare-rights caveat on the React page only,
+  // so it stays clipped until that wording is settled.
+  const staticBodyVisible = Boolean(d.article) && d.article.slug !== "pip-for-arthritis-uk";
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
-    visible: false,
+    visible: staticBodyVisible,
   });
   if (d.article) {
     // The clipped duplicate body can put every lazy image near the viewport.

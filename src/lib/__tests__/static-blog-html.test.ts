@@ -166,6 +166,23 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).not.toContain(HOME_SHELL_HEADING);
   });
 
+  it("paints the static article when a route opts in with data-visible", () => {
+    const inner = buildStaticArticleInner({
+      question: "Best exercises for hand arthritis",
+      answer:
+        "Daily range-of-motion and gentle grip work preserves hand function.",
+      bodyHtml:
+        "<p>Daily range-of-motion and gentle grip work preserves hand function, reduces stiffness, and protects the small joints from contracture.</p>",
+    });
+    const html = replaceSeoFallback(TEMPLATE, inner, { visible: true });
+
+    // Opted-in routes paint this block, so it must carry the marker index.html
+    // keys off and must not carry the inline clip the hidden variant uses.
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
+    expect(html).not.toContain(HOME_SHELL_HEADING);
+  });
+
   it("keeps unique article HTML in rewriteHead without painting it", () => {
     const html = rewriteHead(
       TEMPLATE,
