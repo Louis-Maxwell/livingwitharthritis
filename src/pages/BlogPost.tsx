@@ -2,7 +2,7 @@ import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { formatReviewDate, nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
-import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
+import { hasWithdrawnReviewCredit, isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useEffect, useState } from "react";
@@ -349,6 +349,9 @@ const BlogPost = () => {
   // post simply does not claim clinical review.
   const reviewerName = article.reviewed_by || "";
   const reviewerCreds = article.reviewer_credentials || "";
+  // Review credit withdrawn 31 December 2026: the replaced text is not a review,
+  // so this guide's footer carries no reviewer, credentials or next review date.
+  const reviewCreditWithdrawn = hasWithdrawnReviewCredit(slug ?? article.slug);
   // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
   const blogLastReviewedEarly = editorialReviewNote ? undefined :
@@ -931,12 +934,14 @@ const BlogPost = () => {
               aria-label="Clinical review"
               className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm sm:p-5"
             >
-              <p className="font-semibold text-foreground">
-                Reviewed by{" "}
-                <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
-                  {reviewerName || "Louis Maxwell"}
-                </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
-              </p>
+              {!reviewCreditWithdrawn && (
+                <p className="font-semibold text-foreground">
+                  Reviewed by{" "}
+                  <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                    {reviewerName || "Louis Maxwell"}
+                  </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
+                </p>
+              )}
               {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
               <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">
                 <div>
@@ -953,16 +958,18 @@ const BlogPost = () => {
                     </dd>
                   </div>
                 )}
-                <div>
-                  <dt>Next review</dt>
-                  <dd className="font-medium text-foreground">
-                    {nextBlogReview ? (
-                      <time dateTime={String(nextBlogReview)}>{formatReviewDate(String(nextBlogReview))}</time>
-                    ) : (
-                      <time dateTime="2027-09-18">18 September 2027</time>
-                    )}
-                  </dd>
-                </div>
+                {!reviewCreditWithdrawn && (
+                  <div>
+                    <dt>Next review</dt>
+                    <dd className="font-medium text-foreground">
+                      {nextBlogReview ? (
+                        <time dateTime={String(nextBlogReview)}>{formatReviewDate(String(nextBlogReview))}</time>
+                      ) : (
+                        <time dateTime="2027-09-18">18 September 2027</time>
+                      )}
+                    </dd>
+                  </div>
+                )}
               </dl>
             </aside>
             {slug && (
