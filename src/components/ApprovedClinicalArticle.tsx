@@ -182,7 +182,10 @@ export default function ApprovedClinicalArticle({
           </nav>
           {children}
         </article>
-      </main>
+      <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
+        <HealthInformationDisclaimer />
+      </div>
+    </main>
       <Footer />
     </>
   );
