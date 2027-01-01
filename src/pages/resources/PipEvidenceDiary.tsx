@@ -100,6 +100,24 @@ export default function PipEvidenceDiary() {
 
         <div className={PROSE} dangerouslySetInnerHTML={{ __html: sanitizeHtml(PIP_DIARY_HTML_BEFORE) }} />
 
+        <section className="mb-10 rounded-xl border border-border/50 bg-muted/20 p-5" aria-labelledby="pip-diary-example">
+          <h2 id="pip-diary-example" className="font-display mb-2 text-2xl font-bold">Worked example — review before you print</h2>
+          <p className="mb-3 leading-relaxed text-foreground/80">This filled-in example shows the level of detail that helps. It is an illustration, not a real person&apos;s diary — write your own days honestly, including better days.</p>
+          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Example PIP diary entry">
+            <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+              <thead><tr><th className="border border-border bg-muted/40 p-2">Activity</th><th className="border border-border bg-muted/40 p-2">Example entry (Tuesday)</th></tr></thead>
+              <tbody>
+                <tr><td className="border border-border p-2 font-medium">Pain / stiffness (0–10)</td><td className="border border-border p-2">7 on waking; hands stiff for about 90 minutes.</td></tr>
+                <tr><td className="border border-border p-2 font-medium">Preparing food</td><td className="border border-border p-2">Could not open jars or lift the kettle safely; partner made breakfast. Used a perching stool to butter toast at lunch, took 15 minutes.</td></tr>
+                <tr><td className="border border-border p-2 font-medium">Dressing / undressing</td><td className="border border-border p-2">Needed help with buttons and socks; wore slip-on shoes because laces were too painful.</td></tr>
+                <tr><td className="border border-border p-2 font-medium">Moving around</td><td className="border border-border p-2">Walked about 40 metres to the car with a stick, rested twice; could not repeat it later that day.</td></tr>
+                <tr><td className="border border-border p-2 font-medium">Help needed</td><td className="border border-border p-2">Partner helped morning and evening, about 45 minutes in total.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-sm leading-relaxed text-foreground/80"><strong>Review checklist before printing:</strong> dates on every page; good and bad days included; help, aids, rests and time taken noted; anything you could not do safely, repeatedly or in reasonable time written down.</p>
+        </section>
+
         <div className="mb-10 overflow-x-auto print:overflow-visible" tabIndex={0} role="region" aria-label="PIP evidence diary table">
           <table className="w-full min-w-[640px] border-collapse text-left text-xs">
             <thead>
@@ -155,6 +173,12 @@ export default function PipEvidenceDiary() {
                 How to claim PIP for arthritis: step-by-step guide
               </Link>
               {" — "}the phone call, the form, the assessment and appeals
+            </li>
+            <li>
+              <Link to="/about" className="text-primary underline underline-offset-2">
+                About Living With Arthritis
+              </Link>
+              {" — "}who we are, charity 1218461, and how this diary is produced
             </li>
             <li>
               <a
