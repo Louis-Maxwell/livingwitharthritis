@@ -9,6 +9,11 @@ interface AnswerBoxProps {
   reviewed?: string;
   /** Verified reviewer label. Review copy is hidden when this is absent. */
   reviewer?: string;
+  /**
+   * Set false where the page already prints its own review line and badge
+   * (the condition templates do), so the reader sees the review once.
+   */
+  showReview?: boolean;
 }
 
 /**
@@ -25,6 +30,7 @@ export default function AnswerBox({
   children,
   reviewed,
   reviewer,
+  showReview = true,
 }: AnswerBoxProps) {
   return (
     <aside
@@ -51,7 +57,7 @@ export default function AnswerBox({
           {children}
         </blockquote>
       </div>
-      {reviewed && reviewer && (
+      {showReview && reviewed && reviewer && (
         <p className="mt-2 text-xs text-foreground/70">
           Reviewed by {reviewer}. Last reviewed{" "}
           <time dateTime={reviewed}>{reviewed}</time>.

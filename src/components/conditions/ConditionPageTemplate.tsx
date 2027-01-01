@@ -269,7 +269,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <Body id={heroInMain ? undefined : "main-content"} className={`container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl${heroInMain ? " condition-hero-landmark-body" : ""}`}>
           {data.slug === "juvenile-arthritis" && <ChildArthritisSafety />}
           {data.reviewStatus === "pending" ? null : hasPriorityDirectAnswer(`/conditions/${data.slug}`) ? <AeoEnhancement route={`/conditions/${data.slug}`} /> : data.aeoAnswer ? (
-            <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed}>
+            <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed} showReview={false}>
               {data.aeoAnswer.answer}
             </AnswerBox>
           ) : (
