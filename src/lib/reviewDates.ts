@@ -1,4 +1,10 @@
-/** Clinical review cycle shared by guides, schema and the governance pages. */
+/**
+ * Clinical review cycle shared by guides, schema and the governance pages.
+ *
+ * This is the fallback cycle only. The date every page shows comes from
+ * src/data/reviewBlock.json (nextReview), so a page's own record and the
+ * site-wide standard cannot drift apart again.
+ */
 export const REVIEW_CYCLE_MONTHS = 12;
 export const CLINICAL_REVIEWER = "Louis Maxwell, HCPC PH128483";
 
