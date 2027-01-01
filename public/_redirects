@@ -2469,3 +2469,25 @@
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /es/sitemap.xml /sitemap.xml 301
 /es/sitemap-index.xml /sitemap-index.xml 301
+
+# --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
+/can-vitamin-d-deficiency-cause-knee-hip-or-back-pain /blog/can-vitamin-d-deficiency-cause-knee-hip-or-back-pain 301
+/common-vitamin-d-myths-in-south-asian-communities /blog/common-vitamin-d-myths-in-south-asian-communities 301
+/healthy-bones-for-life-a-guide-for-muslim-women /blog/healthy-bones-for-life-a-guide-for-muslim-women 301
+/indoor-living-modest-clothing-and-vitamin-d-understanding-your-risk /blog/indoor-living-modest-clothing-and-vitamin-d-understanding-your-risk 301
+/vitamin-d-and-bone-health-in-older-south-asian-adults /blog/vitamin-d-and-bone-health-in-older-south-asian-adults 301
+/vitamin-d-and-muscle-weakness-recognising-the-symptoms /blog/vitamin-d-and-muscle-weakness-recognising-the-symptoms 301
+/vitamin-d-and-muslim-women-a-guide-to-healthy-bones /blog/vitamin-d-and-muslim-women-a-guide-to-healthy-bones 301
+/vitamin-d-deficiency-and-joint-pain-is-there-a-connection /blog/vitamin-d-deficiency-and-joint-pain-is-there-a-connection 301
+/vitamin-d-deficiency-in-south-asian-communities-what-you-need-to-know /blog/vitamin-d-deficiency-in-south-asian-communities-what-you-need-to-know 301
+/vitamin-d-deficiency-or-arthritis-understanding-the-difference /blog/vitamin-d-deficiency-or-arthritis-understanding-the-difference 301
+/vitamin-d-during-ramadan-healthy-habits-while-fasting /blog/vitamin-d-during-ramadan-healthy-habits-while-fasting 301
+/vitamin-d-for-children-in-muslim-and-asian-families /blog/vitamin-d-for-children-in-muslim-and-asian-families 301
+/vitamin-d-for-muslim-women-during-pregnancy-and-breastfeeding /blog/vitamin-d-for-muslim-women-during-pregnancy-and-breastfeeding 301
+/vitamin-d-for-south-asian-mothers-and-daughters /blog/vitamin-d-for-south-asian-mothers-and-daughters 301
+/vitamin-d-menopause-and-bone-health-in-asian-women /blog/vitamin-d-menopause-and-bone-health-in-asian-women 301
+/vitamin-d-rich-halal-foods-for-everyday-meals /blog/vitamin-d-rich-halal-foods-for-everyday-meals 301
+/vitamin-d-supplements-a-practical-guide-for-asian-families /blog/vitamin-d-supplements-a-practical-guide-for-asian-families 301
+/wearing-a-hijab-or-burqa-how-to-get-enough-vitamin-d /blog/wearing-a-hijab-or-burqa-how-to-get-enough-vitamin-d 301
+/why-people-with-brown-or-darker-skin-may-need-more-vitamin-d /blog/why-people-with-brown-or-darker-skin-may-need-more-vitamin-d 301
+/your-family-s-vitamin-d-action-plan-a-uk-guide /blog/your-family-s-vitamin-d-action-plan-a-uk-guide 301
