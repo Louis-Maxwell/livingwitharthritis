@@ -15,6 +15,22 @@
 /** Netlify splats that must not be copied into vercel.json. */
 export const SKIP_VERCEL_SOURCES = new Set(["/es/*", "/fr/*", "/de/*", "/pt/*"]);
 
+/**
+ * Bare blog short paths ("/slug" -> "/blog/slug") stay out of vercel.json.
+ *
+ * One rule per published guide means the array grows by one on every new post
+ * and hit Vercel's 2048 ceiling on 1 January 2027. Nothing on the live host
+ * depends on the Vercel copy: the site runs on the Lovable CDN, which ignores
+ * public/_redirects and is served instead by the real redirect documents that
+ * scripts/write-redirect-html.mjs writes at dist/<path>/index.html for every
+ * exact rule. The exact map in public/_redirects stays complete, so the
+ * seo:redirects guard still sees every rule. Trade-off: a Vercel deploy would
+ * 404 bare blog short paths, and the site does not run on Vercel.
+ */
+export function isBlogShortPath(from, to) {
+  return /^\/[a-z0-9-]+$/.test(from) && to === `/blog${from}`;
+}
+
 /** Vercel rejects a redirects array longer than this. */
 export const VERCEL_REDIRECT_LIMIT = 2048;
 
@@ -97,6 +113,7 @@ export function buildVercelConfig(redirectsText) {
   for (const rule of rules) {
     if (rule.status !== 301 || rule.from.includes("*") || rule.from.includes(":")) continue;
     if (coveredByPattern(rule.from, rule.to)) continue;
+    if (isBlogShortPath(rule.from, rule.to)) continue;
     add(rule.from, rule.to);
   }
   for (const rule of rules) {

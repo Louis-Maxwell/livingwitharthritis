@@ -61,7 +61,6 @@
 /de/corporate-partnerships /corporate-partnerships 301
 /pt/corporate-partnerships /corporate-partnerships 301
 
-/resources/ankle-exercise-programme.pdf /resources/ankle-exercise-programme.html 301
 
 /glossary/arthritis /conditions/arthritis 301
 /library/managing-arthritis /library 301
@@ -1449,7 +1448,6 @@
 /articles/217-mindfulness-arthritis-beginners.pdf /blog/mindfulness-arthritis-beginners 301
 /articles/218-back-arthritis-exercises-uk.pdf /blog/back-arthritis-exercises-uk 301
 /articles/* /blog 301
-/downloads/arthritis-starter-guide-preview.pdf /arthritis-starter-guide 301
 
 # --- Exact map sync (from scripts/seo-redirect-map.mjs; do not drop) ---
 /diet /guides/diet 301
