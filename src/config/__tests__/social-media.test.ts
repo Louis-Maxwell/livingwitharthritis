@@ -12,7 +12,7 @@ describe("charity social pages", () => {
     expect(SOCIAL_LINKS.email.url).toBe("mailto:info@livingwitharthritis.org.uk");
   });
 
-  it("includes all nine charity profiles, without unrelated communities", () => {
+  it("includes all ten charity profiles, without unrelated communities", () => {
     const expected = {
       twitter: "https://x.com/ArthritisOrgHQ",
       facebook: "https://www.facebook.com/people/Living-With-Arthritis/61583723925315/",
@@ -23,13 +23,14 @@ describe("charity social pages", () => {
       tiktok: "https://www.tiktok.com/@arthritis.org.uk",
       bluesky: "https://bsky.app/profile/lwarthritis.bsky.social",
       mastodon: "https://mastodon.social/@livingwitharthritis",
+      reddit: "https://www.reddit.com/user/LivingWithArthritis/",
     };
     expect(getSchemaOrgSameAs()).toEqual(Object.values(expected));
     expect(getEnabledSocialLinks().map(link => link.platform)).toEqual([
       ...Object.keys(expected), "email",
     ]);
     expect(SOCIAL_LINKS.pinterest.enabled).toBe(false);
-    expect(SOCIAL_LINKS.reddit.enabled).toBe(false);
+    expect(getSchemaOrgSameAs()).not.toContain("https://www.reddit.com/r/arthritis");
     for (const url of Object.values(expected)) expect(validateSocialUrl(url)).toBe(true);
   });
 
