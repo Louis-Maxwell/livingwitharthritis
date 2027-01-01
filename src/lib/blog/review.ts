@@ -64,3 +64,32 @@ export function isDisclosedSelfReview(
 
 export const SELF_REVIEW_DISCLOSURE =
   "This is a disclosed self-review by the author, not an independent clinical review.";
+
+/**
+ * Guides whose 31 December 2026 review credit was withdrawn the same day: the
+ * article text was replaced with the long-form guide the author supplied, but
+ * he had not confirmed reading it, so the page must not credit him as reviewer.
+ * While a slug is listed here the article footer shows no reviewer name, no
+ * credentials and no next review date for it, and keeps the editorial note.
+ * Restoring the credit means emptying this list once he confirms.
+ */
+export const REVIEW_CREDIT_WITHDRAWN_DEC31: ReadonlySet<string> = new Set([
+  "remote-gp-apps-arthritis-frailty-uk",
+  "community-strength-classes-frail-oa-uk",
+  "soft-foods-jaw-arthritis-frailty-uk",
+  "podiatry-footcare-arthritis-frailty-uk",
+  "short-breaks-accessible-arthritis-frailty-uk",
+  "orthotics-insoles-arthritis-frailty-uk",
+  "shoulder-osteoarthritis-frailty-washing-dressing-uk",
+  "longevity-habits-arthritis-patients",
+  "tai-chi-balance-arthritis-frailty-uk",
+  "pmr-frailty-morning-stiffness-uk",
+  "prehabilitation-frail-arthritis-before-surgery-uk",
+  "knee-oa-frailty-stairs-banisters-uk",
+  "hospital-stay-arthritis-frailty-what-to-pack-uk",
+  "speech-swallowing-meals-arthritis-frailty-uk",
+]);
+
+export function hasWithdrawnReviewCredit(slug: string | null | undefined): boolean {
+  return Boolean(slug && REVIEW_CREDIT_WITHDRAWN_DEC31.has(slug));
+}

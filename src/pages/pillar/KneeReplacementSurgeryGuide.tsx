@@ -13,6 +13,7 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_KNEE_REPLACEMENT } from "@/data/clinical/ukCitations";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -230,6 +231,7 @@ export default function KneeReplacementSurgeryGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_KNEE_REPLACEMENT} />
         <EducationalDisclaimerBox reviewStatus="pending" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/knee-replacement-surgery" />
       </div>
       <GuideOnwardJourney currentPath="/guides/knee-replacement-surgery" />

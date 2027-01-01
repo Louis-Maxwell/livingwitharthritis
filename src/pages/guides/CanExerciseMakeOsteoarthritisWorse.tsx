@@ -16,6 +16,7 @@ import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import GpPrepSheet from "@/components/tools/GpPrepSheet";
 import WhatsAppShare from "@/components/share/WhatsAppShare";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -154,6 +155,7 @@ export default function CanExerciseMakeOsteoarthritisWorse() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_EXERCISE_OA_SAFETY} />
         <EducationalDisclaimerBox lastReviewed="2026-09-15" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/can-exercise-make-osteoarthritis-worse" />
       </div>
       <GuideOnwardJourney currentPath="/guides/can-exercise-make-osteoarthritis-worse" />

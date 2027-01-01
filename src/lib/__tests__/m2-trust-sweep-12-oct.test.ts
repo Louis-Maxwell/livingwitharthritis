@@ -34,9 +34,12 @@ describe("M2 trust sweep — unnamed reviewer labels", () => {
       expect(p.content, p.slug).not.toMatch(/pending clinical review/i);
       if (p.is_published) {
         if (REPLACED_DEC31.has(p.slug)) {
-          expect(p.reviewed_by, p.slug).toBe('Louis Maxwell');
-          expect(p.reviewer_credentials, p.slug).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
-          expect(p.last_reviewed, p.slug).toBe('2026-12-31');
+          // The 31 December review credit was withdrawn on 31 December 2026
+          // (he had not confirmed reading them), so these carry no reviewer and
+          // no review date; only the replacement note remains.
+          expect(p.reviewed_by, p.slug).toBeNull();
+          expect(p.reviewer_credentials, p.slug).toBeNull();
+          expect(p.last_reviewed, p.slug).toBeUndefined();
           expect(p.editorial_review_note, p.slug).toBe('Full article text replaced on 31 December 2026 with the long-form guide supplied by the author.');
           continue;
         }

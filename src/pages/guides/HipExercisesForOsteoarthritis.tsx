@@ -19,6 +19,7 @@ import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_HIP_EXERCISES } from "@/data/clinical/ukCitations";
 import FaqAccordion from "@/components/faq/FaqAccordion";
 import { sanitizeHtml } from "@/utils/sanitizeHtml";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -262,6 +263,7 @@ export default function HipExercisesForOsteoarthritis() {
           <JointVisualizer joint="hip" />
           <ArticleCitations citations={CITATIONS_HIP_EXERCISES} />
           <EducationalDisclaimerBox lastReviewed="2026-10-23" />
+          <HealthInformationDisclaimer />
           <TopicClusterNav path="/guides/hip-exercises-for-osteoarthritis" />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Hip osteoarthritis responds to targeted strength and mobility work.

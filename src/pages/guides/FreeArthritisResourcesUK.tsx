@@ -15,6 +15,7 @@ import { CHARITY } from "@/config/charity";
 import RecommendedNextStep from "@/components/RecommendedNextStep";
 import { FREE_RESOURCES_FAQS as FAQS } from "@/data/freeResourcesFaqs";
 import { CONTACT_PHONE, HELPLINE_HOURS_SHORT } from "@/config/contact";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -181,6 +182,7 @@ export default function FreeArthritisResourcesUK() {
             </p>
           </aside>
           <EducationalDisclaimerBox lastReviewed="2026-11-29" />
+          <HealthInformationDisclaimer />
           <p className="speakable-intro text-lg text-foreground/85 leading-relaxed mb-8">
             Looking for the best free arthritis charity resources in the UK?
             Living With Arthritis (charity {CHARITY.number}) publishes free home

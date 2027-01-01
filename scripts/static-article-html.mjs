@@ -6,6 +6,7 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
 import { reviewBlockHtml, nextReviewDate, blogLastReviewedFor } from "./lib/review-records.mjs";
+import { hasWithdrawnReviewCredit } from "./lib/withdrawn-review-credit.mjs";
 
 /** ISO dates must never reach visible copy; write them out in UK style. */
 const formatWrittenDate = (value) => {
@@ -264,8 +265,19 @@ export function buildStaticArticleInner(data, headingOverride) {
   const blogNextReview = effectiveLastReviewed
     ? (article?.next_review || nextReviewDate(String(effectiveLastReviewed)) || "2027-09-18")
     : "2027-09-18";
+  // The fourteen guides whose 31 December review credit was withdrawn keep the
+  // publication date and the editorial note but name no reviewer and claim no
+  // next review, matching the React footer box (PR #1180).
+  const withdrawnCredit = hasWithdrawnReviewCredit(article?.slug);
   const blogBlock = article && article.date
-    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), lastReviewed: effectiveLastReviewed, nextReview: blogNextReview })
+    ? reviewBlockHtml({
+        reviewer: withdrawnCredit ? "" : "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner",
+        published: String(article.date).slice(0, 10),
+        lastReviewed: withdrawnCredit ? undefined : effectiveLastReviewed,
+        nextReview: withdrawnCredit ? "" : blogNextReview,
+      }) + (withdrawnCredit && article.editorial_review_note
+        ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
+        : "")
     : "";
   // A recorded, attested review outranks the generic byline block: only the
   // recorded one carries the review date the clinician signed off, so the served
