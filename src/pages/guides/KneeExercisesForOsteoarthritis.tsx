@@ -342,6 +342,11 @@ export default function KneeExercisesForOsteoarthritis() {
           badge="Clinical Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
+          <aside className="mb-8 rounded-xl border border-primary/30 bg-primary/5 p-5" aria-label="Printable gentle knee handout">
+            <p className="font-display text-lg font-bold text-foreground">Gentle knee handout — free PDF</p>
+            <p className="mt-1 text-foreground/80">Print the one-page handout and keep it by your chair. Start at the gentle level (exercises 1, 2, 3 with hands, and 8) if your knees are very painful or you are recovering from a flare.</p>
+            <a href="/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf" download className="mt-3 inline-flex min-h-11 items-center rounded-full bg-primary px-5 font-semibold text-primary-foreground">Download the gentle knee handout (PDF)</a>
+          </aside>
           <AeoEnhancement route="/guides/knee-exercises-for-osteoarthritis" reviewer="" />
           <GpPrepSheet />
           <RoutineBuilder />
