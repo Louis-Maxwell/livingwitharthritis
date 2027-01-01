@@ -59,7 +59,7 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
       <SeoHead title={distinctSeoTitle(data.title, data.h1)} includeSiteName={false} description={data.description} path={data.path} type="article" />
       <h1 className="text-3xl md:text-4xl font-bold mb-4">{data.h1}</h1>
       {reviewDate && <LastReviewed date={reviewDate} className="mb-6" />}
-      <AnswerBox question={data.question} reviewed={reviewDate} reviewer={reviewDate ? "Louis Maxwell (HCPC PH128483)" : undefined}>{data.answer}</AnswerBox>
+      <AnswerBox question={data.question} reviewed={reviewDate} reviewer={reviewDate ? "Louis Maxwell (HCPC PH128483)" : undefined} showReview={false}>{data.answer}</AnswerBox>
       {reviewDate && (
         <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date={formatReviewDate(reviewDate)} />
       )}
