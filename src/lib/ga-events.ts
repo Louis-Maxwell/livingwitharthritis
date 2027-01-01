@@ -11,7 +11,48 @@
  *   - tool_use (first interaction with an interactive tool; see auto-events)
  *   - scroll_80        (fired once per page once a visitor passes 80% depth)
  */
-import { trackEvent } from "@/lib/analytics";
+// Lazy: analytics (+ web-vitals) must not sit in the entry bundle for a
+// click handler. Events fired before that module lands are queued and flushed
+// in the order they happened, so nothing is dropped or reordered, and a failed
+// load clears the queue instead of retrying forever.
+type AnalyticsModule = typeof import("@/lib/analytics");
+let analytics: AnalyticsModule | null = null;
+let loading = false;
+const pending: Array<{ name: string; params?: Record<string, unknown> }> = [];
+
+function flushPending() {
+  const mod = analytics;
+  if (!mod) return;
+  while (pending.length) {
+    const next = pending.shift();
+    if (!next) break;
+    try {
+      mod.trackEvent(next.name, next.params);
+    } catch {
+      /* analytics must never break a click */
+    }
+  }
+}
+
+function trackEvent(name: string, params?: Record<string, unknown>) {
+  pending.push({ name, params });
+  if (analytics) {
+    flushPending();
+    return;
+  }
+  if (loading) return;
+  loading = true;
+  void import("@/lib/analytics")
+    .then((mod) => {
+      analytics = mod;
+      loading = false;
+      flushPending();
+    })
+    .catch(() => {
+      pending.length = 0;
+      loading = false;
+    });
+}
 
 /* ---------- Conversion events (call these from UI) ---------- */
 

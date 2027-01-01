@@ -86,6 +86,7 @@ const OAHero = memo(() => (
             height={800}
             decoding="async"
             loading="eager"
+            fetchPriority="low"
             onError={onCoverImgError}
             className="clip-octagon w-full h-full object-cover"
           />

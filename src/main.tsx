@@ -8,7 +8,6 @@ import { afterPageLoad } from "./lib/afterPageLoad";
 import { installErrorReporting } from "./lib/errorReporting";
 import { installChunkRecovery, removeStaleServiceWorkers } from "./lib/chunkRecovery.ts";
 import { installImageFallback } from "./lib/imageFallback";
-import { installAutoEvents } from "./lib/auto-events";
 import "./index.css";
 
 // Error reporting first, so failures during start-up are captured too.
@@ -17,7 +16,8 @@ installErrorReporting();
 installImageFallback();
 installChunkRecovery();
 captureInstallPrompt();
-installAutoEvents();
+// Auto-events (and analytics/web-vitals behind it) load after first paint.
+afterPageLoad(() => { void import("./lib/auto-events").then(m => m.installAutoEvents()).catch(() => {}); }, 3000);
 removeStaleServiceWorkers();
 
 // Core Web Vitals (LCP, FCP, CLS, INP, TTFB). Loaded after first paint; the
