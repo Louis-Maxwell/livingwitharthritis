@@ -49,6 +49,7 @@ import {
   stripToText,
 } from "./static-article-html.mjs";
 import { isRedirectedPath, rewriteRedirectedHrefs } from "./lib/internal-href.mjs";
+import { topUpInternalLinks, uniqueInternalLinks, INTERNAL_LINK_TARGET, TOP_UP_CANDIDATES } from "./lib/internal-link-topup.mjs";
 import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.mjs";
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
@@ -1352,6 +1353,32 @@ function slimRootSchema(html, route) {
   });
 }
 
+// Twenty internal links on every page (Maxwell, 1 Jan 2027): the React
+// footer renders the care-journey block, but static HTML has no footer, so
+// top up only pages below twenty unique internal links with relevant
+// same-section siblings first, then the care-journey pool. No duplicates,
+// no self-links; pages already at/above twenty are untouched.
+const SIBLING_CANDIDATE_CACHE = new Map();
+function siblingCandidates(section) {
+  if (!SIBLING_CANDIDATE_CACHE.has(section)) {
+    SIBLING_CANDIDATE_CACHE.set(section, SITEMAP_PATHS
+      .filter((p) => section && p.startsWith(`/${section}/`) && !/\.(?:pdf|html)$/i.test(p))
+      .slice(0, 400)
+      .map((path) => {
+        const head = baseHeadDataFor(path);
+        const label = String(head?.breadcrumb || head?.question || head?.title || "").split(" | ")[0].trim();
+        return label ? { path, title: label } : null;
+      })
+      .filter(Boolean));
+  }
+  return SIBLING_CANDIDATE_CACHE.get(section);
+}
+function withInternalLinkTopUp(html, route, title) {
+  if (uniqueInternalLinks(html).size >= INTERNAL_LINK_TARGET) return html;
+  const section = route.split("/").filter(Boolean)[0] || "";
+  return topUpInternalLinks(html, { route, title, candidates: [...siblingCandidates(section), ...TOP_UP_CANDIDATES] });
+}
+
 function enrichHead(html, route, url, override) {
   // Strip the root-only trail even when a route has no curated metadata.
   // Preserve a token boundary rather than joining surrounding HTML fragments.
@@ -1428,6 +1455,7 @@ function enrichHead(html, route, url, override) {
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: staticBodyVisible,
   });
+  if (!d.noindex) out = withInternalLinkTopUp(out, route, d.title || d.question || "");
   // The duplicate static body can put every lazy image near the viewport.
   // Let the visible React page discover its own images instead. Keep the
   // static images, alt text and captions available when scripting is
@@ -1597,6 +1625,7 @@ function writeRouteFiles() {
           patched = applyNoindexMeta(patched);
         }
         patched = rewriteRedirectedHrefs(patched);
+        if (!isNoindexRoute(route) && !data?.noindex) patched = withInternalLinkTopUp(patched, route, data?.title || "");
         if (patched !== existing) {
           writeFileAtomicSync(file, patched);
           headPatched++;
