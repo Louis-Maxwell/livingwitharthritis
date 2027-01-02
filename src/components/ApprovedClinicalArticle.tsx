@@ -134,16 +134,52 @@ export default function ApprovedClinicalArticle({
               </ul>
             </nav>
           )}
-          {draft.sections.map((s) => (
-            <section key={s.heading} id={`section-${slugify(s.heading)}`} className="mb-8 scroll-mt-28">
-              <h2 className="text-2xl font-bold mb-4">{s.heading}</h2>
-              {s.paragraphs.map((text) => (
-                <p key={text} className="mb-4 leading-relaxed">
-                  {text}
-                </p>
-              ))}
-            </section>
-          ))}
+          {draft.sections.map((s) => {
+            // Optional per-section extras. Only sections that supply them change;
+            // every existing approved rewrite renders exactly as before.
+            const extra = s as {
+              bullets?: string[];
+              paragraphsAfter?: string[];
+              figure?: { src: string; alt: string; caption?: string };
+            };
+            return (
+              <section key={s.heading} id={`section-${slugify(s.heading)}`} className="mb-8 scroll-mt-28">
+                <h2 className="text-2xl font-bold mb-4">{s.heading}</h2>
+                {s.paragraphs.map((text) => (
+                  <p key={text} className="mb-4 leading-relaxed">
+                    {text}
+                  </p>
+                ))}
+                {extra.bullets && extra.bullets.length > 0 && (
+                  <ul className="list-disc pl-6 mb-4 space-y-1 leading-relaxed">
+                    {extra.bullets.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+                {extra.paragraphsAfter &&
+                  extra.paragraphsAfter.map((text) => (
+                    <p key={text} className="mb-4 leading-relaxed">
+                      {text}
+                    </p>
+                  ))}
+                {extra.figure && (
+                  <figure className="my-6">
+                    <img
+                      src={extra.figure.src}
+                      alt={extra.figure.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full rounded-lg"
+                    />
+                    {extra.figure.caption && (
+                      <figcaption className="mt-2 text-sm text-muted-foreground">{extra.figure.caption}</figcaption>
+                    )}
+                  </figure>
+                )}
+              </section>
+            );
+          })}
           {explicitFaqs.length > 0 && headingFaqs.length === 0 && (
             <section id="faq" className="mb-8 scroll-mt-28">
               <h2 className="text-2xl font-bold mb-4">Common questions</h2>
