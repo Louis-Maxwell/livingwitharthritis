@@ -5,6 +5,7 @@ import SocialShareButtons from '@/components/SocialShareButtons';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisTreatmentApproved.json';
 import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from '@/config/contact';
+import ReviewBlock from '@/components/ReviewBlock';
 
 // Renders the approved copy's lightweight markup: **bold** and
 // [label](/internal-path) / [label](https://external) links. The same JSON
@@ -123,7 +124,9 @@ export default function ArthritisTreatment() {
           ))}
         </ul>
       </section>
+      <ReviewBlock className="mt-8 text-sm text-muted-foreground" />
       <p className="text-sm text-muted-foreground">General information from Living With Arthritis, not a diagnosis or personal treatment plan.</p>
     </article>
   );
 }
+
