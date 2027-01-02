@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import AnswerGuideShell from "./AnswerGuideShell";
@@ -11,6 +12,16 @@ const howTo = buildHowTo({
 });
 
 export default function HandExercisesArthritis() {
+  const videoSection = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (window.location.hash !== "#gentle-hand-exercises-video") return;
+    const frame = window.requestAnimationFrame(() => {
+      videoSection.current?.focus({ preventScroll: true });
+      videoSection.current?.scrollIntoView({ block: "start" });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
+
   return (
     <>
       <Helmet>
@@ -23,6 +34,26 @@ export default function HandExercisesArthritis() {
           ball, and can be done sitting down. For the wider picture, see our <Link to="/exercises">exercise hub</Link> and our{" "}
           <Link to="/conditions/hand-arthritis">hand arthritis page</Link>.
         </p>
+
+        <section ref={videoSection} id="gentle-hand-exercises-video" tabIndex={-1} aria-labelledby="gentle-hand-exercises-video-title" className="not-prose my-8 scroll-mt-44 rounded-2xl border border-border/50 bg-card p-4 sm:p-6">
+          <h2 id="gentle-hand-exercises-video-title" className="font-display text-xl font-bold text-foreground sm:text-2xl">Gentle hand exercises: follow the booklet</h2>
+          <p className="mt-2 text-muted-foreground">A narrated guide (4 min 34 sec) for adults with hand osteoarthritis. It uses the booklet's still photos and animated cues, not live-action demonstrations. Only try the hand gripper if a hand therapist has advised it for you.</p>
+          <video
+            aria-label="Gentle hand exercises booklet video"
+            controls
+            playsInline
+            preload="none"
+            poster="/exercise-videos/gentle-hand-exercises.jpg"
+            width={960}
+            height={960}
+            className="mt-4 aspect-square w-full max-w-xl rounded-xl bg-muted"
+          >
+            <source src="/exercise-videos/gentle-hand-exercises.mp4" type="video/mp4" />
+            <track kind="captions" srcLang="en-GB" label="English" src="/exercise-videos/gentle-hand-exercises.en-GB.vtt" />
+            Your browser does not support the video player.
+          </video>
+          <p className="mt-3 text-sm text-muted-foreground">Turn on captions in the player, or <a href="/downloads/gentle-hand-exercises.pdf" download className="font-semibold text-primary underline underline-offset-4">download the illustrated booklet (PDF, 12 pages)</a>.</p>
+        </section>
 
         <h2>Before you start</h2>
         <ul>

@@ -289,13 +289,16 @@ const ExercisePanel = memo(({ joint, side, onClose }: { joint: JointData; side: 
       <p className="text-primary-foreground text-sm mt-2 leading-relaxed"> {joint.tip}</p>
     </div>
 
-    {/* Cinematic humanoid demo of the joint movement */}
-    <div className="px-4 pt-4">
-      <SafeExerciseDemo
-        animKey={joint.id}
-        caption="Animated demonstration · loops continuously"
-      />
-    </div>
+    {joint.id === "wrist" ? (
+      <div className="px-4 pt-4">
+        <a href="/guides/hand-exercises-arthritis#gentle-hand-exercises-video" className="inline-flex min-h-11 items-center rounded-lg border border-border px-3 text-sm font-semibold text-primary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Watch the narrated gentle hand exercises</a>
+        <p className="mt-1 text-xs text-muted-foreground">From the illustrated booklet for adults with hand osteoarthritis.</p>
+      </div>
+    ) : (
+      <div className="px-4 pt-4">
+        <SafeExerciseDemo animKey={joint.id} caption="Animated demonstration · loops continuously" />
+      </div>
+    )}
 
     <div className="p-4 space-y-3 max-h-[400px] overflow-y-auto">
       {joint.exercises.map((ex, i) => (
