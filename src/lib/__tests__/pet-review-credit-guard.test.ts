@@ -19,7 +19,7 @@ const routes = [
 
 describe("pet routes carry no clinical review credit", () => {
   it("no pet route holds a recorded review", () => {
-    const stamped = routes.filter((r) => Object.hasOwn(records.pages, r));
+    const stamped = routes.filter((r) => Object.prototype.hasOwnProperty.call(records.pages, r));
     expect(stamped).toEqual([]);
   });
 
