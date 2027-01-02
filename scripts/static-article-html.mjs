@@ -24,6 +24,7 @@ import { conditionTopicLinks } from "./condition-topic-links.mjs";
 import { recommendedNextStepsHtml } from "../src/lib/recommendedNextSteps.mjs";
 import { JSDOM } from "jsdom";
 import createDOMPurify from "dompurify";
+import { FEEDBACK_LABEL, FEEDBACK_POLICY_PATH, FEEDBACK_TEXT, isInformationFeedbackPath } from "../src/lib/pageFeedback.mjs";
 import { parse, parseFragment } from "parse5";
 import {
   dedentIndentedHtmlForMarked,
@@ -390,11 +391,14 @@ function removeBloatRanges(src, root) {
   return out;
 }
 
-export function replaceSeoFallback(html, innerHtml, { visible = false } = {}) {
+export function replaceSeoFallback(html, innerHtml, { visible = false, route = "" } = {}) {
+  const feedback = isInformationFeedbackPath(route)
+    ? `<section aria-label="${FEEDBACK_LABEL}"><h2>${FEEDBACK_LABEL}</h2><p>${FEEDBACK_TEXT} <a href="${FEEDBACK_POLICY_PATH}">How to send feedback or report a mistake</a>.</p></section>`
+    : "";
   const attrs = visible
     ? `id="seo-fallback" data-visible="true"`
     : `id="seo-fallback" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;"`;
-  const block = `<div ${attrs}>\n      <header><a href="/">Living With Arthritis</a></header>\n      <a href="#static-main-content" class="sr-only focus:not-sr-only">Skip to main content</a>\n      <main id="static-main-content" tabindex="-1">\n        ${innerHtml}\n      </main>\n      <footer><nav aria-label="Footer"><a href="/conditions/arthritis">Types of arthritis</a> · <a href="/contact">Contact us</a> · <a href="/accessibility">Accessibility</a> · <a href="/privacy">Privacy policy</a></nav></footer>\n      </div>`;
+  const block = `<div ${attrs}>\n      <header><a href="/">Living With Arthritis</a></header>\n      <a href="#static-main-content" class="sr-only focus:not-sr-only">Skip to main content</a>\n      <main id="static-main-content" tabindex="-1">\n        ${innerHtml}\n      </main>\n      ${feedback}\n      <footer><nav aria-label="Footer"><a href="/conditions/arthritis">Types of arthritis</a> · <a href="/contact">Contact us</a> · <a href="/accessibility">Accessibility</a> · <a href="/privacy">Privacy policy</a></nav></footer>\n      </div>`;
   const doc = parse(html, { sourceCodeLocationInfo: true });
   // The homepage-only first-paint shell must never survive on another route.
   // DOM replacement handles nested divs; a first-closing-div regex did not.
