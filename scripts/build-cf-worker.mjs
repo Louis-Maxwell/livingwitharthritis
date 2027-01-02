@@ -154,6 +154,48 @@ function known(path) {
   return false;
 }
 
+// A publish deletes the previous content-hashed entry JS/CSS. HTML cached by
+// a crawler or CDN edge from just before that publish then references an
+// entry asset that 404s (SEMrush: 647 stale references to one deleted
+// index-*.js on 2 Jan 2027), and the entry chunk cannot run the client-side
+// chunk recovery because it never loads. Serve the current entry asset at
+// the stale URL instead: discover it from fresh homepage HTML, never guess
+// a hash. Only the entry bundle is substituted; lazy chunks keep their own
+// recovery reload in src/lib/chunkRecovery.ts.
+async function staleEntryAsset(request, url, path) {
+  const match = path.match(/^\\/assets\\/index-[^/]+\\.(js|css)$/);
+  if (!match) return null;
+  const origin = await fetch(request);
+  if (origin.status !== 404) return withEdge(origin, path);
+  const home = await fetch(new URL("/", url), {
+    headers: { accept: "text/html" },
+  });
+  if (!home.ok) return withEdge(origin, path);
+  const html = await home.text();
+  const current = html.match(
+    new RegExp("/assets/index-[A-Za-z0-9_-]+\\." + match[1] + "(?=[\\"'])"),
+  )?.[0];
+  if (!current || current === path) return withEdge(origin, path);
+  const asset = await fetch(new URL(current, url));
+  if (!asset.ok) return withEdge(origin, path);
+  const headers = new Headers(asset.headers);
+  headers.set(
+    "Content-Type",
+    match[1] === "js" ? "text/javascript; charset=utf-8" : "text/css; charset=utf-8",
+  );
+  // The stale URL must never be cached as immutable: it now aliases
+  // whatever the current entry asset is.
+  headers.set("Cache-Control", "no-cache");
+  headers.set("CDN-Cache-Control", "no-cache");
+  headers.set("Cloudflare-CDN-Cache-Control", "no-cache");
+  headers.set("x-lwa-edge", "stale-asset-fallback");
+  applyEdgeHeaders(headers, path);
+  return new Response(request.method === "HEAD" ? null : asset.body, {
+    status: 200,
+    headers,
+  });
+}
+
 export default {
   async fetch(request) {
     const url = new URL(request.url);
@@ -161,6 +203,10 @@ export default {
     const raw = url.pathname;
     const path = norm(raw);
     const last = path.split("/").pop();
+    if (isRead) {
+      const stale = await staleEntryAsset(request, url, path);
+      if (stale) return stale;
+    }
     if (!isRead || (last.includes(".") && path !== "/index.html") || path.startsWith("/assets/") || path.startsWith("/.well-known/")) {
       return withEdge(await fetch(request), path);
     }

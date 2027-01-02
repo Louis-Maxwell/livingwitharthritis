@@ -47,6 +47,63 @@ describe('edge worker routing (enforce mode)', () => {
     expect(both.headers.get('location')).toBe('/conditions/arthritis?utm_source=test');
   });
 
+  it('serves the current entry asset at a stale hashed entry URL', async () => {
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = async (input) => {
+      const url = new URL(typeof input === 'string' || input instanceof URL ? input : input.url);
+      if (url.pathname === '/assets/index-U1-QzTb3.js') {
+        return new Response('not found', { status: 404 });
+      }
+      if (url.pathname === '/') {
+        return new Response(
+          '<script type="module" src="/assets/index-Current1.js"></script>' +
+            '<link rel="stylesheet" href="/assets/index-Current1.css">',
+          { status: 200, headers: { 'content-type': 'text/html' } },
+        );
+      }
+      if (url.pathname === '/assets/index-Current1.js') {
+        return new Response('current-entry', {
+          status: 200,
+          headers: { 'content-type': 'text/javascript', 'cache-control': 'public, max-age=31536000, immutable' },
+        });
+      }
+      if (url.pathname === '/assets/index-OldCss1.css') {
+        return new Response('not found', { status: 404 });
+      }
+      if (url.pathname === '/assets/index-Current1.css') {
+        return new Response('current-css', { status: 200, headers: { 'content-type': 'text/css' } });
+      }
+      return new Response('unexpected', { status: 500 });
+    };
+    try {
+      const js = await worker.fetch(request('/assets/index-U1-QzTb3.js'));
+      expect(js.status).toBe(200);
+      expect(await js.text()).toBe('current-entry');
+      expect(js.headers.get('x-lwa-edge')).toBe('stale-asset-fallback');
+      expect(js.headers.get('cache-control')).toBe('no-cache');
+
+      const css = await worker.fetch(request('/assets/index-OldCss1.css'));
+      expect(css.status).toBe(200);
+      expect(await css.text()).toBe('current-css');
+      expect(css.headers.get('content-type')).toContain('text/css');
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+
+  it('passes a current entry asset through without the stale fallback', async () => {
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = async () => new Response('live-entry', { status: 200 });
+    try {
+      const res = await worker.fetch(request('/assets/index-Current1.js'));
+      expect(res.status).toBe(200);
+      expect(await res.text()).toBe('live-entry');
+      expect(res.headers.get('x-lwa-edge')).toBeNull();
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+
   it('301s pattern redirect sources to their hub instead of 404ing them', async () => {
     const city = await worker.fetch(request('/arthritis-support/london/osteoarthritis'));
     expect(city.status).toBe(301);
