@@ -319,7 +319,7 @@ export function buildStaticArticleInner(data, headingOverride) {
     ? `<nav aria-label="Arthritis support and guides"><a href="/arthritis-support">Arthritis support</a> · <a href="/guides">Arthritis guides</a> · <a href="/authors">Authors and editorial team</a></nav>`
     : "";
 
-  const healthDisclaimer = '<section aria-label="Health information disclaimer" class="health-information-disclaimer"><h2>Disclaimer</h2><p>As a service to our readers, Living With Arthritis provides free health information. Please note the date of last review on all articles.</p><p>No content on this site, regardless of date, should ever be used as a substitute for direct medical advice from your doctor or other qualified clinician.</p><p>In an emergency, call 999. For urgent medical advice, contact NHS 111.</p></section>';
+  const healthDisclaimer = '<section aria-label="Health information disclaimer" class="health-information-disclaimer"><h2>Disclaimer</h2><p>As a service to our readers, Living With Arthritis provides free health information. Please note the date of last review on all articles.</p><p>No content on this site, regardless of date, should ever be used as a substitute for direct medical advice from your doctor or other qualified clinician.</p><p>In an emergency, call 999. For urgent medical advice, contact NHS 111, or your GP or GP out-of-hours service in Northern Ireland.</p></section>';
   // The static block is what a reader sees before React paints, so its H1
   // must be the same heading the page renders. Blog articles carry the title
   // in article.title; a mismatch means the block would show a different H1.
