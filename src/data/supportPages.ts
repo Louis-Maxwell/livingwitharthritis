@@ -62,6 +62,14 @@ export const HELPLINE_PAGE: SupportPageCopy = {
       answer: "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.",
     },
     {
+      question: "What is the arthritis helpline number?",
+      answer: `The Living With Arthritis helpline number is ${CONTACT_PHONE}, open ${HELPLINE_HOURS}. Living With Arthritis is an independent registered charity (1218461). Calls are free from us and confidential; your provider's usual charge for calling a UK mobile applies.`,
+    },
+    {
+      question: "Can I call about a PIP assessment, a new diagnosis or hand exercises?",
+      answer: "Yes. We can talk through a PIP claim and assessment, support after a new arthritis diagnosis, and finding gentle exercise guides such as our hand exercises guide. We give information and signposting, not medical advice or legal representation.",
+    },
+    {
       question: "Is the helpline confidential?",
       answer: "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties.",
     },

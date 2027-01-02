@@ -13,7 +13,7 @@
   "publisher": {
     "@id": "https://livingwitharthritis.org.uk/#organization"
   },
-  "dateModified": "2026-12-29",
+  "dateModified": "2027-01-02",
   "isAccessibleForFree": true,
   "keywords": [
     "arthritis charity UK",
@@ -165,7 +165,8 @@
         "arthritis helpline uk",
         "free arthritis helpline to call",
         "what happens when you call an arthritis helpline",
-        "arthritis support service phone advice uk"
+        "arthritis support service phone advice uk",
+        "arthritis helpline number and opening hours"
       ]
     },
     {
@@ -182,7 +183,8 @@
       "targetPage": "https://livingwitharthritis.org.uk/guides/newly-diagnosed",
       "queries": [
         "support available newly diagnosed arthritis uk",
-        "just diagnosed with arthritis where to get support"
+        "just diagnosed with arthritis where to get support",
+        "support when newly diagnosed with arthritis"
       ]
     },
     {
@@ -190,7 +192,8 @@
       "targetPage": "https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis",
       "queries": [
         "gentle exercises arthritis hands",
-        "hand exercises for arthritis at home"
+        "hand exercises for arthritis at home",
+        "gentle hand exercises for arthritis"
       ]
     },
     {
@@ -207,7 +210,8 @@
       "queries": [
         "how does pip assessment work arthritis",
         "pip assessment points arthritis uk",
-        "appealing pip decision arthritis advice"
+        "appealing pip decision arthritis advice",
+        "what happens at a pip assessment for arthritis"
       ]
     }
   ],
