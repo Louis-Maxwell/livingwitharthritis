@@ -25,9 +25,6 @@ export const CONTACT_PHONE_E164 = "+447760512084";
 export const HELPLINE_HOURS = "Monday to Friday, 10am to 4pm (UK time)";
 export const HELPLINE_HOURS_SHORT = "Monday to Friday, 10am to 4pm";
 
-/** Festive hours approved by Maxwell on 27 December 2026. Remove after 1 January 2027. */
-export const HELPLINE_FESTIVE_NOTICE =
-  "Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen.";
 
 /** Postal address intentionally omitted — new registered address pending. */
 export const CONTACT_ADDRESS = "";

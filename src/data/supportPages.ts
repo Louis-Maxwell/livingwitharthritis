@@ -14,7 +14,7 @@
  * their own sites on 29 November 2026. Do not add group format, frequency,
  * places or names until they are confirmed.
  */
-import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT, HELPLINE_FESTIVE_NOTICE } from "@/config/contact";
+import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT } from "@/config/contact";
 
 export interface SupportFaq {
   question: string;
@@ -43,11 +43,11 @@ export const HELPLINE_PAGE: SupportPageCopy = {
   faqs: [
     {
       question: "How do I contact the helpline?",
-      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
+      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}.`,
     },
     {
       question: "What are the helpline opening hours?",
-      answer: `${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
+      answer: `${HELPLINE_HOURS}.`,
     },
     {
       question: "Who can call the helpline?",
