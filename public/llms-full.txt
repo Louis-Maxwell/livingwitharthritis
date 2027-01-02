@@ -1685,10 +1685,12 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 URL: https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis
 Last updated: 2026-12-02
 Clinical review: check the status displayed on the source page.
-Q: Hand exercises for arthritis
+Q: What gentle hand exercises can I do for arthritis?
 A: Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.
 Q: What are the best hand exercises for arthritis?
 A: Gentle mobility exercises suit most arthritic hands: slowly bending and straightening each finger, making fist shapes, touching your thumb to each fingertip, and spreading your fingers wide on a table. Warm your hands first in warm water or with a wheat bag. Little and often works better than one long session.
+Q: What gentle hand exercises can I do for arthritis at home?
+A: Warm your hands first, then slowly bend and straighten each finger, make hook-fist and full-fist shapes, touch your thumb to each fingertip, spread your fingers wide on a table, move your wrists gently and squeeze a soft ball or sponge. Do a few minutes, several times a day, sitting down if you prefer. Stop anything that causes sharp pain.
 Q: How often should I do hand exercises?
 A: Little and often through the day is a good pattern: a few minutes of gentle movement several times a day, rather than one long session. Build up gradually as your hands allow, and keep going on good days and bad days, with smaller movements when your hands are sore.
 Q: Should I exercise my hands during a flare?
@@ -1862,7 +1864,7 @@ Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/gu
 URL: https://livingwitharthritis.org.uk/guides/newly-diagnosed
 Last updated: 2026-11-29
 Clinical review: check the status displayed on the source page.
-Q: What should I do after an arthritis diagnosis?
+Q: Support when newly diagnosed with arthritis: where do I start?
 A: Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.
 Q: What support is available when you are newly diagnosed with arthritis?
 A: Your GP, and your rheumatology team if you have been referred, are your first contacts. In many areas you can refer yourself to NHS musculoskeletal (MSK) services for physiotherapy. Our free charity helpline is 07760 512 084 (Monday to Friday, 10am to 4pm, for diagnosis and benefits questions). Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation.
@@ -1883,9 +1885,9 @@ A: Some supplements (omega-3, turmeric/curcumin, vitamin D if deficient) have mo
 Q: When should I call my team between appointments?
 A: Contact them for: a sudden severe flare; signs of infection (fever, redness, swelling); new neurological symptoms (weakness, numbness); concerning medication side effects; or major mental health distress. Don’t wait if something feels wrong.
 Q: Can I claim any benefits?
-A: If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process.
+A: If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process and our guide to what happens at a PIP assessment for arthritis.
 Q: How do I find other people with arthritis?
-A: Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. NRAS runs online and local groups for rheumatoid arthritis.
+A: Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person.
 Reference: NHS: Arthritis overview — https://www.nhs.uk/conditions/arthritis/
 Reference: NICE NG226: Osteoarthritis in over 16s — https://www.nice.org.uk/guidance/ng226
 Reference: NICE NG100: Rheumatoid arthritis in adults — https://www.nice.org.uk/guidance/ng100
@@ -2399,7 +2401,7 @@ Reference: NICE: Rheumatoid arthritis in adults (NG100) — https://www.nice.org
 URL: https://livingwitharthritis.org.uk/helpline
 Last updated: 2026-12-27
 Clinical review: check the status displayed on the source page.
-Q: Arthritis helpline
+Q: What is the arthritis helpline number and when is it open?
 A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.
 Q: How do I contact the helpline?
 A: Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time). Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen.
@@ -2411,6 +2413,10 @@ Q: What can the helpline help with?
 A: Individual advice about your diagnosis and benefits, and help finding information on this website. We don't advise on medicines (your GP or pharmacist is the right contact) and we don't replace your clinical team.
 Q: Can the helpline give medical advice?
 A: No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.
+Q: What is the arthritis helpline number?
+A: The Living With Arthritis helpline number is 07760 512 084, open Monday to Friday, 10am to 4pm (UK time). Living With Arthritis is an independent registered charity (1218461). Calls are free from us and confidential; your provider's usual charge for calling a UK mobile applies.
+Q: Can I call about a PIP assessment, a new diagnosis or hand exercises?
+A: Yes. We can talk through a PIP claim and assessment, support after a new arthritis diagnosis, and finding gentle exercise guides such as our hand exercises guide. We give information and signposting, not medical advice or legal representation.
 Q: Is the helpline confidential?
 A: Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties.
 Q: Does it cost anything?
@@ -2986,7 +2992,7 @@ Reference: NHS: Talking therapies — https://www.nhs.uk/mental-health/talking-t
 
 ## PIP Appeal Guide for Arthritis: Mandatory Reconsideration, Tribunal and How to Build a Strong Case
 URL: https://livingwitharthritis.org.uk/blog/appeal-rejected-pip-arthritis
-Last updated: 2026-10-10
+Last updated: 2027-01-01
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
 Author self-review date: 2026-10-23
@@ -5274,7 +5280,7 @@ URL: https://livingwitharthritis.org.uk/blog/clinical-trials-for-arthritis-how-t
 Last updated: 2026-12-14
 Author: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
 Review status: Author self-review by Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483). An author's self-review is not an independent clinical review.
-Author self-review date: 2026-03-03
+Author self-review date: 2026-10-23
 Q: Clinical Trials for Arthritis: How to Find and Join One
 A: Clinical trials for arthritis offer access to innovative treatments and close medical monitoring. While some participants might receive a placebo, the comprehensive care and regular assessments provide significant benefits. Trials adhere to ethical frameworks ensuring informed consent, patient safety, and data privacy.
 Reference: NICE NG197: Shared decision making — https://www.nice.org.uk/guidance/ng197
@@ -7415,7 +7421,7 @@ Reference: NHS: Joint pain — https://www.nhs.uk/symptoms/joint-pain/
 
 ## What Guides Explain Arthritis Benefits and Financial Support? A UK Map of Where to Look
 URL: https://livingwitharthritis.org.uk/blog/guides-arthritis-benefits-financial-support
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 Author: Living With Arthritis
 Review note: Publication approved by Louis Maxwell on 5 December 2026.
 Reviewer: Louis Maxwell (Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483)
