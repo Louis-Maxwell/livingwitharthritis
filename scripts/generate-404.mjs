@@ -11,11 +11,12 @@
  * junk path), but its static head carries none of the homepage metadata.
  */
 
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { writeFileAtomicSync } from './lib/atomic-write.mjs';
 import { resolve } from 'node:path';
 import { forcePermanentRedirects } from './lib/host-routing.mjs';
-import { knownPathPatterns, injectFallbackNoindex } from './lib/fallback-noindex.mjs';
+import { knownPathPatterns, injectFallbackNoindex, buildFallbackScriptBody } from './lib/fallback-noindex.mjs';
 
 const DIST = resolve('dist');
 const indexPath = resolve(DIST, 'index.html');
@@ -182,5 +183,11 @@ const prerenderRoutes = existsSync(prerenderRoutesPath)
   ? JSON.parse(readFileSync(prerenderRoutesPath, 'utf8')).filter((path) => typeof path === 'string')
   : [];
 const shellPatterns = knownPathPatterns(prerenderRoutes, SPA_PREFIXES);
-writeFileAtomicSync(indexPath, injectFallbackNoindex(readFileSync(indexPath, 'utf8'), shellPatterns), 'utf8');
+// External, content-versioned guard file: inlining the route list cost
+// ~19KB of shell HTML (SEMrush slow-HTML / low text-to-HTML, Jan 2027).
+const guardBody = buildFallbackScriptBody(shellPatterns);
+const guardVersion = createHash('sha256').update(guardBody).digest('hex').slice(0, 12);
+mkdirSync(resolve(DIST, 'security'), { recursive: true });
+writeFileAtomicSync(resolve(DIST, 'security/fallback-noindex.js'), `${guardBody}\n`, 'utf8');
+writeFileAtomicSync(indexPath, injectFallbackNoindex(readFileSync(indexPath, 'utf8'), shellPatterns, `/security/fallback-noindex.js?v=${guardVersion}`), 'utf8');
 console.log(`[404] fallback-noindex guard injected into dist/index.html (${prerenderRoutes.length} exact routes, ${SPA_PREFIXES.length} app prefixes)`);
