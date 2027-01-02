@@ -1454,6 +1454,7 @@ function enrichHead(html, route, url, override) {
   const staticBodyVisible = !(d.article && d.article.slug === "pip-for-arthritis-uk") && route !== "/guides/benefits-pip";
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
     visible: staticBodyVisible,
+    route,
   });
   if (!d.noindex) out = withInternalLinkTopUp(out, route, d.title || d.question || "");
   // The duplicate static body can put every lazy image near the viewport.
