@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { RotateCcw, RotateCw } from "lucide-react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import AnswerGuideShell from "./AnswerGuideShell";
@@ -13,6 +14,16 @@ const howTo = buildHowTo({
 
 export default function HandExercisesArthritis() {
   const videoSection = useRef<HTMLElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  /** Skip back or forward without leaving the keyboard or hunting for the scrub bar. */
+  const skip = (seconds: number) => {
+    const video = videoRef.current;
+    if (!video) return;
+    const end = Number.isFinite(video.duration) ? video.duration : Number.MAX_SAFE_INTEGER;
+    video.currentTime = Math.min(Math.max(0, video.currentTime + seconds), end);
+  };
+
   useEffect(() => {
     if (window.location.hash !== "#gentle-hand-exercises-video") return;
     const frame = window.requestAnimationFrame(() => {
@@ -39,6 +50,7 @@ export default function HandExercisesArthritis() {
           <h2 id="gentle-hand-exercises-video-title" className="font-display text-xl font-bold text-foreground sm:text-2xl">Gentle hand exercises: follow the booklet</h2>
           <p className="mt-2 text-muted-foreground">A narrated guide (4 min 34 sec) for adults with hand osteoarthritis. It uses the booklet's still photos and animated cues, not live-action demonstrations. Only try the hand gripper if a hand therapist has advised it for you.</p>
           <video
+            ref={videoRef}
             aria-label="Gentle hand exercises booklet video"
             controls
             playsInline
@@ -52,6 +64,26 @@ export default function HandExercisesArthritis() {
             <track kind="captions" srcLang="en-GB" label="English" src="/exercise-videos/gentle-hand-exercises.en-GB.vtt" />
             Your browser does not support the video player.
           </video>
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => skip(-10)}
+              aria-label="Skip back 10 seconds"
+              className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border/60 px-3 text-sm font-semibold text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <RotateCcw className="h-4 w-4" aria-hidden />
+              Back 10 seconds
+            </button>
+            <button
+              type="button"
+              onClick={() => skip(10)}
+              aria-label="Skip forward 10 seconds"
+              className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border/60 px-3 text-sm font-semibold text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <RotateCw className="h-4 w-4" aria-hidden />
+              Forward 10 seconds
+            </button>
+          </div>
           <p className="mt-3 text-sm text-muted-foreground">Turn on captions in the player, or <a href="/downloads/gentle-hand-exercises.pdf" download className="font-semibold text-primary underline underline-offset-4">download the illustrated booklet (PDF, 12 pages)</a>.</p>
         </section>
 
