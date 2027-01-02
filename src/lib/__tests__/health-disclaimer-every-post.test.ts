@@ -27,7 +27,9 @@ describe("health information disclaimer on every blog route", () => {
         !html.includes('aria-label="Health information disclaimer"') ||
         !html.includes("In an emergency, call 999") ||
         !html.includes("contact NHS 111") ||
-        !html.includes("GP out-of-hours service in Northern Ireland")
+        // The approved wording (2 Jan 2027) replaced the old Northern Ireland
+        // line with the "no substitute for direct medical advice" sentence.
+        !html.includes("should ever be used as a substitute for direct medical advice")
       ) {
         missing.push(post.slug);
       }
