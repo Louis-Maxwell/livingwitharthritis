@@ -6,7 +6,6 @@ import {
   CONTACT_PHONE_TEL,
   CONTACT_EMAILS,
   HELPLINE_HOURS_SHORT,
-  HELPLINE_FESTIVE_NOTICE,
 } from "@/config/contact";
 
 const WHATSAPP_URL = `https://wa.me/44${CONTACT_PHONE_TEL.replace(/^0/, "")}`;
@@ -88,9 +87,6 @@ export default function HelplineWidget() {
             <Link to="/helpline" className="underline underline-offset-4 font-semibold">
               Helpline details
             </Link>
-          </p>
-          <p className="mt-2 text-sm text-primary-foreground max-w-2xl mx-auto">
-            <strong>{HELPLINE_FESTIVE_NOTICE}</strong>
           </p>
         </div>
 
