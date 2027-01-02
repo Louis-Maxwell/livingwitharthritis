@@ -1,3 +1,4 @@
+import PageFeedback from "@/components/PageFeedback";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { formatReviewDate, nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
@@ -283,7 +284,7 @@ const BlogPost = () => {
           <Skeleton className="h-4 w-1/2 mb-8" />
           <Skeleton className="h-64 w-full" />
         </main>
-        <DeferredMount><ViewportSection><Footer /></ViewportSection></DeferredMount>
+        <DeferredMount><ViewportSection><Footer showPageFeedback={false} /></ViewportSection></DeferredMount>
       </div>
     );
   }
@@ -903,6 +904,8 @@ const BlogPost = () => {
             <ArticleCitations citations={citations} />
           </ViewportSection>
 
+          {slug && <PageFeedback path={`/blog/${slug}`} />}
+
           <ViewportSection>
             {slug && <FeedbackPoll slug={slug} title={article.title} />}
             <HealthToolsCTA />
@@ -1036,7 +1039,7 @@ const BlogPost = () => {
             />
             <NextReadStrip currentPath={`/blog/${slug}`} heading="Keep reading arthritis insights" />
           </ViewportSection>
-          <ViewportSection><Footer /></ViewportSection>
+          <ViewportSection><Footer showPageFeedback={false} /></ViewportSection>
         </div>
 
       </div>
