@@ -31,6 +31,9 @@ export function minifyHtml(html) {
     previous = out;
     out = out.replace(/<!--[\s\S]*?-->/g, '');
   } while (out !== previous);
+  // Drop redundant self-closing slashes on void elements (valid HTML,
+  // ~2 bytes x dozens of head/body tags per page).
+  out = out.replace(/<(meta|link|img|input|br|hr|source|wbr)\b([^>]*?)\s*\/>/gi, '<$1$2>');
   // Collapse whitespace runs that contain a newline (indentation), and
   // whitespace strictly between tags. Single spaces inside text survive.
   out = out.replace(/>\s+</g, '><').replace(/[ \t]*\n[ \t]*/g, '\n').replace(/\n{2,}/g, '\n');

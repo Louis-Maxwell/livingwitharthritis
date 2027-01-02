@@ -1,14 +1,13 @@
 // @vitest-environment jsdom
 import { describe, it, expect } from 'vitest';
 import { JSDOM } from 'jsdom';
-import { createHash } from 'node:crypto';
 import { routePatterns, knownPathPatterns, injectFallbackNoindex, buildFallbackScript } from '../lib/fallback-noindex.mjs';
 
 const SHELL = `<!DOCTYPE html><html><head><title>Home</title><meta name="robots" content="index, follow" /><link rel="canonical" href="https://livingwitharthritis.org.uk/" /></head><body></body></html>`;
 const patterns = routePatterns(['/', '*', '/conditions/arthritis', '/blog/:slug', '/admin/*', '/arthritis']);
 
 function robotsAt(path) {
-  const dom = new JSDOM(injectFallbackNoindex(SHELL, patterns), { url: `https://livingwitharthritis.org.uk${path}`, runScripts: 'dangerously' });
+  const dom = new JSDOM(SHELL.replace('</head>', `${buildFallbackScript(patterns)}</head>`), { url: `https://livingwitharthritis.org.uk${path}`, runScripts: 'dangerously' });
   const d = dom.window.document;
   return { robots: [...d.querySelectorAll('meta[name="robots"]')].map((m) => m.content), canonical: !!d.querySelector('link[rel="canonical"]') };
 }
@@ -21,22 +20,25 @@ describe('fallback shell noindex guard', () => {
     expect(robotsAt(p).robots).toEqual(['index, follow']);
   });
   it.each(['/zz-nope-123', '/conditions/arthritis/extra', '/blog/a/b'])('marks unknown %s noindex and drops canonical', (p) => {
-    const dom = new JSDOM(injectFallbackNoindex(SHELL, patterns), { url: `https://livingwitharthritis.org.uk${p}`, runScripts: 'dangerously' });
+    const dom = new JSDOM(SHELL.replace('</head>', `${buildFallbackScript(patterns)}</head>`), { url: `https://livingwitharthritis.org.uk${p}`, runScripts: 'dangerously' });
     const d = dom.window.document;
     expect({ robots: [...d.querySelectorAll('meta[name="robots"]')].map((m) => m.content), canonical: !!d.querySelector('link[rel="canonical"]') }).toEqual({ robots: ['noindex, follow'], canonical: false });
     expect(d.title).toBe('Page Not Found (404) | Living With Arthritis');
   });
-  it('authorises only the exact guard under the strict meta CSP', () => {
+  it('ships as an external same-origin file allowed by script-src self, no inline hash', () => {
     const shell = SHELL.replace('<head>', `<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'" />`);
-    const html = injectFallbackNoindex(shell, patterns);
+    const html = injectFallbackNoindex(shell, patterns, '/security/fallback-noindex.js?v=abc123');
     const dom = new JSDOM(html);
-    const script = dom.window.document.querySelector('#fallback-noindex').textContent;
-    const hash = `'sha256-${createHash('sha256').update(script).digest('base64')}'`;
+    const script = dom.window.document.querySelector('#fallback-noindex');
+    expect(script.getAttribute('src')).toBe('/security/fallback-noindex.js?v=abc123');
+    expect(script.textContent).toBe('');
     const policy = dom.window.document.querySelector('meta[http-equiv]').content;
-    expect(policy).toContain(`script-src 'self' ${hash}`);
-    expect(policy).toContain("object-src 'none'");
+    expect(policy).toContain("script-src 'self'");
+    expect(policy).not.toContain('sha256-');
     expect(policy).not.toContain('unsafe-inline');
-    expect(injectFallbackNoindex(html, patterns)).toBe(html);
+    // The route list no longer inflates shell HTML.
+    expect(html.length).toBeLessThan(shell.length + 200);
+    expect(injectFallbackNoindex(html, patterns, '/security/fallback-noindex.js?v=abc123')).toBe(html);
   });
   it('escapes less-than signs so route data cannot terminate the generated script', () => {
     const html = buildFallbackScript(['</script><script id="unexpected">alert(1)</script>']);
@@ -66,7 +68,7 @@ describe('exact-path fallback guard', () => {
   );
 
   function robotsAt(path) {
-    const dom = new JSDOM(injectFallbackNoindex(SHELL, exact), { url: `https://livingwitharthritis.org.uk${path}`, runScripts: 'dangerously' });
+    const dom = new JSDOM(SHELL.replace('</head>', `${buildFallbackScript(exact)}</head>`), { url: `https://livingwitharthritis.org.uk${path}`, runScripts: 'dangerously' });
     const d = dom.window.document;
     return { robots: [...d.querySelectorAll('meta[name="robots"]')].map((m) => m.content), canonical: !!d.querySelector('link[rel="canonical"]') };
   }
