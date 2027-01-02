@@ -211,8 +211,8 @@ export default function SiteSearch() {
   }
 
   return (
-    <div ref={containerRef} className="relative">
-      <div className="flex items-center gap-2 bg-background border border-primary/30 rounded-lg px-3 py-1.5 shadow-lg min-w-[240px] sm:min-w-[300px]">
+    <div ref={containerRef} className="relative w-full max-w-[420px]">
+      <div className="flex w-full items-center gap-2 bg-background border border-primary/30 rounded-lg px-3 py-1.5 shadow-lg">
         <Search aria-hidden="true" className="w-4 h-4 text-muted-foreground shrink-0" />
         <Input
           ref={inputRef}
@@ -220,7 +220,7 @@ export default function SiteSearch() {
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Search the site"
           placeholder="Search exercises, joints, articles..."
-          className="border-0 bg-transparent p-0 h-auto text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
+          className="min-w-0 flex-1 border-0 bg-transparent p-0 h-auto text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
         />
         <button onClick={() => { setOpen(false); setQuery(""); }} className="grid min-h-11 min-w-11 shrink-0 place-items-center" aria-label="Close search">
           <X aria-hidden="true" className="w-4 h-4 text-muted-foreground hover:text-foreground" />
@@ -247,8 +247,8 @@ export default function SiteSearch() {
               >
                 <Icon aria-hidden="true" className="w-4 h-4 text-primary shrink-0" />
                 <div className="flex-1 min-w-0">
-                  <p className="text-sm font-medium text-foreground truncate">{item.label}</p>
-                  <p className="text-xs text-muted-foreground">{item.category}</p>
+                  <p className="text-sm font-medium leading-snug text-foreground break-words">{item.label}</p>
+                  <p className="text-xs text-muted-foreground break-words">{item.category}</p>
                 </div>
                 <ArrowRight aria-hidden="true" className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
               </button>
@@ -256,7 +256,7 @@ export default function SiteSearch() {
           })}
           <Link
             to={`/search?q=${encodeURIComponent(debounced || query)}`}
-            className="flex min-h-11 items-center justify-center px-4 py-2.5 text-center text-xs font-medium text-primary hover:bg-muted/40"
+            className="flex min-h-11 items-center justify-center break-words px-4 py-2.5 text-center text-xs font-medium text-primary hover:bg-muted/40"
             onClick={() => setOpen(false)}
           >
             View all results for &ldquo;{debounced || query}&rdquo; on Search
