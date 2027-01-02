@@ -9,6 +9,7 @@ import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import { PrintableKneeRoutineSheet } from "@/components/tools/PrintableAssets";
 import RoutineBuilder from "@/components/tools/RoutineBuilder";
 import WhatsAppShare from "@/components/share/WhatsAppShare";
 import JointVisualizer from "@/components/exercises/JointVisualizer";
@@ -348,6 +349,7 @@ export default function KneeExercisesForOsteoarthritis() {
             <a href="/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf" download className="mt-3 inline-flex min-h-11 items-center rounded-full bg-primary px-5 font-semibold text-primary-foreground">Download the gentle knee handout (PDF)</a>
           </aside>
           <AeoEnhancement route="/guides/knee-exercises-for-osteoarthritis" reviewer="" />
+          <PrintableKneeRoutineSheet />
           <GpPrepSheet />
           <RoutineBuilder />
           <WhatsAppShare path="/guides/knee-exercises-for-osteoarthritis" title="Knee osteoarthritis exercises: 8-move home routine" />

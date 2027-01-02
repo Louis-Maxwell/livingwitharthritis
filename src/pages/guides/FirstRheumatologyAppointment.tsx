@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import AnswerGuideShell from "./AnswerGuideShell";
+import { AppointmentChecklist } from "@/components/tools/PrintableAssets";
 import { buildHowTo } from "@/lib/jsonLd";
 import { RHEUMATOLOGY_APPOINTMENT_PAGE as page, RHEUMATOLOGY_PREP_STEPS } from "@/data/round3Guides";
 
@@ -56,6 +57,7 @@ export default function FirstRheumatologyAppointment() {
           None of this is a test you can fail: it is how the team builds the picture that leads to a diagnosis.
         </p>
 
+        <AppointmentChecklist />
         <h2>Questions to ask</h2>
         <ul>
           <li>What type of arthritis do you think I have, and how sure are you?</li>
