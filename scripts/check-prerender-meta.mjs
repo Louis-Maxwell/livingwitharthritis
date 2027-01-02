@@ -37,6 +37,10 @@ import { join, resolve, relative, sep } from 'node:path';
 import { exactRedirectPathSet } from './seo-redirect-map.mjs';
 import { writeFileAtomicSync } from './lib/atomic-write.mjs';
 import { decodeBasicEntities } from './lib/strip-tags.mjs';
+import {
+  homepageSocialDefaults,
+  socialFallbackIssues,
+} from './lib/og-homepage-guard.mjs';
 
 const ROOT = resolve('.');
 const argv = process.argv.slice(2);
@@ -90,9 +94,10 @@ const metaOf = (html, attr, value) => {
 
 const DEFAULT_TITLE = norm(titleOf(indexHtml));
 const DEFAULT_DESCRIPTION = norm(metaOf(indexHtml, 'name', 'description'));
-const DEFAULT_OG_TITLE = norm(metaOf(indexHtml, 'property', 'og:title')) || DEFAULT_TITLE;
-const DEFAULT_OG_DESCRIPTION =
-  norm(metaOf(indexHtml, 'property', 'og:description')) || DEFAULT_DESCRIPTION;
+// Homepage og:/twitter: defaults for the social-fallback guard: a subpage
+// must carry its own og:title/og:description/og:url, never the homepage's,
+// and og:url must agree with its canonical.
+const SOCIAL_DEFAULTS = homepageSocialDefaults(indexHtml);
 
 if (!DEFAULT_TITLE) {
   console.error('✗ index.html has no <title> — nothing to compare against.');
@@ -158,6 +163,7 @@ const sitemapRoutes = loadSitemapRoutes();
 const genericTitle = [];
 const genericDescription = [];
 const genericSocial = [];
+const socialIssues = {};
 const noindex = [];
 
 for (const file of pages) {
@@ -187,13 +193,10 @@ for (const file of pages) {
   ) {
     genericDescription.push(route);
   }
-  const ogT = norm(metaOf(html, 'property', 'og:title'));
-  const ogD = norm(metaOf(html, 'property', 'og:description'));
-  if (
-    (ogT && ogT === DEFAULT_OG_TITLE) ||
-    (ogD && DEFAULT_OG_DESCRIPTION && ogD === DEFAULT_OG_DESCRIPTION)
-  ) {
+  const issues = socialFallbackIssues(route, html, SOCIAL_DEFAULTS);
+  if (issues.length) {
     genericSocial.push(route);
+    socialIssues[route] = issues;
   }
 }
 
@@ -247,7 +250,7 @@ console.log('Prerender meta check');
 console.log(`  pages scanned:            ${pages.length}`);
 console.log(`  generic <title>:          ${genericTitle.length}`);
 console.log(`  generic description:      ${genericDescription.length}`);
-console.log(`  generic og:title/desc:    ${genericSocial.length}`);
+console.log(`  homepage/missing og:      ${genericSocial.length}`);
 console.log(`  distinct generic pages:   ${genericAny.size} (allowed: ${maxGeneric})`);
 console.log(`  noindex pages:            ${noindex.length} (allowed: 0)`);
 
@@ -266,6 +269,9 @@ if (!updateBaseline && genericAny.size > maxGeneric) {
       `(baseline allows ${maxGeneric}).`,
   );
   console.error(sample([...genericAny]));
+  for (const route of genericSocial.slice(0, 15)) {
+    console.error(`    ${route}: ${socialIssues[route].join('; ')}`);
+  }
   console.error(
     '\n  Fix by giving these routes real metadata (scripts/ai-head-data.json →\n' +
       '  scripts/inject-canonicals.mjs), or re-record the baseline deliberately with\n' +
@@ -301,6 +307,7 @@ if (asJson) {
           genericTitle,
           genericDescription,
           genericSocial,
+          socialIssues,
         },
         passed: !failed,
       },

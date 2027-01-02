@@ -1618,7 +1618,11 @@ function writeRouteFiles() {
       // social crawlers pick up cover images after blog-head-data regen.
       const hasSupportDiscovery = !data?.article?.slug || existing.includes('aria-label="Arthritis support and guides"');
       if (!existing.includes('data-static-route-schema') && htmlHasFullArticle(existing, data) && hasSupportDiscovery) {
-        let patched = data ? finalizeTechnicalHead(patchShareMeta(existing, data), route, normalizeStaticMeta(data), BASE) : existing;
+        // Never keep a snapshot head as-is: without curated head data the
+        // slug-derived fallback still finalises a per-route title/og set,
+        // so inherited homepage og tags cannot survive on a subpage.
+        const effectiveData = data ?? deriveHeadData(route);
+        let patched = effectiveData ? finalizeTechnicalHead(patchShareMeta(existing, effectiveData), route, normalizeStaticMeta(effectiveData), BASE) : existing;
         if (!isNoindexRoute(route) && !data?.noindex) {
           patched = patchEnglishAlternates(patched, route, BASE);
         }
