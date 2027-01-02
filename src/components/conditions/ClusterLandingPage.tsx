@@ -13,6 +13,7 @@ import { injectJsonLd, buildBreadcrumb } from "@/lib/jsonLd";
 import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import { recordedRouteReview } from "@/lib/routeSchema";
 import { formatReviewDate } from "@/lib/reviewDates";
+import KeyFactsTable, { type KeyFact, type KeyFactSource } from "@/components/seo/KeyFactsTable";
 
 type L = { to: string; label: string; desc?: string };
 export interface ClusterLandingData {
@@ -24,6 +25,8 @@ export interface ClusterLandingData {
   question: string;
   answer: string;
   sections: { id: string; heading: string; intro?: string; items?: string[]; links?: L[] }[];
+  /** Optional key-facts table; renders only when a page supplies it. */
+  keyFacts?: { caption: string; rows: KeyFact[]; sources: KeyFactSource[] };
   readMore: L[];
   faqs: { q: string; a: string }[];
 }
@@ -63,6 +66,10 @@ export default function ClusterLandingPage({ data }: { data: ClusterLandingData 
       {reviewDate && (
         <MedicalReviewBadge reviewer="Louis Maxwell" title="Band 8 Advanced Physiotherapy Practitioner" credential="HCPC PH128483" date={formatReviewDate(reviewDate)} />
       )}
+
+      {data.keyFacts ? (
+        <KeyFactsTable caption={data.keyFacts.caption} rows={data.keyFacts.rows} sources={data.keyFacts.sources} />
+      ) : null}
 
       {data.sections.map((s) => (
         <section key={s.id} id={s.id} className="mb-10">
