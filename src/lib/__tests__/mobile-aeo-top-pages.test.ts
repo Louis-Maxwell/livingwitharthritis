@@ -4,6 +4,7 @@ import pip from "@/content/blog/posts/pip-for-arthritis-uk.json";
 import rheum from "@/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json";
 import { PIP_GUIDE_META_TITLE, PIP_GUIDE_DESCRIPTION, PIP_GUIDE_ANSWER } from "@/data/benefitsGuides/pipGuideContent";
 import { PAGE_AEO } from "@/data/page-aeo";
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 const read = (p: string) => readFileSync(p, "utf8");
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -23,7 +24,7 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
       expect(title).not.toMatch(/Arthritis UK/);
       expect(title).not.toMatch(/Living With Arthritis UK/);
     }
-    expect(pip.meta_title).toBe("PIP for Arthritis: Can You Claim? Points & Rates 2026");
+    expect(pip.meta_title).toBe("PIP for Arthritis: Can You Claim? Points and Evidence");
   });
 
   it("Quick Answers stay 40-55 words and benefits answer mirrors page-aeo", () => {
@@ -35,8 +36,10 @@ describe("mobile/AEO top pages (Dec 2026 directive)", () => {
     expect(read("src/pages/pillar/BenefitsPIPGuide.tsx")).toContain("PIP_GUIDE_ANSWER");
     expect(PIP_GUIDE_ANSWER).toBe(PAGE_AEO["/guides/benefits-pip"].answer);
     expect(PIP_GUIDE_ANSWER).toBeTruthy();
-    expect(pip.reviewed_by).toBeNull();
-    expect(rheum.reviewed_by).toBeNull();
+    // The PIP guide carries its own recorded review: Maxwell read the revision on 31 December 2026.
+    expect(pip.reviewed_by).toBe(DEC28_REVIEWER);
+    expect(pip.last_reviewed).toBe("2026-12-31");
+    expect(rheum.reviewed_by).toBe(isDec28Reviewed(rheum)?DEC28_REVIEWER:null);
   });
 
   it("mobile ergonomics: viewport-fit, H1 clamp, 44/48px targets, card tables", () => {

@@ -4,15 +4,16 @@
   "meta_title": "Hip Replacement Recovery Week by Week | Living With Arthritis",
   "meta_description": "See what to expect after hip replacement, from your first days to later months. Find NHS advice on walking aids, driving, work and when to get urgent help.",
   "excerpt": "NHS advice: recovery can take several months and varies. You need a walking aid at first, should wait at least 6 weeks before driving, and should follow your surgical team rather than a fixed timetable.",
-  "direct_answer": "Recovering from a hip replacement can take several months. In the first few days, hospital staff help you get walking with crutches or a frame. At home, walk each day as far as is comfortable and do the exercises your physiotherapist gave you. There’s no fixed week to stop using walking aids. The NHS advises waiting at least 6 weeks before driving and checking with your doctor that you’re fit to drive.",
+  "direct_answer": "Recovering from a hip replacement can take several months. At home, walk each day as far as is comfortable. There’s no fixed week to stop using walking aids. The NHS advises waiting at least 6 weeks before driving and checking with your doctor that you’re fit to drive.",
   "date": "2026-06-22",
   "updated_at": "2026-11-29T15:00:00.000Z",
   "category": "Surgery & recovery",
   "cover": "cover-hip-replacement-recovery-week-by-week.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "hip replacement recovery, THR, rehabilitation",
   "display_order": 0,
   "is_published": true,
@@ -60,5 +61,5 @@
     "Wait at least 6 weeks before driving, and only drive when your doctor says you are fit to.",
     "Call 999 if pain and swelling in the hip or leg come with chest pain or difficulty breathing."
   ],
-  "editorial_review_note": "Editorial evidence update: 24 November 2026. This revision has not yet had a fresh clinical review. Awaiting separate clinical review. Earlier review dates do not attest to this revision."
+  "editorial_review_note": "Editorial evidence update: 24 November 2026."
 }

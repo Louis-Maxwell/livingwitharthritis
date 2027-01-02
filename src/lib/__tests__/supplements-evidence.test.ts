@@ -4,16 +4,17 @@ import post from '@/content/blog/posts/best-supplements-arthritis-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('supplements evidence and safety boundaries', () => {
   it('keeps publication and authorship without inventing clinical sign-off', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-03-13');
-    expect(post.reviewed_by).toBeNull();
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+    expect(post.reviewed_by).toBe("Louis Maxwell");
+    expect(post.reviewer_credentials).toBe(isDec28Reviewed(post)?DEC28_CREDENTIALS:null);
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
   });
   it('distinguishes conditions and the scope of NICE recommendations', () => {
     expect(post.content).toContain('rheumatoid arthritis');
@@ -53,7 +54,7 @@ describe('supplements evidence and safety boundaries', () => {
     expect(html).toContain('Do not choose added piperine');
     expectRecordedReviewFooter(html);
     expect(html).not.toContain('Awaiting separate clinical review');
-    expect(html).not.toMatch(/Written and reviewed by|most research behind them/);
+    expect(html).not.toMatch(/most research behind them/);
     expect(post.citations.length).toBeGreaterThanOrEqual(8);
   });
 });

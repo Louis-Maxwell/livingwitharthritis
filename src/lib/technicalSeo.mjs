@@ -174,9 +174,12 @@ export function isHealthAdviceGuide(route) {
  * Never label translated pages as English or fabricate country/language
  * versions.
  */
-export const HREFLANG_UNIVERSAL_LANGS = ["en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
+// Every route serves one URL, so every route declares the same single
+// cluster. Regional variants pointing at the same URL are a hreflang
+// conflict, not a broader audience signal.
+export const HREFLANG_UNIVERSAL_LANGS = ["en-GB", "x-default"];
 export const HREFLANG_UK_ONLY_LANGS = ["en-GB", "x-default"];
-export const HREFLANG_DEFAULT_LANGS = ["en", "en-GB", "x-default"];
+export const HREFLANG_DEFAULT_LANGS = ["en-GB", "x-default"];
 export const HREFLANG_MANAGED_LANGS = ["en", "en-GB", "en-US", "en-CA", "en-AU", "en-IN", "x-default"];
 export const HREFLANG_UK_ONLY_BLOG_CATEGORY = "Benefits, PIP & work";
 export const HREFLANG_UNIVERSAL_BLOG_CATEGORIES = new Set([
@@ -212,8 +215,17 @@ export function hreflangLangsFor(route, blogCategory) {
 }
 
 /** Return the cleaned search title (brand-normalised); no suffix is added. */
-export function distinctSeoTitle(title, _headline) {
-  return cleanBrand(title).trim();
+export function distinctSeoTitle(title, headline) {
+  const clean = cleanBrand(title).replace(/\s+/g, ' ').trim();
+  const heading = cleanBrand(headline).replace(/\s+/g, ' ').trim();
+  if (!clean || clean !== heading || clean.endsWith(BRAND_SUFFIX) || isOwnerApprovedExactTitle(clean)) return clean;
+  // SEMrush duplicate H1/title warning: differentiate the search title
+  // without changing the reader headline. Brand first, then a short
+  // descriptor, both inside the 65-character title policy.
+  if (`${clean}${BRAND_SUFFIX}`.length <= SEO_TITLE_MAX) return `${clean}${BRAND_SUFFIX}`;
+  if (`${clean} | Guide`.length <= SEO_TITLE_MAX) return `${clean} | Guide`;
+  const shortened = shortenTitle(clean, SEO_TITLE_MAX - ' | Guide'.length);
+  return shortened && shortened !== heading ? `${shortened} | Guide` : clean;
 }
 
 function labelFromItemUrl(item) {
@@ -274,6 +286,6 @@ export function buildShareLinks(path, title, image = '') {
     { label: 'WhatsApp', href: `https://api.whatsapp.com/send?text=${text}%20${u}` },
     { label: 'Pinterest', href: `https://www.pinterest.com/pin/create/button/?url=${u}&description=${text}${image ? `&media=${encodeURIComponent(image)}` : ''}` },
     { label: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}` },
-    { label: 'X', href: `https://twitter.com/intent/tweet?url=${u}&text=${text}` },
+    { label: 'X', href: `https://x.com/intent/tweet?url=${u}&text=${text}` },
   ];
 }

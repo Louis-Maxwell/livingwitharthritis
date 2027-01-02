@@ -128,7 +128,14 @@
     "support-friend-diagnosed-lupus"
   ],
   "flagged_below_5_citations": [
-    "best-plantar-fasciitis-shoes-women-uk"
+    "anti-inflammatory-diet-rheumatoid-arthritis",
+    "aquatic-therapy-arthritis-guide",
+    "arthritis-fatigue-management-uk",
+    "arthritis-flare-up-what-to-do",
+    "best-plantar-fasciitis-shoes-women-uk",
+    "giant-cell-arteritis-headache-warning-signs",
+    "how-to-sleep-with-arthritis-uk",
+    "joint-protection-easier-everyday-tasks"
   ],
   "image_sources": {
     "branded_title_cards_existing": 425,
@@ -209,7 +216,7 @@
         "community-alarm-arthritis-frailty-uk",
         "bereavement-arthritis-frailty-living-alone-uk"
       ],
-      "notes": "P0 content batch: 5–8+ verified citations, takeaways, FAQs, word-boundary-safe answers; two stock covers replaced with branded title cards; gout ULT-during-flare wording aligned with Arthritis UK; soft-404 work already shipped in PR 682.",
+      "notes": "P0 content batch: 5\u20138+ verified citations, takeaways, FAQs, word-boundary-safe answers; two stock covers replaced with branded title cards; gout ULT-during-flare wording aligned with Arthritis UK; soft-404 work already shipped in PR 682.",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/683"
     },
     {
@@ -227,7 +234,7 @@
         "/conditions/hip-arthritis",
         "/conditions/rheumatoid-arthritis"
       ],
-      "notes": "Standalone P0 pages: 5–8 verified official citations each; unique OG images; unsourced percentage and prevalence claims corrected to match NHS/NICE wording. Merged in PR 684 after the 9 required checks passed.",
+      "notes": "Standalone P0 pages: 5\u20138 verified official citations each; unique OG images; unsourced percentage and prevalence claims corrected to match NHS/NICE wording. Merged in PR 684 after the 9 required checks passed.",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/684"
     },
     {
@@ -261,7 +268,7 @@
         "ra-monitoring-older-frail-adults-uk",
         "knee-osteoarthritis-frailty-staying-steady-home-uk"
       ],
-      "notes": "Next 25 blog guides after batch 1 and the standalone P0 pages. Remaining 2 P0 guides first, then 23 P1 guides ranked by aggregated Google Search Console clicks and impressions for 31 August–26 November 2026 (property https://livingwitharthritis.org.uk/). Citations verified against fetched official pages; gout cherry-percentage and NSAID wording corrected to match NHS/NICE; nidirect.gov.uk added as an allowed nation-site host; three unsafe covers replaced with branded title cards (hand X-ray; needle close-up; sports-brand logo).",
+      "notes": "Next 25 blog guides after batch 1 and the standalone P0 pages. Remaining 2 P0 guides first, then 23 P1 guides ranked by aggregated Google Search Console clicks and impressions for 31 August\u201326 November 2026 (property https://livingwitharthritis.org.uk/). Citations verified against fetched official pages; gout cherry-percentage and NSAID wording corrected to match NHS/NICE; nidirect.gov.uk added as an allowed nation-site host; three unsafe covers replaced with branded title cards (hand X-ray; needle close-up; sports-brand logo).",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/686"
     },
     {
@@ -295,7 +302,7 @@
         "best-supplements-joint-pain",
         "arthritis-and-mental-health-uk"
       ],
-      "notes": "GSC-ranked remaining batch 1 (user batch 3): 25 P2/P3 guides upgraded with 5–8+ verified official citations, takeaways and at least three FAQs. Disallowed citation hosts (TGA, NCCIH, Citizens Advice, Age UK, Liver UK, Motability, Driving Mobility, nhs24.scot, crisis-line sites) were replaced with NHS, NICE, GOV.UK, NHS Inform and Cochrane pages fetched in that run. Unsourced waiting-time ranges, biologics trial claims, fibromyalgia fixed durations and ginger/turmeric NCCIH wording were aligned with official sources. Direct answers trimmed to 40–60 words. Two covers (Access to Work treadmill with a brand logo; distressed-patient anxiety photo) were replaced with branded title cards. Crisis helpline links were kept in body text only, not in citation arrays. Merged as PR 689.",
+      "notes": "GSC-ranked remaining batch 1 (user batch 3): 25 P2/P3 guides upgraded with 5\u20138+ verified official citations, takeaways and at least three FAQs. Disallowed citation hosts (TGA, NCCIH, Citizens Advice, Age UK, Liver UK, Motability, Driving Mobility, nhs24.scot, crisis-line sites) were replaced with NHS, NICE, GOV.UK, NHS Inform and Cochrane pages fetched in that run. Unsourced waiting-time ranges, biologics trial claims, fibromyalgia fixed durations and ginger/turmeric NCCIH wording were aligned with official sources. Direct answers trimmed to 40\u201360 words. Two covers (Access to Work treadmill with a brand logo; distressed-patient anxiety photo) were replaced with branded title cards. Crisis helpline links were kept in body text only, not in citation arrays. Merged as PR 689.",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/689",
       "priorities": {
         "P2": 16,
@@ -306,7 +313,7 @@
       "id": 5,
       "name": "gsc-remaining-2",
       "status": "merged",
-      "notes": "GSC-ranked remaining batch 2 (user batch 4): 16 P2 and 9 P3 guides (139 clicks / 13,760 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (BDA, Frontiers HTML, HCPC, Living Made Easy, Healthwatch, NRAS) were removed from citation arrays; the 2025 diet systematic review is cited via doi.org. Unsourced claims were aligned with official wording, including a 5% weight-loss promise, 'strong evidence' diet-as-treatment language, yoga percentage claims, a modest alcohol–RA risk benefit, methotrexate alcohol advice, Blue Badge automatic eligibility (point scores, not simply enhanced mobility), aquatic 15–20 minute schedules, and Equality Act / disclosure wording. Direct answers are 40–60 words. Two unattributed partner photographs were replaced with branded title cards. Merged as PR 694.",
+      "notes": "GSC-ranked remaining batch 2 (user batch 4): 16 P2 and 9 P3 guides (139 clicks / 13,760 impressions in the 31 August\u201326 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (BDA, Frontiers HTML, HCPC, Living Made Easy, Healthwatch, NRAS) were removed from citation arrays; the 2025 diet systematic review is cited via doi.org. Unsourced claims were aligned with official wording, including a 5% weight-loss promise, 'strong evidence' diet-as-treatment language, yoga percentage claims, a modest alcohol\u2013RA risk benefit, methotrexate alcohol advice, Blue Badge automatic eligibility (point scores, not simply enhanced mobility), aquatic 15\u201320 minute schedules, and Equality Act / disclosure wording. Direct answers are 40\u201360 words. Two unattributed partner photographs were replaced with branded title cards. Merged as PR 694.",
       "pr": "https://github.com/Louis-Maxwell/livingwitharthritis/pull/694",
       "guides": [
         "anti-inflammatory-diet",
@@ -368,7 +375,7 @@
         "arthritis-fatigue-recovery-guide",
         "support-friend-diagnosed-lupus"
       ],
-      "notes": "GSC-ranked remaining batch 3 (user batch 5): 18 P2 and 7 P3 guides (70 clicks / 4,984 impressions in the 31 August–26 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (British Red Cross, GOV.WALES, CQC, Circle Health Group, Nuffield Health, BMA) were removed from citation arrays; the CQC care-home finder link was kept in body text only. Unsourced claims were aligned with official wording, including private self-pay price lists, a 25–50% knee-pain reduction and cartilage-nourishment claim, sarcopenia 'reversal', circadian meal- and light-timing flare claims, a frozen-shoulder off-topic direct answer, lower-back disc and hip-flexor mechanisms, desk setups that 'prevent flares', and an unverified Lupus UK helpline number in the direct answer. Direct answers are 40–60 words. Three covers (a West Midlands Ambulance Service branded ambulance behind barbed wire; an off-topic party photograph; an unattributed exercise-for-energy photograph) were replaced with branded title cards."
+      "notes": "GSC-ranked remaining batch 3 (user batch 5): 18 P2 and 7 P3 guides (70 clicks / 4,984 impressions in the 31 August\u201326 November 2026 GSC extract). Citations verified against official pages fetched in this run. Disallowed hosts (British Red Cross, GOV.WALES, CQC, Circle Health Group, Nuffield Health, BMA) were removed from citation arrays; the CQC care-home finder link was kept in body text only. Unsourced claims were aligned with official wording, including private self-pay price lists, a 25\u201350% knee-pain reduction and cartilage-nourishment claim, sarcopenia 'reversal', circadian meal- and light-timing flare claims, a frozen-shoulder off-topic direct answer, lower-back disc and hip-flexor mechanisms, desk setups that 'prevent flares', and an unverified Lupus UK helpline number in the direct answer. Direct answers are 40\u201360 words. Three covers (a West Midlands Ambulance Service branded ambulance behind barbed wire; an off-topic party photograph; an unattributed exercise-for-energy photograph) were replaced with branded title cards."
     }
   ],
   "remaining_batches": [

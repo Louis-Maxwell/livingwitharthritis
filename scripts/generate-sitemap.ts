@@ -24,6 +24,10 @@
 //     not see the history behind it. The floor is still guarded: if >90% of
 //     prior dates are identical the prior sitemap is itself flattened and
 //     is ignored, so a bad run cannot perpetuate itself.
+//   - Blog posts take <lastmod> from the post's own recorded date (its date,
+//     updated_at, or a recorded content change), never from git history and
+//     never from the previous sitemap. A squash merge re-dates every file it
+//     carries, so git would publish the merge date and the floor would keep it.
 //   - Never stamp the build date. A build is not a content change; when no
 //     real date exists (genuinely new URL, no history), omit <lastmod>.
 //   - Omit <priority> and <changefreq> — Google ignores them.
@@ -199,13 +203,11 @@ const STATIC_EXCLUDE = new Set([
   // service claims and editorial content have been approved.
   // /events and /volunteer returned to noindex 24 Dec 2026: no current
   // events programme or open volunteer roles are published, so they must
-  // not be advertised. /guides/insurance-coverage, /advocacy and /research
-  // remain indexable. The routes below are noindex drafts.
+  // not be advertised. /guides/insurance-coverage, /advocacy, /research,
+  // /tools/find-specialist, /research/clinical-trials and /research/grants
+  // are indexable, so they stay in the sitemap.
   "/events",
   "/volunteer",
-  "/tools/find-specialist",
-  "/research/clinical-trials",
-  "/research/grants",
 ]);
 
 // Prefix-based exclusions for entire route trees that must never appear in
@@ -493,18 +495,6 @@ function exerciseJointSlugs(): string[] {
   return slugs;
 }
 
-function cityServiceSlugs(): string[] {
-  const src = read("src/data/city-services.ts");
-  const block = src.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
-  return extractAll(/"([^"]+)"/g, block);
-}
-
-function cityServiceServices(): string[] {
-  const src = read("src/data/city-services.ts");
-  const block = src.match(/export const services\s*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
-  return extractAll(/"([^"]+)"/g, block);
-}
-
 function exerciseConditionJoints(): string[] {
   const src = read("src/data/exerciseConditionRecommendations.ts");
   const block = src.match(/export const jointSlugs[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "";
@@ -711,9 +701,17 @@ async function main() {
   const extraHeadDates = ["scripts/condition-head-data.json", "scripts/library-head-data.json",
     "scripts/editorial-head-data.json"].map(headDataLastmods);
 
-  function lastmodFor(path: string, extra?: string): string | undefined {
+  function lastmodFor(
+    path: string,
+    extra?: string,
+    options?: { ignoreGit?: boolean },
+  ): string | undefined {
     const file = sourceFileFor(path, routeFiles);
-    const git = file ? asIsoDate(gitDates.get(file)) : undefined;
+    // A shared source file (a data table or a page template) is re-dated by
+    // every commit that touches it, so its git date is not evidence that this
+    // particular page changed. Callers that have a real content date pass
+    // ignoreGit and keep lastmod on the content, not the commit.
+    const git = options?.ignoreGit ? undefined : file ? asIsoDate(gitDates.get(file)) : undefined;
     const review = (reviewRecordFor(path) as { lastReviewed?: string } | null)?.lastReviewed;
     // Newest evidenced date wins; the previously published date is a floor
     // so a shallow build cannot move lastmod backwards or flatten it.
@@ -785,12 +783,12 @@ async function main() {
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
-  // City×service and exercise×condition matrices stay live for visitors
-  // but are templated combinations; GSC 24 Dec 2026 showed city/discovered
-  // and crawled-not-indexed bloat, so they are no longer advertised in the
-  // sitemap. City hubs and exercise hubs remain listed and internally link
-  // onward. (Helpers retained for prerender/route inventories.)
-  void cityServiceSlugs; void cityServiceServices;
+  // Exercise×condition matrix pages stay live for visitors but are templated
+  // combinations; GSC 24 Dec 2026 showed crawled-not-indexed bloat, so they
+  // are no longer advertised in the sitemap. Exercise hubs remain listed and
+  // internally link onward. (Helpers retained for prerender/route inventories.)
+  // The city×service matrix is gone: those pages were merged into their city
+  // hubs on 29 Dec 2026 and 301 there (scripts/seo-redirect-map.mjs).
   void exerciseConditionJoints; void exerciseConditionSlugs;
 
   // Condition sub-pages have unique written content (src/data/conditionSubpages.ts).
@@ -819,7 +817,9 @@ async function main() {
   }
   for (const slug of libraryTopicSlugs()) {
     const path = `/library/${slug}`;
-    const lastmod = lastmodFor(path);
+    // Library topics live in one shared data file, so take lastmod from the
+    // recorded review date (and the previous sitemap floor), never the commit.
+    const lastmod = lastmodFor(path, undefined, { ignoreGit: true });
     entries.push({ path, ...(lastmod ? { lastmod } : {}) });
   }
 
@@ -830,8 +830,10 @@ async function main() {
   let newestPost: string | undefined;
   for (const p of posts) {
     const postDate = asIsoDate(p.lastmod);
-    const gitPost = asIsoDate(gitDates.get(`src/content/blog/posts/${p.slug}.json`));
-    const blogLastmod = maxIsoDate(gitPost, postDate, priorLastmods.get(`/blog/${p.slug}`));
+    // The post's own recorded date, never git history. A squash merge re-dates
+    // every file it carries, and the previous-sitemap floor then locks that
+    // merge date in place, so neither is an honest source for a blog lastmod.
+    const blogLastmod = postDate;
     entries.push({ path: `/blog/${p.slug}`, ...(blogLastmod ? { lastmod: blogLastmod } : {}) });
     newestPost = maxIsoDate(newestPost, postDate);
     if (p.category) {
@@ -1001,16 +1003,12 @@ async function main() {
         routeNoindex.has(e.path) ||
         e.path.startsWith("/blog/category/") ||
         e.path === "/blog/archive" ||
-        /^\/uk\/[^/]+\/[^/]+$/.test(e.path) ||
         /^\/exercises\/[^/]+\/for\/[^/]+$/.test(e.path),
     ),
     // Category/matrix entries are no longer pushed above; synthesise their
     // prerender paths so they still serve real HTML (noindex where set).
     ...[...cats].map((cat) => ({ path: `/blog/category/${cat}` })),
     { path: "/blog/archive" },
-    ...cityServiceSlugs().flatMap((city) =>
-      cityServiceServices().map((service) => ({ path: `/uk/${city}/${service}` })),
-    ),
     ...exerciseConditionJoints().flatMap((joint) =>
       exerciseConditionSlugs().map((cond) => ({ path: `/exercises/${joint}/for/${cond}` })),
     ),

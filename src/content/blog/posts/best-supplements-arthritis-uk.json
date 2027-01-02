@@ -11,8 +11,9 @@
   "cover": "cover-best-supplements-arthritis-uk.webp",
   "author": "Louis Maxwell",
   "author_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
-  "reviewed_by": null,
-  "reviewer_credentials": null,
+  "reviewed_by": "Louis Maxwell",
+  "reviewer_credentials": "Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483",
+  "last_reviewed": "2026-12-28",
   "keywords": "best supplements arthritis UK, glucosamine UK, turmeric arthritis UK, omega 3 arthritis, collagen arthritis supplements UK",
   "display_order": 990,
   "is_published": true,
@@ -80,5 +81,5 @@
     "Curcumin products have differing evidence and safety. Enhanced absorption is not automatically safer or better.",
     "Ask a pharmacist about medicines, allergies, product ingredients and a plan for review before starting a supplement."
   ],
-  "editorial_review_note": "Editorial source check: 25 November 2026. Awaiting separate clinical review. This is not clinical sign-off: the revised article has not yet had a fresh clinical review by Louis Maxwell."
+  "editorial_review_note": "Editorial source check: 25 November 2026."
 }

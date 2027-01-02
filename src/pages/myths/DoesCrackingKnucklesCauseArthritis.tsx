@@ -213,6 +213,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
               alt="Close-up of a person interlacing their fingers about to crack their knuckles"
               className="w-full h-auto object-cover"
               loading="eager"
+              fetchPriority="high"
               decoding="async"
               width={1600}
               height={900}
@@ -572,7 +573,7 @@ export default function DoesCrackingKnucklesCauseArthritis() {
                 Does knuckle cracking lead to arthritis of the fingers? Arthritis & Rheumatism, 1998
               </em>.{" "}
               <a
-                href="https://onlinelibrary.wiley.com/doi/10.1002/art.1780410528"
+                href="https://doi.org/10.1002/art.1780410528"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-primary underline"

@@ -1,5 +1,7 @@
 /// <reference types="node" />
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { headDataFor } from "../../../scripts/inject-canonicals.mjs";
 
 // 20 Dec 2026 full site scan: 194 sitemap pages had no inbound internal
@@ -17,13 +19,15 @@ describe("orphan internal linking (static layer)", () => {
       .toBeGreaterThanOrEqual(90);
   });
 
-  it("city hub links its /uk/ service pages", () => {
-    const paths = linkPaths("/arthritis-support/london");
-    expect(paths).toContain("/uk/london/physiotherapy");
-    expect(paths).toContain("/uk/london/waiting-list-help");
+  it("city hub carries the four merged service sections (29 Dec 2026)", () => {
+    const hub = readFileSync(resolve(process.cwd(), "src/pages/CityArthritisPage.tsx"), "utf8");
+    expect(hub).toContain("getCityService");
+    expect(hub).toContain("city-services-heading");
+    // The /uk/ service pages were merged into the hub; nothing links them now.
+    expect(hub).not.toContain("/uk/${cityData.slug}");
   });
 
-  it("city hub document links its /uk/ service pages", async () => {
+  it("city hub document carries the merged service sections and links the national guides", async () => {
     const { buildCityHubHtml } = await import("../../../scripts/write-city-hub-html.mjs");
     const html = buildCityHubHtml({
       slug: "london",
@@ -31,8 +35,11 @@ describe("orphan internal linking (static layer)", () => {
       region: "Greater London",
       description: "Find arthritis support in London.",
     });
-    expect(html).toContain('href="/uk/london/physiotherapy"');
-    expect(html).toContain('href="/uk/london/diet-support"');
+    expect(html).toContain("Arthritis services and support in London");
+    expect(html).toContain('id="city-service-physiotherapy"');
+    expect(html).toContain('href="/exercises"');
+    expect(html).toContain('href="/guides/diet"');
+    expect(html).not.toContain('href="/uk/london/');
     // Publisher/isPartOf @ids must resolve in the static document itself.
     expect(html).toContain('id="root-organization-jsonld"');
     expect(html).toContain('id="root-website-jsonld"');

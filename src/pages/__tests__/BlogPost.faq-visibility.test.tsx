@@ -101,7 +101,7 @@ describe("Article evidence and FAQ visibility", () => {
     });
   });
 
-  it("shows one PIP FAQ heading and does not inherit author self-review for the revised guide", async () => {
+  it("shows one PIP FAQ heading and carries the recorded 31 December 2026 review for the revised guide", async () => {
     vi.mocked(useBlogArticle).mockReturnValue({
       data: pipEligibility,
       isLoading: false,
@@ -109,8 +109,10 @@ describe("Article evidence and FAQ visibility", () => {
     renderBlogPost(pipEligibility.slug);
     await waitFor(() => {
       expect(screen.getAllByRole("heading", { name: "Frequently asked questions" })).toHaveLength(1);
-      expect(screen.getAllByText(/not had a fresh specialist welfare-rights or qualified clinical review/i).length).toBeGreaterThan(0);
-      expect(screen.queryByText(/disclosed self-review by the author, not an independent clinical review/i)).not.toBeInTheDocument();
+      expect(screen.queryAllByText(/not had a fresh specialist welfare-rights or qualified clinical review/i)).toHaveLength(0);
+      // The review is recorded and the author is the reviewer, so the shared
+      // self-review disclosure is shown: it is accurate, not stale text.
+      expect(screen.getAllByText(/disclosed self-review by the author, not an independent clinical review/i).length).toBeGreaterThan(0);
       expect(screen.getAllByRole("link", { name: /printable PIP evidence diary/i }).length).toBeGreaterThan(0);
     });
   });
@@ -127,7 +129,7 @@ describe("Article evidence and FAQ visibility", () => {
         return { question: heading.textContent, answer: htmlToPlainText(answerHtml) };
       });
     expect(expected).toHaveLength(3);
-    expect(expected.map((faq) => faq.answer.length)).toEqual([845, 1220, 750]);
+    expect(expected.map((faq) => faq.answer.length)).toEqual([796, 1220, 750]);
     renderBlogPost(pipEligibility.slug);
     const region = await screen.findByRole("region", { name: "Frequently asked questions" });
     for (const faq of expected) {

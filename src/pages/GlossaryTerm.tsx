@@ -191,10 +191,11 @@ export default function GlossaryTerm() {
             </>
           )}
         </article>
-      </main>
+</main>
       <Suspense fallback={<div className="h-80 bg-secondary" aria-hidden="true" />}>
         <Footer />
       </Suspense>
     </>
   );
       }
+

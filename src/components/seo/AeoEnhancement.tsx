@@ -18,6 +18,8 @@ interface AeoEnhancementProps {
   question?: string;
   answer?: string;
   faqs?: { q: string; a: string }[];
+  /** Keep FAQPage schema, but do not render the early visible FAQ block. */
+  hideVisibleFaqs?: boolean;
   synonyms?: { term: string; variants: string }[];
   reviewer?: string;
   updatedAt?: string;
@@ -114,7 +116,7 @@ export default function AeoEnhancement(props: AeoEnhancementProps) {
         </Badge>
       </div>}
 
-      {faqs.length > 0 && (
+      {faqs.length > 0 && !props.hideVisibleFaqs && (
         <div className="rounded-xl bg-white p-6">
           <h2 className="text-xl font-bold text-foreground mb-4">Frequently asked questions</h2>
           <Accordion key={props.route} type="single" collapsible className="w-full" onValueChange={(value) => {

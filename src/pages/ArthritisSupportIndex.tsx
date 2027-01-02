@@ -31,14 +31,16 @@ const ArthritisSupportIndex = () => {
         <meta property="og:url" content={`${BASE}/arthritis-support`} />
         <meta name="geo.region" content="GB" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="Arthritis Support Across the UK — Find Local Health Services | Living With Arthritis" />
+      <meta name="twitter:title" content="Arthritis Support Directory: Local Help Across the UK" />
       <meta name="twitter:description" content="Find arthritis support, rheumatology services, and local help in 50 UK cities. Comprehensive directory of local health trusts, local resources, and community groups." />
       <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta property="og:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Arthritis Support Index | Living With Arthritis" />
-        <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
+        <meta property="og:site_name" content="Living With Arthritis" />
+        <meta property="og:locale" content="en_GB" />
+        <meta name="twitter:image:alt" content="Arthritis Support Index | Living With Arthritis" />
     </Helmet>
 
       <Header />
@@ -70,7 +72,7 @@ const ArthritisSupportIndex = () => {
             <p className="text-muted-foreground mb-4">These five city guides include rheumatology service details checked against the named NHS service pages.</p>
             <ul className="flex flex-wrap gap-2">
               {ukCities.filter((c) => CITY_PILOT_SLUGS.includes(c.slug)).map((city) => (
-                <li key={city.slug}><Link to={`/arthritis-support/${city.slug}`} className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/20">Arthritis support in {city.name}</Link></li>
+                <li key={city.slug}><Link to={`/arthritis-support/${city.slug}`} className="inline-flex min-h-11 items-center px-4 py-2 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Arthritis support in {city.name}</Link></li>
               ))}
             </ul>
           </section>
@@ -79,7 +81,8 @@ const ArthritisSupportIndex = () => {
           <div className="relative mb-8">
             <Search aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
             <input
-              type="text"
+              type="search"
+              aria-label="Search by city or region"
               placeholder="Search by city or region..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}

@@ -13,6 +13,7 @@ import TableOfContents, { addHeadingIds } from "@/components/TableOfContents";
 import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import ArticleHtmlWithNextStep from "@/components/ArticleHtmlWithNextStep";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -281,6 +282,7 @@ export default function AzathioprineGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_AZATHIOPRINE} />
         <EducationalDisclaimerBox lastReviewed="2026-09-16" />
+        <HealthInformationDisclaimer />
         <TopicClusterNav path="/guides/azathioprine-for-arthritis" />
       </div>
       <GuideOnwardJourney currentPath="/guides/azathioprine-for-arthritis" />

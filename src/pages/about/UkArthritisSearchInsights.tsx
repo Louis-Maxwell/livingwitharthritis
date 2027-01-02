@@ -178,12 +178,12 @@ export default function UkArthritisSearchInsights() {
                 (~255,770 knee; ~114,670 hip), with Greater London leading (~47,310/month
                 knee; ~25,080/month hip). Source:{" "}
                 <a
-                  href="https://www.guardian-series.co.uk/news/25880756.london-searches-knee-hip-replacements/"
+                  href="https://fingertips.phe.org.uk/profile/health-profiles"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary underline underline-offset-2"
                 >
-                  Guardian Series / Elanic
+                  OHID Fingertips MSK health trends
                 </a>.
               </p>
               <p>
@@ -356,7 +356,7 @@ export default function UkArthritisSearchInsights() {
             <h2 className="font-display text-xl font-bold mb-3">Key sources</h2>
             <ul className="text-sm text-foreground/80 space-y-2 list-disc pl-5">
               <li>
-                <a href="https://fingertips.phe.org.uk/static-reports/health-trends-in-england/North_East/musculoskeletal_health.html" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">OHID Fingertips — North East MSK</a>
+                <a href="https://fingertips.phe.org.uk/profile/health-profiles" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">OHID Fingertips — North East MSK</a>
               </li>
               <li>
                 <a href="https://doi.org/10.1093/rheumatology/keae163.087" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Google Trends IA study (Rheumatology)</a>

@@ -4,6 +4,7 @@ import PublisherLine from "@/components/seo/PublisherLine";
 import ReviewBlock from "@/components/ReviewBlock";
 import { EXTERNAL_LINK as ext, type AnswerGuideCopy } from "@/data/answerGuides";
 import REVIEW_RECORDS from "@/data/reviewRecords.json";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 /**
  * Answer-first guide: quick answer, question headings, plain-text FAQ that
@@ -48,6 +49,7 @@ export default function AnswerGuideShell({ page, badge, children }: { page: Answ
       <p>
         This guide is general information, not a diagnosis. Speak to your GP, pharmacist or care team about your own symptoms. Call NHS 111 for urgent advice and 999 in an emergency.
       </p>
+      <HealthInformationDisclaimer />
     </SupportPageLayout>
   );
 }

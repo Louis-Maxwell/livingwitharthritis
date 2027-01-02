@@ -39,10 +39,10 @@ export default function HomeHead() {
 
   return (
     <Helmet>
-      <title>Arthritis Advice, Exercises & Support | Living With Arthritis</title>
+      <title>Living With Arthritis | Advice, Exercises & Support</title>
       <meta
         name="description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta
         name="robots"
@@ -52,19 +52,19 @@ export default function HomeHead() {
       <meta property="og:url" content={SITE_URL + "/"} />
       <meta
         property="og:title"
-        content="Arthritis Advice, Exercises & Support | Living With Arthritis"
+        content="Living With Arthritis | Advice, Exercises & Support"
       />
       <meta
         name="twitter:title"
-        content="Arthritis Advice, Exercises & Support | Living With Arthritis"
+        content="Living With Arthritis | Advice, Exercises & Support"
       />
       <meta
         property="og:description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta
         name="twitter:description"
-        content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461."
+        content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461."
       />
       <meta property="og:image" content={`${SITE_URL}/og/landing-share.png`} />
       <meta property="og:image:secure_url" content={`${SITE_URL}/og/landing-share.png`} />
@@ -75,8 +75,8 @@ export default function HomeHead() {
         content="People walking together — Living With Arthritis free joint-pain support"
       />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:site" content="@ArthritisOrg" />
-      <meta name="twitter:creator" content="@ArthritisOrg" />
+      <meta name="twitter:site" content="@ArthritisOrgHQ" />
+      <meta name="twitter:creator" content="@ArthritisOrgHQ" />
       <meta name="twitter:image" content={`${SITE_URL}/og/landing-share.png`} />
       <meta
         name="twitter:image:alt"

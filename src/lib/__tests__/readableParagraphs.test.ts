@@ -21,6 +21,7 @@ describe('plain-text answer paragraph formatting', () => {
         expect(Math.max(...groups.map(group => group.split(/\s+/).length)), file).toBeLessThanOrEqual(100);
       } else expect(groups.length).toBeLessThanOrEqual(1);
     }
-    expect(longAnswers).toBe(32);
+    // AEO completion (28 Dec 2026): all non-held answers are 40-55 words.
+    expect(longAnswers).toBe(0);
   });
 });

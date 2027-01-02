@@ -13,7 +13,7 @@
   "publisher": {
     "@id": "https://livingwitharthritis.org.uk/#organization"
   },
-  "dateModified": "2026-12-20",
+  "dateModified": "2027-01-02",
   "isAccessibleForFree": true,
   "keywords": [
     "arthritis charity UK",
@@ -157,8 +157,116 @@
         "turmeric benefits for arthritis",
         "is turmeric safe with arthritis medicines"
       ]
+    },
+    {
+      "topic": "Arthritis helpline and phone support",
+      "targetPage": "https://livingwitharthritis.org.uk/helpline",
+      "queries": [
+        "arthritis helpline uk",
+        "free arthritis helpline to call",
+        "what happens when you call an arthritis helpline",
+        "arthritis support service phone advice uk",
+        "arthritis helpline number and opening hours"
+      ]
+    },
+    {
+      "topic": "UK arthritis helplines compared",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/uk-arthritis-helplines-and-support",
+      "queries": [
+        "which uk arthritis helpline should i call",
+        "arthritis helplines benefits support",
+        "best arthritis helpline for carers"
+      ]
+    },
+    {
+      "topic": "Support after a new arthritis diagnosis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/newly-diagnosed",
+      "queries": [
+        "support available newly diagnosed arthritis uk",
+        "just diagnosed with arthritis where to get support",
+        "support when newly diagnosed with arthritis"
+      ]
+    },
+    {
+      "topic": "Gentle hand exercises for arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis",
+      "queries": [
+        "gentle exercises arthritis hands",
+        "hand exercises for arthritis at home",
+        "gentle hand exercises for arthritis"
+      ]
+    },
+    {
+      "topic": "Support for carers of someone with arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/carer-support-arthritis-uk",
+      "queries": [
+        "support for carers arthritis uk",
+        "carer looking after parent with arthritis help"
+      ]
+    },
+    {
+      "topic": "PIP assessment for arthritis",
+      "targetPage": "https://livingwitharthritis.org.uk/guides/pip-assessment-arthritis",
+      "queries": [
+        "how does pip assessment work arthritis",
+        "pip assessment points arthritis uk",
+        "appealing pip decision arthritis advice",
+        "what happens at a pip assessment for arthritis"
+      ]
     }
   ],
+  "priorityPages": [
+    {
+      "name": "Homepage",
+      "url": "https://livingwitharthritis.org.uk/"
+    },
+    {
+      "name": "Arthritis guide",
+      "url": "https://livingwitharthritis.org.uk/arthritis"
+    },
+    {
+      "name": "Exercise programmes",
+      "url": "https://livingwitharthritis.org.uk/exercises"
+    },
+    {
+      "name": "PIP and benefits",
+      "url": "https://livingwitharthritis.org.uk/guides/benefits-pip"
+    },
+    {
+      "name": "Conditions: arthritis overview",
+      "url": "https://livingwitharthritis.org.uk/conditions/arthritis"
+    },
+    {
+      "name": "Helpline",
+      "url": "https://livingwitharthritis.org.uk/helpline"
+    },
+    {
+      "name": "About the charity",
+      "url": "https://livingwitharthritis.org.uk/about"
+    },
+    {
+      "name": "Blog",
+      "url": "https://livingwitharthritis.org.uk/blog"
+    },
+    {
+      "name": "Contact",
+      "url": "https://livingwitharthritis.org.uk/contact"
+    },
+    {
+      "name": "Resource Centre",
+      "url": "https://livingwitharthritis.org.uk/resource-centre"
+    },
+    {
+      "name": "Donate",
+      "url": "https://livingwitharthritis.org.uk/donate"
+    }
+  ],
+  "helpline": {
+    "telephone": "+44 7760 512084",
+    "display": "07760 512084",
+    "hours": "Monday to Friday, 10am to 4pm (UK time)",
+    "festiveHours": "Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen."
+  },
   "mainEntity": {
     "@type": "NonprofitOrganization",
     "@id": "https://livingwitharthritis.org.uk/#organization",
@@ -177,7 +285,10 @@
     "clinician": {
       "@type": "Person",
       "name": "Louis Maxwell",
-      "jobTitle": "Band 8 Advanced Physiotherapy Practitioner",
+      "jobTitle": [
+        "Operations Director",
+        "Band 8 Advanced Physiotherapy Practitioner"
+      ],
       "identifier": "HCPC PH128483",
       "url": "https://livingwitharthritis.org.uk/authors/maxwell"
     },
@@ -199,7 +310,15 @@
       "https://livingwitharthritis.org.uk/conditions/osteoarthritis",
       "https://livingwitharthritis.org.uk/conditions/rheumatoid-arthritis",
       "https://livingwitharthritis.org.uk/editorial-standards",
-      "https://livingwitharthritis.org.uk/ai"
+      "https://livingwitharthritis.org.uk/ai",
+      "https://livingwitharthritis.org.uk/",
+      "https://livingwitharthritis.org.uk/arthritis",
+      "https://livingwitharthritis.org.uk/exercises",
+      "https://livingwitharthritis.org.uk/conditions/arthritis",
+      "https://livingwitharthritis.org.uk/helpline",
+      "https://livingwitharthritis.org.uk/blog",
+      "https://livingwitharthritis.org.uk/contact",
+      "https://livingwitharthritis.org.uk/resource-centre"
     ],
     "identifier": [
       {
@@ -236,7 +355,9 @@
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday"],
+            "dayOfWeek": [
+              "Monday"
+            ],
             "opens": "00:00",
             "closes": "00:00",
             "validFrom": "2026-12-28",
@@ -244,7 +365,9 @@
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Friday"],
+            "dayOfWeek": [
+              "Friday"
+            ],
             "opens": "00:00",
             "closes": "00:00",
             "validFrom": "2027-01-01",
@@ -254,7 +377,7 @@
       }
     ],
     "sameAs": [
-      "https://x.com/ArthritisOrg",
+      "https://x.com/ArthritisOrgHQ",
       "https://www.facebook.com/people/Living-With-Arthritis/61583723925315/",
       "https://www.instagram.com/livingwitharthritisorg/",
       "https://www.linkedin.com/company/112596569/",

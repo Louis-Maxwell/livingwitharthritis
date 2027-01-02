@@ -41,7 +41,7 @@ export function buildArticleCover(file, altOverrides = {}, credits = {}) {
   if (file && file.trim() && !BROKEN_SRC_RE.test(file)) {
     return {
       src: `/openverse/${file}`,
-      alt: humanizeAlt(file, altOverrides),
+      alt: humanizeAlt(file, altOverrides) || altFromSrc(file),
       credit: credits[file] ?? "Openly licensed image via Openverse",
     };
   }

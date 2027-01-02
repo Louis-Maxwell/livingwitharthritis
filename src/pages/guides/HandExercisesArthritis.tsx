@@ -100,6 +100,13 @@ export default function HandExercisesArthritis() {
           warning signs in the flare section above, a finger or thumb you suddenly cannot move, or new numbness or pins and needles.
         </p>
 
+        <h2>Getting support</h2>
+        <p>
+          If you are <Link to="/guides/newly-diagnosed">newly diagnosed with arthritis</Link>, start with our first-steps checklist. To talk things through, call the
+          Living With Arthritis <Link to="/helpline">helpline on 07760 512 084</Link>, Monday to Friday, 10am to 4pm. Living With Arthritis is an independent
+          registered charity (1218461).
+        </p>
+
         <h2>Related guides</h2>
         <ul>
           <li><Link to="/conditions/hand-arthritis">Hand arthritis: symptoms and treatment</Link></li>

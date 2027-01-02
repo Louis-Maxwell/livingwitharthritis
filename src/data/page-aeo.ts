@@ -327,6 +327,7 @@ question: "I've just been diagnosed with arthritis — what should I do?",
       { q: "What should I ask at my first rheumatology appointment?", a: "Ask about your arthritis type, medicines, flare plan, work adjustments, and when to seek urgent help. Bring a written symptom diary and medication list." },
       { q: "Should I rest completely after diagnosis?", a: "No — short rests during flares help, but daily gentle movement usually protects joints better than bed rest. Check specific advice with your clinical team." },
       { q: "Where can I get PIP information?", a: "Start with our Benefits & PIP guide and evidence diary, then speak to Citizens Advice or a welfare-rights adviser. We provide education, not legal representation." },
+      { q: "What support is available in the UK after a new arthritis diagnosis?", a: "Your GP and rheumatology team lead your medical care. For free information and someone to talk to, Living With Arthritis (charity 1218461) runs a helpline on 07760 512 084, Monday to Friday, 10am to 4pm, plus free exercise guides, PIP guidance and peer Connect Groups. Citizens Advice helps with benefits." },
     ],
   }),
   "/guides/understanding-pain": withDefaults({
@@ -486,7 +487,7 @@ question: "What are the best free knee exercises for osteoarthritis in the UK?",
   "/guides/benefits-pip": withDefaults({
     question: "How to claim PIP for arthritis: step by step",
     answer:
-      "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available, then fill in the PIP2 \"How your disability affects you\" form and return it within 1 month. You can claim if arthritis affects your daily living or moving around; PIP is not means-tested and can be paid whether you work or not, and new Scottish claims use Adult Disability Payment.",
+      "To claim PIP for arthritis, start your claim by phone with DWP, or by post or online where available. Fill in the PIP2 'How your disability affects you' form and return it within 1 month. PIP is not means-tested. In Scotland, claim Adult Disability Payment instead.",
     takeaways: [
       "PIP depends on how arthritis affects daily living and mobility, not on the diagnosis alone.",
       "Daily living and mobility are scored separately: 8 to 11 points gives the standard rate and 12 or more the enhanced rate.",

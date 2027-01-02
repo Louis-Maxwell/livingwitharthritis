@@ -147,7 +147,7 @@ export default function SeatedTaiChiForArthritis() {
       <section className="bg-secondary/20 border-b border-border/15">
         <div className="container mx-auto px-6 md:px-12 max-w-[1200px] py-10">
           <figure className="rounded-xl overflow-hidden shadow-lg">
-            <img src={heroImage} alt="A seated tai chi practitioner moving the arms slowly while sitting upright" className="w-full h-auto object-cover" loading="eager" decoding="async" width={1600} height={900} />
+            <img src={heroImage} alt="A seated tai chi practitioner moving the arms slowly while sitting upright" className="w-full h-auto object-cover" loading="eager" fetchPriority="high" decoding="async" width={1600} height={900} />
           </figure>
         </div>
       </section>

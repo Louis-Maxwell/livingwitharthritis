@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { Script } from 'node:vm';
 import { execFileSync } from 'node:child_process';
-const STATIC_SCRIPTS = ['analytics-consent.js', 'boot-hero-reveal.js', 'seo-fallback-a11y.js', 'stale-deploy-guard.js'];
+const STATIC_SCRIPTS = ['analytics-consent.js', 'boot-hero-reveal.js', 'seo-fallback-a11y.js', 'stale-deploy-guard.js', 'weglot-consent.js'];
 
 describe('static public script production minification', () => {
   it('shrinks valid production copies without touching audited sources', () => {

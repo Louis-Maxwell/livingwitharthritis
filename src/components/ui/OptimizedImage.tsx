@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, memo } from "react";
 import { cn } from "@/lib/utils";
+import { altFromSrc } from "@/lib/articleImagePresentation.mjs";
 
 interface OptimizedImageProps {
   src: string;
@@ -88,7 +89,7 @@ const OptimizedImage = memo(({
           {resolvedWebp && <source srcSet={resolvedWebp} type="image/webp" />}
           <img
             src={src}
-            alt={alt}
+            alt={alt?.trim() ? alt : altFromSrc(src)}
             width={width}
             height={height}
             srcSet={srcSet}

@@ -5,7 +5,16 @@ import { neutralBlogIdentity, neutralIdentityText } from '../src/lib/neutralIden
 // shell or a homepage-duplicate fallback. Used by inject-canonicals.mjs.
 
 import { splitHipRecoveryOpening } from "../src/lib/hipRecoveryOpening.mjs";
-import { reviewBlockHtml } from "./lib/review-records.mjs";
+import { reviewBlockHtml, nextReviewDate, blogLastReviewedFor } from "./lib/review-records.mjs";
+import { hasWithdrawnReviewCredit } from "./lib/withdrawn-review-credit.mjs";
+
+/** ISO dates must never reach visible copy; write them out in UK style. */
+const formatWrittenDate = (value) => {
+  const raw = String(value ?? "");
+  if (!/^\d{4}-\d{2}-\d{2}/.test(raw)) return raw;
+  return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${raw.slice(0, 10)}T12:00:00Z`));
+};
 import { altFromSrc } from "../src/lib/articleImagePresentation.mjs";
 import { marked } from "marked";
 import { readableParagraphs } from "../src/lib/readableParagraphs.mjs";
@@ -41,11 +50,11 @@ const PURIFY_CONFIG = {
   ],
   ALLOWED_ATTR: [
     "href", "target", "rel", "src", "alt", "title", "class", "id",
-    "colspan", "rowspan", "width", "height", "loading", "decoding", "scope",
+    "colspan", "rowspan", "width", "height", "loading", "decoding", "fetchpriority", "scope",
   ],
   // Table semantics are plain tokens/numbers, not URLs. Keep the strict URL
   // policy for actual links and images without stripping authored table metadata.
-  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan", "width", "height", "loading", "decoding"],
+  ADD_URI_SAFE_ATTR: ["scope", "colspan", "rowspan", "width", "height", "loading", "decoding", "fetchpriority"],
   // Explicit schemes only — closes incomplete-url-scheme-check (no data:/vbscript:).
   ALLOWED_URI_REGEXP: /^(?:(?:https?|mailto|tel):|\/|#)/i,
   FORBID_TAGS: ["script", "style", "iframe", "object", "embed", "form", "link", "meta", "base"],
@@ -71,7 +80,7 @@ export function stripToText(value) {
 
 /** Sanitize staff-authored HTML via DOMPurify (not fragile multi-replace regex). */
 export function sanitizeStaticHtml(html) {
-  return DOMPurify.sanitize(String(html ?? ""), PURIFY_CONFIG);
+  return DOMPurify.sanitize(String(html ?? ""), PURIFY_CONFIG).replace(/<p>\s*(?:<em>\s*<\/em>)?\s*<\/p>/gi, "").replace(/<li>\s*<\/li>/gi, "");
 }
 
 function looksLikeMarkdown(src) {
@@ -184,6 +193,9 @@ export function withStaticImageDefaults(html) {
     }
     if (!/\sloading=/i.test(a)) a += ' loading="lazy"';
     if (!/\sdecoding=/i.test(a)) a += ' decoding="async"';
+    // Lazy static images must not compete with the entry scripts, route
+    // chunk or hero image for bandwidth on first paint.
+    if (/\sloading="lazy"/i.test(a) && !/\sfetchpriority=/i.test(a)) a += ' fetchpriority="low"';
     if (!/\swidth=/i.test(a) && !/\sheight=/i.test(a)) a += ' width="1200" height="800"';
     return `<img${a} />`;
   });
@@ -225,29 +237,58 @@ export function buildStaticArticleInner(data, headingOverride) {
     ? recommendedNextStepsHtml(`/blog/${data.article.slug}`, `${data.article.title || ""} ${data.article.keywords || ""}`)
     : "";
   const bodyText = stripToText(bodyHtml);
+  // Schema/visible parity: a question already in the body is not enough —
+  // its exact schema answer must be visible too. When the body carries the
+  // question with different wording (4 routes, 7 answers at 29 Dec 2026),
+  // repeat the pair in the FAQ section so FAQPage text is on the page.
   const faqPairs = Array.isArray(data?.faqs)
-    ? data.faqs.filter((f) => !bodyText.includes(stripToText(f.q))) : [];
+    ? data.faqs.filter((f) => !bodyText.includes(stripToText(f.q)) || !bodyText.includes(stripToText(f.a))) : [];
   const faqHtml = faqPairs.length
     ? `<section><h2>Frequently asked questions</h2>${faqPairs
         .map((f) => `<h3>${escText(f.q)}</h3><p>${escText(f.a)}</p>`)
         .join("")}</section>`
     : "";
-  const updated = data?.updatedAt ? `Last updated ${escText(data.updatedAt)}. ` : "";
+  const updated = data?.updatedAt
+    ? `Last updated ${escText(formatWrittenDate(data.updatedAt))}. `
+    : "";
   const article = data?.article;
   const noteSelfReview = /self[-\s]?review by\s+[A-Za-z]/i.test(article?.editorial_review_note || "");
   const selfReview = (article?.author && article?.reviewed_by && sameNamedPerson(article.author, article.reviewed_by)) || noteSelfReview;
   const creds = article?.reviewer_credentials || article?.author_credentials;
   const recordedReview = Boolean(article?.last_reviewed && article?.next_review && !article.editorial_review_note && article.reviewed_by && /PH128483/i.test(article.reviewer_credentials || ""));
   const reviewDate = (value) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
+  // Mirror src/pages/BlogPost.tsx: the review index overrides the post field,
+  // next review is the recorded date or last reviewed plus twelve months, and
+  // his 18 September 2027 default stands in only when no review is recorded.
+  const indexLastReviewed = blogLastReviewedFor(article?.slug);
+  const effectiveLastReviewed = article?.editorial_review_note ? undefined : (indexLastReviewed || article?.last_reviewed);
+  const blogNextReview = effectiveLastReviewed
+    ? (article?.next_review || nextReviewDate(String(effectiveLastReviewed)) || "2027-09-18")
+    : "2027-09-18";
+  // The fourteen guides whose 31 December review credit was withdrawn keep the
+  // publication date and the editorial note but name no reviewer and claim no
+  // next review, matching the React footer box (PR #1180).
+  const withdrawnCredit = hasWithdrawnReviewCredit(article?.slug);
   const blogBlock = article && article.date
-    ? reviewBlockHtml({ reviewer: "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner", published: String(article.date).slice(0, 10), nextReview: "2027-09-18" })
+    ? reviewBlockHtml({
+        reviewer: withdrawnCredit ? "" : "Louis Maxwell, Band 8 Advanced Physiotherapy Practitioner",
+        published: String(article.date).slice(0, 10),
+        lastReviewed: withdrawnCredit ? undefined : effectiveLastReviewed,
+        nextReview: withdrawnCredit ? "" : blogNextReview,
+      }) + (withdrawnCredit && article.editorial_review_note
+        ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
+        : "")
     : "";
-  const reviewFooter = blogBlock
+  // A recorded, attested review outranks the generic byline block: only the
+  // recorded one carries the review date the clinician signed off, so the served
+  // page keeps showing that date instead of a placeholder next-review date.
+  const reviewFooter = recordedReview
+    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Physiotherapy Practitioner.</p>${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}<p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>`
+    : blogBlock
     ? `<aside aria-label="Clinical review" class="article-byline review-dates">${blogBlock}${selfReview ? '<p>This is a disclosed self-review by the author, not an independent clinical review.</p>' : ''}</aside>`
-    : recordedReview
-    ? `<aside aria-label="Clinical review" class="article-byline review-dates"><p>Clinically reviewed by <a href="/authors/maxwell">${escText(article.reviewed_by)}</a>, Band 8 Advanced Physiotherapy Practitioner.</p><p>Last reviewed <time datetime="${escText(article.last_reviewed)}">${escText(reviewDate(article.last_reviewed))}</time> · Next review <time datetime="${escText(article.next_review)}">${escText(reviewDate(article.next_review))}</time></p></aside>` : '';
+    : '';
   const author = (!selfReview || recordedReview) && article?.author && !/placeholder/i.test(article.author)
-    ? `<p class="article-byline">Written by ${escText(article.author)}${article.author_credentials ? ` — ${escText(article.author_credentials)}` : ""}.</p>` : "";
+    ? `<p class="article-byline">${escText(article.author)}</p>${article.author_credentials ? `<p class="article-byline-credentials">${escText(article.author_credentials)}</p>` : ""}` : "";
   const staticBlock = !article ? reviewBlockHtml(data?.reviewBlock) : "";
   const reviewer = blogBlock ? "" : staticBlock ? staticBlock : recordedReview ? "" : article?.editorial_review_note
     ? `<p class="article-byline editorial-review-note">${escText(article.editorial_review_note)}</p>`
@@ -271,12 +312,20 @@ export function buildStaticArticleInner(data, headingOverride) {
     .map((link) => ({ ...link, path: resolveInternalHref(link.path) }))
     .filter((link) => !seenLinks.has(link.path) && seenLinks.add(link.path));
   const related = links.length
-    ? `<nav aria-label="Related guides"><h2>Related guides</h2><ul>${links.map((link) => `<li><a href="${escText(link.path).replace(/"/g, "&quot;")}">${escText(link.title)}</a></li>`).join("")}</ul></nav>` : "";
+    ? `<nav aria-label="Related guides"><h2>Related guides</h2><ul>${links.map((link) => `<li><a href="${escText(link.path).replace(/"/g, "&quot;")}">${escText(link.title)}</a></li>`).join("")}</ul></nav>`
+    : `<nav aria-label="Related guides"><h2>Related guides</h2><ul><li><a href="/guides/newly-diagnosed">Newly diagnosed with arthritis</a></li><li><a href="/exercises">Joint exercise programmes</a></li><li><a href="/guides/benefits-pip">PIP and benefits guidance</a></li><li><a href="/helpline">Arthritis helpline and support</a></li></ul></nav>`;
 
   const supportLinks = data?.article?.slug
     ? `<nav aria-label="Arthritis support and guides"><a href="/arthritis-support">Arthritis support</a> · <a href="/guides">Arthritis guides</a> · <a href="/authors">Authors and editorial team</a></nav>`
     : "";
 
+  const healthDisclaimer = '<section aria-label="Health information disclaimer" class="health-information-disclaimer"><h2>Health Information Disclaimer</h2><p>The information provided by Living With Arthritis is intended to educate and support readers. Health guidance changes over time, so please check when each article was published or last reviewed.</p><p>Our content is not a substitute for professional medical advice. Always consult your GP or another qualified healthcare professional regarding your individual health concerns.</p><p>In an emergency, call 999. For urgent medical advice, contact NHS 111, or your GP or GP out-of-hours service in Northern Ireland.</p></section>';
+  // The static block is what a reader sees before React paints, so its H1
+  // must be the same heading the page renders. Blog articles carry the title
+  // in article.title; a mismatch means the block would show a different H1.
+  if (article?.title && !headingOverride && String(article.title).trim() !== String(heading).trim()) {
+    throw new Error(`static article H1 "${heading}" does not match the page title "${article.title}"`);
+  }
   return labelArticleSections(
     `<article id="static-article" class="static-article">` +
     `<h1>${escText(heading)}</h1>` +
@@ -289,7 +338,7 @@ export function buildStaticArticleInner(data, headingOverride) {
     nextStep +
     references + related + supportLinks +
     conditionTopicLinks(data?.article) +
-    keywordRelatedLinks(data?.article) + reviewFooter +
+    keywordRelatedLinks(data?.article) + healthDisclaimer + reviewFooter +
     `</article>`
   );
 }
@@ -343,7 +392,7 @@ function removeBloatRanges(src, root) {
 
 export function replaceSeoFallback(html, innerHtml, { visible = false } = {}) {
   const attrs = visible
-    ? `id="seo-fallback"`
+    ? `id="seo-fallback" data-visible="true"`
     : `id="seo-fallback" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;"`;
   const block = `<div ${attrs}>\n      <header><a href="/">Living With Arthritis</a></header>\n      <a href="#static-main-content" class="sr-only focus:not-sr-only">Skip to main content</a>\n      <main id="static-main-content" tabindex="-1">\n        ${innerHtml}\n      </main>\n      <footer><nav aria-label="Footer"><a href="/conditions/arthritis">Types of arthritis</a> · <a href="/contact">Contact us</a> · <a href="/accessibility">Accessibility</a> · <a href="/privacy">Privacy policy</a></nav></footer>\n      </div>`;
   const doc = parse(html, { sourceCodeLocationInfo: true });

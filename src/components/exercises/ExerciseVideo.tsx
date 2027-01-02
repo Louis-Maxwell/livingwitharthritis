@@ -66,6 +66,11 @@ export const ExerciseVideo = ({ src, poster, label, className, hideDisclaimer }:
   const videoRef = useRef<HTMLVideoElement>(null);
   const [inView, setInView] = useState(false);
   const [failed, setFailed] = useState(false);
+  // WCAG 2.2.2: never autoplay looping motion for reduced-motion visitors;
+  // they get native controls and choose when to play.
+  const [reducedMotion] = useState(
+    () => typeof window !== "undefined" && Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches),
+  );
 
   useEffect(() => {
     setFailed(false);
@@ -111,8 +116,9 @@ export const ExerciseVideo = ({ src, poster, label, className, hideDisclaimer }:
           ref={videoRef}
           src={src}
           poster={poster}
-          autoPlay
-          loop
+          autoPlay={!reducedMotion}
+          controls={reducedMotion}
+          loop={!reducedMotion}
           muted
           playsInline
           preload="none"

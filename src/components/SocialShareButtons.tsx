@@ -48,7 +48,17 @@ const SocialShareButtons = ({
   const shareUrlId = path ? `share-url-${instance}-${pathId}` : `share-url-${instance}-${slug}`;
   const pagePath = path || `/blog/${slug || ''}`;
   const canonicalUrl = path ? `${SITE_ORIGIN}${canonicalPath(path)}` : buildCanonicalBlogUrl(slug || '');
-  const shareText = buildGroupShareText(title, canonicalUrl, excerpt);
+  // Share targets carry campaign parameters so the site can see which platform
+  // sent a visitor. The canonical URL, the og:url and the copied link stay clean.
+  const campaign = (slug || canonicalPath(pagePath).replace(/^\//, '')).replace(/\//g, '-');
+  const taggedUrl = (platform: string) => {
+    const url = new URL(canonicalUrl);
+    url.searchParams.set('utm_source', platform);
+    url.searchParams.set('utm_medium', 'social_share');
+    url.searchParams.set('utm_campaign', campaign);
+    return url.toString();
+  };
+  const shareText = buildGroupShareText(title, taggedUrl('whatsapp'), excerpt);
   const encodedUrl = encodeURIComponent(canonicalUrl);
   const encodedTitle = encodeURIComponent(title);
   const encodedShare = encodeURIComponent(shareText);
@@ -65,27 +75,27 @@ const SocialShareButtons = ({
     {
       label: "Facebook",
       icon: Facebook,
-      href: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
+      href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(taggedUrl('facebook'))}`,
     },
     {
       label: "LinkedIn",
       icon: Linkedin,
-      href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
+      href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(taggedUrl('linkedin'))}`,
     },
     {
       label: "X",
       icon: Twitter,
-      href: `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`,
+      href: `https://x.com/intent/tweet?url=${encodeURIComponent(taggedUrl('x'))}&text=${encodedTitle}`,
     },
     {
       label: "Bluesky",
       icon: BlueskyIcon,
-      href: `https://bsky.app/intent/compose?text=${encodeURIComponent(`${title} ${canonicalUrl}`)}`,
+      href: `https://bsky.app/intent/compose?text=${encodeURIComponent(`${title} ${taggedUrl('bluesky')}`)}`,
     },
     {
       label: 'Pinterest',
       icon: Pin,
-      href: buildShareLinks(pagePath, title, image).find((link) => link.label === 'Pinterest')?.href || '',
+      href: buildShareLinks(pagePath, title, image).find((link) => link.label === 'Pinterest')?.href.replace(encodeURIComponent(canonicalUrl), encodeURIComponent(taggedUrl('pinterest'))) || '',
     },
     {
       label: "Email",

@@ -2,7 +2,7 @@ import { LOUIS_MAXWELL_REF } from "@/lib/louisMaxwell";
 import UrgentHelpAndSources from "@/components/seo/UrgentHelpAndSources";
 import { formatReviewDate, nextReviewDate, GUIDE_PUBLISHER_SCHEMA } from "@/lib/reviewDates";
 import BlogPdfDownload from '@/components/BlogPdfDownload';
-import { isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
+import { hasWithdrawnReviewCredit, isDisclosedSelfReview, isVerifiedMaxwellReviewer, PENDING_REVIEW_TEXT, SELF_REVIEW_DISCLOSURE } from "@/lib/blog/review";
 import CaudaEquinaQuestions from '@/components/CaudaEquinaQuestions';
 import { lazyWithRetry } from "@/lib/chunkRecovery";
 import { useEffect, useState } from "react";
@@ -62,11 +62,13 @@ import { onCoverImgError, safeCoverSrc, DEFAULT_OG_PATH } from "@/lib/coverFallb
 import NotFound from "@/pages/NotFound";
 import { enforceTitle, enforceDescription } from "@/lib/seoMeta";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 import { getClusterForPath } from "@/data/topicClusters";
 import { blogReviewSchemaFields } from "@/lib/blog/review";
 import { canonicalBlogCategoryKey, BLOG_CATEGORY_LABELS } from "@/data/blogCategories";
 import { HIP_RECOVERY_SLUG, HIP_RECOVERY_URGENT_ID, splitHipRecoveryOpening } from "@/lib/hipRecoveryOpening.mjs";
 import { distinctSeoTitle } from '@/lib/technicalSeo.mjs';
+import { applyInBodyAnchors } from "@/lib/blog/inBodyAnchors";
 
 // Below-the-fold article furniture loads as the reader scrolls towards it
 // (ViewportSection), so the first paint only pays for the article itself.
@@ -299,6 +301,10 @@ const BlogPost = () => {
   // Do not separate a heading from its explanation or cut an authored wrapper.
   const { first: htmlBeforeStrip, second: htmlAfterStrip } = splitHtmlAfterFirstSection(articleBodyHtml);
   const splitAt = htmlBeforeStrip.length;
+  // Links are added to the rendered text nodes; the stored article is untouched.
+  const attachArticleBody = (el: HTMLDivElement | null) => {
+    if (el) applyInBodyAnchors(el, slug ? `/blog/${slug}` : "");
+  };
   // Second split at the section boundary (<h2>) closest to the halfway point,
   // for the prerendered "Recommended next step" module.
   const { first: htmlAfterA, second: htmlAfterB } = splitHtmlAtMiddleH2(htmlAfterStrip, articleBodyHtml.length / 2 - splitAt);
@@ -343,6 +349,9 @@ const BlogPost = () => {
   // post simply does not claim clinical review.
   const reviewerName = article.reviewed_by || "";
   const reviewerCreds = article.reviewer_credentials || "";
+  // Review credit withdrawn 31 December 2026: the replaced text is not a review,
+  // so this guide's footer carries no reviewer, credentials or next review date.
+  const reviewCreditWithdrawn = hasWithdrawnReviewCredit(slug ?? article.slug);
   // A post counts as clinically reviewed only with a verified reviewer AND a recorded review date.
   const editorialReviewNote = article.editorial_review_note;
   const blogLastReviewedEarly = editorialReviewNote ? undefined :
@@ -366,7 +375,7 @@ const BlogPost = () => {
   const pdfDateLine = `${
     editorialReviewNote ||
     (hasVerifiedReviewer && blogLastReviewed
-      ? `Reviewed by ${reviewerName || "Louis Maxwell"}, Band 8 Advanced Physiotherapy Practitioner · Published on: ${formatReviewDate(String(article.date))} · Next review: 18 September 2027`
+      ? `Reviewed by ${reviewerName || "Louis Maxwell"}, Band 8 Advanced Physiotherapy Practitioner · Published on: ${formatReviewDate(String(article.date))} · Next review: ${nextBlogReview ? formatReviewDate(String(nextBlogReview)) : "18 September 2027"}`
       : `${PENDING_REVIEW_TEXT} · Last updated: ${String(dateModifiedIso).slice(0, 10)}`)
   } · Downloaded: ${new Date().toLocaleDateString("en-GB")}`;
   const topicKey = canonicalBlogCategoryKey(article.category || "");
@@ -753,7 +762,7 @@ const BlogPost = () => {
               prose-img:rounded-xl prose-img:shadow-sm prose-img:my-8
               prose-ul:my-4 prose-ol:my-4 ${hipOpening ? "[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-32 lg:[&_h2#which-symptoms-after-a-hip-replacement-need-urgent-help]:scroll-mt-60" : ""}`}
           >
-            <div dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
+            <div ref={attachArticleBody} dangerouslySetInnerHTML={{ __html: withImageDefaults(sanitizeArticleFragment(htmlBeforeStrip)) }} />
             {htmlAfterStrip && relatedImages[0] && (
               <figure className="not-prose my-8">
                 <img
@@ -925,12 +934,14 @@ const BlogPost = () => {
               aria-label="Clinical review"
               className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm sm:p-5"
             >
-              <p className="font-semibold text-foreground">
-                Reviewed by{" "}
-                <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
-                  {reviewerName || "Louis Maxwell"}
-                </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
-              </p>
+              {!reviewCreditWithdrawn && (
+                <p className="font-semibold text-foreground">
+                  Reviewed by{" "}
+                  <Link to="/authors/maxwell" className="text-primary underline underline-offset-2">
+                    {reviewerName || "Louis Maxwell"}
+                  </Link>{", Band 8 Advanced Physiotherapy Practitioner"}
+                </p>
+              )}
               {selfReview && <p className="mt-1 text-muted-foreground">{SELF_REVIEW_DISCLOSURE}</p>}
               <dl className="mt-3 flex flex-wrap gap-x-7 gap-y-2 text-muted-foreground">
                 <div>
@@ -939,12 +950,26 @@ const BlogPost = () => {
                     <time dateTime={article.date}>{publishDate}</time>
                   </dd>
                 </div>
-                <div>
-                  <dt>Next review</dt>
-                  <dd className="font-medium text-foreground">
-                    <time dateTime="2027-09-18">18 September 2027</time>
-                  </dd>
-                </div>
+                {blogLastReviewed && (
+                  <div>
+                    <dt>Last reviewed</dt>
+                    <dd className="font-medium text-foreground">
+                      <time dateTime={String(blogLastReviewed)}>{formatReviewDate(String(blogLastReviewed))}</time>
+                    </dd>
+                  </div>
+                )}
+                {!reviewCreditWithdrawn && (
+                  <div>
+                    <dt>Next review</dt>
+                    <dd className="font-medium text-foreground">
+                      {nextBlogReview ? (
+                        <time dateTime={String(nextBlogReview)}>{formatReviewDate(String(nextBlogReview))}</time>
+                      ) : (
+                        <time dateTime="2027-09-18">18 September 2027</time>
+                      )}
+                    </dd>
+                  </div>
+                )}
               </dl>
             </aside>
             {slug && (
@@ -979,7 +1004,9 @@ const BlogPost = () => {
             <EducationalDisclaimerBox
               lastReviewed={blogLastReviewed}
               reviewStatus="reviewed"
+              showReview={false}
             />
+            <HealthInformationDisclaimer />
             {getClusterForPath(`/blog/${slug}`) && (
               <ViewportSection>
                 <TopicClusterNav path={`/blog/${slug}`} />

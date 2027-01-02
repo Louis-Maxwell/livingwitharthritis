@@ -1,5 +1,5 @@
 import { buildArticleVisuals } from "../src/lib/articleImagePresentation.mjs";
-import { APPROVED_HUB_HEADS } from "./lib/approved-hubs.mjs";
+import { APPROVED_HUB_HEADS, preferRenderedBody } from "./lib/approved-hubs.mjs";
 // Post-build: emit per-route static HTML with the correct
 // <meta property="og:url">, titles, descriptions, FAQ JSON-LD and
 // unique article bodies so non-JS crawlers (Semrush, Bing, social
@@ -49,6 +49,7 @@ import {
   stripToText,
 } from "./static-article-html.mjs";
 import { isRedirectedPath, rewriteRedirectedHrefs } from "./lib/internal-href.mjs";
+import { topUpInternalLinks, uniqueInternalLinks, INTERNAL_LINK_TARGET, TOP_UP_CANDIDATES } from "./lib/internal-link-topup.mjs";
 import { exactRedirectPathSet, CITY_HUBS, CITY_SLUGS } from "./seo-redirect-map.mjs";
 
 import { PIP_DIARY_FAQS } from "../src/data/benefitsGuides/pipDiaryContent.ts";
@@ -309,17 +310,6 @@ function blogArchiveHeadData() {
   };
 }
 
-// /uk/:city/:service pages are real, indexable content (Maxwell, 16 Dec
-// 2026). Parse the service matrix from its TS source (plain node cannot
-// import the .ts data module directly).
-const CITY_SERVICES_SRC = readFileSync(resolve("src/data/city-services.ts"), "utf8");
-const UK_SERVICE_CITY_SLUGS = new Set(
-  [...(CITY_SERVICES_SRC.match(/CITY_SERVICE_SLUGS[^=]*=\s*\[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]),
-);
-const UK_SERVICE_LABELS = Object.fromEntries(
-  [...(CITY_SERVICES_SRC.match(/export const serviceLabel[^=]*=\s*\{([\s\S]*?)\};/)?.[1] ?? "").matchAll(/"?([a-z-]+)"?:\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]),
-);
-
 const APPROVED_KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
 const EX_COND_SRC = readFileSync(resolve("src/data/exerciseConditionRecommendations.ts"), "utf8");
 const EX_COND_JOINT_LABELS = Object.fromEntries(
@@ -418,26 +408,6 @@ function baseHeadDataFor(route, override) {
     }
     return NOT_FOUND_HEAD;
   }
-  // /uk/:city/:service pages are real indexable content (16 Dec 2026);
-  // unknown city or service combos keep the not-found head.
-  const ukServiceMatch = /^\/uk\/([^/]+)\/([^/]+)$/.exec(route);
-  if (ukServiceMatch) {
-    const [, ukCitySlug, ukServiceSlug] = ukServiceMatch;
-    const ukCity = CITY_HUBS.find((c) => c.slug === ukCitySlug);
-    const ukServiceLabel = UK_SERVICE_LABELS[ukServiceSlug];
-    if (!ukCity || !UK_SERVICE_CITY_SLUGS.has(ukCitySlug) || !ukServiceLabel) {
-      return NOT_FOUND_HEAD;
-    }
-    return {
-      title: fitSeoTitle(`${ukServiceLabel} for Arthritis in ${ukCity.name} (${ukCity.region}) — Local UK Guide`, { brand: false }),
-      description: `Find ${ukServiceLabel.toLowerCase()} for arthritis in ${ukCity.name}: local services, waiting-time tips and practical next steps near you.`,
-      question: `${ukServiceLabel} for arthritis in ${ukCity.name}`,
-      answer: `Local ${ukServiceLabel.toLowerCase()} options for arthritis in ${ukCity.name}, with practical next steps near you.`,
-      breadcrumb: `${ukServiceLabel} in ${ukCity.name}`,
-      breadcrumbParent: { name: ukCity.name, item: `/arthritis-support/${ukCity.slug}` },
-      noindex: false,
-    };
-  }
   // /exercises/:joint/for/:condition pages are real indexable content
   // (16 Dec 2026); heads mirror ExerciseConditionPage. Unknown combos keep
   // the not-found head.
@@ -489,7 +459,15 @@ function baseHeadDataFor(route, override) {
       noindex: true,
     };
   }
-  if (AI_DATA[route]) return AI_DATA[route];
+  if (AI_DATA[route]) {
+    // A title-only override layer must not ship an empty meta description
+    // when the generated layer is absent: fill missing fields from the
+    // slug-derived fallback (curated values always win).
+    const entry = AI_DATA[route];
+    if (entry.description && entry.question) return entry;
+    const fallback = deriveHeadData(route);
+    return fallback ? { ...fallback, ...entry, description: entry.description || fallback.description, question: entry.question || fallback.question, answer: entry.answer || fallback.answer, breadcrumb: entry.breadcrumb || fallback.breadcrumb } : entry;
+  }
   return deriveHeadData(route);
 }
 
@@ -542,6 +520,12 @@ delete RENDERED_BODIES["/blog/archive"];
 for (const slug of ["best-walking-shoes-arthritis-uk", "ginger-root-natural-anti-inflammatory", "arthritis-and-diet-myths-uk", "gut-health-arthritis-connection", "arthritis-and-omega-3-fish-oil", "arthritis-and-weight-loss-uk", "turmeric-curcumin-arthritis-evidence", "vitamin-d-arthritis-uk", "driving-with-arthritis-uk"]) {
   delete RENDERED_BODIES[`/blog/${slug}`];
 }
+// Hubs whose React page renders child blocks that the approved JSON body does
+// not carry (30 Dec 2026: /exercises adds "Exercises by joint and condition"
+// and the back-condition notes built from exerciseConditionMerges.json). The
+// captured snapshot is the only static body that matches what a reader sees,
+// so for these routes it wins over the approved sections.
+const PREFER_SNAPSHOT_BODY = new Set(["/exercises"]);
 // Same counting rule as scripts/lib/route-words.mjs (the word gate).
 const textWords = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 function withRenderedBody(route, data) {
@@ -558,7 +542,8 @@ function withRenderedBody(route, data) {
       .replace("During an active flare — rest and let it settle first", "A hot, swollen joint or sudden severe joint pain needs urgent GP or NHS 111 advice, not routine exercise adaptation") : captured;
   if (!data || data.noindex) return data;
   let out = data;
-  if (snap && !(textWords(data.bodyHtml) + textWords(data.answer) >= 300 && textWords(data.bodyHtml) >= textWords(snap))) {
+  const preferSnapshot = PREFER_SNAPSHOT_BODY.has(route);
+  if (snap && (preferSnapshot || !(textWords(data.bodyHtml) + textWords(data.answer) >= 300 && textWords(data.bodyHtml) >= textWords(snap)))) {
     out = { ...data, bodyHtml: unwrapUnknownLinks(snap) };
   }
   if (route === "/blog/vitamin-d-arthritis-uk") {
@@ -666,6 +651,15 @@ function withRouteOgImage(route, data) {
   return ogImage ? { ...data, ogImage } : data;
 }
 
+// Hub routes skip withRenderedBody (their head data comes from the approved
+// JSON), so a hub whose React page renders extra blocks kept a static body
+// that did not match the page. For the routes in PREFER_SNAPSHOT_BODY the
+// captured rendered body is the faithful one.
+function withHubRenderedBody(route, data) {
+  const next = preferRenderedBody(route, data, RENDERED_BODIES, PREFER_SNAPSHOT_BODY);
+  return next === data ? data : { ...next, bodyHtml: unwrapUnknownLinks(next.bodyHtml) };
+}
+
 function headDataForRaw(route, override) {
   const cardiac = readJson(resolve("src/data/cardiacBookletRelease.json"));
   if (route === cardiac.path) {
@@ -680,7 +674,7 @@ function headDataForRaw(route, override) {
     };
   }
 
-  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, APPROVED_HUB_HEADS[route]);
+  if (APPROVED_HUB_HEADS[route]) return augmentRelatedLinks(route, withHubRenderedBody(route, APPROVED_HUB_HEADS[route]));
   if (route === "/privacy") return readJson(resolve("scripts/data/privacy-risk-head.json"))[route];
   let data = withReviewRecord(route, headDataForInner(route, override));
   if (route === "/blog" && data) {
@@ -762,8 +756,8 @@ function headDataForRaw(route, override) {
 const KNEE_EXERCISE_COPY = readJson(resolve("src/data/approvedKneeExerciseCopy.json"));
 const CITY_PILOT_DATA = readJson(resolve("src/data/city-pilot.json"));
 /**
- * Programmatic families (/exercises/:joint/for/:condition, /uk/:city/:service,
- * /glossary/:term) shipped only an answer capsule plus a link list in their
+ * Programmatic families (/exercises/:joint/for/:condition, /glossary/:term)
+ * shipped only an answer capsule plus a link list in their
  * first response, so crawlers saw a thin shell while readers saw a full page.
  * Add the same data-driven body the React page renders. Idempotent: the block
  * is only added when the route's own body does not already carry it.
@@ -903,18 +897,13 @@ function headDataForInner(route, override) {
 
 function augmentRelatedLinks(route, data) {
   if (!data || data.noindex) return data;
-  const cityHub = /^\/arthritis-support\/([^/]+)$/.exec(route);
   const children = LINKABLE_PATHS.filter((path) =>
     (route !== '/' && path.startsWith(`${route}/`) && !path.slice(route.length + 1).includes('/')) ||
     (route === '/guides' && /^\/(conditions|tools|myths|daily-tips)\/[^/]+$/.test(path)) ||
     (route === '/about' && /^\/campaigns\/[^/]+$/.test(path)) ||
     // Exercise condition variants have no /exercises/<joint> hub route, so
     // the exercises hub is their parent in the static link graph.
-    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)) ||
-    // City service pages live under /uk/<city>/<topic> while their hub is
-    // /arthritis-support/<city> (write-city-hub-html.mjs adds the same
-    // links, as it overwrites city hub documents after this step).
-    (cityHub && path.startsWith(`/uk/${cityHub[1]}/`)));
+    (route === '/exercises' && /^\/exercises\/[^/]+\/for\/[^/]+$/.test(path)));
   const extra = [
     ...(KEY_LINK_HUBS.has(route) ? KEY_PAGE_LINKS : []),
     ...(route === '/site-index' || route === '/about' ? SINGLETON_LINKS : []),
@@ -1350,11 +1339,51 @@ export function buildJsonLd(route, url, d) {
     .join("\n");
 }
 
+function slimRootSchema(html, route) {
+  if (route === "/") return html;
+  return html.replace(/<script\b[^>]*id=["']root-(organization|website)-jsonld["'][^>]*>([\s\S]*?)<\/script>/gi, (m, kind, body) => {
+    try {
+      const node = JSON.parse(body);
+      const keep = kind === "organization"
+        ? ["@context","@type","@id","name","url","logo","identifier","telephone","email","sameAs"]
+        : ["@context","@type","@id","name","url","publisher","inLanguage"];
+      const slim = Object.fromEntries(Object.entries(node).filter(([k]) => keep.includes(k)));
+      return m.replace(body, JSON.stringify(slim).replace(/</g, "\\u003c"));
+    } catch { return m; }
+  });
+}
+
+// Twenty internal links on every page (Maxwell, 1 Jan 2027): the React
+// footer renders the care-journey block, but static HTML has no footer, so
+// top up only pages below twenty unique internal links with relevant
+// same-section siblings first, then the care-journey pool. No duplicates,
+// no self-links; pages already at/above twenty are untouched.
+const SIBLING_CANDIDATE_CACHE = new Map();
+function siblingCandidates(section) {
+  if (!SIBLING_CANDIDATE_CACHE.has(section)) {
+    SIBLING_CANDIDATE_CACHE.set(section, SITEMAP_PATHS
+      .filter((p) => section && p.startsWith(`/${section}/`) && !/\.(?:pdf|html)$/i.test(p))
+      .slice(0, 400)
+      .map((path) => {
+        const head = baseHeadDataFor(path);
+        const label = String(head?.breadcrumb || head?.question || head?.title || "").split(" | ")[0].trim();
+        return label ? { path, title: label } : null;
+      })
+      .filter(Boolean));
+  }
+  return SIBLING_CANDIDATE_CACHE.get(section);
+}
+function withInternalLinkTopUp(html, route, title) {
+  if (uniqueInternalLinks(html).size >= INTERNAL_LINK_TARGET) return html;
+  const section = route.split("/").filter(Boolean)[0] || "";
+  return topUpInternalLinks(html, { route, title, candidates: [...siblingCandidates(section), ...TOP_UP_CANDIDATES] });
+}
+
 function enrichHead(html, route, url, override) {
   // Strip the root-only trail even when a route has no curated metadata.
   // Preserve a token boundary rather than joining surrounding HTML fragments.
-  let out = route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n");
-  const d = normalizeStaticMeta(headDataFor(route, override));
+  let out = slimRootSchema(route === "/" ? html : html.replace(/<script\b[^>]*id=["']ld-home-breadcrumb["'][^>]*>[\s\S]*?<\/script>\s*/gi, "\n"), route);
+  const d = normalizeStaticMeta(headDataFor(route, override), PET_ARTICLE_TITLES.get(route));
   if (d && !d.path) d.path = route;
   if (!d) return out;
 
@@ -1414,19 +1443,33 @@ function enrichHead(html, route, url, override) {
   // see a wall of unstyled text before React paints the designed page.
   // PetArticle uses the registered guide title; keep its lead question in
   // the existing FAQ instead of using it as the static article's title.
+  // Blog articles now paint their static body as the first paint instead of
+  // waiting for React: the block is marked data-visible so index.html stops
+  // clipping it, and createRoot clears #root once React commits.
+  // The PIP guide keeps its bespoke welfare-rights caveat on the React page only,
+  // so it stays clipped until that wording is settled.
+  // SEMrush low text-to-HTML: clipped fallback text does not count as visible
+  // text, so paint the static body as first paint on every route (React
+  // clears it on commit). PIP guide stays clipped (bespoke caveat). 
+  const staticBodyVisible = !(d.article && d.article.slug === "pip-for-arthritis-uk") && route !== "/guides/benefits-pip";
   out = replaceSeoFallback(out, buildStaticArticleInner(d, PET_ARTICLE_TITLES.get(route)), {
-    visible: false,
+    visible: staticBodyVisible,
   });
-  if (d.article) {
-    // The clipped duplicate body can put every lazy image near the viewport.
-    // Let the visible React article discover its own images instead. Keep the
-    // static images, alt text and captions available when scripting is disabled.
+  if (!d.noindex) out = withInternalLinkTopUp(out, route, d.title || d.question || "");
+  // The duplicate static body can put every lazy image near the viewport.
+  // Let the visible React page discover its own images instead. Keep the
+  // static images, alt text and captions available when scripting is
+  // disabled. Applies to any route whose static body carries lazy images,
+  // not only blog articles.
+  if (/<img\b[^>]*loading="lazy"/i.test(out)) {
     out = out.replace(/<\/head>/i, `<style id="static-blog-image-scheduling">@media (scripting: enabled){#static-main-content .static-article img[loading="lazy"]{display:none!important}}</style>\n</head>`);
-    // Lean first response for crawlers/LLMs: drop decorative SVG icons,
-    // comments and stray JSON from <body>. JSON-LD lives in <head>, and the
-    // #static-article-data hydration payload is kept (it avoids a second
-    // network request before the article can paint).
-    out = stripDocumentBodyBloat(out);
+  }
+  // Lean first response for crawlers/LLMs on every route: drop decorative
+  // SVG icons, comments and stray JSON from <body>. JSON-LD lives in
+  // <head>, and the #static-article-data hydration payload is kept (it
+  // avoids a second network request before the article can paint).
+  out = stripDocumentBodyBloat(out);
+  if (d.article) {
     out = embedArticleJson(out, {
       ...d.article,
       visuals: buildArticleVisuals(d.article.cover, d.article.slug, articleImageMetadata),
@@ -1522,8 +1565,8 @@ function writeRouteFiles() {
   }
   // collectRoutes excludes the root: enrich its English signals separately.
   const rootData = {
-    title: 'Arthritis Advice, Exercises & Support | Living With Arthritis',
-    description: 'Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461.',
+    title: 'Living With Arthritis | Advice, Exercises & Support',
+    description: 'Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461.',
   };
   let rootHtml = finalizeTechnicalHead(patchEnglishAlternates(template, "/", BASE), '/', rootData, BASE);
   // Root is excluded from collectRoutes, so it never received the static
@@ -1582,6 +1625,7 @@ function writeRouteFiles() {
           patched = applyNoindexMeta(patched);
         }
         patched = rewriteRedirectedHrefs(patched);
+        if (!isNoindexRoute(route) && !data?.noindex) patched = withInternalLinkTopUp(patched, route, data?.title || "");
         if (patched !== existing) {
           writeFileAtomicSync(file, patched);
           headPatched++;

@@ -32,6 +32,7 @@ import {
   PIP_GUIDE_TITLE,
   PIP_HOWTO_STEPS,
 } from "@/data/benefitsGuides/pipGuideContent";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -44,6 +45,8 @@ const RELATED_GUIDES_HTML = `<h2 id="benefits-and-work-guides">More benefits and
 <ul>
 <li><a href="/faq/arthritis-disability-benefits-uk">FAQ: arthritis disability benefits UK</a>: Short answers on PIP, DLA and when arthritis may count as a disability.</li>
 <li><a href="/blog/pip-for-arthritis-uk">Can you get PIP for arthritis? Eligibility, points and evidence</a>: This claim guide stays separate from that page.</li>
+<li><a href="/blog/what-is-attendance-allowance">What is Attendance Allowance? UK rates and who can claim</a>: The benefit for people over State Pension age who need help with personal care or supervision, with the 2026/27 rates.</li>
+<li><a href="/blog/attendance-allowance-arthritis-frailty-uk">Attendance Allowance for arthritis</a>: How arthritis care needs show up on the form, and how it differs from PIP.</li>
 <li><a href="/resources/pip-evidence-diary">Printable PIP evidence diary</a>: A one-week activity diary to support a PIP discussion with an adviser.</li>
 <li><a href="/guides/disability-support">Disability support</a>: Aids, adaptations and rights when arthritis limits day-to-day life.</li>
 <li><a href="/arthritis-waiting-list-help">Waiting-list help</a>: What to do while waiting for rheumatology, physio or surgery.</li>
@@ -239,6 +242,7 @@ export default function BenefitsPIPGuide() {
       <div className="container mx-auto px-5 md:px-10 max-w-3xl pb-8">
         <ArticleCitations citations={CITATIONS_PIP_CLAIM} />
         <EducationalDisclaimerBox lastReviewed="2026-12-27" />
+        <HealthInformationDisclaimer />
       </div>
 <nav aria-label="Arthritis overview" className="container mx-auto max-w-3xl px-5 pb-8"><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></nav>
       <GuideOnwardJourney currentPath="/guides/benefits-pip" />

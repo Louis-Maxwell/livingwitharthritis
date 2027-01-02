@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import MedicalDisclaimerStrip from "@/components/MedicalDisclaimerStrip";
 import ErrorBoundary from "@/components/ErrorBoundary";
+import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const Chat = () => {
   return (
@@ -129,6 +130,8 @@ const Chat = () => {
               Try one question at a time, such as where to find a guide or how to prepare questions for your healthcare team. Do not share identifying medical records, passwords or contact details. This chat cannot examine you or provide a diagnosis or personal treatment plan. Do not wait for a chat reply if you need medical attention; follow the medical disclaimer and urgent-care guidance above.
             </p>
           </section>
+
+          <CareJourneyLinks />
         </div>
       </main>
     </>

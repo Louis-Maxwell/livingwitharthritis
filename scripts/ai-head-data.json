@@ -813,7 +813,7 @@
   "/guides/newly-diagnosed": {
     "title": "Newly Diagnosed With Arthritis: UK First Steps Checklist",
     "description": "Newly diagnosed with arthritis in the UK? Find first steps, questions for your GP, rheumatology preparation and guides to pain, exercise, diet and…",
-    "question": "What should I do after an arthritis diagnosis?",
+    "question": "Support when newly diagnosed with arthritis: where do I start?",
     "answer": "Learn which type you have, keep gentle daily movement, write questions for your GP or rheumatology appointment, and track symptoms. Then explore pain relief, exercise, diet and benefits if daily living is limited. Educational guidance, not a diagnosis.",
     "updatedAt": "2026-11-29",
     "sources": [
@@ -869,11 +869,11 @@
       },
       {
         "q": "Can I claim any benefits?",
-        "a": "If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process."
+        "a": "If arthritis significantly affects daily living or mobility, you may qualify for Personal Independence Payment (PIP). The claim is based on functional impact, not diagnosis. See our PIP guide for the step-by-step process and our guide to what happens at a PIP assessment for arthritis."
       },
       {
         "q": "How do I find other people with arthritis?",
-        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person. NRAS runs online and local groups for rheumatoid arthritis."
+        "a": "Connect Groups are free peer support groups from Living With Arthritis, meeting online or in person."
       }
     ]
   },
@@ -8302,7 +8302,7 @@
   "/helpline": {
     "title": "Arthritis Helpline: Call 07760 512 084, Mon–Fri 10am–4pm",
     "description": "UK arthritis helpline from charity 1218461: call 07760 512 084, Monday to Friday, 10am to 4pm, for free, confidential advice on your diagnosis",
-    "question": "Arthritis helpline",
+    "question": "What is the arthritis helpline number and when is it open?",
     "answer": "Call 07760 512 084, Monday to Friday, 10am to 4pm (UK time), to reach our helpline at Living With Arthritis, a registered charity in England and Wales (no. 1218461). We offer individual advice about your diagnosis and benefits, such as PIP, and help finding information on this website. The service is free and confidential. We don't advise on medicines.",
     "updatedAt": "2026-12-27",
     "breadcrumb": "Helpline",
@@ -8344,6 +8344,14 @@
       {
         "q": "Can the helpline give medical advice?",
         "a": "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency."
+      },
+      {
+        "q": "What is the arthritis helpline number?",
+        "a": "The Living With Arthritis helpline number is 07760 512 084, open Monday to Friday, 10am to 4pm (UK time). Living With Arthritis is an independent registered charity (1218461). Calls are free from us and confidential; your provider's usual charge for calling a UK mobile applies."
+      },
+      {
+        "q": "Can I call about a PIP assessment, a new diagnosis or hand exercises?",
+        "a": "Yes. We can talk through a PIP claim and assessment, support after a new arthritis diagnosis, and finding gentle exercise guides such as our hand exercises guide. We give information and signposting, not medical advice or legal representation."
       },
       {
         "q": "Is the helpline confidential?",
@@ -9245,7 +9253,7 @@
     "bodyHtml": "<section id=\"gentle-hand-exercises-video\"><h2>Gentle hand exercises: follow the booklet</h2><p>A narrated guide (4 min 34 sec) for adults with hand osteoarthritis. It uses the booklet's still photos and animated cues, not live-action demonstrations. Only try the hand gripper if a hand therapist has advised it for you.</p><video aria-label=\"Gentle hand exercises booklet video\" controls playsinline preload=\"none\" poster=\"/exercise-videos/gentle-hand-exercises.jpg\" width=\"576\" height=\"576\" style=\"max-width:100%;height:auto\"><source src=\"/exercise-videos/gentle-hand-exercises.mp4\" type=\"video/mp4\"><track kind=\"captions\" srclang=\"en-GB\" label=\"English\" src=\"/exercise-videos/gentle-hand-exercises.en-GB.vtt\">Your browser does not support the video player.</video><p>Turn on captions in the player, or <a href=\"/downloads/gentle-hand-exercises.pdf\" download>download the illustrated booklet (PDF, 12 pages)</a>.</p></section>",
     "title": "Gentle Hand and Finger Exercises for Arthritis",
     "description": "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
-    "question": "Hand exercises for arthritis",
+    "question": "What gentle hand exercises can I do for arthritis?",
     "answer": "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",
     "updatedAt": "2026-12-02",
     "breadcrumb": "Hand exercises for arthritis",
@@ -9267,6 +9275,10 @@
       {
         "q": "What are the best hand exercises for arthritis?",
         "a": "Gentle mobility exercises suit most arthritic hands: slowly bending and straightening each finger, making fist shapes, touching your thumb to each fingertip, and spreading your fingers wide on a table. Warm your hands first in warm water or with a wheat bag. Little and often works better than one long session."
+      },
+      {
+        "q": "What gentle hand exercises can I do for arthritis at home?",
+        "a": "Warm your hands first, then slowly bend and straighten each finger, make hook-fist and full-fist shapes, touch your thumb to each fingertip, spread your fingers wide on a table, move your wrists gently and squeeze a soft ball or sponge. Do a few minutes, several times a day, sitting down if you prefer. Stop anything that causes sharp pain."
       },
       {
         "q": "How often should I do hand exercises?",

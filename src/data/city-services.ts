@@ -53,6 +53,10 @@ export interface LocalResource {
 
 export interface CityServiceContent {
   headline: string;
+  /** One city-agnostic paragraph for the merged city hub. Names no local
+   * providers: the per-city resource lists below were never verified, so
+   * only this summary and the practical tips are republished on the hub. */
+  summary: string;
   intro: string;
   localResources: LocalResource[];
   tips: string[];
@@ -68,9 +72,10 @@ function physiotherapy(city: UKCity): CityServiceContent {
   const hospital = city.localResources[0] ?? `${city.name} rheumatology services`;
   return {
     headline: `Arthritis Physiotherapy in ${city.name}`,
+    summary: "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
     intro:
       `Physiotherapy is the single most effective long-term treatment for arthritis pain — more reliable than any drug for most people with osteoarthritis, and a core part of managing inflammatory arthritis. In ${city.name}, you can access physiotherapy through Public Healthcare Services via a GP referral, or directly through a private practitioner. ` +
-      `Local options range from hospital-based musculoskeletal teams at ${hospital} to community clinics across ${city.region}. Whichever route you take, a tailored exercise programme — usually 6 to 12 weeks — is what drives results, not the number of appointments.`,
+      `Local options range from hospital-based musculoskeletal teams at ${hospital} to community clinics across ${city.region}. Whichever route you take, a tailored exercise programme you keep up between appointments is what drives results, not the number of appointments.`,
     localResources: [
       {
         name: hospital,
@@ -96,7 +101,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
     tips: [
       `Ask your GP for a musculoskeletal (MSK) referral — in many parts of ${city.region} you can self-refer directly to physio without seeing a GP first.`,
       `Bring a list of your most painful movements and your goals (e.g. "I want to walk the dog without stopping") — physios plan around function, not just pain.`,
-      `Stick with the home exercises between sessions — 80% of the benefit comes from what you do daily, not in the clinic.`,
+      `Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic.`,
       `If Public Healthcare Services waits are long, a private assessment can give you a home programme to start straight away, though prices vary by clinic and none are quoted here.`,
       `Check that any private physio is registered with the Health & Care Professions Council (HCPC) and a member of the Chartered Society of Physiotherapy (CSP).`,
     ],
@@ -110,6 +115,7 @@ function physiotherapy(city: UKCity): CityServiceContent {
 function supportGroups(city: UKCity): CityServiceContent {
   return {
     headline: `Arthritis Support Groups in ${city.name}`,
+    summary: "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
     intro:
       `Living with arthritis can be isolating — but peer support is one of the most consistently helpful (and underused) parts of self-management. People who join a group report less pain catastrophising, better adherence to exercise, and lower rates of depression. ` +
       `In ${city.name}, support is available through community-based peer groups, hospital-led patient education programmes, and online communities open to everyone in ${city.region}. You don't need a formal diagnosis to join most groups — anyone affected by joint pain is welcome.`,
@@ -152,6 +158,7 @@ function supportGroups(city: UKCity): CityServiceContent {
 function dietSupport(city: UKCity): CityServiceContent {
   return {
     headline: `Diet & Nutrition Support for Arthritis in ${city.name}`,
+    summary: "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
     intro:
       `Diet won't cure arthritis, but a Mediterranean-style anti-inflammatory pattern reliably reduces pain scores, supports weight management, and protects against the cardiovascular risks that come with several arthritis types. ` +
       `In ${city.name} you can access dietitians through Public Healthcare Services referral (typically for higher-risk patients — diabetes, obesity, gout, or steroid treatment), or pay privately for a one-off plan. There's also a strong network of free community cooking and nutrition resources in ${city.region}.`,
@@ -194,6 +201,7 @@ function dietSupport(city: UKCity): CityServiceContent {
 function waitingListHelp(city: UKCity): CityServiceContent {
   return {
     headline: `Help While You Wait for Rheumatology in ${city.name}`,
+    summary: "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
     intro:
       `Waits for Public Healthcare Services rheumatology and orthopaedic appointments in ${city.name} can run from a few weeks to well over a year. The good news: most of the early gains in arthritis management — exercise, weight, diet, pain pacing — don't need a specialist to start. ` +
       `This page brings together the practical options for staying well in ${city.region} while you wait, and the situations where you should push for an earlier review.`,

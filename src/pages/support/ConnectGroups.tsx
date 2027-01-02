@@ -8,7 +8,7 @@ export default function ConnectGroups() {
       page={CONNECT_GROUPS_PAGE}
       badge="Peer support"
       breadcrumbs={[{ label: "Community", href: "/community" }, { label: "Connect Groups" }]}
-      responsibility={<p>Run by Living With Arthritis. Details of other charities&apos; peer support were checked on their own websites on 28 November 2026. Group size and facilitation confirmed on 29 November 2026.</p>}
+      responsibility={<p>Run by Living With Arthritis, an independent registered charity (1218461) that is not part of any other arthritis organisation. Group size and facilitation confirmed on 29 November 2026.</p>}
     >
       <section aria-labelledby="connect-enquiry-heading" className="not-prose mb-8 rounded-xl border border-primary/20 bg-primary/5 p-5 sm:p-6">
         <h2 id="connect-enquiry-heading" className="text-xl font-semibold text-foreground">Ask about a group</h2>
@@ -35,11 +35,7 @@ export default function ConnectGroups() {
       </p>
 
       <h2>Other peer support in the UK</h2>
-      <p>If our groups don&apos;t suit you, these charities also run free peer support:</p>
-      <ul>
-        <li><a href="https://nras.org.uk/get-support/" rel="noopener noreferrer" target="_blank">NRAS</a>: JoinTogether online groups and local groups run by volunteers, for rheumatoid arthritis.</li>
-        <li><a href="https://www.arthritisaction.org.uk/" rel="noopener noreferrer" target="_blank">Arthritis Action</a>: online groups as part of its self-management support.</li>
-      </ul>
+      <p>Ask your GP practice about social prescribing: a link worker can connect you with local groups and activities. Many rheumatology services also run patient support groups.</p>
 
       <h2>Looking for a buddy?</h2>
       <p>

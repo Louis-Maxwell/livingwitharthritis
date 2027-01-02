@@ -9,6 +9,7 @@ import PageSchema from "@/components/seo/PageSchema";
 import GuideOnwardJourney from "@/components/guides/GuideOnwardJourney";
 import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import GpPrepSheet from "@/components/tools/GpPrepSheet";
+import { PrintableKneeRoutineSheet } from "@/components/tools/PrintableAssets";
 import RoutineBuilder from "@/components/tools/RoutineBuilder";
 import WhatsAppShare from "@/components/share/WhatsAppShare";
 import JointVisualizer from "@/components/exercises/JointVisualizer";
@@ -22,6 +23,8 @@ import RecommendedNextStep from "@/components/RecommendedNextStep";
 import GeoPageActions from "@/components/geo/GeoPageActions";
 
 import kneeEditorialEnhancement from "@/data/kneeEditorialEnhancement.json";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 const Footer = lazyWithRetry(() => import("@/components/Footer"));
 
@@ -340,13 +343,21 @@ export default function KneeExercisesForOsteoarthritis() {
           badge="Clinical Guide"
         />
         <div className="container mx-auto px-5 md:px-10 max-w-3xl py-16">
+          <aside className="mb-8 rounded-xl border border-primary/30 bg-primary/5 p-5" aria-label="Printable gentle knee handout">
+            <p className="font-display text-lg font-bold text-foreground">Gentle knee handout — free PDF</p>
+            <p className="mt-1 text-foreground/80">Print the one-page handout and keep it by your chair. Start at the gentle level (exercises 1, 2, 3 with hands, and 8) if your knees are very painful or you are recovering from a flare.</p>
+            <a href="/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf" download className="mt-3 inline-flex min-h-11 items-center rounded-full bg-primary px-5 font-semibold text-primary-foreground">Download the gentle knee handout (PDF)</a>
+          </aside>
           <AeoEnhancement route="/guides/knee-exercises-for-osteoarthritis" reviewer="" />
+          <PrintableKneeRoutineSheet />
           <GpPrepSheet />
           <RoutineBuilder />
           <WhatsAppShare path="/guides/knee-exercises-for-osteoarthritis" title="Knee osteoarthritis exercises: 8-move home routine" />
           <JointVisualizer joint="knee" />
+          <ExerciseConditionNotes joint="knee" />
           <ArticleCitations citations={CITATIONS_KNEE_EXERCISES} />
-          <EducationalDisclaimerBox reviewStatus="pending" pendingText="The original 8-move routine retains its prior review record. The separate 16 November 2026 editorial supplement below has not had a fresh clinical review." />
+          <EducationalDisclaimerBox lastReviewed="2026-12-28" />
+          <HealthInformationDisclaimer />
           <TopicClusterNav path="/guides/knee-exercises-for-osteoarthritis" />
           <p className="speakable-intro text-lg md:text-xl text-foreground/85 leading-relaxed mb-8">
             Free knee exercises for osteoarthritis in the UK. NICE guidance

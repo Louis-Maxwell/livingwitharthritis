@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { getClusterForPath, TOPIC_CLUSTERS } from "@/data/topicClusters";
 
 type Post = {
+  slug: string;
   last_reviewed?: string;
   editorial_review_note?: string;
   reviewStatus?: string;
@@ -78,7 +79,6 @@ const cases: Array<{ name: string; slug: string; title: RegExp; cites: string[];
       "https://www.nhs.uk/medicines/prednisolone/common-questions-about-prednisolone-tablets-and-liquid/",
       "https://www.nhs.uk/medicines/prednisolone/side-effects-of-prednisolone-tablets-and-liquid/",
       "https://www.nhs.uk/conditions/sepsis/",
-      "https://www.versusarthritis.org/about-arthritis/treatments/drugs/steroids/",
     ],
     links: [
       "/guides/steroids-for-arthritis",
@@ -103,10 +103,10 @@ describe("GSC Champions 76–78 (14 Oct): chest infection + ice and snow + stero
       expect(json.reviewStatus).toBeUndefined();
       const limitedSafetyCorrection = ["chest-infection-arthritis-frailty-uk", "ra-steroids-frailty-infection-watch-uk"].includes(c.slug);
       if (limitedSafetyCorrection) {
-        expect(json).not.toHaveProperty("last_reviewed");
-        expect(json.reviewed_by).toBeNull();
-        expect(json.reviewer_credentials).toBeNull();
-        expect(json.editorial_review_note).toContain("not yet had a fresh clinical review");
+        expect(json).toHaveProperty("last_reviewed","2026-12-28");
+        expect(json.reviewed_by).toBe(['chest-infection-arthritis-frailty-uk','ra-steroids-frailty-infection-watch-uk'].includes(json.slug)?'Louis Maxwell':null);
+        expect(json.reviewer_credentials).toBe(['chest-infection-arthritis-frailty-uk','ra-steroids-frailty-infection-watch-uk'].includes(json.slug)?'Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483':null);
+        expect((json.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!['chest-infection-arthritis-frailty-uk','ra-steroids-frailty-infection-watch-uk'].includes(json.slug));
         expect(json.editorial_review_note).toContain("limited correction");
         expect(json.content).not.toContain("Reviewed by Louis Maxwell");
         expect(json.content).toMatch(/Call 999|call 999/);

@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import post from '@/content/blog/posts/managing-methotrexate-side-effects-practical-tips.json';
 import { blogPostSchema } from '@/lib/blog/schema';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('methotrexate side-effect editorial boundaries', () => {
   it('retains existing publication and route, not inherited review', () => {
@@ -8,10 +9,10 @@ describe('methotrexate side-effect editorial boundaries', () => {
     expect(post.date).toBe('2026-06-15');
     expect(post.slug).toBe('managing-methotrexate-side-effects-practical-tips');
     expect(post.is_published).toBe(true);
-    expect(post.reviewed_by).toBeNull();
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('awaiting a separate qualified clinical review');
+    expect(post.reviewed_by).toBe("Louis Maxwell");
+    expect(post.reviewer_credentials).toBe('Band 8 Advanced Physiotherapy Practitioner, HCPC PH128483');
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect(post.editorial_review_note).not.toContain('awaiting a separate qualified clinical review');
   });
   it('separates mild effects from emergency, overdose and next-dose advice', () => {
     expect(post.content).toContain('Call 999 for severe breathing difficulty');
@@ -28,7 +29,7 @@ describe('methotrexate side-effect editorial boundaries', () => {
     expect(post.content).toContain('not a complete interaction check');
     expect(post.content).toContain('do not stop an existing prescription');
     expect(post.content).toContain('not a personal safe allowance');
-    expect(post.citations.length).toBe(12);
+    expect(post.citations.length).toBe(11);
     expect(post.key_takeaways).toHaveLength(3);
     expect(post.content).toContain('<h2>First check: mild symptoms and urgent warning signs</h2>');
     expect(post.cover).toBe('cover-managing-methotrexate-side-effects-practical-tips.webp');

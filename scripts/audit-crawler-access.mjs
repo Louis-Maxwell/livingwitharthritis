@@ -143,8 +143,31 @@ if (!existsSync(file)) {
   }
   for (const sitemap of [
     "Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml",
+    "Sitemap: https://livingwitharthritis.org.uk/sitemap.xml",
+    "Sitemap: https://livingwitharthritis.org.uk/sitemap-articles.xml",
+    "Sitemap: https://livingwitharthritis.org.uk/sitemap-images.xml",
   ]) {
     if (!robots.includes(sitemap)) errors.push("missing " + sitemap);
+  }
+  // Key public sections are explicitly allowed for the main search
+  // crawlers and the wildcard group (city hubs live under
+  // /arthritis-support/); other named groups already Allow: /.
+  const publicSections = [
+    "/blog/",
+    "/guides/",
+    "/conditions/",
+    "/arthritis-support/",
+    "/library/",
+    "/exercises/",
+  ];
+  for (const agent of ["googlebot", "bingbot", "*"]) {
+    const group = byAgent.get(agent);
+    if (!group) continue; // missing-agent errors already recorded above
+    for (const section of publicSections) {
+      if (!group.rules.some((r) => r.key === "allow" && r.value === section)) {
+        errors.push(agent + " does not explicitly Allow: " + section);
+      }
+    }
   }
 }
 

@@ -20,6 +20,7 @@ import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox"
 import ArticleCitations from "@/components/blog/ArticleCitations";
 import { CITATIONS_HIP } from "@/data/clinical/ukCitations";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/conditions/hip-arthritis`;
@@ -329,6 +330,7 @@ const HipArthritis = () => (
               Read our articles
             </Link>
           </div>
+          <ExerciseConditionNotes joint="hip" />
           <ArticleCitations citations={CITATIONS_HIP} />
           <ClusterGpAndLinks path="/conditions/hip-arthritis" />
       <UrgentHelpAndSources path="/conditions/hip-arthritis" />

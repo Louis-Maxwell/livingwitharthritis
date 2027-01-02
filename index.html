@@ -59,28 +59,19 @@
     <!-- Static fallbacks for non-JS crawlers (social previews, basic SEO bots).
          Per-route SeoHead (react-helmet-async) overrides title / description /
          og:title / og:description for JS-executing crawlers on subpages. -->
-    <title>Arthritis Advice, Exercises & Support | Living With Arthritis</title>
-    <meta name="description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
+    <title>Living With Arthritis | Advice, Exercises & Support</title>
+    <meta name="description" content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461." />
     <meta name="author" content="Living With Arthritis" />
     <meta name="publisher" content="Living With Arthritis" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
-    <meta name="bingbot" content="index, follow" />
-
-    <!-- Geographic and audience signals for UK-focused content. Article-level
-         authorship and review data is emitted only on the relevant route. -->
-    <meta name="rating" content="General" />
-    <meta name="distribution" content="UK" />
-    <meta name="coverage" content="United Kingdom" />
-    <meta name="target" content="UK, England, Scotland, Wales, Northern Ireland" />
-    <meta name="HandheldFriendly" content="True" />
-
-    <!-- Geo targeting for UK -->
+    <!-- UK geo/language signals. Obsolete rating/distribution/coverage/
+         target/HandheldFriendly and duplicate geo/content-language tags were
+         removed Dec 2026: no crawler uses them, and they cost ~450 bytes of
+         head on every route (SEMrush slow-HTML / low text-to-HTML). The
+         robots tag above already covers Bing. -->
     <meta name="geo.region" content="GB" />
-    <meta name="geo.country" content="GB" />
-    <meta name="geo.placename" content="United Kingdom" />
     <meta name="content-language" content="en-GB" />
-    <meta http-equiv="content-language" content="en-GB" />
 
     <!-- Per-route hreflang (en-GB + x-default) is emitted by <SeoDefaults />
          (react-helmet-async). Static homepage-pointing alternates were
@@ -98,10 +89,11 @@
          preload of the hashed /assets/*.woff2 (see vite.config.ts). -->
     <!-- INTER_FONT_PRELOAD -->
     <style>
-      /* Keep crawler HTML in the document but never paint it for JS visitors.
-         Blog/condition inject used to set this block visible, which flashed a
-         wall of unstyled article text before React replaced #root. */
-      #seo-fallback{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
+      /* Keep crawler HTML in the document but never paint it for JS visitors,
+         except on a route that opts in with data-visible (blog articles): that
+         block paints the article as the first paint, and React's createRoot
+         clears #root (and with it this block) as soon as it commits. */
+      #seo-fallback:not([data-visible]){position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
     </style>
     <noscript>
       <style>#seo-fallback{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important;}</style>
@@ -118,8 +110,8 @@
          JS-executing crawlers (Googlebot, Twitterbot). Subpages shared on
          non-JS social platforms will preview with the homepage copy below
          until SSR/prerender is added. -->
-    <meta property="og:title" content="Arthritis Advice, Exercises & Support | Living With Arthritis" />
-    <meta property="og:description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
+    <meta property="og:title" content="Living With Arthritis | Advice, Exercises & Support" />
+    <meta property="og:description" content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461." />
     <!-- Self-referencing canonical. Per-route builds rewrite this in
          scripts/inject-canonicals.mjs; <SeoHead> re-emits it via Helmet. -->
     <link rel="canonical" href="https://livingwitharthritis.org.uk/" />
@@ -140,10 +132,10 @@
 
     <!-- Twitter / X Card (per-route SeoHead overrides title/description for JS crawlers) -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@ArthritisOrg" />
-    <meta name="twitter:creator" content="@ArthritisOrg" />
-    <meta name="twitter:title" content="Arthritis Advice, Exercises & Support | Living With Arthritis" />
-    <meta name="twitter:description" content="Free arthritis advice, exercises, pain and flare help, daily living tips, PIP and benefits guidance and a helpline. Registered charity 1218461." />
+    <meta name="twitter:site" content="@ArthritisOrgHQ" />
+    <meta name="twitter:creator" content="@ArthritisOrgHQ" />
+    <meta name="twitter:title" content="Living With Arthritis | Advice, Exercises & Support" />
+    <meta name="twitter:description" content="Living With Arthritis offers free arthritis advice, exercises, pain and flare help, PIP guidance and a helpline. Registered charity 1218461." />
     <meta name="twitter:image" content="https://livingwitharthritis.org.uk/og/landing-share.png">
     <meta name="twitter:image:alt" content="People walking together — Living With Arthritis free joint-pain support" />
 
@@ -180,6 +172,14 @@
     "@id": "https://livingwitharthritis.org.uk/about#david-williams",
     "name": "David Williams",
     "url": "https://livingwitharthritis.org.uk/about"
+  },
+  "employee": {
+    "@type": "Person",
+    "@id": "https://livingwitharthritis.org.uk/authors/maxwell#person",
+    "name": "Louis Maxwell",
+    "url": "https://livingwitharthritis.org.uk/authors/maxwell",
+    "jobTitle": ["Operations Director", "Band 8 Advanced Physiotherapy Practitioner"],
+    "identifier": "HCPC PH128483"
   },
   "identifier": [
     {
@@ -249,7 +249,7 @@
     "url": "https://register-of-charities.charitycommission.gov.uk/charity-details/?regId=1218461&subId=0"
   },
   "sameAs": [
-    "https://x.com/ArthritisOrg",
+    "https://x.com/ArthritisOrgHQ",
     "https://www.facebook.com/people/Living-With-Arthritis/61583723925315/",
     "https://www.instagram.com/livingwitharthritisorg/",
     "https://www.linkedin.com/company/112596569/",
@@ -389,7 +389,7 @@
       <a href="#static-main-content" class="sr-only focus:not-sr-only">Skip to main content</a>
       <main id="static-main-content" tabindex="-1">
         <p>Living With Arthritis — evidence-based health guides</p>
-        <h1>Arthritis and frailty information and support across the UK</h1>
+        <h1>Living With Arthritis — practical advice, pain relief and support.</h1>
         <p>Living With Arthritis is an independent registered charity in England and Wales (no. 1218461). We publish free educational information and practical resources about arthritis, exercise, everyday self-management and UK benefits. Our information is not a diagnosis or a personal treatment plan. We are not part of any other arthritis organisation.</p>
         <p>Find clear information about arthritis and practical tools for everyday life. Explore joint-exercise guides, a symptom and flare tracker, UK benefits information and help while waiting for NHS appointments. Start with the resource that matches your question, and check the guidance with your healthcare team when making decisions about your own care.</p>
 

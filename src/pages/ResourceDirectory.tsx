@@ -53,7 +53,6 @@ const resources: Record<string, Resource[]> = {
   ],
   "Research & Clinical Trials": [
     { name: "NIHR Be Part of Research", description: "Find and volunteer for arthritis-related clinical trials and research studies across the UK. Searchable database of active studies.", region: "Nationwide", url: "https://bepartofresearch.nihr.ac.uk", tags: ["Trials", "Research"], featured: true },
-    { name: "Centre for Sport, Exercise and Osteoarthritis Research", description: "Multi-university research centre studying the role of exercise in OA prevention and management.", region: "Nationwide", url: "https://www.versusarthritis.org/research/", tags: ["Research", "Exercise"] },
     { name: "UK Biobank", description: "Large-scale biomedical database and research resource containing genetic, lifestyle, and health information from 500,000 UK participants.", region: "Nationwide", url: "https://www.ukbiobank.ac.uk", tags: ["Genetics", "Data"] },
     { name: "OMERACT", description: "International initiative to improve outcome measures in rheumatology clinical trials. Involves patient research partners.", region: "International", url: "https://omeract.org", tags: ["International", "Outcomes"] },
   ],

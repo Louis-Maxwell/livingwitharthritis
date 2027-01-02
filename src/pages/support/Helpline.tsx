@@ -11,7 +11,7 @@ export default function Helpline() {
       page={HELPLINE_PAGE}
       badge="Helpline"
       breadcrumbs={[{ label: "Community", href: "/community" }, { label: "Helpline" }]}
-      responsibility={<p>Run by Living With Arthritis. Information about other services was checked on their own websites on 29 November 2026.</p>}
+      responsibility={<p>Run by Living With Arthritis, an independent registered charity (1218461) that is not part of any other arthritis organisation. Information about other services was checked on their own websites on 29 November 2026.</p>}
     >
       <h2>How to reach us</h2>
       <p><strong>{HELPLINE_FESTIVE_NOTICE}</strong></p>
@@ -60,7 +60,6 @@ export default function Helpline() {
           <tr><th scope="col">Organisation</th><th scope="col">Helps with</th><th scope="col">Phone and hours</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row"><a href="https://nras.org.uk/get-support/" {...ext}>NRAS</a></th><td>Rheumatoid arthritis, for people with RA and their family, friends and colleagues</td><td>0800 298 7650, Monday to Friday, 9.30am to 4.30pm</td></tr>
           <tr><th scope="row"><a href="https://www.carersuk.org/help-and-advice/helpline-and-other-support/" {...ext}>Carers UK</a></th><td>Information and signposting if you look after someone</td><td>0808 808 7777, Monday to Friday, 9am to 6pm</td></tr>
           <tr><th scope="row"><a href="https://www.ageuk.org.uk/services/age-uk-advice-line/" {...ext}>Age UK Advice Line</a></th><td>Older people, their families, friends and carers</td><td>0800 678 1602, 8am to 7pm, every day of the year</td></tr>
           <tr><th scope="row"><a href="https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" {...ext}>Citizens Advice</a></th><td>Benefits, money and other problems</td><td>Adviceline (England) 0800 144 8848, usually Monday to Friday, 9am to 5pm. Advicelink (Wales) 0800 702 2020, Monday to Friday, 8am to 7pm and Saturday, 9am to 1pm</td></tr>

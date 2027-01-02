@@ -3,6 +3,12 @@
  * Keeps inbound links and shared URLs working after the UK healthcare system-reference clean-up.
  */
 export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  // PMR consolidation (28 Dec 2026): the new A to Z guide replaces the short
+  // archive post. Maxwell approved removing the old one.
+  "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment": "polymyalgia-rheumatica-a-to-z",
+  // Falls consolidation (28 Dec 2026): the three new falls guides replace the older
+  // frail-adults guide. Maxwell approved the redirect.
+  "preventing-falls-guide-frail-adults": "preventing-falls-at-home",
   // Search Console CTR clean-up (26 Dec 2026): these GSC-indexed slugs 404
   // with no redirect; send them to the live articles in one hop.
   // Bare slugs are synced by scripts/seo-redirect-map.mjs into
@@ -131,7 +137,7 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "lwa-archive-muscle-weakness-and-arthritis": "sarcopenia-muscle-loss-how-to-combat",
   "lwa-archive-ginger-for-arthritis": "ginger-root-natural-anti-inflammatory",
   // Thin-post follow-up (23 Oct 2026): short archive posts merged into the fuller guide on the same question.
-  "lwa-archive-falls-prevention-for-people-living-with-arthritis": "preventing-falls-guide-frail-adults",
+  "lwa-archive-falls-prevention-for-people-living-with-arthritis": "preventing-falls-at-home",
   "lwa-archive-blue-badge-scheme-and-arthritis": "blue-badge-frailty-arthritis-uk",
   "lwa-archive-calcium-and-bone-health": "osteoporosis-arthritis-frailty-bone-joint-uk",
   "lwa-archive-when-is-surgery-needed-for-osteoarthritis": "expert-qa-how-do-i-know-if-surgery-is-right-for-me",
@@ -139,8 +145,8 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "lwa-archive-morning-stiffness": "morning-routine-multi-joint-arthritis",
   "lwa-archive-spine-exercises-for-arthritis": "back-arthritis-exercises-uk",
   "lwa-archive-home-exercise-programme-for-arthritis": "arthritis-exercises-uk-clinical",
-  "lwa-archive-living-well-with-arthritis": "lwa-archive-daily-living-tips-for-arthritis",
-  "lwa-archive-joint-swelling": "lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
+  "lwa-archive-living-well-with-arthritis": "daily-living-tips-for-arthritis",
+  "lwa-archive-joint-swelling": "sudden-joint-swelling-causes-and-when-to-seek-help",
   // Frailty merge plan (PR1, Nov 2026): duplicate-intent template posts merged into the canonical post.
   "anxiety-about-falling-arthritis-uk": "confidence-after-fall-arthritis-frailty-uk",
   "fear-of-falling-hip-oa-frailty-uk": "confidence-after-fall-arthritis-frailty-uk",
@@ -226,25 +232,25 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   // Review-pending imported drafts (never published, no clinical review) redirected
   // to the closest published, clinically reviewed guide.
   "all-over-body-pain-possible-causes": "arthritis-symptoms-what-to-do-next",
-  "ankylosing-spondylitis-in-men-signs-and-age-of-onset": "lwa-archive-ankylosing-spondylitis-symptoms-and-management",
-  "ankylosing-spondylitis-meaning-and-symptoms": "lwa-archive-ankylosing-spondylitis-symptoms-and-management",
-  "ankylosing-spondylitis-stages-is-there-a-stage-4": "lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+  "ankylosing-spondylitis-in-men-signs-and-age-of-onset": "ankylosing-spondylitis-symptoms-and-management",
+  "ankylosing-spondylitis-meaning-and-symptoms": "ankylosing-spondylitis-symptoms-and-management",
+  "ankylosing-spondylitis-stages-is-there-a-stage-4": "ankylosing-spondylitis-symptoms-and-management",
   "anti-inflammatory-diet-for-knee-and-hip-arthritis": "anti-inflammatory-diet",
   "anxiety-and-joint-pain-understanding-the-connection": "anxiety-arthritis-uk-guide",
-  "arthritis-in-the-shoulder-symptoms-and-treatment": "lwa-archive-shoulder-osteoarthritis",
+  "arthritis-in-the-shoulder-symptoms-and-treatment": "shoulder-osteoarthritis",
   "arthritis-new-to-uk-guide": "arthritis-health-guides",
   "biologics-for-rheumatoid-arthritis-in-the-uk": "nhs-access-to-biologics-how-the-approval-pathway-works",
   "can-you-work-with-osteoarthritis-practical-uk-advice": "arthritis-and-work-uk",
-  "dla-for-arthritis-uk": "lwa-archive-disability-living-allowance-and-arthritis",
+  "dla-for-arthritis-uk": "disability-living-allowance-and-arthritis",
   "dmard-blood-tests-why-monitoring-matters": "arthritis-blood-tests-explained-uk",
   "dmards-vs-biologics-arthritis-treatment-explained": "dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
   "early-signs-of-arthritis": "arthritis-symptoms-what-to-do-next",
-  "enthesitis-and-arthritis-why-tendon-attachments-hurt": "lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+  "enthesitis-and-arthritis-why-tendon-attachments-hurt": "psoriatic-arthritis-early-signs-and-treatment",
   "fibro-fog-what-helps-concentration-problems": "arthritis-fatigue-explained",
   "ginger-root-for-arthritis-pain-evidence-and-precautions": "ginger-root-natural-anti-inflammatory",
   "good-exercises-for-knee-arthritis": "knee-exercises-for-arthritis",
   "hand-exercises-for-arthritis-imported-batch8": "hand-exercises-for-arthritis",
-  "how-is-fibromyalgia-diagnosed": "lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+  "how-is-fibromyalgia-diagnosed": "fibromyalgia-symptoms-causes-diagnosis-and-treatment",
   "how-to-claim-pip-for-arthritis": "pip-for-arthritis-how-to-build-a-strong-application",
   "is-arthritis-a-disability-uk": "your-workplace-rights-with-arthritis-the-equality-act-2010",
   "is-turmeric-good-for-knee-pain": "turmeric-for-arthritis",
@@ -252,12 +258,12 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "living-with-osteoarthritis-everyday-ways-to-stay-active": "walking-with-arthritis-start-build-up-keep-going",
   "medical-management-of-arthritis": "arthritis-medication-guide",
   "pip-for-arthritis-eligibility": "pip-for-arthritis-uk",
-  "polymyalgia-rheumatica-alternatives-and-safe-treatment": "lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+  "polymyalgia-rheumatica-alternatives-and-safe-treatment": "polymyalgia-rheumatica-a-to-z",
   "pregnancy-and-arthritis": "pregnancy-and-arthritis-what-uk-guidelines-recommend",
   "protein-and-joint-pain-what-you-need-to-know": "protein-requirements-arthritis-uk",
-  "psoriatic-arthritis-in-the-uk-symptoms-and-support": "lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
-  "shoulder-pain-causes-treatment": "lwa-archive-shoulder-osteoarthritis",
-  "spondylitis-and-lower-back-pain-recognising-inflammation": "lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+  "psoriatic-arthritis-in-the-uk-symptoms-and-support": "psoriatic-arthritis-early-signs-and-treatment",
+  "shoulder-pain-causes-treatment": "shoulder-osteoarthritis",
+  "spondylitis-and-lower-back-pain-recognising-inflammation": "ankylosing-spondylitis-symptoms-and-management",
   "tens-machine-cancer-safety": "tens-machines-arthritis-uk",
   "tens-machine-for-joint-muscle-pain": "tens-machines-arthritis-uk",
   "turmeric-and-ibs-could-it-affect-digestion": "turmeric-curcumin-arthritis-evidence",
@@ -266,4 +272,45 @@ export const BLOG_SLUG_REDIRECTS: Record<string, string> = {
   "water-aerobics-for-arthritis-benefits-and-safety": "aquatic-therapy-arthritis-guide",
   "weight-training-with-arthritis": "arthritis-friendly-gym-guide",
   "what-causes-gout": "gout-symptoms-treatment-self-management",
+  // Thin-tail batch 1 (28 Dec 2026): published lwa-archive-* guides renamed
+  // to clean slugs (content unchanged); old URLs 301 in one hop. Gout archive
+  // consolidated onto the reviewed gout guide (exact entry in seoRedirects.ts
+  // covers /blog/; this covers the bare slug). lwa-archive-what-is-arthritis
+  // already 301s to the /conditions/arthritis flagship via EXACT_SEO_REDIRECTS.
+  "lwa-archive-acupuncture-for-arthritis": "acupuncture-for-arthritis",
+  "lwa-archive-ankylosing-spondylitis-symptoms-and-management": "ankylosing-spondylitis-symptoms-and-management",
+  "lwa-archive-arthritis-myths-vs-facts": "arthritis-myths-vs-facts",
+  "lwa-archive-best-exercise-for-rheumatoid-arthritis": "best-exercise-for-rheumatoid-arthritis",
+  "lwa-archive-can-arthritis-be-prevented": "can-arthritis-be-prevented",
+  "lwa-archive-clicking-joints": "clicking-joints",
+  "lwa-archive-daily-living-tips-for-arthritis": "daily-living-tips-for-arthritis",
+  "lwa-archive-disability-living-allowance-and-arthritis": "disability-living-allowance-and-arthritis",
+  "lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment": "fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+  "lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks": "fractures-and-arthritis-understanding-bone-injury-risks",
+  "lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence": "frailty-and-arthritis-maintaining-strength-mobility-and-independence",
+  "lwa-archive-hand-osteoarthritis": "hand-osteoarthritis",
+  "lwa-archive-inflammation-and-arthritis": "inflammation-and-arthritis",
+  "lwa-archive-is-arthritis-hereditary": "is-arthritis-hereditary",
+  "lwa-archive-joint-pain-and-arthritis": "joint-pain-and-arthritis",
+  "lwa-archive-knee-osteoarthritis": "knee-osteoarthritis",
+  "lwa-archive-long-term-outlook-for-rheumatoid-arthritis": "long-term-outlook-for-rheumatoid-arthritis",
+  "lwa-archive-lupus-and-arthritis-understanding-joint-symptoms": "lupus-and-arthritis-understanding-joint-symptoms",
+  "lwa-archive-massage-for-arthritis": "massage-for-arthritis",
+  "lwa-archive-neck-arthritis": "neck-arthritis",
+  "lwa-archive-new-treatments-for-arthritis": "new-treatments-for-arthritis",
+  "lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference": "osteoporosis-vs-arthritis-what-s-the-difference",
+  "lwa-archive-pilates-for-arthritis": "pilates-for-arthritis",
+  "lwa-archive-psoriatic-arthritis-early-signs-and-treatment": "psoriatic-arthritis-early-signs-and-treatment",
+  "lwa-archive-reactive-arthritis-causes-symptoms-and-recovery": "reactive-arthritis-causes-symptoms-and-recovery",
+  "lwa-archive-reduced-mobility": "reduced-mobility",
+  "lwa-archive-rheumatoid-arthritis-diagnosis": "rheumatoid-arthritis-diagnosis",
+  "lwa-archive-rheumatoid-arthritis-treatment": "rheumatoid-arthritis-treatment",
+  "lwa-archive-shoulder-osteoarthritis": "shoulder-osteoarthritis",
+  "lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know": "steroid-side-effects-what-people-with-arthritis-should-know",
+  "lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help": "sudden-joint-swelling-causes-and-when-to-seek-help",
+  "lwa-archive-types-of-arthritis": "types-of-arthritis",
+  "lwa-archive-what-causes-arthritis": "what-causes-arthritis",
+  "lwa-archive-what-is-rheumatoid-arthritis": "what-is-rheumatoid-arthritis",
+  "lwa-archive-when-should-you-see-a-gp-about-arthritis": "when-should-you-see-a-gp-about-arthritis",
+  "lwa-archive-gout-causes-symptoms-and-treatment": "gout-symptoms-treatment-self-management",
 };

@@ -1,0 +1,141 @@
+{
+  "_comment": "Exercise\u00d7condition pages Google crawled but did not index (GSC 25 Dec 2026). Merged into each joint's keeper page on 30 Dec 2026; the four indexed combinations stay live. Generated from the GSC crawled-not-indexed export, not from a guess.",
+  "order": [
+    "knee",
+    "hip",
+    "shoulder",
+    "hand",
+    "back",
+    "ankle"
+  ],
+  "joints": {
+    "knee": {
+      "keeper": "/guides/knee-exercises-for-osteoarthritis",
+      "merged": [
+        "psoriatic-arthritis",
+        "gout",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "polymyalgia-rheumatica",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    },
+    "hip": {
+      "keeper": "/conditions/hip-arthritis",
+      "merged": [
+        "osteoarthritis",
+        "rheumatoid-arthritis",
+        "psoriatic-arthritis",
+        "gout",
+        "ankylosing-spondylitis",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    },
+    "shoulder": {
+      "keeper": "/conditions/shoulder-arthritis",
+      "merged": [
+        "osteoarthritis",
+        "rheumatoid-arthritis",
+        "psoriatic-arthritis",
+        "gout",
+        "ankylosing-spondylitis",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "polymyalgia-rheumatica",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    },
+    "hand": {
+      "keeper": "/conditions/hand-arthritis",
+      "merged": [
+        "osteoarthritis",
+        "rheumatoid-arthritis",
+        "psoriatic-arthritis",
+        "gout",
+        "ankylosing-spondylitis",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "polymyalgia-rheumatica",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    },
+    "back": {
+      "keeper": "/exercises",
+      "merged": [
+        "osteoarthritis",
+        "rheumatoid-arthritis",
+        "psoriatic-arthritis",
+        "gout",
+        "ankylosing-spondylitis",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "polymyalgia-rheumatica",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    },
+    "ankle": {
+      "keeper": "/exercises/ankle-arthritis-exercises",
+      "merged": [
+        "osteoarthritis",
+        "rheumatoid-arthritis",
+        "psoriatic-arthritis",
+        "gout",
+        "ankylosing-spondylitis",
+        "juvenile-arthritis",
+        "fibromyalgia",
+        "lupus",
+        "knee-arthritis",
+        "hand-arthritis",
+        "shoulder-arthritis",
+        "polymyalgia-rheumatica",
+        "reactive-arthritis",
+        "hip-arthritis",
+        "elbow-arthritis",
+        "foot-and-ankle-arthritis"
+      ]
+    }
+  },
+  "kept": [
+    "/exercises/knee/for/osteoarthritis",
+    "/exercises/knee/for/rheumatoid-arthritis",
+    "/exercises/knee/for/ankylosing-spondylitis",
+    "/exercises/hip/for/polymyalgia-rheumatica"
+  ]
+}

@@ -19,6 +19,17 @@ const SUBPAGES = new Set(["symptoms", "treatment", "exercises", "diet"]);
 const REVISED_SINCE = JSON.parse(read("src/data/revisedSinceReview.json"));
 const BLOCK = JSON.parse(read("src/data/reviewBlock.json"));
 
+const BLOG_REVIEW_INDEX = JSON.parse(read("src/data/blogReviewIndex.generated.json"));
+/**
+ * The last-reviewed date the blog page shows for a post. src/lib/blog/reviewIndex.ts
+ * applies this index over the post own field, so the static block must too.
+ */
+export function blogLastReviewedFor(slug) {
+  if (!slug) return undefined;
+  const value = BLOG_REVIEW_INDEX?.lastReviewed?.[slug];
+  return typeof value === "string" && ISO.test(value) ? value : undefined;
+}
+
 /** Date of an unreviewed revision made after the page's review record, if any. */
 export function revisedSinceReview(route) {
   for (const [key, date] of Object.entries(REVISED_SINCE)) {
@@ -74,11 +85,19 @@ export function reviewBlockFor(route) {
 
 export function reviewBlockHtml(block) {
   if (!block) return "";
+  // A withdrawn review credit passes an empty reviewer and no next review, so
+  // the block keeps the publication date and claims nothing else.
+  const reviewer = block.reviewer ? `<p>Reviewed by ${block.reviewer}</p>` : "";
   const published = block.published && ISO.test(block.published)
     ? `<p>Published on: <time datetime="${block.published}">${formatReviewDate(block.published)}</time></p>`
     : "";
-  return `<div class="review-block" data-review-block><p>Reviewed by ${block.reviewer}</p>${published}`
-    + `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p></div>`;
+  const lastReviewed = block.lastReviewed && ISO.test(block.lastReviewed)
+    ? `<p>Last reviewed: <time datetime="${block.lastReviewed}">${formatReviewDate(block.lastReviewed)}</time></p>`
+    : "";
+  const nextReview = block.nextReview && ISO.test(block.nextReview)
+    ? `<p>Next review: <time datetime="${block.nextReview}">${formatReviewDate(block.nextReview)}</time></p>`
+    : "";
+  return `<div class="review-block" data-review-block>${reviewer}${published}${lastReviewed}${nextReview}</div>`;
 }
 
 export function reviewLineHtml({ reviewer, lastReviewed }) {

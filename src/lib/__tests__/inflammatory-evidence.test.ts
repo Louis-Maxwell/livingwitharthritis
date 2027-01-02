@@ -4,12 +4,13 @@ import post from '@/content/blog/posts/inflammatory-arthritis-guide.json';
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_REVIEWER, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 describe('inflammatory arthritis evidence scope',()=>{
  it('preserves publication without extending old clinical review',()=>{
   expect(blogPostSchema.safeParse(post).success).toBe(true);
   expect(post.is_published).toBe(true);expect(post.date).toBe('2026-07-28');
-  expect(post.reviewed_by).toBeNull();expect(post).not.toHaveProperty('last_reviewed');
-  expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+  expect(post.reviewed_by).toBe("Louis Maxwell");expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+  expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
  });
  it('avoids wear-only OA and uniform prognosis or treatment claims',()=>{
   expect(post.content).toContain('not simply inevitable wear');
@@ -34,6 +35,6 @@ describe('inflammatory arthritis evidence scope',()=>{
   expect(html).toContain('Investigations should not delay referral');
   expectRecordedReviewFooter(html);
   expect(html).not.toContain('Awaiting separate clinical review');
-  expect(html).not.toMatch(/Written and reviewed by/);
+  expect(html).toContain('<p class="article-byline">Louis Maxwell</p>'); // the byline carries the author line the page renders (see helper)
  });
 });

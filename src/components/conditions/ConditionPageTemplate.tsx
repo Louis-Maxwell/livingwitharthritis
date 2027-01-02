@@ -228,8 +228,8 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content={data.metaTitle} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@ArthritisOrg" />
-        <meta name="twitter:creator" content="@ArthritisOrg" />
+        <meta name="twitter:site" content="@ArthritisOrgHQ" />
+        <meta name="twitter:creator" content="@ArthritisOrgHQ" />
         <meta name="twitter:image" content={ogImage} />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDescription} />
@@ -269,7 +269,7 @@ export default function ConditionPageTemplate({ data }: { data: ConditionPageDat
         <Body id={heroInMain ? undefined : "main-content"} className={`container mx-auto px-6 md:px-10 py-12 md:py-16 max-w-3xl${heroInMain ? " condition-hero-landmark-body" : ""}`}>
           {data.slug === "juvenile-arthritis" && <ChildArthritisSafety />}
           {data.reviewStatus === "pending" ? null : hasPriorityDirectAnswer(`/conditions/${data.slug}`) ? <AeoEnhancement route={`/conditions/${data.slug}`} /> : data.aeoAnswer ? (
-            <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed}>
+            <AnswerBox question={data.aeoAnswer.question} reviewed={data.aeoAnswer.reviewed} showReview={false}>
               {data.aeoAnswer.answer}
             </AnswerBox>
           ) : (

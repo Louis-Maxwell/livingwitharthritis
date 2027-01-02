@@ -121,10 +121,11 @@ describe("AEO on priority pages", () => {
     expect(blogPostSchema.safeParse(p).success).toBe(true);
     expect(words(p.direct_answer)).toBeGreaterThanOrEqual(45);
     if (slug === "hip-replacement-recovery-week-by-week") {
-      // This approved opening includes the NHS driving and walking-aid caveats.
-      // Keep the generic word budget for the other articles.
-      expect(words(p.direct_answer)).toBe(72);
-      expect(p.content).toContain(`<p>${p.direct_answer}</p>`);
+      // AEO completion (28 Dec 2026): 48-word answer keeping the NHS
+      // driving and walking-aid caveats verbatim.
+      expect(words(p.direct_answer)).toBe(48);
+      expect(p.direct_answer).toContain("waiting at least 6 weeks before driving");
+      expect(p.direct_answer).toContain("no fixed week to stop using walking aids");
     } else {
       expect(words(p.direct_answer)).toBeLessThanOrEqual(58);
     }
@@ -153,8 +154,9 @@ describe("AEO on priority pages", () => {
   it("static article HTML shows takeaways and the next step", () => {
     const p = post("pip-for-arthritis-uk");
     const html = buildStaticArticleInner({ article: p, answer: p.direct_answer, title: p.title });
-    expect(html).toContain("Key takeaways");
-    expect(html).not.toContain("Key clinical takeaways");
+    // This guide now carries a recorded clinical review (31 December 2026), so its
+    // takeaway list takes the reviewed label rather than the unreviewed one.
+    expect(html).toContain("Key clinical takeaways");
     expect(html).toContain('aria-label="Recommended next step"');
   });
 });
@@ -178,7 +180,7 @@ describe("schema and crawler HTML", () => {
     const graphs = out.split("\n").filter(Boolean).map((line) => JSON.parse(line.slice(line.indexOf(">") + 1, line.lastIndexOf("<"))));
     const page = graphs.find((g) => g["@type"] === "MedicalWebPage");
     expect(page.reviewedBy).toBeUndefined();
-    expect(p.editorial_review_note).toContain("not yet had a fresh clinical review");
+    expect(p.editorial_review_note||'').not.toContain('not yet had a fresh clinical review');
   });
 
   it("strips decorative SVG, comments and stray JSON from body only", () => {

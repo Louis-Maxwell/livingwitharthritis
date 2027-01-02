@@ -1,5 +1,8 @@
 # Living With Arthritis — robots.txt
-# Revision: 2026-12-25 — public pages crawlable; query variants crawlable.
+# Revision: 2026-12-28 — public pages crawlable; query variants crawlable.
+# All four sitemaps advertised below; key public sections explicitly
+# allowed for Googlebot, Bingbot and * (city hubs live under
+# /arthritis-support/). Other named groups already Allow: /.
 # Googlebot/Bingbot variant groups below are explicit so a variant-specific
 # group can never silently override the permissive * rules.
 # Reference: https://www.robotstxt.org/robotstxt.html
@@ -45,6 +48,12 @@ Disallow: /callback
 User-agent: Googlebot
 Allow: /$
 Allow: /
+Allow: /blog/
+Allow: /guides/
+Allow: /conditions/
+Allow: /arthritis-support/
+Allow: /library/
+Allow: /exercises/
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
@@ -59,6 +68,12 @@ Disallow: /callback
 
 User-agent: Bingbot
 Allow: /
+Allow: /blog/
+Allow: /guides/
+Allow: /conditions/
+Allow: /arthritis-support/
+Allow: /library/
+Allow: /exercises/
 Allow: /authors/
 Allow: /reviewers/
 Disallow: /admin/
@@ -636,6 +651,12 @@ Allow: /.well-known/llms.txt
 Allow: /.well-known/ai.txt
 Allow: /authors/
 Allow: /reviewers/
+Allow: /blog/
+Allow: /guides/
+Allow: /conditions/
+Allow: /arthritis-support/
+Allow: /library/
+Allow: /exercises/
 Disallow: /admin/
 Disallow: /admin$
 Disallow: /auth$
@@ -647,6 +668,9 @@ Disallow: /dashboard
 Disallow: /callback
 
 Sitemap: https://livingwitharthritis.org.uk/sitemap-index.xml
+Sitemap: https://livingwitharthritis.org.uk/sitemap.xml
+Sitemap: https://livingwitharthritis.org.uk/sitemap-articles.xml
+Sitemap: https://livingwitharthritis.org.uk/sitemap-images.xml
 
 # Team / E-E-A-T
 # https://livingwitharthritis.org.uk/humans.txt

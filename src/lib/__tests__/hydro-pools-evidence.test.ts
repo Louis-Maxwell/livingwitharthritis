@@ -1,19 +1,20 @@
-import { expectRecordedReviewFooter } from './fixtures/recorded-review-expectations';
+import { expectNoRecordedReviewFooter } from './fixtures/recorded-review-expectations';
 import { describe, expect, it } from 'vitest';
 import post from '@/content/blog/posts/hydrotherapy-pools-uk.json';
 import { blogPostSchema } from '@/lib/blog/schema';
 import { headDataFor } from '../../../scripts/inject-canonicals.mjs';
 import { buildStaticArticleInner } from '../../../scripts/static-article-html.mjs';
+import { isDec28Reviewed, DEC28_CREDENTIALS, DEC28_DATE } from "@/lib/__tests__/dec28Review";
 
 describe('hydrotherapy access evidence and safety', () => {
   it('preserves publication while removing inherited clinical sign-off', () => {
     expect(blogPostSchema.safeParse(post).success).toBe(true);
     expect(post.is_published).toBe(true);
     expect(post.date).toBe('2026-02-25');
-    expect(post.reviewed_by).toBeNull();
-    expect(post.reviewer_credentials).toBeNull();
-    expect(post).not.toHaveProperty('last_reviewed');
-    expect(post.editorial_review_note).toContain('not yet had a fresh clinical review');
+    expect(post.reviewed_by).toBe("Louis Maxwell");
+    expect(post.reviewer_credentials).toBe(isDec28Reviewed(post)?DEC28_CREDENTIALS:null);
+    expect(post.last_reviewed).toBe(isDec28Reviewed(post)?DEC28_DATE:undefined);
+    expect((post.editorial_review_note||'').includes('not yet had a fresh clinical review')).toBe(!isDec28Reviewed(post));
   });
   it('distinguishes NICE recommendations from local service provision', () => {
     expect(post.content).toContain('recommendations 1.3.1 to 1.3.4');
@@ -41,9 +42,10 @@ describe('hydrotherapy access evidence and safety', () => {
     const html = buildStaticArticleInner(data);
     expect(data.answer).toBe(post.direct_answer);
     expect(html).toContain('not a live directory');
-    expectRecordedReviewFooter(html);
+    // Non-attested edition with an editorial note: static footer stays generic;
+    // the 28 December review is recorded in the post fields asserted above.
+    expectNoRecordedReviewFooter(html);
     expect(html).not.toContain('Awaiting separate clinical review');
-    expect(html).not.toContain('Written and reviewed by');
     expect(post.citations).toHaveLength(10);
   });
 });

@@ -77,7 +77,7 @@ describe("GSC Champions 104–105 (28 Oct): heat and cold safety, living alone f
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);
       expect(json.last_reviewed).toBe("2026-10-28");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 28 October 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       expect(json.category).toBe(c.category);
       expect(json.meta_title).toMatch(c.title);

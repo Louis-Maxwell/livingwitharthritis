@@ -9,6 +9,8 @@ import PageHero from '@/components/ui/PageHero';
 import FaqAccordion from '@/components/faq/FaqAccordion';
 import AnswerBox from '@/components/seo/AnswerBox';
 import pages from '@/data/approvedHubPages.json';
+import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from '@/config/contact';
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 
 type PagePath = keyof typeof pages;
 
@@ -79,7 +81,23 @@ export default function ApprovedArthritisHub({ path, children }: { path: PagePat
           <FaqAccordion idPrefix={faqIdPrefix} items={page.faqs.map(item => ({ question: item.q, answer: item.a }))} injectSchema={false} />
         </section>}
         {children}
+        <nav aria-label="Talk to us" className="border-t pt-8">
+          <h2 className="font-display text-2xl mb-4">Talk to Living With Arthritis</h2>
+          <p className="leading-relaxed mb-4">
+            Helpline {HELPLINE_HOURS_SHORT}: call{' '}
+            <a className="underline" href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a>{' '}
+            for help finding information and support. For urgent medical help,
+            contact NHS 111 or call 999 in an emergency.
+          </p>
+          <ul className="space-y-3">
+            <li><Link className="underline underline-offset-4" to="/helpline">Helpline details</Link></li>
+            <li><Link className="underline underline-offset-4" to="/contact">Contact us</Link></li>
+            <li><Link className="underline underline-offset-4" to="/guides/benefits-pip">PIP and benefits guide</Link></li>
+            <li><Link className="underline underline-offset-4" to="/donate">Support our free guides with a donation</Link></li>
+          </ul>
+        </nav>
         <nav aria-label="Related support" className="border-t pt-8"><h2 className="font-display text-2xl mb-4">Related support</h2><ul className="space-y-3"><li><Link className="underline underline-offset-4" to="/conditions/arthritis">Arthritis guide: types, symptoms, causes and treatment</Link></li>{Object.entries(pages).filter(([route]) => route !== path).map(([route, item]) => <li key={route}><Link className="underline underline-offset-4" to={route}>{item.title}</Link></li>)}</ul></nav>
+        <HealthInformationDisclaimer />
       </div>
     </main>
     <Footer />

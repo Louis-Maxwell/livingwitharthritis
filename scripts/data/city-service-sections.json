@@ -1,0 +1,1198 @@
+{
+  "london": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Greater London you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "birmingham": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of West Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "manchester": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Greater Manchester you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "leeds": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of West Yorkshire you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "glasgow": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Scotland you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "liverpool": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Merseyside you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "edinburgh": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Scotland you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "bristol": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South West you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "sheffield": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South Yorkshire you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "newcastle": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of North East you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "cardiff": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Wales you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "nottingham": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of East Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "leicester": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of East Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "coventry": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of West Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "belfast": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Northern Ireland you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "brighton": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South East you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "plymouth": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South West you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "stoke-on-trent": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of West Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "wolverhampton": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of West Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "southampton": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South East you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "derby": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of East Midlands you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "swansea": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Wales you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "aberdeen": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of Scotland you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "oxford": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South East you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "cambridge": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of East of England you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  },
+  "exeter": {
+    "physiotherapy": {
+      "label": "Physiotherapy",
+      "summary": "Physiotherapy is a mainstay of long-term treatment for arthritis pain. You can usually reach it through your GP, or refer yourself to a local musculoskeletal (MSK) service where self-referral is offered, and a tailored exercise programme you keep up at home is what drives the benefit, not the number of appointments.",
+      "tips": [
+        "Ask your GP for a musculoskeletal (MSK) referral — in many parts of South West you can self-refer directly to physio without seeing a GP first.",
+        "Bring a list of your most painful movements and your goals (e.g. \"I want to walk the dog without stopping\") — physios plan around function, not just pain.",
+        "Stick with the home exercises between sessions — the daily practice between appointments is where most of the benefit comes from, not the time in the clinic."
+      ],
+      "ctaPath": "/exercises",
+      "ctaLabel": "Browse joint-by-joint exercise programmes"
+    },
+    "support-groups": {
+      "label": "Arthritis Support Groups",
+      "summary": "Peer support helps people stay active and feel less isolated between appointments. Ask your GP surgery or rheumatology team which groups are running locally, and use online groups for the weeks when leaving the house is hard.",
+      "tips": [
+        "Try two or three groups before settling — fit matters more than format. Some are practical, some are emotional.",
+        "If you can't get out, online groups give you the same benefit without the journey. Many are UK-wide and meet weekly.",
+        "Ask your GP or rheumatology nurse — they often know local groups that aren't well advertised online."
+      ],
+      "ctaPath": "/chat",
+      "ctaLabel": "Talk to our help & support team"
+    },
+    "diet-support": {
+      "label": "Diet & Nutrition Support",
+      "summary": "Diet will not cure arthritis, but a Mediterranean-style pattern is the best-studied eating approach for joint pain and heart risk. A GP can refer you to an NHS dietitian when weight, gout or steroid treatment is part of the picture, and HCPC registration is what to look for in a private dietitian.",
+      "tips": [
+        "Aim for two portions of oily fish a week (salmon, sardines, mackerel) — the most-studied dietary change for joint inflammation.",
+        "Swap red and processed meat for pulses, eggs, or fish on at least four days a week.",
+        "Ask your GP for a dietitian referral if you have gout, are on long-term steroids, or have a BMI over 30 — these are usually accepted quickly."
+      ],
+      "ctaPath": "/guides/diet",
+      "ctaLabel": "Open our anti-inflammatory diet guide"
+    },
+    "waiting-list-help": {
+      "label": "Waiting-List Help",
+      "summary": "Waits for rheumatology vary by service and change over time. Most of the early gains, such as daily movement, pacing, sleep and weight, do not need a specialist to start, and your GP can begin pain relief, blood tests and a physiotherapy referral while you wait.",
+      "tips": [
+        "Start the basics now: daily gentle exercise, weight management, sleep, and pacing. These work whether or not you've seen a specialist yet.",
+        "Ask your GP for a \"while waiting\" plan — pain relief, a physio referral, and bloods can usually all start before the rheumatology appointment.",
+        "Keep a simple symptom diary (pain, swelling, function, sleep). It speeds up your eventual appointment and supports any priority-review request."
+      ],
+      "ctaPath": "/self-help",
+      "ctaLabel": "Use our self-help plan"
+    }
+  }
+}

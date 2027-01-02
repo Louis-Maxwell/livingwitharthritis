@@ -18,6 +18,7 @@ import AeoEnhancement from "@/components/seo/AeoEnhancement";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
 import ArticleFaqSection from "@/components/article/ArticleFaqSection";
+import ExerciseConditionNotes from "@/components/exercises/ExerciseConditionNotes";
 
 const BASE = "https://livingwitharthritis.org.uk";
 const URL = `${BASE}/conditions/hand-arthritis`;
@@ -313,6 +314,7 @@ const HandArthritis = () => (
           </div>
 
       <ClusterGpAndLinks path="/conditions/hand-arthritis" />
+          <ExerciseConditionNotes joint="hand" />
       <UrgentHelpAndSources path="/conditions/hand-arthritis" />
       <EducationalDisclaimerBox reviewStatus="pending" pendingText="Updated source-based summary: separate clinical review pending. Earlier review dates do not attest to this revision." />
       <TopicClusterNav path="/conditions/hand-arthritis" />

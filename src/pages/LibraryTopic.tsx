@@ -159,6 +159,31 @@ const LibraryTopic = () => {
                       {para}
                     </p>
                   ))}
+                {section.table && (
+                  <div className="overflow-x-auto mb-4">
+                    <table className="w-full text-sm border border-border">
+                      {section.table.caption && <caption className="text-left font-semibold mb-2">{section.table.caption}</caption>}
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="text-left p-2 border-b border-border">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, ci) => (
+                              ci === 0
+                                ? <th key={ci} scope="row" className="text-left p-2 border-b border-border align-top">{cell}</th>
+                                : <td key={ci} className="p-2 border-b border-border align-top">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets && section.bullets.length > 0 && (
                   <TopicList heading={section.heading}>
                   <ul className="list-disc ps-6 space-y-2">
@@ -169,6 +194,24 @@ const LibraryTopic = () => {
                     ))}
                   </ul>
                   </TopicList>
+                )}
+                {section.image && (
+                  <figure className="my-6">
+                    <img
+                      src={section.image.src}
+                      alt={section.image.alt}
+                      width={section.image.width}
+                      height={section.image.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+                    />
+                    {section.image.caption && (
+                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+                        {section.image.caption}
+                      </figcaption>
+                    )}
+                  </figure>
                 )}
               </section>
             ))}
@@ -208,6 +251,31 @@ const LibraryTopic = () => {
                       {para}
                     </p>
                   ))}
+                {section.table && (
+                  <div className="overflow-x-auto mb-4">
+                    <table className="w-full text-sm border border-border">
+                      {section.table.caption && <caption className="text-left font-semibold mb-2">{section.table.caption}</caption>}
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="text-left p-2 border-b border-border">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, ci) => (
+                              ci === 0
+                                ? <th key={ci} scope="row" className="text-left p-2 border-b border-border align-top">{cell}</th>
+                                : <td key={ci} className="p-2 border-b border-border align-top">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {section.bullets && section.bullets.length > 0 && (
                   <TopicList heading={section.heading}>
                   <ul className="list-disc ps-6 space-y-2">
@@ -218,6 +286,25 @@ const LibraryTopic = () => {
                     ))}
                   </ul>
                   </TopicList>
+                )}
+                {section.afterBullets && <p className="mt-4 leading-relaxed">{section.afterBullets}</p>}
+                {section.image && (
+                  <figure className="my-6">
+                    <img
+                      src={section.image.src}
+                      alt={section.image.alt}
+                      width={section.image.width}
+                      height={section.image.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-auto rounded-xl shadow-sm object-cover"
+                    />
+                    {section.image.caption && (
+                      <figcaption className="text-xs text-muted-foreground/70 mt-2">
+                        {section.image.caption}
+                      </figcaption>
+                    )}
+                  </figure>
                 )}
               </section>
             ))}
@@ -240,6 +327,14 @@ const LibraryTopic = () => {
             </section>
           )}
 
+          {seo?.sources?.length ? (
+            <section className="mt-10" aria-labelledby="library-sources-heading">
+              <h2 id="library-sources-heading" className="text-2xl font-semibold mb-4">Official sources</h2>
+              <ul className="list-disc ps-6">
+                {seo.sources.map(source => <li key={source.url}><a className="underline text-foreground" href={source.url}>{source.name}</a></li>)}
+              </ul>
+            </section>
+          ) : null}
           {revision && <section className="mt-10"><h2 className="text-2xl font-semibold mb-4">Sources for this update</h2><ul className="list-disc pl-6">{revision.sources.map(source => <li key={source.url}><a className="underline text-foreground" href={source.url}>{source.name}</a></li>)}</ul></section>}
           {topic.disclaimer && (
             <aside className="mt-12 p-5 rounded-xl border border-primary/20 bg-primary/5 flex gap-3 text-sm">

@@ -200,7 +200,7 @@ export default function FaqArticle() {
         </Link>
       </section>
     </article>
-    </main>
+</main>
     <Footer />
     </>
   );

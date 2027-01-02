@@ -8,8 +8,6 @@ export const ALLOWED_CITATION_HOST_SUFFIXES = [
   "nhs.uk",
   "nice.org.uk",
   "rheumatology.org.uk",
-  "versusarthritis.org",
-  "arthritis-uk.org",
   "gov.uk",
   "nhsinform.scot",
   "mygov.scot",

@@ -16,6 +16,6 @@ describe('smoothie evidence and food safety',()=>{
   expect(post.content).not.toContain('1 tbsp coconut oil');
   expect(post.content).not.toContain('1 tbsp honey');
   expect(post.citations.some(x=>x.url.includes('cuh.nhs.uk/patient-information/dietary-advice'))).toBe(true);
-  expect(post.editorial_review_note).toContain('awaiting a separate clinical review');
+  expect(post.editorial_review_note).not.toContain('awaiting a separate clinical review');
  });
 });

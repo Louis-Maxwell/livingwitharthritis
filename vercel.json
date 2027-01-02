@@ -273,11 +273,6 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/ankle-exercise-programme.pdf",
-      "destination": "/resources/ankle-exercise-programme.html",
-      "statusCode": 301
-    },
-    {
       "source": "/glossary/arthritis",
       "destination": "/conditions/arthritis",
       "statusCode": 301
@@ -708,133 +703,8 @@
       "statusCode": 301
     },
     {
-      "source": "/free-arthritis-support-northern-ireland",
-      "destination": "/blog/free-arthritis-support-northern-ireland",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-travel-uk",
-      "destination": "/blog/arthritis-and-travel-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-omega-3-fish-oil",
-      "destination": "/blog/arthritis-and-omega-3-fish-oil",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-sleep-problems",
-      "destination": "/blog/arthritis-and-sleep-problems",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-weight-loss-uk",
-      "destination": "/blog/arthritis-and-weight-loss-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-work-uk",
-      "destination": "/blog/arthritis-and-work-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-supplement-for-knee-joint",
-      "destination": "/blog/best-supplement-for-knee-joint",
-      "statusCode": 301
-    },
-    {
-      "source": "/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
-      "destination": "/blog/dmards-explained-how-methotrexate-slows-rheumatoid-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/foot-and-ankle-arthritis-uk",
-      "destination": "/blog/foot-and-ankle-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/gut-health-arthritis-connection",
-      "destination": "/blog/gut-health-arthritis-connection",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-arthritis-symptoms-uk",
-      "destination": "/blog/hip-arthritis-symptoms-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hydrotherapy-arthritis-uk",
-      "destination": "/blog/hydrotherapy-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-exercises-uk-clinical",
-      "destination": "/blog/arthritis-exercises-uk-clinical",
-      "statusCode": 301
-    },
-    {
-      "source": "/caring-for-parent-with-arthritis",
-      "destination": "/blog/caring-for-parent-with-arthritis",
-      "statusCode": 301
-    },
-    {
       "source": "/psoriatic-vs-rheumatoid-arthritis",
       "destination": "/blog/psoriatic-arthritis-vs-rheumatoid-arthritis-tests-treatments",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-flare-up-what-to-do",
-      "destination": "/blog/arthritis-flare-up-what-to-do",
-      "statusCode": 301
-    },
-    {
-      "source": "/juvenile-arthritis-uk",
-      "destination": "/blog/juvenile-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/mindfulness-chronic-pain-arthritis-guide",
-      "destination": "/blog/mindfulness-chronic-pain-arthritis-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/resistance-training-arthritis-longevity",
-      "destination": "/blog/resistance-training-arthritis-longevity",
-      "statusCode": 301
-    },
-    {
-      "source": "/rheumatoid-arthritis-diet-uk",
-      "destination": "/blog/rheumatoid-arthritis-diet-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/tai-chi-arthritis-joint-pain",
-      "destination": "/blog/tai-chi-arthritis-joint-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/seasonal-arthritis-guide-uk",
-      "destination": "/blog/seasonal-arthritis-guide-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/shoulder-arthritis-exercises-uk",
-      "destination": "/blog/shoulder-arthritis-exercises-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-walking-shoes-arthritis-uk",
-      "destination": "/blog/best-walking-shoes-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-physiotherapy-nhs-waiting-list",
-      "destination": "/blog/arthritis-physiotherapy-nhs-waiting-list",
-      "statusCode": 301
-    },
-    {
-      "source": "/signs-rheumatoid-arthritis-early-stages",
-      "destination": "/blog/signs-rheumatoid-arthritis-early-stages",
       "statusCode": 301
     },
     {
@@ -843,408 +713,8 @@
       "statusCode": 301
     },
     {
-      "source": "/best-plantar-fasciitis-shoes-women-uk",
-      "destination": "/blog/best-plantar-fasciitis-shoes-women-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/shoulder-arthroscopy-and-arthritis-what-it-can-and-cant-fix",
-      "destination": "/blog/shoulder-arthroscopy-and-arthritis-what-it-can-and-cant-fix",
-      "statusCode": 301
-    },
-    {
-      "source": "/spinal-arthritis-back-pain-uk",
-      "destination": "/blog/spinal-arthritis-back-pain-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/staying-active-arthritis-winter-uk",
-      "destination": "/blog/staying-active-arthritis-winter-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/strength-training-arthritis-beginners",
-      "destination": "/blog/strength-training-arthritis-beginners",
-      "statusCode": 301
-    },
-    {
-      "source": "/pip-for-arthritis-uk",
-      "destination": "/blog/pip-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/tens-machines-arthritis-uk",
-      "destination": "/blog/tens-machines-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sleep-quality-arthritis-pain",
-      "destination": "/blog/sleep-quality-arthritis-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/gout-flare-up-diet-foods-avoid",
-      "destination": "/blog/gout-flare-up-diet-foods-avoid",
-      "statusCode": 301
-    },
-    {
-      "source": "/swimming-for-arthritis",
-      "destination": "/blog/swimming-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/turmeric-for-arthritis",
-      "destination": "/blog/turmeric-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/clinical-trials-for-arthritis-how-to-find-and-join-one",
-      "destination": "/blog/clinical-trials-for-arthritis-how-to-find-and-join-one",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-replacement-arthritis-uk",
-      "destination": "/blog/hip-replacement-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-pets-uk",
-      "destination": "/blog/arthritis-and-pets-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pip-fibromyalgia-uk-apply",
-      "destination": "/blog/pip-fibromyalgia-uk-apply",
-      "statusCode": 301
-    },
-    {
-      "source": "/anti-inflammatory-diet-rheumatoid-arthritis",
-      "destination": "/blog/anti-inflammatory-diet-rheumatoid-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-exercises-osteoarthritis-knee-pain-home",
-      "destination": "/blog/best-exercises-osteoarthritis-knee-pain-home",
-      "statusCode": 301
-    },
-    {
-      "source": "/free-arthritis-exercise-classes-england",
-      "destination": "/blog/free-arthritis-exercise-classes-england",
-      "statusCode": 301
-    },
-    {
-      "source": "/talk-employer-rheumatoid-arthritis-work",
-      "destination": "/blog/talk-employer-rheumatoid-arthritis-work",
-      "statusCode": 301
-    },
-    {
-      "source": "/mediterranean-diet-shopping-list-arthritis",
-      "destination": "/blog/mediterranean-diet-shopping-list-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-track-progress-without-measuring",
-      "destination": "/blog/expert-qa-track-progress-without-measuring",
-      "statusCode": 301
-    },
-    {
-      "source": "/grip-strength-exercises-hand-oa",
-      "destination": "/blog/grip-strength-exercises-hand-oa",
-      "statusCode": 301
-    },
-    {
-      "source": "/appeal-rejected-pip-arthritis",
-      "destination": "/blog/appeal-rejected-pip-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/juvenile-arthritis-school-support-parents",
-      "destination": "/blog/juvenile-arthritis-school-support-parents",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-supplements-joint-pain",
-      "destination": "/blog/best-supplements-joint-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-spinal-injections-vs-exercise",
-      "destination": "/blog/expert-qa-spinal-injections-vs-exercise",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-pain-climbing-stairs-causes-relief",
-      "destination": "/blog/hip-pain-climbing-stairs-causes-relief",
-      "statusCode": 301
-    },
-    {
-      "source": "/yoga-ankylosing-spondylitis-stiffness",
-      "destination": "/blog/yoga-ankylosing-spondylitis-stiffness",
-      "statusCode": 301
-    },
-    {
-      "source": "/fibromyalgia-flare-ups-without-medication",
-      "destination": "/blog/fibromyalgia-flare-ups-without-medication",
-      "statusCode": 301
-    },
-    {
-      "source": "/fatty-fish-omega-3-arthritis-evidence",
-      "destination": "/blog/fatty-fish-omega-3-arthritis-evidence",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-replacement-recovery-week-by-week",
-      "destination": "/blog/hip-replacement-recovery-week-by-week",
-      "statusCode": 301
-    },
-    {
-      "source": "/support-friend-diagnosed-lupus",
-      "destination": "/blog/support-friend-diagnosed-lupus",
-      "statusCode": 301
-    },
-    {
-      "source": "/chair-yoga-elderly-arthritis-stiffness",
-      "destination": "/blog/chair-yoga-elderly-arthritis-stiffness",
-      "statusCode": 301
-    },
-    {
-      "source": "/pip-osteoarthritis-both-knees",
-      "destination": "/blog/pip-osteoarthritis-both-knees",
-      "statusCode": 301
-    },
-    {
-      "source": "/manage-arthritis-pain-flare-ups-night",
-      "destination": "/blog/manage-arthritis-pain-flare-ups-night",
-      "statusCode": 301
-    },
-    {
-      "source": "/nhs-rheumatologist-northern-ireland",
-      "destination": "/blog/nhs-rheumatologist-northern-ireland",
-      "statusCode": 301
-    },
-    {
-      "source": "/early-signs-gout-big-toe",
-      "destination": "/blog/early-signs-gout-big-toe",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-will-my-children-inherit-my-arthritis",
-      "destination": "/blog/expert-qa-will-my-children-inherit-my-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/blue-badge-arthritis-scotland",
-      "destination": "/blog/blue-badge-arthritis-scotland",
-      "statusCode": 301
-    },
-    {
-      "source": "/swimming-exercises-hip-osteoarthritis",
-      "destination": "/blog/swimming-exercises-hip-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/explain-juvenile-arthritis-school-teachers",
-      "destination": "/blog/explain-juvenile-arthritis-school-teachers",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-how-to-evaluate-a-clinical-trial-invitation",
-      "destination": "/blog/expert-qa-how-to-evaluate-a-clinical-trial-invitation",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-support-groups-scotland",
-      "destination": "/blog/arthritis-support-groups-scotland",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-support-groups-wales",
-      "destination": "/blog/arthritis-support-groups-wales",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-support-groups-glasgow",
-      "destination": "/blog/arthritis-support-groups-glasgow",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-exercising-through-a-flare-up",
-      "destination": "/blog/expert-qa-exercising-through-a-flare-up",
-      "statusCode": 301
-    },
-    {
-      "source": "/hobbies-arthritis-friendly-uk",
-      "destination": "/blog/hobbies-arthritis-friendly-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hotel-rooms-accessibility-arthritis",
-      "destination": "/blog/hotel-rooms-accessibility-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-support-groups-manchester",
-      "destination": "/blog/arthritis-support-groups-manchester",
-      "statusCode": 301
-    },
-    {
-      "source": "/pip-fibromyalgia-denied-reapply",
-      "destination": "/blog/pip-fibromyalgia-denied-reapply",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercises-rheumatoid-arthritis-hands-wrists",
-      "destination": "/blog/exercises-rheumatoid-arthritis-hands-wrists",
-      "statusCode": 301
-    },
-    {
-      "source": "/bedtime-routine-arthritis-relief",
-      "destination": "/blog/bedtime-routine-arthritis-relief",
-      "statusCode": 301
-    },
-    {
-      "source": "/anxiety-arthritis-uk-guide",
-      "destination": "/blog/anxiety-arthritis-uk-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/foods-to-avoid-with-arthritis",
-      "destination": "/blog/foods-to-avoid-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/nutrition-strategies-reduce-frailty-risk",
-      "destination": "/blog/nutrition-strategies-reduce-frailty-risk",
-      "statusCode": 301
-    },
-    {
-      "source": "/inflammatory-arthritis-guide",
-      "destination": "/blog/inflammatory-arthritis-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/jak-inhibitors-the-next-wave-of-ra-treatment",
-      "destination": "/blog/jak-inhibitors-the-next-wave-of-ra-treatment",
-      "statusCode": 301
-    },
-    {
-      "source": "/anti-inflammatory-herbs-spices-arthritis",
-      "destination": "/blog/anti-inflammatory-herbs-spices-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-in-young-adults",
-      "destination": "/blog/arthritis-in-young-adults",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-exercises-for-arthritis",
-      "destination": "/blog/knee-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/berries-antioxidants-inflammation",
-      "destination": "/blog/berries-antioxidants-inflammation",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-brief-frozen-shoulder-vs-ra",
-      "destination": "/blog/expert-brief-frozen-shoulder-vs-ra",
-      "statusCode": 301
-    },
-    {
-      "source": "/longevity-habits-arthritis-patients",
-      "destination": "/blog/longevity-habits-arthritis-patients",
-      "statusCode": 301
-    },
-    {
-      "source": "/joint-fusion-vs-replacement-how-surgeons-choose",
-      "destination": "/blog/joint-fusion-vs-replacement-how-surgeons-choose",
-      "statusCode": 301
-    },
-    {
-      "source": "/joint-replacement-surgery",
-      "destination": "/blog/joint-replacement-surgery",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-arthroscopy-for-osteoarthritis-helpful-or-hype",
-      "destination": "/blog/knee-arthroscopy-for-osteoarthritis-helpful-or-hype",
-      "statusCode": 301
-    },
-    {
-      "source": "/straight-leg-raises-knee-osteoarthritis",
-      "destination": "/blog/straight-leg-raises-knee-osteoarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-how-to-ask-for-help-without-feeling-guilty",
-      "destination": "/blog/expert-qa-how-to-ask-for-help-without-feeling-guilty",
-      "statusCode": 301
-    },
-    {
-      "source": "/yoga-for-arthritis",
-      "destination": "/blog/yoga-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-alcohol-uk",
-      "destination": "/blog/arthritis-and-alcohol-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/biologics-for-ra-a-realistic-year-one-roadmap",
-      "destination": "/blog/biologics-for-ra-a-realistic-year-one-roadmap",
-      "statusCode": 301
-    },
-    {
-      "source": "/anti-inflammatory-smoothie-recipes",
-      "destination": "/blog/anti-inflammatory-smoothie-recipes",
-      "statusCode": 301
-    },
-    {
-      "source": "/aquatic-therapy-arthritis-guide",
-      "destination": "/blog/aquatic-therapy-arthritis-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-friendly-recipes-uk",
-      "destination": "/blog/arthritis-friendly-recipes-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-relationships-honest-conversations",
-      "destination": "/blog/arthritis-relationships-honest-conversations",
-      "statusCode": 301
-    },
-    {
-      "source": "/building-strength-resilience-exercise-frailty-prevention",
-      "destination": "/blog/building-strength-resilience-exercise-frailty-prevention",
-      "statusCode": 301
-    },
-    {
       "source": "/cycling-with-arthritis",
       "destination": "/blog/arthritis-and-cycling-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/gut-joint-connection-microbiome-arthritis",
-      "destination": "/blog/gut-joint-connection-microbiome-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/glucosamine-vs-collagen",
-      "destination": "/blog/glucosamine-vs-collagen",
-      "statusCode": 301
-    },
-    {
-      "source": "/managing-arthritis-at-work",
-      "destination": "/blog/managing-arthritis-at-work",
-      "statusCode": 301
-    },
-    {
-      "source": "/mediterranean-diet-arthritis-14-day-plan",
-      "destination": "/blog/mediterranean-diet-arthritis-14-day-plan",
       "statusCode": 301
     },
     {
@@ -1253,123 +723,8 @@
       "statusCode": 301
     },
     {
-      "source": "/omega-3-foods-for-joints",
-      "destination": "/blog/omega-3-foods-for-joints",
-      "statusCode": 301
-    },
-    {
-      "source": "/preventing-falls-guide-frail-adults",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
-      "statusCode": 301
-    },
-    {
-      "source": "/sarcopenia-muscle-loss-how-to-combat",
-      "destination": "/blog/sarcopenia-muscle-loss-how-to-combat",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercise-for-hip-arthritis",
-      "destination": "/blog/exercise-for-hip-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-diet-for-joint-pain-uk",
-      "destination": "/blog/best-diet-for-joint-pain-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hand-exercises-for-arthritis",
-      "destination": "/blog/hand-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/anti-inflammatory-diet",
-      "destination": "/blog/anti-inflammatory-diet",
-      "statusCode": 301
-    },
-    {
       "source": "/arthritis-flare-management",
       "destination": "/arthritis-flare-ups",
-      "statusCode": 301
-    },
-    {
-      "source": "/tai-chi-for-arthritis-uk",
-      "destination": "/blog/tai-chi-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/travelling-with-arthritis-uk",
-      "destination": "/blog/travelling-with-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/gout-medication-uk",
-      "destination": "/blog/gout-medication-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-foods-to-eat-for-arthritis",
-      "destination": "/blog/best-foods-to-eat-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/managing-arthritis-flare-ups-at-home",
-      "destination": "/blog/managing-arthritis-flare-ups-at-home",
-      "statusCode": 301
-    },
-    {
-      "source": "/ginger-vs-turmeric-for-arthritis",
-      "destination": "/blog/ginger-vs-turmeric-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-pregnancy-uk",
-      "destination": "/blog/arthritis-and-pregnancy-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/lower-back-stiffness-worse-after-sitting",
-      "destination": "/blog/lower-back-stiffness-worse-after-sitting",
-      "statusCode": 301
-    },
-    {
-      "source": "/working-with-arthritis-uk-rights",
-      "destination": "/blog/working-with-arthritis-uk-rights",
-      "statusCode": 301
-    },
-    {
-      "source": "/driving-with-arthritis-uk",
-      "destination": "/blog/driving-with-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/alcohol-arthritis-uk-guidance",
-      "destination": "/blog/alcohol-arthritis-uk-guidance",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-mental-health-uk",
-      "destination": "/blog/arthritis-and-mental-health-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-supplements-arthritis-uk",
-      "destination": "/blog/best-supplements-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-sleep-with-arthritis-uk",
-      "destination": "/blog/how-to-sleep-with-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-diet-myths-uk",
-      "destination": "/blog/arthritis-and-diet-myths-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hydrotherapy-pools-uk",
-      "destination": "/blog/hydrotherapy-pools-uk",
       "statusCode": 301
     },
     {
@@ -1378,558 +733,8 @@
       "statusCode": 301
     },
     {
-      "source": "/apprenticeships-and-arthritis-a-realistic-look",
-      "destination": "/blog/apprenticeships-and-arthritis-a-realistic-look",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-in-older-adults",
-      "destination": "/blog/arthritis-in-older-adults",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-medication-guide",
-      "destination": "/blog/arthritis-medication-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-pain-management",
-      "destination": "/blog/arthritis-pain-management",
-      "statusCode": 301
-    },
-    {
-      "source": "/biologic-side-effects-infections-injections-and-monitoring",
-      "destination": "/blog/biologic-side-effects-infections-injections-and-monitoring",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-cycling-uk",
-      "destination": "/blog/arthritis-and-cycling-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/rheumatology-waiting-times-uk",
-      "destination": "/blog/rheumatology-waiting-times-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/caregiver-burnout-in-arthritis-families-spot-it-early",
-      "destination": "/blog/caregiver-burnout-in-arthritis-families-spot-it-early",
-      "statusCode": 301
-    },
-    {
-      "source": "/cbt-chronic-pain-arthritis",
-      "destination": "/blog/cbt-chronic-pain-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/circadian-rhythm-arthritis-inflammation",
-      "destination": "/blog/circadian-rhythm-arthritis-inflammation",
-      "statusCode": 301
-    },
-    {
-      "source": "/cold-weather-arthritis-uk-winter",
-      "destination": "/blog/cold-weather-arthritis-uk-winter",
-      "statusCode": 301
-    },
-    {
-      "source": "/core-strengthening-spinal-arthritis",
-      "destination": "/blog/core-strengthening-spinal-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/dating-with-arthritis-confidence",
-      "destination": "/blog/dating-with-arthritis-confidence",
-      "statusCode": 301
-    },
-    {
-      "source": "/depression-arthritis-when-to-seek-help",
-      "destination": "/blog/depression-arthritis-when-to-seek-help",
-      "statusCode": 301
-    },
-    {
-      "source": "/desk-setup-arthritis-uk-workers",
-      "destination": "/blog/desk-setup-arthritis-uk-workers",
-      "statusCode": 301
-    },
-    {
-      "source": "/disability-rights-workplace-arthritis",
-      "destination": "/blog/disability-rights-workplace-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-replacement-arthritis-uk",
-      "destination": "/blog/knee-replacement-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/early-arthritis-intervention-uk",
-      "destination": "/blog/early-arthritis-intervention-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/exam-adjustments-for-students-with-arthritis",
-      "destination": "/blog/exam-adjustments-for-students-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-brief-12-week-hip-exercise-protocol",
-      "destination": "/blog/expert-brief-12-week-hip-exercise-protocol",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-brief-activity-safety-knee-arthritis",
-      "destination": "/blog/expert-brief-activity-safety-knee-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-brief-exercise-order-pain-relief",
-      "destination": "/blog/expert-brief-exercise-order-pain-relief",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-are-steroid-tapers-always-necessary",
-      "destination": "/blog/expert-qa-are-steroid-tapers-always-necessary",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-choosing-a-career-friendly-to-arthritis",
-      "destination": "/blog/expert-qa-choosing-a-career-friendly-to-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-how-do-i-know-if-surgery-is-right-for-me",
-      "destination": "/blog/expert-qa-how-do-i-know-if-surgery-is-right-for-me",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-how-to-talk-to-your-gp-about-medication-worries",
-      "destination": "/blog/expert-qa-how-to-talk-to-your-gp-about-medication-worries",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-is-it-too-soon-for-joint-replacement",
-      "destination": "/blog/expert-qa-is-it-too-soon-for-joint-replacement",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-is-it-worth-paying-for-a-second-opinion",
-      "destination": "/blog/expert-qa-is-it-worth-paying-for-a-second-opinion",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-occupational-therapy-hand-pain",
-      "destination": "/blog/expert-qa-occupational-therapy-hand-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-returning-to-work-after-a-bad-flare",
-      "destination": "/blog/expert-qa-returning-to-work-after-a-bad-flare",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild",
-      "destination": "/blog/expert-qa-should-i-apply-for-pip-if-my-arthritis-is-mild",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-should-you-start-dmards-at-diagnosis",
-      "destination": "/blog/expert-qa-should-you-start-dmards-at-diagnosis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-gardening-uk",
-      "destination": "/blog/arthritis-and-gardening-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-fatigue-management-uk",
-      "destination": "/blog/arthritis-fatigue-management-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-meal-planning-uk",
-      "destination": "/blog/arthritis-meal-planning-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-pain-relief-natural",
-      "destination": "/blog/arthritis-pain-relief-natural",
-      "statusCode": 301
-    },
-    {
-      "source": "/back-arthritis-exercises-uk",
-      "destination": "/blog/back-arthritis-exercises-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/occupational-therapy-arthritis-uk",
-      "destination": "/blog/occupational-therapy-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/osteoarthritis-symptoms-uk",
-      "destination": "/blog/osteoarthritis-symptoms-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hot-weather-arthritis-management",
-      "destination": "/blog/hot-weather-arthritis-management",
-      "statusCode": 301
-    },
-    {
-      "source": "/walking-aids-arthritis-uk",
-      "destination": "/blog/walking-aids-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/expert-qa-why-did-my-arthritis-come-back",
-      "destination": "/blog/expert-qa-why-did-my-arthritis-come-back",
-      "statusCode": 301
-    },
-    {
-      "source": "/flare-management-pain-spikes",
-      "destination": "/blog/flare-management-pain-spikes",
-      "statusCode": 301
-    },
-    {
-      "source": "/flexible-working-arthritis-pacing",
-      "destination": "/blog/flexible-working-arthritis-pacing",
-      "statusCode": 301
-    },
-    {
-      "source": "/flying-with-arthritis-uk-airports",
-      "destination": "/blog/flying-with-arthritis-uk-airports",
-      "statusCode": 301
-    },
-    {
-      "source": "/gene-therapy-and-arthritis-where-are-we-in-2026",
-      "destination": "/blog/gene-therapy-and-arthritis-where-are-we-in-2026",
-      "statusCode": 301
-    },
-    {
-      "source": "/understanding-frailty-older-adults",
-      "destination": "/blog/understanding-frailty-older-adults",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-sleep-positions-joint-pain",
-      "destination": "/blog/best-sleep-positions-joint-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/ginger-root-natural-anti-inflammatory",
-      "destination": "/blog/ginger-root-natural-anti-inflammatory",
-      "statusCode": 301
-    },
-    {
-      "source": "/glute-bridges-hip-osteoarthritis-guide",
-      "destination": "/blog/glute-bridges-hip-osteoarthritis-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/grants-for-adapting-your-home-with-arthritis",
-      "destination": "/blog/grants-for-adapting-your-home-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/managing-methotrexate-side-effects-practical-tips",
-      "destination": "/blog/managing-methotrexate-side-effects-practical-tips",
-      "statusCode": 301
-    },
-    {
-      "source": "/medication-management-travel-arthritis",
-      "destination": "/blog/medication-management-travel-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/mindfulness-arthritis-beginners",
-      "destination": "/blog/mindfulness-arthritis-beginners",
-      "statusCode": 301
-    },
-    {
-      "source": "/morning-knee-stiffness-30-minutes",
-      "destination": "/blog/morning-knee-stiffness-30-minutes",
-      "statusCode": 301
-    },
-    {
-      "source": "/morning-routine-multi-joint-arthritis",
-      "destination": "/blog/morning-routine-multi-joint-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/nhs-access-to-biologics-how-the-approval-pathway-works",
-      "destination": "/blog/nhs-access-to-biologics-how-the-approval-pathway-works",
-      "statusCode": 301
-    },
-    {
-      "source": "/nsaid-stomach-protection-when-you-need-a-ppi",
-      "destination": "/blog/nsaid-stomach-protection-when-you-need-a-ppi",
-      "statusCode": 301
-    },
-    {
-      "source": "/nsaids-and-arthritis-benefits-risks-and-safer-use",
-      "destination": "/blog/nsaids-and-arthritis-benefits-risks-and-safer-use",
-      "statusCode": 301
-    },
-    {
-      "source": "/oa-vs-ra-comparison",
-      "destination": "/blog/oa-vs-ra-comparison",
-      "statusCode": 301
-    },
-    {
-      "source": "/olive-oil-polyphenols-pain-management",
-      "destination": "/blog/olive-oil-polyphenols-pain-management",
-      "statusCode": 301
-    },
-    {
-      "source": "/pacing-techniques-arthritis-pain",
-      "destination": "/blog/pacing-techniques-arthritis-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/packing-list-arthritis-traveller",
-      "destination": "/blog/packing-list-arthritis-traveller",
-      "statusCode": 301
-    },
-    {
-      "source": "/paracetamol-for-arthritis-pain-what-the-evidence-says",
-      "destination": "/blog/paracetamol-for-arthritis-pain-what-the-evidence-says",
-      "statusCode": 301
-    },
-    {
-      "source": "/parenting-with-arthritis-hacks-for-babies-and-toddlers",
-      "destination": "/blog/parenting-with-arthritis-hacks-for-babies-and-toddlers",
-      "statusCode": 301
-    },
-    {
-      "source": "/pendulum-swings-wall-slides-shoulder",
-      "destination": "/blog/pendulum-swings-wall-slides-shoulder",
-      "statusCode": 301
-    },
-    {
-      "source": "/physiotherapy-arthritis",
-      "destination": "/blog/physiotherapy-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/pip-for-arthritis-how-to-build-a-strong-application",
-      "destination": "/blog/pip-for-arthritis-how-to-build-a-strong-application",
-      "statusCode": 301
-    },
-    {
-      "source": "/pregnancy-and-arthritis-what-uk-guidelines-recommend",
-      "destination": "/blog/pregnancy-and-arthritis-what-uk-guidelines-recommend",
-      "statusCode": 301
-    },
-    {
-      "source": "/prehabilitation-how-pre-op-exercise-speeds-recovery",
-      "destination": "/blog/prehabilitation-how-pre-op-exercise-speeds-recovery",
-      "statusCode": 301
-    },
-    {
-      "source": "/prescription-costs-and-arthritis-nhs-prepayment-certificates",
-      "destination": "/blog/prescription-costs-and-arthritis-nhs-prepayment-certificates",
-      "statusCode": 301
-    },
-    {
-      "source": "/preventing-knee-osteoarthritis-uk",
-      "destination": "/blog/preventing-knee-osteoarthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/private-rheumatology-in-the-uk-when-its-worth-considering",
-      "destination": "/blog/private-rheumatology-in-the-uk-when-its-worth-considering",
-      "statusCode": 301
-    },
-    {
-      "source": "/reasonable-adjustments-that-actually-help",
-      "destination": "/blog/reasonable-adjustments-that-actually-help",
-      "statusCode": 301
-    },
-    {
-      "source": "/relationships-chronic-pain-arthritis",
-      "destination": "/blog/relationships-chronic-pain-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/school-run-survival-for-parents-with-arthritis",
-      "destination": "/blog/school-run-survival-for-parents-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/seasonal-affective-disorder-arthritis",
-      "destination": "/blog/seasonal-affective-disorder-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/should-you-tell-your-employer-about-your-arthritis",
-      "destination": "/blog/should-you-tell-your-employer-about-your-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/shoulder-pain-reaching-ra-vs-oa",
-      "destination": "/blog/shoulder-pain-reaching-ra-vs-oa",
-      "statusCode": 301
-    },
-    {
-      "source": "/standing-desk-arthritis-pros-cons",
-      "destination": "/blog/standing-desk-arthritis-pros-cons",
-      "statusCode": 301
-    },
-    {
-      "source": "/steroid-injections-vs-oral-steroids-when-each-makes-sense",
-      "destination": "/blog/steroid-injections-vs-oral-steroids-when-each-makes-sense",
-      "statusCode": 301
-    },
-    {
-      "source": "/stopping-arthritis-medication-safely-a-step-by-step-guide",
-      "destination": "/blog/stopping-arthritis-medication-safely-a-step-by-step-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/strength-training-on-biologics-is-it-safe",
-      "destination": "/blog/strength-training-on-biologics-is-it-safe",
-      "statusCode": 301
-    },
-    {
-      "source": "/supporting-a-partner-with-arthritis-a-practical-handbook",
-      "destination": "/blog/supporting-a-partner-with-arthritis-a-practical-handbook",
-      "statusCode": 301
-    },
-    {
-      "source": "/swimming-full-body-arthritis",
-      "destination": "/blog/swimming-full-body-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/talking-to-children-about-your-arthritis",
-      "destination": "/blog/talking-to-children-about-your-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/tapering-biologics-what-the-latest-trials-show",
-      "destination": "/blog/tapering-biologics-what-the-latest-trials-show",
-      "statusCode": 301
-    },
-    {
-      "source": "/thumb-base-pain-early-hand-arthritis",
-      "destination": "/blog/thumb-base-pain-early-hand-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/topical-nsaids-often-overlooked-often-effective",
-      "destination": "/blog/topical-nsaids-often-overlooked-often-effective",
-      "statusCode": 301
-    },
-    {
-      "source": "/total-knee-replacement-a-uk-patients-guide-for-2026",
-      "destination": "/blog/total-knee-replacement-a-uk-patients-guide-for-2026",
-      "statusCode": 301
-    },
-    {
-      "source": "/turmeric-curcumin-arthritis-evidence",
-      "destination": "/blog/turmeric-curcumin-arthritis-evidence",
-      "statusCode": 301
-    },
-    {
-      "source": "/universal-credit-and-arthritis-limited-capability-for-work",
-      "destination": "/blog/universal-credit-and-arthritis-limited-capability-for-work",
-      "statusCode": 301
-    },
-    {
-      "source": "/university-with-arthritis-disability-support-and-dsa",
-      "destination": "/blog/university-with-arthritis-disability-support-and-dsa",
-      "statusCode": 301
-    },
-    {
-      "source": "/vitamin-d-arthritis-uk",
-      "destination": "/blog/vitamin-d-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/walking-30-minutes-a-day-while-on-dmards-a-practical-plan",
-      "destination": "/blog/walking-30-minutes-a-day-while-on-dmards-a-practical-plan",
-      "statusCode": 301
-    },
-    {
-      "source": "/weight-management-arthritis-evidence",
-      "destination": "/blog/weight-management-arthritis-evidence",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-sustained-remission-means-in-ra",
-      "destination": "/blog/what-sustained-remission-means-in-ra",
-      "statusCode": 301
-    },
-    {
-      "source": "/why-exercise-makes-your-arthritis-medication-work-better",
-      "destination": "/blog/why-exercise-makes-your-arthritis-medication-work-better",
-      "statusCode": 301
-    },
-    {
-      "source": "/your-workplace-rights-with-arthritis-the-equality-act-2010",
-      "destination": "/blog/your-workplace-rights-with-arthritis-the-equality-act-2010",
-      "statusCode": 301
-    },
-    {
-      "source": "/gadgets-aids-arthritis-uk",
-      "destination": "/blog/gadgets-aids-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/assistive-devices-arthritis-uk",
-      "destination": "/blog/assistive-devices-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-osteoarthritis-frailty-staying-steady-home-uk",
-      "destination": "/blog/knee-osteoarthritis-frailty-staying-steady-home-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-osteoarthritis-frailty-chair-rise-uk",
-      "destination": "/blog/hip-osteoarthritis-frailty-chair-rise-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hand-osteoarthritis-frailty-dressing-cooking-uk",
-      "destination": "/blog/hand-osteoarthritis-frailty-dressing-cooking-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/spinal-osteoarthritis-frailty-standing-pacing-uk",
       "destination": "/blog/spinal-stenosis-oa-frailty-walking-stops-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/shoulder-osteoarthritis-frailty-washing-dressing-uk",
-      "destination": "/blog/shoulder-osteoarthritis-frailty-washing-dressing-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/foot-ankle-osteoarthritis-frailty-indoor-walking-uk",
-      "destination": "/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/neck-osteoarthritis-frailty-balance-looking-down-uk",
-      "destination": "/blog/neck-osteoarthritis-frailty-balance-looking-down-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/thumb-base-osteoarthritis-frailty-daily-grip-uk",
-      "destination": "/blog/thumb-base-osteoarthritis-frailty-daily-grip-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/wrist-osteoarthritis-frailty-walking-aids-uk",
-      "destination": "/blog/wrist-osteoarthritis-frailty-walking-aids-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/elbow-osteoarthritis-frailty-kitchen-tasks-uk",
-      "destination": "/blog/elbow-osteoarthritis-frailty-kitchen-tasks-uk",
       "statusCode": 301
     },
     {
@@ -1943,23 +748,8 @@
       "statusCode": 301
     },
     {
-      "source": "/hip-and-knee-oa-frailty-transfers-uk",
-      "destination": "/blog/hip-and-knee-oa-frailty-transfers-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/midfoot-osteoarthritis-frailty-standing-time-uk",
       "destination": "/blog/foot-ankle-osteoarthritis-frailty-indoor-walking-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-oa-frailty-stairs-banisters-uk",
-      "destination": "/blog/knee-oa-frailty-stairs-banisters-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-oa-frailty-getting-into-car-uk",
-      "destination": "/blog/hip-oa-frailty-getting-into-car-uk",
       "statusCode": 301
     },
     {
@@ -1983,38 +773,8 @@
       "statusCode": 301
     },
     {
-      "source": "/late-onset-ra-frailty-first-months-uk",
-      "destination": "/blog/late-onset-ra-frailty-first-months-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/ra-frailty-older-adults-daily-rhythm-uk",
       "destination": "/blog/late-onset-ra-frailty-first-months-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/ra-fatigue-frailty-energy-envelope-uk",
-      "destination": "/blog/ra-fatigue-frailty-energy-envelope-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/ra-steroids-frailty-infection-watch-uk",
-      "destination": "/blog/ra-steroids-frailty-infection-watch-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/ra-monitoring-older-frail-adults-uk",
-      "destination": "/blog/ra-monitoring-older-frail-adults-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pmr-frailty-morning-stiffness-uk",
-      "destination": "/blog/pmr-frailty-morning-stiffness-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pmr-steroid-taper-frailty-weakness-uk",
-      "destination": "/blog/pmr-steroid-taper-frailty-weakness-uk",
       "statusCode": 301
     },
     {
@@ -2023,48 +783,8 @@
       "statusCode": 301
     },
     {
-      "source": "/gout-winter-dehydration-frailty-uk",
-      "destination": "/blog/gout-winter-dehydration-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/cppd-pseudogout-frailty-sudden-hot-joint-uk",
       "destination": "/blog/pseudogout-cppd-sudden-hot-swollen-joints",
-      "statusCode": 301
-    },
-    {
-      "source": "/psoriatic-arthritis-later-life-frailty-uk",
-      "destination": "/blog/psoriatic-arthritis-later-life-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/inflammatory-arthritis-frailty-flare-week-uk",
-      "destination": "/blog/inflammatory-arthritis-frailty-flare-week-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/osteoporosis-arthritis-frailty-bone-joint-uk",
-      "destination": "/blog/osteoporosis-arthritis-frailty-bone-joint-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/spinal-stenosis-oa-frailty-walking-stops-uk",
-      "destination": "/blog/spinal-stenosis-oa-frailty-walking-stops-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/post-knee-replacement-frailty-rehab-uk",
-      "destination": "/blog/post-knee-replacement-frailty-rehab-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/post-hip-replacement-frailty-home-uk",
-      "destination": "/blog/post-hip-replacement-frailty-home-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/generalised-oa-frailty-whole-body-day-uk",
-      "destination": "/blog/generalised-oa-frailty-whole-body-day-uk",
       "statusCode": 301
     },
     {
@@ -2078,53 +798,13 @@
       "statusCode": 301
     },
     {
-      "source": "/hip-oa-frailty-bed-mobility-uk",
-      "destination": "/blog/hip-oa-frailty-bed-mobility-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/rockwood-clinical-frailty-scale-arthritis-uk",
-      "destination": "/blog/fried-frailty-phenotype-painful-joints-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/fried-frailty-phenotype-painful-joints-uk",
       "destination": "/blog/fried-frailty-phenotype-painful-joints-uk",
       "statusCode": 301
     },
     {
       "source": "/prefrailty-osteoarthritis-early-action-uk",
       "destination": "/blog/fried-frailty-phenotype-painful-joints-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/flare-versus-frailty-arthritis-uk",
-      "destination": "/blog/flare-versus-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/deconditioning-after-arthritis-flare-uk",
-      "destination": "/blog/deconditioning-after-arthritis-flare-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hospital-deconditioning-arthritis-stay-uk",
-      "destination": "/blog/hospital-deconditioning-arthritis-stay-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/multimorbidity-arthritis-frailty-whole-picture-uk",
-      "destination": "/blog/multimorbidity-arthritis-frailty-whole-picture-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/comprehensive-geriatric-assessment-arthritis-uk",
-      "destination": "/blog/comprehensive-geriatric-assessment-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/nhs-frailty-pathway-arthritis-england",
-      "destination": "/blog/nhs-frailty-pathway-arthritis-england",
       "statusCode": 301
     },
     {
@@ -2143,23 +823,8 @@
       "statusCode": 301
     },
     {
-      "source": "/sarcopenia-knee-oa-frailty-overlap-uk",
-      "destination": "/blog/sarcopenia-knee-oa-frailty-overlap-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/fear-of-falling-hip-oa-frailty-uk",
       "destination": "/blog/confidence-after-fall-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/falls-clinic-arthritis-what-to-expect-uk",
-      "destination": "/blog/falls-clinic-arthritis-what-to-expect-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sit-to-stand-practice-frail-arthritis-uk",
-      "destination": "/blog/sit-to-stand-practice-frail-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -2168,53 +833,8 @@
       "statusCode": 301
     },
     {
-      "source": "/balance-painful-feet-frailty-arthritis-uk",
-      "destination": "/blog/balance-painful-feet-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/vision-falls-arthritis-frailty-uk",
-      "destination": "/blog/vision-falls-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/continence-night-trips-arthritis-frailty-uk",
-      "destination": "/blog/continence-night-trips-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/night-lights-arthritis-falls-frailty-uk",
-      "destination": "/blog/night-lights-arthritis-falls-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/seated-strength-frail-osteoarthritis-uk",
-      "destination": "/blog/seated-strength-frail-osteoarthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/chair-based-exercise-ra-frailty-uk",
-      "destination": "/blog/chair-based-exercise-ra-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/tai-chi-balance-arthritis-frailty-uk",
-      "destination": "/blog/tai-chi-balance-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/hydrotherapy-frail-arthritis-uk",
       "destination": "/blog/hydrotherapy-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/community-physio-wait-frail-arthritis-uk",
-      "destination": "/blog/community-physio-wait-frail-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/slow-walking-groups-arthritis-frailty-uk",
-      "destination": "/blog/slow-walking-groups-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2228,33 +848,8 @@
       "statusCode": 301
     },
     {
-      "source": "/reablement-after-discharge-arthritis-uk",
-      "destination": "/blog/reablement-after-discharge-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/walking-stick-vs-frame-arthritis-frailty-uk",
-      "destination": "/blog/walking-stick-vs-frame-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/protein-painful-joints-frailty-uk",
-      "destination": "/blog/protein-painful-joints-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/mediterranean-eating-frail-osteoarthritis-uk",
       "destination": "/blog/mediterranean-diet-arthritis-14-day-plan",
-      "statusCode": 301
-    },
-    {
-      "source": "/vitamin-d-winter-arthritis-frailty-uk",
-      "destination": "/blog/vitamin-d-winter-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/appetite-loss-arthritis-frailty-uk",
-      "destination": "/blog/appetite-loss-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2268,23 +863,8 @@
       "statusCode": 301
     },
     {
-      "source": "/hydration-gout-frailty-older-adults-uk",
-      "destination": "/blog/hydration-gout-frailty-older-adults-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/constipation-pain-medicines-frailty-arthritis-uk",
-      "destination": "/blog/constipation-pain-medicines-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/polypharmacy-arthritis-frailty-review-uk",
       "destination": "/blog/pharmacist-medication-review-frail-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/painkillers-older-adults-arthritis-caution-uk",
-      "destination": "/blog/painkillers-older-adults-arthritis-caution-uk",
       "statusCode": 301
     },
     {
@@ -2298,68 +878,8 @@
       "statusCode": 301
     },
     {
-      "source": "/gabapentinoids-unsteadiness-arthritis-frailty-uk",
-      "destination": "/blog/gabapentinoids-unsteadiness-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/topical-nsaids-frail-hand-knee-oa-uk",
-      "destination": "/blog/topical-nsaids-frail-hand-knee-oa-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/paracetamol-older-frail-arthritis-uk",
       "destination": "/blog/painkillers-older-adults-arthritis-caution-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/steroid-emergency-card-frail-arthritis-uk",
-      "destination": "/blog/steroid-emergency-card-frail-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/methotrexate-older-frail-adults-uk",
-      "destination": "/blog/methotrexate-older-frail-adults-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/bone-protection-steroids-arthritis-frailty-uk",
-      "destination": "/blog/bone-protection-steroids-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pharmacist-medication-review-frail-arthritis-uk",
-      "destination": "/blog/pharmacist-medication-review-frail-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/dosette-boxes-arthritis-frailty-hands-uk",
-      "destination": "/blog/dosette-boxes-arthritis-frailty-hands-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/grab-rails-arthritis-frailty-home-uk",
-      "destination": "/blog/grab-rails-arthritis-frailty-home-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/stairlifts-arthritis-frailty-uk-home",
-      "destination": "/blog/stairlifts-arthritis-frailty-uk-home",
-      "statusCode": 301
-    },
-    {
-      "source": "/wet-rooms-arthritis-frailty-washing-uk",
-      "destination": "/blog/wet-rooms-arthritis-frailty-washing-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/rise-recline-chair-arthritis-frailty-uk",
-      "destination": "/blog/rise-recline-chair-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/kitchen-adaptations-arthritis-frailty-uk",
-      "destination": "/blog/kitchen-adaptations-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2368,58 +888,8 @@
       "statusCode": 301
     },
     {
-      "source": "/disabled-facilities-grant-arthritis-frailty-uk",
-      "destination": "/blog/disabled-facilities-grant-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/care-home-life-arthritis-pain-frailty-uk",
-      "destination": "/blog/care-home-life-arthritis-pain-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sheltered-housing-arthritis-frailty-uk",
-      "destination": "/blog/sheltered-housing-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/pip-arthritis-frailty-honest-uk",
       "destination": "/blog/pip-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/attendance-allowance-arthritis-frailty-uk",
-      "destination": "/blog/attendance-allowance-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/carers-assessment-arthritis-frailty-uk",
-      "destination": "/blog/carers-assessment-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/blue-badge-frailty-arthritis-uk",
-      "destination": "/blog/blue-badge-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/social-care-needs-assessment-arthritis-uk",
-      "destination": "/blog/social-care-needs-assessment-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/depression-osteoarthritis-frailty-uk",
-      "destination": "/blog/depression-osteoarthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/loneliness-arthritis-frailty-social-contact-uk",
-      "destination": "/blog/loneliness-arthritis-frailty-social-contact-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sleep-arthritis-frailty-night-pain-uk",
-      "destination": "/blog/sleep-arthritis-frailty-night-pain-uk",
       "statusCode": 301
     },
     {
@@ -2428,63 +898,8 @@
       "statusCode": 301
     },
     {
-      "source": "/confidence-after-fall-arthritis-frailty-uk",
-      "destination": "/blog/confidence-after-fall-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hospital-stay-arthritis-frailty-what-to-pack-uk",
-      "destination": "/blog/hospital-stay-arthritis-frailty-what-to-pack-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/discharge-planning-arthritis-frailty-uk",
-      "destination": "/blog/discharge-planning-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/rural-living-arthritis-frailty-uk",
-      "destination": "/blog/rural-living-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/high-rise-flat-arthritis-frailty-lifts-uk",
-      "destination": "/blog/high-rise-flat-arthritis-frailty-lifts-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/winter-arthritis-frailty-cold-houses-uk",
-      "destination": "/blog/winter-arthritis-frailty-cold-houses-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/heatwave-arthritis-frailty-hydration-uk",
-      "destination": "/blog/heatwave-arthritis-frailty-hydration-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/community-alarm-arthritis-frailty-uk",
-      "destination": "/blog/community-alarm-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/podiatry-footcare-arthritis-frailty-uk",
-      "destination": "/blog/podiatry-footcare-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/hearing-balance-arthritis-frailty-uk",
       "destination": "/blog/vision-falls-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/dental-care-arthritis-frailty-hands-uk",
-      "destination": "/blog/dental-care-arthritis-frailty-hands-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/skin-pressure-care-arthritis-frailty-uk",
-      "destination": "/blog/skin-pressure-care-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2493,48 +908,8 @@
       "statusCode": 301
     },
     {
-      "source": "/community-strength-classes-frail-oa-uk",
-      "destination": "/blog/community-strength-classes-frail-oa-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/gp-frailty-register-arthritis-uk",
-      "destination": "/blog/gp-frailty-register-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/community-matron-arthritis-frailty-uk",
-      "destination": "/blog/community-matron-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/intermediate-care-arthritis-frailty-uk",
-      "destination": "/blog/intermediate-care-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/day-centres-arthritis-frailty-uk",
-      "destination": "/blog/day-centres-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/befriending-arthritis-frailty-uk",
       "destination": "/blog/loneliness-arthritis-frailty-social-contact-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/grandparenting-arthritis-frailty-uk",
-      "destination": "/blog/grandparenting-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pets-arthritis-frailty-walking-dogs-uk",
-      "destination": "/blog/pets-arthritis-frailty-walking-dogs-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/faith-groups-arthritis-frailty-access-uk",
-      "destination": "/blog/faith-groups-arthritis-frailty-access-uk",
       "statusCode": 301
     },
     {
@@ -2543,93 +918,13 @@
       "statusCode": 301
     },
     {
-      "source": "/community-transport-arthritis-frailty-uk",
-      "destination": "/blog/community-transport-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hospital-appointments-frailty-arthritis-uk",
-      "destination": "/blog/hospital-appointments-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/flu-jab-arthritis-frailty-uk",
-      "destination": "/blog/flu-jab-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/shingles-vaccine-arthritis-frailty-uk",
-      "destination": "/blog/shingles-vaccine-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/covid-winter-arthritis-frailty-uk",
-      "destination": "/blog/covid-winter-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/delirium-hospital-arthritis-frailty-uk",
-      "destination": "/blog/delirium-hospital-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/cognition-arthritis-frailty-remembering-tablets-uk",
       "destination": "/blog/dosette-boxes-arthritis-frailty-hands-uk",
       "statusCode": 301
     },
     {
-      "source": "/uti-confusion-arthritis-frailty-uk",
-      "destination": "/blog/uti-confusion-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/chest-infection-arthritis-frailty-uk",
-      "destination": "/blog/chest-infection-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/heart-failure-arthritis-frailty-overlap-uk",
-      "destination": "/blog/heart-failure-arthritis-frailty-overlap-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/copd-arthritis-frailty-breathlessness-uk",
-      "destination": "/blog/copd-arthritis-frailty-breathlessness-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/diabetes-arthritis-frailty-feet-uk",
-      "destination": "/blog/diabetes-arthritis-frailty-feet-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/ckd-nsaids-arthritis-frailty-uk",
       "destination": "/blog/painkillers-older-adults-arthritis-caution-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/blood-pressure-tablets-falls-arthritis-uk",
-      "destination": "/blog/blood-pressure-tablets-falls-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sleeping-tablets-falls-arthritis-frailty-uk",
-      "destination": "/blog/sleeping-tablets-falls-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/anticholinergic-load-arthritis-frailty-uk",
-      "destination": "/blog/anticholinergic-load-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/direct-payments-arthritis-frailty-uk",
-      "destination": "/blog/direct-payments-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/respite-care-arthritis-frailty-carers-uk",
-      "destination": "/blog/respite-care-arthritis-frailty-carers-uk",
       "statusCode": 301
     },
     {
@@ -2648,26 +943,6 @@
       "statusCode": 301
     },
     {
-      "source": "/community-ot-waiting-arthritis-frailty-uk",
-      "destination": "/blog/community-ot-waiting-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/falls-response-service-arthritis-uk",
-      "destination": "/blog/falls-response-service-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/nine-nine-nine-vs-111-arthritis-frailty-uk",
-      "destination": "/blog/nine-nine-nine-vs-111-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/gp-home-visit-arthritis-frailty-uk",
-      "destination": "/blog/gp-home-visit-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/paramedic-fall-lift-arthritis-uk",
       "destination": "/blog/falls-response-service-arthritis-uk",
       "statusCode": 301
@@ -2675,21 +950,6 @@
     {
       "source": "/occupational-therapist-kitchen-visit-frailty-uk",
       "destination": "/blog/kitchen-adaptations-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/physiotherapy-home-visit-frail-oa-uk",
-      "destination": "/blog/physiotherapy-home-visit-frail-oa-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/speech-swallowing-meals-arthritis-frailty-uk",
-      "destination": "/blog/speech-swallowing-meals-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/vitamin-d-and-falls-arthritis-uk",
-      "destination": "/blog/vitamin-d-and-falls-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -2703,33 +963,8 @@
       "statusCode": 301
     },
     {
-      "source": "/soft-foods-jaw-arthritis-frailty-uk",
-      "destination": "/blog/soft-foods-jaw-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/shopping-online-arthritis-frailty-uk",
-      "destination": "/blog/shopping-online-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/meal-delivery-arthritis-frailty-uk",
-      "destination": "/blog/meal-delivery-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/kettle-safety-arthritis-frailty-uk",
       "destination": "/blog/kitchen-adaptations-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/toilet-frame-arthritis-frailty-uk",
-      "destination": "/blog/toilet-frame-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/commode-night-arthritis-frailty-uk",
-      "destination": "/blog/commode-night-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2748,33 +983,13 @@
       "statusCode": 301
     },
     {
-      "source": "/outdoor-steps-handrails-arthritis-uk",
-      "destination": "/blog/outdoor-steps-handrails-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/ice-snow-arthritis-frailty-uk",
-      "destination": "/blog/ice-snow-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/heat-packs-frail-arthritis-uk",
       "destination": "/blog/heat-versus-ice-frail-arthritis-uk",
       "statusCode": 301
     },
     {
-      "source": "/pacing-housework-arthritis-frailty-uk",
-      "destination": "/blog/pacing-housework-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/pacing-visitors-arthritis-frailty-uk",
       "destination": "/blog/pacing-housework-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/activity-diary-arthritis-frailty-uk",
-      "destination": "/blog/activity-diary-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2788,27 +1003,7 @@
       "statusCode": 301
     },
     {
-      "source": "/carers-how-to-help-without-taking-over-uk",
-      "destination": "/blog/carers-how-to-help-without-taking-over-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/carer-burnout-arthritis-frailty-uk",
-      "destination": "/blog/carer-burnout-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/family-meetings-arthritis-frailty-uk",
-      "destination": "/blog/advance-care-planning-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/lasting-power-of-attorney-arthritis-frailty-uk",
-      "destination": "/blog/lasting-power-of-attorney-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/advance-care-planning-arthritis-frailty-uk",
       "destination": "/blog/advance-care-planning-arthritis-frailty-uk",
       "statusCode": 301
     },
@@ -2818,18 +1013,8 @@
       "statusCode": 301
     },
     {
-      "source": "/end-of-life-joint-pain-frailty-uk",
-      "destination": "/blog/end-of-life-joint-pain-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/spiritual-care-arthritis-frailty-uk",
       "destination": "/blog/faith-groups-arthritis-frailty-access-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/bereavement-arthritis-frailty-living-alone-uk",
-      "destination": "/blog/bereavement-arthritis-frailty-living-alone-uk",
       "statusCode": 301
     },
     {
@@ -2838,43 +1023,13 @@
       "statusCode": 301
     },
     {
-      "source": "/living-alone-falls-plan-arthritis-uk",
-      "destination": "/blog/living-alone-falls-plan-arthritis-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/pendant-alarm-arthritis-swollen-fingers-uk",
       "destination": "/blog/community-alarm-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
-      "source": "/smart-speakers-arthritis-frailty-uk",
-      "destination": "/blog/smart-speakers-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/remote-gp-apps-arthritis-frailty-uk",
-      "destination": "/blog/remote-gp-apps-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/repeat-prescriptions-arthritis-frailty-uk",
-      "destination": "/blog/repeat-prescriptions-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/blood-test-transport-arthritis-frailty-uk",
-      "destination": "/blog/blood-test-transport-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/eye-clinic-day-arthritis-frailty-uk",
       "destination": "/blog/hospital-appointments-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/rheumatology-clinic-frail-older-adult-uk",
-      "destination": "/blog/rheumatology-clinic-frail-older-adult-uk",
       "statusCode": 301
     },
     {
@@ -2888,28 +1043,8 @@
       "statusCode": 301
     },
     {
-      "source": "/pain-clinic-older-frail-arthritis-uk",
-      "destination": "/blog/pain-clinic-older-frail-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/injections-knee-frail-adults-uk",
-      "destination": "/blog/injections-knee-frail-adults-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/joint-replacement-decision-frailty-uk",
-      "destination": "/blog/joint-replacement-decision-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/anaesthetic-risk-arthritis-frailty-uk",
       "destination": "/blog/joint-replacement-decision-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/prehabilitation-frail-arthritis-before-surgery-uk",
-      "destination": "/blog/prehabilitation-frail-arthritis-before-surgery-uk",
       "statusCode": 301
     },
     {
@@ -2918,43 +1053,13 @@
       "statusCode": 301
     },
     {
-      "source": "/wound-care-reaching-arthritis-frailty-uk",
-      "destination": "/blog/wound-care-reaching-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/compression-stockings-hand-oa-frailty-uk",
-      "destination": "/blog/compression-stockings-hand-oa-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/swelling-legs-arthritis-frailty-uk",
       "destination": "/blog/heart-failure-arthritis-frailty-overlap-uk",
       "statusCode": 301
     },
     {
-      "source": "/lymphoedema-arthritis-frailty-uk",
-      "destination": "/blog/lymphoedema-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sleep-apnoea-arthritis-frailty-uk",
-      "destination": "/blog/sleep-apnoea-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/restless-nights-joint-pain-frailty-uk",
       "destination": "/blog/sleep-arthritis-frailty-night-pain-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/naps-versus-inactivity-arthritis-frailty-uk",
-      "destination": "/blog/naps-versus-inactivity-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/morning-stiffness-frailty-routine-uk",
-      "destination": "/blog/morning-stiffness-frailty-routine-uk",
       "statusCode": 301
     },
     {
@@ -2973,23 +1078,8 @@
       "statusCode": 301
     },
     {
-      "source": "/short-breaks-accessible-arthritis-frailty-uk",
-      "destination": "/blog/short-breaks-accessible-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/hospital-parking-walking-frail-arthritis-uk",
       "destination": "/blog/hospital-appointments-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/wheelchair-for-distance-arthritis-frailty-uk",
-      "destination": "/blog/wheelchair-for-distance-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/mobility-scooter-arthritis-frailty-uk",
-      "destination": "/blog/mobility-scooter-arthritis-frailty-uk",
       "statusCode": 301
     },
     {
@@ -2998,33 +1088,8 @@
       "statusCode": 301
     },
     {
-      "source": "/hoist-conversations-family-carers-uk",
-      "destination": "/blog/hoist-conversations-family-carers-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/pressure-cushion-arthritis-frailty-uk",
-      "destination": "/blog/pressure-cushion-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/footwear-indoor-slippers-frailty-arthritis-uk",
-      "destination": "/blog/footwear-indoor-slippers-frailty-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/orthotics-insoles-arthritis-frailty-uk",
-      "destination": "/blog/orthotics-insoles-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/podiatry-nails-diabetes-arthritis-uk",
       "destination": "/blog/diabetes-arthritis-frailty-feet-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/bunions-arthritis-frailty-shoes-uk",
-      "destination": "/blog/bunions-arthritis-frailty-shoes-uk",
       "statusCode": 301
     },
     {
@@ -3043,38 +1108,13 @@
       "statusCode": 301
     },
     {
-      "source": "/downstairs-living-arthritis-frailty-uk",
-      "destination": "/blog/downstairs-living-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/second-hand-equipment-arthritis-frailty-uk",
-      "destination": "/blog/short-term-equipment-loans-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/short-term-equipment-loans-arthritis-uk",
       "destination": "/blog/short-term-equipment-loans-arthritis-uk",
       "statusCode": 301
     },
     {
       "source": "/local-wheelchair-service-arthritis-uk",
       "destination": "/blog/wheelchair-for-distance-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/hand-therapy-frail-ra-uk",
-      "destination": "/blog/hand-therapy-frail-ra-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/splints-night-hand-oa-frailty-uk",
-      "destination": "/blog/splints-night-hand-oa-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/heat-versus-ice-frail-arthritis-uk",
-      "destination": "/blog/heat-versus-ice-frail-arthritis-uk",
       "statusCode": 301
     },
     {
@@ -3088,16 +1128,6 @@
       "statusCode": 301
     },
     {
-      "source": "/talking-therapies-pain-older-arthritis-uk",
-      "destination": "/blog/talking-therapies-pain-older-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/social-prescribing-arthritis-frailty-uk",
-      "destination": "/blog/social-prescribing-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/walking-sport-too-much-frail-arthritis-uk",
       "destination": "/blog/slow-walking-groups-arthritis-frailty-uk",
       "statusCode": 301
@@ -3108,113 +1138,8 @@
       "statusCode": 301
     },
     {
-      "source": "/static-bike-frail-osteoarthritis-uk",
-      "destination": "/blog/static-bike-frail-osteoarthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/nordic-poles-arthritis-frailty-uk",
-      "destination": "/blog/nordic-poles-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/garden-raised-beds-arthritis-frailty-uk",
-      "destination": "/blog/garden-raised-beds-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/allotment-identity-arthritis-frailty-uk",
       "destination": "/blog/garden-raised-beds-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/volunteering-seated-arthritis-frailty-uk",
-      "destination": "/blog/volunteering-seated-arthritis-frailty-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/sex-and-intimacy-with-arthritis",
-      "destination": "/blog/sex-and-intimacy-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-medications-and-sexual-function",
-      "destination": "/blog/arthritis-medications-and-sexual-function",
-      "statusCode": 301
-    },
-    {
-      "source": "/rebuilding-intimacy-after-arthritis-diagnosis",
-      "destination": "/blog/rebuilding-intimacy-after-arthritis-diagnosis",
-      "statusCode": 301
-    },
-    {
-      "source": "/talking-to-your-partner-about-arthritis",
-      "destination": "/blog/talking-to-your-partner-about-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/supporting-a-partner-with-arthritis-strategies",
-      "destination": "/blog/supporting-a-partner-with-arthritis-strategies",
-      "statusCode": 301
-    },
-    {
-      "source": "/caregiver-burnout-warning-signs-prevention",
-      "destination": "/blog/caregiver-burnout-warning-signs-prevention",
-      "statusCode": 301
-    },
-    {
-      "source": "/adult-children-as-caregivers-arthritis",
-      "destination": "/blog/adult-children-as-caregivers-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-fatigue-explained",
-      "destination": "/blog/arthritis-fatigue-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/energy-management-and-pacing-arthritis",
-      "destination": "/blog/energy-management-and-pacing-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/sleep-and-pain-management-arthritis",
-      "destination": "/blog/sleep-and-pain-management-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercise-for-energy-arthritis-fatigue",
-      "destination": "/blog/exercise-for-energy-arthritis-fatigue",
-      "statusCode": 301
-    },
-    {
-      "source": "/turmeric-and-methotrexate-interaction",
-      "destination": "/blog/turmeric-and-methotrexate-interaction",
-      "statusCode": 301
-    },
-    {
-      "source": "/medication-supplement-interactions-arthritis",
-      "destination": "/blog/medication-supplement-interactions-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/anxiety-and-arthritis-management",
-      "destination": "/blog/anxiety-and-arthritis-management",
-      "statusCode": 301
-    },
-    {
-      "source": "/grief-and-loss-after-arthritis-diagnosis",
-      "destination": "/blog/grief-and-loss-after-arthritis-diagnosis",
-      "statusCode": 301
-    },
-    {
-      "source": "/psoriatic-arthritis-vs-rheumatoid-arthritis-tests-treatments",
-      "destination": "/blog/psoriatic-arthritis-vs-rheumatoid-arthritis-tests-treatments",
-      "statusCode": 301
-    },
-    {
-      "source": "/access-to-work-scheme-arthritis-guide",
-      "destination": "/blog/access-to-work-scheme-arthritis-guide",
       "statusCode": 301
     },
     {
@@ -3265,101 +1190,6 @@
     {
       "source": "/impact-stories",
       "destination": "/community",
-      "statusCode": 301
-    },
-    {
-      "source": "/food-drink-and-arthritis-medicines-interactions",
-      "destination": "/blog/food-drink-and-arthritis-medicines-interactions",
-      "statusCode": 301
-    },
-    {
-      "source": "/giant-cell-arteritis-headache-warning-signs",
-      "destination": "/blog/giant-cell-arteritis-headache-warning-signs",
-      "statusCode": 301
-    },
-    {
-      "source": "/leflunomide-for-arthritis-blood-tests-side-effects",
-      "destination": "/blog/leflunomide-for-arthritis-blood-tests-side-effects",
-      "statusCode": 301
-    },
-    {
-      "source": "/septic-arthritis-hot-swollen-joint-emergency",
-      "destination": "/blog/septic-arthritis-hot-swollen-joint-emergency",
-      "statusCode": 301
-    },
-    {
-      "source": "/starting-a-new-arthritis-medicine-questions-to-ask",
-      "destination": "/blog/starting-a-new-arthritis-medicine-questions-to-ask",
-      "statusCode": 301
-    },
-    {
-      "source": "/sulfasalazine-for-arthritis-what-to-expect",
-      "destination": "/blog/sulfasalazine-for-arthritis-what-to-expect",
-      "statusCode": 301
-    },
-    {
-      "source": "/vaccines-on-dmards-and-biologics-uk-guide",
-      "destination": "/blog/vaccines-on-dmards-and-biologics-uk-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-arthritis-is-diagnosed-tests-scans-results",
-      "destination": "/blog/how-arthritis-is-diagnosed-tests-scans-results",
-      "statusCode": 301
-    },
-    {
-      "source": "/joint-protection-easier-everyday-tasks",
-      "destination": "/blog/joint-protection-easier-everyday-tasks",
-      "statusCode": 301
-    },
-    {
-      "source": "/palindromic-rheumatism-joint-attacks-come-and-go",
-      "destination": "/blog/palindromic-rheumatism-joint-attacks-come-and-go",
-      "statusCode": 301
-    },
-    {
-      "source": "/pseudogout-cppd-sudden-hot-swollen-joints",
-      "destination": "/blog/pseudogout-cppd-sudden-hot-swollen-joints",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-and-your-heart-lowering-risk",
-      "destination": "/blog/arthritis-and-your-heart-lowering-risk",
-      "statusCode": 301
-    },
-    {
-      "source": "/carers-allowance-help-if-you-care-for-someone",
-      "destination": "/blog/carers-allowance-help-if-you-care-for-someone",
-      "statusCode": 301
-    },
-    {
-      "source": "/menopause-hrt-and-joint-pain",
-      "destination": "/blog/menopause-hrt-and-joint-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/running-with-arthritis-knees-and-hips",
-      "destination": "/blog/running-with-arthritis-knees-and-hips",
-      "statusCode": 301
-    },
-    {
-      "source": "/sick-pay-fit-notes-time-off-work-arthritis",
-      "destination": "/blog/sick-pay-fit-notes-time-off-work-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/walking-with-arthritis-start-build-up-keep-going",
-      "destination": "/blog/walking-with-arthritis-start-build-up-keep-going",
-      "statusCode": 301
-    },
-    {
-      "source": "/weight-loss-injections-arthritis-wegovy-mounjaro",
-      "destination": "/blog/weight-loss-injections-arthritis-wegovy-mounjaro",
-      "statusCode": 301
-    },
-    {
-      "source": "/your-arthritis-care-team-who-does-what",
-      "destination": "/blog/your-arthritis-care-team-who-does-what",
       "statusCode": 301
     },
     {
@@ -3423,236 +1253,6 @@
       "statusCode": 301
     },
     {
-      "source": "/heat-or-ice-for-arthritis",
-      "destination": "/blog/heat-or-ice-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-pain-tracking-journal-template",
-      "destination": "/blog/arthritis-pain-tracking-journal-template",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-pain-map-by-joint",
-      "destination": "/blog/arthritis-pain-map-by-joint",
-      "statusCode": 301
-    },
-    {
-      "source": "/weather-and-arthritis-pain-explained",
-      "destination": "/blog/weather-and-arthritis-pain-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-fatigue-recovery-guide",
-      "destination": "/blog/arthritis-fatigue-recovery-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-pain-scale-explained",
-      "destination": "/blog/arthritis-pain-scale-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-red-flag-symptoms",
-      "destination": "/blog/arthritis-red-flag-symptoms",
-      "statusCode": 301
-    },
-    {
-      "source": "/emergency-arthritis-flare-checklist",
-      "destination": "/blog/emergency-arthritis-flare-checklist",
-      "statusCode": 301
-    },
-    {
-      "source": "/safe-daily-stretching-routine-arthritis",
-      "destination": "/blog/safe-daily-stretching-routine-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/30-day-arthritis-pain-reduction-challenge",
-      "destination": "/blog/30-day-arthritis-pain-reduction-challenge",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-choose-the-right-exercise-for-arthritis",
-      "destination": "/blog/how-to-choose-the-right-exercise-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/chair-exercises-older-adults-arthritis",
-      "destination": "/blog/chair-exercises-older-adults-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/resistance-band-workouts-arthritis",
-      "destination": "/blog/resistance-band-workouts-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-friendly-gym-guide",
-      "destination": "/blog/arthritis-friendly-gym-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/daily-mobility-routine-arthritis",
-      "destination": "/blog/daily-mobility-routine-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/balance-training-arthritis",
-      "destination": "/blog/balance-training-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/weight-loss-exercise-plan-arthritis",
-      "destination": "/blog/weight-loss-exercise-plan-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/exercise-progression-arthritis",
-      "destination": "/blog/exercise-progression-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/physio-mistakes-to-avoid-arthritis",
-      "destination": "/blog/physio-mistakes-to-avoid-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/motability-scheme-arthritis-uk",
-      "destination": "/blog/motability-scheme-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/workplace-adjustment-letter-templates-arthritis",
-      "destination": "/blog/workplace-adjustment-letter-templates-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/retirement-planning-arthritis-uk",
-      "destination": "/blog/retirement-planning-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/housing-support-arthritis-uk",
-      "destination": "/blog/housing-support-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/plant-based-diet-arthritis-evidence",
-      "destination": "/blog/plant-based-diet-arthritis-evidence",
-      "statusCode": 301
-    },
-    {
-      "source": "/protein-requirements-arthritis-uk",
-      "destination": "/blog/protein-requirements-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-breakfast-for-arthritis-uk",
-      "destination": "/blog/best-breakfast-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/rheumatology-appointment-what-to-expect-uk",
-      "destination": "/blog/rheumatology-appointment-what-to-expect-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/preparing-for-joint-replacement-uk",
-      "destination": "/blog/preparing-for-joint-replacement-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/questions-to-ask-your-consultant-arthritis",
-      "destination": "/blog/questions-to-ask-your-consultant-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/mri-scan-arthritis-explained",
-      "destination": "/blog/mri-scan-arthritis-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/x-ray-arthritis-explained",
-      "destination": "/blog/x-ray-arthritis-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-blood-tests-explained-uk",
-      "destination": "/blog/arthritis-blood-tests-explained-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-nhs-referrals-work-arthritis",
-      "destination": "/blog/how-nhs-referrals-work-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/nhs-arthritis-pathways-explained",
-      "destination": "/blog/nhs-arthritis-pathways-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/private-treatment-costs-uk-arthritis",
-      "destination": "/blog/private-treatment-costs-uk-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/travel-insurance-arthritis-uk",
-      "destination": "/blog/travel-insurance-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/cooking-with-arthritis-uk",
-      "destination": "/blog/cooking-with-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/parenting-with-arthritis-uk",
-      "destination": "/blog/parenting-with-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-symptoms-what-to-do-next",
-      "destination": "/blog/arthritis-symptoms-what-to-do-next",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-flare-early-warning-signs",
-      "destination": "/blog/arthritis-flare-early-warning-signs",
-      "statusCode": 301
-    },
-    {
-      "source": "/daily-arthritis-planner-printable",
-      "destination": "/blog/daily-arthritis-planner-printable",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-mattress-for-arthritis-uk",
-      "destination": "/blog/best-mattress-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/ask-the-physio-arthritis",
-      "destination": "/blog/ask-the-physio-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-roadmaps-uk",
-      "destination": "/blog/arthritis-roadmaps-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/cauda-equina-warning-signs-uk",
-      "destination": "/blog/cauda-equina-warning-signs-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/inclusive-arthritis-frailty-support-plan-uk",
-      "destination": "/blog/inclusive-arthritis-frailty-support-plan-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/lwa-archive-what-is-arthritis",
       "destination": "/conditions/arthritis",
       "statusCode": 301
@@ -3669,22 +1269,22 @@
     },
     {
       "source": "/lwa-archive-types-of-arthritis",
-      "destination": "/blog/lwa-archive-types-of-arthritis",
+      "destination": "/blog/types-of-arthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-what-causes-arthritis",
-      "destination": "/blog/lwa-archive-what-causes-arthritis",
+      "destination": "/blog/what-causes-arthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-is-arthritis-hereditary",
-      "destination": "/blog/lwa-archive-is-arthritis-hereditary",
+      "destination": "/blog/is-arthritis-hereditary",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-can-arthritis-be-prevented",
-      "destination": "/blog/lwa-archive-can-arthritis-be-prevented",
+      "destination": "/blog/can-arthritis-be-prevented",
       "statusCode": 301
     },
     {
@@ -3694,17 +1294,17 @@
     },
     {
       "source": "/lwa-archive-living-well-with-arthritis",
-      "destination": "/blog/lwa-archive-daily-living-tips-for-arthritis",
+      "destination": "/blog/daily-living-tips-for-arthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-arthritis-myths-vs-facts",
-      "destination": "/blog/lwa-archive-arthritis-myths-vs-facts",
+      "destination": "/blog/arthritis-myths-vs-facts",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-what-is-rheumatoid-arthritis",
-      "destination": "/blog/lwa-archive-what-is-rheumatoid-arthritis",
+      "destination": "/blog/what-is-rheumatoid-arthritis",
       "statusCode": 301
     },
     {
@@ -3714,7 +1314,7 @@
     },
     {
       "source": "/lwa-archive-rheumatoid-arthritis-diagnosis",
-      "destination": "/blog/lwa-archive-rheumatoid-arthritis-diagnosis",
+      "destination": "/blog/rheumatoid-arthritis-diagnosis",
       "statusCode": 301
     },
     {
@@ -3724,12 +1324,12 @@
     },
     {
       "source": "/lwa-archive-rheumatoid-arthritis-treatment",
-      "destination": "/blog/lwa-archive-rheumatoid-arthritis-treatment",
+      "destination": "/blog/rheumatoid-arthritis-treatment",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-best-exercise-for-rheumatoid-arthritis",
-      "destination": "/blog/lwa-archive-best-exercise-for-rheumatoid-arthritis",
+      "destination": "/blog/best-exercise-for-rheumatoid-arthritis",
       "statusCode": 301
     },
     {
@@ -3749,7 +1349,7 @@
     },
     {
       "source": "/lwa-archive-long-term-outlook-for-rheumatoid-arthritis",
-      "destination": "/blog/lwa-archive-long-term-outlook-for-rheumatoid-arthritis",
+      "destination": "/blog/long-term-outlook-for-rheumatoid-arthritis",
       "statusCode": 301
     },
     {
@@ -3759,7 +1359,7 @@
     },
     {
       "source": "/lwa-archive-knee-osteoarthritis",
-      "destination": "/blog/lwa-archive-knee-osteoarthritis",
+      "destination": "/blog/knee-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -3769,17 +1369,17 @@
     },
     {
       "source": "/lwa-archive-shoulder-osteoarthritis",
-      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-hand-osteoarthritis",
-      "destination": "/blog/lwa-archive-hand-osteoarthritis",
+      "destination": "/blog/hand-osteoarthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-neck-arthritis",
-      "destination": "/blog/lwa-archive-neck-arthritis",
+      "destination": "/blog/neck-arthritis",
       "statusCode": 301
     },
     {
@@ -3804,12 +1404,12 @@
     },
     {
       "source": "/lwa-archive-joint-pain-and-arthritis",
-      "destination": "/blog/lwa-archive-joint-pain-and-arthritis",
+      "destination": "/blog/joint-pain-and-arthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-joint-swelling",
-      "destination": "/blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
+      "destination": "/blog/sudden-joint-swelling-causes-and-when-to-seek-help",
       "statusCode": 301
     },
     {
@@ -3819,7 +1419,7 @@
     },
     {
       "source": "/lwa-archive-clicking-joints",
-      "destination": "/blog/lwa-archive-clicking-joints",
+      "destination": "/blog/clicking-joints",
       "statusCode": 301
     },
     {
@@ -3829,7 +1429,7 @@
     },
     {
       "source": "/lwa-archive-reduced-mobility",
-      "destination": "/blog/lwa-archive-reduced-mobility",
+      "destination": "/blog/reduced-mobility",
       "statusCode": 301
     },
     {
@@ -3839,7 +1439,7 @@
     },
     {
       "source": "/lwa-archive-inflammation-and-arthritis",
-      "destination": "/blog/lwa-archive-inflammation-and-arthritis",
+      "destination": "/blog/inflammation-and-arthritis",
       "statusCode": 301
     },
     {
@@ -3894,7 +1494,7 @@
     },
     {
       "source": "/lwa-archive-new-treatments-for-arthritis",
-      "destination": "/blog/lwa-archive-new-treatments-for-arthritis",
+      "destination": "/blog/new-treatments-for-arthritis",
       "statusCode": 301
     },
     {
@@ -3959,7 +1559,7 @@
     },
     {
       "source": "/lwa-archive-massage-for-arthritis",
-      "destination": "/blog/lwa-archive-massage-for-arthritis",
+      "destination": "/blog/massage-for-arthritis",
       "statusCode": 301
     },
     {
@@ -3979,12 +1579,12 @@
     },
     {
       "source": "/lwa-archive-pilates-for-arthritis",
-      "destination": "/blog/lwa-archive-pilates-for-arthritis",
+      "destination": "/blog/pilates-for-arthritis",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-acupuncture-for-arthritis",
-      "destination": "/blog/lwa-archive-acupuncture-for-arthritis",
+      "destination": "/blog/acupuncture-for-arthritis",
       "statusCode": 301
     },
     {
@@ -4059,7 +1659,7 @@
     },
     {
       "source": "/lwa-archive-disability-living-allowance-and-arthritis",
-      "destination": "/blog/lwa-archive-disability-living-allowance-and-arthritis",
+      "destination": "/blog/disability-living-allowance-and-arthritis",
       "statusCode": 301
     },
     {
@@ -4099,7 +1699,7 @@
     },
     {
       "source": "/lwa-archive-daily-living-tips-for-arthritis",
-      "destination": "/blog/lwa-archive-daily-living-tips-for-arthritis",
+      "destination": "/blog/daily-living-tips-for-arthritis",
       "statusCode": 301
     },
     {
@@ -4149,7 +1749,7 @@
     },
     {
       "source": "/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
-      "destination": "/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "destination": "/blog/fibromyalgia-symptoms-causes-diagnosis-and-treatment",
       "statusCode": 301
     },
     {
@@ -4159,17 +1759,17 @@
     },
     {
       "source": "/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
-      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-reactive-arthritis-causes-symptoms-and-recovery",
-      "destination": "/blog/lwa-archive-reactive-arthritis-causes-symptoms-and-recovery",
+      "destination": "/blog/reactive-arthritis-causes-symptoms-and-recovery",
       "statusCode": 301
     },
     {
@@ -4184,17 +1784,17 @@
     },
     {
       "source": "/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms",
-      "destination": "/blog/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms",
+      "destination": "/blog/lupus-and-arthritis-understanding-joint-symptoms",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
-      "destination": "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
+      "destination": "/blog/osteoporosis-vs-arthritis-what-s-the-difference",
       "statusCode": 301
     },
     {
@@ -4209,17 +1809,17 @@
     },
     {
       "source": "/lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks",
-      "destination": "/blog/lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks",
+      "destination": "/blog/fractures-and-arthritis-understanding-bone-injury-risks",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
-      "destination": "/blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
+      "destination": "/blog/sudden-joint-swelling-causes-and-when-to-seek-help",
       "statusCode": 301
     },
     {
       "source": "/lwa-archive-when-should-you-see-a-gp-about-arthritis",
-      "destination": "/blog/lwa-archive-when-should-you-see-a-gp-about-arthritis",
+      "destination": "/blog/when-should-you-see-a-gp-about-arthritis",
       "statusCode": 301
     },
     {
@@ -4229,7 +1829,7 @@
     },
     {
       "source": "/lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know",
-      "destination": "/blog/lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know",
+      "destination": "/blog/steroid-side-effects-what-people-with-arthritis-should-know",
       "statusCode": 301
     },
     {
@@ -4238,23 +1838,8 @@
       "statusCode": 301
     },
     {
-      "source": "/lwa-archive-falls-prevention-for-people-living-with-arthritis",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
-      "statusCode": 301
-    },
-    {
       "source": "/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence",
-      "destination": "/blog/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-hows-life-living-with-arthritis",
-      "destination": "/blog/arthritis-hows-life-living-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-support-refugees-diverse-communities",
-      "destination": "/blog/arthritis-support-refugees-diverse-communities",
+      "destination": "/blog/frailty-and-arthritis-maintaining-strength-mobility-and-independence",
       "statusCode": 301
     },
     {
@@ -4688,11 +2273,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis",
-      "destination": "/blog/preventing-falls-guide-frail-adults",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/lwa-archive-blue-badge-scheme-and-arthritis",
       "destination": "/blog/blue-badge-frailty-arthritis-uk",
       "statusCode": 301
@@ -4734,32 +2314,12 @@
     },
     {
       "source": "/blog/lwa-archive-living-well-with-arthritis",
-      "destination": "/blog/lwa-archive-daily-living-tips-for-arthritis",
+      "destination": "/blog/daily-living-tips-for-arthritis",
       "statusCode": 301
     },
     {
       "source": "/blog/lwa-archive-joint-swelling",
-      "destination": "/blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-exercise-for-beginners",
-      "destination": "/blog/arthritis-exercise-for-beginners",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-exercise-programme",
-      "destination": "/blog/arthritis-exercise-programme",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-health-guides",
-      "destination": "/blog/arthritis-health-guides",
-      "statusCode": 301
-    },
-    {
-      "source": "/gentle-exercises-for-arthritis",
-      "destination": "/blog/gentle-exercises-for-arthritis",
+      "destination": "/blog/sudden-joint-swelling-causes-and-when-to-seek-help",
       "statusCode": 301
     },
     {
@@ -5763,11 +3323,6 @@
       "statusCode": 301
     },
     {
-      "source": "/downloads/arthritis-starter-guide-preview.pdf",
-      "destination": "/arthritis-starter-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/diet",
       "destination": "/guides/diet",
       "statusCode": 301
@@ -6263,28 +3818,23 @@
       "statusCode": 301
     },
     {
-      "source": "/arthritis-pain-management-day-by-day",
-      "destination": "/blog/arthritis-pain-management-day-by-day",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/all-over-body-pain-possible-causes",
       "destination": "/blog/arthritis-symptoms-what-to-do-next",
       "statusCode": 301
     },
     {
       "source": "/blog/ankylosing-spondylitis-in-men-signs-and-age-of-onset",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
       "source": "/blog/ankylosing-spondylitis-meaning-and-symptoms",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
       "source": "/blog/ankylosing-spondylitis-stages-is-there-a-stage-4",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
@@ -6299,7 +3849,7 @@
     },
     {
       "source": "/blog/arthritis-in-the-shoulder-symptoms-and-treatment",
-      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -6319,7 +3869,7 @@
     },
     {
       "source": "/blog/dla-for-arthritis-uk",
-      "destination": "/blog/lwa-archive-disability-living-allowance-and-arthritis",
+      "destination": "/blog/disability-living-allowance-and-arthritis",
       "statusCode": 301
     },
     {
@@ -6339,7 +3889,7 @@
     },
     {
       "source": "/blog/enthesitis-and-arthritis-why-tendon-attachments-hurt",
-      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
       "statusCode": 301
     },
     {
@@ -6364,7 +3914,7 @@
     },
     {
       "source": "/blog/how-is-fibromyalgia-diagnosed",
-      "destination": "/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "destination": "/blog/fibromyalgia-symptoms-causes-diagnosis-and-treatment",
       "statusCode": 301
     },
     {
@@ -6404,7 +3954,7 @@
     },
     {
       "source": "/blog/polymyalgia-rheumatica-alternatives-and-safe-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
@@ -6419,17 +3969,17 @@
     },
     {
       "source": "/blog/psoriatic-arthritis-in-the-uk-symptoms-and-support",
-      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
       "statusCode": 301
     },
     {
       "source": "/blog/shoulder-pain-causes-treatment",
-      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
       "statusCode": 301
     },
     {
       "source": "/blog/spondylitis-and-lower-back-pain-recognising-inflammation",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
@@ -6470,26 +4020,6 @@
     {
       "source": "/blog/what-causes-gout",
       "destination": "/blog/gout-symptoms-treatment-self-management",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-low-impact-exercises",
-      "destination": "/blog/best-low-impact-exercises",
-      "statusCode": 301
-    },
-    {
-      "source": "/morning-stiffness-with-arthritis",
-      "destination": "/blog/morning-stiffness-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/walking-with-arthritis",
-      "destination": "/blog/walking-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-makes-arthritis-pain-worse",
-      "destination": "/blog/what-makes-arthritis-pain-worse",
       "statusCode": 301
     },
     {
@@ -7058,11 +4588,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/what-is-rheumatoid-arthritis",
-      "destination": "/faq/what-is-rheumatoid-arthritis",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/what-is-juvenile-arthritis",
       "destination": "/faq/what-is-juvenile-arthritis",
       "statusCode": 301
@@ -7558,11 +5083,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/can-arthritis-be-prevented",
-      "destination": "/guides/can-arthritis-be-prevented",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/newly-diagnosed-rheumatoid-arthritis",
       "destination": "/guides/newly-diagnosed-rheumatoid-arthritis",
       "statusCode": 301
@@ -7590,86 +5110,6 @@
     {
       "source": "/blog/carer-support-arthritis-uk",
       "destination": "/guides/carer-support-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-in-both-knees-daily-movement",
-      "destination": "/blog/arthritis-in-both-knees-daily-movement",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-in-multiple-joints-what-it-could-mean",
-      "destination": "/blog/arthritis-in-multiple-joints-what-it-could-mean",
-      "statusCode": 301
-    },
-    {
-      "source": "/balance-exercises-older-adults-arthritis",
-      "destination": "/blog/balance-exercises-older-adults-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/bed-exercises-for-arthritis-pain-and-limited-mobility",
-      "destination": "/blog/bed-exercises-for-arthritis-pain-and-limited-mobility",
-      "statusCode": 301
-    },
-    {
-      "source": "/chair-exercises-for-arthritis-at-home",
-      "destination": "/blog/chair-exercises-for-arthritis-at-home",
-      "statusCode": 301
-    },
-    {
-      "source": "/elbow-arthritis-exercises-and-pain-relief-guide",
-      "destination": "/blog/elbow-arthritis-exercises-and-pain-relief-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/hand-exercises-for-arthritis-simple-daily-routine",
-      "destination": "/blog/hand-exercises-for-arthritis-simple-daily-routine",
-      "statusCode": 301
-    },
-    {
-      "source": "/hip-mobility-exercises-for-arthritis",
-      "destination": "/blog/hip-mobility-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/jaw-arthritis-symptoms-eating-tips-and-treatment-options",
-      "destination": "/blog/jaw-arthritis-symptoms-eating-tips-and-treatment-options",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-strengthening-exercises-for-arthritis",
-      "destination": "/blog/knee-strengthening-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/morning-exercises-for-arthritis-stiffness",
-      "destination": "/blog/morning-exercises-for-arthritis-stiffness",
-      "statusCode": 301
-    },
-    {
-      "source": "/shoulder-mobility-exercises-for-arthritis",
-      "destination": "/blog/shoulder-mobility-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/strength-training-with-arthritis-is-it-safe",
-      "destination": "/blog/strength-training-with-arthritis-is-it-safe",
-      "statusCode": 301
-    },
-    {
-      "source": "/stretching-with-arthritis-safe-beginner-routine",
-      "destination": "/blog/stretching-with-arthritis-safe-beginner-routine",
-      "statusCode": 301
-    },
-    {
-      "source": "/swollen-joints-arthritis-or-something-else",
-      "destination": "/blog/swollen-joints-arthritis-or-something-else",
-      "statusCode": 301
-    },
-    {
-      "source": "/toe-arthritis-symptoms-causes-and-daily-management",
-      "destination": "/blog/toe-arthritis-symptoms-causes-and-daily-management",
       "statusCode": 301
     },
     {
@@ -7715,46 +5155,6 @@
     {
       "source": "/blog/supporting-someone-with-arthritis",
       "destination": "/guides/supporting-someone-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/anti-inflammatory-shopping-list-for-arthritis-uk",
-      "destination": "/blog/anti-inflammatory-shopping-list-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/budget-friendly-arthritis-diet-plan-uk-families",
-      "destination": "/blog/budget-friendly-arthritis-diet-plan-uk-families",
-      "statusCode": 301
-    },
-    {
-      "source": "/collagen-for-arthritis",
-      "destination": "/blog/collagen-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/easy-meals-arthritis-hands-hurt",
-      "destination": "/blog/easy-meals-arthritis-hands-hurt",
-      "statusCode": 301
-    },
-    {
-      "source": "/magnesium-for-arthritis",
-      "destination": "/blog/magnesium-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/meal-prep-ideas-for-people-with-arthritis",
-      "destination": "/blog/meal-prep-ideas-for-people-with-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/vitamin-d-and-arthritis-why-it-matters-uk",
-      "destination": "/blog/vitamin-d-and-arthritis-why-it-matters-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/what-causes-arthritis",
-      "destination": "/faq/what-causes-arthritis",
       "statusCode": 301
     },
     {
@@ -7828,98 +5228,8 @@
       "statusCode": 301
     },
     {
-      "source": "/what-to-do-after-exercise-arthritis-pain-flares",
-      "destination": "/blog/what-to-do-after-exercise-arthritis-pain-flares",
-      "statusCode": 301
-    },
-    {
-      "source": "/worst-drinks-for-arthritis-inflammation",
-      "destination": "/blog/worst-drinks-for-arthritis-inflammation",
-      "statusCode": 301
-    },
-    {
-      "source": "/healthy-habits-living-well-arthritis-ageing-uk",
-      "destination": "/blog/healthy-habits-living-well-arthritis-ageing-uk",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/anti-inflammatory-shopping-list-uk",
       "destination": "/blog/anti-inflammatory-shopping-list-for-arthritis-uk",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-guidance-written-for-your-situation",
-      "destination": "/blog/arthritis-guidance-written-for-your-situation",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-arthritis-information-resources-online",
-      "destination": "/blog/best-arthritis-information-resources-online",
-      "statusCode": 301
-    },
-    {
-      "source": "/evidence-based-guides-arthritis-pain-relief-options",
-      "destination": "/blog/evidence-based-guides-arthritis-pain-relief-options",
-      "statusCode": 301
-    },
-    {
-      "source": "/evidence-based-resources-frailty",
-      "destination": "/blog/evidence-based-resources-frailty",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides-arthritis-benefits-financial-support",
-      "destination": "/blog/guides-arthritis-benefits-financial-support",
-      "statusCode": 301
-    },
-    {
-      "source": "/online-guides-arthritis-treatments-plain-english",
-      "destination": "/blog/online-guides-arthritis-treatments-plain-english",
-      "statusCode": 301
-    },
-    {
-      "source": "/practical-everyday-tips-arthritis",
-      "destination": "/blog/practical-everyday-tips-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/reliable-websites-arthritis-pain-guidance",
-      "destination": "/blog/reliable-websites-arthritis-pain-guidance",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources-understanding-arthritis-symptoms",
-      "destination": "/blog/resources-understanding-arthritis-symptoms",
-      "statusCode": 301
-    },
-    {
-      "source": "/safe-arthritis-exercises-at-home",
-      "destination": "/blog/safe-arthritis-exercises-at-home",
-      "statusCode": 301
-    },
-    {
-      "source": "/site-for-arthritis-exercise-pain-benefits-guidance",
-      "destination": "/blog/site-for-arthritis-exercise-pain-benefits-guidance",
-      "statusCode": 301
-    },
-    {
-      "source": "/step-by-step-arthritis-pain-relief-advice",
-      "destination": "/blog/step-by-step-arthritis-pain-relief-advice",
-      "statusCode": 301
-    },
-    {
-      "source": "/trustworthy-arthritis-self-management-guides",
-      "destination": "/blog/trustworthy-arthritis-self-management-guides",
-      "statusCode": 301
-    },
-    {
-      "source": "/uk-specific-daily-living-advice-resource",
-      "destination": "/blog/uk-specific-daily-living-advice-resource",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-to-read-if-nobody-understands-your-arthritis",
-      "destination": "/blog/what-to-read-if-nobody-understands-your-arthritis",
       "statusCode": 301
     },
     {
@@ -7935,11 +5245,6 @@
     {
       "source": "/blog/lwa-archive-what-is-arthritis",
       "destination": "/conditions/arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/can-you-claim-pip-for-osteoarthritis",
-      "destination": "/blog/can-you-claim-pip-for-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -7965,81 +5270,6 @@
     {
       "source": "/blog/arthritis-treatment",
       "destination": "/conditions/arthritis-treatment",
-      "statusCode": 301
-    },
-    {
-      "source": "/virtual-physiotherapy-for-arthritis-how-it-works",
-      "destination": "/blog/virtual-physiotherapy-for-arthritis-how-it-works",
-      "statusCode": 301
-    },
-    {
-      "source": "/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
-      "destination": "/blog/mediterranean-diet-for-arthritis-does-it-help-joint-pain",
-      "statusCode": 301
-    },
-    {
-      "source": "/can-arthritis-go-away-on-its-own",
-      "destination": "/blog/can-arthritis-go-away-on-its-own",
-      "statusCode": 301
-    },
-    {
-      "source": "/can-arthritis-be-reversed-or-cured",
-      "destination": "/blog/can-arthritis-be-reversed-or-cured",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-treatment-for-rheumatoid-arthritis-uk-guide",
-      "destination": "/blog/best-treatment-for-rheumatoid-arthritis-uk-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-treatment-for-osteoarthritis-uk-guide",
-      "destination": "/blog/best-treatment-for-osteoarthritis-uk-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-pain-relief-for-arthritis-practical-uk-guide",
-      "destination": "/blog/best-pain-relief-for-arthritis-practical-uk-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide",
-      "destination": "/blog/arthritis-diet-plan-7-day-anti-inflammatory-meal-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored",
-      "destination": "/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored",
-      "statusCode": 301
-    },
-    {
-      "source": "/can-physiotherapy-help-arthritis",
-      "destination": "/blog/can-physiotherapy-help-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-low-impact-exercises-for-arthritis",
-      "destination": "/blog/best-low-impact-exercises-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/best-anti-inflammatory-foods-for-arthritis",
-      "destination": "/blog/best-anti-inflammatory-foods-for-arthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/knee-arthritis-exercises-what-to-do-and-avoid",
-      "destination": "/blog/knee-arthritis-exercises-what-to-do-and-avoid",
-      "statusCode": 301
-    },
-    {
-      "source": "/foods-to-avoid-with-arthritis-practical-guide",
-      "destination": "/blog/foods-to-avoid-with-arthritis-practical-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/gout-symptoms-treatment-self-management",
-      "destination": "/blog/gout-symptoms-treatment-self-management",
       "statusCode": 301
     },
     {
@@ -8199,17 +5429,17 @@
     },
     {
       "source": "/ankylosing-spondylitis-in-men-signs-and-age-of-onset",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
       "source": "/ankylosing-spondylitis-meaning-and-symptoms",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
       "source": "/ankylosing-spondylitis-stages-is-there-a-stage-4",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
@@ -8224,7 +5454,7 @@
     },
     {
       "source": "/arthritis-in-the-shoulder-symptoms-and-treatment",
-      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
       "statusCode": 301
     },
     {
@@ -8244,7 +5474,7 @@
     },
     {
       "source": "/dla-for-arthritis-uk",
-      "destination": "/blog/lwa-archive-disability-living-allowance-and-arthritis",
+      "destination": "/blog/disability-living-allowance-and-arthritis",
       "statusCode": 301
     },
     {
@@ -8264,7 +5494,7 @@
     },
     {
       "source": "/enthesitis-and-arthritis-why-tendon-attachments-hurt",
-      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
       "statusCode": 301
     },
     {
@@ -8289,7 +5519,7 @@
     },
     {
       "source": "/how-is-fibromyalgia-diagnosed",
-      "destination": "/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "destination": "/blog/fibromyalgia-symptoms-causes-diagnosis-and-treatment",
       "statusCode": 301
     },
     {
@@ -8329,7 +5559,7 @@
     },
     {
       "source": "/polymyalgia-rheumatica-alternatives-and-safe-treatment",
-      "destination": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
       "statusCode": 301
     },
     {
@@ -8344,17 +5574,17 @@
     },
     {
       "source": "/psoriatic-arthritis-in-the-uk-symptoms-and-support",
-      "destination": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
       "statusCode": 301
     },
     {
       "source": "/shoulder-pain-causes-treatment",
-      "destination": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
       "statusCode": 301
     },
     {
       "source": "/spondylitis-and-lower-back-pain-recognising-inflammation",
-      "destination": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
@@ -8458,11 +5688,6 @@
       "statusCode": 301
     },
     {
-      "source": "/what-is-attendance-allowance",
-      "destination": "/blog/what-is-attendance-allowance",
-      "statusCode": 301
-    },
-    {
       "source": "/cart",
       "destination": "/supplements",
       "statusCode": 301
@@ -8490,21 +5715,6 @@
     {
       "source": "/conditions/calcific-tendinitis",
       "destination": "/conditions/calcific-periarthritis",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-is-dish",
-      "destination": "/blog/what-is-dish",
-      "statusCode": 301
-    },
-    {
-      "source": "/why-is-sugar-unhealthy",
-      "destination": "/blog/why-is-sugar-unhealthy",
-      "statusCode": 301
-    },
-    {
-      "source": "/fatigue-and-sjogrens-disease",
-      "destination": "/blog/fatigue-and-sjogrens-disease",
       "statusCode": 301
     },
     {
@@ -8548,38 +5758,1303 @@
       "statusCode": 301
     },
     {
-      "source": "/dexa-scan-results-t-scores-explained",
-      "destination": "/blog/dexa-scan-results-t-scores-explained",
+      "source": "/blog/lwa-archive-acupuncture-for-arthritis",
+      "destination": "/blog/acupuncture-for-arthritis",
       "statusCode": 301
     },
     {
-      "source": "/living-with-osteopenia-strength-balance-exercises",
-      "destination": "/blog/living-with-osteopenia-strength-balance-exercises",
+      "source": "/blog/lwa-archive-ankylosing-spondylitis-symptoms-and-management",
+      "destination": "/blog/ankylosing-spondylitis-symptoms-and-management",
       "statusCode": 301
     },
     {
-      "source": "/osteopenia-food-calcium-vitamin-d",
-      "destination": "/blog/osteopenia-food-calcium-vitamin-d",
+      "source": "/blog/lwa-archive-arthritis-myths-vs-facts",
+      "destination": "/blog/arthritis-myths-vs-facts",
       "statusCode": 301
     },
     {
-      "source": "/osteopenia-or-osteoporosis-difference",
-      "destination": "/blog/osteopenia-or-osteoporosis-difference",
+      "source": "/blog/lwa-archive-best-exercise-for-rheumatoid-arthritis",
+      "destination": "/blog/best-exercise-for-rheumatoid-arthritis",
       "statusCode": 301
     },
     {
-      "source": "/osteopenia-questions-to-ask-at-appointment",
-      "destination": "/blog/osteopenia-questions-to-ask-at-appointment",
+      "source": "/blog/lwa-archive-can-arthritis-be-prevented",
+      "destination": "/blog/can-arthritis-be-prevented",
       "statusCode": 301
     },
     {
-      "source": "/osteoporosis-after-broken-bone-fracture-liaison-service",
-      "destination": "/blog/osteoporosis-after-broken-bone-fracture-liaison-service",
+      "source": "/blog/lwa-archive-clicking-joints",
+      "destination": "/blog/clicking-joints",
       "statusCode": 301
     },
     {
-      "source": "/what-is-osteopenia",
-      "destination": "/blog/what-is-osteopenia",
+      "source": "/blog/lwa-archive-daily-living-tips-for-arthritis",
+      "destination": "/blog/daily-living-tips-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-disability-living-allowance-and-arthritis",
+      "destination": "/blog/disability-living-allowance-and-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "destination": "/blog/fibromyalgia-symptoms-causes-diagnosis-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-fractures-and-arthritis-understanding-bone-injury-risks",
+      "destination": "/blog/fractures-and-arthritis-understanding-bone-injury-risks",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-frailty-and-arthritis-maintaining-strength-mobility-and-independence",
+      "destination": "/blog/frailty-and-arthritis-maintaining-strength-mobility-and-independence",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-hand-osteoarthritis",
+      "destination": "/blog/hand-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-inflammation-and-arthritis",
+      "destination": "/blog/inflammation-and-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-is-arthritis-hereditary",
+      "destination": "/blog/is-arthritis-hereditary",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-joint-pain-and-arthritis",
+      "destination": "/blog/joint-pain-and-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-knee-osteoarthritis",
+      "destination": "/blog/knee-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-long-term-outlook-for-rheumatoid-arthritis",
+      "destination": "/blog/long-term-outlook-for-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms",
+      "destination": "/blog/lupus-and-arthritis-understanding-joint-symptoms",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-massage-for-arthritis",
+      "destination": "/blog/massage-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-neck-arthritis",
+      "destination": "/blog/neck-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-new-treatments-for-arthritis",
+      "destination": "/blog/new-treatments-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
+      "destination": "/blog/osteoporosis-vs-arthritis-what-s-the-difference",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-pilates-for-arthritis",
+      "destination": "/blog/pilates-for-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-psoriatic-arthritis-early-signs-and-treatment",
+      "destination": "/blog/psoriatic-arthritis-early-signs-and-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-reactive-arthritis-causes-symptoms-and-recovery",
+      "destination": "/blog/reactive-arthritis-causes-symptoms-and-recovery",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-reduced-mobility",
+      "destination": "/blog/reduced-mobility",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-rheumatoid-arthritis-diagnosis",
+      "destination": "/blog/rheumatoid-arthritis-diagnosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-rheumatoid-arthritis-treatment",
+      "destination": "/blog/rheumatoid-arthritis-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-shoulder-osteoarthritis",
+      "destination": "/blog/shoulder-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-steroid-side-effects-what-people-with-arthritis-should-know",
+      "destination": "/blog/steroid-side-effects-what-people-with-arthritis-should-know",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-sudden-joint-swelling-causes-and-when-to-seek-help",
+      "destination": "/blog/sudden-joint-swelling-causes-and-when-to-seek-help",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-types-of-arthritis",
+      "destination": "/blog/types-of-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-what-causes-arthritis",
+      "destination": "/blog/what-causes-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-what-is-rheumatoid-arthritis",
+      "destination": "/blog/what-is-rheumatoid-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-when-should-you-see-a-gp-about-arthritis",
+      "destination": "/blog/when-should-you-see-a-gp-about-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
+      "statusCode": 301
+    },
+    {
+      "source": "/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/lwa-archive-falls-prevention-for-people-living-with-arthritis",
+      "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-falls-prevention-for-people-living-with-arthritis",
+      "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/preventing-falls-guide-frail-adults",
+      "destination": "/blog/preventing-falls-at-home",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/lwa-archive-polymyalgia-rheumatica-symptoms-and-treatment",
+      "destination": "/blog/polymyalgia-rheumatica-a-to-z",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/london/physiotherapy",
+      "destination": "/arthritis-support/london",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/london/support-groups",
+      "destination": "/arthritis-support/london",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/london/diet-support",
+      "destination": "/arthritis-support/london",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/london/waiting-list-help",
+      "destination": "/arthritis-support/london",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/birmingham/physiotherapy",
+      "destination": "/arthritis-support/birmingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/birmingham/support-groups",
+      "destination": "/arthritis-support/birmingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/birmingham/diet-support",
+      "destination": "/arthritis-support/birmingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/birmingham/waiting-list-help",
+      "destination": "/arthritis-support/birmingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manchester/physiotherapy",
+      "destination": "/arthritis-support/manchester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manchester/support-groups",
+      "destination": "/arthritis-support/manchester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manchester/diet-support",
+      "destination": "/arthritis-support/manchester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manchester/waiting-list-help",
+      "destination": "/arthritis-support/manchester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leeds/physiotherapy",
+      "destination": "/arthritis-support/leeds",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leeds/support-groups",
+      "destination": "/arthritis-support/leeds",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leeds/diet-support",
+      "destination": "/arthritis-support/leeds",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leeds/waiting-list-help",
+      "destination": "/arthritis-support/leeds",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/glasgow/physiotherapy",
+      "destination": "/arthritis-support/glasgow",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/glasgow/support-groups",
+      "destination": "/arthritis-support/glasgow",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/glasgow/diet-support",
+      "destination": "/arthritis-support/glasgow",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/glasgow/waiting-list-help",
+      "destination": "/arthritis-support/glasgow",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/liverpool/physiotherapy",
+      "destination": "/arthritis-support/liverpool",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/liverpool/support-groups",
+      "destination": "/arthritis-support/liverpool",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/liverpool/diet-support",
+      "destination": "/arthritis-support/liverpool",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/liverpool/waiting-list-help",
+      "destination": "/arthritis-support/liverpool",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/edinburgh/physiotherapy",
+      "destination": "/arthritis-support/edinburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/edinburgh/support-groups",
+      "destination": "/arthritis-support/edinburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/edinburgh/diet-support",
+      "destination": "/arthritis-support/edinburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/edinburgh/waiting-list-help",
+      "destination": "/arthritis-support/edinburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/bristol/physiotherapy",
+      "destination": "/arthritis-support/bristol",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/bristol/support-groups",
+      "destination": "/arthritis-support/bristol",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/bristol/diet-support",
+      "destination": "/arthritis-support/bristol",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/bristol/waiting-list-help",
+      "destination": "/arthritis-support/bristol",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/sheffield/physiotherapy",
+      "destination": "/arthritis-support/sheffield",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/sheffield/support-groups",
+      "destination": "/arthritis-support/sheffield",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/sheffield/diet-support",
+      "destination": "/arthritis-support/sheffield",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/sheffield/waiting-list-help",
+      "destination": "/arthritis-support/sheffield",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/newcastle/physiotherapy",
+      "destination": "/arthritis-support/newcastle",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/newcastle/support-groups",
+      "destination": "/arthritis-support/newcastle",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/newcastle/diet-support",
+      "destination": "/arthritis-support/newcastle",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/newcastle/waiting-list-help",
+      "destination": "/arthritis-support/newcastle",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cardiff/physiotherapy",
+      "destination": "/arthritis-support/cardiff",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cardiff/support-groups",
+      "destination": "/arthritis-support/cardiff",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cardiff/diet-support",
+      "destination": "/arthritis-support/cardiff",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cardiff/waiting-list-help",
+      "destination": "/arthritis-support/cardiff",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/nottingham/physiotherapy",
+      "destination": "/arthritis-support/nottingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/nottingham/support-groups",
+      "destination": "/arthritis-support/nottingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/nottingham/diet-support",
+      "destination": "/arthritis-support/nottingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/nottingham/waiting-list-help",
+      "destination": "/arthritis-support/nottingham",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leicester/physiotherapy",
+      "destination": "/arthritis-support/leicester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leicester/support-groups",
+      "destination": "/arthritis-support/leicester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leicester/diet-support",
+      "destination": "/arthritis-support/leicester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/leicester/waiting-list-help",
+      "destination": "/arthritis-support/leicester",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/coventry/physiotherapy",
+      "destination": "/arthritis-support/coventry",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/coventry/support-groups",
+      "destination": "/arthritis-support/coventry",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/coventry/diet-support",
+      "destination": "/arthritis-support/coventry",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/coventry/waiting-list-help",
+      "destination": "/arthritis-support/coventry",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/belfast/physiotherapy",
+      "destination": "/arthritis-support/belfast",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/belfast/support-groups",
+      "destination": "/arthritis-support/belfast",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/belfast/diet-support",
+      "destination": "/arthritis-support/belfast",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/belfast/waiting-list-help",
+      "destination": "/arthritis-support/belfast",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/brighton/physiotherapy",
+      "destination": "/arthritis-support/brighton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/brighton/support-groups",
+      "destination": "/arthritis-support/brighton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/brighton/diet-support",
+      "destination": "/arthritis-support/brighton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/brighton/waiting-list-help",
+      "destination": "/arthritis-support/brighton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/plymouth/physiotherapy",
+      "destination": "/arthritis-support/plymouth",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/plymouth/support-groups",
+      "destination": "/arthritis-support/plymouth",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/plymouth/diet-support",
+      "destination": "/arthritis-support/plymouth",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/plymouth/waiting-list-help",
+      "destination": "/arthritis-support/plymouth",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/stoke-on-trent/physiotherapy",
+      "destination": "/arthritis-support/stoke-on-trent",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/stoke-on-trent/support-groups",
+      "destination": "/arthritis-support/stoke-on-trent",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/stoke-on-trent/diet-support",
+      "destination": "/arthritis-support/stoke-on-trent",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/stoke-on-trent/waiting-list-help",
+      "destination": "/arthritis-support/stoke-on-trent",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/wolverhampton/physiotherapy",
+      "destination": "/arthritis-support/wolverhampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/wolverhampton/support-groups",
+      "destination": "/arthritis-support/wolverhampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/wolverhampton/diet-support",
+      "destination": "/arthritis-support/wolverhampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/wolverhampton/waiting-list-help",
+      "destination": "/arthritis-support/wolverhampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/southampton/physiotherapy",
+      "destination": "/arthritis-support/southampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/southampton/support-groups",
+      "destination": "/arthritis-support/southampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/southampton/diet-support",
+      "destination": "/arthritis-support/southampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/southampton/waiting-list-help",
+      "destination": "/arthritis-support/southampton",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/derby/physiotherapy",
+      "destination": "/arthritis-support/derby",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/derby/support-groups",
+      "destination": "/arthritis-support/derby",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/derby/diet-support",
+      "destination": "/arthritis-support/derby",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/derby/waiting-list-help",
+      "destination": "/arthritis-support/derby",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/swansea/physiotherapy",
+      "destination": "/arthritis-support/swansea",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/swansea/support-groups",
+      "destination": "/arthritis-support/swansea",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/swansea/diet-support",
+      "destination": "/arthritis-support/swansea",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/swansea/waiting-list-help",
+      "destination": "/arthritis-support/swansea",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/aberdeen/physiotherapy",
+      "destination": "/arthritis-support/aberdeen",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/aberdeen/support-groups",
+      "destination": "/arthritis-support/aberdeen",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/aberdeen/diet-support",
+      "destination": "/arthritis-support/aberdeen",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/aberdeen/waiting-list-help",
+      "destination": "/arthritis-support/aberdeen",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/oxford/physiotherapy",
+      "destination": "/arthritis-support/oxford",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/oxford/support-groups",
+      "destination": "/arthritis-support/oxford",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/oxford/diet-support",
+      "destination": "/arthritis-support/oxford",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/oxford/waiting-list-help",
+      "destination": "/arthritis-support/oxford",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cambridge/physiotherapy",
+      "destination": "/arthritis-support/cambridge",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cambridge/support-groups",
+      "destination": "/arthritis-support/cambridge",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cambridge/diet-support",
+      "destination": "/arthritis-support/cambridge",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/cambridge/waiting-list-help",
+      "destination": "/arthritis-support/cambridge",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/exeter/physiotherapy",
+      "destination": "/arthritis-support/exeter",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/exeter/support-groups",
+      "destination": "/arthritis-support/exeter",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/exeter/diet-support",
+      "destination": "/arthritis-support/exeter",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/exeter/waiting-list-help",
+      "destination": "/arthritis-support/exeter",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/psoriatic-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/gout",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/juvenile-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/fibromyalgia",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/lupus",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/knee-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/hand-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/shoulder-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/polymyalgia-rheumatica",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/reactive-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/hip-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/elbow-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/knee/for/foot-and-ankle-arthritis",
+      "destination": "/guides/knee-exercises-for-osteoarthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/osteoarthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/rheumatoid-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/psoriatic-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/gout",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/ankylosing-spondylitis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/juvenile-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/fibromyalgia",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/lupus",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/knee-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/hand-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/shoulder-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/reactive-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/hip-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/elbow-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hip/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/hip-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/osteoarthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/rheumatoid-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/psoriatic-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/gout",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/ankylosing-spondylitis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/juvenile-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/fibromyalgia",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/lupus",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/knee-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/hand-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/shoulder-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/polymyalgia-rheumatica",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/reactive-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/hip-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/elbow-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/shoulder/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/shoulder-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/osteoarthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/rheumatoid-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/psoriatic-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/gout",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/ankylosing-spondylitis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/juvenile-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/fibromyalgia",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/lupus",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/knee-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/hand-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/shoulder-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/polymyalgia-rheumatica",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/reactive-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/hip-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/elbow-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/hand/for/foot-and-ankle-arthritis",
+      "destination": "/conditions/hand-arthritis",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/osteoarthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/rheumatoid-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/psoriatic-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/gout",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/ankylosing-spondylitis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/juvenile-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/fibromyalgia",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/lupus",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/knee-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/hand-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/shoulder-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/polymyalgia-rheumatica",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/reactive-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/hip-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/elbow-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/back/for/foot-and-ankle-arthritis",
+      "destination": "/exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/osteoarthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/rheumatoid-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/psoriatic-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/gout",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/ankylosing-spondylitis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/juvenile-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/fibromyalgia",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/lupus",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/knee-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/hand-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/shoulder-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/polymyalgia-rheumatica",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/reactive-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/hip-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/elbow-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/exercises/ankle/for/foot-and-ankle-arthritis",
+      "destination": "/exercises/ankle-arthritis-exercises",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/enthesitis",
+      "destination": "/glossary/enthesitis",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/musculoskeletal",
+      "destination": "/glossary/musculoskeletal",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/dass-score",
+      "destination": "/glossary/dass-score",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/seronegative",
+      "destination": "/glossary/seronegative",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/musculoskeletal",
+      "destination": "/glossary/musculoskeletal",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/seronegative",
+      "destination": "/glossary/seronegative",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/methotrexate",
+      "destination": "/glossary/methotrexate",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/methotrexate",
+      "destination": "/glossary/methotrexate",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/ankylosis",
+      "destination": "/glossary/ankylosis",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/pain-scale",
+      "destination": "/glossary/pain-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/facet-joint-injection",
+      "destination": "/glossary/facet-joint-injection",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/synovium",
+      "destination": "/glossary/synovium",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/glossary/enthesitis",
+      "destination": "/glossary/enthesitis",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/etanercept",
+      "destination": "/glossary/etanercept",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/glossary/blue-badge",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/glossary/ultrasound",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
+      "source": "/pt/glossary/septic-arthritis",
+      "destination": "/glossary",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/sitemap-index.xml",
+      "destination": "/sitemap-index.xml",
       "statusCode": 301
     },
     {

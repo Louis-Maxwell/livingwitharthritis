@@ -60,13 +60,13 @@ const cases = [
     ],
     links: [
       "/blog/bone-protection-steroids-arthritis-frailty-uk",
-      "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference",
+      "/blog/osteoporosis-vs-arthritis-what-s-the-difference",
       "/blog/vitamin-d-winter-arthritis-frailty-uk",
       "/blog/falls-clinic-arthritis-what-to-expect-uk",
       "/blog/strength-training-arthritis-beginners",
       "/blog/living-alone-falls-plan-arthritis-uk",
     ],
-    early: ["/blog/bone-protection-steroids-arthritis-frailty-uk", "/blog/lwa-archive-osteoporosis-vs-arthritis-what-s-the-difference"],
+    early: ["/blog/bone-protection-steroids-arthritis-frailty-uk", "/blog/osteoporosis-vs-arthritis-what-s-the-difference"],
     must: [/usually causes no obvious symptoms/, /DEXA scan/, /fracture liaison service/, /Do not drive yourself/],
   },
   {
@@ -103,7 +103,7 @@ describe("GSC Champions 122–124 (4 Nov): pacing housework, osteoporosis with a
       expect(json.reviewed_by).toBe("Louis Maxwell");
       expect(json.reviewer_credentials).toMatch(/PH128483/);
       expect(json.last_reviewed).toBe("2026-11-04");
-      expect(json.content).toMatch(/Clinically reviewed by Louis Maxwell \(HCPC PH128483\) on 4 November 2026/);
+      expect(json.content).not.toContain('Clinically reviewed by');
       expect(raw).not.toMatch(/pending clinical review/i);
       expect(json.category).toBe(c.category);
       expect(json.meta_title).toMatch(c.title);

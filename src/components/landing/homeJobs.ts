@@ -135,6 +135,9 @@ export const VISITOR_JOBS: VisitorJob[] = [
 export const MORE_TOPICS: JobLink[] = [
   { label: "Search all guides", href: "/search" },
   { label: "Diet & nutrition", href: "/guides/diet" },
+  { label: "Foods to avoid with arthritis", href: "/blog/foods-to-avoid-with-arthritis-practical-guide" },
+  { label: "Early signs of arthritis", href: "/blog/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored" },
+  { label: "Best low-impact exercises", href: "/blog/best-low-impact-exercises-for-arthritis" },
   { label: "Medicines explained", href: "/treatments/drug-guide" },
   { label: "Arthritis blog", href: "/blog" },
   { label: "Resource centre", href: "/resource-centre" },

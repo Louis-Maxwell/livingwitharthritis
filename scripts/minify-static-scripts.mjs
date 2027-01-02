@@ -6,7 +6,7 @@ import { transformSync } from 'esbuild';
 
 // Vite copies public files verbatim. Minify the shipped copies only, preserving
 // the readable audited sources and every consent/security decision they contain.
-export const STATIC_SCRIPTS = ['analytics-consent.js', 'boot-hero-reveal.js', 'seo-fallback-a11y.js', 'stale-deploy-guard.js'];
+export const STATIC_SCRIPTS = ['analytics-consent.js', 'boot-hero-reveal.js', 'seo-fallback-a11y.js', 'stale-deploy-guard.js', 'weglot-consent.js'];
 export function minifyStaticScripts(dist = resolve('dist')) {
   const result = [];
   for (const name of STATIC_SCRIPTS) {

@@ -14,7 +14,7 @@ import { distinctSeoTitle } from "@/lib/technicalSeo.mjs";
 import { ukCities } from "@/data/ukCities";
 import { CITY_PILOT, CITY_PILOT_SLUGS } from "@/data/city-pilot";
 import { arthritisConditions } from "@/data/arthritisConditions";
-import { CITY_SERVICE_SLUGS, serviceLabel, services } from "@/data/city-services";
+import { CITY_SERVICE_SLUGS, getCityService, serviceLabel, services } from "@/data/city-services";
 import { MapPin, Hospital, Phone, BookOpen, ArrowRight, Users, Dumbbell, Apple, Heart, Stethoscope, Timer } from "lucide-react";
 
 const BASE = "https://livingwitharthritis.org.uk";
@@ -68,14 +68,21 @@ const CityArthritisPage = () => {
     ...(pilot ? { dateModified: pilot.checkedAt } : {}),
   };
 
+  // One source for the visible FAQ section and its FAQPage schema, so the
+  // structured data always matches text readers can see on the page.
+  const faqs = [
+    { q: `Where can I get arthritis treatment in ${cityData.name}?`, a: pilot ? `${cityData.name} patients are typically referred to ${cityData.localTrust} for rheumatology. Ask your GP for a referral.` : `Ask your GP which rheumatology or musculoskeletal service covers your address in ${cityData.name}, and ask for a referral if you have persistent joint pain, stiffness or swelling.` },
+    { q: `How long is the rheumatology waiting list in ${cityData.name}?`, a: pilot ? `NHS rheumatology waits vary by trust and change over time. Check ${cityData.localTrust}'s published waiting times and ask your GP surgery about cancellation lists.` : `NHS rheumatology waits vary by service and change over time. Ask your GP surgery about current local waits and cancellation lists.` },
+    { q: `Where can I find arthritis help in ${cityData.name}?`, a: pilot ? `${pilot.referralNote} Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` : `Ask your GP about local rheumatology and musculoskeletal services in ${cityData.name}. Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` },
+  ];
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      { "@type": "Question", name: `Where can I get arthritis treatment in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: `${cityData.name} patients are typically referred to ${cityData.localTrust} for rheumatology. Ask your GP for a referral.` } },
-      { "@type": "Question", name: `How long is the rheumatology waiting list in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: `NHS rheumatology waits vary by trust and change over time. Check ${cityData.localTrust}'s published waiting times and ask your GP surgery about cancellation lists.` } },
-      { "@type": "Question", name: `Where can I find arthritis help in ${cityData.name}?`, acceptedAnswer: { "@type": "Answer", text: pilot ? `${pilot.referralNote} Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` : `Ask your GP about local rheumatology and musculoskeletal services in ${cityData.name}. Living With Arthritis also offers free guides that people in ${cityData.name} can use from home.` } },
-    ],
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
   };
 
   const h1 = `Arthritis support near you in ${cityData.name}`;
@@ -107,7 +114,7 @@ const CityArthritisPage = () => {
         <meta property="og:image:alt" content={`Arthritis Support in ${cityData.name}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={`Arthritis Support in ${cityData.name}`} />
-        <meta name="twitter:description" content={cityData.description} />
+        <meta name="twitter:description" content={enforceDescription(cityData.description, `/arthritis-support/${cityData.slug}`)} />
         <meta name="twitter:image" content="https://livingwitharthritis.org.uk/images/hero-walking-group-1600.webp" />
         <meta name="twitter:image:alt" content={`Arthritis Support in ${cityData.name}`} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -165,7 +172,7 @@ const CityArthritisPage = () => {
               href={cityData.trustUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-primary hover:underline text-sm font-medium"
+              className="inline-flex min-h-11 items-center gap-1.5 text-primary hover:underline text-sm font-medium"
             >
               {pilot ? `Visit the ${cityData.localTrust} rheumatology page` : "Find NHS services"} <ArrowRight aria-hidden="true" className="w-4 h-4" />
             </a>
@@ -181,7 +188,7 @@ const CityArthritisPage = () => {
               <h3 className="font-semibold text-foreground mb-2">Sources checked {pilotLabel(pilot.checkedAt)}</h3>
               <ul className="list-disc pl-5 space-y-1 text-sm">
                 {pilot.sources.map((source) => (
-                  <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">{source.name}</a></li>
+                  <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-primary underline underline-offset-2">{source.name}</a></li>
                 ))}
               </ul>
             </section>
@@ -210,7 +217,7 @@ const CityArthritisPage = () => {
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { icon: Dumbbell, title: "Stay Active", desc: "Regular low-impact exercise like walking, swimming, and cycling helps maintain joint mobility.", link: "/exercises", linkText: "Exercise guides" },
-                { icon: Apple, title: "Eat Well", desc: "An anti-inflammatory Mediterranean diet can reduce pain and stiffness.", link: "/guides/diet", linkText: "Diet hub" },
+                { icon: Apple, title: "Eat Well", desc: "A Mediterranean-style eating pattern is a balanced option many people with arthritis choose.", link: "/guides/diet", linkText: "Diet hub" },
                 { icon: Heart, title: "Get Support", desc: "Connect with others living with arthritis in your area and online.", link: "/community", linkText: "Community" },
                 { icon: BookOpen, title: "Learn About Arthritis", desc: "Understand your condition better with our evidence-based guides.", link: "/blog", linkText: "Read our arthritis guides" },
               ].map(({ icon: Icon, title, desc, link, linkText }) => (
@@ -220,7 +227,7 @@ const CityArthritisPage = () => {
                     <h3 className="font-semibold text-foreground">{title}</h3>
                   </div>
                   <p className="text-sm text-muted-foreground mb-2">{desc}</p>
-                  <Link to={link} className="text-sm text-primary hover:underline inline-flex items-center gap-1">
+                  <Link to={link} className="text-sm text-primary hover:underline inline-flex min-h-11 items-center gap-1">
                     {linkText} <ArrowRight aria-hidden="true" className="w-3 h-3" />
                   </Link>
                 </div>
@@ -257,7 +264,7 @@ const CityArthritisPage = () => {
           {/* How to Get Help */}
           <section className="bg-primary/5 border border-primary/20 rounded-2xl p-6 mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
-              <Phone aria-hidden="true" className="w-5 h-5 text-primary" /> How to Get an GP Referral in {cityData.name}
+              <Phone aria-hidden="true" className="w-5 h-5 text-primary" /> How to get a GP referral in {cityData.name}
             </h2>
             <ol className="list-decimal list-inside space-y-2 text-muted-foreground">
               <li>Visit your GP and describe your symptoms (pain, stiffness, swelling)</li>
@@ -266,6 +273,19 @@ const CityArthritisPage = () => {
               <li>Waiting times vary — ask your GP about the current wait</li>
               <li>While waiting, try our <Link to="/self-help" className="text-primary underline underline-offset-2">self-help tools</Link></li>
             </ol>
+            <p className="text-muted-foreground mt-4">
+              New to arthritis, or want to talk it through? Read our{" "}
+              <Link to="/guides/newly-diagnosed" className="text-primary underline underline-offset-2">newly diagnosed guide</Link>{" "}
+              or contact the free{" "}
+              <Link to="/helpline" className="text-primary underline underline-offset-2">Living With Arthritis helpline</Link>{" "}
+              (registered charity 1218461).
+            </p>
+            <p className="text-sm text-muted-foreground mt-3">
+              General information sources:{" "}
+              <a href="https://www.nhs.uk/conditions/arthritis/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">NHS: Arthritis</a>
+              {" "}and{" "}
+              <a href="https://www.nice.org.uk/guidance/ng226" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">NICE NG226: Osteoarthritis in over 16s</a>.
+            </p>
           </section>
 
           {/* Condition guides — real unique pages, not thin city×condition templates */}
@@ -288,29 +308,57 @@ const CityArthritisPage = () => {
           </section>
 
 
-          {/* City service guides — visible parity with the static hub
-              document, which links /uk/<city>/<topic> for the 26 cities
-              that have service pages (src/data/city-services.ts). */}
+          {/* City services — the four /uk/<city>/<service> pages were merged
+              into this hub on 29 Dec 2026 (Google crawled all 99 and indexed
+              none). Each service's substance lives here now and the old
+              addresses 301 to this page. */}
           {CITY_SERVICE_SLUGS.includes(cityData.slug) && (
           <section className="mb-8" aria-labelledby="city-services-heading">
             <h2 id="city-services-heading" className="text-xl font-semibold text-foreground mb-4">
               Arthritis services and support in {cityData.name}
             </h2>
-            <div className="grid sm:grid-cols-2 gap-3">
-              {services.map((service) => (
-                <Link
-                  key={service}
-                  to={`/uk/${cityData.slug}/${service}`}
-                  className="bg-card border border-border rounded-xl p-4 hover:border-primary/50 hover:shadow-sm transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
-                >
-                  <span className="font-semibold text-foreground text-sm underline underline-offset-4">
-                    {serviceLabel[service]} for arthritis in {cityData.name}
-                  </span>
-                </Link>
-              ))}
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              Four routes cover most of what people in {cityData.name} ask us about. Each section below
+              names the local services to ask for and links to the national guide that explains it in full.
+            </p>
+            <div className="space-y-6">
+              {services.map((service) => {
+                const content = getCityService(cityData.slug, service)?.content;
+                if (!content) return null;
+                return (
+                  <div key={service} className="bg-card border border-border rounded-xl p-5">
+                    <h3 className="font-semibold text-foreground mb-2">
+                      {serviceLabel[service]} in {cityData.name}
+                    </h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed mb-3">{content.summary}</p>
+                    <ul className="list-disc pl-5 space-y-1 text-sm text-muted-foreground mb-3">
+                      {content.tips.slice(0, 3).map((tip) => (
+                        <li key={tip}>{tip}</li>
+                      ))}
+                    </ul>
+                    <Link to={content.ctaPath} className="text-sm text-primary hover:underline inline-flex min-h-11 items-center gap-1">
+                      {content.ctaLabel} <ArrowRight aria-hidden="true" className="w-3 h-3" />
+                    </Link>
+                  </div>
+                );
+              })}
             </div>
           </section>
           )}
+
+          <section className="mb-8" aria-labelledby="city-faq-heading">
+            <h2 id="city-faq-heading" className="text-xl font-semibold text-foreground mb-4">
+              Arthritis help in {cityData.name}: common questions
+            </h2>
+            <div className="space-y-4">
+              {faqs.map((f) => (
+                <div key={f.q} className="bg-card border border-border rounded-xl p-5">
+                  <h3 className="font-semibold text-foreground mb-2">{f.q}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
 
           <section className="mb-8">
             <h2 className="text-xl font-semibold text-foreground mb-4">Arthritis Support in Other UK Cities</h2>
@@ -320,7 +368,7 @@ const CityArthritisPage = () => {
                   <Link
                     key={c.slug}
                     to={`/arthritis-support/${c.slug}`}
-                    className="text-sm px-3 py-1.5 bg-muted rounded-full hover:bg-primary/10 hover:text-primary transition-colors"
+                    className="inline-flex min-h-11 items-center text-sm px-4 py-2 bg-muted rounded-full hover:bg-primary/10 hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
                   >
                     {c.name}
                   </Link>

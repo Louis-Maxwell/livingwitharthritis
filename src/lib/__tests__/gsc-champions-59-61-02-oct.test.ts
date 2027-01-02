@@ -117,7 +117,6 @@ describe("GSC Champions 59–61 (2 Oct): attendance-allowance + flare-up + fatig
     const urls = (flareJson.citations || []).map((c) => c.url);
     expect(urls).toEqual(
       expect.arrayContaining([
-        "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-arthritis-flare-ups/",
         "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
         "https://www.nhs.uk/conditions/osteoarthritis/",
         "https://www.nice.org.uk/guidance/ng226",
@@ -138,7 +137,6 @@ describe("GSC Champions 59–61 (2 Oct): attendance-allowance + flare-up + fatig
     const urls = (fatigueJson.citations || []).map((c) => c.url);
     expect(urls).toEqual(
       expect.arrayContaining([
-        "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/managing-arthritis-symptoms/managing-fatigue/",
         "https://www.nhs.uk/live-well/sleep-and-tiredness/",
         "https://www.nice.org.uk/guidance/ng226",
         "https://www.nhs.uk/tests-and-treatments/occupational-therapy/",

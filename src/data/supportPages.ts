@@ -62,6 +62,14 @@ export const HELPLINE_PAGE: SupportPageCopy = {
       answer: "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.",
     },
     {
+      question: "What is the arthritis helpline number?",
+      answer: `The Living With Arthritis helpline number is ${CONTACT_PHONE}, open ${HELPLINE_HOURS}. Living With Arthritis is an independent registered charity (1218461). Calls are free from us and confidential; your provider's usual charge for calling a UK mobile applies.`,
+    },
+    {
+      question: "Can I call about a PIP assessment, a new diagnosis or hand exercises?",
+      answer: "Yes. We can talk through a PIP claim and assessment, support after a new arthritis diagnosis, and finding gentle exercise guides such as our hand exercises guide. We give information and signposting, not medical advice or legal representation.",
+    },
+    {
       question: "Is the helpline confidential?",
       answer: "Yes. Conversations are private and only shared if there's a safeguarding concern. We don't share your contact details with third parties.",
     },
@@ -70,8 +78,8 @@ export const HELPLINE_PAGE: SupportPageCopy = {
       answer: `Our support is free. ${CONTACT_PHONE} is a UK mobile number, so your phone provider's usual charge for calling a mobile applies.`,
     },
     {
-      question: "Which other UK charities run arthritis helplines?",
-      answer: "NRAS (National Rheumatoid Arthritis Society) runs a free helpline for rheumatoid arthritis on 0800 298 7650, Monday to Friday, 9.30am to 4.30pm. Hours can change, so check their own websites before you call.",
+      question: "Are you part of another arthritis charity?",
+      answer: "No. Living With Arthritis is an independent registered charity (1218461) and is not part of any other arthritis organisation.",
     },
   ],
 };
@@ -81,7 +89,7 @@ export const CONNECT_GROUPS_PAGE: SupportPageCopy = {
   title: "Arthritis Peer Support Groups: Connect Groups and UK Options",
   h1: "Arthritis peer support groups",
   description: "Connect Groups: free arthritis peer support from Living With Arthritis (charity 1218461), run by a physiotherapist, up to 30 people. Plus other UK options.",
-  answer: "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups. NRAS and Arthritis Action also run peer support.",
+  answer: "Connect Groups are free peer support groups from Living With Arthritis for people living with arthritis, meeting online or in person. Each group has up to 30 people and is run by a physiotherapist. To ask about a group, tell us whether you want online or in-person support and your area. No medical advice is given in groups.",
   updatedAt: "2026-11-29",
   faqs: [
     {
@@ -114,7 +122,7 @@ export const CONNECT_GROUPS_PAGE: SupportPageCopy = {
     },
     {
       question: "Where else can I find arthritis peer support in the UK?",
-      answer: "NRAS runs JoinTogether online groups and volunteer-led local groups for rheumatoid arthritis. Arthritis Action runs online groups.",
+      answer: "Ask your GP practice about social prescribing: a link worker can connect you with local groups and activities. Many rheumatology services also run patient support groups.",
     },
   ],
 };

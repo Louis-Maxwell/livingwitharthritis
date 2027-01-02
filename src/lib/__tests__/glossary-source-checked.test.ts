@@ -27,7 +27,7 @@ describe("source-checked glossary replacements", () => {
         sources: entry.sources, summaryReviewNote: entry.reviewNote });
       expect(html).toContain(entry.body);
       expect(html).toContain(entry.reviewNote);
-      expect(html).toContain("Last updated 2026-12-14");
+      expect(html).toContain("Last updated 14 December 2026");
       expect(html).not.toContain("Clinically reviewed");
       for (const source of entry.sources || []) expect(html).toContain(source.url);
     }

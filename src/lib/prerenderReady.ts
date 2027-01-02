@@ -1,5 +1,5 @@
 export const GENERIC_HOME_TITLE =
-  'Arthritis Advice, Exercises & Support | Living With Arthritis';
+  'Living With Arthritis | Advice, Exercises & Support';
 
 export function isPrerenderDocumentReady(
   document: Document,

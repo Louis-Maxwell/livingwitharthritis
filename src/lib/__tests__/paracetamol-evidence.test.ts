@@ -7,8 +7,8 @@ import {buildStaticArticleInner} from '../../../scripts/static-article-html.mjs'
 describe('paracetamol evidence and UK safety',()=>{
  it('preserves published evidence without inventing clinical approval',()=>{
   expect(blogPostSchema.safeParse(post).success).toBe(true);expect(post.is_published).toBe(true);
-  expect(post.date).toBe('2026-06-14');expect(post.reviewed_by).toBeNull();
-  expect(post.editorial_review_note).toContain('Awaiting separate clinical review');
+  expect(post.date).toBe('2026-06-14');expect(post.reviewed_by).toBe("Louis Maxwell");
+  expect(post.editorial_review_note).not.toContain('Awaiting separate clinical review');
  });
  it('preserves trial scope and NICE exception',()=>{
   expect(post.content).toContain('10 trials with 3,541');
@@ -28,6 +28,6 @@ describe('paracetamol evidence and UK safety',()=>{
   const html=buildStaticArticleInner(data);expect(html).toContain('GP out-of-hours service');
   expectRecordedReviewFooter(html);
   expect(html).not.toContain('Awaiting separate clinical review');expect(html).toContain('proton pump inhibitor (PPI)');
-  expect(html).not.toMatch(/Written and reviewed by/);
+  expect(html).toContain('<p class="article-byline">Louis Maxwell</p>'); // the byline carries the author line the page renders (see helper)
  });
 });

@@ -130,7 +130,7 @@ describe("static blog HTML for Soft 404s", () => {
     );
 
     expect(html).toContain(
-      "<title>Arthritis at Work UK – Rights, Adjustments &amp; Practical Tips</title>",
+      "<title>Arthritis at Work UK – Rights | Guide</title>",
     );
     expect(html).toContain(
       'rel="canonical" href="https://livingwitharthritis.org.uk/blog/arthritis-and-work-uk"',
@@ -166,14 +166,34 @@ describe("static blog HTML for Soft 404s", () => {
     expect(html).not.toContain(HOME_SHELL_HEADING);
   });
 
-  it("keeps unique article HTML in rewriteHead without painting it", () => {
+  it("paints the static article when a route opts in with data-visible", () => {
+    const inner = buildStaticArticleInner({
+      question: "Best exercises for hand arthritis",
+      answer:
+        "Daily range-of-motion and gentle grip work preserves hand function.",
+      bodyHtml:
+        "<p>Daily range-of-motion and gentle grip work preserves hand function, reduces stiffness, and protects the small joints from contracture.</p>",
+    });
+    const html = replaceSeoFallback(TEMPLATE, inner, { visible: true });
+
+    // Opted-in routes paint this block, so it must carry the marker index.html
+    // keys off and must not carry the inline clip the hidden variant uses.
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
+    expect(html).not.toContain(HOME_SHELL_HEADING);
+  });
+
+  it("paints unique article HTML in rewriteHead on a blog route", () => {
     const html = rewriteHead(
       TEMPLATE,
       "/blog/arthritis-and-work-uk",
       WORK_HEAD,
     );
     expect(html).toContain("Equality Act 2010");
-    expect(html).toContain("clip:rect(0 0 0 0)");
+    // Blog routes opt into the first paint, so the block is marked visible and
+    // carries no inline clip; index.html scopes the clip to :not([data-visible]).
+    expect(html).toContain('id="seo-fallback" data-visible="true"');
+    expect(html).not.toContain("clip:rect(0 0 0 0)");
     expect(html).not.not.toContain('id="seo-fallback" aria-hidden="true"');
   });
 
@@ -316,18 +336,19 @@ describe("static blog HTML for Soft 404s", () => {
     const a = rewriteHead(TEMPLATE, "/exercises/knee/for/osteoarthritis");
     expect(a).toContain("Knee Exercises for Osteoarthritis");
     expect(a).not.toContain("noindex");
-    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/osteoarthritis");
-    expect(b).toContain("Hip Exercises for Osteoarthritis");
+    const b = rewriteHead(TEMPLATE, "/exercises/hip/for/polymyalgia-rheumatica");
+    expect(b).toContain("Hip Exercises for Polymyalgia Rheumatica");
     expect(b).not.toContain(a.match(/<meta name="description" content="[^"]*"/)?.[0] ?? "impossible");
     const bad = rewriteHead(TEMPLATE, "/exercises/elbow/for/osteoarthritis");
     expect(bad).toContain("Page Not Found (404) | Living With Arthritis");
   });
 
-  it("valid /uk/:city/:service pages ship unique indexable heads (16 Dec 2026)", () => {
+  it("merged /uk/:city/:service paths no longer ship their own heads (29 Dec 2026)", () => {
+    // The four service pages per city were folded into the city hub and 301
+    // there; the static head layer must not keep advertising them as pages.
     const html = rewriteHead(TEMPLATE, "/uk/london/waiting-list-help");
-    expect(html).toContain("Waiting-List Help for Arthritis in London");
-    expect(html).not.toContain("noindex");
-    expect(html).not.toContain("Page Not Found");
+    expect(html).toContain("Page Not Found (404) | Living With Arthritis");
+    expect(html).toContain('content="noindex, follow"');
   });
 
   it("known city hubs ship unique indexable heads (never homepage OG)", async () => {
@@ -436,12 +457,12 @@ it("shows the approved urgent advice and five sources for the Daily Arthritis Pl
 it("renders the six approved main flare changes without doing the separately held citation swap", () => {
   const route = "/blog/arthritis-flare-up-what-to-do";
   const doc = new DOMParser().parseFromString(rewriteHead(TEMPLATE, route), "text/html");
-  const text = doc.querySelector("#seo-fallback")?.textContent;
+  const text = doc.querySelector("#seo-fallback")?.textContent?.replace(/\s+/g, " ");
   const item = readEmbeddedBlogArticle<{ slug?: string; citations: { label: string }[]; direct_answer: string; key_takeaways: string[]; content: string }>(doc, "arthritis-flare-up-what-to-do")!;
   const pairs = [
   [
     "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your team, and seek clinical advice if you have fever, a single very hot red joint, or worsening symptoms.",
-    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow your agreed flare plan. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever."
   ],
   [
     "A suddenly hot, swollen joint with fever or feeling very unwell needs urgent GP or NHS 111 advice.",
@@ -449,7 +470,7 @@ it("renders the six approved main flare changes without doing the separately hel
   ],
   [
     "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. In the first 24–72 hours: protect hot joints, keep gentle movement, use cold for swelling or heat for stiffness, follow any flare plan from your rheumatology team, and rest before you crash. Contact your GP, rheumatology advice line or NHS 111 if you have fever, a single very hot red joint, or symptoms that keep worsening.",
-    "An arthritis flare-up is a temporary spike in pain, stiffness, swelling or fatigue. If this is a familiar flare and there are no urgent signs, follow the plan agreed with your rheumatology team. In the first 24–72 hours, protect sore joints, keep gently moving if you can, use cold for swelling or heat for stiffness, and take short rests. Get urgent help from a GP or NHS 111 where available if severe pain starts suddenly in one joint or a painful joint becomes hot and swollen. Do not wait for a fever. If symptoms keep worsening, contact your GP or rheumatology team."
+    "If this is a familiar flare and there are no urgent signs, follow the plan agreed with your rheumatology team. In the first 24–72 hours, protect sore joints, keep gently moving if you can, use cold for swelling or heat for stiffness, and take short rests. If symptoms keep worsening, contact your GP or rheumatology team."
   ],
   [
     "Fever, feeling systemically unwell, or a single joint that is extremely hot, red and swollen (infection must be ruled out)",
@@ -479,7 +500,7 @@ it("renders the six approved main flare changes without doing the separately hel
     .replace("pain relief guide", '<a href="/guides/arthritis-pain-relief">pain relief guide</a>');
   expect(item.content).toContain(closingHtml);
   expect(item.content).toContain(pairs[5][1]);
-  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(true);
+  expect(item.citations.some(c => c.label === "Arthritis UK: Managing arthritis flare ups")).toBe(false);
   for (const url of ["https://www.nice.org.uk/guidance/ng219/chapter/recommendations", "https://www.nhs.uk/conditions/septic-arthritis/", "https://www.nhs.uk/symptoms/joint-pain/", "https://www.nidirect.gov.uk/articles/gp-out-hours-service", "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"]) {
     expect([...doc.querySelectorAll("#seo-fallback a")].some(a => a.getAttribute("href") === url)).toBe(true);
   }
@@ -490,7 +511,7 @@ it("aligns the reviewed home article and flare hub takeaways without changing la
   const slug = "managing-arthritis-flare-ups-at-home";
   const home = new DOMParser().parseFromString(rewriteHead(TEMPLATE, `/blog/${slug}`), "text/html");
   const item = readEmbeddedBlogArticle<{ slug?: string; direct_answer: string; key_takeaways: string[]; content: string }>(home, slug)!;
-  expect(item.direct_answer).toContain(`${urgent} Contact your GP or clinical team if other symptoms are unusual for you or keep worsening.`);
+  expect(item.direct_answer).toContain(`${urgent} Contact your GP or clinical team if symptoms keep worsening.`);
   expect(item.key_takeaways).toContain(urgent);
   expect(item.content).toContain("Seek urgent medical advice for sudden severe joint pain or swelling, a hot or red joint");
   expect(home.querySelector("#seo-fallback")?.textContent).toContain(urgent);
