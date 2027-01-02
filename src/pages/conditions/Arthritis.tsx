@@ -5,6 +5,7 @@ import SocialShareButtons from '@/components/SocialShareButtons';
 import { injectJsonLd } from '@/lib/jsonLd';
 import copy from '@/data/arthritisFlagshipApproved.json';
 import { CONTACT_PHONE, CONTACT_PHONE_TEL, HELPLINE_HOURS_SHORT } from '@/config/contact';
+import ReviewBlock from '@/components/ReviewBlock';
 const links = copy.links.map(({ path, title }) => [path, title] as const);
 export default function Arthritis() {
   useEffect(() => {
@@ -35,6 +36,8 @@ export default function Arthritis() {
       <p className="flex flex-wrap gap-4"><Link className="underline font-medium" to="/helpline">Helpline details</Link><Link className="underline font-medium" to="/donate">Support our free guides with a donation</Link></p>
     </section>
     <section className="mb-10"><h2 className="text-2xl font-bold mb-4">Sources for this text</h2><ul className="list-disc pl-6 space-y-2">{copy.sources.map(s => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-foreground underline">{s.name}</a></li>)}</ul></section>
+    <ReviewBlock className="mt-8 text-sm text-muted-foreground" />
     <p className="text-sm text-muted-foreground">General information from Living With Arthritis, not a diagnosis or personal treatment plan.</p>
   </article>;
 }
+
