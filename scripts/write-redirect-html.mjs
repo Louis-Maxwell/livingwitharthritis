@@ -33,6 +33,14 @@ const GREATER_MANCHESTER_HTML = `<!DOCTYPE html>
     <title>Moved permanently to https://livingwitharthritis.org.uk/regions/north-west | Living With Arthritis</title>
     <meta name="description" content="This URL (/regions/greater-manchester) has permanently moved to https://livingwitharthritis.org.uk/regions/north-west. Use the destination page on Living With Arthritis." />
     <link rel="canonical" href="https://livingwitharthritis.org.uk/regions/north-west" />
+    <meta property="og:title" content="Moved permanently to https://livingwitharthritis.org.uk/regions/north-west | Living With Arthritis" />
+    <meta property="og:description" content="This URL (/regions/greater-manchester) has permanently moved to https://livingwitharthritis.org.uk/regions/north-west. Use the destination page on Living With Arthritis." />
+    <meta property="og:url" content="https://livingwitharthritis.org.uk/regions/north-west" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Living With Arthritis" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Moved permanently to https://livingwitharthritis.org.uk/regions/north-west | Living With Arthritis" />
+    <meta name="twitter:description" content="This URL (/regions/greater-manchester) has permanently moved to https://livingwitharthritis.org.uk/regions/north-west. Use the destination page on Living With Arthritis." />
     <script>location.replace("/regions/north-west");</script>
   </head>
   <body>
