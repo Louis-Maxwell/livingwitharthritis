@@ -37,7 +37,7 @@ export const NHS_RA_LIVING_WITH = { name: "NHS: Living with rheumatoid arthritis
 export const HAND_EXERCISES_PAGE: AnswerGuideCopy = {
   path: "/guides/hand-exercises-arthritis",
   title: "Gentle Hand and Finger Exercises for Arthritis",
-  h1: "Hand exercises for arthritis",
+  h1: "Gentle hand exercises for arthritis",
   breadcrumb: "Hand exercises for arthritis",
   description: "Gentle hand and finger exercises for arthritis you can do at home: a simple routine, how to exercise during a flare, and when to get help.",
   answer: "Gentle hand exercises keep arthritic fingers and thumbs moving and help maintain grip. Warm your hands first, then practise slow finger bends, fist shapes, thumb touches and spreads, little and often. Stop if an exercise causes sharp pain, and keep movements smaller during a flare.",
@@ -47,6 +47,10 @@ export const HAND_EXERCISES_PAGE: AnswerGuideCopy = {
     {
       question: "What are the best hand exercises for arthritis?",
       answer: "Gentle mobility exercises suit most arthritic hands: slowly bending and straightening each finger, making fist shapes, touching your thumb to each fingertip, and spreading your fingers wide on a table. Warm your hands first in warm water or with a wheat bag. Little and often works better than one long session.",
+    },
+    {
+      question: "What gentle hand exercises can I do for arthritis at home?",
+      answer: "Warm your hands first, then slowly bend and straighten each finger, make hook-fist and full-fist shapes, touch your thumb to each fingertip, spread your fingers wide on a table, move your wrists gently and squeeze a soft ball or sponge. Do a few minutes, several times a day, sitting down if you prefer. Stop anything that causes sharp pain.",
     },
     {
       question: "How often should I do hand exercises?",

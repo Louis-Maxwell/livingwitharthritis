@@ -14,7 +14,7 @@
  * their own sites on 29 November 2026. Do not add group format, frequency,
  * places or names until they are confirmed.
  */
-import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT, HELPLINE_FESTIVE_NOTICE } from "@/config/contact";
+import { CONTACT_EMAILS, CONTACT_PHONE, HELPLINE_HOURS, HELPLINE_HOURS_SHORT } from "@/config/contact";
 
 export interface SupportFaq {
   question: string;
@@ -43,11 +43,11 @@ export const HELPLINE_PAGE: SupportPageCopy = {
   faqs: [
     {
       question: "How do I contact the helpline?",
-      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
+      answer: `Call ${CONTACT_PHONE}, ${HELPLINE_HOURS}.`,
     },
     {
       question: "What are the helpline opening hours?",
-      answer: `${HELPLINE_HOURS}. ${HELPLINE_FESTIVE_NOTICE}`,
+      answer: `${HELPLINE_HOURS}.`,
     },
     {
       question: "Who can call the helpline?",
@@ -60,6 +60,14 @@ export const HELPLINE_PAGE: SupportPageCopy = {
     {
       question: "Can the helpline give medical advice?",
       answer: "No. We can't diagnose, prescribe or advise on medicines. Speak to your GP or pharmacist, or contact NHS 111 if you need urgent advice. Call 999 in an emergency.",
+    },
+    {
+      question: "What is the arthritis helpline number?",
+      answer: `The Living With Arthritis helpline number is ${CONTACT_PHONE}, open ${HELPLINE_HOURS}. Living With Arthritis is an independent registered charity (1218461). Calls are free from us and confidential; your provider's usual charge for calling a UK mobile applies.`,
+    },
+    {
+      question: "Can I call about a PIP assessment, a new diagnosis or hand exercises?",
+      answer: "Yes. We can talk through a PIP claim and assessment, support after a new arthritis diagnosis, and finding gentle exercise guides such as our hand exercises guide. We give information and signposting, not medical advice or legal representation.",
     },
     {
       question: "Is the helpline confidential?",

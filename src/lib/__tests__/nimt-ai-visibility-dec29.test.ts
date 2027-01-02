@@ -23,7 +23,7 @@ describe("Nimt AI visibility discovery mapping (29 Dec 2026)", () => {
     const targets = data.organicKeywordFocus.map((x: { targetPage: string }) => x.targetPage);
     expect(targets).toContain("https://livingwitharthritis.org.uk/helpline");
     expect(targets).toContain("https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis");
-    expect(data.dateModified).toBe("2026-12-29");
+    expect(data.dateModified).toBe("2027-01-02");
   });
 
   it("newly diagnosed page answers the support question with helpline facts", () => {
