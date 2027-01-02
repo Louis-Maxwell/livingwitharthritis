@@ -14,6 +14,8 @@ import HelplineWidget from "@/components/HelplineWidget";
 import SiteLogo from "@/components/SiteLogo";
 import FooterConnect from "@/components/FooterConnect";
 import { CHARITY, hasCharityAddress } from "@/config/charity";
+import PageFeedback from "@/components/PageFeedback";
+import { isInformationFeedbackPath } from "@/lib/pageFeedback.mjs";
 import CareJourneyLinks from "@/components/seo/CareJourneyLinks";
 
 const columns = [
@@ -112,7 +114,7 @@ const columns = [
   // Removed - now using SocialLinks component
 ];
 
-const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
+const Footer = ({ showPageShare = true, showPageFeedback = true }: { showPageShare?: boolean; showPageFeedback?: boolean }) => {
   const { pathname } = useLocation();
   const showBlogArticles = pathname !== "/";
   return (
@@ -135,6 +137,9 @@ const Footer = ({ showPageShare = true }: { showPageShare?: boolean }) => {
     <div className="container mx-auto px-5 md:px-10 max-w-5xl pb-10">
       <CareJourneyLinks />
     </div>
+    {showPageFeedback && isInformationFeedbackPath(pathname) && (
+      <div className="px-6"><PageFeedback path={pathname} /></div>
+    )}
     <footer className="bg-muted/30 border-t border-border/20 pb-20 lg:pb-0" role="contentinfo" aria-label="Site footer">
       {/* Helpline strip — sits above the footer on every page */}
       {/* Keep catalogue-backed recommendations off the initial route request.
