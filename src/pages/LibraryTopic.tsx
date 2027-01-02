@@ -11,10 +11,11 @@ import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import { Button } from "@/components/ui/button";
-import { AlertTriangle, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { getHealthTopic, healthTopics } from "@/data/healthTopics";
 import { getLibraryTopicSeo, getLibraryPillarRelated } from "@/data/libraryTopicSeo";
 import EducationalDisclaimerBox from "@/components/seo/EducationalDisclaimerBox";
+import HealthInformationDisclaimer from "@/components/seo/HealthInformationDisclaimer";
 import TopicClusterNav from "@/components/seo/TopicClusterNav";
 import { LIBRARY_META_DESCRIPTIONS } from "@/data/libraryMetaDescriptions";
 import {
@@ -336,16 +337,9 @@ const LibraryTopic = () => {
             </section>
           ) : null}
           {revision && <section className="mt-10"><h2 className="text-2xl font-semibold mb-4">Sources for this update</h2><ul className="list-disc pl-6">{revision.sources.map(source => <li key={source.url}><a className="underline text-foreground" href={source.url}>{source.name}</a></li>)}</ul></section>}
-          {topic.disclaimer && (
-            <aside className="mt-12 p-5 rounded-xl border border-primary/20 bg-primary/5 flex gap-3 text-sm">
-              <AlertTriangle
-                className="text-primary shrink-0 mt-0.5"
-                size={18}
-                aria-hidden
-              />
-              <p className="text-foreground/80">{topic.disclaimer}</p>
-            </aside>
-          )}
+          {/* One disclaimer for every library page, the same wording the blogs
+              carry, so the library cannot drift from the blog copy. */}
+          <HealthInformationDisclaimer className="mt-12" />
 
           {pillarRelated.length > 0 && (
             <section className="mt-16 pt-10 border-t border-border">
