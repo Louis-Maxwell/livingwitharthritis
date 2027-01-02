@@ -449,5 +449,190 @@
         "NICE QS33"
       ]
     ]
+  },
+  "/conditions/fibromyalgia": {
+    "path": "/conditions/fibromyalgia",
+    "title": "Fibromyalgia: symptoms, diagnosis and what helps",
+    "change": "Rebuild from the reviewed draft (2 Jan 2027). NICE NG193 conformance pass applied. Adds key-facts table, five licensed images and ten numbered sources.",
+    "sections": [
+      {
+        "heading": "Fibromyalgia: what it is",
+        "paragraphs": [
+          "Fibromyalgia means pain and stiffness in muscles and joints across different parts of the body, together with unusual tiredness. The pain is real. It is not the same as inflammatory arthritis such as rheumatoid arthritis, and it does not mean a joint is being damaged. A person can have fibromyalgia and arthritis at the same time.",
+          "Harvard Health describes fibromyalgia as a diagnosis of exclusion: it is diagnosed from the typical pattern of symptoms when no other cause can be found, and blood tests, X-rays and other investigations are usually normal. The leading explanation is that the brain and nervous system amplify normal nerve signals, so pain is felt when there is no obvious trigger.",
+          "It is common. Estimates put it at roughly 2 to 4 in every 100 people, it affects women more often than men, and it most often starts in young adulthood or middle age.",
+          "NICE classifies fibromyalgia as a type of chronic primary pain: pain that persists or recurs for more than three months where no underlying condition adequately accounts for it. That classification is why the treatment advice below follows NG193."
+        ],
+        "figure": {
+          "src": "/openverse/cover-best-sleep-positions-joint-pain.webp",
+          "alt": "Woman lying awake in bed looking tired",
+          "caption": "Waking without feeling rested is one of the most common descriptions of fibromyalgia sleep."
+        }
+      },
+      {
+        "heading": "Symptoms of fibromyalgia",
+        "paragraphs": [
+          "NHS lists these symptoms of fibromyalgia:"
+        ],
+        "bullets": [
+          "pain and stiffness affecting different parts of the body",
+          "sleep problems, such as difficulty getting to sleep or waking often in the night",
+          "feeling tired all the time",
+          "difficulty with concentration and memory",
+          "numbness and tingling in different parts of the body",
+          "feeling pain or soreness when touched",
+          "headaches",
+          "anxiety and low mood"
+        ],
+        "paragraphsAfter": [
+          "Stiffness is often worst in the morning, and people frequently wake up tired even after a full night's sleep.",
+          "Some people also report irritable bowel symptoms alongside the pain.",
+          "Symptoms vary between people and change over time. Having some of them does not mean you have fibromyalgia, and it is worth getting them checked."
+        ]
+      },
+      {
+        "heading": "How fibromyalgia is diagnosed",
+        "paragraphs": [
+          "There is no test that confirms fibromyalgia. A GP usually makes the diagnosis by asking about your symptoms and how long you have had them, and NHS guidance describes this as typically happening when symptoms have been present for more than three months.",
+          "A GP may arrange blood tests to look for other conditions that cause similar symptoms, such as iron deficiency anaemia or an underactive thyroid. If sleep is a particular problem, you may be referred for tests to find out why. Investigations often come back normal, which is expected in fibromyalgia rather than a sign that nothing is wrong.",
+          "For research, the American College of Rheumatology criteria describe three features: significant and widespread pain, severe symptoms such as fatigue or brain fog for at least three months, and no other clear explanation for them. Those criteria keep research consistent; in clinic, doctors often diagnose from widespread pain with no other identifiable cause.",
+          "A short diary can make the appointment more useful: note where the pain is, how you slept, your tiredness, concentration, what you managed that day, and anything that made symptoms better or worse. Bring a list of your medicines and any other diagnoses."
+        ],
+        "figure": {
+          "src": "/openverse/cover-arthritis-pain-tracking-journal-template.webp",
+          "alt": "Hand writing notes in a notebook",
+          "caption": "A two-week symptom diary gives a GP far more to work with than a description of being tired all the time."
+        }
+      },
+      {
+        "heading": "What helps",
+        "paragraphs": [
+          "There is no cure, but treatment can reduce symptoms and improve daily life. NHS care usually combines several approaches rather than relying on one.",
+          "For activity, NHS advice is to increase slowly, which can reduce pain, improve sleep and help overall health. NICE goes further for chronic primary pain: it says to offer a supervised group exercise programme, taking account of each person's needs, preferences and abilities, and to encourage people to stay physically active for longer-term health.",
+          "For sleep, broken or unrefreshing sleep is part of the condition, not a separate failing. NHS guidance covers routine, light, caffeine and screen habits that make a difference, and persistent insomnia has its own assessment and treatment. Daytime tiredness that poor sleep does not explain is worth raising separately.",
+          "For talking therapies, NICE says to consider acceptance and commitment therapy (ACT) or cognitive behavioural therapy (CBT) for pain, delivered by a healthcare professional with the right training, and not to offer biofeedback. NHS services provide CBT for pain, anxiety and low mood.",
+          "NICE also says a single course of acupuncture or dry needling can be considered for chronic primary pain.",
+          "Treating conditions that add to symptoms matters too: Harvard Health highlights depression and sleep apnoea. Anxiety and depression are common alongside fibromyalgia and are not the cause of it."
+        ],
+        "figure": {
+          "src": "/openverse/arthritis-pain-gentle-walking.webp",
+          "alt": "Woman walking along a park path",
+          "caption": "Gentle, regular walking is a realistic starting point for many people. The aim is consistency, not distance."
+        }
+      },
+      {
+        "heading": "Medicines: what NICE says",
+        "paragraphs": [
+          "NICE NG193 sets out what should and should not be started for chronic primary pain, which is the group fibromyalgia sits in.",
+          "It says to consider an antidepressant, naming amitriptyline, citalopram, duloxetine, fluoxetine, paroxetine or sertraline, after a full discussion of benefits and harms, and to explain that the aim may be help with quality of life, pain, sleep and distress even when someone is not depressed. In 2021 this was an off-label use, and NICE says young people aged 16 to 17 need specialist advice.",
+          "It also says not to start paracetamol, non-steroidal anti-inflammatory drugs, opioids, gabapentinoids or other antiepileptic drugs, benzodiazepines, ketamine, antipsychotics, local anaesthetics, or steroid trigger point injections to manage chronic primary pain. If you are already taking one of those, NICE says the prescribing should be reviewed together, with the lack of evidence explained and a shared plan agreed, rather than stopped abruptly.",
+          "NHS information is simpler and says you may be prescribed antidepressants or painkillers to help manage pain, anxiety and low mood. Harvard Health describes a different list because it is written for a US audience: three drugs are licensed there specifically for fibromyalgia (pregabalin, duloxetine and milnacipran), with amitriptyline, cyclobenzaprine or gabapentin often used first. Those licensing decisions are American. In the UK, what your GP or specialist can offer is set by NICE and by what is licensed here, so ask what is being offered and why."
+        ]
+      },
+      {
+        "heading": "Activity and pacing",
+        "paragraphs": [
+          "Pacing means keeping activity steady rather than pushing through on good days and collapsing on bad ones. A practical start is one small, repeatable amount of movement: a short walk, a few minutes of mobility, or a daily task done at an easier pace. Review how you feel that evening and the next day, then adjust.",
+          "NICE says to offer a supervised group exercise programme for chronic primary pain, and NHS advice is to build up slowly with support where it helps. If pain, fatigue, falls risk or another condition makes activity difficult, a physiotherapist or GP can help tailor it."
+        ],
+        "figure": {
+          "src": "/openverse/cover-exercise-for-energy-arthritis-fatigue.webp",
+          "alt": "Woman stretching outdoors in sunlight",
+          "caption": "Gentle movement outdoors, even a short stretch, is a reasonable starting point."
+        }
+      },
+      {
+        "heading": "Sleep and tiredness",
+        "paragraphs": [
+          "Two different problems get called fatigue. One is not sleeping well; the other is sleeping and still waking unrefreshed. Both are common in fibromyalgia. NHS sleep guidance is a sensible first step for the first, and your GP can assess the second."
+        ],
+        "figure": {
+          "src": "/openverse/cover-arthritis-and-sleep-problems.webp",
+          "alt": "Woman asleep beside a bedside clock",
+          "caption": "Sleep quality, not just sleep length, is part of the picture."
+        }
+      },
+      {
+        "heading": "When to see a GP",
+        "paragraphs": [
+          "Arrange an appointment if:"
+        ],
+        "bullets": [
+          "pain, stiffness or numbness is not getting better, or keeps coming back",
+          "you regularly get headaches",
+          "you feel tired all the time for no reason",
+          "sleep problems are affecting your life",
+          "you have problems with concentration or memory",
+          "you are struggling to cope with anxiety or low mood"
+        ],
+        "paragraphsAfter": [
+          "Ask for an urgent appointment or contact NHS 111 if you feel hot, cold, shivery or generally unwell, or if pain is severe and starts suddenly or gets worse quickly. In an emergency, call 999."
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "https://www.nhs.uk/conditions/fibromyalgia/",
+        "NHS: Fibromyalgia"
+      ],
+      [
+        "https://www.nice.org.uk/guidance/ng193",
+        "NICE NG193: Chronic pain (primary and secondary) in over 16s"
+      ],
+      [
+        "https://www.harvardhealth.org/pain/fibromyalgia-a-to-z",
+        "Harvard Health: Fibromyalgia"
+      ],
+      [
+        "https://www.harvardhealth.org/blog/getting-the-best-treatment-for-your-fibromyalgia-2020091020905",
+        "Harvard Health: Getting the best treatment for your fibromyalgia"
+      ],
+      [
+        "https://www.nhs.uk/conditions/insomnia/",
+        "NHS: Insomnia"
+      ],
+      [
+        "https://www.nhs.uk/conditions/tiredness-and-fatigue/",
+        "NHS: Tiredness and fatigue"
+      ],
+      [
+        "https://www.nhs.uk/conditions/cognitive-behavioural-therapy-cbt/",
+        "NHS: Cognitive behavioural therapy (CBT)"
+      ],
+      [
+        "https://www.nhs.uk/live-well/exercise/",
+        "NHS: Exercise"
+      ],
+      [
+        "https://www.nice.org.uk/guidance/ng222",
+        "NICE NG222: Depression in adults"
+      ],
+      [
+        "https://www.nhs.uk/live-well/sleep-and-tiredness/how-to-get-to-sleep/",
+        "NHS: Sleep and tiredness"
+      ]
+    ],
+    "faqs": [
+      {
+        "q": "Is fibromyalgia a form of arthritis?",
+        "a": "No. Fibromyalgia causes pain in muscles and joints across the body, but it is not joint inflammation and it does not damage joints. It can occur alongside arthritis."
+      },
+      {
+        "q": "How is fibromyalgia diagnosed?",
+        "a": "There is no single test. A GP makes the diagnosis from the pattern of symptoms, usually when they have lasted more than three months, and arranges blood tests to rule out other causes such as anaemia or an underactive thyroid."
+      },
+      {
+        "q": "What medicines are used in the UK?",
+        "a": "NICE NG193 says to consider an antidepressant such as amitriptyline, duloxetine or sertraline for chronic primary pain, and not to start paracetamol, NSAIDs, opioids or gabapentinoids for it. Ask your GP what is being offered and why."
+      },
+      {
+        "q": "Does exercise help fibromyalgia?",
+        "a": "NICE says to offer a supervised group exercise programme for chronic primary pain, and NHS advice is to build activity up slowly. Gentle, regular movement suits most people better than occasional intense sessions."
+      },
+      {
+        "q": "Is fibromyalgia the same as chronic fatigue syndrome?",
+        "a": "No. They share symptoms such as tiredness and poor sleep, but they are separate diagnoses made on the pattern of symptoms. Some people have features of both, and a GP assesses the whole picture."
+      }
+    ]
   }
 }
