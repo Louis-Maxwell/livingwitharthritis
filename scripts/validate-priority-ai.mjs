@@ -2,7 +2,7 @@
 /**
  * Priority-page AI visibility guard (staged 29 Dec 2026).
  * Read-only text checks: the 8 priority pages are discoverable in every
- * AI surface, entity facts are exact, helpline + festive hours are
+ * AI surface, entity facts are exact, helpline hours are
  * present, brand never carries a UK suffix, and PIP is linked (its
  * content is frozen and never edited by this programme).
  * Usage: node scripts/validate-priority-ai.mjs [repoRoot]
@@ -25,9 +25,7 @@ const need = (file, text, needles) => {
 
 const entity = ['1218461', 'David Williams', 'Louis Maxwell', 'Operations Director',
   'Band 8 Advanced Physiotherapy Practitioner', 'PH128483',
-  '07760 512', 'Monday to Friday, 10am to 4pm',
-  'closed on Monday 28 December and Friday 1 January',
-  'Tuesday 29 to Thursday 31 December', 'from Monday 4 January'];
+  '07760 512', 'Monday to Friday, 10am to 4pm'];
 const priorityUrls = [...PRIORITY, ...PAIRS].map((p) => BASE + (p === '/' ? '/' : p));
 
 for (const f of ['public/llms.txt', 'public/ai.txt', 'public/.well-known/llms.txt']) {
@@ -52,9 +50,9 @@ try {
 } catch { failures.push('public/answer-engine.json: invalid JSON'); }
 
 need('src/config/contact.ts', read('src/config/contact.ts'),
-  ['07760 512 084', 'Monday to Friday, 10am to 4pm', 'HELPLINE_FESTIVE_NOTICE']);
+  ['07760 512 084', 'Monday to Friday, 10am to 4pm']);
 need('src/components/HelplineWidget.tsx', read('src/components/HelplineWidget.tsx'),
-  ['HELPLINE_HOURS_SHORT', 'HELPLINE_FESTIVE_NOTICE', '/helpline', 'tel:']);
+  ['HELPLINE_HOURS_SHORT', '/helpline', 'tel:']);
 need('src/pages/ApprovedArthritisHub.tsx', read('src/pages/ApprovedArthritisHub.tsx'),
   ['/helpline', '/contact', '/donate', '/guides/benefits-pip']);
 
@@ -73,4 +71,4 @@ for (const p of ['/contact', '/resource-centre'])
 if (failures.length) {
   console.error('[priority-ai] FAIL'); failures.forEach((f) => console.error('- ' + f));
   process.exitCode = 1;
-} else console.log('[priority-ai] PASS — 8 priority pages discoverable, entity/helpline/festive exact');
+} else console.log('[priority-ai] PASS — 8 priority pages discoverable, entity/helpline exact');

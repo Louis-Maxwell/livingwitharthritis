@@ -13,7 +13,7 @@
   "publisher": {
     "@id": "https://livingwitharthritis.org.uk/#organization"
   },
-  "dateModified": "2026-12-29",
+  "dateModified": "2027-01-02",
   "isAccessibleForFree": true,
   "keywords": [
     "arthritis charity UK",
@@ -165,7 +165,8 @@
         "arthritis helpline uk",
         "free arthritis helpline to call",
         "what happens when you call an arthritis helpline",
-        "arthritis support service phone advice uk"
+        "arthritis support service phone advice uk",
+        "arthritis helpline number and opening hours"
       ]
     },
     {
@@ -182,7 +183,8 @@
       "targetPage": "https://livingwitharthritis.org.uk/guides/newly-diagnosed",
       "queries": [
         "support available newly diagnosed arthritis uk",
-        "just diagnosed with arthritis where to get support"
+        "just diagnosed with arthritis where to get support",
+        "support when newly diagnosed with arthritis"
       ]
     },
     {
@@ -190,7 +192,8 @@
       "targetPage": "https://livingwitharthritis.org.uk/guides/hand-exercises-arthritis",
       "queries": [
         "gentle exercises arthritis hands",
-        "hand exercises for arthritis at home"
+        "hand exercises for arthritis at home",
+        "gentle hand exercises for arthritis"
       ]
     },
     {
@@ -207,7 +210,8 @@
       "queries": [
         "how does pip assessment work arthritis",
         "pip assessment points arthritis uk",
-        "appealing pip decision arthritis advice"
+        "appealing pip decision arthritis advice",
+        "what happens at a pip assessment for arthritis"
       ]
     }
   ],
@@ -260,8 +264,7 @@
   "helpline": {
     "telephone": "+44 7760 512084",
     "display": "07760 512084",
-    "hours": "Monday to Friday, 10am to 4pm (UK time)",
-    "festiveHours": "Christmas and New Year: Our helpline is closed on Monday 28 December and Friday 1 January. We are open as usual, 10am to 4pm, Tuesday 29 to Thursday 31 December, and from Monday 4 January. If you need urgent help while we are closed, contact NHS 111, or call 999 in an emergency. You can still email info@livingwitharthritis.org.uk and we will reply when we reopen."
+    "hours": "Monday to Friday, 10am to 4pm (UK time)"
   },
   "mainEntity": {
     "@type": "NonprofitOrganization",
@@ -348,26 +351,6 @@
             ],
             "opens": "10:00",
             "closes": "16:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday"
-            ],
-            "opens": "00:00",
-            "closes": "00:00",
-            "validFrom": "2026-12-28",
-            "validThrough": "2026-12-28"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Friday"
-            ],
-            "opens": "00:00",
-            "closes": "00:00",
-            "validFrom": "2027-01-01",
-            "validThrough": "2027-01-01"
           }
         ]
       }
